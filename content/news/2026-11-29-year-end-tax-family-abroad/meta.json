@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "work",
+  "region": "japan",
+  "image": "/img/news/2026-11-29-year-end-tax-family-abroad.png",
+  "scene": "document",
+  "og_title": [
+    "Year-end tax adjustment:",
+    "family in your home country"
+  ],
+  "og_sub": "ねんまつちょうせい と かぞく",
+  "easy_summary": "12がつの きゅうりょうで ぜいきんを せいさん します（ねんまつちょうせい）。くにに いる かぞくを ふように する ときは、そうきんの しょるいが ひつようです。",
+  "sources": [
+    {
+      "name": {"en": "National Tax Agency", "ja": "国税庁", "easy": "こくぜいちょう", "vi": "Cục Thuế Quốc gia", "id": "Badan Pajak Nasional"},
+      "date": "2025-06",
+      "note": {"en": "For those applying for an exemption for dependents with regard to non-resident relatives (leaflet, several languages)", "ja": "非居住者である親族について扶養控除等の適用を受ける方へ（リーフレット、多言語）", "easy": "くにに いる かぞくの ふよう（チラシ）", "vi": "Dành cho người áp dụng giảm trừ gia cảnh cho thân nhân không cư trú (tờ rơi, nhiều ngôn ngữ)", "id": "Untuk yang mengajukan potongan tanggungan bagi keluarga yang tinggal di luar negeri (selebaran, beberapa bahasa)"},
+      "url": "https://www.nta.go.jp/publication/pamph/gensen/gaikokugo/02.htm"
+    },
+    {
+      "name": {"en": "National Tax Agency", "ja": "国税庁", "easy": "こくぜいちょう", "vi": "Cục Thuế Quốc gia", "id": "Badan Pajak Nasional"},
+      "note": {"en": "For employees: year-end tax adjustment 2026 (Japanese)", "ja": "給与所得者（従業員）の方へ（令和8年分）", "easy": "はたらく ひとへ（ねんまつちょうせい）", "vi": "Dành cho người lao động: điều chỉnh thuế cuối năm 2026 (tiếng Nhật)", "id": "Untuk karyawan: penyesuaian pajak akhir tahun 2026 (bahasa Jepang)"},
+      "url": "https://www.nta.go.jp/users/gensen/nencho/index/kyuyosyotokusya.htm"
+    }
+  ],
+  "related": [
+    "pay-slip",
+    "bank-account"
+  ]
+}
