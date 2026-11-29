@@ -78,39 +78,70 @@ for (const h of seen) {
   const ok = fs.existsSync(f) && (fs.statSync(f).isFile() || fs.existsSync(path.join(f, 'index.html')));
   if (!ok) problems.push(`broken internal link: ${h}`);
 }
-const search = await b.newPage({ viewport: { width: 375, height: 800 } });
+const recoveryPage = await b.newPage({ viewport: { width: 375, height: 800 } });
 try {
   let requests = 0;
   const job = { id: 'sample', k: 'c', c: 'other', r: 'toyama', m: 'part_time',
     e: 'Example Company', t: { en: 'Sample job' }, u: 'https://example.com/jobs' };
-  await search.route('**/data/jobs.json*', route => {
+  await recoveryPage.route('**/data/jobs.json*', route => {
     requests++;
     return requests === 1 ? route.fulfill({ status: 503 }) : route.fulfill({ json: [job] });
   });
-  await search.goto(BASE + '/en/jobs/search/?kw=no-match');
-  const fallback = search.locator('#jerror');
+  await recoveryPage.goto(BASE + '/en/jobs/search/?kw=no-match');
+  const fallback = recoveryPage.locator('#jerror');
   await fallback.waitFor();
   if (await fallback.locator('a[href="/en/jobs/"]').count() !== 1) {
     problems.push('job search: load failure must link to the listings page');
   }
-  await search.locator('#jretry').click();
-  await search.locator('#jclear').waitFor();
-  if (await search.locator('[name="kw"]').inputValue() !== 'no-match' || await fallback.isVisible()) {
+  await recoveryPage.locator('#jretry').click();
+  await recoveryPage.locator('#jclear').waitFor();
+  if (await recoveryPage.locator('[name="kw"]').inputValue() !== 'no-match' || await fallback.isVisible()) {
     problems.push('job search: retry must retain conditions and hide the error');
   }
-  await search.locator('#jclear').click();
-  const save = search.locator('#jresults button.save');
+  await recoveryPage.locator('#jclear').click();
+  const save = recoveryPage.locator('#jresults button.save');
   await save.waitFor();
-  if (new URL(search.url()).searchParams.has('kw') || await search.locator('#jclear').isVisible()) {
+  if (new URL(recoveryPage.url()).searchParams.has('kw') || await recoveryPage.locator('#jclear').isVisible()) {
     problems.push('job search: clearing conditions must restore results and update the URL');
   }
   await save.click();
-  await search.locator('[name="saved"]').check();
+  await recoveryPage.locator('[name="saved"]').check();
   await save.click();
-  await search.locator('#jclear').waitFor();
+  await recoveryPage.locator('#jclear').waitFor();
   if (await save.count() !== 0) problems.push('job search: unsaved listing remains in saved-only results');
 } catch (error) {
   problems.push(`job search recovery: ${error.message}`);
+} finally {
+  await recoveryPage.close();
+}
+
+// Simulate stale search data, independently of build.py's URL validation.
+const search = await b.newPage();
+try {
+  const source = 'https://example.com/jobs?type=part-time&area=toyama';
+  const official = 'https://example.org/careers';
+  const baseJob = { k: 'c', c: 'other', r: 'toyama', m: 'part_time', e: 'Example Company' };
+  await search.route('**/data/jobs.json*', route => route.fulfill({ json: [
+    { ...baseJob, id: 'source', t: { en: 'Source only' }, u: source, o: 'https:///example.org' },
+    { ...baseJob, id: 'official', t: { en: 'Official only' }, u: 'ftp://example.com/jobs', o: official },
+    { ...baseJob, id: 'neither', t: { en: 'No application links' }, u: '//example.com/jobs', o: 'https://example.org:99999' },
+  ] }));
+  await search.goto(BASE + '/en/jobs/search/');
+  await search.locator('#jresults article').first().waitFor();
+  const readLinks = () => search.locator('#jresults [data-apply]').evaluateAll(links =>
+    links.map(a => [a.dataset.apply, a.getAttribute('href')]).sort((a, b) => a[0].localeCompare(b[0])));
+  const expected = [['official', official], ['source', source]];
+  if (JSON.stringify(await readLinks()) !== JSON.stringify(expected)) {
+    problems.push('job search: invalid application URLs must be omitted and valid URLs preserved');
+  }
+  await search.goto(BASE + '/en/jobs/search/?official=1');
+  await search.locator('#jresults article').first().waitFor();
+  if (await search.locator('#jresults article').count() !== 1 ||
+      JSON.stringify(await readLinks()) !== JSON.stringify([expected[0]])) {
+    problems.push('job search: official filter must require a valid official URL');
+  }
+} catch (error) {
+  problems.push(`job search URL check: ${error.message}`);
 } finally {
   await search.close();
 }
