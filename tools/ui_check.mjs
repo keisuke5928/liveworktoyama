@@ -247,6 +247,24 @@ try {
     await keyboardPage.keyboard.press('Enter');
     if (!await keyboardPage.locator('#main:focus').count()) problems.push(`${url}: skip link must focus main content`);
   }
+  for (const lang of LANGS) {
+    await keyboardPage.goto(BASE + `/${lang}/guides/changing-jobs/`);
+    const contents = keyboardPage.locator('.guide-contents');
+    await contents.locator('summary').click();
+    const links = await contents.locator('li a').evaluateAll(items => items.map(a => a.getAttribute('href')));
+    const headings = await keyboardPage.locator('.prose h2[id], #h-links').evaluateAll(items => items.map(h => '#' + h.id));
+    if (JSON.stringify(links) !== JSON.stringify(headings)) {
+      problems.push(`${lang}: guide contents must link to each section in order`);
+    }
+    const target = contents.locator('a[href="#h-links"]');
+    if (await target.count()) {
+      await target.focus();
+      await keyboardPage.keyboard.press('Enter');
+      if (new URL(keyboardPage.url()).hash !== '#h-links' || !await keyboardPage.locator('#h-links:focus').count()) {
+        problems.push(`${lang}: guide contents must focus the official links heading`);
+      }
+    }
+  }
 } finally {
   await keyboardPage.close();
 }
