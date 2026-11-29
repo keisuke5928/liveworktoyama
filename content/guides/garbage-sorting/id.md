@@ -12,8 +12,9 @@ Aturan sampah adalah salah satu penyebab terbesar masalah dengan tetangga. Setia
 1. Keluarkan sampah sebelum pukul 8:00 pagi pada hari pengambilan, di tempat pengumpulan.
 2. Sampah yang bisa dibakar diambil 2 kali seminggu. Pakai kantong bening atau semi-bening yang kuat dan ikat erat.
 3. Tiriskan air sampah dapur. Ranting, karpet, dan perabot kayu dipotong 1 meter atau kurang lalu diikat.
-4. Panduan "Cara memilah dan membuang sampah rumah tangga" tersedia **dalam bahasa Indonesia** (juga Inggris, Tionghoa, Korea, Portugis, Rusia, Vietnam). Kalender pengambilan hanya dalam bahasa Jepang.
-5. Situs kota punya "kamus pemilahan sampah" untuk mencari setiap barang.
+4. Barang yang seluruhnya dari plastik, panjang lebih dari 50 cm sampai 1 meter, boleh dibuang sebagai sampah yang bisa dibakar.
+5. Panduan "Cara memilah dan membuang sampah rumah tangga" tersedia **dalam bahasa Indonesia** (juga Inggris, Tionghoa, Korea, Portugis, Rusia, Vietnam). Kalender pengambilan hanya dalam bahasa Jepang.
+6. Situs kota punya "kamus pemilahan sampah" untuk mencari setiap barang.
 
 ## Bagaimana aturan di Takaoka?
 1. Sampah yang bisa dibakar harus dimasukkan ke kantong sampah resmi Takaoka (10, 20, 45 liter), dijual di supermarket dan toko obat.

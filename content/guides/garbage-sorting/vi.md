@@ -12,8 +12,9 @@ Quy định về rác là một trong những nguyên nhân lớn nhất gây m�
 1. Đem rác đến điểm tập kết trước 8:00 sáng ngày thu gom.
 2. Rác cháy được thu 2 lần mỗi tuần. Dùng túi trong suốt hoặc bán trong suốt, chắc chắn, buộc kín miệng túi.
 3. Để ráo nước rác nhà bếp. Cành cây, thảm, đồ gỗ phải cắt dưới 1 mét và buộc lại.
-4. Có hướng dẫn "Cách phân loại và vứt rác gia đình" **bằng tiếng Việt** (và tiếng Anh, Trung, Hàn, Bồ Đào Nha, Nga, Indonesia). Lịch thu gom chỉ có tiếng Nhật.
-5. Trang web thành phố có "từ điển phân loại rác" để tra từng món đồ.
+4. Đồ chỉ làm bằng nhựa, dài hơn 50 cm đến 1 mét, được bỏ vào rác cháy được.
+5. Có hướng dẫn "Cách phân loại và vứt rác gia đình" **bằng tiếng Việt** (và tiếng Anh, Trung, Hàn, Bồ Đào Nha, Nga, Indonesia). Lịch thu gom chỉ có tiếng Nhật.
+6. Trang web thành phố có "từ điển phân loại rác" để tra từng món đồ.
 
 ## Quy định ở Takaoka thế nào?
 1. Rác cháy được phải bỏ vào túi rác chỉ định của Takaoka (10, 20, 45 lít), bán ở siêu thị và hiệu thuốc.
