@@ -400,6 +400,22 @@ try {
     if (!await form.locator('input[value=""]').isChecked() || await input.inputValue() !== '') {
       problems.push(`${lang}: clearing search must reset the type and the query`);
     }
+    const newsExample = form.locator('button[data-search-type="news"]');
+    await form.locator('input[value="guides"]').check();
+    await newsExample.click();
+    const newsPhrase = await newsExample.getAttribute('data-search-example');
+    const matchedAliases = await results.evaluateAll(cards => cards.map(card => card.dataset.aliases));
+    if (!await form.locator('input[value="news"]').isChecked() ||
+        await input.inputValue() !== newsPhrase || !matchedAliases.some(aliases => aliases.startsWith(newsPhrase))) {
+      problems.push(`${lang}: the current news example must show the article from the guides filter`);
+    }
+    await firstExample.click();
+    if (!await form.locator('input[value="guides"]').isChecked() ||
+        !await results.locator(`a[href="/${lang}/guides/help-in-your-language/"]`).isVisible()) {
+      problems.push(`${lang}: a guide example must show its guide from the news filter`);
+    }
+    await form.locator('button[type="reset"]').click();
+    await contentSearch.locator('#content-results article[data-content-type="news"]:visible').first().waitFor();
     if (lang === 'ja' || lang === 'easy') {
       const queries = lang === 'ja' ? ['富山　転校'] : ['とやま がっこう', 'とやまにきたばかり'];
       const guide = results.locator(`a[href="/${lang}/guides/first-steps-in-toyama/"]`);

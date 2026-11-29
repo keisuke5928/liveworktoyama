@@ -20,6 +20,13 @@
     "vi": ["ống nước bị đóng băng", "vòi không có nước", "không có nước chảy"],
     "id": ["pipa air membeku", "air tidak keluar", "keran membeku"]
   },
+  "2026-11-30-toyama-winter-waterway-safety": {
+    "en": ["snow-covered canal", "hidden irrigation ditch"],
+    "easy": ["ゆきで みぞが みえない", "ゆきかき みぞ"],
+    "ja": ["雪で用水路が見えない", "除雪 用水路"],
+    "vi": ["tuyết che khuất kênh tưới", "dọn tuyết gần mương"],
+    "id": ["saluran irigasi tertutup salju", "bersihkan salju dekat selokan"]
+  },
   "renewing-your-stay": {
     "en": ["renew my visa", "visa renewal", "my visa is about to expire"],
     "easy": ["びざを のばす", "びざの きげんが きれる"],
