@@ -20,7 +20,9 @@ Musim dingin di Toyama tidak sedingin Hokkaido, tetapi basah, bersalju, dan cepa
 3. Jangan naik ke atap untuk membersihkan salju sendirian. Tanyakan ke pemilik rumah atau perusahaan.
 
 ## Bagaimana agar pipa air tidak membeku?
-1. Jika prakiraan suhu minus 4 derajat atau lebih dingin, biarkan keran mengalir sangat kecil sepanjang malam.
+1. Menurut Kota Toyama, pipa mudah membeku dan pecah pada suhu minus 3 derajat atau lebih dingin. Pada malam seperti itu, biarkan keran mengalir sangat kecil.
 2. Bungkus pipa di luar atau di tempat dingin dengan kain atau bahan penahan panas.
 3. Jika pipa membeku, jangan siram air mendidih karena pipa bisa pecah. Hangatkan pelan-pelan dengan air hangat atau tunggu mencair.
-4. Jika air bocor, tutup katup utama dan hubungi pemilik rumah, perusahaan, atau kantor air kota.
+4. Jika air bocor, tutup katup penutup (shisuisen) di kotak meteran air dan hubungi pemilik rumah atau perusahaan. Perbaikan dilakukan oleh tukang yang ditunjuk kota (berbayar).
++++ links
+- [Mencegah pipa air membeku dan pecah, Kouhou Toyama 5 Desember 2024 (Kota Toyama, PDF, bahasa Jepang)](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/016/323/kouhou0472-p08-11.pdf)

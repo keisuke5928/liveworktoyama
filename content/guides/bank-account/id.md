@@ -19,8 +19,16 @@ Anda perlu rekening bank untuk menerima gaji dan membayar sewa, telepon, listrik
 1. Jangan pernah menjual, meminjamkan, atau memberikan rekening, kartu ATM, atau PIN kepada siapa pun, bahkan saat pulang ke negara asal. Ini kejahatan di Jepang, dan rekening Anda bisa dipakai untuk penipuan.
 2. Saat meninggalkan Jepang, tutup rekening Anda di bank.
 
+## Apa yang harus saya beri tahu ke bank?
+1. Segera beri tahu bank jika alamat, masa tinggal, status tinggal, atau tempat kerja Anda berubah, dan saat Anda mengajukan perpanjangan atau perubahan status.
+2. Jika tidak memberi tahu, atau tidak melakukan yang diminta bank, rekening Anda bisa tidak dapat dipakai.
+3. Bank juga bisa menghubungi Anda untuk memeriksa data Anda. Mohon dijawab.
+
 ## Bagaimana mengirim uang ke negara asal dengan aman?
 1. Gunakan bank atau perusahaan pengiriman uang yang terdaftar. Periksa biaya dan kurs sebelum mengirim.
 2. Saat mengirim uang ke luar negeri, Anda mungkin diminta menunjukkan kartu izin tinggal dan My Number.
 3. Jangan pernah memakai "bank bawah tanah" (chika ginko) yang tidak terdaftar. Itu ilegal, dan pengirim maupun pengelolanya bisa ditangkap.
 4. Waspadai orang yang meminta Anda menerima atau mengirim uang untuk mereka. Rekening Anda bisa dipakai untuk kejahatan.
++++ links
+- [Buku panduan hidup dan bekerja, Bab 12, 3-5 Rekening bank (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Cara memakai rekening bank dan kirim uang di Jepang, bahasa Indonesia (Badan Jasa Keuangan, PDF)](https://www.fsa.go.jp/user/09.indonesian_2024.pdf)
