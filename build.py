@@ -518,6 +518,7 @@ def build_home(lang):
         f'<a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a>'
         f'<a class="home-job-jump" href="#home-search-title">{esc(t(lang, "home_jobs_jump"))} <span aria-hidden="true">↓</span></a></div></div>'
         f'{find}<div class="hero-links"><div class="btns">'
+        f'<a class="btn ghost" href="/{lang}/guides/first-steps-in-toyama/">{esc(t(lang, "home_new_resident"))}</a>'
         f'<a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
         f'<a class="btn ghost" href="/{lang}/news/">{esc(t(lang, "nav_news"))}</a>'
         f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div>'
