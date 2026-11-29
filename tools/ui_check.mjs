@@ -182,6 +182,14 @@ try {
   ] }));
   await entryPage.goto(BASE + '/en/');
   const homeSearch = entryPage.locator('.hfind');
+  const layout = await homeSearch.evaluate(form => {
+    const rect = selector => form.querySelector(selector).getBoundingClientRect();
+    const city = rect('[name="city"]'), employment = rect('[name="emp"]');
+    const topics = document.querySelector('.hero-links').getBoundingClientRect();
+    return city.right <= employment.left && form.getBoundingClientRect().bottom <= topics.top &&
+      Array.from(form.querySelectorAll('input, select')).every(field => field.labels.length === 1);
+  });
+  if (!layout) problems.push('homepage: mobile search must show labeled filters side by side before the topic links');
   await homeSearch.locator('[name="city"]').selectOption('toyama_city');
   await homeSearch.locator('[name="emp"]').selectOption('part_time');
   await homeSearch.locator('button[type="submit"]').click();
