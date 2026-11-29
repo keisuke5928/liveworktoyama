@@ -256,12 +256,31 @@ try {
     if (!await keyboardPage.locator('#main:focus').count()) problems.push(`${url}: skip link must focus main content`);
   }
   for (const lang of LANGS) {
+    await keyboardPage.goto(BASE + `/${lang}/guides/`);
+    const topics = keyboardPage.locator('nav.guide-topics a');
+    const links = await topics.evaluateAll(items => items.map(a => a.getAttribute('href')));
+    const targets = await keyboardPage.locator('.guide-topic h2').evaluateAll(items => items.map(h => '#' + h.id));
+    const expected = await keyboardPage.locator('script[type="application/ld+json"]').evaluateAll(items =>
+      items.map(item => JSON.parse(item.textContent)).find(item => item['@type'] === 'CollectionPage')
+        .hasPart.map(guide => new URL(guide.url).pathname).sort());
+    const listed = await keyboardPage.locator('.guide-topic article h3 a').evaluateAll(items =>
+      items.map(a => new URL(a.href).pathname).sort());
+    if (links.length < 2 || JSON.stringify(links) !== JSON.stringify(targets) ||
+        JSON.stringify(listed) !== JSON.stringify(expected)) {
+      problems.push(`${lang}: guide topics must link to each heading and list every guide once`);
+    }
+    await topics.last().focus();
+    await keyboardPage.keyboard.press('Enter');
+    if (new URL(keyboardPage.url()).hash !== links.at(-1) ||
+        !await keyboardPage.locator('.guide-topic h2:focus').count()) {
+      problems.push(`${lang}: guide topic must focus its heading`);
+    }
     await keyboardPage.goto(BASE + `/${lang}/guides/changing-jobs/`);
     const contents = keyboardPage.locator('.guide-contents');
     await contents.locator('summary').click();
-    const links = await contents.locator('li a').evaluateAll(items => items.map(a => a.getAttribute('href')));
+    const contentsLinks = await contents.locator('li a').evaluateAll(items => items.map(a => a.getAttribute('href')));
     const headings = await keyboardPage.locator('.prose h2[id], #h-links').evaluateAll(items => items.map(h => '#' + h.id));
-    if (JSON.stringify(links) !== JSON.stringify(headings)) {
+    if (JSON.stringify(contentsLinks) !== JSON.stringify(headings)) {
       problems.push(`${lang}: guide contents must link to each section in order`);
     }
     const target = contents.locator('a[href="#h-links"]');
