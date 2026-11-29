@@ -213,6 +213,29 @@ try {
   await sortPage.close();
 }
 
+const moreJobsPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  const jobs = Array.from({ length: 31 }, (_, i) => ({
+    id: 'batch-' + i, k: 'c', c: 'other', r: 'toyama_city', m: 'part_time',
+    e: 'Example Company', t: { en: 'Listing ' + (i + 1) }, u: 'https://example.com/jobs',
+  }));
+  await moreJobsPage.route('**/data/jobs.json*', route => route.fulfill({ json: jobs }));
+  await moreJobsPage.goto(BASE + '/en/jobs/search/');
+  const more = moreJobsPage.locator('#jmore');
+  await more.waitFor();
+  await more.focus();
+  await moreJobsPage.keyboard.press('Enter');
+  const headings = moreJobsPage.locator('#jresults article h3');
+  if (await headings.count() !== 31 || await headings.last().textContent() !== 'Listing 31' ||
+      !await headings.last().evaluate(heading => document.activeElement === heading) || await more.isVisible()) {
+    problems.push('job search: loading the final batch must focus the first added result');
+  }
+} catch (error) {
+  problems.push(`job search pagination: ${error.message}`);
+} finally {
+  await moreJobsPage.close();
+}
+
 for (const denyWrites of [false, true]) {
   const savedPage = await b.newPage({ viewport: { width: 375, height: 800 } });
   try {
@@ -291,6 +314,15 @@ try {
   if (JSON.stringify(await results.allTextContents()) !== JSON.stringify(['Matching job'])) {
     problems.push('job search: homepage must transfer both city and employment');
   }
+  const jump = entryPage.getByRole('link', { name: 'Jump to results' });
+  await jump.focus();
+  await entryPage.keyboard.press('Enter');
+  const jumpSucceeded = await entryPage.locator('#jcount').evaluate(target => {
+    const header = document.querySelector('header').getBoundingClientRect();
+    const top = target.getBoundingClientRect().top;
+    return document.activeElement === target && top >= header.bottom && top < innerHeight;
+  });
+  if (!jumpSucceeded) problems.push('job search: keyboard shortcut must focus results below the sticky header');
   await entryPage.goto(BASE + '/en/jobs/toyama-city/');
   await entryPage.locator('a[href="/en/jobs/search/?city=toyama_city"]').click();
   await results.first().waitFor();
