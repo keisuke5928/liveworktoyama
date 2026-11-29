@@ -1,0 +1,23 @@
+{
+  "help-in-your-language": {
+    "en": ["unpaid wages", "not getting paid", "my employer has not paid me", "letter from city hall", "need an interpreter"],
+    "easy": ["きゅうりょうが もらえない", "きゅうりょうを もらっていない", "やくしょから てがみ", "つうやくが ほしい"],
+    "ja": ["給料がもらえない", "給料が払われない", "賃金未払い", "役所から手紙", "通訳がほしい"],
+    "vi": ["chưa được trả lương", "không được trả lương", "nợ lương", "thư từ tòa thị chính", "cần phiên dịch"],
+    "id": ["gaji belum dibayar", "gaji tidak dibayar", "surat dari kantor pemerintah", "butuh penerjemah"]
+  },
+  "2026-11-29-toyama-frozen-water-pipes": {
+    "en": ["water pipes froze", "frozen water pipes", "no water from the tap"],
+    "easy": ["すいどうが こおった", "みずが でない", "じゃぐちが こおった"],
+    "ja": ["水道が凍った", "蛇口が凍った", "水が出ない", "水道管が凍った"],
+    "vi": ["ống nước bị đóng băng", "vòi không có nước", "không có nước chảy"],
+    "id": ["pipa air membeku", "air tidak keluar", "keran membeku"]
+  },
+  "renewing-your-stay": {
+    "en": ["renew my visa", "visa renewal", "my visa is about to expire"],
+    "easy": ["びざを のばす", "びざの きげんが きれる"],
+    "ja": ["ビザを更新したい", "ビザが切れそう", "ビザ更新"],
+    "vi": ["gia hạn visa", "visa sắp hết hạn", "gia hạn thị thực"],
+    "id": ["perpanjang visa", "visa hampir habis", "masa berlaku visa"]
+  }
+}
