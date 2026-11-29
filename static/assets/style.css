@@ -99,6 +99,8 @@ details.lang .only{font-size:12.5px;color:var(--soft);padding:6px 12px 4px;margi
 .short{background:var(--bayf)}
 .meaning{border:1px solid var(--line);border-left:4px solid var(--grn);border-radius:0 14px 14px 0}
 .easysum{border:1px dashed var(--bay)}
+.guide-contents ol{margin:0 18px 12px}
+.guide-contents a{display:flex;align-items:center;min-height:44px}
 .prose{font-size:16.5px}
 .prose h2{font-size:clamp(20px,2.4vw,24px);margin:34px 0 8px}
 .prose ol,.prose ul{padding-left:1.3em;margin:8px 0}

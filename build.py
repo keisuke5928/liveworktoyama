@@ -142,7 +142,7 @@ def render_blocks(blocks, h2_ids=False):
         if kind in ("ol", "ul"):
             out.append(f"<{kind}>" + "".join(f"<li>{inline(x)}</li>" for x in val) + f"</{kind}>")
         elif kind == "h2" and h2_ids:
-            out.append(f'<h2 id="q{i}">{inline(val)}</h2>')
+            out.append(f'<h2 id="q{i}" tabindex="-1">{inline(val)}</h2>')
         else:
             out.append(f"<{kind}>{inline(val)}</{kind}>")
     return "\n".join(out)
@@ -731,6 +731,13 @@ def build_guide(g, lang):
     title = d["title"]
     blocks = parse_blocks(d.get("body", ""))
     body_html = render_blocks(blocks, h2_ids=True)
+    topics = [(f"q{i}", plain(label)) for i, (kind, label) in enumerate(blocks) if kind == "h2"]
+    if d.get("links"):
+        topics.append(("h-links", t(lang, "official_links")))
+    contents = ""
+    if len(topics) >= 3:
+        links = "".join(f'<li><a href="#{target}">{esc(label)}</a></li>' for target, label in topics)
+        contents = f'<details class="guide-contents"><summary>{esc(t(lang, "guide_contents"))}</summary><ol>{links}</ol></details>'
     minutes = reading_minutes(body_html, lang)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_guides"), f"/{lang}/guides/"), (title, path)]
     checked = fmt_date(g["checked"], lang)
@@ -739,10 +746,11 @@ def build_guide(g, lang):
         f'<div><a class="tag" href="/{lang}/guides/">{esc(t(lang, "pillar_" + g["pillar"]))}</a></div>',
         f"<h1>{esc(title)}</h1>",
         f'<p class="meta">{esc(t(lang, "last_checked"))}: {checked} · {esc(t(lang, "read_time", n=minutes))}</p>',
+        contents,
         f'<div class="prose">{body_html}</div>',
     ]
     if d.get("links"):
-        parts.append(f'<section class="src" aria-labelledby="h-links"><h2 id="h-links">{esc(t(lang, "official_links"))}</h2>{md(d["links"])}</section>')
+        parts.append(f'<section class="src" aria-labelledby="h-links"><h2 id="h-links" tabindex="-1">{esc(t(lang, "official_links"))}</h2>{md(d["links"])}</section>')
     parts.append(f'<p class="upd">{esc(t(lang, "last_checked"))}: {checked}. {esc(t(lang, "rules_change"))}</p>')
     others = [x for x in GUIDES if x["slug"] != g["slug"] and lang in x["lang"]]
     idx = GUIDES.index(g)
