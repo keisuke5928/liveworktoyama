@@ -299,6 +299,16 @@ try {
     problems.push('news index: all articles must remain available without JavaScript');
   }
   for (const lang of LANGS) {
+    const helpPath = `/${lang}/guides/help-in-your-language/`;
+    await keyboardPage.goto(BASE + `/${lang}/`);
+    const help = keyboardPage.locator(`a.home-help[href="${helpPath}"]`);
+    const beforeSearch = await help.evaluate(link =>
+      link.getBoundingClientRect().bottom < document.querySelector('.hfind').getBoundingClientRect().top);
+    if (!beforeSearch) problems.push(`${lang}: home help should appear before the search form on mobile`);
+    await keyboardPage.goto(BASE + `/${lang}/news/`);
+    if (!await keyboardPage.locator(`footer a[href="${helpPath}"]`).isVisible()) {
+      problems.push(`${lang}: news footer must link to help in the same language`);
+    }
     await keyboardPage.goto(BASE + `/${lang}/guides/`);
     const topics = keyboardPage.locator('nav.guide-topics a');
     const links = await topics.evaluateAll(items => items.map(a => a.getAttribute('href')));
@@ -342,6 +352,13 @@ try {
       }
     }
   }
+  await keyboardPage.goto(BASE + '/my/');
+  const burmeseHelp = keyboardPage.locator('footer a[href="#phone"]');
+  await Promise.all([
+    keyboardPage.waitForURL(url => url.hash === '#phone', { timeout: 5000 }),
+    burmeseHelp.press('Enter'),
+  ]);
+  await keyboardPage.locator('#phone:focus').waitFor({ timeout: 5000 });
 } finally {
   await keyboardPage.close();
 }

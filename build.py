@@ -348,11 +348,15 @@ def scene(lang, slim=False):
 
 
 def footer(lang):
-    nl = "ja" if lang not in LANGS else lang
+    nl = lang if lang in LANGS else "en"
+    if lang == "my":
+        help_link = '<a href="#phone" lang="my">မြန်မာဘာသာဖြင့် တိုင်ပင်ရန်</a>'
+    else:
+        help_link = f'<a href="/{nl}/guides/help-in-your-language/">{esc(t(nl, "home_help_link"))}</a>'
     return (
         '<footer class="band"><div class="wrap">\n'
         f'  <span>© Live &amp; Work Toyama by Oiyo · Toyama, Japan</span>\n'
-        f'  <nav aria-label="Footer"><a href="/about/" lang="ja">About / 掲載方針</a><a href="/business/" lang="ja">企業のみなさまへ</a>'
+        f'  <nav aria-label="Footer">{help_link}<a href="/about/" lang="ja">About / 掲載方針</a><a href="/business/" lang="ja">企業のみなさまへ</a>'
         f'<a href="/partners/" lang="ja">学校・自治体のみなさまへ</a>'
         '<a href="/my/" lang="my">မြန်မာ</a>'
         + "".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(k.capitalize())}</a>' for k, u in SITE.get("social", {}).items() if web_url(u))
@@ -503,7 +507,8 @@ def build_home(lang):
         heading = heading.replace("、", "、<wbr>", 1)
     body = band(
         f'<div class="hero2"><div class="hero-intro"><p class="kicker">{esc(t(lang, "home_kicker"))}</p>'
-        f'<h1>{heading}</h1><p class="lead">{esc(t(lang, "home_lead"))}</p></div>'
+        f'<h1>{heading}</h1><p class="lead">{esc(t(lang, "home_lead"))}</p>'
+        f'<a class="btn sm ghost home-help" href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a></div>'
         f'{find}<div class="hero-links"><div class="btns">'
         f'<a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
         f'<a class="btn ghost" href="/{lang}/news/">{esc(t(lang, "nav_news"))}</a>'
@@ -1411,7 +1416,7 @@ def build_myanmar():
     doc = doc.replace('content="en_US"', 'content="my_MM"', 1)
     doc = doc.replace("</head>", '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet">\n</head>')
     doc += "<body>\n" + header("en", None, {}) + scene("en", slim=True) + "\n"
-    doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer("en")
+    doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer("my")
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
     PAGES.append({"path": path, "alternates": {}, "lastmod": SITE["updated"], "xdefault": None})
