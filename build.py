@@ -485,19 +485,31 @@ def build_home(lang):
     # 1. Hero: who the site is for, languages, and a job search box (works without JavaScript: plain GET form)
     city_opts = "".join(f'<option value="{r}">{esc(t(lang, "region_" + r))}</option>' for r in REGION_ORDER if all_jobs_in(r))
     emp_opts = "".join(f'<option value="{v}">{esc(t(lang, "emp_" + v))}</option>' for v in EMPLOYMENT_TYPES)
-    find = (f'<form class="hfind" action="/{lang}/jobs/search/" method="get" role="search">'
-            f'<h2>{esc(t(lang, "home_find_h"))}</h2><div class="hrow">'
-            f'<input type="search" name="kw" aria-label="{esc(t(lang, "f_keyword"))}" placeholder="{esc(t(lang, "f_keyword_ph"))}">'
-            f'<select name="city" aria-label="{esc(t(lang, "f_city"))}"><option value="">{esc(t(lang, "f_city"))}: {esc(t(lang, "any"))}</option>{city_opts}</select>'
-            f'<select name="emp" aria-label="{esc(t(lang, "f_emp"))}"><option value="">{esc(t(lang, "f_emp"))}: {esc(t(lang, "any"))}</option>{emp_opts}</select>'
-            f'<button class="btn" type="submit">{esc(t(lang, "home_find_btn"))}</button></div>'
-            f'<p class="note"><a href="/{lang}/jobs/search/">{esc(t(lang, "home_find_all"))}</a> · <a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))}</a></p></form>')
+    find = (f'<form class="hfind" action="/{lang}/jobs/search/" method="get" role="search" aria-labelledby="home-search-title">'
+            f'<h2 id="home-search-title">{esc(t(lang, "home_find_h"))}</h2><div class="hrow">'
+            f'<label class="hwide">{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}"></label>'
+            f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "any"))}</option>{city_opts}</select></label>'
+            f'<label>{esc(t(lang, "f_emp"))}<select name="emp"><option value="">{esc(t(lang, "any"))}</option>{emp_opts}</select></label>'
+            f'<button class="btn hwide" type="submit">{esc(t(lang, "home_find_btn"))}</button></div>'
+            f'<div class="hfind-links"><a href="/{lang}/jobs/search/">{esc(t(lang, "home_find_all"))}</a>'
+            f'<a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))}</a></div></form>')
+    language_links = "".join(
+        f'<a href="/{l}/" lang="{UI[l]["html_lang"]}" data-lang="{l}"'
+        + (' aria-current="true"' if l == lang else "")
+        + f'>{esc(UI[l]["lang_name"])}</a>' for l in LANGS
+    )
+    heading = esc(t(lang, "home_h1"))
+    if lang == "ja":
+        heading = heading.replace("、", "、<wbr>", 1)
     body = band(
-        f'<div class="hero2"><div><p class="kicker">{esc(t(lang, "home_kicker"))}</p><p class="hlangs"><span class="hl-label">{esc(t(lang, "home_langs"))}</span>' + "".join(f'<a href="/{l}/" lang="{UI[l]["html_lang"]}" data-lang="{l}"{" aria-current=\"true\"" if l == lang else ""}>{esc(UI[l]["lang_name"])}</a>' for l in LANGS) + '<a href="/my/" lang="my" data-cta="lang_my">မြန်မာ</a>' + "</p>\n"
-        f'<h1>{esc(t(lang, "home_h1"))}</h1>\n<p class="lead">{esc(t(lang, "home_lead"))}</p>\n'
-        f'<div class="btns"><a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
+        f'<div class="hero2"><div class="hero-intro"><p class="kicker">{esc(t(lang, "home_kicker"))}</p>'
+        f'<h1>{heading}</h1><p class="lead">{esc(t(lang, "home_lead"))}</p></div>'
+        f'{find}<div class="hero-links"><div class="btns">'
+        f'<a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
         f'<a class="btn ghost" href="/{lang}/news/">{esc(t(lang, "nav_news"))}</a>'
-        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div></div>{find}</div>'
+        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div>'
+        f'<p class="hlangs"><span class="hl-label">{esc(t(lang, "home_langs"))}</span>{language_links}'
+        '<a href="/my/" lang="my" data-cta="lang_my">မြန်မာ</a></p></div></div>'
     )
     # Seasonal reminder (the site is rebuilt every morning, so this follows the calendar)
     mon = datetime.date.today().month
