@@ -232,10 +232,16 @@ for (const denyWrites of [false, true]) {
         return setItem.call(this, name, value);
       };
     }, denyWrites);
-    await savedPage.goto(BASE + '/en/jobs/search/');
+    await savedPage.goto(BASE + '/en/jobs/');
+    await savedPage.locator('main a[href="/en/jobs/search/?saved=1"]').click();
+    const savedOnly = savedPage.locator('#jobsearch [name="saved"]');
+    const emptySaved = savedPage.locator('#jcount').getByText('You have no saved jobs.', { exact: false });
+    await emptySaved.waitFor({ timeout: 5000 });
+    if (!await savedOnly.isChecked()) problems.push('saved jobs: the link must open the saved-only view');
+    await savedPage.locator('#jclear').click();
     const save = savedPage.locator('button.save');
     await save.click({ timeout: 5000 });
-    await savedPage.locator('#jobsearch [name="saved"]').check();
+    await savedOnly.check();
     await save.waitFor({ timeout: 5000 });
     if (await save.getAttribute('aria-pressed') !== 'true' ||
         await save.textContent() !== (denyWrites ? '★ Saved on this page only' : '★ Saved')) {

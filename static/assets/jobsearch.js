@@ -83,6 +83,7 @@
     history.replaceState(null, '', location.pathname + query + location.hash);
     if (!ready) return;
     var kw = get('kw').trim().toLowerCase(), cat = get('cat'), emp = get('emp'), city = get('city'), pmin = +get('pay') || 0;
+    var savedOnly = get('saved');
     var sv = saved(), week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
     list = all.filter(function (j) {
       if (cat && j.c !== cat) return false;
@@ -97,7 +98,7 @@
       if (get('foreign') && !j.ft) return false;
       if (get('official') && !j.o) return false;
       if (get('new') && !(j.pub && j.pub >= week)) return false;
-      if (get('saved') && sv.indexOf(j.id) < 0) return false;
+      if (savedOnly && sv.indexOf(j.id) < 0) return false;
       if (kw) {
         var hay = (typeof j.t === 'object' ? Object.keys(j.t).map(function (k) { return j.t[k]; }).join(' ') : j.t) + ' ' + j.e + ' ' + (L['job_cat_' + j.c] || '') + ' ' + (L['region_' + j.r] || '');
         if (hay.toLowerCase().indexOf(kw) < 0) return false;
@@ -113,7 +114,8 @@
       return newest;
     });
     shown = 0; out.innerHTML = '';
-    cnt.textContent = list.length ? f('results_n', {n: list.length}) : L.no_results;
+    var noSavedJobs = !list.length && savedOnly && !all.some(function (job) { return sv.indexOf(job.id) >= 0; });
+    cnt.textContent = list.length ? f('results_n', {n: list.length}) : (noSavedJobs ? L.saved_jobs_empty : L.no_results);
     clear.hidden = list.length > 0 || !Array.from(q).some(function (entry) {
       return entry[0] !== 'sort' && entry[1].trim();
     });
@@ -136,7 +138,12 @@
   }
   function restore() {
     var p = new URLSearchParams(location.search);
-    p.forEach(function (v, k) { var el = form.elements[k]; if (!el) return; if (el.type === 'checkbox') el.checked = true; else el.value = v; });
+    p.forEach(function (value, name) {
+      var field = form.elements.namedItem(name);
+      if (!field || field.name !== name) return;
+      if (field.type === 'checkbox') field.checked = true;
+      else field.value = value;
+    });
   }
   form.addEventListener('input', apply);
   form.addEventListener('change', apply);
