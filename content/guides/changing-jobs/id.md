@@ -48,3 +48,4 @@ Bisa atau tidaknya pindah kerja tergantung status tinggal (visa) Anda. Halaman i
 - [Perubahan status tinggal (bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/16-2.html)
 - [Tanya Jawab Ikusei Shuro (bahasa Jepang)](https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html)
 - [Organisasi Pemagangan Kerja Teknis (OTIT)](https://www.otit.go.jp/)
+- [Izin kerja paruh waktu di luar status tinggal (bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html)

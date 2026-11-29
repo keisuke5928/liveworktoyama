@@ -15,13 +15,15 @@ description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: gọi
 ## Ban đêm và ngày nghỉ ở TP. Toyama đi đâu?
 1. Trung tâm cấp cứu Hội Y khoa TP. Toyama: 2-76 Imaizumi-hokubu-machi, TP. Toyama (cạnh Bệnh viện Thành phố Toyama). Điện thoại 076-425-9999.
 2. Nội khoa, nhi khoa, ngoại khoa: thứ Hai đến thứ Sáu 19:00–24:00; thứ Bảy 14:00–24:00 (nhi khoa 19:00–24:00); Chủ nhật, ngày lễ 9:00–17:30 và 18:30–24:00.
-3. Thuốc thường chỉ cho 1 ngày. Ngày hôm sau hãy đến phòng khám thông thường.
-4. Nếu quên thẻ bảo hiểm, bạn phải trả toàn bộ chi phí trước.
+3. Mắt, tai mũi họng và da liễu: chỉ khám vào một số ngày Chủ nhật.
+4. Nhận bệnh từ 20 phút trước giờ khám và kết thúc 15 phút trước giờ đóng cửa. Thuốc thường chỉ cho 1 ngày. Ngày hôm sau hãy đến phòng khám thông thường.
+5. Nếu quên thẻ bảo hiểm, bạn phải trả toàn bộ chi phí trước.
 
 ## Ban đêm và ngày nghỉ ở Takaoka đi đâu?
 1. Trung tâm cấp cứu TP. Takaoka: 7-1 Honmaru-machi, Takaoka (gần trạm tàu điện Manyosen "Kyukan Iryo Center-mae"). Điện thoại 0766-25-7111 (không tư vấn bệnh).
 2. Nội khoa, nhi khoa, ngoại khoa: thứ Hai đến thứ Sáu 19:30–22:30; thứ Bảy 19:00–22:30; Chủ nhật, ngày lễ 9:00–17:00 và 18:00–22:30.
 3. Sau 22:30, bệnh viện trực ngày hôm đó sẽ khám.
+4. Ở các thành phố, thị trấn khác, hãy hỏi tòa thị chính hoặc tìm trên Medical Information Net của nhà nước.
 
 ## Trẻ em bị ốm ban đêm thì hỏi ai?
 1. Đường dây tư vấn y tế trẻ em: #8000 hoặc 076-444-1099 (tiếng Nhật). Y tá trả lời, bác sĩ nhi tư vấn nếu cần.
