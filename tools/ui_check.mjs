@@ -145,6 +145,37 @@ try {
 } finally {
   await search.close();
 }
+const entryPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  const job = { k: 'c', c: 'other', r: 'toyama_city', m: 'part_time',
+    e: 'Example Company', u: 'https://example.com/jobs' };
+  await entryPage.route('**/data/jobs.json*', route => route.fulfill({ json: [
+    { ...job, id: 'match', t: { en: 'Matching job' } },
+    { ...job, id: 'other-city', r: 'takaoka', t: { en: 'Other city' } },
+    { ...job, id: 'other-employment', m: 'full_time', t: { en: 'Other employment' } },
+  ] }));
+  await entryPage.goto(BASE + '/en/');
+  const homeSearch = entryPage.locator('.hfind');
+  await homeSearch.locator('[name="city"]').selectOption('toyama_city');
+  await homeSearch.locator('[name="emp"]').selectOption('part_time');
+  await homeSearch.locator('button[type="submit"]').click();
+  const results = entryPage.locator('#jresults article h3');
+  await results.first().waitFor();
+  if (JSON.stringify(await results.allTextContents()) !== JSON.stringify(['Matching job'])) {
+    problems.push('job search: homepage must transfer both city and employment');
+  }
+  await entryPage.goto(BASE + '/en/jobs/toyama-city/');
+  await entryPage.locator('a[href="/en/jobs/search/?city=toyama_city"]').click();
+  await results.first().waitFor();
+  if (await entryPage.locator('#jobsearch [name="city"]').inputValue() !== 'toyama_city' ||
+      JSON.stringify((await results.allTextContents()).sort()) !== JSON.stringify(['Matching job', 'Other employment'])) {
+    problems.push('job search: area listings must transfer the city');
+  }
+} catch (error) {
+  problems.push(`job search entry points: ${error.message}`);
+} finally {
+  await entryPage.close();
+}
 await b.close(); srv.close();
 console.log(`UI check: ${pages.length} pages x 3 views, ${seen.size} internal links`);
 if (problems.length) { console.log(`NG: ${problems.length} problems`); problems.slice(0, 80).forEach(x => console.log('  ' + x)); process.exit(1); }
