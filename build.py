@@ -456,7 +456,8 @@ def page(lang, path, title, desc, body, *, section=None, alternates=None, og_ima
     alternates = alternates or {lang: path}
     full_title = title if title.endswith(SITE["name"]) else f"{title} | {SITE['name']}"
     doc = head(lang, full_title, desc, path, alternates, og_image, og_type, jsonld, xdefault)
-    doc += "<body>\n" + header(lang, section, alternates, ja_only)
+    body_tag = '<body class="home-page">' if section == "home" else "<body>"
+    doc += body_tag + "\n" + header(lang, section, alternates, ja_only)
     doc += scene(lang if not ja_only else "ja", slim) + "\n"
     doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer(lang)
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
@@ -513,15 +514,16 @@ def build_home(lang):
     body = band(
         f'<div class="hero2"><div class="hero-intro"><p class="kicker">{esc(t(lang, "home_kicker"))}</p>'
         f'<h1>{heading}</h1><p class="lead">{esc(t(lang, "home_lead"))}</p>'
-        f'<div class="btns home-actions"><a class="btn sm ghost home-help" href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a>'
+        f'<div class="btns home-actions"><a class="btn sm home-help" href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a>'
         f'<a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a>'
-        f'<a class="btn sm ghost" href="#home-search-title">{esc(t(lang, "home_jobs_jump"))}</a></div></div>'
+        f'<a class="home-job-jump" href="#home-search-title">{esc(t(lang, "home_jobs_jump"))} <span aria-hidden="true">↓</span></a></div></div>'
         f'{find}<div class="hero-links"><div class="btns">'
         f'<a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
         f'<a class="btn ghost" href="/{lang}/news/">{esc(t(lang, "nav_news"))}</a>'
         f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div>'
         f'<p class="hlangs"><span class="hl-label">{esc(t(lang, "home_langs"))}</span>{language_links}'
-        '<a href="/my/" lang="my" data-cta="lang_my">မြန်မာ</a></p></div></div>'
+        '<a href="/my/" lang="my" data-cta="lang_my">မြန်မာ</a></p></div></div>',
+        cls="home-hero",
     )
     # Seasonal reminder (the site is rebuilt every morning, so this follows the calendar)
     mon = datetime.date.today().month

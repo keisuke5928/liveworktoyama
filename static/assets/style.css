@@ -176,6 +176,12 @@ details.lang .short{display:none}
 .hero2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-areas:"intro search" "links search";grid-template-rows:auto 1fr;gap:16px 28px;align-items:start}
 .hero-intro{grid-area:intro}
 .home-actions{margin-top:14px;gap:8px}
+.home-job-jump{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 6px;font-weight:700}
+@media (max-width:700px){
+  .home-page .scene.slim{height:60px}
+  .home-hero{padding-block:18px 22px}
+  .hero-intro .kicker{margin-bottom:6px}
+}
 html[lang=ja] .hero-intro h1{word-break:keep-all;overflow-wrap:anywhere}
 .hero-links{grid-area:links;min-width:0}
 .hero-links .btns{margin:0 0 14px}

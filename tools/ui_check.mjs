@@ -420,6 +420,12 @@ try {
     links.every(link => link.getBoundingClientRect().bottom <= window.innerHeight))) {
     problems.push('mobile homepage: all three entry points must be visible without scrolling');
   }
+  const hierarchy = await actions.evaluateAll(([support, search, jobs]) =>
+    getComputedStyle(support).backgroundColor !== getComputedStyle(search).backgroundColor &&
+    getComputedStyle(search).borderTopWidth !== '0px' &&
+    getComputedStyle(jobs).textDecorationLine.includes('underline') &&
+    document.querySelector('.scene').getBoundingClientRect().height <= 60);
+  if (!hierarchy) problems.push('mobile homepage: support, search and job links need distinct styles and a compact illustration');
   await Promise.all([
     keyboardPage.waitForURL(url => url.hash === '#home-search-title', { timeout: 5000 }),
     actions.last().press('Enter'),
