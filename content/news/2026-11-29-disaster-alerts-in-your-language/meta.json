@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "life",
+  "region": "toyama",
+  "image": "/img/news/2026-11-29-disaster-alerts-in-your-language.png",
+  "scene": "snow",
+  "og_title": [
+    "Snow and disaster alerts",
+    "in your own language"
+  ],
+  "og_sub": "さいがいの じょうほうを じぶんの ことばで",
+  "easy_summary": "おおゆきや じしんの じょうほうを、じぶんの ことばで みる ことが できます。アプリ「Safety tips」を いれて おきましょう。",
+  "sources": [
+    {
+      "name": {"en": "Japan Tourism Agency", "ja": "観光庁", "easy": "かんこうちょう", "vi": "Cơ quan Du lịch Nhật Bản", "id": "Badan Pariwisata Jepang"},
+      "note": {"en": "Safety tips app (15 languages)", "ja": "外国人旅行者向け災害時情報提供アプリ「Safety tips」（15言語）", "easy": "アプリ「Safety tips」", "vi": "Ứng dụng Safety tips (15 ngôn ngữ)", "id": "Aplikasi Safety tips (15 bahasa)"},
+      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/jizoku_kankochi/anzenkakuho/inbound/tool.html"
+    },
+    {
+      "name": {"en": "Japan Meteorological Agency", "ja": "気象庁", "easy": "きしょうちょう", "vi": "Cơ quan Khí tượng Nhật Bản", "id": "Badan Meteorologi Jepang"},
+      "note": {"en": "Multilingual weather warnings and information", "ja": "多言語の防災気象情報", "easy": "いろいろな ことばの てんきの じょうほう", "vi": "Cảnh báo thời tiết nhiều ngôn ngữ", "id": "Peringatan cuaca multibahasa"},
+      "url": "https://www.jma.go.jp/jma/kokusai/multi.html"
+    },
+    {
+      "name": {"en": "Toyama International Center", "ja": "とやま国際センター", "easy": "とやま こくさい センター", "vi": "Trung tâm Quốc tế Toyama", "id": "Pusat Internasional Toyama"},
+      "note": {"en": "Disaster information for foreign residents", "ja": "外国人のための災害情報提供", "easy": "がいこくじんの ための さいがいの じょうほう", "vi": "Thông tin thiên tai cho người nước ngoài", "id": "Informasi bencana untuk penduduk asing"},
+      "url": "https://www.tic-toyama.or.jp/life/disaster_information.html"
+    }
+  ],
+  "related": [
+    "earthquakes-and-heavy-snow",
+    "driving-in-snow"
+  ]
+}
