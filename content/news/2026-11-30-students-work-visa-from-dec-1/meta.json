@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "category": "rules",
+  "region": "japan",
+  "image": "/img/news/2026-11-30-students-work-visa-from-dec-1.png",
+  "scene": "document",
+  "og_title": [
+    "Starting work in April?",
+    "Apply Dec 1 to end of January"
+  ],
+  "og_sub": "4がつから しごと → 12/1〜1がつまつに しんせい",
+  "easy_summary": "4がつから はたらく りゅうがくせいは、12がつ1にちから 1がつの おわりまでに、ざいりゅうしかくの へんこうを しんせい して ください。しょるいを そろえて はやめに だしましょう。",
+  "sources": [
+    {
+      "name": {
+        "en": "Immigration Services Agency of Japan",
+        "ja": "出入国在留管理庁",
+        "easy": "しゅつにゅうこく ざいりゅう かんりちょう",
+        "vi": "Cục Quản lý Xuất nhập cảnh và Lưu trú",
+        "id": "Badan Imigrasi Jepang"
+      },
+      "date": "2026-11-30",
+      "note": {
+        "en": "To students planning to change from \"Student\" to a work status (checked on 30 Nov 2026)",
+        "ja": "在留資格「留学」から就労資格への変更申請を予定されている皆様へ（2026年11月30日確認）",
+        "easy": "「りゅうがく」から しごとの ざいりゅうしかくへ（2026ねん11がつ30にち かくにん）",
+        "vi": "Gửi các bạn dự định chuyển từ tư cách \"Du học\" sang tư cách lao động (kiểm tra ngày 30/11/2026)",
+        "id": "Untuk yang berencana mengubah status \"Pelajar\" ke status kerja (dicek 30 Nov 2026)"
+      },
+      "url": "https://www.moj.go.jp/isa/10_00240.html"
+    },
+    {
+      "name": {
+        "en": "Tokyo Regional Immigration Services Bureau",
+        "ja": "東京出入国在留管理局",
+        "easy": "とうきょう にゅうかん",
+        "vi": "Cục Xuất nhập cảnh khu vực Tokyo",
+        "id": "Biro Imigrasi Regional Tokyo"
+      },
+      "date": "2026-11",
+      "note": {
+        "en": "Notice for people with a job offer for spring 2027 (applications from Tuesday 1 December 2026)",
+        "ja": "２０２７年春に就職が内定した方へのお知らせ（2026年12月1日（火）から申請可）",
+        "easy": "2027ねん はるに しゅうしょく する ひとへの おしらせ",
+        "vi": "Thông báo cho người có thư mời làm việc mùa xuân 2027 (nộp từ thứ Ba 1/12/2026)",
+        "id": "Pemberitahuan untuk yang mendapat tawaran kerja musim semi 2027 (pengajuan mulai Selasa 1 Desember 2026)"
+      },
+      "url": "https://www.moj.go.jp/isa/content/001473885.pdf"
+    }
+  ],
+  "related": [
+    "renewing-your-stay",
+    "help-in-your-language"
+  ],
+  "related_pages": [
+    "students"
+  ]
+}
