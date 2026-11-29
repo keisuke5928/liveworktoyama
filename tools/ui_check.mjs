@@ -369,6 +369,24 @@ try {
     } catch {
       problems.push(`${lang}: guide topic must focus its heading`);
     }
+    await keyboardPage.goto(BASE + `/${lang}/guides/help-in-your-language/`);
+    const wageNumber = { ja: '0120811610', easy: '0120811610', en: '0120531401', vi: '0120531406', id: '0120613803' }[lang];
+    const routes = [['wages', wageNumber, '給料'], ['letter', '0764416330', '手紙']];
+    for (const [kind, number, text] of routes) {
+      const card = keyboardPage.locator(`#help-${kind}`);
+      await card.locator('summary').press('Enter');
+      const phrase = card.locator('.help-phrase[lang="ja"]');
+      if (!await card.locator(`a[href="tel:${number}"]`).isVisible() ||
+          !await phrase.isVisible() || !(await phrase.textContent()).includes(text) ||
+          await card.locator('ul li').count() < 2) {
+        problems.push(`${lang}: first steps must show a phone, preparation list and Japanese phrase for ${kind}`);
+      }
+    }
+    const emergency = keyboardPage.locator('.help-first > p a');
+    const emergencyTarget = await emergency.getAttribute('href');
+    if (!emergencyTarget.startsWith('#') || !await keyboardPage.locator(`h2${emergencyTarget}`).count()) {
+      problems.push(`${lang}: emergency link must lead to the guide's emergency section`);
+    }
     await keyboardPage.goto(BASE + `/${lang}/guides/changing-jobs/`);
     const contents = keyboardPage.locator('.guide-contents');
     await contents.locator('summary').click();
