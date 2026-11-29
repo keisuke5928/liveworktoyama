@@ -331,9 +331,13 @@ try {
     }
     const target = contents.locator('a[href="#h-links"]');
     if (await target.count()) {
-      await target.focus();
-      await keyboardPage.keyboard.press('Enter');
-      if (new URL(keyboardPage.url()).hash !== '#h-links' || !await keyboardPage.locator('#h-links:focus').count()) {
+      try {
+        await Promise.all([
+          keyboardPage.waitForURL(url => url.hash === '#h-links', { timeout: 5000 }),
+          target.press('Enter'),
+        ]);
+        await keyboardPage.locator('#h-links:focus').waitFor({ timeout: 5000 });
+      } catch {
         problems.push(`${lang}: guide contents must focus the official links heading`);
       }
     }
