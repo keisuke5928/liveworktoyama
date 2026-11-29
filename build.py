@@ -1522,11 +1522,19 @@ def build_myanmar():
 
 
 def build_404():
-    links = "".join(f'<li><a href="/{l}/" lang="{UI[l]["html_lang"]}">{esc(UI[l]["lang_name"])}</a> — {esc(t(l, "not_found"))}</li>' for l in LANGS)
+    routes = "".join(
+        f'<section class="card" lang="{UI[lang]["html_lang"]}" data-error-lang="{lang}">'
+        f'<h2>{esc(t(lang, "not_found"))}</h2><div class="btns">'
+        f'<a class="btn sm" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a>'
+        f'<a class="btn sm ghost" href="/{lang}/">{esc(t(lang, "nav_home"))}</a>'
+        '</div></section>'
+        for lang in LANGS
+    )
     doc = head("en", f"404 | {SITE['name']}", "Page not found.", "/404.html", {"en": "/404.html"})
     doc = doc.replace("</head>", '<meta name="robots" content="noindex">\n</head>')
     doc += "<body>\n" + header("en", None, {}) + scene("en", slim=True)
-    doc += '<main id="main" tabindex="-1">' + band(f"<h1>404</h1><ul>{links}</ul>") + "</main>\n" + footer("en")
+    recovery = f'<h1>404</h1><div class="grid" data-error-languages>{routes}</div>'
+    doc += '<main id="main" tabindex="-1">' + band(recovery) + "</main>\n" + footer("en")
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     (OUT / "404.html").write_text(doc, encoding="utf-8")
 
