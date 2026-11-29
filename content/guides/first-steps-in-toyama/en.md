@@ -1,0 +1,24 @@
+title: First steps after moving to Toyama
+description: New to Toyama? Use this checklist to report your address, find out when to put out your rubbish, find a clinic or a Japanese class, and get help in your language.
+---
+Start by reporting your new address. Then find out when to put out your rubbish and look up a nearby clinic, so you know what to do when you need one.
+
+## Where do I report my address first?
+Go to the city, town or village office for your new address. If you are a mid- to long-term resident, report your address **within 14 days** of deciding where to live. If you are moving within Japan, count from the day you move to your new address.
+
+- Bring your residence card. If your passport says you will receive your residence card later, bring that passport.
+- The steps depend on whether you are new to Japan, moving from another municipality or moving within the same municipality. Read the [guide to moving procedures](/en/guides/moving-procedures/) and ask your local office which documents to bring and when the counter is open.
+
+## What should I check in my first week?
+- **Rubbish collection.** Ask the local office or your building manager about collection days, where to put the rubbish, and whether you need special bags. [How to sort and put out your rubbish](/en/guides/garbage-sorting/)
+- **Healthcare.** Find a nearby clinic. Check its hours and ask whether it can help you in your language. Find out where to go at night, on weekends or on public holidays. If you need an ambulance, call **119**. [What to do when you are sick or hurt](/en/guides/sick-or-hurt/)
+
+## Where can I learn Japanese or get help with daily life?
+- **Japanese classes.** Look for a class you can get to and confirm the schedule and cost with the organizer. You can also study online. [Japanese classes and study materials](/en/guides/learning-japanese/)
+- **Help in your language.** Call the Toyama One-Stop Consultation Center for Foreign Residents at [076-441-6330](tel:0764416330), Monday to Friday, 9:00–17:00, except public holidays. Tell them what language you need and what you want help with. [Where to get help in your language](/en/guides/help-in-your-language/)
++++ links
+- [Toyama City: moving procedures and documents if you live in Toyama City](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
+- [Toyama International Center: living guide and municipal contacts](https://www.tic-toyama.or.jp/life/living_guide.html)
+- [Health ministry: after-hours and holiday medical facilities in Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
+- [Toyama International Center: Japanese classes in Toyama](https://www.tic-toyama.or.jp/life/school.html)
+- [Toyama International Center: consultation for foreign residents](https://www.tic-toyama.or.jp/life/consultation.html)
