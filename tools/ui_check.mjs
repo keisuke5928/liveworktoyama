@@ -45,7 +45,16 @@ for (const [w, scheme] of [[375, 'light'], [375, 'dark'], [1280, 'light']]) {
     if (scheme === 'dark' && !u.endsWith('/') ) continue;
     const r = await p.goto(BASE + u);
     if (!r || r.status() !== 200) { problems.push(`${u}: HTTP ${r && r.status()}`); continue; }
-    if (u.includes('/search/')) await p.waitForTimeout(800);
+    if (u.endsWith('/jobs/search/')) {
+      await p.waitForFunction(() => {
+        const status = document.getElementById('jcount').textContent;
+        const loading = window.JOBSEARCH.L.jobs_loading;
+        return (status && status !== loading) || !document.getElementById('jerror').hidden;
+      }, undefined, { timeout: 10000 });
+      if (await p.locator('#jerror').isVisible()) problems.push(`${u}: job listings failed to load`);
+    } else if (u.endsWith('/search/')) {
+      await p.locator('#content-search').waitFor({ timeout: 10000 });
+    }
     const res = await p.evaluate((scheme) => {
       const out = { over: 0, footerOver: 0, small: [], links: [], contrast: [], fieldContrast: [] };
       const de = document.documentElement;
