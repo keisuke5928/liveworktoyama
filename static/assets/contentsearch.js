@@ -1,0 +1,55 @@
+/* Search the guide and news index on this page. */
+(function () {
+  var form = document.getElementById('content-search');
+  var list = document.getElementById('content-results');
+  var status = document.getElementById('content-status');
+  var input = form.querySelector('input');
+  var language = form.dataset.language;
+
+  function normalize(value) {
+    var text = value.normalize('NFKC').toLowerCase();
+    if (language === 'vi') text = text.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
+    text = text.replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    return language === 'ja' || language === 'easy' ? text.replace(/ /g, '') : text;
+  }
+
+  var entries = Array.from(list.children).map(function (card) {
+    return {
+      card: card,
+      title: normalize(card.querySelector('h2').textContent),
+      summary: normalize(card.querySelector('p').textContent),
+      headings: normalize(card.dataset.headings),
+      aliases: normalize(card.dataset.aliases),
+    };
+  });
+
+  function search() {
+    var query = normalize(input.value);
+    var terms = query ? query.split(' ') : [];
+    var ranked = entries.map(function (entry) {
+      var score = 0;
+      for (var term of terms) {
+        if (entry.title.includes(term)) score += 4;
+        else if (entry.aliases.includes(term)) score += 3;
+        else if (entry.summary.includes(term) || entry.headings.includes(term)) score++;
+        else return { card: entry.card, score: -1 };
+      }
+      return { card: entry.card, score: score };
+    });
+    ranked.sort(function (a, b) { return b.score - a.score; });
+    list.append.apply(list, ranked.map(function (entry) {
+      entry.card.hidden = entry.score < 0;
+      return entry.card;
+    }));
+    var count = ranked.filter(function (entry) { return entry.score >= 0; }).length;
+    status.textContent = count ? status.dataset.count.replace('{n}', count) : status.dataset.empty;
+  }
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    search();
+  });
+  form.addEventListener('reset', function () { setTimeout(search, 0); });
+  form.hidden = false;
+  search();
+})();

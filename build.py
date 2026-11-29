@@ -257,6 +257,8 @@ GUIDE_BY_SLUG = {g["slug"]: g for g in GUIDES}
 GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>'
 CSS_V = hashlib.md5((ROOT / "static/assets/style.css").read_bytes()).hexdigest()[:8]
 JS_V = hashlib.md5((ROOT / "static/assets/site.js").read_bytes() + (ROOT / "static/assets/jobsearch.js").read_bytes()).hexdigest()[:8]
+CONTENT_SEARCH_V = hashlib.md5((ROOT / "static/assets/contentsearch.js").read_bytes()).hexdigest()[:8]
+SEARCH_ALIASES = json.loads((C / "search-aliases.json").read_text(encoding="utf-8"))
 PAGES = []  # collected for the sitemap
 
 
@@ -512,7 +514,8 @@ def build_home(lang):
         f'{find}<div class="hero-links"><div class="btns">'
         f'<a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
         f'<a class="btn ghost" href="/{lang}/news/">{esc(t(lang, "nav_news"))}</a>'
-        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div>'
+        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a>'
+        f'<a class="btn ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>'
         f'<p class="hlangs"><span class="hl-label">{esc(t(lang, "home_langs"))}</span>{language_links}'
         '<a href="/my/" lang="my" data-cta="lang_my">မြန်မာ</a></p></div></div>'
     )
@@ -607,7 +610,8 @@ def build_news_list(lang):
             f'<h2><a href="{url}">{esc(d["title"])}</a></h2><p class="note"><time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time></p>'
             f'<p>{esc(d["description"])}</p></div></article>'
         )
-    body = band(f'<h1>{esc(t(lang, "news_h1"))}</h1>\n<p class="lead">{esc(t(lang, "news_lead"))}</p>')
+    body = band(f'<h1>{esc(t(lang, "news_h1"))}</h1>\n<p class="lead">{esc(t(lang, "news_lead"))}</p>'
+                f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
     categories = sorted({n["category"] for n in NEWS})
     filters = ""
     if len(categories) > 1:
@@ -747,7 +751,8 @@ def build_guides_list(lang):
         f'<a class="btn ghost sm" href="#topic-{key}">{labels[key]}</a>' for key in topics
     )
     navigation = f'<nav class="btns guide-topics" aria-label="{esc(t(lang, "guide_topics"))}">{topic_links}</nav>' if topics else ""
-    body = band(f'<h1>{esc(t(lang, "guides_h1"))}</h1><p class="lead">{esc(t(lang, "guides_lead"))}</p>{navigation}')
+    body = band(f'<h1>{esc(t(lang, "guides_h1"))}</h1><p class="lead">{esc(t(lang, "guides_lead"))}</p>{navigation}'
+                f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
     for key, cards in topics.items():
         body += "\n" + band(
             f'<section class="guide-topic" aria-labelledby="topic-{key}">'
@@ -763,6 +768,46 @@ def build_guides_list(lang):
     }]
     page(lang, path, t(lang, "guides_h1"), t(lang, "guides_lead"), body, section="guides",
          alternates=alts(lambda l: f"/{l}/guides/"), jsonld=ld, slim=False)
+
+
+def build_content_search(lang):
+    path = f"/{lang}/search/"
+    title = t(lang, "content_search")
+    description = t(lang, "content_search_lead")
+    form = (
+        f'<form id="content-search" class="card sform content-search" role="search" data-language="{lang}" hidden>'
+        f'<label>{esc(t(lang, "f_keyword"))}<input type="search"></label>'
+        f'<div class="btns"><button class="btn sm" type="submit">{esc(t(lang, "home_find_btn"))}</button>'
+        f'<button class="btn sm ghost" type="reset">{esc(t(lang, "content_search_clear"))}</button></div></form>'
+    )
+    cards = []
+    for section, items in (("guides", GUIDES), ("news", NEWS)):
+        label = esc(t(lang, "nav_" + section))
+        for item in items:
+            d = item["lang"].get(lang)
+            if not d:
+                continue
+            headings = " ".join(plain(text) for kind, text in parse_blocks(d.get("body", "")) if kind in ("h2", "h3"))
+            aliases = " ".join(SEARCH_ALIASES.get(item["slug"], {}).get(lang, ()))
+            url = f"/{lang}/{section}/{item['slug']}/"
+            cards.append(
+                f'<article class="card content-result" data-headings="{esc(headings)}" data-aliases="{esc(aliases)}">'
+                f'<span class="tag">{label}</span><h2><a href="{esc(url)}">{esc(d["title"])}</a></h2>'
+                f'<p>{esc(d["description"])}</p></article>'
+            )
+    body = band(
+        f'<h1>{esc(title)}</h1><p class="lead">{esc(description)}</p>{form}'
+        f'<div class="btns"><a class="btn sm ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
+        f'<a class="btn sm ghost" href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a></div>',
+        narrow=True,
+    )
+    body += "\n" + band(
+        f'<p id="content-status" class="note" role="status" data-count="{esc(t(lang, "content_search_count"))}" '
+        f'data-empty="{esc(t(lang, "content_search_empty"))}"></p>'
+        f'<div id="content-results" class="newslist">{"".join(cards)}</div>', narrow=True, top0=True,
+    )
+    body += f'<script src="/assets/contentsearch.js?v={CONTENT_SEARCH_V}" defer></script>'
+    page(lang, path, title, description, body, alternates=alts(lambda l: f"/{l}/search/"))
 
 
 def build_guide(g, lang):
@@ -1538,6 +1583,7 @@ def main():
             if lang in n["lang"]:
                 build_news_article(n, lang)
         build_guides_list(lang)
+        build_content_search(lang)
         for g in GUIDES:
             if lang in g["lang"]:
                 build_guide(g, lang)
