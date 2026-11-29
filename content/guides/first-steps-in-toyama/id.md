@@ -1,5 +1,5 @@
 title: Langkah pertama setelah pindah ke Toyama
-description: Baru pindah ke Toyama? Cari tahu cara melaporkan alamat, membuang sampah, mencari klinik, mengikuti kelas bahasa Jepang, dan mendapat bantuan dalam bahasa Anda.
+description: Baru pindah ke Toyama? Cari tahu cara melaporkan alamat, membuang sampah, mencari klinik, mengurus sekolah anak, mengikuti kelas bahasa Jepang, dan mendapat bantuan dalam bahasa Anda.
 ---
 Mulailah dengan melaporkan alamat baru. Setelah itu, cari tahu jadwal pengumpulan sampah dan lokasi klinik terdekat agar Anda tahu harus ke mana saat membutuhkannya.
 
@@ -12,6 +12,7 @@ Datanglah ke kantor pemerintah kota, kota kecil, atau desa yang melayani alamat 
 ## Apa yang perlu saya cari tahu pada minggu pertama?
 - **Pengumpulan sampah.** Tanyakan jadwal pengumpulan, lokasi pembuangan, dan apakah perlu memakai kantong khusus kepada kantor pemerintah setempat atau pengelola gedung. [Cara memilah dan membuang sampah](/id/guides/garbage-sorting/)
 - **Layanan kesehatan.** Cari satu klinik terdekat. Tanyakan jam buka dan apakah klinik dapat melayani Anda dalam bahasa yang Anda gunakan. Cari juga tempat berobat pada malam hari atau hari libur. Jika membutuhkan ambulans, hubungi **119**. [Panduan jika sakit atau cedera](/id/guides/sick-or-hurt/)
+- **Sekolah untuk anak.** Jika anak akan masuk SD atau SMP, tanyakan ke dewan pendidikan di wilayah alamat baru tentang sekolah yang akan dituju, dokumen yang diperlukan, dan bantuan bahasa Jepang atau penerjemah. Untuk mencari tempat penitipan anak atau taman kanak-kanak, tanyakan ke kantor pemerintah setempat. [Prefektur Toyama: panduan pengasuhan dan pendidikan anak bagi warga asing](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
 
 ## Di mana saya bisa belajar bahasa Jepang atau meminta bantuan?
 - **Kelas bahasa Jepang.** Cari kelas yang mudah Anda jangkau. Tanyakan jadwal dan biaya kepada penyelenggara. Anda juga bisa belajar secara daring. [Kelas bahasa Jepang dan bahan belajar](/id/guides/learning-japanese/)
@@ -22,3 +23,4 @@ Datanglah ke kantor pemerintah kota, kota kecil, atau desa yang melayani alamat 
 - [Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang: fasilitas kesehatan pada malam hari dan hari libur di Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [Pusat Internasional Toyama: kelas bahasa Jepang di Toyama](https://www.tic-toyama.or.jp/life/school.html)
 - [Pusat Internasional Toyama: konsultasi untuk warga asing](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Kementerian Pendidikan Jepang: video multibahasa tentang kehidupan di sekolah Jepang](https://casta-net.mext.go.jp/multilingual-contents/videos-for-learners)

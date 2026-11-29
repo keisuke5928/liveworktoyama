@@ -1,5 +1,5 @@
 title: First steps after moving to Toyama
-description: New to Toyama? Use this checklist to report your address, find out when to put out your rubbish, find a clinic or a Japanese class, and get help in your language.
+description: New to Toyama? Use this checklist to report your address, find out when to put out your rubbish, find a clinic, ask about school for your child, find a Japanese class, and get help in your language.
 ---
 Start by reporting your new address. Then find out when to put out your rubbish and look up a nearby clinic, so you know what to do when you need one.
 
@@ -12,6 +12,7 @@ Go to the city, town or village office for your new address. If you are a mid- t
 ## What should I check in my first week?
 - **Rubbish collection.** Ask the local office or your building manager about collection days, where to put the rubbish, and whether you need special bags. [How to sort and put out your rubbish](/en/guides/garbage-sorting/)
 - **Healthcare.** Find a nearby clinic. Check its hours and ask whether it can help you in your language. Find out where to go at night, on weekends or on public holidays. If you need an ambulance, call **119**. [What to do when you are sick or hurt](/en/guides/sick-or-hurt/)
+- **School for your child.** If your child will attend elementary or junior high school, ask the board of education for your new address which school to contact, what documents to bring, and what Japanese-language or interpreting support is available. If you need a nursery or kindergarten, ask at your local office. [Toyama Prefecture: childcare and education guides for foreign residents](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
 
 ## Where can I learn Japanese or get help with daily life?
 - **Japanese classes.** Look for a class you can get to and confirm the schedule and cost with the organizer. You can also study online. [Japanese classes and study materials](/en/guides/learning-japanese/)
@@ -22,3 +23,4 @@ Go to the city, town or village office for your new address. If you are a mid- t
 - [Health ministry: after-hours and holiday medical facilities in Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [Toyama International Center: Japanese classes in Toyama](https://www.tic-toyama.or.jp/life/school.html)
 - [Toyama International Center: consultation for foreign residents](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Education ministry: multilingual videos about life at a Japanese school](https://casta-net.mext.go.jp/multilingual-contents/videos-for-learners)

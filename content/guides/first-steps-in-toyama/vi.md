@@ -1,5 +1,5 @@
 title: Những việc cần làm khi mới chuyển đến Toyama
-description: Danh sách việc cần làm khi mới đến Toyama. Xem cách đăng ký địa chỉ, đổ rác, tìm cơ sở y tế, tìm lớp tiếng Nhật và nhận hỗ trợ bằng ngôn ngữ của bạn.
+description: Danh sách việc cần làm khi mới đến Toyama. Xem cách đăng ký địa chỉ, đổ rác, tìm cơ sở y tế, làm thủ tục cho con đi học, tìm lớp tiếng Nhật và nhận hỗ trợ bằng ngôn ngữ của bạn.
 ---
 Hãy bắt đầu bằng việc đăng ký địa chỉ mới. Sau đó, tìm hiểu lịch thu gom rác và tìm một phòng khám gần nhà để biết phải làm gì khi cần.
 
@@ -12,6 +12,7 @@ Hãy bắt đầu bằng việc đăng ký địa chỉ mới. Sau đó, tìm hi
 ## Tôi nên tìm hiểu gì trong tuần đầu tiên?
 - **Thu gom rác.** Hỏi cơ quan hành chính địa phương hoặc đơn vị quản lý tòa nhà về ngày thu gom, nơi bỏ rác và việc có cần dùng túi rác quy định hay không. [Cách phân loại và bỏ rác](/vi/guides/garbage-sorting/)
 - **Khám bệnh.** Tìm một phòng khám gần nhà. Hỏi giờ khám và xem nơi đó có hỗ trợ ngôn ngữ bạn muốn dùng không. Tìm trước nơi có thể đến khám vào ban đêm hoặc ngày nghỉ. Khi cần xe cấp cứu, gọi **119**. [Làm gì khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/)
+- **Nhập học hoặc chuyển trường cho con.** Nếu con bạn sắp học tiểu học hoặc trung học cơ sở, hãy hỏi hội đồng giáo dục nơi ở mới về trường con sẽ theo học, giấy tờ cần mang theo và hỗ trợ tiếng Nhật hoặc phiên dịch. Nếu cần tìm nhà trẻ hay trường mẫu giáo, hãy hỏi cơ quan hành chính địa phương. [Tỉnh Toyama: hướng dẫn về chăm sóc và giáo dục trẻ em dành cho cư dân nước ngoài](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
 
 ## Tôi có thể học tiếng Nhật hoặc xin hỗ trợ ở đâu?
 - **Lớp tiếng Nhật.** Tìm một lớp bạn có thể đến học, rồi hỏi đơn vị tổ chức về lịch học và chi phí. Bạn cũng có thể học trực tuyến. [Lớp tiếng Nhật và tài liệu học](/vi/guides/learning-japanese/)
@@ -22,3 +23,4 @@ Hãy bắt đầu bằng việc đăng ký địa chỉ mới. Sau đó, tìm hi
 - [Bộ Y tế, Lao động và Phúc lợi Nhật Bản: cơ sở y tế trực đêm và ngày nghỉ ở Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [Trung tâm Quốc tế Toyama: lớp tiếng Nhật ở Toyama](https://www.tic-toyama.or.jp/life/school.html)
 - [Trung tâm Quốc tế Toyama: tư vấn cho người nước ngoài](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Bộ Giáo dục Nhật Bản: video đa ngôn ngữ về sinh hoạt ở trường học Nhật Bản](https://casta-net.mext.go.jp/multilingual-contents/videos-for-learners)
