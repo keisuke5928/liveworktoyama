@@ -1,0 +1,24 @@
+title: Những việc cần làm khi mới chuyển đến Toyama
+description: Danh sách việc cần làm khi mới đến Toyama. Xem cách đăng ký địa chỉ, đổ rác, tìm cơ sở y tế, tìm lớp tiếng Nhật và nhận hỗ trợ bằng ngôn ngữ của bạn.
+---
+Hãy bắt đầu bằng việc đăng ký địa chỉ mới. Sau đó, tìm hiểu lịch thu gom rác và tìm một phòng khám gần nhà để biết phải làm gì khi cần.
+
+## Tôi đăng ký địa chỉ ở đâu?
+Đến cơ quan hành chính thành phố, thị trấn hoặc làng quản lý địa chỉ mới. Nếu bạn là người cư trú trung và dài hạn, hãy đăng ký địa chỉ **trong vòng 14 ngày** kể từ ngày xác định nơi ở. Nếu chuyển nhà trong Nhật Bản, hãy tính từ ngày chuyển đến địa chỉ mới.
+
+- Mang theo thẻ cư trú. Nếu hộ chiếu ghi rằng thẻ cư trú sẽ được cấp sau, hãy mang theo hộ chiếu đó.
+- Thủ tục sẽ khác nhau tùy vào việc bạn mới đến Nhật Bản, chuyển từ địa phương khác hay chuyển nhà trong cùng một địa phương. Đọc [hướng dẫn thủ tục chuyển nhà](/vi/guides/moving-procedures/) và hỏi cơ quan hành chính địa phương về giấy tờ cần mang theo và giờ tiếp nhận.
+
+## Tôi nên tìm hiểu gì trong tuần đầu tiên?
+- **Thu gom rác.** Hỏi cơ quan hành chính địa phương hoặc đơn vị quản lý tòa nhà về ngày thu gom, nơi bỏ rác và việc có cần dùng túi rác quy định hay không. [Cách phân loại và bỏ rác](/vi/guides/garbage-sorting/)
+- **Khám bệnh.** Tìm một phòng khám gần nhà. Hỏi giờ khám và xem nơi đó có hỗ trợ ngôn ngữ bạn muốn dùng không. Tìm trước nơi có thể đến khám vào ban đêm hoặc ngày nghỉ. Khi cần xe cấp cứu, gọi **119**. [Làm gì khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/)
+
+## Tôi có thể học tiếng Nhật hoặc xin hỗ trợ ở đâu?
+- **Lớp tiếng Nhật.** Tìm một lớp bạn có thể đến học, rồi hỏi đơn vị tổ chức về lịch học và chi phí. Bạn cũng có thể học trực tuyến. [Lớp tiếng Nhật và tài liệu học](/vi/guides/learning-japanese/)
+- **Hỗ trợ bằng ngôn ngữ của bạn.** Gọi Trung tâm tư vấn một cửa dành cho người nước ngoài tỉnh Toyama theo số [076-441-6330](tel:0764416330), từ thứ Hai đến thứ Sáu, 9:00–17:00, trừ ngày lễ. Hãy cho biết bạn muốn dùng ngôn ngữ nào và cần hỗ trợ việc gì. [Nơi tư vấn bằng ngôn ngữ của bạn](/vi/guides/help-in-your-language/)
++++ links
+- [Thành phố Toyama: thủ tục và giấy tờ khi chuyển đến hoặc chuyển nhà trong thành phố](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
+- [Trung tâm Quốc tế Toyama: hướng dẫn sinh hoạt và địa chỉ liên hệ của địa phương](https://www.tic-toyama.or.jp/life/living_guide.html)
+- [Bộ Y tế, Lao động và Phúc lợi Nhật Bản: cơ sở y tế trực đêm và ngày nghỉ ở Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
+- [Trung tâm Quốc tế Toyama: lớp tiếng Nhật ở Toyama](https://www.tic-toyama.or.jp/life/school.html)
+- [Trung tâm Quốc tế Toyama: tư vấn cho người nước ngoài](https://www.tic-toyama.or.jp/life/consultation.html)

@@ -1,0 +1,24 @@
+title: Langkah pertama setelah pindah ke Toyama
+description: Baru pindah ke Toyama? Cari tahu cara melaporkan alamat, membuang sampah, mencari klinik, mengikuti kelas bahasa Jepang, dan mendapat bantuan dalam bahasa Anda.
+---
+Mulailah dengan melaporkan alamat baru. Setelah itu, cari tahu jadwal pengumpulan sampah dan lokasi klinik terdekat agar Anda tahu harus ke mana saat membutuhkannya.
+
+## Ke mana saya harus melaporkan alamat?
+Datanglah ke kantor pemerintah kota, kota kecil, atau desa yang melayani alamat baru Anda. Jika Anda adalah penduduk jangka menengah atau panjang, laporkan alamat **dalam 14 hari** sejak menetapkan tempat tinggal. Jika pindah di dalam Jepang, hitung sejak hari Anda pindah ke alamat baru.
+
+- Bawa kartu izin tinggal. Jika di paspor tertulis bahwa kartu izin tinggal akan diterbitkan kemudian, bawa paspor tersebut.
+- Prosedurnya berbeda untuk orang yang baru tiba di Jepang, pindah dari wilayah lain, atau pindah dalam wilayah yang sama. Baca [panduan pindah tempat tinggal](/id/guides/moving-procedures/) dan tanyakan kepada kantor setempat tentang dokumen yang perlu dibawa dan jam layanan.
+
+## Apa yang perlu saya cari tahu pada minggu pertama?
+- **Pengumpulan sampah.** Tanyakan jadwal pengumpulan, lokasi pembuangan, dan apakah perlu memakai kantong khusus kepada kantor pemerintah setempat atau pengelola gedung. [Cara memilah dan membuang sampah](/id/guides/garbage-sorting/)
+- **Layanan kesehatan.** Cari satu klinik terdekat. Tanyakan jam buka dan apakah klinik dapat melayani Anda dalam bahasa yang Anda gunakan. Cari juga tempat berobat pada malam hari atau hari libur. Jika membutuhkan ambulans, hubungi **119**. [Panduan jika sakit atau cedera](/id/guides/sick-or-hurt/)
+
+## Di mana saya bisa belajar bahasa Jepang atau meminta bantuan?
+- **Kelas bahasa Jepang.** Cari kelas yang mudah Anda jangkau. Tanyakan jadwal dan biaya kepada penyelenggara. Anda juga bisa belajar secara daring. [Kelas bahasa Jepang dan bahan belajar](/id/guides/learning-japanese/)
+- **Bantuan dalam bahasa Anda.** Hubungi Pusat Konsultasi Terpadu untuk Warga Asing di Toyama di [076-441-6330](tel:0764416330), Senin–Jumat pukul 09.00–17.00, kecuali hari libur nasional. Sampaikan bahasa yang ingin Anda gunakan dan bantuan yang Anda perlukan. [Tempat berkonsultasi dalam bahasa Anda](/id/guides/help-in-your-language/)
++++ links
+- [Kota Toyama: prosedur dan dokumen pindah alamat bagi warga Kota Toyama](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
+- [Pusat Internasional Toyama: panduan hidup dan kontak pemerintah setempat](https://www.tic-toyama.or.jp/life/living_guide.html)
+- [Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang: fasilitas kesehatan pada malam hari dan hari libur di Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
+- [Pusat Internasional Toyama: kelas bahasa Jepang di Toyama](https://www.tic-toyama.or.jp/life/school.html)
+- [Pusat Internasional Toyama: konsultasi untuk warga asing](https://www.tic-toyama.or.jp/life/consultation.html)
