@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "rules",
+  "region": "japan",
+  "image": "/img/news/2026-11-29-bicycle-blue-tickets.png",
+  "scene": "town",
+  "og_title": [
+    "Riding a bicycle?",
+    "Fines since April 2026"
+  ],
+  "og_sub": "じてんしゃの あおきっぷ",
+  "easy_summary": "2026ねん 4がつから、じてんしゃの いはんで ばっきん（はんそくきん）を はらう ことが あります。よるは ライトを つけましょう。",
+  "sources": [
+    {
+      "name": {"en": "National Police Agency", "ja": "警察庁", "easy": "けいさつちょう", "vi": "Cơ quan Cảnh sát Quốc gia", "id": "Badan Kepolisian Nasional"},
+      "note": {"en": "Bicycle portal: blue tickets for bicycles from April 1, 2026 (Japanese)", "ja": "自転車ポータル：2026年4月から自転車にも交通反則通告制度", "easy": "じてんしゃの あおきっぷ（けいさつちょう）", "vi": "Cổng thông tin xe đạp: vé xanh cho xe đạp từ 1/4/2026 (tiếng Nhật)", "id": "Portal sepeda: tilang biru untuk sepeda mulai 1 April 2026 (bahasa Jepang)"},
+      "url": "https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html"
+    },
+    {
+      "name": {"en": "National Police Agency", "ja": "警察庁", "easy": "けいさつちょう", "vi": "Cơ quan Cảnh sát Quốc gia", "id": "Badan Kepolisian Nasional"},
+      "note": {"en": "Bicycle rule book, with fine amounts (PDF, 19 MB, Japanese)", "ja": "自転車ルールブック（反則金の額、PDF 19MB）", "easy": "じてんしゃの ルールブック（PDF）", "vi": "Sổ tay luật xe đạp, có mức phạt (PDF 19 MB, tiếng Nhật)", "id": "Buku aturan sepeda, dengan besaran denda (PDF 19 MB, bahasa Jepang)"},
+      "url": "https://www.npa.go.jp/bureau/traffic/bicycle/portal/pdf/guide_traffic-rules.pdf"
+    }
+  ],
+  "related": [
+    "driving-in-snow",
+    "driving-license"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "life",
+  "region": "toyama_city",
+  "image": "/img/news/2026-11-29-toyama-frozen-water-pipes.png",
+  "scene": "snow",
+  "og_title": [
+    "Cold nights in Toyama:",
+    "stop pipes from freezing"
+  ],
+  "og_sub": "すいどうかんが こおらない ように",
+  "easy_summary": "きおんが マイナス3ど いかに なると、すいどうかんが こおって こわれる ことが あります。さむい よるは、じゃぐちから みずを ほそく だしましょう。",
+  "sources": [
+    {
+      "name": {"en": "Toyama City (Kouhou Toyama)", "ja": "富山市（広報とやま）", "easy": "とやまし", "vi": "TP. Toyama (Kouhou Toyama)", "id": "Kota Toyama (Kouhou Toyama)"},
+      "date": "2024-12-05",
+      "note": {"en": "Preventing frozen and burst water pipes, page 8 (PDF, Japanese)", "ja": "凍結による水道管の破裂や漏水を防止しましょう（8ページ、PDF）", "easy": "すいどうかんが こおらない ように（PDF）", "vi": "Phòng ngừa ống nước đóng băng và vỡ, trang 8 (PDF, tiếng Nhật)", "id": "Mencegah pipa air membeku dan pecah, halaman 8 (PDF, bahasa Jepang)"},
+      "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/016/323/kouhou0472-p08-11.pdf"
+    }
+  ],
+  "related": [
+    "winter-clothes-and-heating",
+    "earthquakes-and-heavy-snow"
+  ]
+}
