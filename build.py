@@ -659,8 +659,11 @@ def build_news_article(n, lang):
         f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(t(lang, "share"))}</h2><div class="btns">'
         f'<a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u={quote(url, safe="")}" target="_blank" rel="noopener">Facebook</a>'
         f'<a class="btn sm" href="https://wa.me/?text={share_text}" target="_blank" rel="noopener">WhatsApp</a>'
-        f'<button class="btn sm ghost" type="button" data-copy="{url}" data-done="{esc(t(lang, "copied"))}" hidden>{esc(t(lang, "copy_link"))}</button>'
-        "</div></section>"
+        f'<button class="btn sm ghost" type="button" data-copy data-done="{esc(t(lang, "copied"))}" '
+        f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button></div>'
+        f'<p class="note" data-copy-status role="status"></p>'
+        f'<div class="share-url" data-copy-field><label for="article-url">{esc(t(lang, "article_url"))}</label>'
+        f'<input id="article-url" type="url" value="{esc(url)}" readonly></div></section>'
     )
     rel = [GUIDE_BY_SLUG[s] for s in n.get("related", []) if s in GUIDE_BY_SLUG]
     rel_items = "".join(

@@ -202,6 +202,43 @@ try {
 } finally {
   await entryPage.close();
 }
+const sharePage = await b.newPage();
+try {
+  const article = pages.find(url => /^\/en\/news\/[^/]+\/$/.test(url));
+  await sharePage.addInitScript(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      value: { writeText: async value => {
+        if (!window.allowCopy) throw new Error('Clipboard denied');
+        window.copiedLink = value;
+      } },
+    });
+  });
+  await sharePage.goto(BASE + article);
+  const copy = sharePage.locator('[data-copy]');
+  const field = sharePage.locator('#article-url');
+  const status = sharePage.locator('[data-copy-status]');
+  const canonical = await sharePage.locator('link[rel="canonical"]').getAttribute('href');
+  await sharePage.evaluate(() => { window.allowCopy = true; });
+  await copy.click();
+  await sharePage.waitForFunction(() => window.copiedLink);
+  if (await sharePage.evaluate(() => window.copiedLink) !== canonical ||
+      await status.textContent() !== 'Link copied' || await field.isVisible()) {
+    problems.push('article sharing: copy must use the canonical URL and announce success');
+  }
+  await sharePage.evaluate(() => { window.allowCopy = false; });
+  await copy.click();
+  await field.waitFor();
+  const selected = await field.evaluate(input => document.activeElement === input &&
+    input.selectionStart === 0 && input.selectionEnd === input.value.length);
+  if (!selected || await field.inputValue() !== canonical || !await status.textContent()) {
+    problems.push('article sharing: clipboard failure must expose and select the article URL');
+  }
+} catch (error) {
+  problems.push(`article sharing: ${error.message}`);
+} finally {
+  await sharePage.close();
+}
+
 const keyboardPage = await b.newPage({ viewport: { width: 375, height: 800 }, javaScriptEnabled: false });
 try {
   for (const url of ['/en/news/', '/en/guides/', '/en/jobs/', '/en/students/', '/business/', '/partners/', '/about/', '/my/']) {

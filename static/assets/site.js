@@ -22,13 +22,21 @@
     if (open) { open.removeAttribute('open'); open.querySelector('summary').focus(); }
   });
   var btn = document.querySelector('button[data-copy]');
-  if (btn && navigator.clipboard) {
+  if (btn && navigator.clipboard && navigator.clipboard.writeText) {
+    var field = document.querySelector('[data-copy-field]');
+    var input = field.querySelector('input');
+    var status = document.querySelector('[data-copy-status]');
+    field.hidden = true;
     btn.hidden = false;
     btn.addEventListener('click', function () {
-      navigator.clipboard.writeText(btn.getAttribute('data-copy')).then(function () {
-        var label = btn.textContent;
-        btn.textContent = btn.getAttribute('data-done');
-        setTimeout(function () { btn.textContent = label; }, 2000);
+      status.textContent = '';
+      navigator.clipboard.writeText(input.value).then(function () {
+        status.textContent = btn.getAttribute('data-done');
+      }).catch(function () {
+        field.hidden = false;
+        input.focus();
+        input.select();
+        status.textContent = btn.getAttribute('data-manual');
       });
     });
   }
