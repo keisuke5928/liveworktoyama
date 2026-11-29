@@ -22,6 +22,14 @@
     var open = document.querySelector('header details[open]');
     if (open) { open.removeAttribute('open'); open.querySelector('summary').focus(); }
   });
+  var errorLanguages = document.querySelector('[data-error-languages]');
+  if (errorLanguages) {
+    var missingLanguage = location.pathname.split('/')[1];
+    var matchingError = Array.from(errorLanguages.children).find(function (section) {
+      return section.dataset.errorLang === missingLanguage;
+    });
+    if (matchingError) errorLanguages.prepend(matchingError);
+  }
   var newsFilter = document.querySelector('[data-news-filter]');
   if (newsFilter) {
     var topics = Array.from(newsFilter.querySelectorAll('button[data-topic]'));

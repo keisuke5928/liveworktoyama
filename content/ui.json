@@ -172,7 +172,7 @@
    }
   ],
   "students_rule": "For questions about your own visa, ask your school, the Immigration Services Agency or a gyoseishoshi (licensed administrative scrivener).",
-  "not_found": "Page not found. Go to the home page.",
+  "not_found": "Page not found.",
   "lang_short": "EN",
   "job_cat_manufacturing": "Manufacturing",
   "job_cat_care": "Nursing care",
@@ -570,7 +570,7 @@
    }
   ],
   "students_rule": "じぶんの ビザの ことは、がっこう、にゅうかん、ぎょうせいしょし に きいて ください。",
-  "not_found": "ページが ありません。ホームへ もどる。",
+  "not_found": "ページが ありません",
   "lang_short": "やさしい",
   "job_cat_manufacturing": "こうじょう",
   "job_cat_care": "かいご",
@@ -955,7 +955,7 @@
    }
   ],
   "students_rule": "ご自身の在留資格については、学校、出入国在留管理庁、または行政書士にご相談ください。",
-  "not_found": "ページが見つかりません。トップページへ。",
+  "not_found": "ページが見つかりません",
   "lang_short": "日本語",
   "job_cat_manufacturing": "製造",
   "job_cat_care": "介護",
@@ -1339,7 +1339,7 @@
    }
   ],
   "students_rule": "Với câu hỏi về visa của riêng bạn, hãy hỏi trường, Cục Quản lý Xuất nhập cảnh hoặc gyoseishoshi.",
-  "not_found": "Không tìm thấy trang. Về trang chủ.",
+  "not_found": "Không tìm thấy trang",
   "lang_short": "VI",
   "job_cat_manufacturing": "Sản xuất",
   "job_cat_care": "Điều dưỡng",
@@ -1723,7 +1723,7 @@
    }
   ],
   "students_rule": "Untuk pertanyaan tentang visa Anda sendiri, tanyakan ke sekolah, Badan Layanan Imigrasi, atau gyoseishoshi.",
-  "not_found": "Halaman tidak ditemukan. Kembali ke beranda.",
+  "not_found": "Halaman tidak ditemukan",
   "lang_short": "ID",
   "job_cat_manufacturing": "Manufaktur",
   "job_cat_care": "Perawatan lansia",

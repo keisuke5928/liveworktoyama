@@ -17,7 +17,10 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 const srv = http.createServer((req, res) => {
   let p = path.join(ROOT, decodeURIComponent(req.url.split('?')[0].split('#')[0]));
   if (fs.existsSync(p) && fs.statSync(p).isDirectory()) p = path.join(p, 'index.html');
-  if (!fs.existsSync(p)) { res.statusCode = 404; return res.end('404'); }
+  if (!fs.existsSync(p)) {
+    res.statusCode = 404;
+    p = path.join(ROOT, '404.html');
+  }
   res.setHeader('Content-Type', TYPES[path.extname(p)] || 'application/octet-stream');
   res.end(fs.readFileSync(p));
 }).listen(0);
@@ -91,6 +94,25 @@ for (const h of seen) {
   const f = path.join(ROOT, decodeURIComponent(h.split('?')[0]));
   const ok = fs.existsSync(f) && (fs.statSync(f).isFile() || fs.existsSync(path.join(f, 'index.html')));
   if (!ok) problems.push(`broken internal link: ${h}`);
+}
+const missingPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  for (const lang of LANGS) {
+    const response = await missingPage.goto(BASE + `/${lang}/missing-guide-ui-check/`);
+    const first = missingPage.locator('main [data-error-lang]').first();
+    if (response.status() !== 404 || await first.getAttribute('data-error-lang') !== lang ||
+        await first.locator(`a[href="/${lang}/"]`).count() !== 1) {
+      problems.push(`404: show recovery links in ${lang} first and preserve the HTTP status`);
+    }
+    await first.locator(`a[href="/${lang}/search/"]`).click();
+    if (new URL(missingPage.url()).pathname !== `/${lang}/search/`) {
+      problems.push(`404: visitors must be able to open site search in ${lang}`);
+    }
+  }
+} catch (error) {
+  problems.push(`404 recovery: ${error.message}`);
+} finally {
+  await missingPage.close();
 }
 const recoveryPage = await b.newPage({ viewport: { width: 375, height: 800 } });
 try {
@@ -408,6 +430,14 @@ try {
     await keyboardPage.keyboard.press('Tab');
     await keyboardPage.keyboard.press('Enter');
     if (!await keyboardPage.locator('#main:focus').count()) problems.push(`${url}: skip link must focus main content`);
+  }
+  await keyboardPage.goto(BASE + '/missing-guide-ui-check/');
+  for (const lang of LANGS) {
+    const section = keyboardPage.locator(`main [data-error-lang="${lang}"]`);
+    if (!await section.locator(`a[href="/${lang}/search/"]`).isVisible() ||
+        !await section.locator(`a[href="/${lang}/"]`).isVisible()) {
+      problems.push(`404: ${lang} recovery links must be available without JavaScript`);
+    }
   }
   await keyboardPage.goto(BASE + '/business/#contact-biz');
   if (await keyboardPage.locator('[data-contact-form]').isVisible() ||
