@@ -10,7 +10,11 @@
   function normalize(value) {
     var text = value.normalize('NFKC').toLowerCase();
     if (language === 'vi') text = text.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
-    text = text.replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    return text.replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  }
+
+  function indexText(value) {
+    var text = normalize(value);
     return language === 'ja' || language === 'easy' ? text.replace(/ /g, '') : text;
   }
 
@@ -18,10 +22,10 @@
     return {
       card: card,
       type: card.dataset.contentType,
-      title: normalize(card.querySelector('h2').textContent),
-      summary: normalize(card.querySelector('p').textContent),
-      headings: normalize(card.dataset.headings),
-      aliases: normalize(card.dataset.aliases),
+      title: indexText(card.querySelector('h2').textContent),
+      summary: indexText(card.querySelector('p').textContent),
+      headings: indexText(card.dataset.headings),
+      aliases: indexText(card.dataset.aliases),
     };
   });
 

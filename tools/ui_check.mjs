@@ -381,6 +381,15 @@ try {
     if (!await form.locator('input[value=""]').isChecked() || await input.inputValue() !== '') {
       problems.push(`${lang}: clearing search must reset the type and the query`);
     }
+    if (lang === 'ja' || lang === 'easy') {
+      const queries = lang === 'ja' ? ['富山　転校'] : ['とやま がっこう', 'とやまにきたばかり'];
+      const guide = results.locator(`a[href="/${lang}/guides/first-steps-in-toyama/"]`);
+      for (const query of queries) {
+        await input.fill(query);
+        await input.press('Enter');
+        if (!await guide.isVisible()) problems.push(`${lang}: newcomer guide must match ${query}`);
+      }
+    }
     if (lang === 'ja') {
       await input.fill('水道が凍った');
       await input.press('Enter');
