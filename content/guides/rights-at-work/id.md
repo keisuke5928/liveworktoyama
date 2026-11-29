@@ -41,8 +41,8 @@ Hukum ketenagakerjaan Jepang melindungi semua pekerja, termasuk pekerja asing, p
 3. Jika perusahaan bangkrut dan tidak bisa membayar gaji, sebagian gaji yang belum dibayar dapat dibayarkan oleh pemerintah. Tanyakan ke Kantor Pengawas Standar Ketenagakerjaan.
 
 ## Di mana saya bisa minta bantuan?
-1. Pertama, bicarakan dengan perusahaan atau lembaga pendukung Anda.
-2. Kantor Pengawas Standar Ketenagakerjaan dan layanan telepon untuk pekerja asing bisa membantu dalam banyak bahasa.
+1. Jika sulit berbicara dengan perusahaan atau lembaga pendukung, Anda bisa langsung menghubungi layanan konsultasi di luar perusahaan.
+2. Layanan telepon untuk pekerja asing menyediakan konsultasi dalam berbagai bahasa.
 
 ## Di mana saya bisa berkonsultasi soal pekerjaan di Toyama?
 1. Pojok konsultasi tenaga kerja umum memberi saran gratis tentang pemecatan, pemotongan gaji, pelecehan, dan masalah lain, secara langsung atau lewat telepon.

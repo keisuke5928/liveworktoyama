@@ -41,8 +41,8 @@ Japanese labor law protects every worker, including foreign workers, part-time w
 3. If your company goes bankrupt and cannot pay your wages, part of the unpaid wages may be paid by the government. Ask the Labour Standards Inspection Office.
 
 ## Where can I get help?
-1. First talk to your company or your support organization.
-2. The Labour Standards Inspection Office and the phone lines for foreign workers can help in many languages.
+1. If it is difficult to talk to your employer or support organization, you can contact an outside advice service directly.
+2. Phone lines for foreign workers offer advice in several languages.
 
 ## Where can I talk about work problems in Toyama?
 1. General labor consultation corners give free advice about dismissal, pay cuts, harassment and other problems, in person or by phone.

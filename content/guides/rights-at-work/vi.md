@@ -41,8 +41,8 @@ Luật lao động Nhật Bản bảo vệ mọi người lao động, kể cả
 3. Nếu công ty phá sản và không trả được lương, nhà nước có thể trả thay một phần tiền lương còn nợ. Hãy hỏi Văn phòng Thanh tra Tiêu chuẩn Lao động.
 
 ## Có thể hỏi ý kiến ở đâu?
-1. Trước tiên hãy nói chuyện với công ty hoặc tổ chức hỗ trợ của bạn.
-2. Văn phòng Thanh tra Tiêu chuẩn Lao động và đường dây tư vấn cho lao động nước ngoài có hỗ trợ nhiều ngôn ngữ.
+1. Nếu khó trao đổi với công ty hoặc tổ chức hỗ trợ, bạn có thể liên hệ trực tiếp với nơi tư vấn bên ngoài.
+2. Đường dây tư vấn cho lao động nước ngoài hỗ trợ nhiều ngôn ngữ.
 
 ## Ở Toyama có thể tư vấn về công việc ở đâu?
 1. Các góc tư vấn lao động tổng hợp tư vấn miễn phí về sa thải, giảm lương, quấy rối và các vấn đề khác, trực tiếp hoặc qua điện thoại.
