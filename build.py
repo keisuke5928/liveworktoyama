@@ -312,7 +312,7 @@ def lang_switch(lang, alternates, ja_only=False):
     note = f'<li><p class="only">{esc(t("ja", "ja_only_note"))}</p></li>' if ja_only else ""
     label = UI[cur]["lang_name"]
     return (
-        f'<details class="lang"><summary aria-label="{esc(t(cur, "language"))}: {esc(label)}">{GLOBE}<span class="full">{esc(label)}</span><span class="short">{esc(UI[cur]["lang_short"])}</span></summary>'
+        f'<details class="lang" name="header-disclosure"><summary aria-label="{esc(t(cur, "language"))}: {esc(label)}">{GLOBE}<span class="full">{esc(label)}</span><span class="short">{esc(UI[cur]["lang_short"])}</span></summary>'
         f'<ul>{note}{"".join(items)}</ul></details>'
     )
 
@@ -337,8 +337,10 @@ def header(lang, section, alternates, ja_only=False):
         f'<a class="skip" href="#main">{esc(t(nl, "skip"))}</a>\n<header>\n  <div class="bar">\n'
         f'    <a class="logo" href="/{nl}/"><picture><source srcset="/img/brand/wordmark-dark.png" media="(prefers-color-scheme: dark)">'
         f'<img src="/img/brand/wordmark.png" width="800" height="143" alt="Live &amp; Work Toyama"></picture><small lang="{UI[nl]["html_lang"]}">{esc(t(nl, "tagline"))}</small></a>\n'
-        f'    <nav aria-label="{esc(t(nl, "nav_label"))}">{nav}</nav>\n'
-        f"    {lang_switch(lang, alternates, ja_only)}\n  </div>\n</header>\n"
+        f'    <nav class="desktop-nav" aria-label="{esc(t(nl, "nav_label"))}">{nav}</nav>\n'
+        f'    {lang_switch(lang, alternates, ja_only)}\n'
+        f'    <details class="mobile-nav" name="header-disclosure"><summary>{esc(t(nl, "mobile_menu"))}</summary>'
+        f'<nav aria-label="{esc(t(nl, "nav_label"))}">{nav}</nav></details>\n  </div>\n</header>\n'
     )
 
 
@@ -493,7 +495,7 @@ def build_home(lang):
     city_opts = "".join(f'<option value="{r}">{esc(t(lang, "region_" + r))}</option>' for r in REGION_ORDER if all_jobs_in(r))
     emp_opts = "".join(f'<option value="{v}">{esc(t(lang, "emp_" + v))}</option>' for v in EMPLOYMENT_TYPES)
     find = (f'<form class="hfind" action="/{lang}/jobs/search/" method="get" role="search" aria-labelledby="home-search-title">'
-            f'<h2 id="home-search-title">{esc(t(lang, "home_find_h"))}</h2><div class="hrow">'
+            f'<h2 id="home-search-title" tabindex="-1">{esc(t(lang, "home_find_h"))}</h2><div class="hrow">'
             f'<label class="hwide">{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}"></label>'
             f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "any"))}</option>{city_opts}</select></label>'
             f'<label>{esc(t(lang, "f_emp"))}<select name="emp"><option value="">{esc(t(lang, "any"))}</option>{emp_opts}</select></label>'
@@ -511,12 +513,13 @@ def build_home(lang):
     body = band(
         f'<div class="hero2"><div class="hero-intro"><p class="kicker">{esc(t(lang, "home_kicker"))}</p>'
         f'<h1>{heading}</h1><p class="lead">{esc(t(lang, "home_lead"))}</p>'
-        f'<a class="btn sm ghost home-help" href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a></div>'
+        f'<div class="btns home-actions"><a class="btn sm ghost home-help" href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a>'
+        f'<a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a>'
+        f'<a class="btn sm ghost" href="#home-search-title">{esc(t(lang, "home_jobs_jump"))}</a></div></div>'
         f'{find}<div class="hero-links"><div class="btns">'
         f'<a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
         f'<a class="btn ghost" href="/{lang}/news/">{esc(t(lang, "nav_news"))}</a>'
-        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a>'
-        f'<a class="btn ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>'
+        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div>'
         f'<p class="hlangs"><span class="hl-label">{esc(t(lang, "home_langs"))}</span>{language_links}'
         '<a href="/my/" lang="my" data-cta="lang_my">မြန်မာ</a></p></div></div>'
     )
@@ -775,12 +778,7 @@ def build_content_search(lang):
     path = f"/{lang}/search/"
     title = t(lang, "content_search")
     description = t(lang, "content_search_lead")
-    form = (
-        f'<form id="content-search" class="card sform content-search" role="search" data-language="{lang}" hidden>'
-        f'<label>{esc(t(lang, "f_keyword"))}<input type="search"></label>'
-        f'<div class="btns"><button class="btn sm" type="submit">{esc(t(lang, "home_find_btn"))}</button>'
-        f'<button class="btn sm ghost" type="reset">{esc(t(lang, "content_search_clear"))}</button></div></form>'
-    )
+    examples = {}
     cards = []
     for section, items in (("guides", GUIDES), ("news", NEWS)):
         label = esc(t(lang, "nav_" + section))
@@ -789,13 +787,29 @@ def build_content_search(lang):
             if not d:
                 continue
             headings = " ".join(plain(text) for kind, text in parse_blocks(d.get("body", "")) if kind in ("h2", "h3"))
-            aliases = " ".join(SEARCH_ALIASES.get(item["slug"], {}).get(lang, ()))
+            keywords = SEARCH_ALIASES.get(item["slug"], {}).get(lang, ())
+            aliases = " ".join(keywords)
+            if keywords:
+                examples[item["slug"]] = keywords[0]
             url = f"/{lang}/{section}/{item['slug']}/"
             cards.append(
                 f'<article class="card content-result" data-headings="{esc(headings)}" data-aliases="{esc(aliases)}">'
                 f'<span class="tag">{label}</span><h2><a href="{esc(url)}">{esc(d["title"])}</a></h2>'
                 f'<p>{esc(d["description"])}</p></article>'
             )
+    example_buttons = "".join(
+        f'<button class="chip" type="button" data-search-example="{esc(examples[slug])}">{esc(examples[slug])}</button>'
+        for slug in ("help-in-your-language", "renewing-your-stay", "2026-11-29-toyama-frozen-water-pipes")
+        if slug in examples
+    )
+    example_group = f'<fieldset><legend>{esc(t(lang, "content_search_examples"))}</legend>{example_buttons}</fieldset>' if example_buttons else ""
+    form = (
+        f'<form id="content-search" class="card sform content-search" role="search" data-language="{lang}" hidden>'
+        f'<label>{esc(t(lang, "f_keyword"))}<input type="search"></label>'
+        f'<div class="btns"><button class="btn sm" type="submit">{esc(t(lang, "home_find_btn"))}</button>'
+        f'<button class="btn sm ghost" type="reset">{esc(t(lang, "content_search_clear"))}</button></div>'
+        f'{example_group}</form>'
+    )
     body = band(
         f'<h1>{esc(title)}</h1><p class="lead">{esc(description)}</p>{form}'
         f'<div class="btns"><a class="btn sm ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'

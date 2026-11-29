@@ -216,9 +216,15 @@ try {
     vi: 'chua duoc tra luong', id: 'gaji belum dibayar' };
   for (const lang of LANGS) {
     await contentSearch.goto(BASE + `/${lang}/`);
-    await contentSearch.locator(`.hero-links a[href="/${lang}/search/"]`).click();
+    await contentSearch.locator(`.home-actions a[href="/${lang}/search/"]`).click();
     const form = contentSearch.locator('#content-search');
     const input = form.locator('input[type="search"]');
+    const firstExample = form.locator('button[data-search-example]').first();
+    await firstExample.click();
+    if (await input.inputValue() !== await firstExample.getAttribute('data-search-example') ||
+        await contentSearch.locator('#content-results article:visible h2 a').first().getAttribute('href') !== `/${lang}/guides/help-in-your-language/`) {
+      problems.push(`${lang}: tapping a search example should search for its phrase`);
+    }
     await input.fill(wages[lang]);
     await input.press('Enter');
     const results = contentSearch.locator('#content-results article:visible');
@@ -407,6 +413,24 @@ try {
         problems.push(`${lang}: guide contents must focus the official links heading`);
       }
     }
+  }
+  await keyboardPage.goto(BASE + '/ja/');
+  const actions = keyboardPage.locator('.home-actions a');
+  if (await actions.count() !== 3 || !await actions.evaluateAll(links =>
+    links.every(link => link.getBoundingClientRect().bottom <= window.innerHeight))) {
+    problems.push('mobile homepage: all three entry points must be visible without scrolling');
+  }
+  await Promise.all([
+    keyboardPage.waitForURL(url => url.hash === '#home-search-title', { timeout: 5000 }),
+    actions.last().press('Enter'),
+  ]);
+  await keyboardPage.locator('#home-search-title:focus').waitFor({ timeout: 5000 });
+  const menu = keyboardPage.locator('details.mobile-nav');
+  await menu.locator('summary').press('Enter');
+  if (!await menu.locator('a[href="/ja/students/"]').isVisible() ||
+      !await menu.locator('a[href="/business/"]').isVisible() ||
+      await keyboardPage.locator('header .desktop-nav').isVisible()) {
+    problems.push('mobile header: the menu must show student and business links without JavaScript');
   }
   await keyboardPage.goto(BASE + '/my/');
   const burmeseHelp = keyboardPage.locator('footer a[href="#phone"]');
