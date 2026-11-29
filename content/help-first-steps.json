@@ -1,0 +1,127 @@
+{
+  "ja": {
+    "heading": "困ったときに最初にすること",
+    "show": "この日本語を読んだり、画面を見せたりしてください。",
+    "prepare": "手元に用意するもの",
+    "wages": {
+      "title": "給料が払われない",
+      "contact": "労働条件相談ほっとライン（日本語・通話無料）",
+      "hours": "平日17:00〜22:00、土日祝9:00〜21:00。年末年始を除き毎日。",
+      "items": [
+        "会社名と勤務地",
+        "給料日、未払いの期間と分かる範囲の金額",
+        "雇用契約書、給与明細、勤務記録があれば手元に"
+      ]
+    },
+    "letter": {
+      "title": "役所から手紙が来た",
+      "contact": "富山県外国人ワンストップ相談センター（相談無料・通話有料）",
+      "hours": "月〜金9:00〜17:00（祝日を除く）。言語によって対応時間が異なります。",
+      "items": [
+        "手紙と封筒",
+        "差出人、返事や手続きの期限が分かる箇所",
+        "電話で話したい言語"
+      ]
+    }
+  },
+  "easy": {
+    "heading": "こまった とき、さいしょに する こと",
+    "show": "この にほんごを よむか、スマホの がめんを みせて ください。",
+    "prepare": "よういする もの",
+    "wages": {
+      "title": "きゅうりょうが もらえない",
+      "contact": "しごとの そうだん でんわ（にほんご・でんわだいは かかりません）",
+      "hours": "へいじつ 17じ〜22じ。どにち・しゅくじつ 9じ〜21じ。ねんまつ・ねんしは やすみ。",
+      "items": [
+        "かいしゃの なまえと はたらく ばしょ",
+        "きゅうりょうの ひ、いつから いくら もらっていないか",
+        "あれば けいやくしょ、きゅうりょうの めいさい、はたらいた じかんの きろく"
+      ]
+    },
+    "letter": {
+      "title": "やくしょから てがみが きた",
+      "contact": "とやまけん がいこくじん ワンストップ そうだんセンター（そうだんは むりょう。でんわだいは かかります）",
+      "hours": "げつ〜きん 9じ〜17じ（しゅくじつは やすみ）。ことばに よって じかんが ちがいます。",
+      "items": [
+        "てがみと ふうとう",
+        "だれから きたか、いつまでに へんじや てつづきが いるか",
+        "はなしたい ことば"
+      ]
+    }
+  },
+  "en": {
+    "heading": "What to do first",
+    "show": "Read this Japanese aloud or show it on your phone.",
+    "prepare": "Have these ready",
+    "wages": {
+      "title": "I haven't been paid",
+      "contact": "Working Conditions Hotline (English, free call)",
+      "hours": "Every day except the year-end closure. Weekdays 17:00–22:00. Weekends and public holidays 9:00–21:00.",
+      "items": [
+        "Employer name and workplace location",
+        "Payday, the unpaid period and how much is missing if known",
+        "Contract, payslips and time records if you have them"
+      ]
+    },
+    "letter": {
+      "title": "I received a letter from a government office",
+      "contact": "Toyama Foreign Resident Support Center (free advice, normal phone charges)",
+      "hours": "Monday to Friday, 9:00–17:00, except public holidays. Hours can vary by language.",
+      "items": [
+        "The letter and envelope",
+        "The sender and any deadline to reply or take action",
+        "The language you would like to speak"
+      ]
+    }
+  },
+  "vi": {
+    "heading": "Việc cần làm trước tiên",
+    "show": "Đọc câu tiếng Nhật này hoặc cho người khác xem trên điện thoại.",
+    "prepare": "Những thứ cần chuẩn bị",
+    "wages": {
+      "title": "Tôi chưa được trả lương",
+      "contact": "Đường dây tư vấn điều kiện lao động (tiếng Việt, miễn cước)",
+      "hours": "Thứ Ba, thứ Tư và thứ Sáu đến Chủ nhật, trừ kỳ nghỉ cuối năm. Ngày thường 17:00–22:00, cuối tuần và ngày lễ 9:00–21:00.",
+      "items": [
+        "Tên công ty và nơi làm việc",
+        "Ngày trả lương, khoảng thời gian chưa được trả và số tiền còn thiếu nếu biết",
+        "Hợp đồng lao động, phiếu lương và bảng chấm công nếu có"
+      ]
+    },
+    "letter": {
+      "title": "Tôi nhận được thư từ cơ quan hành chính",
+      "contact": "Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (tư vấn miễn phí, cuộc gọi tính cước thông thường)",
+      "hours": "Thứ Hai đến thứ Sáu, 9:00–17:00, trừ ngày lễ. Giờ hỗ trợ có thể khác theo ngôn ngữ.",
+      "items": [
+        "Thư và phong bì",
+        "Cơ quan gửi và hạn trả lời hoặc làm thủ tục nếu có",
+        "Ngôn ngữ bạn muốn dùng khi gọi"
+      ]
+    }
+  },
+  "id": {
+    "heading": "Langkah pertama saat Anda membutuhkan bantuan",
+    "show": "Bacakan kalimat bahasa Jepang ini atau tunjukkan di ponsel Anda.",
+    "prepare": "Siapkan hal-hal berikut",
+    "wages": {
+      "title": "Gaji saya belum dibayar",
+      "contact": "Hotline Konsultasi Kondisi Kerja (bahasa Indonesia, bebas biaya panggilan)",
+      "hours": "Kamis 17:00–22:00 dan Minggu 9:00–21:00. Jika Kamis adalah hari libur nasional, jamnya 9:00–21:00. Tutup selama libur akhir tahun.",
+      "items": [
+        "Nama perusahaan dan lokasi kerja",
+        "Tanggal gajian, periode yang belum dibayar, dan jumlahnya jika diketahui",
+        "Kontrak kerja, slip gaji, dan catatan jam kerja jika ada"
+      ]
+    },
+    "letter": {
+      "title": "Saya menerima surat dari kantor pemerintah",
+      "contact": "Pusat Dukungan Warga Asing Prefektur Toyama (konsultasi gratis, tarif telepon biasa berlaku)",
+      "hours": "Senin–Jumat, 9:00–17:00, kecuali hari libur nasional. Jam layanan bisa berbeda menurut bahasa.",
+      "items": [
+        "Surat dan amplop",
+        "Pengirim dan batas waktu membalas atau mengurusnya jika tertera",
+        "Bahasa yang ingin Anda gunakan saat menelepon"
+      ]
+    }
+  }
+}

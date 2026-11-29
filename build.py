@@ -259,6 +259,7 @@ CSS_V = hashlib.md5((ROOT / "static/assets/style.css").read_bytes()).hexdigest()
 JS_V = hashlib.md5((ROOT / "static/assets/site.js").read_bytes() + (ROOT / "static/assets/jobsearch.js").read_bytes()).hexdigest()[:8]
 CONTENT_SEARCH_V = hashlib.md5((ROOT / "static/assets/contentsearch.js").read_bytes()).hexdigest()[:8]
 SEARCH_ALIASES = json.loads((C / "search-aliases.json").read_text(encoding="utf-8"))
+HELP_FIRST_STEPS = json.loads((C / "help-first-steps.json").read_text(encoding="utf-8"))
 PAGES = []  # collected for the sitemap
 
 
@@ -810,6 +811,34 @@ def build_content_search(lang):
     page(lang, path, title, description, body, alternates=alts(lambda l: f"/{l}/search/"))
 
 
+def help_first_steps(lang, emergency):
+    data = HELP_FIRST_STEPS[lang]
+    wage_number = {"ja": "0120-811-610", "easy": "0120-811-610", "en": "0120-531-401",
+                   "vi": "0120-531-406", "id": "0120-613-803"}[lang]
+    routes = (
+        ("wages", wage_number, "給料がまだ支払われていません。相談したいです。"),
+        ("letter", "076-441-6330", "役所から手紙が来ました。何をすればいいですか？"),
+    )
+    cards = []
+    for key, number, phrase in routes:
+        item = data[key]
+        phone = number.replace("-", "")
+        items = "".join(f"<li>{esc(text)}</li>" for text in item["items"])
+        cards.append(
+            f'<details class="help-step" id="help-{key}"><summary>{esc(item["title"])}</summary><div>'
+            f'<p><strong>{esc(item["contact"])}</strong></p>'
+            f'<a class="btn sm" href="tel:{phone}">{number}</a><p class="note">{esc(item["hours"])}</p>'
+            f'<h3>{esc(data["prepare"])}</h3><ul>{items}</ul>'
+            f'<p>{esc(data["show"])}</p><p class="help-phrase" lang="ja">{esc(phrase)}</p></div></details>'
+        )
+    target, label = emergency
+    return (
+        '<section class="help-first" aria-labelledby="help-first-title">'
+        f'<h2 id="help-first-title">{esc(data["heading"])}</h2>'
+        f'<p><a href="#{target}">{esc(label)}</a></p>{"".join(cards)}</section>'
+    )
+
+
 def build_guide(g, lang):
     d = g["lang"][lang]
     path = f"/{lang}/guides/{g['slug']}/"
@@ -831,6 +860,7 @@ def build_guide(g, lang):
         f'<div><a class="tag" href="/{lang}/guides/#topic-{g["pillar"]}">{esc(t(lang, "pillar_" + g["pillar"]))}</a></div>',
         f"<h1>{esc(title)}</h1>",
         f'<p class="meta">{esc(t(lang, "last_checked"))}: {checked} · {esc(t(lang, "read_time", n=minutes))}</p>',
+        help_first_steps(lang, topics[0]) if g["slug"] == "help-in-your-language" else "",
         contents,
         f'<div class="prose">{body_html}</div>',
     ]
