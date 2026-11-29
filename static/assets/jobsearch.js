@@ -3,6 +3,8 @@
   var C = window.JOBSEARCH; if (!C) return;
   var L = C.L, lang = C.lang, form = document.getElementById('jobsearch');
   var out = document.getElementById('jresults'), cnt = document.getElementById('jcount'), more = document.getElementById('jmore');
+  var clear = document.getElementById('jclear'), error = document.getElementById('jerror');
+  var retry = document.getElementById('jretry'), ready = false;
   var KEY = 'lwt-saved-jobs', PAGE = 30, shown = 0, list = [], all = [];
   function saved() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
   function setSaved(a) { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {} }
@@ -56,6 +58,7 @@
   }
   function monthly(j) { var p = j.p || {}; if (p.per === 'month') return p.max || p.min || 0; if (p.per === 'year') return (p.max || p.min || 0) / 12; return 0; }
   function apply() {
+    if (!ready) return;
     var q = new FormData(form), get = function (k) { return q.get(k) || ''; };
     var kw = get('kw').trim().toLowerCase(), cat = get('cat'), emp = get('emp'), city = get('city'), pmin = +get('pay') || 0;
     var sv = saved(), week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
@@ -88,6 +91,9 @@
     });
     shown = 0; out.innerHTML = '';
     cnt.textContent = list.length ? f('results_n', {n: list.length}) : L.no_results;
+    clear.hidden = list.length > 0 || !Array.from(q).some(function (entry) {
+      return entry[0] !== 'sort' && entry[1].trim();
+    });
     page();
     var params = new URLSearchParams();
     q.forEach(function (v, k) { if (v) params.set(k, v); });
@@ -104,17 +110,47 @@
   form.addEventListener('input', apply);
   form.addEventListener('change', apply);
   form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
-  form.addEventListener('reset', function () { setTimeout(apply, 0); });
+  form.addEventListener('reset', function () {
+    var focusResults = document.activeElement === clear;
+    setTimeout(function () {
+      apply();
+      if (focusResults) cnt.focus();
+    }, 0);
+  });
   more.addEventListener('click', page);
   out.addEventListener('click', function (e) {
     var b = e.target.closest('button.save'); if (!b) return;
     var id = b.getAttribute('data-id'), a = saved(), i = a.indexOf(id);
     if (i >= 0) a.splice(i, 1); else a.push(id);
     setSaved(a);
+    if (form.elements.saved.checked && i >= 0 && saved().indexOf(id) < 0) {
+      apply();
+      cnt.focus();
+      return;
+    }
     var on = i < 0; b.setAttribute('aria-pressed', on); b.textContent = on ? '★ ' + L.saved : '☆ ' + L.save;
   });
-  cnt.textContent = '…';
-  fetch(C.data).then(function (r) { return r.json(); }).then(function (d) { all = d.map(function (j) {
-    return Object.assign({}, j, {o: safeUrl(j.o), u: safeUrl(j.u)});
-  }); restore(); apply(); });
+  function loadJobs() {
+    if (document.activeElement === retry) cnt.focus();
+    error.hidden = true;
+    cnt.textContent = L.jobs_loading;
+    fetch(C.data).then(function (response) {
+      if (!response.ok) throw new Error('Job data request failed');
+      return response.json();
+    }).then(function (jobs) {
+      if (!Array.isArray(jobs)) throw new Error('Invalid job data');
+      all = jobs.map(function (j) {
+        return Object.assign({}, j, {o: safeUrl(j.o), u: safeUrl(j.u)});
+      });
+      ready = true;
+      apply();
+    }).catch(function () {
+      ready = false;
+      cnt.textContent = L.jobs_load_failed;
+      error.hidden = false;
+    });
+  }
+  retry.addEventListener('click', loadJobs);
+  restore();
+  loadJobs();
 })();

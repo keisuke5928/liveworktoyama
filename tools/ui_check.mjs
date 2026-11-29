@@ -78,6 +78,43 @@ for (const h of seen) {
   const ok = fs.existsSync(f) && (fs.statSync(f).isFile() || fs.existsSync(path.join(f, 'index.html')));
   if (!ok) problems.push(`broken internal link: ${h}`);
 }
+const recoveryPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  let requests = 0;
+  const job = { id: 'sample', k: 'c', c: 'other', r: 'toyama', m: 'part_time',
+    e: 'Example Company', t: { en: 'Sample job' }, u: 'https://example.com/jobs' };
+  await recoveryPage.route('**/data/jobs.json*', route => {
+    requests++;
+    return requests === 1 ? route.fulfill({ status: 503 }) : route.fulfill({ json: [job] });
+  });
+  await recoveryPage.goto(BASE + '/en/jobs/search/?kw=no-match');
+  const fallback = recoveryPage.locator('#jerror');
+  await fallback.waitFor();
+  if (await fallback.locator('a[href="/en/jobs/"]').count() !== 1) {
+    problems.push('job search: load failure must link to the listings page');
+  }
+  await recoveryPage.locator('#jretry').click();
+  await recoveryPage.locator('#jclear').waitFor();
+  if (await recoveryPage.locator('[name="kw"]').inputValue() !== 'no-match' || await fallback.isVisible()) {
+    problems.push('job search: retry must retain conditions and hide the error');
+  }
+  await recoveryPage.locator('#jclear').click();
+  const save = recoveryPage.locator('#jresults button.save');
+  await save.waitFor();
+  if (new URL(recoveryPage.url()).searchParams.has('kw') || await recoveryPage.locator('#jclear').isVisible()) {
+    problems.push('job search: clearing conditions must restore results and update the URL');
+  }
+  await save.click();
+  await recoveryPage.locator('[name="saved"]').check();
+  await save.click();
+  await recoveryPage.locator('#jclear').waitFor();
+  if (await save.count() !== 0) problems.push('job search: unsaved listing remains in saved-only results');
+} catch (error) {
+  problems.push(`job search recovery: ${error.message}`);
+} finally {
+  await recoveryPage.close();
+}
+
 // Simulate stale search data, independently of build.py's URL validation.
 const search = await b.newPage();
 try {
