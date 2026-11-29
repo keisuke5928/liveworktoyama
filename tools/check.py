@@ -8,26 +8,41 @@ news articles missing a language file or a required section,
 links with a scheme other than http/https/mailto/tel (javascript:, data: ...),
 and target="_blank" links without rel="noopener" or "noreferrer".
 """
-import html
 import json
 import re
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
 LANGS = json.loads((ROOT / "content/site.json").read_text())["langs"]
 problems = []
-SAFE_SCHEMES = ("http", "https", "mailto", "tel")
-URL_ATTR = re.compile(r'\b(href|src|action)\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', re.I)
+SAFE_SCHEMES = {"http", "https", "mailto", "tel"}
+LEADING_URL_CHARS = "".join(map(chr, range(33)))
+URL_ATTRS = {"href", "src", "action", "formaction", "xlink:href"}
 
 
-def bad_scheme(value):
-    """Scheme of an attribute value if it is not allowed, else None.
-    Browsers ignore tabs, newlines and leading control characters/spaces, so strip them first."""
-    v = re.sub(r"[\x00-\x20\x7f]", "", html.unescape(value))
-    m = re.match(r"^([A-Za-z][A-Za-z0-9+.-]*):", v)
-    return m.group(1) if m and m.group(1).lower() not in SAFE_SCHEMES else None
+class LinkCheck(HTMLParser):
+    def __init__(self, page):
+        super().__init__()
+        self.page = page
+
+    def handle_starttag(self, tag, attrs):
+        for name, value in attrs:
+            if name not in URL_ATTRS or value is None:
+                continue
+            url = re.sub(r"[\t\n\r]", "", value).lstrip(LEADING_URL_CHARS)
+            scheme = re.match(r"^([A-Za-z][A-Za-z0-9+.-]*):", url)
+            if scheme and scheme.group(1).lower() not in SAFE_SCHEMES:
+                problems.append(f"{self.page}: unsafe {name} scheme '{scheme.group(1)}:'")
+        if tag == "a":
+            attr = dict(reversed(attrs))
+            if (attr.get("target") or "").lower() == "_blank":
+                rel = set((attr.get("rel") or "").lower().split())
+                if not rel & {"noopener", "noreferrer"} or "opener" in rel:
+                    problems.append(f"{self.page}: target=_blank requires rel=noopener or noreferrer")
+
 
 pages = {f: f.read_text(encoding="utf-8") for f in SITE.rglob("*.html")}
 alt = {}
@@ -38,16 +53,7 @@ for f, s in pages.items():
             json.loads(m)
         except ValueError as e:
             problems.append(f"{rel}: invalid JSON-LD ({e})")
-    for attr, v1, v2 in URL_ATTR.findall(s):
-        sch = bad_scheme(v1 or v2)
-        if sch:
-            problems.append(f"{rel}: unsafe {attr.lower()} scheme '{sch}:'")
-    for a in re.findall(r"<a\b[^>]*>", s, re.I):
-        if re.search(r'\btarget\s*=\s*["\']?_blank', a, re.I):
-            r = re.search(r'\brel\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', a, re.I)
-            words = ((r.group(1) or r.group(2) or "") if r else "").lower().split()
-            if "noopener" not in words and "noreferrer" not in words:
-                problems.append(f"{rel}: target=_blank without rel=noopener: {a[:120]}")
+    LinkCheck(rel).feed(s)
     for h in re.findall(r'(?:href|src)="(/[^"#?]*)', s):
         t = SITE / h.lstrip("/")
         if not (t.is_file() or (t / "index.html").is_file()):
