@@ -2,7 +2,7 @@
 """Check the built site in _site/ before publishing.
 
 Usage: python3 build.py && python3 tools/check.py
-Fails (exit 1) on: broken internal links or images, invalid JSON-LD,
+Fails (exit 1) on: broken internal links, anchors or images, duplicate IDs, invalid JSON-LD,
 hreflang pairs that do not point back, pages without title/description,
 news articles missing a language file or a required section,
 links with a scheme other than http/https/mailto/tel (javascript:, data: ...),
@@ -13,6 +13,7 @@ import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
@@ -27,8 +28,17 @@ class LinkCheck(HTMLParser):
     def __init__(self, page):
         super().__init__()
         self.page = page
+        self.ids = set()
+        self.anchors = set()
+        self.fragment_links = []
 
     def handle_starttag(self, tag, attrs):
+        attr = dict(reversed(attrs))
+        element_id = attr.get("id")
+        if element_id:
+            if element_id in self.ids:
+                problems.append(f"{self.page}: duplicate ID '{element_id}'")
+            self.ids.add(element_id)
         for name, value in attrs:
             if name not in URL_ATTRS or value is None:
                 continue
@@ -37,7 +47,11 @@ class LinkCheck(HTMLParser):
             if scheme and scheme.group(1).lower() not in SAFE_SCHEMES:
                 problems.append(f"{self.page}: unsafe {name} scheme '{scheme.group(1)}:'")
         if tag == "a":
-            attr = dict(reversed(attrs))
+            href = attr.get("href") or ""
+            if "#" in href:
+                self.fragment_links.append(href)
+            if attr.get("name"):
+                self.anchors.add(attr["name"])
             if (attr.get("target") or "").lower() == "_blank":
                 rel = set((attr.get("rel") or "").lower().split())
                 if not rel & {"noopener", "noreferrer"} or "opener" in rel:
@@ -46,6 +60,7 @@ class LinkCheck(HTMLParser):
 
 pages = {f: f.read_text(encoding="utf-8") for f in SITE.rglob("*.html")}
 alt = {}
+link_checks = {}
 for f, s in pages.items():
     rel = f.relative_to(SITE)
     for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
@@ -53,7 +68,9 @@ for f, s in pages.items():
             json.loads(m)
         except ValueError as e:
             problems.append(f"{rel}: invalid JSON-LD ({e})")
-    LinkCheck(rel).feed(s)
+    links = LinkCheck(rel)
+    links.feed(s)
+    link_checks[rel] = links
     for h in re.findall(r'(?:href|src)="(/[^"#?]*)', s):
         t = SITE / h.lstrip("/")
         if not (t.is_file() or (t / "index.html").is_file()):
@@ -66,6 +83,20 @@ for f, s in pages.items():
     can = re.search(r'rel="canonical" href="([^"]+)"', s)
     if can:
         alt[can.group(1)] = set(re.findall(r'hreflang="[^"]+" href="([^"]+)"', s))
+for rel, links in link_checks.items():
+    for href in links.fragment_links:
+        try:
+            destination = urlsplit(urljoin("/" + rel.as_posix(), href))
+        except ValueError:
+            continue
+        anchor = unquote(destination.fragment.split(":~:", 1)[0])
+        if destination.scheme or destination.netloc or not anchor or anchor.lower() == "top":
+            continue
+        path = Path(unquote(destination.path).lstrip("/"))
+        target = link_checks.get(path) or link_checks.get(path / "index.html")
+        if target and anchor not in target.ids and anchor not in target.anchors:
+            problems.append(f"{rel}: broken internal anchor {href}")
+
 for u, a in alt.items():
     for v in a:
         if v in alt and alt[v] and u not in alt[v]:
