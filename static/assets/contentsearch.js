@@ -3,8 +3,9 @@
   var form = document.getElementById('content-search');
   var list = document.getElementById('content-results');
   var status = document.getElementById('content-status');
-  var input = form.querySelector('input');
+  var input = form.querySelector('input[type=search]');
   var language = form.dataset.language;
+  var query = '';
 
   function normalize(value) {
     var text = value.normalize('NFKC').toLowerCase();
@@ -16,6 +17,7 @@
   var entries = Array.from(list.children).map(function (card) {
     return {
       card: card,
+      type: card.dataset.contentType,
       title: normalize(card.querySelector('h2').textContent),
       summary: normalize(card.querySelector('p').textContent),
       headings: normalize(card.dataset.headings),
@@ -24,9 +26,10 @@
   });
 
   function search() {
-    var query = normalize(input.value);
+    var type = form.elements["content-type"].value;
     var terms = query ? query.split(' ') : [];
     var ranked = entries.map(function (entry) {
+      if (type && entry.type !== type) return { card: entry.card, score: -1 };
       var score = 0;
       for (var term of terms) {
         if (entry.title.includes(term)) score += 4;
@@ -45,17 +48,25 @@
     status.textContent = count ? status.dataset.count.replace('{n}', count) : status.dataset.empty;
   }
 
+  function submitQuery() {
+    query = normalize(input.value);
+    search();
+  }
+
   form.addEventListener('submit', function (event) {
     event.preventDefault();
-    search();
+    submitQuery();
+  });
+  form.addEventListener('change', function (event) {
+    if (event.target.name === 'content-type') search();
   });
   form.addEventListener('click', function (event) {
     var example = event.target.closest('button[data-search-example]');
     if (!example) return;
     input.value = example.dataset.searchExample;
-    search();
+    submitQuery();
   });
-  form.addEventListener('reset', function () { setTimeout(search, 0); });
+  form.addEventListener('reset', function () { setTimeout(submitQuery, 0); });
   form.hidden = false;
   search();
 })();

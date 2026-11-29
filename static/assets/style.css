@@ -159,7 +159,12 @@ details.lang .short{display:none}
 .content-search .btns{margin:0}
 .content-search [data-search-example]{cursor:pointer;font:inherit;font-size:14px;text-align:start}
 .content-search input[type=search]{font-size:16px}
-.content-result h2{font-size:clamp(19px,2.4vw,23px);margin:4px 0 8px}
+.sform .content-type{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.content-type input{margin:0;accent-color:var(--bay)}
+.content-type:has(input:checked){background:var(--bayf);border-color:var(--bay)}
+.content-result h2{font-size:clamp(19px,2.4vw,23px);margin:0 0 6px}
+.content-result-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:6px;font-size:13px;color:var(--soft)}
+.content-result-meta .tag{margin:0}
 .content-result p{margin:0;color:var(--soft)}
 .sform legend{font-weight:700;font-size:14.5px;padding:0 6px}
 .sform .chk{display:flex;align-items:center;gap:6px;font-weight:400;min-height:44px}

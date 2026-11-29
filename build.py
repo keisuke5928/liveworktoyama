@@ -794,9 +794,12 @@ def build_content_search(lang):
             if keywords:
                 examples[item["slug"]] = keywords[0]
             url = f"/{lang}/{section}/{item['slug']}/"
+            date = f'<time datetime="{esc(item["date"])}">{fmt_date(item["date"], lang)}</time>' if section == "news" else ""
             cards.append(
-                f'<article class="card content-result" data-headings="{esc(headings)}" data-aliases="{esc(aliases)}">'
-                f'<span class="tag">{label}</span><h2><a href="{esc(url)}">{esc(d["title"])}</a></h2>'
+                f'<article class="card content-result" data-content-type="{section}" '
+                f'data-headings="{esc(headings)}" data-aliases="{esc(aliases)}">'
+                f'<h2><a href="{esc(url)}">{esc(d["title"])}</a></h2>'
+                f'<div class="content-result-meta"><span class="tag">{label}</span>{date}</div>'
                 f'<p>{esc(d["description"])}</p></article>'
             )
     example_buttons = "".join(
@@ -805,12 +808,17 @@ def build_content_search(lang):
         if slug in examples
     )
     example_group = f'<fieldset><legend>{esc(t(lang, "content_search_examples"))}</legend>{example_buttons}</fieldset>' if example_buttons else ""
+    types = (("", "content_search_all"), ("guides", "nav_guides"), ("news", "nav_news"))
+    type_choices = "".join(
+        f'<label class="content-type"><input type="radio" name="content-type" value="{value}"'
+        f'{" checked" if not value else ""}> {esc(t(lang, key))}</label>' for value, key in types
+    )
     form = (
         f'<form id="content-search" class="card sform content-search" role="search" data-language="{lang}" hidden>'
         f'<label>{esc(t(lang, "f_keyword"))}<input type="search"></label>'
         f'<div class="btns"><button class="btn sm" type="submit">{esc(t(lang, "home_find_btn"))}</button>'
         f'<button class="btn sm ghost" type="reset">{esc(t(lang, "content_search_clear"))}</button></div>'
-        f'{example_group}</form>'
+        f'{example_group}<fieldset><legend>{esc(t(lang, "content_search_type"))}</legend>{type_choices}</fieldset></form>'
     )
     body = band(
         f'<h1>{esc(title)}</h1><p class="lead">{esc(description)}</p>{form}'
