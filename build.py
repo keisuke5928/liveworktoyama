@@ -716,17 +716,28 @@ def build_news_article(n, lang):
 
 def build_guides_list(lang):
     path = f"/{lang}/guides/"
-    cards = []
+    topics = {}
     for g in GUIDES:
         d = g["lang"].get(lang)
         if not d:
             continue
-        cards.append(
-            f'<article class="card"><span class="tag">{esc(t(lang, "pillar_" + g["pillar"]))}</span><h2><a href="/{lang}/guides/{g["slug"]}/">{esc(d["title"])}</a></h2>'
-            f'<p>{esc(d["description"])}</p><p class="note" style="margin:0">{esc(t(lang, "last_checked"))}: {fmt_date(g["checked"], lang)}</p></article>'
+        topics.setdefault(g["pillar"], []).append(
+            f'<article class="card"><h3><a href="/{lang}/guides/{g["slug"]}/">{esc(d["title"])}</a></h3>'
+            f'<p>{esc(d["description"])}</p><p class="note guide-date">{esc(t(lang, "last_checked"))}: {fmt_date(g["checked"], lang)}</p></article>'
         )
-    body = band(f'<h1>{esc(t(lang, "guides_h1"))}</h1>\n<p class="lead">{esc(t(lang, "guides_lead"))}</p>')
-    body += "\n" + band("\n".join(cards), top0=True).replace('class="wrap"', 'class="wrap grid"', 1)
+    labels = {key: esc(t(lang, "pillar_" + key)) for key in topics}
+    topic_links = "".join(
+        f'<a class="btn ghost sm" href="#topic-{key}">{labels[key]}</a>' for key in topics
+    )
+    navigation = f'<nav class="btns guide-topics" aria-label="{esc(t(lang, "guide_topics"))}">{topic_links}</nav>' if topics else ""
+    body = band(f'<h1>{esc(t(lang, "guides_h1"))}</h1><p class="lead">{esc(t(lang, "guides_lead"))}</p>{navigation}')
+    for key, cards in topics.items():
+        body += "\n" + band(
+            f'<section class="guide-topic" aria-labelledby="topic-{key}">'
+            f'<h2 id="topic-{key}" tabindex="-1">{labels[key]}</h2>'
+            f'<div class="grid">{"".join(cards)}</div></section>',
+            top0=True,
+        )
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_guides"), path)]
     ld = [crumbs_ld(crumbs), {
         "@context": "https://schema.org", "@type": "CollectionPage", "name": t(lang, "guides_h1"), "url": BASE + path,
@@ -755,7 +766,7 @@ def build_guide(g, lang):
     checked = fmt_date(g["checked"], lang)
     parts = [
         crumbs_html(crumbs, lang),
-        f'<div><a class="tag" href="/{lang}/guides/">{esc(t(lang, "pillar_" + g["pillar"]))}</a></div>',
+        f'<div><a class="tag" href="/{lang}/guides/#topic-{g["pillar"]}">{esc(t(lang, "pillar_" + g["pillar"]))}</a></div>',
         f"<h1>{esc(title)}</h1>",
         f'<p class="meta">{esc(t(lang, "last_checked"))}: {checked} · {esc(t(lang, "read_time", n=minutes))}</p>',
         contents,
