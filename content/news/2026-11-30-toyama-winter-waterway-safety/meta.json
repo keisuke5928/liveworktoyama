@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "category": "life",
+  "region": "toyama",
+  "image": "/img/news/2026-11-30-toyama-winter-waterway-safety.png",
+  "scene": "snow",
+  "og_title": ["Winter canal safety", "in Toyama"],
+  "og_sub": "ゆきで みえない みぞに きをつけて",
+  "easy_summary": "とやまけんは 12がつに、みぞに おちる じこを ふせぐ ための とりくみを します。ゆきで みちと みぞの さかいが みえない ときは、はしに ちかづかないで ください。",
+  "sources": [
+    {
+      "name": {"ja": "富山県", "easy": "とやまけん", "en": "Toyama Prefecture", "vi": "Tỉnh Toyama", "id": "Prefektur Toyama"},
+      "date": "2026-11-26",
+      "note": {"ja": "冬の農業用水路転落事故防止強化期間の発表", "easy": "ふゆに みぞへ おちる じこを ふせぐ おしらせ", "en": "Winter irrigation canal safety campaign announcement", "vi": "Thông báo về đợt phòng ngừa tai nạn ngã xuống kênh tưới vào mùa đông", "id": "Pengumuman kampanye keselamatan saluran irigasi pada musim dingin"},
+      "url": "https://www.pref.toyama.lg.jp/1602/tochikairyoukikaku/r8fuyunokyoukakikan.html"
+    },
+    {
+      "name": {"ja": "富山県", "easy": "とやまけん", "en": "Toyama Prefecture", "vi": "Tỉnh Toyama", "id": "Prefektur Toyama"},
+      "date": "2026-11-26",
+      "note": {"ja": "強化期間の概要と点検地区（PDF）", "easy": "いつ、どこを てんけんするか（PDF）", "en": "Campaign details and inspection areas (PDF, Japanese)", "vi": "Chi tiết đợt tuyên truyền và khu vực kiểm tra (PDF, tiếng Nhật)", "id": "Rincian kampanye dan lokasi pemeriksaan (PDF, bahasa Jepang)"},
+      "url": "https://www.pref.toyama.lg.jp/documents/58212/fuyunokyoukakikannnogaiyou.pdf"
+    }
+  ],
+  "related": ["earthquakes-and-heavy-snow", "help-in-your-language"]
+}
