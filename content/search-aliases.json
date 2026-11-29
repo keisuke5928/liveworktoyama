@@ -1,10 +1,10 @@
 {
   "first-steps-in-toyama": {
-    "en": ["just moved to Toyama", "new to Toyama", "moving to Toyama checklist"],
-    "easy": ["とやまに きた ばかり", "ひっこし なにを する", "とやまで くらす"],
-    "ja": ["富山に来たばかり", "富山で新生活", "引っ越しチェックリスト"],
-    "vi": ["mới đến Toyama", "mới chuyển đến Toyama", "bắt đầu sống ở Toyama"],
-    "id": ["baru pindah ke Toyama", "baru tiba di Toyama", "mulai tinggal di Toyama"]
+    "en": ["just moved to Toyama", "new to Toyama", "moving to Toyama checklist", "school transfer after moving to Toyama"],
+    "easy": ["とやまに きた ばかり", "ひっこし なにを する", "とやまで くらす", "こどもの がっこう ひっこし"],
+    "ja": ["富山に来たばかり", "富山で新生活", "引っ越しチェックリスト", "富山 子ども 転校"],
+    "vi": ["mới đến Toyama", "mới chuyển đến Toyama", "bắt đầu sống ở Toyama", "chuyển trường cho con ở Toyama"],
+    "id": ["baru pindah ke Toyama", "baru tiba di Toyama", "mulai tinggal di Toyama", "pindah sekolah anak di Toyama"]
   },
   "help-in-your-language": {
     "en": ["unpaid wages", "not getting paid", "my employer has not paid me", "letter from city hall", "need an interpreter"],
