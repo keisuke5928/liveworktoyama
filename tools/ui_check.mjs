@@ -346,6 +346,50 @@ try {
   await sharePage.close();
 }
 
+const contactPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  await contactPage.addInitScript(() => {
+    HTMLAnchorElement.prototype.click = function () { window.contactDraft = this.href; };
+    Object.defineProperty(navigator, 'clipboard', { value: {
+      writeText: async () => { throw new Error('Clipboard unavailable'); },
+    } });
+  });
+  await contactPage.goto(BASE + '/about/');
+  await contactPage.getByRole('link', { name: '問い合わせフォーム' }).click();
+  const form = contactPage.locator('#contact-biz form');
+  const openDraft = form.getByRole('button', { name: 'メールの下書きを開く' });
+  const select = form.getByRole('combobox');
+  const message = form.locator('#contact-message');
+  await openDraft.click();
+  if (await form.evaluate(element => element.checkValidity()) ||
+      await contactPage.evaluate(() => window.contactDraft)) {
+    problems.push('contact form: a category and message must be required before opening an email draft');
+  }
+  const category = '掲載内容の修正・削除';
+  const body = '内容を確認してください。\nhttps://example.com/?x=1&y=2#ref';
+  await select.selectOption({ label: category });
+  await form.getByLabel('企業・団体名（任意）').fill('テスト & Co.');
+  await message.fill(body);
+  await openDraft.click();
+  const draft = new URL(await contactPage.evaluate(() => window.contactDraft));
+  if (draft.protocol !== 'mailto:' || draft.pathname !== 'info@liveworktoyama.com' ||
+      draft.searchParams.get('subject') !== '【Live & Work Toyama】' + category ||
+      draft.searchParams.get('body') !== '企業・団体名：テスト & Co.\r\n\r\n' + body.replace('\n', '\r\n') ||
+      new URL(contactPage.url()).search) {
+    problems.push('contact form: email draft must encode the selected category and the original message');
+  }
+  await form.getByRole('button', { name: 'ウェブメール用にコピー' }).click();
+  const copy = form.getByLabel('コピー用の件名と本文');
+  if (!await copy.isVisible() || !(await copy.inputValue()).endsWith(body) ||
+      !await copy.evaluate(field => document.activeElement === field && field.selectionEnd === field.value.length)) {
+    problems.push('contact form: users must be able to copy the draft manually when clipboard access fails');
+  }
+} catch (error) {
+  problems.push(`contact form: ${error.message}`);
+} finally {
+  await contactPage.close();
+}
+
 const keyboardPage = await b.newPage({ viewport: { width: 375, height: 800 }, javaScriptEnabled: false });
 try {
   for (const url of ['/en/news/', '/en/guides/', '/en/jobs/', '/en/students/', '/business/', '/partners/', '/about/', '/my/']) {
@@ -353,6 +397,11 @@ try {
     await keyboardPage.keyboard.press('Tab');
     await keyboardPage.keyboard.press('Enter');
     if (!await keyboardPage.locator('#main:focus').count()) problems.push(`${url}: skip link must focus main content`);
+  }
+  await keyboardPage.goto(BASE + '/business/#contact-biz');
+  if (await keyboardPage.locator('[data-contact-form]').isVisible() ||
+      !await keyboardPage.locator('#contact-biz a[href^="mailto:info@liveworktoyama.com"]').isVisible()) {
+    problems.push('contact form: the email address must remain available without JavaScript');
   }
   await keyboardPage.goto(BASE + '/en/news/?topic=rules');
   if (await keyboardPage.locator('[data-news-filter]').isVisible() ||
