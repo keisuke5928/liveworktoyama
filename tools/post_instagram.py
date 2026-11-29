@@ -3,7 +3,7 @@
 
 Instagram reads the video from a public URL, so posting has two steps:
 
-  python3 tools/post_instagram.py --stage [<news-id>]   # make the reel and put it in static/reels/ (newest unposted article)
+  python3 tools/post_instagram.py --stage [<news-id>]   # make the reel and put it in static/reels/ (every unposted article, no daily limit)
   (build, commit and merge to main, so the video is live at https://liveworktoyama.com/reels/<id>.mp4)
   python3 tools/post_instagram.py                       # publish every staged reel that is live, then remove it from static/reels/
   python3 tools/post_instagram.py --dry-run             # show what would happen
@@ -60,10 +60,9 @@ def make(news_id):
 
 def stage(args):
     log = load_log()
-    if not args and STAGE.exists() and any(STAGE.glob("*.mp4")):  # keep one reel a day: something is already waiting
-        print("a reel is already staged:", ", ".join(f.name for f in STAGE.glob("*.mp4")))
-        return
-    ids = args or [d.name for d in sorted(NEWS.iterdir(), reverse=True) if (d / "meta.json").exists() and d.name not in log][:1]
+    # No daily limit (owner 2026-11-29): stage every article that has no reel yet and is not staged already.
+    ids = args or [d.name for d in sorted(NEWS.iterdir(), reverse=True)
+                   if (d / "meta.json").exists() and d.name not in log and not (STAGE / f"{d.name}.mp4").exists()]
     if not ids:
         print("nothing new to stage")
         return

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Post new news articles to the Facebook Page (https://www.facebook.com/liveworktoyama).
 
-  python3 tools/post_facebook.py            # post articles not posted yet (newest first, max 2)
+  python3 tools/post_facebook.py            # post every article not posted yet (no daily limit, owner 2026-11-29)
   python3 tools/post_facebook.py --dry-run  # show what would be posted
   python3 tools/post_facebook.py <news-id>  # post one article
 
@@ -73,7 +73,7 @@ def main():
     dry = "--dry-run" in sys.argv
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     log = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else {}
-    ids = args or [d.name for d in sorted(NEWS.iterdir(), reverse=True) if (d / "meta.json").exists() and d.name not in log][:2]
+    ids = args or [d.name for d in sorted(NEWS.iterdir(), reverse=True) if (d / "meta.json").exists() and d.name not in log]
     if not ids:
         print("nothing new to post")
         return 0
