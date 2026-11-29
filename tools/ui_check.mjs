@@ -195,10 +195,12 @@ const languagePage = await b.newPage();
 try {
   await languagePage.goto(BASE + '/en/jobs/search/?city=toyama_city&emp=part_time');
   await languagePage.locator('details.lang summary').click();
-  await languagePage.locator('details.lang a[data-lang="ja"]').click();
+  await Promise.all([
+    languagePage.waitForURL(url => url.pathname === '/ja/jobs/search/', { waitUntil: 'domcontentloaded' }),
+    languagePage.locator('details.lang a[data-lang="ja"]').click(),
+  ]);
   const jobForm = languagePage.locator('#jobsearch');
-  if (new URL(languagePage.url()).pathname !== '/ja/jobs/search/' ||
-      await jobForm.locator('[name="city"]').inputValue() !== 'toyama_city' ||
+  if (await jobForm.locator('[name="city"]').inputValue() !== 'toyama_city' ||
       await jobForm.locator('[name="emp"]').inputValue() !== 'part_time') {
     problems.push('job search: switching languages must retain search conditions');
   }
