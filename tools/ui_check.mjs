@@ -316,6 +316,14 @@ try {
         await contentSearch.locator('#content-results article[data-content-type="news"]:visible').count()) {
       problems.push(`${lang}: guides filter must retain matching guides and hide news`);
     }
+    await input.fill('');
+    const guides = contentSearch.locator('#content-results article[data-content-type="guides"]');
+    if (await results.count() !== await guides.count() ||
+        !await form.locator('input[value="guides"]').isChecked()) {
+      problems.push(`${lang}: clearing the search field must restore all guides and keep the selected type`);
+    }
+    await input.fill(wages[lang]);
+    await input.press('Enter');
     await form.locator('input[value="news"]').check();
     if (await contentSearch.locator('#content-results article[data-content-type="guides"]:visible').count() ||
         await input.inputValue() !== wages[lang]) {
