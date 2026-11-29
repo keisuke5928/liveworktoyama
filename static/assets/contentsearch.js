@@ -49,6 +49,12 @@
     event.preventDefault();
     search();
   });
+  form.addEventListener('click', function (event) {
+    var example = event.target.closest('button[data-search-example]');
+    if (!example) return;
+    input.value = example.dataset.searchExample;
+    search();
+  });
   form.addEventListener('reset', function () { setTimeout(search, 0); });
   form.hidden = false;
   search();
