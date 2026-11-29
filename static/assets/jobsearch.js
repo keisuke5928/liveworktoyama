@@ -58,8 +58,10 @@
   }
   function monthly(j) { var p = j.p || {}; if (p.per === 'month') return p.max || p.min || 0; if (p.per === 'year') return (p.max || p.min || 0) / 12; return 0; }
   function apply() {
-    if (!ready) return;
     var q = new FormData(form), get = function (k) { return q.get(k) || ''; };
+    var query = syncLanguageLinks(q);
+    history.replaceState(null, '', location.pathname + query + location.hash);
+    if (!ready) return;
     var kw = get('kw').trim().toLowerCase(), cat = get('cat'), emp = get('emp'), city = get('city'), pmin = +get('pay') || 0;
     var sv = saved(), week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
     list = all.filter(function (j) {
@@ -95,9 +97,17 @@
       return entry[0] !== 'sort' && entry[1].trim();
     });
     page();
+  }
+  function syncLanguageLinks(fields) {
     var params = new URLSearchParams();
-    q.forEach(function (v, k) { if (v) params.set(k, v); });
-    history.replaceState(null, '', location.pathname + (params.toString() ? '?' + params : ''));
+    fields.forEach(function (v, k) { if (v) params.set(k, v); });
+    var query = params.size ? '?' + params : '';
+    document.querySelectorAll('details.lang a[data-lang]').forEach(function (link) {
+      var target = new URL(link.href);
+      target.search = query;
+      link.href = target.href;
+    });
+    return query;
   }
   function page() {
     out.insertAdjacentHTML('beforeend', list.slice(shown, shown + PAGE).map(card).join(''));
@@ -152,5 +162,6 @@
   }
   retry.addEventListener('click', loadJobs);
   restore();
+  syncLanguageLinks(new FormData(form));
   loadJobs();
 })();

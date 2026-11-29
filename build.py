@@ -449,7 +449,7 @@ def page(lang, path, title, desc, body, *, section=None, alternates=None, og_ima
     doc = head(lang, full_title, desc, path, alternates, og_image, og_type, jsonld, xdefault)
     doc += "<body>\n" + header(lang, section, alternates, ja_only)
     doc += scene(lang if not ja_only else "ja", slim) + "\n"
-    doc += f'<main id="main">\n{body}\n</main>\n\n' + footer(lang)
+    doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer(lang)
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
     if sitemap:
@@ -1345,7 +1345,7 @@ def build_root():
                jsonld=[{"@context": "https://schema.org", **org_ld()}], xdefault="/", extra=redirect,
                analytics=False)  # "/" only redirects; counting it too made every visit two page views
     doc += "<body>\n" + header("en", "home", alternates) + scene("en") + "\n"
-    doc += '<main id="main">' + band(
+    doc += '<main id="main" tabindex="-1">' + band(
         '<h1>Live and work in Toyama</h1><p class="lead">Choose your language. / ことばを えらんで ください。 / 言語を選んでください。 / Chọn ngôn ngữ. / Pilih bahasa.</p>'
         f'<ul class="langs">{links}</ul>'
     ) + "</main>\n" + footer("en")
@@ -1365,7 +1365,7 @@ def build_myanmar():
     doc = doc.replace('content="en_US"', 'content="my_MM"', 1)
     doc = doc.replace("</head>", '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet">\n</head>')
     doc += "<body>\n" + header("en", None, {}) + scene("en", slim=True) + "\n"
-    doc += f'<main id="main">\n{body}\n</main>\n\n' + footer("en")
+    doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer("en")
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
     PAGES.append({"path": path, "alternates": {}, "lastmod": SITE["updated"], "xdefault": None})
@@ -1376,7 +1376,7 @@ def build_404():
     doc = head("en", f"404 | {SITE['name']}", "Page not found.", "/404.html", {"en": "/404.html"})
     doc = doc.replace("</head>", '<meta name="robots" content="noindex">\n</head>')
     doc += "<body>\n" + header("en", None, {}) + scene("en", slim=True)
-    doc += '<main id="main">' + band(f"<h1>404</h1><ul>{links}</ul>") + "</main>\n" + footer("en")
+    doc += '<main id="main" tabindex="-1">' + band(f"<h1>404</h1><ul>{links}</ul>") + "</main>\n" + footer("en")
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     (OUT / "404.html").write_text(doc, encoding="utf-8")
 
