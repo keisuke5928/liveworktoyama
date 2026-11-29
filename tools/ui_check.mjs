@@ -78,6 +78,42 @@ for (const h of seen) {
   const ok = fs.existsSync(f) && (fs.statSync(f).isFile() || fs.existsSync(path.join(f, 'index.html')));
   if (!ok) problems.push(`broken internal link: ${h}`);
 }
+const search = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  let requests = 0;
+  const job = { id: 'sample', k: 'c', c: 'other', r: 'toyama', m: 'part_time',
+    e: 'Example Company', t: { en: 'Sample job' }, u: 'https://example.com/jobs' };
+  await search.route('**/data/jobs.json*', route => {
+    requests++;
+    return requests === 1 ? route.fulfill({ status: 503 }) : route.fulfill({ json: [job] });
+  });
+  await search.goto(BASE + '/en/jobs/search/?kw=no-match');
+  const fallback = search.locator('#jerror');
+  await fallback.waitFor();
+  if (await fallback.locator('a[href="/en/jobs/"]').count() !== 1) {
+    problems.push('job search: load failure must link to the listings page');
+  }
+  await search.locator('#jretry').click();
+  await search.locator('#jclear').waitFor();
+  if (await search.locator('[name="kw"]').inputValue() !== 'no-match' || await fallback.isVisible()) {
+    problems.push('job search: retry must retain conditions and hide the error');
+  }
+  await search.locator('#jclear').click();
+  const save = search.locator('#jresults button.save');
+  await save.waitFor();
+  if (new URL(search.url()).searchParams.has('kw') || await search.locator('#jclear').isVisible()) {
+    problems.push('job search: clearing conditions must restore results and update the URL');
+  }
+  await save.click();
+  await search.locator('[name="saved"]').check();
+  await save.click();
+  await search.locator('#jclear').waitFor();
+  if (await save.count() !== 0) problems.push('job search: unsaved listing remains in saved-only results');
+} catch (error) {
+  problems.push(`job search recovery: ${error.message}`);
+} finally {
+  await search.close();
+}
 await b.close(); srv.close();
 console.log(`UI check: ${pages.length} pages x 3 views, ${seen.size} internal links`);
 if (problems.length) { console.log(`NG: ${problems.length} problems`); problems.slice(0, 80).forEach(x => console.log('  ' + x)); process.exit(1); }
