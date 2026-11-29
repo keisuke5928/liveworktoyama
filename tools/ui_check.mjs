@@ -232,10 +232,27 @@ try {
         new URL(contentSearch.url()).search) {
       problems.push(`${lang}: content search must find wage help without putting the query in the URL`);
     }
+    const types = form.locator('input[name="content-type"]');
+    await types.filter({ visible: true }).first().press('ArrowDown');
+    if (await results.count() === 0 ||
+        await contentSearch.locator('#content-results article[data-content-type="news"]:visible').count()) {
+      problems.push(`${lang}: guides filter must retain matching guides and hide news`);
+    }
+    await form.locator('input[value="news"]').check();
+    if (await contentSearch.locator('#content-results article[data-content-type="guides"]:visible').count() ||
+        await input.inputValue() !== wages[lang]) {
+      problems.push(`${lang}: switching article type must retain the query and hide other types`);
+    }
+    await form.locator('button[type="reset"]').click();
+    await contentSearch.locator('#content-results article[data-content-type="news"]:visible').first().waitFor();
+    if (!await form.locator('input[value=""]').isChecked() || await input.inputValue() !== '') {
+      problems.push(`${lang}: clearing search must reset the type and the query`);
+    }
     if (lang === 'ja') {
       await input.fill('水道が凍った');
       await input.press('Enter');
-      if (!(await results.first().locator('h2 a').getAttribute('href')).endsWith('/2026-11-29-toyama-frozen-water-pipes/')) {
+      if (!(await results.first().locator('h2 a').getAttribute('href')).endsWith('/2026-11-29-toyama-frozen-water-pipes/') ||
+          !await results.first().locator('time[datetime="2026-11-29"]').isVisible()) {
         problems.push('content search: frozen pipes query must find the news article');
       }
       await input.fill('query-with-no-matches-92658');
