@@ -57,6 +57,9 @@
     event.preventDefault();
     submitQuery();
   });
+  input.addEventListener('input', function () {
+    if (query && !input.value) submitQuery();
+  });
   form.addEventListener('change', function (event) {
     if (event.target.name === 'content-type') search();
   });
