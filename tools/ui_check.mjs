@@ -312,10 +312,13 @@ try {
         JSON.stringify(listed) !== JSON.stringify(expected)) {
       problems.push(`${lang}: guide topics must link to each heading and list every guide once`);
     }
-    await topics.last().focus();
-    await keyboardPage.keyboard.press('Enter');
-    if (new URL(keyboardPage.url()).hash !== links.at(-1) ||
-        !await keyboardPage.locator('.guide-topic h2:focus').count()) {
+    try {
+      await Promise.all([
+        keyboardPage.waitForURL(url => url.hash === links.at(-1), { timeout: 5000 }),
+        topics.last().press('Enter'),
+      ]);
+      await keyboardPage.locator('.guide-topic h2:focus').waitFor({ timeout: 5000 });
+    } catch {
       problems.push(`${lang}: guide topic must focus its heading`);
     }
     await keyboardPage.goto(BASE + `/${lang}/guides/changing-jobs/`);
