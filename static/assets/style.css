@@ -163,6 +163,7 @@ details.lang .short{display:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .hero2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-areas:"intro search" "links search";grid-template-rows:auto 1fr;gap:16px 28px;align-items:start}
 .hero-intro{grid-area:intro}
+.hero-intro .home-help{margin-top:14px}
 html[lang=ja] .hero-intro h1{word-break:keep-all;overflow-wrap:anywhere}
 .hero-links{grid-area:links;min-width:0}
 .hero-links .btns{margin:0 0 14px}
