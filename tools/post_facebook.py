@@ -45,9 +45,10 @@ def message(news_id):
     other = {l: read_doc(d / f"{l}.md") for l in ("vi", "id", "easy") if (d / f"{l}.md").exists()}
     lines = [en["title"], ""] + [f"✅ {p}" for p in en["points"][:3]] + [""]
     flags = {"vi": "🇻🇳", "id": "🇮🇩", "easy": "🇯🇵"}
+    # Each language gets its own link, so readers land on the page in their language.
     for l, doc in other.items():
-        lines.append(f"{flags[l]} {doc['title']}")
-    lines += ["", "5 languages / 5 ngôn ngữ / 5 bahasa / 5つの ことば:",
+        lines += [f"{flags[l]} {doc['title']}", f"👉 {SITE}/{l}/news/{news_id}/", ""]
+    lines += ["🇬🇧 English / 5 languages:",
               f"{SITE}/en/news/{news_id}/", "",
               "Private information site, not a public office. For your own visa, ask immigration or a gyoseishoshi.", "",
               "#Toyama #富山 #LiveInJapan #WorkInJapan #NguoiVietTaiNhat #OrangIndonesiaDiJepang"]
