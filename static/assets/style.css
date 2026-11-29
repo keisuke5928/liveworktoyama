@@ -71,7 +71,8 @@ html[lang=my] body{font-family:"Noto Sans Myanmar","Zen Kaku Gothic New",system-
 html[lang=my] h1,html[lang=my] h2,html[lang=my] h3{line-height:1.6}
 .skip{position:absolute;left:-9999px;top:8px;z-index:20;background:var(--bg);color:var(--ink);padding:10px 14px;border-radius:8px}
 .skip:focus{left:16px}
-.bar nav{order:2}
+.bar .desktop-nav{order:2}
+.mobile-nav{display:none}
 .logo{order:1}
 details.lang{order:3;position:relative;border:0;background:none;margin:0}
 details.lang>summary{list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;font-weight:700;font-size:14px;background:var(--card);white-space:nowrap}
@@ -82,7 +83,7 @@ details.lang li a{display:flex;align-items:center;min-height:44px;padding:0 12px
 details.lang li a:hover{background:var(--bayf)}
 details.lang li a[aria-current]{background:var(--bayf);font-weight:700;color:var(--bay)}
 details.lang .only{font-size:12.5px;color:var(--soft);padding:6px 12px 4px;margin:0;line-height:1.5}
-@media(max-width:960px){.bar nav{order:4;width:100%}}
+@media(max-width:960px){.bar .desktop-nav{order:4;width:100%}}
 .scene.slim{height:clamp(90px,12vw,140px)}
 .narrow{max-width:780px}
 .crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:2px 8px;padding:0;margin:0 0 14px;font-size:14px;color:var(--soft)}
@@ -156,6 +157,7 @@ details.lang .short{display:none}
 .srow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
 .sform fieldset{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0;display:flex;flex-wrap:wrap;gap:6px 18px}
 .content-search .btns{margin:0}
+.content-search [data-search-example]{cursor:pointer;font:inherit;font-size:14px;text-align:start}
 .content-search input[type=search]{font-size:16px}
 .content-result h2{font-size:clamp(19px,2.4vw,23px);margin:4px 0 8px}
 .content-result p{margin:0;color:var(--soft)}
@@ -173,7 +175,7 @@ details.lang .short{display:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .hero2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-areas:"intro search" "links search";grid-template-rows:auto 1fr;gap:16px 28px;align-items:start}
 .hero-intro{grid-area:intro}
-.hero-intro .home-help{margin-top:14px}
+.home-actions{margin-top:14px;gap:8px}
 html[lang=ja] .hero-intro h1{word-break:keep-all;overflow-wrap:anywhere}
 .hero-links{grid-area:links;min-width:0}
 .hero-links .btns{margin:0 0 14px}
@@ -214,9 +216,19 @@ html[lang=ja] .hero-intro h1{word-break:keep-all;overflow-wrap:anywhere}
 @media (max-width:820px){.hero2{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "search" "links";grid-template-rows:auto;gap:16px}}
 @media (max-width:359px){.hrow{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:700px){
-  .bar nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .bar nav::-webkit-scrollbar{display:none}
-  .bar nav a{white-space:nowrap;flex:none}
+  .bar{gap:6px 8px}
+  .bar .logo{flex:1}
+  .bar .logo img{max-width:100%;height:auto;max-height:28px}
+  .bar .logo small{max-width:100%}
+  .bar .desktop-nav{display:none}
+  details.mobile-nav{display:block;order:4;border:0;background:none;margin:0}
+  .mobile-nav>summary{display:flex;align-items:center;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:22px;font-size:14px;white-space:nowrap}
+  .mobile-nav>summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);margin:0 0 3px 7px}
+  .mobile-nav[open]>summary::after{transform:rotate(225deg);margin-bottom:-3px}
+  .mobile-nav>nav{position:absolute;inset-inline:0;top:100%;display:grid;gap:4px;max-height:65vh;overflow:auto;padding:12px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 10px 20px rgb(0 0 0 / .12)}
+  .mobile-nav>nav a{border-radius:10px}
+  details.lang{position:static}
+  details.lang ul{right:max(5vw,16px);top:100%;max-width:calc(100vw - 32px)}
 }
 .tel{flex-direction:column;align-items:flex-start;gap:2px}
 @media (max-width:700px){
