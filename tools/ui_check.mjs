@@ -27,7 +27,7 @@ const LANGS = ['en', 'easy', 'ja', 'vi', 'id'];
 const pick = (dir) => { try { const d = fs.readdirSync(path.join(ROOT, dir)).filter(x => fs.existsSync(path.join(ROOT, dir, x, 'index.html'))); return d.sort().reverse()[0]; } catch { return null; } };
 const pages = [];
 for (const l of LANGS) {
-  pages.push(`/${l}/`, `/${l}/news/`, `/${l}/guides/`, `/${l}/jobs/`, `/${l}/jobs/search/`, `/${l}/students/`, `/${l}/employers/`);
+  pages.push(`/${l}/`, `/${l}/news/`, `/${l}/guides/`, `/${l}/jobs/`, `/${l}/jobs/search/`, `/${l}/search/`, `/${l}/students/`, `/${l}/employers/`);
   const n = pick(`${l}/news`); if (n) pages.push(`/${l}/news/${n}/`);
   for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language']) pages.push(`/${l}/guides/${g}/`);
 }
@@ -210,6 +210,44 @@ try {
 } finally {
   await entryPage.close();
 }
+const contentSearch = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  const wages = { en: 'not getting paid', easy: 'きゅうりょうが もらえない', ja: '給料がもらえない',
+    vi: 'chua duoc tra luong', id: 'gaji belum dibayar' };
+  for (const lang of LANGS) {
+    await contentSearch.goto(BASE + `/${lang}/`);
+    await contentSearch.locator(`.hero-links a[href="/${lang}/search/"]`).click();
+    const form = contentSearch.locator('#content-search');
+    const input = form.locator('input[type="search"]');
+    await input.fill(wages[lang]);
+    await input.press('Enter');
+    const results = contentSearch.locator('#content-results article:visible');
+    if (await results.first().locator('h2 a').getAttribute('href') !== `/${lang}/guides/help-in-your-language/` ||
+        new URL(contentSearch.url()).search) {
+      problems.push(`${lang}: content search must find wage help without putting the query in the URL`);
+    }
+    if (lang === 'ja') {
+      await input.fill('水道が凍った');
+      await input.press('Enter');
+      if (!(await results.first().locator('h2 a').getAttribute('href')).endsWith('/2026-11-29-toyama-frozen-water-pipes/')) {
+        problems.push('content search: frozen pipes query must find the news article');
+      }
+      await input.fill('query-with-no-matches-92658');
+      await input.press('Enter');
+      if (await results.count() || !await contentSearch.locator('#content-status').textContent() ||
+          !await contentSearch.locator('main .btns a[href="/ja/guides/help-in-your-language/"]').isVisible()) {
+        problems.push('content search: no results must show guidance and a route to help');
+      }
+      await form.locator('button[type="reset"]').click();
+      await results.first().waitFor();
+    }
+  }
+} catch (error) {
+  problems.push(`content search: ${error.message}`);
+} finally {
+  await contentSearch.close();
+}
+
 const newsPage = await b.newPage({ viewport: { width: 375, height: 800 } });
 try {
   for (const lang of LANGS) {

@@ -149,6 +149,10 @@ details.lang .short{display:none}
 .sform input[type=search],.sform select{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 .srow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
 .sform fieldset{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+.content-search .btns{margin:0}
+.content-search input[type=search]{font-size:16px}
+.content-result h2{font-size:clamp(19px,2.4vw,23px);margin:4px 0 8px}
+.content-result p{margin:0;color:var(--soft)}
 .sform legend{font-weight:700;font-size:14.5px;padding:0 6px}
 .sform .chk{display:flex;align-items:center;gap:6px;font-weight:400;min-height:44px}
 .sform .chk input{width:22px;height:22px}
