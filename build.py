@@ -35,6 +35,23 @@ SCENE = (C / "scene.svg").read_text(encoding="utf-8")
 esc = lambda s: html.escape(str(s), quote=True)
 
 
+def safe_url(u, allow=("http", "https")):
+    """Return u if it is a site-relative path, '#...', or uses an allowed scheme; otherwise ''.
+    Guards links built from collected data against javascript:, data: and similar schemes."""
+    u = str(u or "").strip()
+    if not u or any(ord(c) < 32 or ord(c) == 127 for c in u):
+        return ""
+    if u.startswith("#") or (u.startswith("/") and not u.startswith("//")):
+        return u
+    m = re.match(r"^([A-Za-z][A-Za-z0-9+.-]*):", u)
+    return u if m and m.group(1).lower() in allow else ""
+
+
+def ext_href(u):
+    """Escaped href value for an external URL; '#' when the URL is not safe."""
+    return esc(safe_url(u)) or "#"
+
+
 def t(lang, key, **kw):
     for l in CHAIN.get(lang, [lang, "en"]):
         if key in UI.get(l, {}):
@@ -59,9 +76,12 @@ def inline(s):
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
 
     def link(m):
-        text, url = m.group(1), m.group(2)
-        ext = ' target="_blank" rel="noopener"' if url.startswith("http") else ""
-        return f'<a href="{url}"{ext}>{text}</a>'
+        text = m.group(1)
+        url = safe_url(html.unescape(m.group(2)), allow=("http", "https", "mailto", "tel"))
+        if not url:
+            return text
+        ext = ' target="_blank" rel="noopener"' if url.lower().startswith("http") else ""
+        return f'<a href="{esc(url)}"{ext}>{text}</a>'
 
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, s)
 
@@ -325,7 +345,7 @@ def footer(lang):
         f'  <nav aria-label="Footer"><a href="/about/" lang="ja">About / 掲載方針</a><a href="/business/" lang="ja">企業のみなさまへ</a>'
         f'<a href="/partners/" lang="ja">学校・自治体のみなさまへ</a>'
         '<a href="/my/" lang="my">မြန်မာ</a>'
-        + "".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(k.capitalize())}</a>' for k, u in SITE.get("social", {}).items())
+        + "".join(f'<a href="{ext_href(u)}" rel="noopener" target="_blank">{esc(k.capitalize())}</a>' for k, u in SITE.get("social", {}).items())
         + '</nav>\n'
         f'  <p class="note" style="margin:0;flex-basis:100%">{esc(t(nl, "footer_note"))} {esc(t(nl, "footer_note2"))}</p>\n'
         "</div></footer>\n"
@@ -517,7 +537,7 @@ def build_home(lang):
         tiles += f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/"><b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><div class="ggrid">{tiles}</div>', cls="tint")
     body += "\n" + band(f'<div class="card upd"><h2 class="sh">{esc(t(lang, "home_updates_h"))}</h2><p>{esc(t(lang, "home_updates"))}</p>'
-                         f'<div class="btns">' + "".join(f'<a class="btn sm" data-cta="social_{k}" href="{esc(u)}" rel="noopener" target="_blank">{esc(k.capitalize())}</a>' for k, u in SITE.get("social", {}).items())
+                         f'<div class="btns">' + "".join(f'<a class="btn sm" data-cta="social_{k}" href="{ext_href(u)}" rel="noopener" target="_blank">{esc(k.capitalize())}</a>' for k, u in SITE.get("social", {}).items())
                          + f'<a class="btn sm ghost" href="/{lang}/feed.xml">{esc(t(lang, "home_rss"))}</a></div></div>')
     body += "\n" + band(f'<div class="rule"><p>{esc(t(lang, "disclaimer"))}</p></div>')
     ld = [
@@ -565,8 +585,8 @@ def build_news_list(lang):
 def photo_credit(ph, lang):
     if ph.get("own"):  # taken by the site's own team
         return f'<figcaption class="credit">{esc(t(lang, "photo_credit"))}: {esc(ph["author"])}</figcaption>'
-    lic = f'<a href="{esc(ph["license_url"])}" rel="noopener license">{esc(ph["license"])}</a>' if ph.get("license_url") else esc(ph["license"])
-    return (f'<figcaption class="credit">{esc(t(lang, "photo_credit"))}: <a href="{esc(ph["source"])}" rel="noopener">{esc(ph["author"])}</a>'
+    lic = f'<a href="{ext_href(ph["license_url"])}" rel="noopener license">{esc(ph["license"])}</a>' if ph.get("license_url") else esc(ph["license"])
+    return (f'<figcaption class="credit">{esc(t(lang, "photo_credit"))}: <a href="{ext_href(ph["source"])}" rel="noopener">{esc(ph["author"])}</a>'
             f' / {lic} / {esc(ph["site"])}</figcaption>')
 
 
@@ -609,7 +629,7 @@ def build_news_article(n, lang):
         date = fmt_date(s["date"], lang) if s.get("date") else ""
         note = esc(pick(s["note"], lang)) if s.get("note") else ""
         bits = ", ".join(x for x in (name, date, note) if x)
-        link = f' <a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(t(lang, "source_link"))}</a>' if s.get("url") else ""
+        link = f' <a href="{ext_href(s["url"])}" target="_blank" rel="noopener">{esc(t(lang, "source_link"))}</a>' if s.get("url") else ""
         src_items.append(f"<li>{bits}{link}</li>")
     parts.append(f'<section class="src" aria-labelledby="h-src"><h2 id="h-src">{esc(t(lang, "sources"))}</h2><ul>{"".join(src_items)}</ul></section>')
     url = BASE + path
@@ -875,9 +895,9 @@ def visa_note(lang):
 
 def job_buttons(official, source, lang):
     if official:
-        return (f'<a class="btn sm" data-apply="official" href="{esc(official)}" target="_blank" rel="noopener nofollow">{esc(t(lang, "job_apply_official"))}</a>'
-                f'<a class="btn sm ghost" data-apply="source" href="{esc(source)}" target="_blank" rel="noopener nofollow">{esc(t(lang, "job_apply_source"))}</a>' + visa_note(lang))
-    return f'<a class="btn sm" data-apply="source" href="{esc(source)}" target="_blank" rel="noopener nofollow">{esc(t(lang, "job_apply"))}</a>' + visa_note(lang)
+        return (f'<a class="btn sm" data-apply="official" href="{ext_href(official)}" target="_blank" rel="noopener nofollow">{esc(t(lang, "job_apply_official"))}</a>'
+                f'<a class="btn sm ghost" data-apply="source" href="{ext_href(source)}" target="_blank" rel="noopener nofollow">{esc(t(lang, "job_apply_source"))}</a>' + visa_note(lang))
+    return f'<a class="btn sm" data-apply="source" href="{ext_href(source)}" target="_blank" rel="noopener nofollow">{esc(t(lang, "job_apply"))}</a>' + visa_note(lang)
 
 
 def detail_rows(d, lang):
@@ -929,7 +949,7 @@ def auto_card(j, lang):
     rows += detail_rows(d, lang)
     rec = (comp or {}).get("info", {}).get("recruit_url") if comp else ""
     if rec and not j.get("official_url"):
-        rows.append((t(lang, "emp_recruit"), f'<a href="{esc(rec)}" target="_blank" rel="noopener nofollow">{esc(rec[:60])}</a>'))
+        rows.append((t(lang, "emp_recruit"), f'<a href="{ext_href(rec)}" target="_blank" rel="noopener nofollow">{esc(rec[:60])}</a>'))
     if j.get("published"):
         rows.append((t(lang, "job_posted"), fmt_date(j["published"], lang)))
     src = "JobsGo" + (" · " + t(lang, "job_hw_no", no=j["hellowork_no"]) if j.get("hellowork_no") else "")
@@ -989,7 +1009,7 @@ def job_index():
                      "r": j["region"], "c": j["category"], "m": j["employment"], "p": j.get("pay") or {},
                      "q": [], "hol": None, "b": None, "hs": 1 if j.get("housing") in ("dorm", "support") else 0,
                      "ft": 1 if j.get("japanese") == "n2" or "本文" in pick(j["foreign_welcome"], "ja") or "記載" in pick(j["foreign_welcome"], "ja") else 0,
-                     "jl": "", "pub": j.get("first_listed"), "u": j["source_url"], "o": j.get("official_url", "")})
+                     "jl": "", "pub": j.get("first_listed"), "u": safe_url(j["source_url"]), "o": safe_url(j.get("official_url", ""))})
     for j in AUTO_JOBS:
         d = j.get("detail") or {}
         comp = COMPANIES.get(norm_name(j["employer_ja"]))
@@ -999,7 +1019,7 @@ def job_index():
                      "q": d.get("quals", []), "hol": d.get("holidays"), "b": d.get("bonus"),
                      "hs": 1 if ("単身用あり" in d.get("housing", "") or "世帯用あり" in d.get("housing", "")) else 0,
                      "ft": 1 if d.get("foreign_text") else 0, "jl": d.get("jlpt", ""), "pub": j.get("published"),
-                     "u": j["source_url"], "o": j.get("official_url", ""), "hw": j.get("hellowork_no", "")})
+                     "u": safe_url(j["source_url"]), "o": safe_url(j.get("official_url", "")), "hw": j.get("hellowork_no", "")})
     return rows
 
 
@@ -1151,14 +1171,14 @@ def build_employer(e, lang):
     if e.get("employees"):
         facts.append((t(lang, "emp_size"), esc(pick(e["employees"], lang))))
     if e.get("website"):
-        facts.append((t(lang, "emp_website"), f'<a href="{esc(e["website"])}" target="_blank" rel="noopener nofollow">{esc(e["website"])}</a>'))
+        facts.append((t(lang, "emp_website"), f'<a href="{ext_href(e["website"])}" target="_blank" rel="noopener nofollow">{esc(e["website"])}</a>'))
     dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in facts)
     jobs = employer_jobs(e)
     autos = employer_auto_jobs(e)
     jobs_html = ("".join(job_card(j, lang) for j in jobs) + "".join(auto_card(j, lang) for j in autos)) if (jobs or autos) else f'<p>{esc(t(lang, "emp_nojobs"))}</p>'
     srcs = "".join(
         f'<li>{esc(pick(s["name"], lang))}{", " + fmt_date(s["date"], lang) if s.get("date") else ""} '
-        f'<a href="{esc(s["url"])}" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>' for s in e.get("sources", []))
+        f'<a href="{ext_href(s["url"])}" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>' for s in e.get("sources", []))
     parts = [
         crumbs_html(crumbs, lang),
         f'<div><span class="tag">{esc(t(lang, "job_cat_" + e["industry"]))}</span><span class="tag">{esc(t(lang, "region_" + e["region"]))}</span></div>',
@@ -1193,9 +1213,9 @@ def build_company(c, lang):
     if info.get("employees"):
         facts.append((t(lang, "emp_size"), esc(f'{info["employees"]:,}')))
     if info.get("website") and info.get("site_ok"):
-        facts.append((t(lang, "emp_website"), f'<a href="{esc(info["website"])}" target="_blank" rel="noopener nofollow">{esc(info["website"])}</a>'))
+        facts.append((t(lang, "emp_website"), f'<a href="{ext_href(info["website"])}" target="_blank" rel="noopener nofollow">{esc(info["website"])}</a>'))
     if info.get("recruit_url"):
-        facts.append((t(lang, "emp_recruit"), f'<a href="{esc(info["recruit_url"])}" target="_blank" rel="noopener nofollow">{esc(info["recruit_url"][:70])}</a>'))
+        facts.append((t(lang, "emp_recruit"), f'<a href="{ext_href(info["recruit_url"])}" target="_blank" rel="noopener nofollow">{esc(info["recruit_url"][:70])}</a>'))
     dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in facts)
     words = [t(lang, "fw_" + w) for w in info.get("site_foreign_words", [])]
     words = list(dict.fromkeys(words))
@@ -1206,7 +1226,7 @@ def build_company(c, lang):
         hiring += f'<p>{esc(t(lang, "emp_site_mentions"))}: <b>{esc(", ".join(words))}</b></p>'
     srcs = f'<li>JobsGo / Hello Work <a href="https://www.jobs-go.jp/toyama/jobs/k9" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
     if info.get("site_ok") and info.get("website"):
-        srcs += f'<li>{esc(t(lang, "emp_website"))} <a href="{esc(info["website"])}" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
+        srcs += f'<li>{esc(t(lang, "emp_website"))} <a href="{ext_href(info["website"])}" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
     jobs_html = "".join(auto_card(j, lang) for j in c["jobs"][:60])
     about = t(lang, "emp_auto_about", name=name, cat=cat, city=city)
     parts = [

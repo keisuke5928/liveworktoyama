@@ -215,6 +215,13 @@ def hellowork_site(no):
     return norm_url(text(m.group(1))) if m else ""
 
 
+def is_web_link(href):
+    """True for links without a scheme (relative) or with http/https. Rejects javascript:, data:, mailto:, tel: and so on."""
+    h = html.unescape(href or "").strip()
+    m = re.match(r"^([A-Za-z][A-Za-z0-9+.-]*):", h)
+    return not m or m.group(1).lower() in ("http", "https")
+
+
 def check_company_site(url):
     """Open the company's website, find a recruitment page and look for mentions of foreign staff."""
     out = {"website": url, "ok": False, "recruit_url": "", "foreign_words": [], "title": ""}
@@ -237,9 +244,11 @@ def check_company_site(url):
     rec = ""
     for href, label in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', page, re.S | re.I):
         lab = re.sub(r"<[^>]+>", "", label)
-        if re.search(r"採用|リクルート|recruit|求人|career", href + lab, re.I) and not href.startswith(("mailto:", "tel:", "javascript")):
-            rec = urljoin(url, href)
-            break
+        if re.search(r"採用|リクルート|recruit|求人|career", href + lab, re.I) and is_web_link(href):
+            cand = urljoin(url, href)
+            if cand.lower().startswith(("http://", "https://")):
+                rec = cand
+                break
     texts = [flat(page)]
     if rec:
         out["recruit_url"] = rec
@@ -256,7 +265,7 @@ def check_company_site(url):
             rp = fetch(rec)
             for href, label in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', rp, re.S | re.I):
                 lab = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", label))).strip()
-                if 2 <= len(lab) <= 60 and not href.startswith(("mailto:", "tel:", "javascript")):
+                if 2 <= len(lab) <= 60 and is_web_link(href):
                     links.append([lab, urljoin(rec, href)])
             # one level deeper: pages that list jobs ("職種から探す", "募集要項", ...)
             from urllib.parse import urlparse
@@ -269,7 +278,7 @@ def check_company_site(url):
                     continue
                 for href, label in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', hp, re.S | re.I):
                     lab = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", label))).strip()
-                    if 2 <= len(lab) <= 60 and not href.startswith(("mailto:", "tel:", "javascript")):
+                    if 2 <= len(lab) <= 60 and is_web_link(href):
                         links.append([lab, urljoin(hub, href)])
         except Exception:
             pass
