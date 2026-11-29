@@ -352,7 +352,7 @@ def footer(lang):
     )
 
 
-def head(lang, title, desc, path, alternates, og_image=None, og_type="website", jsonld=(), xdefault=None, extra=""):
+def head(lang, title, desc, path, alternates, og_image=None, og_type="website", jsonld=(), xdefault=None, extra="", analytics=True):
     html_lang = UI[lang]["html_lang"]
     url = BASE + path
     lines = [
@@ -401,11 +401,16 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
     lines.append(f'<link rel="stylesheet" href="/assets/style.css?v={CSS_V}">')
     if SITE.get("gsc_verification"):
         lines.append(f'<meta name="google-site-verification" content="{esc(SITE["gsc_verification"])}">')
-    if SITE.get("ga4_id"):
+    if SITE.get("ga4_id") and analytics:
         gid = esc(SITE["ga4_id"])
-        # Google tag as given by GA4 (GTM-... container id or G-... measurement id)
+        # Google tag as given by GA4 (GTM-... container id or G-... measurement id).
+        # The language picker at "/" sends no hit and redirects at once; it leaves the visitor's original
+        # referrer in sessionStorage ('lwt-ref') so the first page after the redirect keeps the traffic source.
         loader = "gtm.js" if gid.startswith("GTM-") else "gtag/js"
-        config = "" if gid.startswith("GTM-") else f"gtag('config','{gid}');"
+        config = "" if gid.startswith("GTM-") else (
+            "(function(){var o={};try{var r=JSON.parse(sessionStorage.getItem('lwt-ref')||'null');sessionStorage.removeItem('lwt-ref');"
+            "if(r&&r.r&&Date.now()-r.t<30000)o.page_referrer=r.r}catch(e){}"
+            f"gtag('config','{gid}',o);}})();")
         lines.append(
             f'<script async src="https://www.googletagmanager.com/{loader}?id={gid}"></script>\n'
             f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());{config}</script>"
@@ -1306,11 +1311,13 @@ def build_root():
         "if(L.indexOf(l)<0){l='en';var n=navigator.languages||[navigator.language||''];"
         "for(var i=0;i<n.length;i++){var c=String(n[i]).toLowerCase().slice(0,2);"
         "if(c==='en'){l='en';break}if(c==='ja'){l='ja';break}if(c==='vi'){l='vi';break}if(c==='id'||c==='ms'){l='id';break}}}"
-        "location.replace('/'+l+'/'+location.search);})();</script>"
+        "try{sessionStorage.setItem('lwt-ref',JSON.stringify({r:document.referrer,t:Date.now()}))}catch(e){}"
+        "location.replace('/'+l+'/'+location.search+location.hash);})();</script>"
     )
     alternates = alts(lambda l: f"/{l}/")
     doc = head("en", f'{SITE["name"]} | Jobs and daily life in Toyama', t("en", "home_desc"), "/", alternates,
-               jsonld=[{"@context": "https://schema.org", **org_ld()}], xdefault="/", extra=redirect)
+               jsonld=[{"@context": "https://schema.org", **org_ld()}], xdefault="/", extra=redirect,
+               analytics=False)  # "/" only redirects; counting it too made every visit two page views
     doc += "<body>\n" + header("en", "home", alternates) + scene("en") + "\n"
     doc += '<main id="main">' + band(
         '<h1>Live and work in Toyama</h1><p class="lead">Choose your language. / ことばを えらんで ください。 / 言語を選んでください。 / Chọn ngôn ngữ. / Pilih bahasa.</p>'
