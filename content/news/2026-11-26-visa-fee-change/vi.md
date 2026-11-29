@@ -13,7 +13,16 @@ Thay đổi áp dụng cho hồ sơ xin gia hạn thời gian lưu trú, thay đ
 
 Nếu bạn đã nộp hồ sơ trước hoặc vào ngày 30/9/2026, bạn trả lệ phí cũ.
 
-Số tiền cụ thể có trong bảng lệ phí trên trang chính thức. Hãy kiểm tra trước khi nộp hồ sơ.
+Lệ phí mới cho gia hạn thời gian lưu trú nộp tại quầy (lệ phí cũ là 6.000 yên):
+1. Từ 3 tháng trở xuống: 10.000 yên.
+2. Trên 3 tháng đến 6 tháng: 18.000 yên.
+3. Trên 6 tháng, dưới 1 năm: 25.000 yên.
+4. 1 năm: 33.000 yên.
+5. Trên 1 năm, dưới 3 năm: 48.000 yên.
+6. Từ 3 năm đến dưới 5 năm: 64.000 yên.
+7. Từ 5 năm trở lên: 75.000 yên.
+
+Với thay đổi tư cách lưu trú và vĩnh trú, hãy xem bảng lệ phí trên trang chính thức. Hướng dẫn [Gia hạn thời gian lưu trú như thế nào?](/vi/guides/renewing-your-stay/) giải thích khi nào và ở đâu nộp đơn tại Toyama.
 +++ meaning
 1. Nếu thẻ lưu trú của bạn sắp hết hạn, hãy kiểm tra lệ phí mới và chuẩn bị tiền trước.
 2. Thông thường bạn có thể xin gia hạn từ khoảng 3 tháng trước khi hết thời gian lưu trú.
