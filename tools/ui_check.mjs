@@ -515,6 +515,24 @@ try {
   await keyboardPage.close();
 }
 
+const shortViewport = await b.newPage({ viewport: { width: 568, height: 250 }, javaScriptEnabled: false });
+try {
+  await shortViewport.goto(BASE + '/ja/');
+  await shortViewport.locator('details.lang summary').press('Enter');
+  const menu = shortViewport.locator('details.lang[open] ul');
+  await menu.locator('li a').last().focus();
+  const canReachLastLanguage = await menu.evaluate(element => {
+    const menuBottom = element.getBoundingClientRect().bottom;
+    const focusedBottom = document.activeElement.getBoundingClientRect().bottom;
+    return menuBottom <= innerHeight && element.scrollTop > 0 && focusedBottom <= menuBottom;
+  });
+  if (!canReachLastLanguage) problems.push('language menu: the final language must be reachable in a short viewport');
+} catch (error) {
+  problems.push(`short language menu: ${error.message}`);
+} finally {
+  await shortViewport.close();
+}
+
 const languagePage = await b.newPage();
 try {
   await languagePage.goto(BASE + '/en/jobs/search/?city=toyama_city&emp=part_time');
