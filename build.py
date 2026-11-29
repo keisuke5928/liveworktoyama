@@ -1072,7 +1072,7 @@ def build_job_search(lang):
             f'<label>{esc(t(lang, "f_emp"))}<select name="emp"><option value="">{esc(t(lang, "any"))}</option>{opt(EMPLOYMENT_TYPES, "emp_")}</select></label>'
             f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "any"))}</option>{opt(REGION_ORDER, "region_")}</select></label>'
             f'<label>{esc(t(lang, "f_pay"))}<select name="pay"><option value="">{esc(t(lang, "any"))}</option>{pays}</select></label>'
-            f'<label>{esc(t(lang, "f_sort"))}<select name="sort"><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label></div>'
+            f'<label>{esc(t(lang, "f_sort"))}<select name="sort"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label></div>'
             f'<fieldset><legend>{esc(t(lang, "f_options"))}</legend>{checks}</fieldset>'
             f'<div class="btns"><button type="reset" class="btn sm ghost">{esc(t(lang, "reset"))}</button></div></form>')
     cities = "".join(f'<li><a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))}</a></li>' for r in REGION_ORDER if all_jobs_in(r))

@@ -86,10 +86,11 @@
     });
     var s = get('sort');
     list.sort(function (a, b) {
-      if (a.k !== b.k) return a.k === 'c' ? -1 : 1;
-      if (s === 'pay') return monthly(b) - monthly(a);
-      if (s === 'hol') return (b.hol || 0) - (a.hol || 0);
-      return (b.pub || '').localeCompare(a.pub || '');
+      if (!s && a.k !== b.k) return a.k === 'c' ? -1 : 1;
+      var newest = (b.pub || '').localeCompare(a.pub || '');
+      if (s === 'pay') return monthly(b) - monthly(a) || newest;
+      if (s === 'hol') return (b.hol || 0) - (a.hol || 0) || newest;
+      return newest;
     });
     shown = 0; out.innerHTML = '';
     cnt.textContent = list.length ? f('results_n', {n: list.length}) : L.no_results;

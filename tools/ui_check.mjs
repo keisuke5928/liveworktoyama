@@ -148,6 +148,29 @@ try {
 } finally {
   await search.close();
 }
+const sortPage = await b.newPage();
+try {
+  const job = { c: 'other', r: 'toyama_city', m: 'full_time', e: 'Example Company', u: 'https://example.com/jobs' };
+  await sortPage.route('**/data/jobs.json*', route => route.fulfill({ json: [
+    { ...job, id: 'featured', k: 'c', t: { en: 'Featured' }, pub: '2026-11-22', p: { min: 200000, per: 'month' } },
+    { ...job, id: 'newest', k: 'a', t: { en: 'Latest' }, pub: '2026-11-28', hol: 110 },
+    { ...job, id: 'highest-pay', k: 'a', t: { en: 'Higher pay' }, p: { min: 3000000, per: 'year' }, hol: 100 },
+    { ...job, id: 'most-days', k: 'a', t: { en: 'More days off' }, hol: 130 },
+  ] }));
+  await sortPage.goto(BASE + '/en/jobs/search/');
+  const titles = sortPage.locator('#jresults article h3');
+  await titles.first().waitFor();
+  if (await titles.first().textContent() !== 'Featured') problems.push('job search: default sort must put featured jobs first');
+  for (const [sort, title] of [['new', 'Latest'], ['pay', 'Higher pay'], ['hol', 'More days off']]) {
+    await sortPage.locator('#jobsearch [name="sort"]').selectOption(sort);
+    if (await titles.first().textContent() !== title) problems.push(`job search: ${sort} sort must compare all jobs`);
+  }
+} catch (error) {
+  problems.push(`job search sort: ${error.message}`);
+} finally {
+  await sortPage.close();
+}
+
 const entryPage = await b.newPage({ viewport: { width: 375, height: 800 } });
 try {
   const job = { k: 'c', c: 'other', r: 'toyama_city', m: 'part_time',
