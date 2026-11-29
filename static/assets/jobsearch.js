@@ -155,7 +155,13 @@
       if (focusResults) cnt.focus();
     }, 0);
   });
-  more.addEventListener('click', page);
+  more.addEventListener('click', function () {
+    var firstNew = out.children.length;
+    page();
+    var heading = out.children[firstNew].querySelector('h3');
+    heading.tabIndex = -1;
+    heading.focus();
+  });
   out.addEventListener('click', function (e) {
     var b = e.target.closest('button.save'); if (!b) return;
     var id = b.getAttribute('data-id'), a = saved(), i = a.indexOf(id);
@@ -189,6 +195,7 @@
     });
   }
   retry.addEventListener('click', loadJobs);
+  document.getElementById('jresult-jump').hidden = false;
   restore();
   syncLanguageLinks(new FormData(form));
   loadJobs();

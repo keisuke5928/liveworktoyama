@@ -1229,7 +1229,8 @@ def build_job_search(lang):
             f'<div class="btns"><button type="reset" class="btn sm ghost">{esc(t(lang, "reset"))}</button></div></form>')
     cities = "".join(f'<li><a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))}</a></li>' for r in REGION_ORDER if all_jobs_in(r))
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (t(lang, "search_h1"), path)]
-    body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(t(lang, "search_h1"))}</h1><p class="lead">{esc(t(lang, "search_desc"))}</p>' + form
+    body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(t(lang, "search_h1"))}</h1><p class="lead">{esc(t(lang, "search_desc"))}</p>'
+                + f'<div id="jresult-jump" class="btns" hidden><a class="btn sm ghost" href="#jcount">{esc(t(lang, "search_jump_results"))}</a></div>' + form
                 + f'<p class="note">{esc(t(lang, "search_saved_note"))}</p>'
                 + f'<noscript><div class="rule"><p>{esc(t(lang, "search_noscript"))}</p></div><ul class="cols">{cities}</ul></noscript>')
     body += "\n" + band(f'<p id="jcount" class="note" role="status" tabindex="-1"></p><div id="jresults" class="newslist"></div>'
