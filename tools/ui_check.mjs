@@ -514,6 +514,8 @@ try {
   for (const lang of LANGS) {
     const helpPath = `/${lang}/guides/help-in-your-language/`;
     await keyboardPage.goto(BASE + `/${lang}/`);
+    const newcomer = keyboardPage.locator(`.hero-links a[href="/${lang}/guides/first-steps-in-toyama/"]`);
+    if (!await newcomer.isVisible()) problems.push(`${lang}: the homepage must link to the newcomer guide near the main navigation`);
     const help = keyboardPage.locator(`a.home-help[href="${helpPath}"]`);
     const beforeSearch = await help.evaluate(link =>
       link.getBoundingClientRect().bottom < document.querySelector('.hfind').getBoundingClientRect().top);
