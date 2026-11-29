@@ -41,6 +41,9 @@ description: にほんで しごとを かえられるかは、ビザ（ざい�
 3. この サイトは しごとの じょうほうを のせて いる だけ です。しごとの しょうかいや、おうぼの うけつけは しません。
 +++ links
 - [とくていぎのう（にゅうかん）](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
+- [とくていぎのうの Q&A（にゅうかん）](https://www.moj.go.jp/isa/policies/ssw/faq.html)
 - [かいしゃの ことの とどけ（にゅうかん）](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html)
 - [いくせいしゅうろうの Q&A（にゅうかん）](https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html)
 - [がいこくじん ぎのうじっしゅう きこう（OTIT）](https://www.otit.go.jp/)
+- [ざいりゅうしかくを かえる てつづき（にゅうかん）](https://www.moj.go.jp/isa/applications/procedures/16-2.html)
+- [アルバイトの きょか（しかくがい かつどう きょか）（にゅうかん）](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html)

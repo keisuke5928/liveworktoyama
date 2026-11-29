@@ -15,13 +15,15 @@ description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: memangg
 ## Ke mana di Kota Toyama pada malam hari atau hari libur?
 1. Pusat Gawat Darurat Asosiasi Dokter Kota Toyama: 2-76 Imaizumi-hokubu-machi, Kota Toyama (sebelah Rumah Sakit Kota Toyama). Telepon 076-425-9999.
 2. Penyakit dalam, anak, bedah: Senin–Jumat 19:00–24:00; Sabtu 14:00–24:00 (anak 19:00–24:00); Minggu dan hari libur 9:00–17:30 dan 18:30–24:00.
-3. Biasanya obat hanya untuk 1 hari. Besoknya pergilah ke klinik biasa.
-4. Jika lupa kartu asuransi, Anda membayar penuh dulu.
+3. Dokter mata, THT, dan kulit: hanya pada hari Minggu tertentu.
+4. Pendaftaran mulai 20 menit sebelum jam praktik dan berakhir 15 menit sebelum tutup. Biasanya obat hanya untuk 1 hari. Besoknya pergilah ke klinik biasa.
+5. Jika lupa kartu asuransi, Anda membayar penuh dulu.
 
 ## Ke mana di Takaoka pada malam hari atau hari libur?
 1. Pusat Gawat Darurat Kota Takaoka: 7-1 Honmaru-machi, Takaoka (dekat halte trem Manyosen "Kyukan Iryo Center-mae"). Telepon 0766-25-7111 (tidak melayani konsultasi gejala).
 2. Penyakit dalam, anak, bedah: Senin–Jumat 19:30–22:30; Sabtu 19:00–22:30; Minggu dan hari libur 9:00–17:00 dan 18:00–22:30.
 3. Setelah 22:30, rumah sakit jaga hari itu yang melayani.
+4. Di kota lain, tanyakan ke kantor kota atau cari di Medical Information Net milik pemerintah.
 
 ## Ke mana saya menelepon jika anak sakit pada malam hari?
 1. Layanan telepon kesehatan anak: #8000 atau 076-444-1099 (bahasa Jepang). Perawat menjawab, dan dokter anak jika perlu.
