@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "work",
+  "region": "toyama",
+  "image": "/img/news/2026-11-29-hurt-at-work-rosai.png",
+  "scene": "work",
+  "og_title": [
+    "Hurt at work or on the way?",
+    "Rosai insurance covers you"
+  ],
+  "og_sub": "しごとの けが は ろうさい",
+  "easy_summary": "しごとや つうきんで けがを したら、ろうさいほけんが つかえます。がいこくじん、アルバイト、りゅうがくせいも おなじ です。けんこうほけんは つかいません。",
+  "sources": [
+    {
+      "name": {"en": "Ministry of Health, Labour and Welfare", "ja": "厚生労働省", "easy": "こうせいろうどうしょう", "vi": "Bộ Y tế, Lao động và Phúc lợi", "id": "Kementerian Kesehatan, Ketenagakerjaan dan Kesejahteraan"},
+      "note": {"en": "Guidebook for workers' accident insurance claims for foreign workers (Japanese, English, Vietnamese, Indonesian and more)", "ja": "労災保険請求のためのガイドブック（外国人労働者向け、多言語）", "easy": "ろうさいほけんの ガイドブック（いろいろな ことば）", "vi": "Sổ tay yêu cầu bảo hiểm tai nạn lao động cho người lao động nước ngoài (có tiếng Việt)", "id": "Buku panduan klaim asuransi kecelakaan kerja untuk pekerja asing (ada bahasa Indonesia)"},
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/rousai/gaikoku-pamphlet.html"
+    },
+    {
+      "name": {"en": "Toyama Labour Bureau", "ja": "富山労働局", "easy": "とやま ろうどうきょく", "vi": "Cục Lao động Toyama", "id": "Biro Ketenagakerjaan Toyama"},
+      "note": {"en": "Labour Standards Inspection Offices in Toyama", "ja": "最寄りの労働基準監督署", "easy": "ろうどうきじゅん かんとくしょ", "vi": "Các văn phòng thanh tra tiêu chuẩn lao động ở Toyama", "id": "Kantor Pengawas Standar Ketenagakerjaan di Toyama"},
+      "url": "https://jsite.mhlw.go.jp/toyama-roudoukyoku/kantoku/kijun.html"
+    }
+  ],
+  "related": [
+    "rights-at-work",
+    "sick-or-hurt"
+  ]
+}

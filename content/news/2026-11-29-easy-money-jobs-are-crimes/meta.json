@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "rules",
+  "region": "japan",
+  "image": "/img/news/2026-11-29-easy-money-jobs-are-crimes.png",
+  "scene": "document",
+  "og_title": [
+    "\"Easy money\" jobs on SNS",
+    "are crimes. Say no."
+  ],
+  "og_sub": "やみバイト は はんざい",
+  "easy_summary": "SNSの「かんたん、たかい きゅうりょう」の しごとは、はんざい の ことが あります。ぎんこうの こうざや けいたいでんわを ひとに わたすのも はんざい です。",
+  "sources": [
+    {
+      "name": {
+        "en": "National Police Agency",
+        "ja": "警察庁",
+        "easy": "けいさつちょう",
+        "vi": "Cơ quan Cảnh sát Quốc gia",
+        "id": "Badan Kepolisian Nasional"
+      },
+      "note": {
+        "en": "The dangers of so-called yami baito (Japanese)",
+        "ja": "いわゆる「闇バイト」の危険性について",
+        "easy": "やみバイトの きけん",
+        "vi": "Nguy hiểm của cái gọi là yami baito (tiếng Nhật)",
+        "id": "Bahaya yang disebut yami baito (bahasa Jepang)"
+      },
+      "url": "https://www.npa.go.jp/bureau/safetylife/yamibaito/hanzaishaboshu.html"
+    },
+    {
+      "name": {
+        "en": "National Police Agency",
+        "ja": "警察庁",
+        "easy": "けいさつちょう",
+        "vi": "Cơ quan Cảnh sát Quốc gia",
+        "id": "Badan Kepolisian Nasional"
+      },
+      "date": "2025-01-10",
+      "note": {
+        "en": "Giving away your bank book or cash card is a crime (warning for foreign residents)",
+        "ja": "通帳・キャッシュカードの譲渡は犯罪です！（在留外国人向け注意喚起）",
+        "easy": "ぎんこうの カードを ひとに わたすのは はんざい",
+        "vi": "Cho người khác sổ ngân hàng, thẻ rút tiền là phạm tội (cảnh báo cho người nước ngoài)",
+        "id": "Memberikan buku tabungan atau kartu ATM adalah kejahatan (peringatan untuk penduduk asing)"
+      },
+      "url": "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/250110/04.html"
+    },
+    {
+      "name": {
+        "en": "Immigration Services Agency",
+        "ja": "出入国在留管理庁",
+        "easy": "にゅうかん",
+        "vi": "Cục Quản lý Xuất nhập cảnh",
+        "id": "Badan Layanan Imigrasi"
+      },
+      "note": {
+        "en": "Guidebook on Living and Working, Chapter 12, 3-5 Bank accounts",
+        "ja": "生活・就労ガイドブック 第12章 3-5 銀行口座",
+        "easy": "せいかつ・しゅうろう ガイドブック",
+        "vi": "Sổ tay sinh hoạt và làm việc, Chương 12, 3-5 Tài khoản ngân hàng",
+        "id": "Buku panduan hidup dan bekerja, Bab 12, 3-5 Rekening bank"
+      },
+      "url": "https://www.moj.go.jp/isa/support/portal/guidebook_all.html"
+    }
+  ],
+  "related": [
+    "bank-account",
+    "phone-and-sim"
+  ]
+}
