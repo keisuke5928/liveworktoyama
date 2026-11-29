@@ -26,7 +26,13 @@ Phiếu lương (kyuyo meisaisho) cho biết bạn được trả bao nhiêu và
 2. Áp dụng cho mọi người lao động, kể cả bán thời gian, thực tập sinh kỹ năng và người nước ngoài.
 3. Ví dụ: 8 giờ/ngày × 21 ngày = 168 giờ, tối thiểu khoảng 188.000 yên/tháng trước khi khấu trừ.
 4. Nếu lương giờ thấp hơn, hãy hỏi công ty hoặc góc tư vấn lao động.
+## Nghỉ việc thì thuế cư trú thế nào?
+1. Khi đang làm việc, công ty trừ thuế cư trú vào lương mỗi tháng từ tháng 6 đến tháng 5 năm sau (tokubetsu choshu).
+2. Nếu nghỉ việc, thường bạn tự đóng phần còn lại bằng phiếu nộp tiền thành phố gửi (futsu choshu). Ở TP. Toyama chia làm 4 lần: tháng 6, 8, 10 và tháng 1.
+3. Thuế cư trú do nơi bạn sống vào ngày 1/1 tính. Hỏi ở TP. Toyama: Phòng thuế thị dân 076-443-2031.
+
 +++ links
 - [Đường dây tư vấn cho lao động nước ngoài (Bộ Y tế, Lao động và Phúc lợi, PDF)](https://www.mhlw.go.jp/content/001708139.pdf)
 - [Sổ tay sinh hoạt và làm việc, Chương 3, 6 và 7 (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Lương tối thiểu tỉnh Toyama (Cục Lao động Toyama)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/news_topics/oshirase/_120032/R8saichin_toushin_00012.html)
+- [Thu thuế cư trú thông thường và đặc biệt (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008447/1009953/1009429.html)
