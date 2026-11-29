@@ -210,6 +210,44 @@ try {
 } finally {
   await entryPage.close();
 }
+const newsPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  for (const lang of LANGS) {
+    await newsPage.goto(BASE + `/${lang}/news/`);
+    const filter = newsPage.locator('[data-news-filter]');
+    const articles = newsPage.locator('[data-news-topic]');
+    await filter.waitFor();
+    const total = await articles.count();
+    const topicButton = filter.locator('button[data-topic]:not([data-topic=""])').first();
+    const topic = await topicButton.getAttribute('data-topic');
+    await topicButton.focus();
+    await newsPage.keyboard.press('Enter');
+    const shown = await newsPage.locator('[data-news-topic]:visible').count();
+    if (shown < 1 || shown >= total ||
+        await newsPage.locator(`[data-news-topic="${topic}"]:visible`).count() !== shown ||
+        new URL(newsPage.url()).searchParams.get('topic') !== topic ||
+        await topicButton.getAttribute('aria-pressed') !== 'true') {
+      problems.push(`${lang}: news topic must show only matching articles and set the URL`);
+    }
+    await newsPage.reload();
+    if (await newsPage.locator('[data-news-topic]:visible').count() !== shown) {
+      problems.push(`${lang}: news topic must survive a reload`);
+    }
+    const article = newsPage.locator('[data-news-topic]:visible h2 a').first();
+    await article.click();
+    const articleTopic = newsPage.locator(`.tag[href="/${lang}/news/?topic=${topic}"]`);
+    await articleTopic.click();
+    await filter.waitFor();
+    if (await newsPage.locator('[data-news-topic]:visible').count() !== shown) {
+      problems.push(`${lang}: article topic should return to the matching list`);
+    }
+  }
+} catch (error) {
+  problems.push(`news topic filter: ${error.message}`);
+} finally {
+  await newsPage.close();
+}
+
 const sharePage = await b.newPage();
 try {
   const article = pages.find(url => /^\/en\/news\/[^/]+\/$/.test(url));
@@ -254,6 +292,11 @@ try {
     await keyboardPage.keyboard.press('Tab');
     await keyboardPage.keyboard.press('Enter');
     if (!await keyboardPage.locator('#main:focus').count()) problems.push(`${url}: skip link must focus main content`);
+  }
+  await keyboardPage.goto(BASE + '/en/news/?topic=rules');
+  if (await keyboardPage.locator('[data-news-filter]').isVisible() ||
+      await keyboardPage.locator('[data-news-topic]:visible').count() !== await keyboardPage.locator('[data-news-topic]').count()) {
+    problems.push('news index: all articles must remain available without JavaScript');
   }
   for (const lang of LANGS) {
     await keyboardPage.goto(BASE + `/${lang}/guides/`);

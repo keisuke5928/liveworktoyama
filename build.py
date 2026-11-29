@@ -597,13 +597,25 @@ def build_news_list(lang):
         d = n["lang"].get(lang) or n["lang"].get(CHAIN[lang][1] if len(CHAIN[lang]) > 1 else "en")
         url = f"/{lang}/news/{n['slug']}/"
         items.append(
-            f'<article class="card newsitem"><a href="{url}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{n["card_img"]}" width="1200" height="630" alt="" loading="lazy"></a>'
+            f'<article class="card newsitem" data-news-topic="{esc(n["category"])}"><a href="{url}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{n["card_img"]}" width="1200" height="630" alt="" loading="lazy"></a>'
             f'<div><span class="tag">{esc(t(lang, "cat_" + n["category"]))}</span><span class="tag">{esc(t(lang, "region_" + n["region"]))}</span>'
             f'<h2><a href="{url}">{esc(d["title"])}</a></h2><p class="note"><time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time></p>'
             f'<p>{esc(d["description"])}</p></div></article>'
         )
     body = band(f'<h1>{esc(t(lang, "news_h1"))}</h1>\n<p class="lead">{esc(t(lang, "news_lead"))}</p>')
-    body += "\n" + band(f'<div class="newslist">{"".join(items)}</div>', top0=True)
+    categories = sorted({n["category"] for n in NEWS})
+    filters = ""
+    if len(categories) > 1:
+        buttons = [f'<button type="button" class="chip" data-topic="" aria-pressed="true">{esc(t(lang, "news_all_topics"))}</button>']
+        buttons += [
+            f'<button type="button" class="chip" data-topic="{esc(key)}" aria-pressed="false">{esc(t(lang, "cat_" + key))}</button>'
+            for key in categories
+        ]
+        filters = (
+            f'<div data-news-filter hidden><div class="news-topics" role="group" aria-label="{esc(t(lang, "news_topics"))}">'
+            f'{"".join(buttons)}</div><p class="note" role="status" data-count="{esc(t(lang, "news_topic_count"))}"></p></div>'
+        )
+    body += "\n" + band(f'{filters}<div class="newslist">{"".join(items)}</div>', top0=True)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_news"), path)]
     ld = [crumbs_ld(crumbs), {
         "@context": "https://schema.org", "@type": "CollectionPage", "name": t(lang, "news_h1"), "url": BASE + path,
@@ -639,7 +651,7 @@ def build_news_article(n, lang):
     body_html = md(d.get("body", ""))
     meaning_html = md(d.get("meaning", ""))
     minutes = reading_minutes(d.get("short", "") + body_html + meaning_html, lang)
-    tags = (f'<a class="tag" href="/{lang}/news/">{esc(t(lang, "cat_" + n["category"]))}</a>'
+    tags = (f'<a class="tag" href="/{lang}/news/?topic={quote(n["category"], safe="")}">{esc(t(lang, "cat_" + n["category"]))}</a>'
             f'<span class="tag">{esc(t(lang, "region_" + n["region"]))}</span>')
     parts = [
         crumbs_html(crumbs, lang),
