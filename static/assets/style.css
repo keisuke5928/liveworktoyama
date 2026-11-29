@@ -112,6 +112,9 @@ details.lang .only{font-size:12.5px;color:var(--soft);padding:6px 12px 4px;margi
 .sect{margin-top:30px}
 .sect h2{font-size:20px;margin:0 0 10px}
 .share .btns{margin-top:6px}
+.share [data-copy-status]:empty{margin:0}
+.share-url label{display:block}
+.share-url input{width:100%;min-height:44px;padding:0 10px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px}
 .btn.sm{min-height:44px;padding:0 16px;font-size:14.5px}
 button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 .bizlink{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
