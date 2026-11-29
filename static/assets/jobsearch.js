@@ -82,7 +82,9 @@
     var query = syncLanguageLinks(q);
     history.replaceState(null, '', location.pathname + query + location.hash);
     if (!ready) return;
-    var kw = get('kw').trim().toLowerCase(), cat = get('cat'), emp = get('emp'), city = get('city'), pmin = +get('pay') || 0;
+    var kw = get('kw').trim().toLowerCase();
+    var terms = kw ? kw.split(/\s+/) : [];
+    var cat = get('cat'), emp = get('emp'), city = get('city'), pmin = +get('pay') || 0;
     var savedOnly = get('saved');
     var sv = saved(), week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
     list = all.filter(function (j) {
@@ -99,9 +101,10 @@
       if (get('official') && !j.o) return false;
       if (get('new') && !(j.pub && j.pub >= week)) return false;
       if (savedOnly && sv.indexOf(j.id) < 0) return false;
-      if (kw) {
+      if (terms.length) {
         var hay = (typeof j.t === 'object' ? Object.keys(j.t).map(function (k) { return j.t[k]; }).join(' ') : j.t) + ' ' + j.e + ' ' + (L['job_cat_' + j.c] || '') + ' ' + (L['region_' + j.r] || '');
-        if (hay.toLowerCase().indexOf(kw) < 0) return false;
+        hay = hay.toLowerCase();
+        if (!terms.every(function (term) { return hay.includes(term); })) return false;
       }
       return true;
     });
@@ -145,8 +148,12 @@
       else field.value = value;
     });
   }
-  form.addEventListener('input', apply);
-  form.addEventListener('change', apply);
+  form.addEventListener('input', function (e) {
+    if (e.target === form.elements.kw) apply();
+  });
+  form.addEventListener('change', function (e) {
+    if (e.target !== form.elements.kw) apply();
+  });
   form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
   form.addEventListener('reset', function () {
     var focusResults = document.activeElement === clear;

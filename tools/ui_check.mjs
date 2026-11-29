@@ -203,9 +203,23 @@ try {
   const titles = sortPage.locator('#jresults article h3');
   await titles.first().waitFor();
   if (await titles.first().textContent() !== 'Featured') problems.push('job search: default sort must put featured jobs first');
+  await sortPage.evaluate(() => {
+    window.resultRefreshes = 0;
+    new MutationObserver(records => {
+      window.resultRefreshes += records.filter(record => record.removedNodes.length > 0).length;
+    }).observe(document.getElementById('jresults'), { childList: true });
+  });
   for (const [sort, title] of [['new', 'Latest'], ['pay', 'Higher pay'], ['hol', 'More days off']]) {
+    const previousRefreshes = await sortPage.evaluate(() => window.resultRefreshes);
     await sortPage.locator('#jobsearch [name="sort"]').selectOption(sort);
     if (await titles.first().textContent() !== title) problems.push(`job search: ${sort} sort must compare all jobs`);
+    if (await sortPage.evaluate(() => window.resultRefreshes) !== previousRefreshes + 1) {
+      problems.push(`job search: changing sort to ${sort} must refresh results only once`);
+    }
+  }
+  await sortPage.locator('#jobsearch [name="kw"]').fill('toyama　latest company');
+  if (JSON.stringify(await titles.allTextContents()) !== JSON.stringify(['Latest'])) {
+    problems.push('job search: separate keywords must match across listing fields');
   }
 } catch (error) {
   problems.push(`job search sort: ${error.message}`);
