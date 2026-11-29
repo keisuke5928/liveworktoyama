@@ -476,15 +476,20 @@ def news_title(n, lang):
     return pick({l: n["lang"][l]["title"] for l in n["lang"]}, lang)
 
 
+EMPLOYMENT_TYPES = ("full_time", "contract", "part_time", "dispatch")
+
+
 def build_home(lang):
     path = f"/{lang}/"
     allj = JOBS + AUTO_JOBS
     # 1. Hero: who the site is for, languages, and a job search box (works without JavaScript: plain GET form)
     city_opts = "".join(f'<option value="{r}">{esc(t(lang, "region_" + r))}</option>' for r in REGION_ORDER if all_jobs_in(r))
+    emp_opts = "".join(f'<option value="{v}">{esc(t(lang, "emp_" + v))}</option>' for v in EMPLOYMENT_TYPES)
     find = (f'<form class="hfind" action="/{lang}/jobs/search/" method="get" role="search">'
             f'<h2>{esc(t(lang, "home_find_h"))}</h2><div class="hrow">'
-            f'<label class="sr">{esc(t(lang, "f_keyword"))}</label><input type="search" name="kw" aria-label="{esc(t(lang, "f_keyword"))}" placeholder="{esc(t(lang, "f_keyword_ph"))}">'
+            f'<input type="search" name="kw" aria-label="{esc(t(lang, "f_keyword"))}" placeholder="{esc(t(lang, "f_keyword_ph"))}">'
             f'<select name="city" aria-label="{esc(t(lang, "f_city"))}"><option value="">{esc(t(lang, "f_city"))}: {esc(t(lang, "any"))}</option>{city_opts}</select>'
+            f'<select name="emp" aria-label="{esc(t(lang, "f_emp"))}"><option value="">{esc(t(lang, "f_emp"))}: {esc(t(lang, "any"))}</option>{emp_opts}</select>'
             f'<button class="btn" type="submit">{esc(t(lang, "home_find_btn"))}</button></div>'
             f'<p class="note"><a href="/{lang}/jobs/search/">{esc(t(lang, "home_find_all"))}</a> · <a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))}</a></p></form>')
     body = band(
@@ -1052,7 +1057,7 @@ def build_job_search(lang):
             "save", "saved", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
     L = {k: t(lang, k) for k in keys}
     for pre, vals in (("job_cat_", ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]),
-                      ("emp_", ["full_time", "contract", "part_time", "dispatch"]), ("region_", REGION_ORDER),
+                      ("emp_", EMPLOYMENT_TYPES), ("region_", REGION_ORDER),
                       ("q_", ["license_car", "license_large", "care_worker", "care_training", "nurse", "childcare", "cook", "welding", "forklift", "crane", "electrician", "pc"])):
         for v in vals:
             L[pre + v] = t(lang, pre + v)
@@ -1064,7 +1069,7 @@ def build_job_search(lang):
     form = (f'<form id="jobsearch" class="card sform" action="" method="get">'
             f'<label>{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}"></label>'
             f'<div class="srow"><label>{esc(t(lang, "f_cat"))}<select name="cat"><option value="">{esc(t(lang, "any"))}</option>{opt(cats, "job_cat_")}</select></label>'
-            f'<label>{esc(t(lang, "f_emp"))}<select name="emp"><option value="">{esc(t(lang, "any"))}</option>{opt(["full_time", "contract", "part_time", "dispatch"], "emp_")}</select></label>'
+            f'<label>{esc(t(lang, "f_emp"))}<select name="emp"><option value="">{esc(t(lang, "any"))}</option>{opt(EMPLOYMENT_TYPES, "emp_")}</select></label>'
             f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "any"))}</option>{opt(REGION_ORDER, "region_")}</select></label>'
             f'<label>{esc(t(lang, "f_pay"))}<select name="pay"><option value="">{esc(t(lang, "any"))}</option>{pays}</select></label>'
             f'<label>{esc(t(lang, "f_sort"))}<select name="sort"><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label></div>'
@@ -1106,7 +1111,8 @@ def build_jobs_city(lang, r, items):
         h1 = t(lang, "jobs_city_h1", city=city) + ("" if n == 1 else f" · {t(lang, 'page_n', n=n)}")
         crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (h1, path)]
         body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="lead">{esc(t(lang, "jobs_count", n=len(items)))}</p>'
-                    f'<p class="note">{esc(t(lang, "job_auto_note"))}</p>')
+                    f'<p class="note">{esc(t(lang, "job_auto_note"))}</p>'
+                    f'<div class="btns"><a class="btn sm" href="/{lang}/jobs/search/?city={r}">{esc(t(lang, "search_city_link"))}</a></div>')
         body += "\n" + band(f'<div class="newslist">{cards}</div><div class="btns">{"".join(nav)}</div>', cls="tint")
         body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
         last = max([j["checked"] for _, j in items], default=None)
