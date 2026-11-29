@@ -21,7 +21,7 @@ nav{display:flex;flex-wrap:wrap;gap:2px}
 nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 11px;border-radius:22px;text-decoration:none;color:var(--ink);font-weight:500;font-size:14.5px}
 nav a[aria-current=page]{background:var(--bay);color:var(--bg)}
 nav .biz{border:1px solid var(--line)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .scene{display:block;width:100%;height:clamp(150px,22vw,260px);background:var(--bayf)}
 h1{font-weight:900;font-size:clamp(30px,4.6vw,48px);line-height:1.1;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
 h2{font-size:clamp(23px,2.8vw,30px);font-weight:900;line-height:1.2;margin:0 0 16px}
@@ -153,7 +153,7 @@ details.lang .short{display:none}
 .pts{margin:10px 0;background:var(--bayf);border:0}.pts>summary{padding:10px 14px;font-size:15px}.pts>div{padding:0 14px 10px;font-size:15px}
 .sform{display:grid;gap:14px;margin-top:18px}
 .sform label{display:grid;gap:4px;font-weight:700;font-size:14.5px}
-.sform input[type=search],.sform select,.contact-form input,.contact-form textarea{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.sform input[type=search],.sform select,.contact-form input,.contact-form textarea{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink)}
 .srow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
 .sform fieldset{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0;display:flex;flex-wrap:wrap;gap:6px 18px}
 .content-search .btns,.contact-form .btns{margin:0}
@@ -201,7 +201,7 @@ html[lang=ja] .hero-intro h1{word-break:keep-all;overflow-wrap:anywhere}
 .hrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:10px}
 .hrow label{display:grid;gap:4px;min-width:0;font-size:14px;font-weight:700}
 .hwide{grid-column:1/-1}
-.hfind input,.hfind select{width:100%;min-width:0;min-height:48px;font:inherit;font-size:16px;font-weight:400;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.hfind input,.hfind select{width:100%;min-width:0;min-height:48px;font:inherit;font-size:16px;font-weight:400;padding:0 10px;border:1px solid var(--soft);border-radius:10px;background:var(--card);color:var(--ink)}
 .hfind .btn{justify-content:center;border:0;cursor:pointer;font:inherit;font-weight:700}
 .hfind-links{display:flex;flex-wrap:wrap;column-gap:16px;margin-top:6px;font-size:14px}
 .hfind-links a{display:inline-flex;align-items:center;min-height:44px}

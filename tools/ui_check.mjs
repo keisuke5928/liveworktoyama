@@ -44,12 +44,12 @@ for (const [w, scheme] of [[375, 'light'], [375, 'dark'], [1280, 'light']]) {
     if (!r || r.status() !== 200) { problems.push(`${u}: HTTP ${r && r.status()}`); continue; }
     if (u.includes('/search/')) await p.waitForTimeout(800);
     const res = await p.evaluate((scheme) => {
-      const out = { over: 0, footerOver: 0, small: [], links: [], contrast: [] };
+      const out = { over: 0, footerOver: 0, small: [], links: [], contrast: [], fieldContrast: [] };
       const de = document.documentElement;
       out.over = de.scrollWidth - de.clientWidth;
       const footerNav = document.querySelector('footer nav');
       if (footerNav) out.footerOver = footerNav.scrollWidth - footerNav.clientWidth;
-      const sel = 'a.btn, button, .chip, header nav a, footer nav a, .hlangs a, .tel, input:not([type=checkbox]):not([type=radio]), select, summary, a.gtile, a.jmini, .chk';
+      const sel = 'a.btn, button, .chip, header nav a, footer nav a, .hlangs a, .tel, input:not([type=checkbox]):not([type=radio]), select, textarea, summary, a.gtile, a.jmini, .chk';
       document.querySelectorAll(sel).forEach(el => {
         const rc = el.getBoundingClientRect();
         if (rc.width && rc.height < 44 && !el.closest('.crumbs')) out.small.push(`${el.tagName.toLowerCase()}.${el.className || ''} "${(el.textContent || '').trim().slice(0, 20)}" ${Math.round(rc.height)}px`);
@@ -58,11 +58,21 @@ for (const [w, scheme] of [[375, 'light'], [375, 'dark'], [1280, 'light']]) {
       // contrast of main text blocks
       const lum = (c) => { const m = c.match(/\d+(\.\d+)?/g); if (!m) return null; const [r, g, b2] = m.slice(0, 3).map(v => { v = v / 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b2; };
       const bgOf = (el) => { while (el) { const c = getComputedStyle(el).backgroundColor; if (c && !c.startsWith('rgba(0, 0, 0, 0)') && c !== 'transparent') return c; el = el.parentElement; } return getComputedStyle(document.body).backgroundColor; };
+      const ratio = (a, b) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+      const fields = '.hfind input, .hfind select, .sform input[type=search], .sform select, .contact-form input, .contact-form textarea';
+      document.querySelectorAll(fields).forEach(el => {
+        if (!el.getBoundingClientRect().width) return;
+        const border = lum(getComputedStyle(el).borderTopColor);
+        const surroundings = lum(bgOf(el.parentElement));
+        if (border == null || surroundings == null) return;
+        const cr = ratio(border, surroundings);
+        if (cr < 3) out.fieldContrast.push(`${el.tagName.toLowerCase()} ${cr.toFixed(1)}:1`);
+      });
       document.querySelectorAll('main p, main li, main h1, main h2, main h3, main a, header a').forEach(el => {
         if (!el.textContent.trim() || !el.getBoundingClientRect().width) return;
         const fg = lum(getComputedStyle(el).color), bg = lum(bgOf(el));
         if (fg == null || bg == null) return;
-        const cr = (Math.max(fg, bg) + 0.05) / (Math.min(fg, bg) + 0.05);
+        const cr = ratio(fg, bg);
         if (cr < 4.5) out.contrast.push(`"${el.textContent.trim().slice(0, 24)}" ${cr.toFixed(1)}:1`);
       });
       return out;
@@ -71,6 +81,7 @@ for (const [w, scheme] of [[375, 'light'], [375, 'dark'], [1280, 'light']]) {
     if (res.over > 0) problems.push(`${u} (${w}px ${scheme}): horizontal scroll +${res.over}px`);
     [...new Set(res.small)].slice(0, 5).forEach(s => problems.push(`${u} (${w}px): small tap target ${s}`));
     [...new Set(res.contrast)].slice(0, 5).forEach(s => problems.push(`${u} (${scheme}): low contrast ${s}`));
+    [...new Set(res.fieldContrast)].slice(0, 5).forEach(s => problems.push(`${u} (${scheme}): low field border contrast ${s}`));
     res.links.forEach(h => seen.add(h.split('#')[0]));
   }
   await p.close();
