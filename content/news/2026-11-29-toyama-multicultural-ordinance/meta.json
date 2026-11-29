@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "updated": "2026-11-29",
+  "category": "news",
+  "region": "toyama",
+  "image": "/img/news/2026-11-29-toyama-multicultural-ordinance.png",
+  "scene": "document",
+  "og_title": [
+    "Toyama's multicultural",
+    "ordinance: where it stands"
+  ],
+  "og_sub": "たぶんか きょうせいの じょうれい",
+  "easy_summary": "とやまけんは、がいこくじんと にほんじんが いっしょに くらす ための じょうれいを かんがえて います。まだ きまって いません。いまの せいかつは かわりません。",
+  "sources": [
+    {
+      "name": {"en": "Toyama Prefecture", "ja": "富山県", "easy": "とやまけん", "vi": "Tỉnh Toyama", "id": "Prefektur Toyama"},
+      "date": "2026-09-14",
+      "note": {"en": "call for public comments on the draft ordinance and basic plan", "ja": "条例素案・基本計画素案に対する意見募集", "easy": "じょうれいの あんに ついて いけんを ききました", "vi": "lấy ý kiến về dự thảo điều lệ và kế hoạch cơ bản", "id": "permintaan pendapat publik tentang rancangan peraturan dan rencana dasar"},
+      "url": "https://www.pref.toyama.jp/140631/comment/publiccomment.html"
+    },
+    {
+      "name": {"en": "Toyama Prefecture: draft ordinance (PDF, Japanese)", "ja": "富山県：条例素案（PDF）", "easy": "とやまけん：じょうれいの あん（PDF）", "vi": "Tỉnh Toyama: dự thảo điều lệ (PDF, tiếng Nhật)", "id": "Prefektur Toyama: rancangan peraturan (PDF, bahasa Jepang)"},
+      "date": "2026-09-14",
+      "url": "https://www.pref.toyama.jp/documents/57058/zyoureisoan.pdf"
+    },
+    {
+      "name": {"en": "Kitanippon Shimbun (webun)", "ja": "北日本新聞（webun）", "easy": "きたにっぽん しんぶん", "vi": "Báo Kitanippon (webun)", "id": "Kitanippon Shimbun (webun)"},
+      "date": "2026-11-28",
+      "note": {"en": "on the largest group in the prefectural assembly asking for a review", "ja": "県議会最大会派が見直しを求める方針", "easy": "けんぎかいの はなし", "vi": "về việc nhóm lớn nhất trong hội đồng tỉnh yêu cầu xem xét lại", "id": "tentang fraksi terbesar di DPRD meminta peninjauan ulang"},
+      "url": "https://webun.jp/articles/-/1137306"
+    }
+  ],
+  "related": [
+    "help-in-your-language",
+    "rights-at-work"
+  ]
+}
