@@ -1233,7 +1233,8 @@ def build_job_search(lang):
                 + f'<div id="jresult-jump" class="btns" hidden><a class="btn sm ghost" href="#jcount">{esc(t(lang, "search_jump_results"))}</a></div>' + form
                 + f'<p class="note">{esc(t(lang, "search_saved_note"))}</p>'
                 + f'<noscript><div class="rule"><p>{esc(t(lang, "search_noscript"))}</p></div><ul class="cols">{cities}</ul></noscript>')
-    body += "\n" + band(f'<p id="jcount" class="note" role="status" tabindex="-1"></p><div id="jresults" class="newslist"></div>'
+    body += "\n" + band(f'<h2>{esc(t(lang, "search_results_heading"))}</h2>'
+                         f'<p id="jcount" class="note" role="status" tabindex="-1"></p><div id="jresults" class="newslist"></div>'
                          f'<div class="btns"><button id="jmore" class="btn sm" type="button" hidden>{esc(t(lang, "show_more"))}</button>'
                          f'<button id="jclear" class="btn sm ghost" type="reset" form="jobsearch" hidden>{esc(t(lang, "reset"))}</button></div>'
                          f'<div id="jerror" hidden><div class="btns"><button id="jretry" class="btn sm" type="button">{esc(t(lang, "jobs_retry"))}</button>'

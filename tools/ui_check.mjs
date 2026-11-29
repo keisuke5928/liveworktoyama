@@ -328,6 +328,11 @@ try {
   if (JSON.stringify(await results.allTextContents()) !== JSON.stringify(['Matching job'])) {
     problems.push('job search: homepage must transfer both city and employment');
   }
+  const resultHeading = entryPage.getByRole('heading', { level: 2, name: 'Search results' });
+  if (!await resultHeading.isVisible() ||
+      !await resultHeading.evaluate(heading => heading.nextElementSibling?.id === 'jcount')) {
+    problems.push('job search: a level-two heading must introduce the results before job titles');
+  }
   const jump = entryPage.getByRole('link', { name: 'Jump to results' });
   await jump.focus();
   await entryPage.keyboard.press('Enter');
