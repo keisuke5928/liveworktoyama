@@ -78,7 +78,7 @@ details.lang{order:3;position:relative;border:0;background:none;margin:0}
 details.lang>summary{list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;font-weight:700;font-size:14px;background:var(--card);white-space:nowrap}
 details.lang>summary::-webkit-details-marker{display:none}
 details.lang>summary svg{width:18px;height:18px;flex:none}
-details.lang ul{position:absolute;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgb(0 0 0 / .14);min-width:220px;z-index:6}
+details.lang ul{position:absolute;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgb(0 0 0 / .14);min-width:220px;max-height:65vh;max-height:65dvh;overflow-y:auto;overscroll-behavior-y:contain;z-index:6}
 details.lang li a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:500}
 details.lang li a:hover{background:var(--bayf)}
 details.lang li a[aria-current]{background:var(--bayf);font-weight:700;color:var(--bay)}
