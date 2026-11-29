@@ -1204,7 +1204,7 @@ def build_job_search(lang):
     keys = ["job_pay", "job_hours", "job_requires", "job_holidays", "job_bonus", "job_housing", "job_posted", "job_employer",
             "job_apply", "job_apply_official", "job_apply_source", "job_foreign_text", "holidays_fmt", "bonus_fmt", "jlpt_fmt",
             "pay_month", "pay_hour", "pay_year", "pay_day", "pay_from", "pay_range", "pay_unknown", "results_n", "show_more",
-            "save", "saved", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
+            "save", "saved", "saved_temporary", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
     L = {k: t(lang, k) for k in keys}
     for pre, vals in (("job_cat_", ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]),
                       ("emp_", EMPLOYMENT_TYPES), ("region_", REGION_ORDER),

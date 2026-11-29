@@ -6,8 +6,28 @@
   var clear = document.getElementById('jclear'), error = document.getElementById('jerror');
   var retry = document.getElementById('jretry'), ready = false;
   var KEY = 'lwt-saved-jobs', PAGE = 30, shown = 0, list = [], all = [];
-  function saved() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
-  function setSaved(a) { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {} }
+  var temporarySaved = null;
+  function saved() {
+    if (temporarySaved) return temporarySaved.slice();
+    try {
+      var stored = JSON.parse(localStorage.getItem(KEY) || '[]');
+      return Array.isArray(stored) ? stored.filter(function (id) { return typeof id === 'string'; }) : [];
+    } catch (_) {
+      return [];
+    }
+  }
+  function setSaved(ids) {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(ids));
+      temporarySaved = null;
+    } catch (_) {
+      temporarySaved = ids;
+    }
+  }
+  function saveLabel(on) {
+    if (!on) return '☆ ' + L.save;
+    return '★ ' + (temporarySaved ? L.saved_temporary : L.saved);
+  }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
   function safeUrl(u) {
     if (typeof u !== 'string' || !/^https?:\/\/[^/]/i.test(u) || /[\x00-\x20\x7f\\]/.test(u)) return '';
@@ -53,7 +73,7 @@
     if (j.o) h += '<a class="btn sm" data-apply="official" href="' + esc(j.o) + '" target="_blank" rel="noopener nofollow">' + esc(L.job_apply_official) + '</a>';
     if (j.u) h += '<a class="btn sm' + (j.o ? ' ghost' : '') + '" data-apply="source" href="' + esc(j.u) + '" target="_blank" rel="noopener nofollow">' + esc(j.o ? L.job_apply_source : L.job_apply) + '</a>';
     h += '<p class="vnote">' + esc(L.visa_check) + ' <a href="/' + C.lang + '/guides/changing-jobs/">' + esc(L.visa_check_link) + '</a></p>';
-    h += '<button type="button" class="btn sm ghost save" data-id="' + esc(j.id) + '" aria-pressed="' + sv + '">' + (sv ? '★ ' + esc(L.saved) : '☆ ' + esc(L.save)) + '</button></div></article>';
+    h += '<button type="button" class="btn sm ghost save" data-id="' + esc(j.id) + '" aria-pressed="' + sv + '">' + esc(saveLabel(sv)) + '</button></div></article>';
     return h;
   }
   function monthly(j) { var p = j.p || {}; if (p.per === 'month') return p.max || p.min || 0; if (p.per === 'year') return (p.max || p.min || 0) / 12; return 0; }
@@ -139,7 +159,7 @@
       cnt.focus();
       return;
     }
-    var on = i < 0; b.setAttribute('aria-pressed', on); b.textContent = on ? '★ ' + L.saved : '☆ ' + L.save;
+    var on = i < 0; b.setAttribute('aria-pressed', on); b.textContent = saveLabel(on);
   });
   function loadJobs() {
     if (document.activeElement === retry) cnt.focus();

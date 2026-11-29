@@ -204,6 +204,51 @@ try {
   await sortPage.close();
 }
 
+for (const denyWrites of [false, true]) {
+  const savedPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+  try {
+    await savedPage.route('**/data/jobs.json*', route => route.fulfill({ json: [{
+      id: 'saved-fixture', k: 'c', c: 'other', r: 'toyama_city', m: 'part_time',
+      e: 'Test Company', t: { en: 'Saved fixture' }, u: 'https://example.com/jobs',
+    }] }));
+    await savedPage.addInitScript(deny => {
+      const key = 'lwt-saved-jobs';
+      if (!deny) {
+        if (localStorage.getItem(key) === null) localStorage.setItem(key, '{}');
+        return;
+      }
+      const setItem = Storage.prototype.setItem;
+      Storage.prototype.setItem = function (name, value) {
+        if (name === key) throw new DOMException('Storage denied', 'QuotaExceededError');
+        return setItem.call(this, name, value);
+      };
+    }, denyWrites);
+    await savedPage.goto(BASE + '/en/jobs/search/');
+    const save = savedPage.locator('button.save');
+    await save.click({ timeout: 5000 });
+    await savedPage.locator('#jobsearch [name="saved"]').check();
+    await save.waitFor({ timeout: 5000 });
+    if (await save.getAttribute('aria-pressed') !== 'true' ||
+        await save.textContent() !== (denyWrites ? '★ Saved on this page only' : '★ Saved')) {
+      problems.push('saved jobs: saving must work with old data and indicate temporary saving when storage is blocked');
+    }
+    if (!denyWrites) {
+      await savedPage.reload();
+      if (await save.getAttribute('aria-pressed') !== 'true') {
+        problems.push('saved jobs: saved listings must stay available after reload when storage is available');
+      }
+    }
+    await save.click();
+    if (await save.count() !== 0 || !await savedPage.locator('#jcount:focus').count()) {
+      problems.push('saved jobs: unsaving in the saved-only view must remove the listing and focus the result count');
+    }
+  } catch (error) {
+    problems.push(`saved jobs: ${error.message}`);
+  } finally {
+    await savedPage.close();
+  }
+}
+
 const entryPage = await b.newPage({ viewport: { width: 375, height: 800 } });
 try {
   const job = { k: 'c', c: 'other', r: 'toyama_city', m: 'part_time',
