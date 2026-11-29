@@ -44,9 +44,11 @@ for (const [w, scheme] of [[375, 'light'], [375, 'dark'], [1280, 'light']]) {
     if (!r || r.status() !== 200) { problems.push(`${u}: HTTP ${r && r.status()}`); continue; }
     if (u.includes('/search/')) await p.waitForTimeout(800);
     const res = await p.evaluate((scheme) => {
-      const out = { over: 0, small: [], links: [], contrast: [] };
+      const out = { over: 0, footerOver: 0, small: [], links: [], contrast: [] };
       const de = document.documentElement;
       out.over = de.scrollWidth - de.clientWidth;
+      const footerNav = document.querySelector('footer nav');
+      if (footerNav) out.footerOver = footerNav.scrollWidth - footerNav.clientWidth;
       const sel = 'a.btn, button, .chip, header nav a, footer nav a, .hlangs a, .tel, input:not([type=checkbox]):not([type=radio]), select, summary, a.gtile, a.jmini, .chk';
       document.querySelectorAll(sel).forEach(el => {
         const rc = el.getBoundingClientRect();
@@ -65,6 +67,7 @@ for (const [w, scheme] of [[375, 'light'], [375, 'dark'], [1280, 'light']]) {
       });
       return out;
     }, scheme);
+    if (res.footerOver > 1) problems.push(`${u} (${w}px): footer links overflow`);
     if (res.over > 0) problems.push(`${u} (${w}px ${scheme}): horizontal scroll +${res.over}px`);
     [...new Set(res.small)].slice(0, 5).forEach(s => problems.push(`${u} (${w}px): small tap target ${s}`));
     [...new Set(res.contrast)].slice(0, 5).forEach(s => problems.push(`${u} (${scheme}): low contrast ${s}`));
@@ -175,6 +178,38 @@ try {
   problems.push(`job search entry points: ${error.message}`);
 } finally {
   await entryPage.close();
+}
+const keyboardPage = await b.newPage({ viewport: { width: 375, height: 800 }, javaScriptEnabled: false });
+try {
+  for (const url of ['/en/news/', '/en/guides/', '/en/jobs/', '/en/students/', '/business/', '/partners/', '/about/', '/my/']) {
+    await keyboardPage.goto(BASE + url);
+    await keyboardPage.keyboard.press('Tab');
+    await keyboardPage.keyboard.press('Enter');
+    if (!await keyboardPage.locator('#main:focus').count()) problems.push(`${url}: skip link must focus main content`);
+  }
+} finally {
+  await keyboardPage.close();
+}
+
+const languagePage = await b.newPage();
+try {
+  await languagePage.goto(BASE + '/en/jobs/search/?city=toyama_city&emp=part_time');
+  await languagePage.locator('details.lang summary').click();
+  await languagePage.locator('details.lang a[data-lang="ja"]').click();
+  const jobForm = languagePage.locator('#jobsearch');
+  if (new URL(languagePage.url()).pathname !== '/ja/jobs/search/' ||
+      await jobForm.locator('[name="city"]').inputValue() !== 'toyama_city' ||
+      await jobForm.locator('[name="emp"]').inputValue() !== 'part_time') {
+    problems.push('job search: switching languages must retain search conditions');
+  }
+  await jobForm.locator('[name="emp"]').selectOption('full_time');
+  await languagePage.locator('details.lang summary').click();
+  const next = new URL(await languagePage.locator('details.lang a[data-lang="en"]').getAttribute('href'));
+  if (next.searchParams.get('emp') !== 'full_time') problems.push('job search: language links must track changed conditions');
+} catch (error) {
+  problems.push(`job search language switching: ${error.message}`);
+} finally {
+  await languagePage.close();
 }
 await b.close(); srv.close();
 console.log(`UI check: ${pages.length} pages x 3 views, ${seen.size} internal links`);
