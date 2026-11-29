@@ -20,7 +20,9 @@ Mùa đông ở Toyama không lạnh như Hokkaido, nhưng ẩm ướt, nhiều 
 3. Đừng tự leo lên mái nhà để dọn tuyết một mình. Hãy hỏi chủ nhà hoặc công ty.
 
 ## Làm sao để ống nước không bị đóng băng?
-1. Khi dự báo nhiệt độ từ âm 4 độ trở xuống, hãy để vòi nước chảy một dòng rất nhỏ qua đêm.
+1. Theo TP. Toyama, khi nhiệt độ từ âm 3 độ trở xuống, ống nước dễ bị đóng băng và vỡ. Những đêm như vậy, hãy để vòi nước chảy một dòng rất nhỏ.
 2. Quấn ống nước ở ngoài trời hoặc chỗ lạnh bằng vải hoặc vật liệu cách nhiệt.
 3. Nếu ống bị đóng băng, đừng đổ nước sôi vì ống có thể vỡ. Làm ấm từ từ bằng nước ấm hoặc chờ tan.
-4. Nếu bị rò nước, khóa van chính và báo chủ nhà, công ty hoặc cơ quan cấp nước của thành phố.
+4. Nếu bị rò nước, khóa van chặn (shisuisen) trong hộp đồng hồ nước và báo chủ nhà hoặc công ty. Việc sửa chữa do thợ được thành phố chỉ định làm (có tính phí).
++++ links
+- [Phòng ngừa ống nước đóng băng và vỡ, Kouhou Toyama 5/12/2024 (TP. Toyama, PDF, tiếng Nhật)](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/016/323/kouhou0472-p08-11.pdf)

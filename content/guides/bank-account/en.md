@@ -19,8 +19,16 @@ You need a bank account to receive your salary and pay rent, phone and utility b
 1. Never sell, lend or give your bank account, cash card or PIN to anyone, even when you leave Japan. It is a crime in Japan and your account can be used for fraud.
 2. When you leave Japan, close your accounts at the bank.
 
+## What must I tell my bank?
+1. Tell your bank right away when your address, period of stay, status of residence or workplace changes, and when you apply to renew or change your status.
+2. If you do not tell the bank, or do not do what the bank asks, you may not be able to use your account.
+3. The bank may also contact you to check your details. Please answer.
+
 ## How can I send money to my home country safely?
 1. Use a bank or a registered money transfer company. Check the fee and the exchange rate before you send.
 2. You may need to show your residence card and My Number when you send money abroad.
 3. Never use an unregistered "underground bank" (chika ginko). It is illegal, and both the sender and the operator can be arrested.
 4. Be careful of people who ask you to receive or send money for them. Your account can be used for crime.
++++ links
+- [Guidebook on Living and Working, Chapter 12, 3-5 Bank accounts (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Living in Japan: How to Open a Bank Account and Send Money, 15 languages (Financial Services Agency)](https://www.fsa.go.jp/en/user/livinginjapan.html)

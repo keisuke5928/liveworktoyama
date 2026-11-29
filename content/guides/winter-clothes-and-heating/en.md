@@ -20,7 +20,9 @@ Toyama winters are not as cold as Hokkaido, but they are wet, snowy and dark ear
 3. Do not climb on the roof to clear snow alone. Ask your landlord or company.
 
 ## How do I stop water pipes from freezing?
-1. When the forecast says minus 4 degrees or colder, leave a tap running with a very thin stream of water overnight.
+1. Toyama City says pipes can freeze and burst at minus 3 degrees or colder. On such nights, leave a tap running with a very thin stream of water.
 2. Wrap pipes that are outside or in a cold place with cloth or insulation.
 3. If a pipe is frozen, do not pour boiling water on it. It can break. Warm it slowly with lukewarm water or wait.
-4. If water leaks, close the main valve and call your landlord, company or the city water office.
+4. If water leaks, close the stopcock (shisuisen) in the water meter box and call your landlord or company. Repairs are done by a plumber approved by the city (you pay).
++++ links
+- [Preventing frozen and burst water pipes, Kouhou Toyama, December 5, 2024 (Toyama City, PDF, Japanese)](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/016/323/kouhou0472-p08-11.pdf)

@@ -19,8 +19,16 @@ Bạn cần tài khoản ngân hàng để nhận lương và trả tiền nhà,
 1. Không bao giờ bán, cho mượn hoặc cho người khác tài khoản, thẻ rút tiền hay mã PIN, kể cả khi về nước. Ở Nhật đây là tội phạm, và tài khoản có thể bị dùng để lừa đảo.
 2. Khi về nước, hãy đóng tài khoản ở ngân hàng.
 
+## Phải báo cho ngân hàng những gì?
+1. Hãy báo ngay cho ngân hàng khi địa chỉ, thời hạn lưu trú, tư cách lưu trú hoặc nơi làm việc thay đổi, và khi bạn nộp đơn gia hạn hoặc đổi tư cách lưu trú.
+2. Nếu không báo, hoặc không làm theo yêu cầu của ngân hàng, bạn có thể không dùng được tài khoản.
+3. Ngân hàng cũng có thể liên lạc để kiểm tra thông tin của bạn. Hãy trả lời.
+
 ## Gửi tiền về nước an toàn như thế nào?
 1. Dùng ngân hàng hoặc công ty chuyển tiền đã đăng ký. Kiểm tra phí và tỷ giá trước khi gửi.
 2. Khi chuyển tiền ra nước ngoài, có thể phải xuất trình thẻ lưu trú và số My Number.
 3. Tuyệt đối không dùng "ngân hàng ngầm" (chika ginko) không đăng ký. Đó là phạm pháp, cả người gửi và người điều hành đều có thể bị bắt.
 4. Cẩn thận với người nhờ bạn nhận hoặc chuyển tiền giúp họ. Tài khoản của bạn có thể bị dùng để phạm tội.
++++ links
+- [Sổ tay sinh hoạt và làm việc, Chương 12, 3-5 Tài khoản ngân hàng (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Cách dùng tài khoản ngân hàng và chuyển tiền khi sống ở Nhật, tiếng Việt (Cơ quan Dịch vụ Tài chính, PDF)](https://www.fsa.go.jp/user/07.vietnamese_2024.pdf)
