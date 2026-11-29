@@ -1150,6 +1150,7 @@ def build_jobs(lang):
     total = len(JOBS) + len(AUTO_JOBS)
     body = band(f'<h1>{esc(t(lang, "jobs_h1"))}</h1>\n<p class="lead">{esc(t(lang, "jobs_lead"))}</p>'
                 + f'<div class="btns"><a class="btn" href="/{lang}/jobs/search/">{esc(t(lang, "search_link"))}</a>'
+                + f'<a class="btn ghost" href="/{lang}/jobs/search/?saved=1">{esc(t(lang, "saved_jobs_link"))}</a>'
                 + (f'<a class="btn ghost" href="/{lang}/employers/">{esc(t(lang, "employers_link"))}</a>' if EMPLOYERS or COMPANIES else "") + "</div>")
     inner = ""
     if total:
@@ -1205,7 +1206,7 @@ def build_job_search(lang):
     keys = ["job_pay", "job_hours", "job_requires", "job_holidays", "job_bonus", "job_housing", "job_posted", "job_employer",
             "job_apply", "job_apply_official", "job_apply_source", "job_foreign_text", "holidays_fmt", "bonus_fmt", "jlpt_fmt",
             "pay_month", "pay_hour", "pay_year", "pay_day", "pay_from", "pay_range", "pay_unknown", "results_n", "show_more",
-            "save", "saved", "saved_temporary", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
+            "save", "saved", "saved_temporary", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
     L = {k: t(lang, k) for k in keys}
     for pre, vals in (("job_cat_", ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]),
                       ("emp_", EMPLOYMENT_TYPES), ("region_", REGION_ORDER),
