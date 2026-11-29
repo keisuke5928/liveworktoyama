@@ -153,10 +153,15 @@ details.lang .short{display:none}
 .pts{margin:10px 0;background:var(--bayf);border:0}.pts>summary{padding:10px 14px;font-size:15px}.pts>div{padding:0 14px 10px;font-size:15px}
 .sform{display:grid;gap:14px;margin-top:18px}
 .sform label{display:grid;gap:4px;font-weight:700;font-size:14.5px}
-.sform input[type=search],.sform select{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.sform input[type=search],.sform select,.contact-form input,.contact-form textarea{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 .srow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
 .sform fieldset{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0;display:flex;flex-wrap:wrap;gap:6px 18px}
-.content-search .btns{margin:0}
+.content-search .btns,.contact-form .btns{margin:0}
+.contact-form p{margin:0}
+.contact-form[hidden]+p{margin-top:16px}
+.contact-message{display:grid;gap:6px}
+.contact-form textarea{padding:8px 12px;resize:vertical}
+.contact-form input,.contact-form textarea,.contact-form select{font-size:16px}
 .content-search [data-search-example]{cursor:pointer;font:inherit;font-size:14px;text-align:start}
 .content-search input[type=search]{font-size:16px}
 .sform .content-type{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:12px;cursor:pointer}

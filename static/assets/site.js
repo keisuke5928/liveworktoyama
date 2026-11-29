@@ -53,6 +53,52 @@
     showTopic();
     newsFilter.hidden = false;
   }
+  var contact = document.querySelector('[data-contact-form]');
+  if (contact) {
+    var contactType = contact.querySelector('select');
+    var organization = contact.querySelector('input');
+    var message = contact.querySelector('#contact-message');
+    var contactStatus = contact.querySelector('[role="status"]');
+    var copyField = contact.querySelector('[data-contact-copy]');
+    var copyText = copyField.querySelector('textarea');
+    var contactEmail = document.querySelector('[data-contact-email]');
+    message.addEventListener('input', function () { message.setCustomValidity(''); });
+    contact.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      contactStatus.textContent = '';
+      copyField.hidden = true;
+      var text = message.value.trim();
+      if (!text) {
+        message.setCustomValidity('お問い合わせ内容を入力してください。');
+        message.reportValidity();
+        return;
+      }
+      var subject = '【Live & Work Toyama】' + contactType.value;
+      var org = organization.value.trim();
+      var body = (org ? '企業・団体名：' + org + '\n\n' : '') + text;
+      if (e.submitter && e.submitter.value === 'copy') {
+        var draft = '件名：' + subject + '\n\n' + body;
+        try {
+          await navigator.clipboard.writeText(draft);
+          contactStatus.textContent = '件名と本文をコピーしました。';
+        } catch (_) {
+          copyText.value = draft;
+          copyField.hidden = false;
+          copyText.focus();
+          copyText.select();
+          contactStatus.textContent = '選択した件名と本文をコピーしてください。';
+        }
+        return;
+      }
+      var mail = document.createElement('a');
+      var url = new URL(contactEmail.href);
+      var query = new URLSearchParams({ subject: subject, body: body.replace(/\r?\n/g, '\r\n') });
+      url.search = query.toString().replace(/\+/g, '%20');
+      mail.href = url.href;
+      mail.click();
+    });
+    contact.hidden = false;
+  }
   var btn = document.querySelector('button[data-copy]');
   if (btn && navigator.clipboard && navigator.clipboard.writeText) {
     var field = document.querySelector('[data-copy-field]');

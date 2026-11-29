@@ -54,7 +54,38 @@ crumb: 企業のみなさまへ
     <details><summary>1名だけの採用でも頼めますか？</summary><div><p>はい。3万円（税抜）のお試しプランから始められます。</p></div></details>
     <details><summary>外国人を雇うのは初めてです。</summary><div><p>受け入れ準備セットで、生活ガイドや社内ルールの多言語資料をご用意できます。通訳とあわせて、入社時の説明もお手伝いします。</p></div></details>
 </div></div>
-<div class="band tint" id="contact-biz"><div class="wrap grid">
+<div class="band tint"><div class="wrap grid">
     <div class="card"><h2>運営者</h2><p><b>Oiyo（おいよ）</b><br>富山県</p><ul><li>観光・宿泊業界の人材サービス会社で、ホテル・旅館など100社以上の採用を担当</li><li>メーカーの海外営業として、米国・メキシコ・東南アジアの取引先を担当</li><li>英語での面接・コミュニケーションに対応</li></ul></div>
-    <div class="card"><h2>お問い合わせ・無料ヒアリングのご予約</h2><p>お問い合わせはメールで受け付けます。</p><p><a class="btn" data-cta="biz_mail" href="mailto:info@liveworktoyama.com?subject=%E3%80%90Live%20%26%20Work%20Toyama%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">info@liveworktoyama.com</a></p><p class="note">会社名、ご担当者名、ご相談の内容（採用したい職種・人数・時期など）をお書きください。無料ヒアリングの日程を返信でご案内します。求職者の方からの応募はお受けしていません。各求人の元のページからご応募ください。</p><p class="note">「おいよ」は富山の東部などで使われてきた、相手の話に「そうそう、そうなんだよ」と共感する言葉です。外国人材と企業、地域が「おいよ」と頷き合える関係をつくりたいと考えています。</p></div>
+    <div class="card" id="contact-biz">
+      <h2>お問い合わせ・無料ヒアリングのご予約</h2>
+      <form class="sform contact-form" data-contact-form aria-describedby="contact-instructions" hidden>
+        <p class="note" id="contact-instructions">入力した内容からメールの下書きを作ります。開いたメールアプリで内容を確認して送信してください。</p>
+        <label>お問い合わせの種類（必須）
+          <select required>
+            <option value="">選択してください</option>
+            <option>外国人材の採用・受け入れの相談</option>
+            <option>学校・自治体との連携の相談</option>
+            <option>掲載内容の修正・削除</option>
+            <option>サイトへのご意見・その他</option>
+          </select>
+        </label>
+        <label>企業・団体名（任意）<input type="text" autocomplete="organization" maxlength="100"></label>
+        <div class="contact-message">
+          <label for="contact-message">お問い合わせ内容（必須）</label>
+          <p class="note" id="contact-message-help">採用のご相談は職種・人数・時期を、掲載内容の修正は対象ページのURLを添えてください。500文字まで入力できます。</p>
+          <textarea id="contact-message" rows="5" required maxlength="500" aria-describedby="contact-message-help"></textarea>
+        </div>
+        <div>
+          <div class="btns">
+            <button class="btn" type="submit">メールの下書きを開く</button>
+            <button class="btn ghost" type="submit" value="copy">ウェブメール用にコピー</button>
+          </div>
+          <p class="note" role="status"></p>
+        </div>
+        <label data-contact-copy hidden>コピー用の件名と本文<textarea readonly rows="5"></textarea></label>
+      </form>
+      <p class="note">直接メールを送る場合は <a data-cta="biz_mail" data-contact-email href="mailto:info@liveworktoyama.com?subject=%E3%80%90Live%20%26%20Work%20Toyama%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">info@liveworktoyama.com</a> までご連絡ください。無料ヒアリングの日程は返信でご案内します。</p>
+      <p class="note">求職者の方からの応募はお受けしていません。各求人の元のページからご応募ください。</p>
+      <p class="note">「おいよ」は富山の東部などで使われてきた、相手の話に「そうそう、そうなんだよ」と共感する言葉です。外国人材と企業、地域が「おいよ」と頷き合える関係をつくりたいと考えています。</p>
+    </div>
 </div></div>
