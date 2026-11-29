@@ -26,7 +26,13 @@ Your pay slip (kyuyo meisaisho) shows what you earned and what was taken out. Ke
 2. It applies to all workers, including part-time workers, technical intern trainees and foreign workers.
 3. Example: 8 hours a day for 21 days is 168 hours, so the minimum is about 188,000 yen a month before deductions.
 4. If your hourly pay is lower, ask your company or a labor consultation corner.
+## What happens to resident tax if I leave my job?
+1. While you work, your company takes resident tax from your pay every month from June to the next May (tokubetsu choshu).
+2. If you leave your job, you usually pay the rest yourself with payment slips from the city (futsu choshu). In Toyama City this is in 4 parts: June, August, October and January.
+3. Resident tax is charged by the city where you lived on January 1. Questions in Toyama City: Citizens Tax Section 076-443-2031.
+
 +++ links
 - [Phone lines for foreign workers (MHLW, PDF)](https://www.mhlw.go.jp/content/001708139.pdf)
 - [Guidebook on Living and Working, Chapters 3, 6 and 7 (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Toyama minimum wage (Toyama Labour Bureau)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/news_topics/oshirase/_120032/R8saichin_toushin_00012.html)
+- [Ordinary and special collection of resident tax (Toyama City, Japanese)](https://www.city.toyama.lg.jp/faq/1008447/1009953/1009429.html)

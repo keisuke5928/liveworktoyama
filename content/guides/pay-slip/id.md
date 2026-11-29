@@ -26,7 +26,13 @@ Slip gaji (kyuyo meisaisho) menunjukkan berapa yang Anda dapat dan apa saja yang
 2. Berlaku untuk semua pekerja, termasuk paruh waktu, peserta magang teknis, dan pekerja asing.
 3. Contoh: 8 jam × 21 hari = 168 jam, jadi minimal sekitar 188.000 yen per bulan sebelum potongan.
 4. Jika upah per jam Anda lebih rendah, tanyakan ke perusahaan atau pojok konsultasi tenaga kerja.
+## Bagaimana pajak penduduk jika saya berhenti kerja?
+1. Selama bekerja, perusahaan memotong pajak penduduk dari gaji setiap bulan dari Juni sampai Mei tahun berikutnya (tokubetsu choshu).
+2. Jika berhenti kerja, biasanya Anda membayar sisanya sendiri dengan slip pembayaran dari kota (futsu choshu). Di Kota Toyama dibagi 4 kali: Juni, Agustus, Oktober, dan Januari.
+3. Pajak penduduk dikenakan oleh kota tempat Anda tinggal pada 1 Januari. Pertanyaan di Kota Toyama: Bagian Pajak Warga 076-443-2031.
+
 +++ links
 - [Layanan telepon untuk pekerja asing (Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, PDF)](https://www.mhlw.go.jp/content/001708139.pdf)
 - [Buku panduan hidup dan bekerja, Bab 3, 6, dan 7 (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Upah minimum Toyama (Biro Tenaga Kerja Toyama)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/news_topics/oshirase/_120032/R8saichin_toushin_00012.html)
+- [Penagihan biasa dan khusus pajak penduduk (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/faq/1008447/1009953/1009429.html)
