@@ -635,8 +635,7 @@ try {
       writeText: async () => { throw new Error('Clipboard unavailable'); },
     } });
   });
-  await contactPage.goto(BASE + '/about/');
-  await contactPage.getByRole('link', { name: '問い合わせフォーム' }).click();
+  await contactPage.goto(BASE + '/business/#contact-biz');
   const form = contactPage.locator('#contact-biz form');
   const openDraft = form.getByRole('button', { name: 'メールの下書きを開く' });
   const select = form.getByLabel('お問い合わせの種類（必須）');
@@ -703,6 +702,22 @@ try {
   const unrelatedDraft = new URL(await contactPage.evaluate(() => window.contactDraft));
   if (await planField.isVisible() || unrelatedDraft.searchParams.get('body').includes('相談したいプラン：')) {
     problems.push('contact form: unrelated inquiries must hide and omit the plan');
+  }
+  const entries = [
+    ['/partners/', '学校・自治体との連携を相談する', '学校・自治体との連携の相談'],
+    ['/about/', '掲載内容の修正・削除を依頼する', '掲載内容の修正・削除'],
+    ['/about/', '意見・苦情を送る', 'サイトへのご意見・その他'],
+  ];
+  for (const [path, label, expected] of entries) {
+    await contactPage.goto(BASE + path);
+    await contactPage.getByRole('link', { name: label, exact: true }).click();
+    await form.waitFor();
+    if (new URL(contactPage.url()).hash !== '#contact-biz' ||
+        await select.inputValue() !== expected || await planField.isVisible()) {
+      problems.push(`contact form: ${label} must preselect its category`);
+    }
+    await select.selectOption({ label: hiringCategory });
+    if (!await planField.isVisible()) problems.push('contact form: the preselected category must remain editable');
   }
 } catch (error) {
   problems.push(`contact form: ${error.message}`);
