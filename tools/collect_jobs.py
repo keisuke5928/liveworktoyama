@@ -155,14 +155,38 @@ def grab(t, rx, n=1):
     return m.group(n) if m else ""
 
 
+def qualification_flags(field):
+    """Record only explicit absence of requirements in a qualifications field."""
+    value = re.sub(r"\s+", "", field).strip(":：。")
+    if re.fullmatch(r"(?:(?:免許・資格|資格・免許|免許及び資格|免許および資格)[:：]?)?(?:不問|なし|不要)", value):
+        return {"qualifications_not_required": True, "driver_license_not_required": True}
+    if re.fullmatch(r"(?:普通自動車)?運転免許(?:は|[:：])?(?:不要|不問|必要ありません)", value):
+        return {"driver_license_not_required": True}
+    return {}
+
+
 def parse_detail(page):
     t = flat(page)
     a = t.find("仕事内容")
     end = t.find("この求人に似た")
     t = t[a:end if end > a else a + 8000]
-    need = grab(t, r"【必要な免許・資格】(.*?)(?:【|雇用形態)") + " " + grab(t, r"【必要な経験等】(.*?)(?:【|雇用形態)")
-    req = " ".join([need, grab(t, r"応募資格(.*?)雇用形態")])
+    licenses = grab(t, r"【必要な免許・資格】(.*?)(?:【|雇用形態)")
+    experience = grab(t, r"【必要な経験等】(.*?)(?:【|雇用形態)")
+    application = grab(t, r"応募資格(.*?)雇用形態")
+    req = " ".join((licenses, experience, application))
     quals = [k for k, rx in QUALS if re.search(rx, req)]
+    flags = qualification_flags(licenses)
+    if not licenses and re.search(r"資格|免許", application):
+        flags = qualification_flags(application)
+    if flags.get("qualifications_not_required") and any(q != "pc" for q in quals):
+        flags = {}
+    elif flags.get("driver_license_not_required"):
+        # The label itself can contain a license name. Reject conflicting text elsewhere.
+        other_fields = experience + " " + application if licenses else experience
+        if any(k.startswith("license") and re.search(rx, other_fields) for k, rx in QUALS):
+            flags = {}
+        else:
+            quals = [q for q in quals if not q.startswith("license")]
     body = t[:t.find("会社概要")] if "会社概要" in t else t
     fmention = bool(re.search(r"外国(?!人積極採用)", body))
     jlpt = grab(body, r"(?:日本語能力試験|JLPT)[^N]{0,12}(N[1-5])") or (grab(body, r"(N[1-5])以上") if fmention else "")
@@ -170,6 +194,7 @@ def parse_detail(page):
     bonus = re.search(r"賞与：あり（前年度実績 年(\d+)回 計 ([\d.]+)ヶ月分）", t)
     d = {
         "quals": quals,
+        **flags,
         "age": grab(t, r"【年齢制限、該当事由】\s*(\S+?)(?:、|\s)"),
         "holidays": int(grab(t, r"年間休日数：(\d+)日") or 0) or None,
         "weekly2": grab(t, r"週休二日制：(\S+)"),

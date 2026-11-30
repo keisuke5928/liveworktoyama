@@ -63,7 +63,18 @@
     rows.push([L.job_employer, typeof j.es === 'string' && /^[a-z0-9-]+$/.test(j.es) ? '<a href="/' + lang + '/employers/' + esc(j.es) + '/" lang="ja">' + esc(j.e) + '</a>' : esc(j.e)]);
     rows.push([L.job_pay, esc(pay(j))]);
     if (j.h) rows.push([L.job_hours, esc(j.h)]);
-    if (j.q && j.q.length) rows.push([L.job_requires, esc(j.q.map(function (q) { return L['q_' + q]; }).join(', '))]);
+    var known = j.q || [];
+    var qualifications = known.map(function (q) { return L['q_' + q]; });
+    if (j.nq === true) qualifications.unshift(L.opt_noqual);
+    else if (!known.some(function (q) { return q !== 'pc'; })) qualifications.unshift(L.job_qualifications_unknown);
+    if (j.nd === true && j.nq !== true) qualifications.push(L.opt_nolicense);
+    var qualificationSource = safeUrl(j.qs);
+    var qualificationDetails = esc(qualifications.join(' · '));
+    if (qualificationSource) {
+      qualificationDetails += ' · <a href="' + esc(qualificationSource) + '" target="_blank" rel="noopener noreferrer">' +
+        esc(L.job_qualification_source) + '</a>';
+    }
+    rows.push([L.job_qualifications, qualificationDetails]);
     if (j.jl) rows.push([L.job_japanese, esc(f('jlpt_fmt', {lv: j.jl}))]);
     if (j.hol) rows.push([L.job_holidays, esc(f('holidays_fmt', {n: j.hol}))]);
     if (j.b) rows.push([L.job_bonus, esc(f('bonus_fmt', {n: j.b}))]);
@@ -93,8 +104,8 @@
       if (city && j.r !== city) return false;
       if (pmin && monthly(j) < pmin) return false;
       if (get('housing') && !j.hs) return false;
-      if (get('nolicense') && (j.q || []).some(function (x) { return /^license/.test(x); })) return false;
-      if (get('noqual') && (j.q || []).some(function (x) { return x !== 'pc'; })) return false;
+      if (get('nolicense') && j.nd !== true && j.nq !== true) return false;
+      if (get('noqual') && j.nq !== true) return false;
       if (get('hol120') && !(j.hol >= 120)) return false;
       if (get('bonus') && !j.b) return false;
       if (get('foreign') && !j.ft) return false;
