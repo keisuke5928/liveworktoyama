@@ -15,6 +15,9 @@
   "hours": {"en": "...", "ja": "..."},    // 任意
   "japanese": "n3",                       // not_required / basic / n4 / n3 / n2 / n1 / daily / unknown
   "housing": "dorm",                      // dorm / support / none / unknown
+  "qualifications_not_required": true,    // 任意。元の求人票で免許・資格全般が不要と確認できた場合だけ true
+  "driver_license_not_required": true,    // 任意。元の求人票で運転免許が不要と確認できた場合だけ true
+  "qualification_source": "https://...", // 任意。上記の確認に別の求人票を使った場合、そのURL
   "visa": {"en": "...", "ja": "..."},     // 任意。求人に書かれている在留資格だけ
   "foreign_welcome": {"en": "...", "ja": "求人に「外国籍の方歓迎」と記載"},   // 根拠（どこにどう書かれていたか）
   "summary": {"en": "...", "easy": "...", "ja": "...", "vi": "...", "id": "..."},
@@ -31,4 +34,5 @@
 ```
 
 出典は企業の採用ページ、ハローワーク、求人サイト（2026-11-26 オーナー指示）。文章はコピーせず要約し、元の求人へのリンクを必ず付ける。
+資格欄が未記載の場合や「未経験可」の求人では、不要のフラグを省略する。自動収集の詳細データでも同じフラグを使い、既存データで確認できない条件は求人検索で「未確認」と表示する。
 求人を出している企業は `content/employers/<slug>.json` に企業紹介を作り、求人の `employer_id` にその slug を入れる（形式は既存のファイルを参照）。

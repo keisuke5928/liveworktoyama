@@ -1273,13 +1273,25 @@ def build_jobs(lang):
             build_jobs_city(lang, r, items)
 
 
+def job_qualification_flags(data):
+    flags = {}
+    if data.get("qualifications_not_required") is True:
+        flags["nq"] = True
+    if data.get("driver_license_not_required") is True:
+        flags["nd"] = True
+    source = web_url(data.get("qualification_source"))
+    if flags and source:
+        flags["qs"] = source
+    return flags
+
+
 def job_index():
     """Compact, language-neutral data for the job search page."""
     rows = []
     for j in JOBS:
         rows.append({"id": j["id"], "k": "c", "t": j["title"], "e": pick(j["employer"], "ja"), "es": j.get("employer_id", ""),
                      "r": j["region"], "c": j["category"], "m": j["employment"], "p": j.get("pay") or {},
-                     "q": [], "hol": None, "b": None, "hs": 1 if j.get("housing") in ("dorm", "support") else 0,
+                     "q": [], **job_qualification_flags(j), "hol": None, "b": None, "hs": 1 if j.get("housing") in ("dorm", "support") else 0,
                      "ft": 1 if j.get("japanese") == "n2" or "本文" in pick(j["foreign_welcome"], "ja") or "記載" in pick(j["foreign_welcome"], "ja") else 0,
                      "jl": "", "pub": j.get("first_listed"), "u": web_url(j["source_url"]), "o": web_url(j.get("official_url"))})
     for j in AUTO_JOBS:
@@ -1288,7 +1300,7 @@ def job_index():
         rows.append({"id": j["id"], "k": "a", "t": j["title_ja"], "e": j["employer_ja"],
                      "es": (comp.get("curated") or comp["slug"]) if comp else "",
                      "r": j["region"], "c": j["category"], "m": j["employment"], "p": j.get("pay") or {}, "h": j.get("hours", ""),
-                     "q": d.get("quals", []), "hol": d.get("holidays"), "b": d.get("bonus"),
+                     "q": d.get("quals", []), **job_qualification_flags(d), "hol": d.get("holidays"), "b": d.get("bonus"),
                      "hs": 1 if ("単身用あり" in d.get("housing", "") or "世帯用あり" in d.get("housing", "")) else 0,
                      "ft": 1 if d.get("foreign_text") else 0, "jl": d.get("jlpt", ""), "pub": j.get("published"),
                      "u": web_url(j["source_url"]), "o": web_url(j.get("official_url")), "hw": j.get("hellowork_no", "")})
@@ -1297,7 +1309,9 @@ def job_index():
 
 def build_job_search(lang):
     path = f"/{lang}/jobs/search/"
-    keys = ["job_pay", "job_hours", "job_requires", "job_holidays", "job_bonus", "job_housing", "job_posted", "job_employer",
+    keys = ["job_pay", "job_hours", "job_qualifications", "job_qualifications_unknown", "job_qualification_source",
+            "opt_noqual", "opt_nolicense",
+            "job_holidays", "job_bonus", "job_housing", "job_posted", "job_employer",
             "job_apply", "job_apply_official", "job_apply_source", "job_foreign_text", "holidays_fmt", "bonus_fmt", "jlpt_fmt",
             "pay_month", "pay_hour", "pay_year", "pay_day", "pay_from", "pay_range", "pay_unknown", "results_n", "show_more",
             "save", "saved", "saved_temporary", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
@@ -1320,6 +1334,7 @@ def build_job_search(lang):
             f'<label>{esc(t(lang, "f_pay"))}<select name="pay"><option value="">{esc(t(lang, "any"))}</option>{pays}</select></label>'
             f'<label>{esc(t(lang, "f_sort"))}<select name="sort"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label></div>'
             f'<fieldset><legend>{esc(t(lang, "f_options"))}</legend>{checks}</fieldset>'
+            f'<p class="note">{esc(t(lang, "job_qualification_filter_note"))}</p>'
             f'<div class="btns"><button type="reset" class="btn sm ghost">{esc(t(lang, "reset"))}</button></div></form>')
     cities = "".join(f'<li><a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))}</a></li>' for r in REGION_ORDER if all_jobs_in(r))
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (t(lang, "search_h1"), path)]

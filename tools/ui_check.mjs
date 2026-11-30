@@ -190,6 +190,40 @@ try {
 } finally {
   await search.close();
 }
+const qualificationPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  const job = { k: 'c', c: 'other', r: 'toyama_city', m: 'full_time', e: 'Example Company', u: 'https://example.com/jobs' };
+  await qualificationPage.route('**/data/jobs.json*', route => route.fulfill({ json: [
+    { ...job, id: 'unknown', t: { en: 'Unknown requirements' }, q: [] },
+    { ...job, id: 'pc-only', t: { en: 'Computer skills listed' }, q: ['pc'] },
+    { ...job, id: 'required', t: { en: 'Driver license listed' }, q: ['license_car'] },
+    { ...job, id: 'driver-only', t: { en: 'No driver license' }, nd: true, q: ['care_worker'] },
+    { ...job, id: 'neither-needed', t: { en: 'No qualification or license' }, nq: true },
+  ] }));
+  await qualificationPage.goto(BASE + '/en/jobs/search/');
+  const results = qualificationPage.locator('#jresults article');
+  await results.first().waitFor();
+  const titles = () => results.locator('h3').allTextContents();
+  const unknownLabel = await qualificationPage.evaluate(() => window.JOBSEARCH.L.job_qualifications_unknown);
+  if (!await results.filter({ hasText: 'Unknown requirements' }).getByText(unknownLabel, { exact: true }).isVisible()) {
+    problems.push('job search: a legacy listing with no recorded qualifications must say they are unconfirmed');
+  }
+  const license = qualificationPage.locator('input[name="nolicense"]');
+  const qualification = qualificationPage.locator('input[name="noqual"]');
+  await license.check();
+  if (JSON.stringify((await titles()).sort()) !== JSON.stringify(['No driver license', 'No qualification or license'])) {
+    problems.push('job search: the license filter must only show verified listings');
+  }
+  await license.uncheck();
+  await qualification.check();
+  if (JSON.stringify(await titles()) !== JSON.stringify(['No qualification or license'])) {
+    problems.push('job search: the qualification filter must exclude unknown and driver-only listings');
+  }
+} catch (error) {
+  problems.push(`job qualification verification: ${error.message}`);
+} finally {
+  await qualificationPage.close();
+}
 const sortPage = await b.newPage();
 try {
   const job = { c: 'other', r: 'toyama_city', m: 'full_time', e: 'Example Company', u: 'https://example.com/jobs' };

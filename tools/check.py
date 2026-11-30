@@ -136,6 +136,9 @@ for f in sorted((ROOT / "content/jobs").glob("*.json")) if (ROOT / "content/jobs
             problems.append(f"jobs/{f.name}: missing '{k}'")
     if j.get("status") not in ("open", "closed"):
         problems.append(f"jobs/{f.name}: status must be open or closed")
+    for key in ("qualifications_not_required", "driver_license_not_required"):
+        if key in j and not isinstance(j[key], bool):
+            problems.append(f"jobs/{f.name}: {key} must be true or false")
     url = (j.get("source_url") or "").lower()
     if not url.startswith("https://") and not url.startswith("http://"):
         problems.append(f"jobs/{f.name}: source_url must be a full URL")
