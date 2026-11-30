@@ -39,6 +39,7 @@
       if (type) url.searchParams.set('type', type);
       else url.searchParams.delete('type');
       history.replaceState(history.state, '', url);
+      form.dispatchEvent(new Event('content-search-type-change'));
     }
     var terms = query ? query.split(' ') : [];
     var ranked = entries.map(function (entry) {

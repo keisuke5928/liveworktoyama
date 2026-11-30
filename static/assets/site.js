@@ -22,6 +22,22 @@
     var open = document.querySelector('header details[open]');
     if (open) { open.removeAttribute('open'); open.querySelector('summary').focus(); }
   });
+  function setLanguageFilter(name, value) {
+    document.querySelectorAll('header .lang a[data-lang]').forEach(function (link) {
+      var url = new URL(link.href);
+      if (value) url.searchParams.set(name, value);
+      else url.searchParams.delete(name);
+      link.setAttribute('href', url.pathname + url.search + url.hash);
+    });
+  }
+  var contentSearch = document.getElementById('content-search');
+  if (contentSearch) {
+    function updateSearchLanguageLinks() {
+      setLanguageFilter('type', contentSearch.elements['content-type'].value);
+    }
+    contentSearch.addEventListener('content-search-type-change', updateSearchLanguageLinks);
+    updateSearchLanguageLinks();
+  }
   var errorLanguages = document.querySelector('[data-error-languages]');
   if (errorLanguages) {
     var missingLanguage = location.pathname.split('/')[1];
@@ -69,6 +85,7 @@
         if (!article.hidden) visible++;
       });
       count.textContent = count.dataset.count.replace('{n}', visible);
+      setLanguageFilter('topic', topic);
     }
     newsFilter.addEventListener('click', function (e) {
       var button = e.target.closest('button[data-topic]');
