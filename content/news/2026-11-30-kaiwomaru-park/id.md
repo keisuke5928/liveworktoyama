@@ -8,14 +8,6 @@ photo_alt: Kapal layar Kaiwo Maru diterangi lampu di malam hari, terpantul di ai
 2. Masuk ke dalam kapal: dewasa 500 yen, siswa SD dan SMP 200 yen. Tutup setiap hari Rabu.
 3. Pada malam hari kapal diterangi lampu, seperti di foto kami. Naik trem Manyo dari Stasiun Takaoka ke "Kaiwomaru" (400 yen), lalu jalan kaki sekitar 10 menit.
 +++ body
-## Ringkasan
-1. Biaya: taman gratis. Masuk kapal: dewasa (SMA ke atas) 500 yen, anak (SD dan SMP) 200 yen.
-2. Jam buka: 9.30 sampai 17.00 (berubah menurut musim).
-3. Tutup: hari Rabu (jika Rabu hari libur nasional, tutup pada hari kerja berikutnya), libur Tahun Baru, dan saat kapal diperbaiki.
-4. Akses: dari Stasiun Takaoka, naik trem Manyo ke "Kaiwomaru" (dewasa 400 yen), lalu jalan kaki sekitar 10 menit.
-5. Makanan: kami tidak bisa memastikan makanan halal atau vegetarian dari informasi resmi. Bawa makanan sendiri atau tanyakan di tempat.
-6. Kontak: Fushiki Toyama Port and Kaiwomaru Foundation, 0766-82-5181 (bahasa Jepang).
-
 ## Kapal apa Kaiwo Maru itu?
 Kapal layar ini dibuat sebagai kapal latih untuk sekolah pelayaran niaga. Diluncurkan pada 14 Februari 1930. Selama 59 tahun, kapal ini berlayar sekitar 1,06 juta mil laut (sekitar 50 kali keliling bumi) dan melatih 11.190 pelaut muda. Situs wisata Kota Imizu mengatakan kapal ditampilkan seperti saat masih berlayar.
 
