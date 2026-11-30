@@ -593,7 +593,26 @@ try {
       await keyboardPage.locator('[data-news-topic]:visible').count() !== await keyboardPage.locator('[data-news-topic]').count()) {
     problems.push('news index: all articles must remain available without JavaScript');
   }
+  const newsDir = path.join(ROOT, '..', 'content', 'news');
+  const newsMetadata = fs.readdirSync(newsDir, { withFileTypes: true }).filter(entry => entry.isDirectory())
+    .map(({ name }) => ({ slug: name, ...JSON.parse(fs.readFileSync(path.join(newsDir, name, 'meta.json'), 'utf8')) }))
+    .sort((a, b) => b.date.localeCompare(a.date) || b.slug.localeCompare(a.slug));
   for (const lang of LANGS) {
+    for (const slug of ['bicycle-safety', 'help-in-your-language']) {
+      await keyboardPage.goto(BASE + `/${lang}/guides/${slug}/`);
+      const related = keyboardPage.locator('.guide-news');
+      const expected = newsMetadata.filter(article => article.related?.includes(slug)).slice(0, 3)
+        .map(article => [`/${lang}/news/${article.slug}/`, article.date]);
+      const actual = await related.locator('li').evaluateAll(items => items.map(item => [
+        item.querySelector('a').getAttribute('href'), item.querySelector('time').dateTime,
+      ]));
+      const accessibleLinks = await related.locator('a').evaluateAll(links => links.every(link =>
+        link.textContent.trim() && link.getBoundingClientRect().height >= 44));
+      if (JSON.stringify(actual) !== JSON.stringify(expected) || !accessibleLinks ||
+          (await related.isVisible()) !== (expected.length > 0)) {
+        problems.push(`${lang}/${slug}: show up to three dated, same-language related articles newest first without JavaScript`);
+      }
+    }
     const helpPath = `/${lang}/guides/help-in-your-language/`;
     await keyboardPage.goto(BASE + `/${lang}/`);
     const newcomer = keyboardPage.locator(`.hero-links a[href="/${lang}/guides/first-steps-in-toyama/"]`);

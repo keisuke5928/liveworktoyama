@@ -895,6 +895,15 @@ def build_guide(g, lang):
     if d.get("links"):
         parts.append(f'<section class="src" aria-labelledby="h-links"><h2 id="h-links" tabindex="-1">{esc(t(lang, "official_links"))}</h2>{md(d["links"])}</section>')
     parts.append(f'<p class="upd">{esc(t(lang, "last_checked"))}: {checked}. {esc(t(lang, "rules_change"))}</p>')
+    related_news = [n for n in NEWS if g["slug"] in n.get("related", []) and lang in n["lang"]][:3]
+    if related_news:
+        items = "".join(
+            f'<li><a href="/{lang}/news/{n["slug"]}/">{esc(n["lang"][lang]["title"])}</a>'
+            f'<time class="note" datetime="{esc(n["date"])}">{fmt_date(n["date"], lang)}</time></li>'
+            for n in related_news
+        )
+        parts.append(f'<section class="sect guide-news" aria-labelledby="h-related-news">'
+                     f'<h2 id="h-related-news">{esc(t(lang, "related_news"))}</h2><ul>{items}</ul></section>')
     others = [x for x in GUIDES if x["slug"] != g["slug"] and lang in x["lang"]]
     idx = GUIDES.index(g)
     others = sorted(others, key=lambda x: (x["pillar"] != g["pillar"], (GUIDES.index(x) - idx) % len(GUIDES)))[:3]
