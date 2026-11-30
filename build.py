@@ -22,6 +22,7 @@ import re
 import shutil
 from pathlib import Path
 from urllib.parse import quote, urlsplit
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 C = ROOT / "content"
@@ -30,6 +31,7 @@ SITE = json.loads((C / "site.json").read_text(encoding="utf-8"))
 UI = json.loads((C / "ui.json").read_text(encoding="utf-8"))
 LANGS = SITE["langs"]
 BASE = SITE["base_url"].rstrip("/")
+TODAY_JST = datetime.datetime.now(ZoneInfo("Asia/Tokyo")).date()
 CHAIN = {"en": ["en"], "easy": ["easy", "ja", "en"], "ja": ["ja", "en"], "vi": ["vi", "en"], "id": ["id", "en"]}
 SCENE = (C / "scene.svg").read_text(encoding="utf-8")
 esc = lambda s: html.escape(str(s), quote=True)
@@ -252,6 +254,44 @@ NEWS = load_news()
 for _n in NEWS:  # a free photo (content/photos.json) replaces the template image on the page and in cards; OGP keeps the template card
     _n["card_img"] = PHOTOS[_n["photo"]]["src"] if _n.get("photo") in PHOTOS else _n["image"]
 GUIDE_BY_SLUG = {g["slug"]: g for g in GUIDES}
+
+
+def make_thumbnails():
+    try:
+        from PIL import Image, ImageOps
+    except ImportError:
+        print("Pillow unavailable; news cards use original images.")
+        return
+    directory = OUT / "img/thumbs"
+    directory.mkdir(parents=True, exist_ok=True)
+    home_slugs = {n["slug"] for n in NEWS[:3]}
+    for n in NEWS:
+        with Image.open(ROOT / "static" / n["card_img"].lstrip("/")) as source:
+            image = source.convert("RGB")
+            variants = [(360, 189), (720, 378)]
+            if n["slug"] in home_slugs:
+                variants += [(120, 120), (240, 240)]
+            for width, height in variants:
+                # Match the existing homepage's 80% horizontal crop on phones.
+                crop = (0.8, 0.5) if width == height else (0.5, 0.5)
+                thumb = ImageOps.fit(image, (width, height), Image.Resampling.LANCZOS, centering=crop)
+                thumb.save(directory / f'{n["slug"]}-{width}.webp', "WEBP", quality=78, method=6)
+
+
+def news_card_image(n, home=False):
+    css_class = "" if home else ' class="thumb"'
+    original = (f'<img{css_class} src="{n["card_img"]}" width="1200" height="630"'
+                ' alt="" loading="lazy" decoding="async">')
+    slug = n["slug"]
+    if not (OUT / "img/thumbs" / f"{slug}-720.webp").is_file():
+        return original
+    stem = f"/img/thumbs/{slug}"
+    mobile = (f'<source type="image/webp" media="(max-width:700px)" sizes="112px" width="240" height="240"'
+              f' srcset="{stem}-120.webp 120w, {stem}-240.webp 240w">') if home else ""
+    sizes = "auto, (max-width:972px) 45vw, 380px" if home else "auto, (max-width:600px) calc(90vw - 42px), 220px"
+    return (f'<picture>{mobile}<source type="image/webp" width="720" height="378" sizes="{sizes}"'
+            f' srcset="{stem}-360.webp 360w, {stem}-720.webp 720w">{original}</picture>')
+
 
 # ---------------------------------------------------------------- layout
 GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>'
@@ -527,7 +567,7 @@ def build_home(lang):
         cls="home-hero",
     )
     # Seasonal reminder (the site is rebuilt every morning, so this follows the calendar)
-    mon = datetime.date.today().month
+    mon = TODAY_JST.month
     season = {12: ("winter", ["driving-in-snow", "winter-clothes-and-heating"]), 1: ("winter", ["driving-in-snow", "winter-clothes-and-heating"]),
               2: ("winter", ["driving-in-snow", "winter-clothes-and-heating"]), 3: ("spring", ["moving-procedures", "garbage-sorting"]),
               4: ("spring", ["moving-procedures", "garbage-sorting"]), 6: ("rain", ["earthquakes-and-heavy-snow"]),
@@ -549,7 +589,7 @@ def build_home(lang):
     cards = ""
     for n in NEWS[:3]:
         url = f"/{lang}/news/{n['slug']}/"
-        cards += (f'<article class="card ncard"><a href="{url}" tabindex="-1" aria-hidden="true"><img src="{n["card_img"]}" width="1200" height="630" alt="" loading="lazy"></a>'
+        cards += (f'<article class="card ncard"><a href="{url}" tabindex="-1" aria-hidden="true">{news_card_image(n, home=True)}</a>'
                   f'<p class="nmeta"><time datetime="{n["date"]}">{esc(short_date(n["date"], lang))}</time> · {esc(t(lang, "cat_" + n["category"]))}</p>'
                   f'<h3><a href="{url}">{esc(news_title(n, lang))}</a></h3></article>')
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "home_news"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{cards}</div>', cls="tint")
@@ -560,7 +600,7 @@ def build_home(lang):
         pt_n = sum(1 for j in allj if j.get("employment") == "part_time")
         cats = "".join(f'<a class="chip" href="/{lang}/jobs/search/?cat={c}">{esc(t(lang, "job_cat_" + c))} <span>{n}</span></a>' for c, n in cc.most_common())
         cities = "".join(f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))} <span>{len(all_jobs_in(r))}</span></a>' for r in REGION_ORDER if all_jobs_in(r))
-        week = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
+        week = (TODAY_JST - datetime.timedelta(days=7)).isoformat()
         new_n = sum(1 for j in allj if (j.get("published") or j.get("first_listed") or "") >= week)
         feat = ""
         for x in JOBS[:3]:
@@ -612,7 +652,7 @@ def build_news_list(lang):
         d = n["lang"].get(lang) or n["lang"].get(CHAIN[lang][1] if len(CHAIN[lang]) > 1 else "en")
         url = f"/{lang}/news/{n['slug']}/"
         items.append(
-            f'<article class="card newsitem" data-news-topic="{esc(n["category"])}"><a href="{url}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{n["card_img"]}" width="1200" height="630" alt="" loading="lazy"></a>'
+            f'<article class="card newsitem" data-news-topic="{esc(n["category"])}"><a href="{url}" tabindex="-1" aria-hidden="true">{news_card_image(n)}</a>'
             f'<div><span class="tag">{esc(t(lang, "cat_" + n["category"]))}</span><span class="tag">{esc(t(lang, "region_" + n["region"]))}</span>'
             f'<h2><a href="{url}">{esc(d["title"])}</a></h2><p class="note"><time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time></p>'
             f'<p>{esc(d["description"])}</p></div></article>'
@@ -659,6 +699,35 @@ def photo_figure(n, d, title, lang):
     return f'<figure class="hero"><img src="{ph["src"]}" width="1200" height="630" alt="{esc(alt)}">{photo_credit(ph, lang)}</figure>'
 
 
+def outing_summary(n, lang):
+    data = n.get("at_a_glance") or {}
+    rows = []
+    for field in ("cost", "period", "hours", "closed", "access", "fare", "food", "winter", "contact"):
+        value = data.get(field)
+        if isinstance(value, dict):
+            value = value.get(lang)
+        if isinstance(value, str) and value.strip():
+            rows.append(f'<dt>{esc(t(lang, "outing_" + field))}</dt><dd>{esc(value)}</dd>')
+    if not rows:
+        return ""
+    return (f'<section class="box short outing-facts" aria-labelledby="h-outing-facts">'
+            f'<h2 id="h-outing-facts">{esc(t(lang, "outing_facts"))}</h2><dl>{"".join(rows)}</dl></section>')
+
+
+def outing_attraction(n, lang, url):
+    data = n.get("tourist_attraction") or {}
+    info = {"@context": "https://schema.org", "@type": "TouristAttraction", "@id": url + "#attraction"}
+    for field in ("name", "address", "openingHours"):
+        value = data.get(field)
+        if isinstance(value, dict):
+            value = value.get(lang)
+        if value:
+            info[field] = value
+    if isinstance(data.get("isAccessibleForFree"), bool):
+        info["isAccessibleForFree"] = data["isAccessibleForFree"]
+    return info if info.get("name") else None
+
+
 def build_news_article(n, lang):
     d = n["lang"][lang]
     path = f"/{lang}/news/{n['slug']}/"
@@ -669,12 +738,23 @@ def build_news_article(n, lang):
     minutes = reading_minutes(d.get("short", "") + body_html + meaning_html, lang)
     tags = (f'<a class="tag" href="/{lang}/news/?topic={quote(n["category"], safe="")}">{esc(t(lang, "cat_" + n["category"]))}</a>'
             f'<span class="tag">{esc(t(lang, "region_" + n["region"]))}</span>')
+    suggestions = "".join(
+        f'<a href="/{target}/news/{n["slug"]}/" lang="{target}" hreflang="{target}" data-lang="{target}" '
+        f'data-cta="lang_suggest_{target}" hidden>{esc(t(target, "article_language_link"))} <span aria-hidden="true">→</span></a>'
+        for target in ("vi", "id", "ja") if target in n["lang"] and UI[lang]["html_lang"] != target
+    )
+    suggestion = (
+        f'<div class="article-language" data-article-language hidden>{suggestions}'
+        f'<button type="button" aria-label="{esc(t(lang, "article_language_dismiss"))}">×</button></div>'
+    ) if suggestions else ""
     parts = [
         crumbs_html(crumbs, lang),
         f"<div>{tags}</div>",
-        f"<h1>{esc(title)}</h1>",
+        f'<h1 id="article-title" tabindex="-1">{esc(title)}</h1>',
         f'<p class="meta"><time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time> · {esc(t(lang, "read_time", n=minutes))}</p>',
+        suggestion,
         photo_figure(n, d, title, lang),
+        outing_summary(n, lang) if n["category"] == "outings" else "",
         f'<section class="box short" aria-labelledby="h-short"><h2 id="h-short">{esc(t(lang, "in_short"))}</h2>{md(d.get("short", ""))}</section>',
         f'<div class="prose">{body_html}</div>',
         f'<section class="box meaning" aria-labelledby="h-mean"><h2 id="h-mean">{esc(t(lang, "meaning"))}</h2>{meaning_html}</section>',
@@ -737,6 +817,11 @@ def build_news_article(n, lang):
     ]
     if not ld[0]["isBasedOn"]:
         del ld[0]["isBasedOn"]
+    if n["category"] == "outings":
+        attraction = outing_attraction(n, lang, url)
+        if attraction:
+            ld[0]["about"] = {"@id": attraction["@id"]}
+            ld.append(attraction)
     page(lang, path, title, d["description"], body, section="news",
          alternates={l: f"/{l}/news/{n['slug']}/" for l in n["lang"]}, og_image=n["image"], og_type="article",
          jsonld=ld, lastmod=n.get("updated", n["date"]))
@@ -945,9 +1030,7 @@ JOB_MAX_AGE_DAYS = 14  # a listing not re-checked for this many days is hidden a
 
 
 def load_jobs():
-    import datetime
-    today = datetime.date.fromisoformat(SITE["updated"]) if SITE.get("updated") else datetime.date.today()
-    today = max(today, datetime.date.today())
+    today = max(TODAY_JST, datetime.date.fromisoformat(SITE["updated"])) if SITE.get("updated") else TODAY_JST
     jobs = []
     d = C / "jobs"
     if not d.exists():
@@ -968,12 +1051,11 @@ JOBS = load_jobs()
 
 
 def load_auto_jobs():
-    import datetime
     f = C / "jobs_auto" / "jobsgo.json"
     if not f.exists():
         return []
     data = json.loads(f.read_text(encoding="utf-8"))
-    today = max(datetime.date.today(), datetime.date.fromisoformat(SITE.get("updated", "2000-01-01")))
+    today = max(TODAY_JST, datetime.date.fromisoformat(SITE.get("updated", "2000-01-01")))
     if (today - datetime.date.fromisoformat(data["collected"])).days > JOB_MAX_AGE_DAYS:
         return []
     curated = {j["source_url"] for j in JOBS}
@@ -1451,6 +1533,8 @@ def build_students(lang):
     path = f"/{lang}/students/"
     cards, faq = [], []
     for c in t(lang, "students_cards"):
+        if c.get("until") and TODAY_JST > datetime.date.fromisoformat(c["until"]):
+            continue
         lst = "".join(f"<li>{inline(x)}</li>" for x in c.get("items", []))
         lst = f"<ol>{lst}</ol>" if lst else ""
         p = f"<p>{inline(c['text'])}</p>" if c.get("text") else ""
@@ -1487,7 +1571,7 @@ def build_ja_page(name, section):
         n_jobs, n_comp = len(JOBS) + len(AUTO_JOBS), len(COMPANIES)
         stats = (f'<div class="stats"><div><b>{n_jobs:,}</b><span>掲載中の求人</span></div><div><b>{n_comp:,}</b><span>掲載企業</span></div>'
                  f'<div><b>5</b><span>言語（英語・やさしい日本語・日本語・ベトナム語・インドネシア語）</span></div><div><b>{len(GUIDES)}</b><span>生活・仕事のガイド</span></div></div>'
-                 f'<p class="note">{datetime.date.today().month}月{datetime.date.today().day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
+                 f'<p class="note">{TODAY_JST.month}月{TODAY_JST.day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
         body = body.replace("<!--STATS-->", stats)
     page("ja", path, meta["title"], meta["description"], body, section=section, ja_only=True, jsonld=ld, slim=False,
          alternates={"ja": path})
@@ -1652,6 +1736,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
+    make_thumbnails()
     (OUT / "data").mkdir(exist_ok=True)
     (OUT / "data" / "jobs.json").write_text(JOBS_JSON, encoding="utf-8")
     for lang in LANGS:

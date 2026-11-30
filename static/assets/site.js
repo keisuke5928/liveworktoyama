@@ -30,6 +30,28 @@
     });
     if (matchingError) errorLanguages.prepend(matchingError);
   }
+  var articleLanguage = document.querySelector('[data-article-language]');
+  if (articleLanguage) {
+    var preferred = Array.from(navigator.languages || [navigator.language || ''])
+      .map(function (locale) { return locale.toLowerCase().split('-')[0]; })
+      .find(function (locale) { return ['en', 'vi', 'id', 'ja'].indexOf(locale) !== -1; });
+    var suggestion = preferred && articleLanguage.querySelector('a[hreflang="' + preferred + '"]');
+    var alternate = suggestion && document.head.querySelector('link[rel="alternate"][hreflang="' + preferred + '"]');
+    if (alternate && new URL(alternate.href).pathname === suggestion.pathname) {
+      var dismissKey = 'lwt-lang-suggest-dismissed-' + preferred;
+      var dismissed = false;
+      try { dismissed = localStorage.getItem(dismissKey) === '1'; } catch (_) {}
+      if (!dismissed) {
+        suggestion.hidden = false;
+        articleLanguage.hidden = false;
+        articleLanguage.querySelector('button').addEventListener('click', function () {
+          try { localStorage.setItem(dismissKey, '1'); } catch (_) {}
+          articleLanguage.hidden = true;
+          document.getElementById('article-title').focus();
+        });
+      }
+    }
+  }
   var newsFilter = document.querySelector('[data-news-filter]');
   if (newsFilter) {
     var topics = Array.from(newsFilter.querySelectorAll('button[data-topic]'));
