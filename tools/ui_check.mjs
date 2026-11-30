@@ -629,10 +629,23 @@ try {
       !await preview.locator('[lang="en"] dl').isVisible()) {
     problems.push('business page: the example must be reachable by keyboard and display both languages without JavaScript');
   }
-  await preview.getByRole('link', { name: 'このプランについて相談する' }).press('Enter');
+  await preview.getByRole('link', { name: 'プランと料金を見る' }).press('Enter');
+  const plans = keyboardPage.locator('#business-plans');
+  const prices = plans.locator('.plan-price');
+  if (new URL(keyboardPage.url()).hash !== '#business-plans' ||
+      !await keyboardPage.locator('#business-plans:focus').count() ||
+      await plans.getByRole('listitem').count() !== 6 ||
+      await prices.count() !== 6 ||
+      !await prices.evaluateAll(items => items.every(item => {
+        const card = item.closest('.card');
+        return item.getBoundingClientRect().height > 0 && card.scrollWidth <= card.clientWidth;
+      }))) {
+    problems.push('business page: all prices must fit their cards and be reachable from the sample without JavaScript');
+  }
+  await plans.getByRole('link', { name: 'プランについて相談する', exact: true }).press('Enter');
   if (new URL(keyboardPage.url()).hash !== '#contact-biz' ||
       !await keyboardPage.locator('#contact-biz:focus').count()) {
-    problems.push('business page: the example must lead directly to the contact section');
+    problems.push('business page: the plans must lead directly to the contact section');
   }
   if (await keyboardPage.locator('[data-contact-form]').isVisible() ||
       !await keyboardPage.locator('#contact-biz a[href^="mailto:info@liveworktoyama.com"]').isVisible()) {

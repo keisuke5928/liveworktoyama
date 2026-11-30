@@ -52,10 +52,9 @@ details .upd{font-size:13px;color:var(--soft);margin-top:10px}
 .job dt{color:var(--soft)}
 .job dd{margin:0}
 .sample{font-size:13px;color:var(--red);font-weight:700}
-.price{width:100%;border-collapse:collapse;font-size:15px}
-.price th,.price td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-.price td.n{text-align:right;white-space:nowrap;font-weight:700}
-.scroll{overflow-x:auto}
+.plan-list{list-style:none;margin:0;padding:0}
+.plan-list .card p{margin:8px 0 0}
+.plan-price{color:var(--bay);font-size:18px;line-height:1.45;font-weight:900}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
 .steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--bay);color:var(--bg);font-weight:900}
@@ -63,7 +62,7 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 footer nav a{min-height:36px;font-size:13.5px;color:var(--soft)}
 @media(prefers-reduced-motion:no-preference){.car{animation:drive 16s linear infinite}@keyframes drive{from{transform:translateX(-120px)}to{transform:translateX(1320px)}}}
-@media(max-width:600px){.price{font-size:14px}.price th,.price td{padding:10px 4px}.job dl{grid-template-columns:minmax(0,1fr)}.job dt{margin-top:6px}}
+@media(max-width:600px){.job dl{grid-template-columns:minmax(0,1fr)}.job dt{margin-top:6px}}
 
 /* ---- added for the multi-page site ---- */
 html[lang=vi] body{font-family:"Noto Sans","Zen Kaku Gothic New",system-ui,sans-serif}
