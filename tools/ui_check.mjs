@@ -457,8 +457,28 @@ try {
       if (new URL(contentSearch.url()).search !== `?type=${section}`) {
         problems.push(`${lang}: only the article type should remain in the search URL`);
       }
+      const otherLang = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
+      const alternatePath = `/${otherLang}/search/?type=${section}`;
+      const alternate = contentSearch.locator(`header .lang a[data-lang="${otherLang}"]`);
+      if (await alternate.getAttribute('href') !== alternatePath) {
+        problems.push(`${lang}: the language link must only carry the article type`);
+      }
+      await contentSearch.locator('header .lang summary').click();
+      await Promise.all([
+        contentSearch.waitForURL(url => url.pathname === `/${otherLang}/search/`),
+        alternate.press('Enter'),
+      ]);
+      await form.waitFor();
+      if (new URL(contentSearch.url()).pathname !== `/${otherLang}/search/` ||
+          !await scopedChoice.isChecked() || await input.inputValue() !== '' ||
+          !await scopedResults.count() || await results.count() !== await scopedResults.count()) {
+        problems.push(`${lang}: switching language must keep ${section} without transferring the search phrase`);
+      }
       await form.locator('button[type="reset"]').click();
       await contentSearch.waitForURL(url => !url.search);
+      if (await contentSearch.locator(`header .lang a[data-lang="${lang}"]`).getAttribute('href') !== `/${lang}/search/`) {
+        problems.push(`${lang}: clearing article type must also clear it from the language links`);
+      }
       await contentSearch.reload();
       await form.waitFor();
       if (!await form.locator('input[value=""]').isChecked() ||
@@ -503,6 +523,28 @@ try {
     await filter.waitFor();
     if (await newsPage.locator('[data-news-topic]:visible').count() !== shown) {
       problems.push(`${lang}: article topic should return to the matching list`);
+    }
+    const otherLang = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
+    const alternate = newsPage.locator(`header .lang a[data-lang="${otherLang}"]`);
+    await newsPage.locator('header .lang summary').click();
+    await Promise.all([
+      newsPage.waitForURL(url => url.pathname === `/${otherLang}/news/`),
+      alternate.press('Enter'),
+    ]);
+    await filter.waitFor();
+    if (new URL(newsPage.url()).pathname !== `/${otherLang}/news/` ||
+        await topicButton.getAttribute('aria-pressed') !== 'true' ||
+        await newsPage.locator('[data-news-topic]:visible').count() !== shown) {
+      problems.push(`${lang}: switching news language must preserve the current topic`);
+    }
+    const returnLink = newsPage.locator(`header .lang a[data-lang="${lang}"]`);
+    await filter.locator('button[data-topic=""]').click();
+    if (await returnLink.getAttribute('href') !== `/${lang}/news/`) {
+      problems.push(`${lang}: clearing the news topic must clear it from the language links`);
+    }
+    await newsPage.goBack();
+    if (await returnLink.getAttribute('href') !== `/${lang}/news/?topic=${topic}`) {
+      problems.push(`${lang}: back navigation must restore the news topic to language links`);
     }
   }
 } catch (error) {
