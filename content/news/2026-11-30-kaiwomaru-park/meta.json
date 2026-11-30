@@ -6,18 +6,115 @@
   "image": "/img/news/2026-11-30-kaiwomaru-park.png",
   "scene": "town",
   "photo": "kaiwomaru-night-owner",
-  "og_title": ["Kaiwomaru Park:", "a lit-up sailing ship by the sea"],
+  "og_title": [
+    "Kaiwomaru Park:",
+    "a lit-up sailing ship by the sea"
+  ],
   "og_sub": "かいおうまる パーク",
   "easy_summary": "いみずしの かいおうまる パークは、おおきな ほかけぶね「かいおうまる」が ある こうえんです。こうえんは むりょう。ふねの なかは おとな 500えん。よるは ふねが ライトアップされます。",
   "sources": [
-    {"name": {"en": "Imizu City official tourism site", "ja": "射水市公式観光サイト", "easy": "いみずしの かんこうの サイト", "vi": "Trang du lịch chính thức thành phố Imizu", "id": "Situs wisata resmi Kota Imizu"},
-     "date": "2026-11-30",
-     "note": {"en": "Kaiwomaru Park (hours, fees, closed days, access), checked 2026-11-30", "ja": "海王丸パーク（営業時間・料金・定休日・アクセス、2026年11月30日確認）", "easy": "かいおうまる パーク", "vi": "Công viên Kaiwomaru (giờ mở cửa, phí, ngày nghỉ, đường đi), kiểm tra 30/11/2026", "id": "Taman Kaiwomaru (jam buka, biaya, hari libur, akses), dicek 30/11/2026"},
-     "url": "https://www.imizu-kanko.jp/spots/kaiwomaru-park/"},
-    {"name": {"en": "Manyosen (Manyo Line tram)", "ja": "万葉線", "easy": "まんようせん", "vi": "Manyosen (tàu điện Manyo)", "id": "Manyosen (trem Manyo)"},
-     "date": "2026-11-30",
-     "note": {"en": "Fare table (Takaoka Station to Kaiwomaru: 400 yen)", "ja": "運賃表（高岡駅〜海王丸 400円）", "easy": "うんちん（たかおかえき〜かいおうまる 400えん）", "vi": "Bảng giá vé (ga Takaoka đến Kaiwomaru: 400 yên)", "id": "Tabel tarif (Stasiun Takaoka ke Kaiwomaru: 400 yen)"},
-     "url": "https://www.manyosen.co.jp/timetable/fare/"}
+    {
+      "name": {
+        "en": "Imizu City official tourism site",
+        "ja": "射水市公式観光サイト",
+        "easy": "いみずしの かんこうの サイト",
+        "vi": "Trang du lịch chính thức thành phố Imizu",
+        "id": "Situs wisata resmi Kota Imizu"
+      },
+      "date": "2026-11-30",
+      "note": {
+        "en": "Kaiwomaru Park (hours, fees, closed days, access), checked 2026-11-30",
+        "ja": "海王丸パーク（営業時間・料金・定休日・アクセス、2026年11月30日確認）",
+        "easy": "かいおうまる パーク",
+        "vi": "Công viên Kaiwomaru (giờ mở cửa, phí, ngày nghỉ, đường đi), kiểm tra 30/11/2026",
+        "id": "Taman Kaiwomaru (jam buka, biaya, hari libur, akses), dicek 30/11/2026"
+      },
+      "url": "https://www.imizu-kanko.jp/spots/kaiwomaru-park/"
+    },
+    {
+      "name": {
+        "en": "Manyosen (Manyo Line tram)",
+        "ja": "万葉線",
+        "easy": "まんようせん",
+        "vi": "Manyosen (tàu điện Manyo)",
+        "id": "Manyosen (trem Manyo)"
+      },
+      "date": "2026-11-30",
+      "note": {
+        "en": "Fare table (Takaoka Station to Kaiwomaru: 400 yen)",
+        "ja": "運賃表（高岡駅〜海王丸 400円）",
+        "easy": "うんちん（たかおかえき〜かいおうまる 400えん）",
+        "vi": "Bảng giá vé (ga Takaoka đến Kaiwomaru: 400 yên)",
+        "id": "Tabel tarif (Stasiun Takaoka ke Kaiwomaru: 400 yen)"
+      },
+      "url": "https://www.manyosen.co.jp/timetable/fare/"
+    }
   ],
-  "related": ["winter-clothes-and-heating", "help-in-your-language"]
+  "related": [
+    "winter-clothes-and-heating",
+    "help-in-your-language"
+  ],
+  "at_a_glance": {
+    "cost": {
+      "en": "Park: free. Inside the ship: adults (high school and older) 500 yen, elementary and junior high school students 200 yen.",
+      "ja": "パークは無料。船内見学は大人（高校生以上）500円、小・中学生200円",
+      "easy": "こうえんは むりょう。ふねの なかは おとな 500えん、こども（しょうがくせい・ちゅうがくせい）200えん",
+      "vi": "Công viên miễn phí. Lên tàu: người lớn (từ cấp 3) 500 yên, học sinh tiểu học và THCS 200 yên.",
+      "id": "Taman gratis. Masuk kapal: dewasa (SMA ke atas) 500 yen, siswa SD dan SMP 200 yen."
+    },
+    "hours": {
+      "en": "9:30 to 17:00 (changes by season). The ship is lit up at night.",
+      "ja": "9時30分〜17時（季節によって変わります）。夜は帆船がライトアップされます",
+      "easy": "9じ30ぷん〜17じ（きせつで かわります）。よるは ふねが ひかります",
+      "vi": "9:30 đến 17:00 (thay đổi theo mùa). Ban đêm tàu được chiếu sáng.",
+      "id": "9.30 sampai 17.00 (berubah menurut musim). Malam hari kapal diterangi lampu."
+    },
+    "closed": {
+      "en": "Wednesdays (the next weekday if Wednesday is a holiday), New Year holidays, ship repair periods.",
+      "ja": "水曜日（祝日の場合は翌平日）、年末年始、船体整備の期間",
+      "easy": "すいようび、ねんまつ ねんし、ふねを なおす とき",
+      "vi": "Thứ Tư (nếu là ngày lễ thì nghỉ ngày thường kế tiếp), dịp năm mới, thời gian bảo dưỡng tàu.",
+      "id": "Rabu (jika hari libur, hari kerja berikutnya), libur Tahun Baru, masa perbaikan kapal."
+    },
+    "access": {
+      "en": "From Takaoka Station, Manyo Line tram to \"Kaiwomaru\", then about 10 minutes on foot.",
+      "ja": "高岡駅から万葉線で「海王丸」下車、歩いて約10分",
+      "easy": "たかおかえきから まんようせんで「かいおうまる」。あるいて 10ぷん",
+      "vi": "Từ ga Takaoka, đi tàu điện Manyo đến trạm \"Kaiwomaru\", rồi đi bộ khoảng 10 phút.",
+      "id": "Dari Stasiun Takaoka, naik trem Manyo ke \"Kaiwomaru\", lalu jalan kaki sekitar 10 menit."
+    },
+    "fare": {
+      "en": "Manyo Line, Takaoka Station to Kaiwomaru: 400 yen (adults).",
+      "ja": "万葉線 高岡駅〜海王丸：大人400円",
+      "easy": "まんようせん たかおかえき〜かいおうまる：おとな 400えん",
+      "vi": "Tàu Manyo, ga Takaoka đến Kaiwomaru: 400 yên (người lớn).",
+      "id": "Trem Manyo, Stasiun Takaoka ke Kaiwomaru: 400 yen (dewasa)."
+    },
+    "food": {
+      "en": "We could not confirm halal or vegetarian food in official information. Bring food or ask on site.",
+      "ja": "ハラル・ベジタリアン対応は公式情報では確認できませんでした。食べ物を持っていくか現地で確認を",
+      "easy": "ハラルや ベジタリアンの たべものは わかりませんでした",
+      "vi": "Chưa xác nhận được món halal hay chay trong thông tin chính thức. Mang đồ ăn theo hoặc hỏi tại chỗ.",
+      "id": "Makanan halal atau vegetarian belum bisa dipastikan dari informasi resmi. Bawa makanan atau tanyakan di tempat."
+    },
+    "winter": {
+      "en": "Sea wind is strong and cold. Wear a warm coat and gloves. Check the last tram back.",
+      "ja": "海風が強く寒いので、暖かい上着と手袋を。帰りの最終電車も確認を",
+      "easy": "うみの かぜが さむい です。あたたかい ふくと てぶくろを。かえりの でんしゃの じかんも みて ください",
+      "vi": "Gió biển mạnh và lạnh. Mặc áo ấm, đeo găng tay. Kiểm tra chuyến tàu cuối.",
+      "id": "Angin laut kencang dan dingin. Pakai jaket hangat dan sarung tangan. Cek jadwal trem terakhir."
+    },
+    "contact": "0766-82-5181 (Fushiki Toyama Port and Kaiwomaru Foundation / 伏木富山港・海王丸財団)"
+  },
+  "tourist_attraction": {
+    "name": {
+      "en": "Kaiwomaru Park",
+      "ja": "海王丸パーク",
+      "easy": "かいおうまる パーク",
+      "vi": "Công viên Kaiwomaru",
+      "id": "Taman Kaiwomaru"
+    },
+    "address": "富山県射水市海王町8",
+    "isAccessibleForFree": true
+  }
 }
