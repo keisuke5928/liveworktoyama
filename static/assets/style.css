@@ -101,6 +101,9 @@ details.lang .only{font-size:12.5px;color:var(--soft);padding:6px 12px 4px;margi
 .box li{margin:4px 0}
 .box p{margin:6px 0 0}
 .short{background:var(--bayf)}
+.outing-facts dl{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr);gap:6px 12px;margin:0}
+.outing-facts dt{font-weight:700}
+.outing-facts dd{margin:0;overflow-wrap:anywhere}
 .meaning{border:1px solid var(--line);border-left:4px solid var(--grn);border-radius:0 14px 14px 0}
 .easysum{border:1px dashed var(--bay)}
 .help-first{margin:0 0 24px}

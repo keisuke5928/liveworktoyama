@@ -33,6 +33,12 @@ Pushing to `main` builds and publishes to GitHub Pages (`.github/workflows/pages
 3. Write each language file: front matter (`title`, `description`, `image_alt`), then `+++ short` (3 lines), `+++ body`, `+++ meaning`.
 4. Run `node tools/make-images.mjs` to make the image, then `python3 build.py && python3 tools/check.py`.
 
+### Optional metadata for an outings article
+
+1. Add `at_a_glance` to `meta.json` to show a summary card near the top of the article. Supported fields are `cost`, `period`, `hours`, `closed`, `access`, `fare`, `food`, `winter` and `contact`. Use a map with `en`, `easy`, `ja`, `vi` and `id` for translated text. Use a shared plain string for values such as a phone number. Omit unknown fields. The card requires at least one field for the current language.
+2. Add `tourist_attraction` for a specific place covered by the article. Provide its verified `name` and, where known, `address`, `isAccessibleForFree` (a JSON boolean) and `openingHours` (a schema.org string such as `"Mo-Fr 09:00-17:00"` or an array of such strings). Names and addresses can be either shared strings or translated maps. The build emits `TouristAttraction` only for outings with a name in the current language. Use `at_a_glance` for exceptions or irregular hours that cannot be expressed in the structured data.
+3. Both objects are optional. When adding a summary card to an existing article, check the Markdown for a duplicate summary.
+
 Markdown supported: `## heading`, `1.` lists, `-` lists, paragraphs, `**bold**`, `[text](url)`.
 Guide headings should be questions (they become FAQ structured data).
 

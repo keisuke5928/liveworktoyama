@@ -661,6 +661,35 @@ def photo_figure(n, d, title, lang):
     return f'<figure class="hero"><img src="{ph["src"]}" width="1200" height="630" alt="{esc(alt)}">{photo_credit(ph, lang)}</figure>'
 
 
+def outing_summary(n, lang):
+    data = n.get("at_a_glance") or {}
+    rows = []
+    for field in ("cost", "period", "hours", "closed", "access", "fare", "food", "winter", "contact"):
+        value = data.get(field)
+        if isinstance(value, dict):
+            value = value.get(lang)
+        if isinstance(value, str) and value.strip():
+            rows.append(f'<dt>{esc(t(lang, "outing_" + field))}</dt><dd>{esc(value)}</dd>')
+    if not rows:
+        return ""
+    return (f'<section class="box short outing-facts" aria-labelledby="h-outing-facts">'
+            f'<h2 id="h-outing-facts">{esc(t(lang, "outing_facts"))}</h2><dl>{"".join(rows)}</dl></section>')
+
+
+def outing_attraction(n, lang, url):
+    data = n.get("tourist_attraction") or {}
+    info = {"@context": "https://schema.org", "@type": "TouristAttraction", "@id": url + "#attraction"}
+    for field in ("name", "address", "openingHours"):
+        value = data.get(field)
+        if isinstance(value, dict):
+            value = value.get(lang)
+        if value:
+            info[field] = value
+    if isinstance(data.get("isAccessibleForFree"), bool):
+        info["isAccessibleForFree"] = data["isAccessibleForFree"]
+    return info if info.get("name") else None
+
+
 def build_news_article(n, lang):
     d = n["lang"][lang]
     path = f"/{lang}/news/{n['slug']}/"
@@ -687,6 +716,7 @@ def build_news_article(n, lang):
         f'<p class="meta"><time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time> · {esc(t(lang, "read_time", n=minutes))}</p>',
         suggestion,
         photo_figure(n, d, title, lang),
+        outing_summary(n, lang) if n["category"] == "outings" else "",
         f'<section class="box short" aria-labelledby="h-short"><h2 id="h-short">{esc(t(lang, "in_short"))}</h2>{md(d.get("short", ""))}</section>',
         f'<div class="prose">{body_html}</div>',
         f'<section class="box meaning" aria-labelledby="h-mean"><h2 id="h-mean">{esc(t(lang, "meaning"))}</h2>{meaning_html}</section>',
@@ -749,6 +779,11 @@ def build_news_article(n, lang):
     ]
     if not ld[0]["isBasedOn"]:
         del ld[0]["isBasedOn"]
+    if n["category"] == "outings":
+        attraction = outing_attraction(n, lang, url)
+        if attraction:
+            ld[0]["about"] = {"@id": attraction["@id"]}
+            ld.append(attraction)
     page(lang, path, title, d["description"], body, section="news",
          alternates={l: f"/{l}/news/{n['slug']}/" for l in n["lang"]}, og_image=n["image"], og_type="article",
          jsonld=ld, lastmod=n.get("updated", n["date"]))
