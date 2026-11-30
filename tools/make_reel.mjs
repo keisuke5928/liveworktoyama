@@ -44,14 +44,16 @@ const photos = fs.existsSync(path.join(ROOT, 'content/photos.json')) ? JSON.pars
 // Articles without their own photo get a Toyama landscape that fits the scene, so no reel or cover is plain white
 // (photo posts get far more views than the white design). The credit is shown as usual.
 // Several photos per scene, picked by the article id, so the Instagram grid does not repeat one picture.
+// Rotated by the article's place in the news list, so posts next to each other in the grid get different photos.
+// Tateyama views come first: they get the most views on Instagram.
 const SCENE_PHOTO = {
-  snow: ['toyama-tram-snow', 'kansui-park-tenmon-bridge-snow', 'toyama-city-tateyama'],
+  snow: ['toyama-tram-snow', 'toyama-city-tateyama', 'kansui-park-tenmon-bridge-snow'],
   school: ['uozu-toyama-bay'],
-  default: ['toyama-city-tateyama', 'uozu-toyama-bay', 'kansui-park-tenmon-bridge-snow', 'toyama-tram-snow'],
+  default: ['toyama-city-tateyama', 'kansui-park-tenmon-bridge-snow', 'uozu-toyama-bay', 'toyama-tram-snow'],
 };
 const pool = (SCENE_PHOTO[meta.scene] || SCENE_PHOTO.default).filter(k => photos[k] && fs.existsSync(path.join(ROOT, 'static', photos[k].src)));
-const hash = [...id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
-const fallback = pool.length ? pool[hash % pool.length] : null;
+const order = fs.readdirSync(NEWS).filter(d => fs.existsSync(path.join(NEWS, d, 'meta.json'))).sort().indexOf(id);
+const fallback = pool.length ? pool[Math.max(order, 0) % pool.length] : null;
 const ph = (meta.photo && photos[meta.photo]) || (fallback && photos[fallback]);
 const photoFile = ph ? (ph.tall && fs.existsSync(path.join(ROOT, ph.tall)) ? path.join(ROOT, ph.tall) : path.join(ROOT, 'static', ph.src)) : null;
 const photo = photoFile ? b64(photoFile, 'image/jpeg') : '';
