@@ -572,7 +572,7 @@ try {
   await contactPage.getByRole('link', { name: '問い合わせフォーム' }).click();
   const form = contactPage.locator('#contact-biz form');
   const openDraft = form.getByRole('button', { name: 'メールの下書きを開く' });
-  const select = form.getByRole('combobox');
+  const select = form.getByLabel('お問い合わせの種類（必須）');
   const message = form.locator('#contact-message');
   await openDraft.click();
   if (await form.evaluate(element => element.checkValidity()) ||
@@ -597,6 +597,45 @@ try {
   if (!await copy.isVisible() || !(await copy.inputValue()).endsWith(body) ||
       !await copy.evaluate(field => document.activeElement === field && field.selectionEnd === field.value.length)) {
     problems.push('contact form: users must be able to copy the draft manually when clipboard access fails');
+  }
+  const planField = form.getByLabel('相談したいプラン（任意）');
+  const hiringCategory = '外国人材の採用・受け入れの相談';
+  const planLinks = [
+    ['このプランについて相談する', 'trial'],
+    ['お試しプランを相談する', 'trial'],
+    ['採用スタートパックを相談する', 'starter'],
+    ['留学生アルバイト採用プランを相談する', 'students'],
+  ];
+  for (const [name, plan] of planLinks) {
+    await contactPage.getByRole('link', { name, exact: true }).press('Enter');
+    if (await select.inputValue() !== hiringCategory || await planField.inputValue() !== plan ||
+        !await planField.isVisible() || await message.inputValue() !== body) {
+      problems.push(`contact form: ${name} must carry the plan and retain the existing draft text`);
+    }
+  }
+  await openDraft.click();
+  const planDraft = new URL(await contactPage.evaluate(() => window.contactDraft));
+  const planLine = '相談したいプラン：留学生アルバイト採用プラン';
+  if (planDraft.searchParams.get('subject') !== '【Live & Work Toyama】' + hiringCategory ||
+      !planDraft.searchParams.get('body').includes(planLine + '\r\n\r\n')) {
+    problems.push('contact form: the mail draft must carry the selected plan');
+  }
+  await form.getByRole('button', { name: 'ウェブメール用にコピー' }).click();
+  if (!(await copy.inputValue()).includes(planLine + '\n\n')) {
+    problems.push('contact form: the webmail copy must carry the selected plan');
+  }
+  await planField.selectOption('');
+  await openDraft.click();
+  const optionalDraft = new URL(await contactPage.evaluate(() => window.contactDraft));
+  if (optionalDraft.searchParams.get('body').includes('相談したいプラン：')) {
+    problems.push('contact form: users must be able to remove the plan from a draft');
+  }
+  await planField.selectOption('trial');
+  await select.selectOption({ label: category });
+  await openDraft.click();
+  const unrelatedDraft = new URL(await contactPage.evaluate(() => window.contactDraft));
+  if (await planField.isVisible() || unrelatedDraft.searchParams.get('body').includes('相談したいプラン：')) {
+    problems.push('contact form: unrelated inquiries must hide and omit the plan');
   }
 } catch (error) {
   problems.push(`contact form: ${error.message}`);

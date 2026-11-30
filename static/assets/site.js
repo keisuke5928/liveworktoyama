@@ -85,18 +85,41 @@
   }
   var contact = document.querySelector('[data-contact-form]');
   if (contact) {
-    var contactType = contact.querySelector('select');
+    var contactType = contact.querySelector('[data-contact-type]');
+    var hiringType = contactType.querySelector('[data-contact-hiring]').value;
+    var planField = contact.querySelector('[data-contact-plan-field]');
+    var planSelect = contact.querySelector('[data-contact-plan-select]');
     var organization = contact.querySelector('input');
     var message = contact.querySelector('#contact-message');
     var contactStatus = contact.querySelector('[role="status"]');
     var copyField = contact.querySelector('[data-contact-copy]');
     var copyText = copyField.querySelector('textarea');
     var contactEmail = document.querySelector('[data-contact-email]');
+    function clearDraftOutput() {
+      contactStatus.textContent = '';
+      copyField.hidden = true;
+    }
+    function updatePlanField() {
+      var hiring = contactType.value === hiringType;
+      planField.hidden = !hiring;
+      planSelect.disabled = !hiring;
+      clearDraftOutput();
+    }
+    contactType.addEventListener('change', updatePlanField);
+    planSelect.addEventListener('change', clearDraftOutput);
+    document.querySelectorAll('a[data-contact-plan]').forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        contactType.value = hiringType;
+        planSelect.value = link.dataset.contactPlan;
+        updatePlanField();
+      });
+    });
+    updatePlanField();
     message.addEventListener('input', function () { message.setCustomValidity(''); });
     contact.addEventListener('submit', async function (e) {
       e.preventDefault();
-      contactStatus.textContent = '';
-      copyField.hidden = true;
+      clearDraftOutput();
       var text = message.value.trim();
       if (!text) {
         message.setCustomValidity('お問い合わせ内容を入力してください。');
@@ -105,7 +128,8 @@
       }
       var subject = '【Live & Work Toyama】' + contactType.value;
       var org = organization.value.trim();
-      var body = (org ? '企業・団体名：' + org + '\n\n' : '') + text;
+      var plan = contactType.value === hiringType && planSelect.value ? planSelect.selectedOptions[0].text : '';
+      var body = (org ? '企業・団体名：' + org + '\n\n' : '') + (plan ? '相談したいプラン：' + plan + '\n\n' : '') + text;
       if (e.submitter && e.submitter.value === 'copy') {
         var draft = '件名：' + subject + '\n\n' + body;
         try {
