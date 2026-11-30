@@ -1,5 +1,6 @@
 {
   "ja": {
+    "medical_link": "病院・診療所を探す",
     "heading": "困ったときに最初にすること",
     "show": "この日本語を読んだり、画面を見せたりしてください。",
     "prepare": "手元に用意するもの",
@@ -25,6 +26,7 @@
     }
   },
   "easy": {
+    "medical_link": "びょういんを さがす",
     "heading": "こまった とき、さいしょに する こと",
     "show": "この にほんごを よむか、スマホの がめんを みせて ください。",
     "prepare": "よういする もの",
@@ -50,6 +52,7 @@
     }
   },
   "en": {
+    "medical_link": "Find a clinic or hospital",
     "heading": "What to do first",
     "show": "Read this Japanese aloud or show it on your phone.",
     "prepare": "Have these ready",
@@ -75,6 +78,7 @@
     }
   },
   "vi": {
+    "medical_link": "Tìm phòng khám hoặc bệnh viện",
     "heading": "Việc cần làm trước tiên",
     "show": "Đọc câu tiếng Nhật này hoặc cho người khác xem trên điện thoại.",
     "prepare": "Những thứ cần chuẩn bị",
@@ -100,6 +104,7 @@
     }
   },
   "id": {
+    "medical_link": "Cari klinik atau rumah sakit",
     "heading": "Langkah pertama saat Anda membutuhkan bantuan",
     "show": "Bacakan kalimat bahasa Jepang ini atau tunjukkan di ponsel Anda.",
     "prepare": "Siapkan hal-hal berikut",

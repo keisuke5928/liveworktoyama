@@ -948,7 +948,9 @@ def help_first_steps(lang, emergency):
     return (
         '<section class="help-first" aria-labelledby="help-first-title">'
         f'<h2 id="help-first-title">{esc(data["heading"])}</h2>'
-        f'<p><a href="#{target}">{esc(label)}</a></p>{"".join(cards)}</section>'
+        f'<p><a href="#{target}">{esc(label)}</a></p>'
+        f'<p><a class="btn sm ghost" href="/{lang}/guides/sick-or-hurt/">{esc(data["medical_link"])}</a></p>'
+        f'{"".join(cards)}</section>'
     )
 
 
