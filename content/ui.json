@@ -1,5 +1,6 @@
 {
  "en": {
+  "article_language_dismiss": "Dismiss language suggestion",
   "html_lang": "en",
   "hreflang": "en",
   "og_locale": "en_US",
@@ -412,6 +413,7 @@
   "season_label": "This season"
  },
  "easy": {
+  "article_language_dismiss": "ことばの あんないを とじる",
   "html_lang": "ja",
   "hreflang": "ja-Hira",
   "og_locale": "ja_JP",
@@ -810,6 +812,8 @@
   "season_label": "いまの きせつ"
  },
  "ja": {
+  "article_language_dismiss": "言語の案内を閉じる",
+  "article_language_link": "日本語で読む",
   "html_lang": "ja",
   "hreflang": "ja",
   "og_locale": "ja_JP",
@@ -1209,6 +1213,8 @@
   "season_label": "今の季節"
  },
  "vi": {
+  "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
+  "article_language_link": "Đọc bằng tiếng Việt",
   "html_lang": "vi",
   "hreflang": "vi",
   "og_locale": "vi_VN",
@@ -1607,6 +1613,8 @@
   "season_label": "Mùa này"
  },
  "id": {
+  "article_language_dismiss": "Tutup saran bahasa",
+  "article_language_link": "Baca dalam bahasa Indonesia",
   "html_lang": "id",
   "hreflang": "id",
   "og_locale": "id_ID",

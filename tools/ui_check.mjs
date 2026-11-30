@@ -523,6 +523,43 @@ try {
   await sharePage.close();
 }
 
+for (const lang of ['vi', 'id', 'ja']) {
+  const article = pages.find(url => /^\/en\/news\/[^/]+\/$/.test(url));
+  const alternate = article.replace('/en/', `/${lang}/`);
+  const reader = await b.newPage({ viewport: { width: 375, height: 800 }, locale: `${lang}-${{ vi: 'VN', id: 'ID', ja: 'JP' }[lang]}`,
+    colorScheme: 'dark' });
+  try {
+    await reader.goto(BASE + article);
+    const banner = reader.locator('[data-article-language]');
+    const link = banner.locator('a:visible');
+    const close = banner.getByRole('button');
+    if (await link.count() !== 1 || await link.getAttribute('href') !== alternate ||
+        await link.getAttribute('lang') !== lang || (await link.boundingBox()).height < 44 ||
+        (await close.boundingBox()).height < 44) {
+      problems.push(`article language: ${lang} must link to the corresponding translation with accessible touch targets`);
+    }
+    await link.evaluate(anchor => {
+      anchor.addEventListener('click', event => event.preventDefault(), { once: true });
+      window.gtag = (...args) => { window.languageEvent = args; };
+    });
+    await link.press('Enter');
+    const event = await reader.evaluate(() => window.languageEvent);
+    if (event?.[0] !== 'event' || event[1] !== 'cta_click' || event[2].cta !== `lang_suggest_${lang}`) {
+      problems.push(`article language: ${lang} must use the existing CTA event`);
+    }
+    await close.press('Enter');
+    await reader.locator('#article-title:focus').waitFor({ timeout: 5000 });
+    await reader.reload();
+    if (await banner.isVisible()) problems.push(`article language: persist dismissal for ${lang}`);
+    await reader.goto(BASE + alternate);
+    if (await banner.isVisible()) problems.push(`article language: skip the current language ${lang}`);
+  } catch (error) {
+    problems.push(`article language ${lang}: ${error.message}`);
+  } finally {
+    await reader.close();
+  }
+}
+
 const contactPage = await b.newPage({ viewport: { width: 375, height: 800 } });
 try {
   await contactPage.addInitScript(() => {
