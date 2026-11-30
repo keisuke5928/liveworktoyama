@@ -793,7 +793,7 @@ def build_content_search(lang):
             keywords = SEARCH_ALIASES.get(item["slug"], {}).get(lang, ())
             aliases = " ".join(keywords)
             if keywords:
-                examples[item["slug"]] = keywords[0]
+                examples[item["slug"]] = (keywords[0], section)
             url = f"/{lang}/{section}/{item['slug']}/"
             date = f'<time datetime="{esc(item["date"])}">{fmt_date(item["date"], lang)}</time>' if section == "news" else ""
             cards.append(
@@ -803,10 +803,13 @@ def build_content_search(lang):
                 f'<div class="content-result-meta"><span class="tag">{label}</span>{date}</div>'
                 f'<p>{esc(d["description"])}</p></article>'
             )
+    latest_news_example = next((item["slug"] for item in NEWS if item["slug"] in examples), None)
+    example_slugs = ("help-in-your-language", "renewing-your-stay", latest_news_example)
+    selected_examples = [examples[slug] for slug in example_slugs if slug in examples]
     example_buttons = "".join(
-        f'<button class="chip" type="button" data-search-example="{esc(examples[slug])}">{esc(examples[slug])}</button>'
-        for slug in ("help-in-your-language", "renewing-your-stay", "2026-11-29-toyama-frozen-water-pipes")
-        if slug in examples
+        f'<button class="chip" type="button" data-search-type="{esc(section)}" '
+        f'data-search-example="{esc(phrase)}">{esc(phrase)}</button>'
+        for phrase, section in selected_examples
     )
     example_group = f'<fieldset><legend>{esc(t(lang, "content_search_examples"))}</legend>{example_buttons}</fieldset>' if example_buttons else ""
     types = (("", "content_search_all"), ("guides", "nav_guides"), ("news", "nav_news"))

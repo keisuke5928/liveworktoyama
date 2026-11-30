@@ -70,6 +70,8 @@
   form.addEventListener('click', function (event) {
     var example = event.target.closest('button[data-search-example]');
     if (!example) return;
+    var type = form.elements["content-type"];
+    if (type.value && type.value !== example.dataset.searchType) type.value = example.dataset.searchType;
     input.value = example.dataset.searchExample;
     submitQuery();
   });
