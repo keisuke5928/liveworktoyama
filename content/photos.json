@@ -93,5 +93,12 @@
   "own": true,
   "tall": "content/photos/tall/iwase-street-owner.jpg",
   "taken": "2026-11"
+ },
+ "kaiwomaru-night-owner": {
+  "src": "/img/photos/kaiwomaru-night-owner.jpg",
+  "author": "Live & Work Toyama",
+  "own": true,
+  "taken": "2026-11",
+  "tall": "content/photos/tall/kaiwomaru-night-owner.jpg"
  }
 }
