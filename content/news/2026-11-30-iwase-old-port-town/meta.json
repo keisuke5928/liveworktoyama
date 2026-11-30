@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "category": "outings",
+  "region": "toyama_city",
+  "image": "/img/news/2026-11-30-iwase-old-port-town.png",
+  "scene": "town",
+  "photo": "iwase-street-owner",
+  "og_title": [
+    "Iwase:",
+    "an old port town by tram"
+  ],
+  "og_sub": "いわせの ふるい まちなみ",
+  "easy_summary": "とやましの いわせは、むかしの みなとまち です。ふるい いえや さかぐらが ならびます。あるくのは むりょう。とやまえきから でんしゃで やく25ふん です。",
+  "sources": [
+    {
+      "name": {
+        "en": "Visit Toyama (Toyama Prefecture official tourism site)",
+        "ja": "富山県公式観光サイト「とやま観光ナビ」",
+        "easy": "とやまけんの かんこうの サイト",
+        "vi": "Visit Toyama (trang du lịch chính thức tỉnh Toyama)",
+        "id": "Visit Toyama (situs wisata resmi Prefektur Toyama)"
+      },
+      "date": "2026-11-30",
+      "note": {
+        "en": "Iwase Tour (history, places, access), checked 2026-11-30",
+        "ja": "岩瀬まちめぐり（歴史・見どころ・アクセス、2026年11月30日確認）",
+        "easy": "いわせ まちめぐり",
+        "vi": "Tham quan Iwase (lịch sử, địa điểm, đường đi), kiểm tra 30/11/2026",
+        "id": "Iwase Tour (sejarah, tempat, akses), dicek 30/11/2026"
+      },
+      "url": "https://visit-toyama-japan.com/en/places-to-go/80026"
+    },
+    {
+      "name": {
+        "en": "Visit Toyama (Toyama Prefecture official tourism site)",
+        "ja": "富山県公式観光サイト「とやま観光ナビ」",
+        "easy": "とやまけんの かんこうの サイト",
+        "vi": "Visit Toyama (trang du lịch chính thức tỉnh Toyama)",
+        "id": "Visit Toyama (situs wisata resmi Prefektur Toyama)"
+      },
+      "date": "2026-11-30",
+      "note": {
+        "en": "Morike Kitamae Shipping Building (hours, fees), checked 2026-11-30",
+        "ja": "北前船廻船問屋 森家（開館時間・料金、2026年11月30日確認）",
+        "easy": "もりけ",
+        "vi": "Nhà buôn tàu Kitamae Morike (giờ mở cửa, phí), kiểm tra 30/11/2026",
+        "id": "Rumah dagang kapal Kitamae Morike (jam buka, biaya), dicek 30/11/2026"
+      },
+      "url": "https://visit-toyama-japan.com/en/places-to-go/11032"
+    },
+    {
+      "name": {
+        "en": "Toyama Chiho Railway",
+        "ja": "富山地方鉄道",
+        "easy": "ちてつ",
+        "vi": "Đường sắt Toyama Chiho",
+        "id": "Toyama Chiho Railway"
+      },
+      "date": "2026-11-30",
+      "note": {
+        "en": "City tram fares (flat fare)",
+        "ja": "市内電車の運賃（均一制）",
+        "easy": "しないでんしゃの うんちん",
+        "vi": "Giá vé tàu điện nội thành (đồng giá)",
+        "id": "Tarif trem kota (tarif tetap)"
+      },
+      "url": "https://www.chitetsu.co.jp/?page_id=656"
+    }
+  ],
+  "related": [
+    "winter-clothes-and-heating",
+    "help-in-your-language"
+  ],
+  "reel_videos": [
+    "content/videos/iwase-2.mp4",
+    "content/videos/iwase-3.mp4",
+    "content/videos/iwase-1.mp4"
+  ]
+}
