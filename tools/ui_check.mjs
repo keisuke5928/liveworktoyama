@@ -829,10 +829,19 @@ try {
         problems.push(`${lang}: first steps must show a phone, preparation list and Japanese phrase for ${kind}`);
       }
     }
-    const emergency = keyboardPage.locator('.help-first > p a');
+    const emergency = keyboardPage.locator('.help-first a[href^="#"]');
     const emergencyTarget = await emergency.getAttribute('href');
     if (!emergencyTarget.startsWith('#') || !await keyboardPage.locator(`h2${emergencyTarget}`).count()) {
       problems.push(`${lang}: emergency link must lead to the guide's emergency section`);
+    }
+    const medicalPath = `/${lang}/guides/sick-or-hurt/`;
+    const medical = keyboardPage.locator(`.help-first a[href="${medicalPath}"]`);
+    const [medicalPage] = await Promise.all([
+      keyboardPage.waitForNavigation(),
+      medical.press('Enter'),
+    ]);
+    if (medicalPage?.status() !== 200 || new URL(keyboardPage.url()).pathname !== medicalPath) {
+      problems.push(`${lang}: the help guide must open the same-language medical guide without JavaScript`);
     }
     await keyboardPage.goto(BASE + `/${lang}/guides/changing-jobs/`);
     const contents = keyboardPage.locator('.guide-contents');
