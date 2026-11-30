@@ -669,11 +669,21 @@ def build_news_article(n, lang):
     minutes = reading_minutes(d.get("short", "") + body_html + meaning_html, lang)
     tags = (f'<a class="tag" href="/{lang}/news/?topic={quote(n["category"], safe="")}">{esc(t(lang, "cat_" + n["category"]))}</a>'
             f'<span class="tag">{esc(t(lang, "region_" + n["region"]))}</span>')
+    suggestions = "".join(
+        f'<a href="/{target}/news/{n["slug"]}/" lang="{target}" hreflang="{target}" data-lang="{target}" '
+        f'data-cta="lang_suggest_{target}" hidden>{esc(t(target, "article_language_link"))} <span aria-hidden="true">→</span></a>'
+        for target in ("vi", "id", "ja") if target in n["lang"] and UI[lang]["html_lang"] != target
+    )
+    suggestion = (
+        f'<div class="article-language" data-article-language hidden>{suggestions}'
+        f'<button type="button" aria-label="{esc(t(lang, "article_language_dismiss"))}">×</button></div>'
+    ) if suggestions else ""
     parts = [
         crumbs_html(crumbs, lang),
         f"<div>{tags}</div>",
-        f"<h1>{esc(title)}</h1>",
+        f'<h1 id="article-title" tabindex="-1">{esc(title)}</h1>',
         f'<p class="meta"><time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time> · {esc(t(lang, "read_time", n=minutes))}</p>',
+        suggestion,
         photo_figure(n, d, title, lang),
         f'<section class="box short" aria-labelledby="h-short"><h2 id="h-short">{esc(t(lang, "in_short"))}</h2>{md(d.get("short", ""))}</section>',
         f'<div class="prose">{body_html}</div>',
