@@ -112,6 +112,11 @@
     var copyField = contact.querySelector('[data-contact-copy]');
     var copyText = copyField.querySelector('textarea');
     var contactEmail = document.querySelector('[data-contact-email]');
+    var entryType = new URL(location.href).searchParams.get('contact');
+    var entryOption = Array.from(contactType.options).find(function (option) {
+      return option.dataset.contactEntry === entryType;
+    });
+    if (entryOption && !contactType.value) contactType.value = entryOption.value;
     function clearDraftOutput() {
       contactStatus.textContent = '';
       copyField.hidden = true;
