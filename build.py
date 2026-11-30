@@ -22,6 +22,7 @@ import re
 import shutil
 from pathlib import Path
 from urllib.parse import quote, urlsplit
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 C = ROOT / "content"
@@ -30,6 +31,7 @@ SITE = json.loads((C / "site.json").read_text(encoding="utf-8"))
 UI = json.loads((C / "ui.json").read_text(encoding="utf-8"))
 LANGS = SITE["langs"]
 BASE = SITE["base_url"].rstrip("/")
+TODAY_JST = datetime.datetime.now(ZoneInfo("Asia/Tokyo")).date()
 CHAIN = {"en": ["en"], "easy": ["easy", "ja", "en"], "ja": ["ja", "en"], "vi": ["vi", "en"], "id": ["id", "en"]}
 SCENE = (C / "scene.svg").read_text(encoding="utf-8")
 esc = lambda s: html.escape(str(s), quote=True)
@@ -527,7 +529,7 @@ def build_home(lang):
         cls="home-hero",
     )
     # Seasonal reminder (the site is rebuilt every morning, so this follows the calendar)
-    mon = datetime.date.today().month
+    mon = TODAY_JST.month
     season = {12: ("winter", ["driving-in-snow", "winter-clothes-and-heating"]), 1: ("winter", ["driving-in-snow", "winter-clothes-and-heating"]),
               2: ("winter", ["driving-in-snow", "winter-clothes-and-heating"]), 3: ("spring", ["moving-procedures", "garbage-sorting"]),
               4: ("spring", ["moving-procedures", "garbage-sorting"]), 6: ("rain", ["earthquakes-and-heavy-snow"]),
@@ -560,7 +562,7 @@ def build_home(lang):
         pt_n = sum(1 for j in allj if j.get("employment") == "part_time")
         cats = "".join(f'<a class="chip" href="/{lang}/jobs/search/?cat={c}">{esc(t(lang, "job_cat_" + c))} <span>{n}</span></a>' for c, n in cc.most_common())
         cities = "".join(f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))} <span>{len(all_jobs_in(r))}</span></a>' for r in REGION_ORDER if all_jobs_in(r))
-        week = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
+        week = (TODAY_JST - datetime.timedelta(days=7)).isoformat()
         new_n = sum(1 for j in allj if (j.get("published") or j.get("first_listed") or "") >= week)
         feat = ""
         for x in JOBS[:3]:
@@ -955,9 +957,7 @@ JOB_MAX_AGE_DAYS = 14  # a listing not re-checked for this many days is hidden a
 
 
 def load_jobs():
-    import datetime
-    today = datetime.date.fromisoformat(SITE["updated"]) if SITE.get("updated") else datetime.date.today()
-    today = max(today, datetime.date.today())
+    today = max(TODAY_JST, datetime.date.fromisoformat(SITE["updated"])) if SITE.get("updated") else TODAY_JST
     jobs = []
     d = C / "jobs"
     if not d.exists():
@@ -978,12 +978,11 @@ JOBS = load_jobs()
 
 
 def load_auto_jobs():
-    import datetime
     f = C / "jobs_auto" / "jobsgo.json"
     if not f.exists():
         return []
     data = json.loads(f.read_text(encoding="utf-8"))
-    today = max(datetime.date.today(), datetime.date.fromisoformat(SITE.get("updated", "2000-01-01")))
+    today = max(TODAY_JST, datetime.date.fromisoformat(SITE.get("updated", "2000-01-01")))
     if (today - datetime.date.fromisoformat(data["collected"])).days > JOB_MAX_AGE_DAYS:
         return []
     curated = {j["source_url"] for j in JOBS}
@@ -1497,7 +1496,7 @@ def build_ja_page(name, section):
         n_jobs, n_comp = len(JOBS) + len(AUTO_JOBS), len(COMPANIES)
         stats = (f'<div class="stats"><div><b>{n_jobs:,}</b><span>掲載中の求人</span></div><div><b>{n_comp:,}</b><span>掲載企業</span></div>'
                  f'<div><b>5</b><span>言語（英語・やさしい日本語・日本語・ベトナム語・インドネシア語）</span></div><div><b>{len(GUIDES)}</b><span>生活・仕事のガイド</span></div></div>'
-                 f'<p class="note">{datetime.date.today().month}月{datetime.date.today().day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
+                 f'<p class="note">{TODAY_JST.month}月{TODAY_JST.day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
         body = body.replace("<!--STATS-->", stats)
     page("ja", path, meta["title"], meta["description"], body, section=section, ja_only=True, jsonld=ld, slim=False,
          alternates={"ja": path})

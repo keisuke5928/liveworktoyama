@@ -17,6 +17,7 @@ import sys
 import time
 import urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "content/jobs_auto/jobsgo.json"
@@ -369,6 +370,10 @@ def enrich(jobs, today):
     COMPANIES.write_text(json.dumps(companies, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def today_jst():
+    return datetime.datetime.now(ZoneInfo("Asia/Tokyo")).date().isoformat()
+
+
 def sites_only():
     """Re-check company websites and job-page matches without reading JobsGo again."""
     data = json.loads(OUT.read_text(encoding="utf-8"))
@@ -376,14 +381,14 @@ def sites_only():
     for c in comps.values():
         c.pop("site_checked", None)
     COMPANIES.write_text(json.dumps(comps, ensure_ascii=False), encoding="utf-8")
-    enrich(data["jobs"], datetime.date.today().isoformat())
+    enrich(data["jobs"], today_jst())
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def new_sites():
     """Look up homepages for companies that have none, and check only sites not checked in the last 30 days."""
     data = json.loads(OUT.read_text(encoding="utf-8"))
-    enrich(data["jobs"], datetime.date.today().isoformat())
+    enrich(data["jobs"], today_jst())
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
@@ -395,7 +400,7 @@ def main():
     max_pages = 200
     if "--max-pages" in sys.argv:
         max_pages = int(sys.argv[sys.argv.index("--max-pages") + 1])
-    today = datetime.date.today().isoformat()
+    today = today_jst()
     jobs, seen = [], set()
     for n in range(1, max_pages + 1):
         try:
