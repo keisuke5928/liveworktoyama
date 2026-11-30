@@ -620,7 +620,20 @@ try {
       problems.push(`404: ${lang} recovery links must be available without JavaScript`);
     }
   }
-  await keyboardPage.goto(BASE + '/business/#contact-biz');
+  await keyboardPage.goto(BASE + '/business/');
+  await keyboardPage.getByRole('link', { name: '求人ページの見本を見る' }).press('Enter');
+  const preview = keyboardPage.locator('#trial-preview');
+  if (new URL(keyboardPage.url()).hash !== '#trial-preview' ||
+      !await keyboardPage.locator('#trial-preview:focus').count() ||
+      !await preview.getByRole('heading', { name: 'やさしい日本語', exact: true }).isVisible() ||
+      !await preview.locator('[lang="en"] dl').isVisible()) {
+    problems.push('business page: the example must be reachable by keyboard and display both languages without JavaScript');
+  }
+  await preview.getByRole('link', { name: 'このプランについて相談する' }).press('Enter');
+  if (new URL(keyboardPage.url()).hash !== '#contact-biz' ||
+      !await keyboardPage.locator('#contact-biz:focus').count()) {
+    problems.push('business page: the example must lead directly to the contact section');
+  }
   if (await keyboardPage.locator('[data-contact-form]').isVisible() ||
       !await keyboardPage.locator('#contact-biz a[href^="mailto:info@liveworktoyama.com"]').isVisible()) {
     problems.push('contact form: the email address must remain available without JavaScript');
