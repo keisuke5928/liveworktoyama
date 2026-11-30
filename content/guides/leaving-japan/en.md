@@ -25,6 +25,14 @@ When you leave Japan for good, some steps must be done before you go, and some a
 4. Your application is rejected if you still have an address in Japan when it arrives. Submit the move-out notice first.
 5. After you receive it, those pension periods no longer count. If you might get a Japanese pension later, think carefully first.
 6. Japan has social security agreements with some countries. Your periods may be added together with your home country.
+
+## Does my country have a social security agreement with Japan?
+1. A social security agreement does two things: you do not pay pension premiums in both countries at the same time, and your pension periods in both countries can be added together to meet the minimum period for a pension.
+2. According to the Japan Pension Service, Japan has agreements in force with 24 countries: Germany, the UK, South Korea, the USA, Belgium, France, Canada, Australia, the Netherlands, the Czech Republic, Spain, Ireland, Brazil, Switzerland, Hungary, India, Luxembourg, the Philippines, Slovakia, China, Finland, Sweden, Italy and Austria.
+3. The agreements with the UK, South Korea, China and Italy only stop double premiums. Periods are not added together.
+4. Vietnam, Indonesia and Myanmar are not on this list.
+5. If your country is on the list, ask the Japan Pension Service before you apply for the Lump-sum Withdrawal Payment. Periods you were paid back for cannot be added together later.
 +++ links
+- [Social security agreements (Japan Pension Service, Japanese)](https://www.nenkin.go.jp/service/shaho-kyotei/shaho.html)
 - [Lump-sum Withdrawal Payments (Japan Pension Service)](https://www.nenkin.go.jp/shinsei/jukyu/sonota-kyufu/20150406.html)
 - [Guidebook on Living and Working, Chapters 1, 7 and 8 (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
