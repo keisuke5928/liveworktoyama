@@ -1495,6 +1495,8 @@ def build_students(lang):
     path = f"/{lang}/students/"
     cards, faq = [], []
     for c in t(lang, "students_cards"):
+        if c.get("until") and TODAY_JST > datetime.date.fromisoformat(c["until"]):
+            continue
         lst = "".join(f"<li>{inline(x)}</li>" for x in c.get("items", []))
         lst = f"<ol>{lst}</ol>" if lst else ""
         p = f"<p>{inline(c['text'])}</p>" if c.get("text") else ""
