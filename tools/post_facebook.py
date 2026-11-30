@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NEWS = ROOT / "content/news"
 LOG = ROOT / "content/social/facebook.json"
+STAGE = ROOT / "static/reels"  # <id>-fb.jpg is put here by post_instagram.py --stage
 API = "https://graph.facebook.com/v27.0"
 SITE = "https://liveworktoyama.com"
 
@@ -61,13 +62,33 @@ def post(news_id, dry):
     if dry:
         print(f"--- {news_id}\n{msg}\n")
         return None
-    data = urllib.parse.urlencode({"message": msg, "link": link}).encode()
+    # A photo post (photo and headline, made with the reel) gets far more attention than a plain link preview.
+    # The links stay in the text. Without a live image, fall back to a link post.
+    card = STAGE / f"{news_id}-fb.jpg"
+    card_url = f"{SITE}/reels/{card.name}"
+    if card.exists() and live(card_url):
+        data = urllib.parse.urlencode({"url": card_url, "caption": msg}).encode()
+        endpoint = f"{API}/me/photos"
+    else:
+        data = urllib.parse.urlencode({"message": msg, "link": link}).encode()
+        endpoint = f"{API}/me/feed"
     # The real token is added by the network proxy; this placeholder is replaced.
-    req = urllib.request.Request(f"{API}/me/feed", data=data, headers={"Authorization": "Bearer placeholder"})
+    req = urllib.request.Request(endpoint, data=data, headers={"Authorization": "Bearer placeholder"})
     with urllib.request.urlopen(req, timeout=60) as r:
         res = json.loads(r.read().decode())
-    print(f"posted {news_id}: {res.get('id')}")
-    return res.get("id")
+    pid = res.get("post_id") or res.get("id")
+    card.unlink(missing_ok=True)  # the removal goes out with the next commit
+    print(f"posted {news_id}: {pid}" + (" (photo)" if endpoint.endswith("photos") else ""))
+    return pid
+
+
+def live(url):
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status == 200
+    except Exception:
+        return False
 
 
 def main():

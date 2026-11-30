@@ -82,7 +82,9 @@ def get(title, slug):
     x = info(title)[0]
     if not OK.match(x["license"]):
         raise SystemExit(f'license not allowed: {x["license"]}')
-    req = urllib.request.Request(x["thumb"], headers={"User-Agent": UA})
+    # Thumbnails are now linked on thumb.wikimedia.org; the same path works on upload.wikimedia.org (the allowed host).
+    url = x["thumb"].replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/")
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
     for wait in (10, 30, 90, 0):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
