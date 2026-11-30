@@ -22,6 +22,7 @@ import re
 import shutil
 from pathlib import Path
 from urllib.parse import quote, urlsplit
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 C = ROOT / "content"
@@ -30,6 +31,7 @@ SITE = json.loads((C / "site.json").read_text(encoding="utf-8"))
 UI = json.loads((C / "ui.json").read_text(encoding="utf-8"))
 LANGS = SITE["langs"]
 BASE = SITE["base_url"].rstrip("/")
+TODAY_JST = datetime.datetime.now(ZoneInfo("Asia/Tokyo")).date()
 CHAIN = {"en": ["en"], "easy": ["easy", "ja", "en"], "ja": ["ja", "en"], "vi": ["vi", "en"], "id": ["id", "en"]}
 SCENE = (C / "scene.svg").read_text(encoding="utf-8")
 esc = lambda s: html.escape(str(s), quote=True)
@@ -1451,6 +1453,8 @@ def build_students(lang):
     path = f"/{lang}/students/"
     cards, faq = [], []
     for c in t(lang, "students_cards"):
+        if c.get("until") and TODAY_JST > datetime.date.fromisoformat(c["until"]):
+            continue
         lst = "".join(f"<li>{inline(x)}</li>" for x in c.get("items", []))
         lst = f"<ol>{lst}</ol>" if lst else ""
         p = f"<p>{inline(c['text'])}</p>" if c.get("text") else ""
