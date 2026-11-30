@@ -6,7 +6,8 @@
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Fugan_Canal_Kansui_Park_260123_38.jpg",
-  "site": "Wikimedia Commons"
+  "site": "Wikimedia Commons",
+  "tall": "content/photos/tall/kansui-park-tenmon-bridge-snow.jpg"
  },
  "uozu-toyama-bay": {
   "src": "/img/photos/uozu-toyama-bay.jpg",
@@ -15,7 +16,8 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Uozu_mirage_winter_1.jpg",
-  "site": "Wikimedia Commons"
+  "site": "Wikimedia Commons",
+  "tall": "content/photos/tall/uozu-toyama-bay.jpg"
  },
  "kansui-park-lights-owner": {
   "src": "/img/photos/kansui-park-lights-owner.jpg",
@@ -64,5 +66,25 @@
   "own": true,
   "taken": "2026-11",
   "tall": "content/photos/tall/kurobe-gorge-autumn-owner.jpg"
+ },
+ "toyama-city-tateyama": {
+  "src": "/img/photos/toyama-city-tateyama.jpg",
+  "file": "File:Toyamaken-top.JPG",
+  "author": "タチヤマカムイ",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyamaken-top.JPG",
+  "site": "Wikimedia Commons",
+  "tall": "content/photos/tall/toyama-city-tateyama.jpg"
+ },
+ "toyama-tram-snow": {
+  "src": "/img/photos/toyama-tram-snow.jpg",
+  "file": "File:Toyama Chiho Railway Toyama City Tram Line - flicker(14).jpg",
+  "author": "tsuda",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyama_Chiho_Railway_Toyama_City_Tram_Line_-_flicker(14).jpg",
+  "site": "Wikimedia Commons",
+  "tall": "content/photos/tall/toyama-tram-snow.jpg"
  }
 }

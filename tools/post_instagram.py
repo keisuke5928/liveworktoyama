@@ -4,6 +4,7 @@
 Instagram reads the video from a public URL, so posting has two steps:
 
   python3 tools/post_instagram.py --stage [<news-id>]   # make the reel and put it in static/reels/ (every unposted article, no daily limit)
+                                                        # with its cover (<id>.jpg, the grid thumbnail) and the Facebook image (<id>-fb.jpg)
   (build, commit and merge to main, so the video is live at https://liveworktoyama.com/reels/<id>.mp4)
   python3 tools/post_instagram.py                       # publish every staged reel that is live, then remove it from static/reels/
   python3 tools/post_instagram.py --dry-run             # show what would happen
@@ -53,7 +54,7 @@ def load_log():
 
 def make(news_id):
     mp4, txt = REELS / f"{news_id}.mp4", REELS / f"{news_id}.txt"
-    if not (mp4.exists() and txt.exists()):
+    if not (mp4.exists() and txt.exists() and (REELS / f"{news_id}-cover.jpg").exists()):
         subprocess.run(["node", str(ROOT / "tools/make_reel.mjs"), news_id], check=True)
     return mp4, txt
 
@@ -70,6 +71,9 @@ def stage(args):
     for news_id in ids:
         mp4, _ = make(news_id)
         shutil.copy(mp4, STAGE / f"{news_id}.mp4")
+        for src, dst in ((f"{news_id}-cover.jpg", f"{news_id}.jpg"), (f"{news_id}-fb.jpg", f"{news_id}-fb.jpg")):
+            if (REELS / src).exists():
+                shutil.copy(REELS / src, STAGE / dst)
         print(f"staged static/reels/{news_id}.mp4 ({mp4.stat().st_size / 1e6:.1f} MB). Build, commit and merge, then run without --stage.")
 
 
@@ -92,6 +96,7 @@ def publish(dry):
         news_id = f.stem
         if news_id in log:
             f.unlink()
+            (STAGE / f"{news_id}.jpg").unlink(missing_ok=True)
             continue
         url = f"{SITE}/reels/{f.name}"
         if not live(url, f.stat().st_size):
@@ -102,7 +107,11 @@ def publish(dry):
         if dry:
             print(f"--- would post {news_id} from {url}\n{caption}\n")
             continue
-        c = call(f"{IG_USER}/media", {"media_type": "REELS", "video_url": url, "caption": caption, "share_to_feed": "true"})
+        req = {"media_type": "REELS", "video_url": url, "caption": caption, "share_to_feed": "true"}
+        cover = STAGE / f"{news_id}.jpg"
+        if cover.exists() and live(f"{SITE}/reels/{cover.name}", cover.stat().st_size):
+            req["cover_url"] = f"{SITE}/reels/{cover.name}"  # the grid thumbnail: photo and headline instead of the first frame
+        c = call(f"{IG_USER}/media", req)
         cid = c["id"]
         for _ in range(60):  # Instagram downloads and processes the video
             st = call(f"{cid}?fields=status_code,status")
@@ -118,6 +127,7 @@ def publish(dry):
         LOG.parent.mkdir(parents=True, exist_ok=True)
         LOG.write_text(json.dumps(log, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         f.unlink()
+        cover.unlink(missing_ok=True)
         print(f"posted {news_id}: {res.get('id')} (removed static/reels/{f.name}; commit the removal)")
 
 

@@ -2,7 +2,8 @@
 // Make an Instagram Reel (1080x1920 MP4, about 18 s) and its caption from a news article.
 //   node tools/make_reel.mjs                      # newest article
 //   node tools/make_reel.mjs 2026-11-27-some-id   # a given article
-// Output (not committed): _reels/<id>.mp4 and _reels/<id>.txt (caption)
+// Output (not committed): _reels/<id>.mp4, _reels/<id>.txt (caption), _reels/<id>-cover.jpg (Instagram grid
+// thumbnail, 1080x1920) and _reels/<id>-fb.jpg (Facebook photo post, 1080x1350). The first frame already shows the title.
 //
 // Design: when the article has a photo (content/photos.json), the photo fills the screen
 // (the tall version from content/photos/tall/ when there is one) with a slow camera move,
@@ -40,7 +41,18 @@ const SITE = 'liveworktoyama.com';
 const logo = b64(path.join(ROOT, 'static/img/brand/wordmark.png'), 'image/png');
 const logoDark = b64(path.join(ROOT, 'static/img/brand/wordmark-dark.png'), 'image/png');
 const photos = fs.existsSync(path.join(ROOT, 'content/photos.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'content/photos.json'), 'utf8')) : {};
-const ph = meta.photo && photos[meta.photo];
+// Articles without their own photo get a Toyama landscape that fits the scene, so no reel or cover is plain white
+// (photo posts get far more views than the white design). The credit is shown as usual.
+// Several photos per scene, picked by the article id, so the Instagram grid does not repeat one picture.
+const SCENE_PHOTO = {
+  snow: ['toyama-tram-snow', 'kansui-park-tenmon-bridge-snow', 'toyama-city-tateyama'],
+  school: ['uozu-toyama-bay'],
+  default: ['toyama-city-tateyama', 'uozu-toyama-bay', 'kansui-park-tenmon-bridge-snow', 'toyama-tram-snow'],
+};
+const pool = (SCENE_PHOTO[meta.scene] || SCENE_PHOTO.default).filter(k => photos[k] && fs.existsSync(path.join(ROOT, 'static', photos[k].src)));
+const hash = [...id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+const fallback = pool.length ? pool[hash % pool.length] : null;
+const ph = (meta.photo && photos[meta.photo]) || (fallback && photos[fallback]);
 const photoFile = ph ? (ph.tall && fs.existsSync(path.join(ROOT, ph.tall)) ? path.join(ROOT, ph.tall) : path.join(ROOT, 'static', ph.src)) : null;
 const photo = photoFile ? b64(photoFile, 'image/jpeg') : '';
 const credit = ph ? `Photo: ${ph.author}${ph.license ? ' / ' + ph.license : ''}` : '';
@@ -114,7 +126,7 @@ const layer = (n, body, forceDark = false) => {
 };
 
 const slides = [
-  { bg: light ? bgLight : bgPhoto(), txt: layer(1, `<div class="panel"><p class="date">${esc(date)}</p><h1>${esc(en.title)}</h1><p class="ez">${esc(easy ? easy.title : '')}</p></div>`), dur: light ? 4.2 : 5.0, delay: light ? 0.15 : 1.1 },
+  { bg: light ? bgLight : bgPhoto(), txt: layer(1, `<div class="panel"><p class="date">${esc(date)}</p><h1>${esc(en.title)}</h1><p class="ez">${esc(easy ? easy.title : '')}</p></div>`), dur: 5.0, delay: 0 },
   ...pts.map((p, i) => ({ bg: light ? bgLight : bgPhoto(), txt: layer(i + 2, `<div class="panel"><span class="num">${i + 1}</span><p class="pt">${esc(p)}</p><div class="bar"></div><p class="ez">${esc(easy && easy.points[i] ? easy.points[i] : '')}</p></div>`), dur: 3.8 })),
   { bg: bgCta, txt: layer(total, `<div><p class="pt" style="color:#fff">Read the full article in 5 languages</p><div class="langs"><span>English</span><span>やさしいにほんご</span><span>日本語</span><span>Tiếng Việt</span><span>Bahasa Indonesia</span></div><p class="url">${SITE}</p><p class="ez">プロフィールの リンクから よめます</p><p class="note">Private information site. Not a public office. For visa questions, ask immigration or a gyoseishoshi.</p></div>`, true), dur: 3.6 },
 ];
@@ -132,6 +144,36 @@ for (const [i, s] of slides.entries()) {
   await shot(s.bg, path.join(tmp, `b${i}.png`), false);
   await shot(s.txt, path.join(tmp, `t${i}.png`), true);
 }
+// Covers: the Instagram grid thumbnail (1080x1920; the grid shows the middle 1080x1440) and a 4:5 image for Facebook.
+const ogt = (meta.og_title && meta.og_title.length ? meta.og_title : [en.title]).map(esc).join('<br>');
+const coverCss = `
+.cv{position:absolute;inset:0;overflow:hidden;background:#00255f;font-family:Nunito,'Zen Kaku Gothic New',sans-serif}
+.cv img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cv .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,20,45,.15) 0%,rgba(0,20,45,.05) 30%,rgba(0,20,45,.55) 55%,rgba(0,20,45,.92) 100%)}
+.cv .in{position:absolute;left:72px;right:72px;display:flex;flex-direction:column;gap:26px}
+.cv .chip{align-self:flex-start;background:#037a50;color:#fff;font-weight:900;font-size:44px;padding:12px 34px;border-radius:50px;letter-spacing:1px}
+.cv h1{color:#fff;font-weight:900;line-height:1.05;letter-spacing:-1px;text-shadow:0 4px 24px rgba(0,0,0,.45)}
+.cv .ez{color:#b9f0d6;font-family:'Zen Kaku Gothic New';font-weight:900;line-height:1.35;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.cv .brand{position:absolute;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:800}
+.cv .brand img{height:64px}
+.cv .cr{position:absolute;right:24px;bottom:14px;color:rgba(255,255,255,.75);font-size:20px;font-weight:700}`;
+const coverHtml = (h, fs1, fs2, bottom, brandTop) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}${coverCss}</style></head><body style="width:1080px;height:${h}px">
+<div class="cv"><img class="ph" src="${photo}"><div class="sh"></div>
+<div class="brand" style="top:${brandTop}px"><img src="${logoDark}"><span style="font-size:34px">${esc(date)}</span></div>
+<div class="in" style="bottom:${bottom}px"><span class="chip">${tag}</span><h1 style="font-size:${fs1}px">${ogt}</h1>${meta.og_sub ? `<p class="ez" style="font-size:${fs2}px">${esc(meta.og_sub)}</p>` : ''}</div>
+${credit ? `<div class="cr">${esc(credit)}</div>` : ''}</div></body></html>`;
+const covers = [];
+if (photo) {
+  await p.setViewportSize({ width: 1080, height: 1920 });
+  await p.setContent(coverHtml(1920, 112, 52, 300, 300), { waitUntil: 'networkidle' });
+  await p.evaluate(() => document.fonts.ready);
+  await p.screenshot({ path: path.join(OUT, `${id}-cover.jpg`), type: 'jpeg', quality: 86 });
+  await p.setViewportSize({ width: 1080, height: 1350 });
+  await p.setContent(coverHtml(1350, 96, 46, 90, 60), { waitUntil: 'networkidle' });
+  await p.evaluate(() => document.fonts.ready);
+  await p.screenshot({ path: path.join(OUT, `${id}-fb.jpg`), type: 'jpeg', quality: 86 });
+  covers.push(`${id}-cover.jpg`, `${id}-fb.jpg`);
+}
 await b.close();
 
 // Each slide: background with a slow zoom (photo slides drift sideways too), text fades and slides up.
@@ -147,6 +189,10 @@ slides.forEach((s, i) => {
   const d = Math.round(s.dur * FPS);
   const drift = !light && i < n - 1 ? (i % 2 ? `(iw-iw/zoom)*(1-on/${d})` : `(iw-iw/zoom)*(on/${d})`) : `iw/2-(iw/zoom/2)`;
   fc += `[${i}:v]scale=1296:2304,zoompan=z='1+0.10*on/${d}':d=${d}:x='${drift}':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=${FPS},format=yuv420p,setsar=1[bg${i}];`;
+  if (s.delay === 0) {  // shown at once, so the first frame (the thumbnail) already has the title
+    fc += `[${n + i}:v]format=rgba[tx${i}];[bg${i}][tx${i}]overlay=x=0:y=0:shortest=1,format=yuv420p[v${i}];`;
+    return;
+  }
   fc += `[${n + i}:v]format=rgba,fade=in:st=${(s.delay || 0.15).toFixed(2)}:d=0.55:alpha=1[tx${i}];`;
   fc += `[bg${i}][tx${i}]overlay=x=0:y='if(lt(t,${((s.delay || 0.15) + 0.55).toFixed(2)}),70*max(0,1-(t-${(s.delay || 0.15).toFixed(2)})/0.55),0)':shortest=1,format=yuv420p[v${i}];`;
 });
@@ -173,4 +219,4 @@ const caption = [
 ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');
 fs.writeFileSync(path.join(OUT, `${id}.txt`), caption + '\n');
 const dur = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4]).toString().trim();
-console.log(`made _reels/${id}.mp4 (${Number(dur).toFixed(1)} s, ${(fs.statSync(mp4).size / 1e6).toFixed(1)} MB) and _reels/${id}.txt`);
+console.log(`made _reels/${id}.mp4 (covers: ${covers.join(', ') || 'none'}) (${Number(dur).toFixed(1)} s, ${(fs.statSync(mp4).size / 1e6).toFixed(1)} MB) and _reels/${id}.txt`);
