@@ -1,7 +1,7 @@
 title: Gần ga Toyama, đâu có thể đi dạo trong một thị trấn cảng xưa?
 description: Iwase ở phía bắc thành phố Toyama từng là cảng nhộn nhịp của tàu buôn Kitamae. Nhà buôn xưa và xưởng nấu rượu sake nằm dọc con phố chính. Đi dạo miễn phí, đi tàu điện từ ga Toyama khoảng 25 phút.
 image_alt: Hình minh họa thị trấn trước dãy núi Tateyama
-photo_alt: Con phố yên tĩnh với nhà gỗ cổ ở Iwase vào ngày mưa
+photo_alt: Nhà xưởng nấu rượu sake bằng gỗ và bức tranh rồng xanh lớn trên cửa nhà kho ở Iwase
 ---
 +++ short
 1. Iwase ở phía bắc thành phố Toyama từng là cảng nhộn nhịp của tàu buôn Kitamae từ thời Edo. Nhiều công trình thời Minh Trị vẫn còn.
