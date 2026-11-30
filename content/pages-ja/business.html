@@ -41,7 +41,7 @@ crumb: 企業のみなさまへ
         </div>
       </div>
     </div>
-    <div class="btns"><a class="btn ghost" href="#business-plans">プランと料金を見る</a><a class="btn ghost" href="#contact-biz">このプランについて相談する</a></div>
+    <div class="btns"><a class="btn ghost" href="#business-plans">プランと料金を見る</a><a class="btn ghost" href="#contact-biz" data-contact-plan="trial">このプランについて相談する</a></div>
 </div></section>
 <section class="band" id="business-plans" aria-labelledby="business-plans-title" tabindex="-1"><div class="wrap">
     <h2 id="business-plans-title">プランと料金</h2>
@@ -50,16 +50,19 @@ crumb: 企業のみなさまへ
         <h3>お試しプラン</h3>
         <p class="plan-price">30,000円（税抜）</p>
         <p>今の求人を、英語とやさしい日本語の求人ページに作り直し、Live &amp; Work Toyamaで紹介します。ベトナム語・インドネシア語は1言語1万円（税抜）で追加できます</p>
+        <div class="btns"><a class="btn sm ghost" href="#contact-biz" data-contact-plan="trial">お試しプランを相談する</a></div>
       </li>
       <li class="card">
         <h3>採用スタートパック</h3>
         <p class="plan-price">初期100,000円（税抜）<br>月30,000円（税抜）</p>
         <p>多言語の求人ページ、SNS広告の設定と運用、月1回の報告。お試しプランをご利用の場合は差額で切り替えられます</p>
+        <div class="btns"><a class="btn sm ghost" href="#contact-biz" data-contact-plan="starter">採用スタートパックを相談する</a></div>
       </li>
       <li class="card">
         <h3>留学生アルバイト採用プラン</h3>
         <p class="plan-price">初期30,000円（税抜）<br>月15,000円（税抜）</p>
         <p>魚津・黒部・滑川周辺の飲食店、小売、ホテル、食品工場向け。やさしい日本語と英語のアルバイト求人ページ、留学生向けの発信と広告</p>
+        <div class="btns"><a class="btn sm ghost" href="#contact-biz" data-contact-plan="students">留学生アルバイト採用プランを相談する</a></div>
       </li>
       <li class="card">
         <h3>受け入れ準備セット</h3>
@@ -78,7 +81,7 @@ crumb: 企業のみなさまへ
       </li>
     </ul>
     <p class="note">表示の料金はすべて税抜です。ご請求時に消費税を加算します。広告費は実費のため、貴社から広告媒体へ直接お支払いいただきます。</p>
-    <div class="btns"><a class="btn" href="#contact-biz">プランについて相談する</a></div>
+    <div class="btns"><a class="btn" href="#contact-biz" data-contact-plan="">プランについて相談する</a></div>
 </div></section>
 <div class="band tint"><div class="wrap grid">
     <div><h2>導入の流れ</h2>
@@ -110,12 +113,20 @@ crumb: 企業のみなさまへ
       <form class="sform contact-form" data-contact-form aria-describedby="contact-instructions" hidden>
         <p class="note" id="contact-instructions">入力した内容からメールの下書きを作ります。メールアプリで開くか、件名と本文をコピーしてウェブメールで送信できます。</p>
         <label>お問い合わせの種類（必須）
-          <select required>
+          <select data-contact-type required>
             <option value="">選択してください</option>
-            <option>外国人材の採用・受け入れの相談</option>
+            <option data-contact-hiring>外国人材の採用・受け入れの相談</option>
             <option>学校・自治体との連携の相談</option>
             <option>掲載内容の修正・削除</option>
             <option>サイトへのご意見・その他</option>
+          </select>
+        </label>
+        <label data-contact-plan-field hidden>相談したいプラン（任意）
+          <select data-contact-plan-select disabled>
+            <option value="">指定しない</option>
+            <option value="trial">お試しプラン</option>
+            <option value="starter">採用スタートパック</option>
+            <option value="students">留学生アルバイト採用プラン</option>
           </select>
         </label>
         <label>企業・団体名（任意）<input type="text" autocomplete="organization" maxlength="100"></label>
