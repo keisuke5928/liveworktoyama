@@ -253,6 +253,46 @@ for _n in NEWS:  # a free photo (content/photos.json) replaces the template imag
     _n["card_img"] = PHOTOS[_n["photo"]]["src"] if _n.get("photo") in PHOTOS else _n["image"]
 GUIDE_BY_SLUG = {g["slug"]: g for g in GUIDES}
 
+
+def make_thumbs():
+    """Small WebP thumbnails for news cards (the 1200x630 card images are ~100 KB each).
+    -sq: 240x240 for the phone layout of the home page. A template card (tools/make-images.mjs) has its text
+         on the left 640 px and the illustration on the right 560 px, so the square comes from the illustration;
+         a photo is cropped in the middle.
+    -w:  720x378, the whole picture, for wide cards and the news list.
+    Without Pillow the cards keep the original image (CI installs Pillow, so the live site always has thumbnails)."""
+    try:
+        from PIL import Image
+    except ImportError:
+        print("note: Pillow not installed, news cards use the full-size images")
+        return
+    out = OUT / "img" / "thumbs"
+    out.mkdir(parents=True, exist_ok=True)
+    for n in NEWS:
+        src = ROOT / "static" / n["card_img"].lstrip("/")
+        if not src.is_file():
+            continue
+        with Image.open(src) as im:
+            im = im.convert("RGB")
+            w, h = im.size
+            template = n["card_img"] == n["image"] and n["card_img"].startswith("/img/news/") and (w, h) == (1200, 630)
+            box = (640, 35, 1200, 595) if template else ((w - h) // 2, 0, (w - h) // 2 + h, h) if w >= h else (0, (h - w) // 2, w, (h - w) // 2 + w)
+            im.crop(box).resize((240, 240), Image.LANCZOS).save(out / f"{n['slug']}-sq.webp", "WEBP", quality=80, method=6)
+            im.resize((720, round(720 * h / w)), Image.LANCZOS).save(out / f"{n['slug']}-w.webp", "WEBP", quality=78, method=6)
+        n["thumb_sq"] = f"/img/thumbs/{n['slug']}-sq.webp"
+        n["thumb_w"] = f"/img/thumbs/{n['slug']}-w.webp"
+
+
+def card_picture(n, cls="", square_on_phone=False):
+    """<img> (or <picture>) for a news card: the small thumbnails when they exist, else the card image."""
+    c = f' class="{cls}"' if cls else ""
+    if not n.get("thumb_w"):
+        return f'<img{c} src="{n["card_img"]}" width="1200" height="630" alt="" loading="lazy">'
+    img = f'<img{c} src="{n["thumb_w"]}" width="720" height="378" alt="" loading="lazy" decoding="async">'
+    if square_on_phone:
+        return f'<picture><source media="(max-width:700px)" srcset="{n["thumb_sq"]}" width="240" height="240">{img}</picture>'
+    return img
+
 # ---------------------------------------------------------------- layout
 GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>'
 CSS_V = hashlib.md5((ROOT / "static/assets/style.css").read_bytes()).hexdigest()[:8]
@@ -522,7 +562,7 @@ def build_home(lang):
     cards = ""
     for n in NEWS[:3]:
         url = f"/{lang}/news/{n['slug']}/"
-        cards += (f'<article class="card ncard"><a href="{url}" tabindex="-1" aria-hidden="true"><img src="{n["card_img"]}" width="1200" height="630" alt="" loading="lazy"></a>'
+        cards += (f'<article class="card ncard"><a href="{url}" tabindex="-1" aria-hidden="true">{card_picture(n, square_on_phone=True)}</a>'
                   f'<p class="nmeta"><time datetime="{n["date"]}">{esc(short_date(n["date"], lang))}</time> · {esc(t(lang, "cat_" + n["category"]))}</p>'
                   f'<h3><a href="{url}">{esc(news_title(n, lang))}</a></h3></article>')
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "home_news"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{cards}</div>', cls="tint")
@@ -585,7 +625,7 @@ def build_news_list(lang):
         d = n["lang"].get(lang) or n["lang"].get(CHAIN[lang][1] if len(CHAIN[lang]) > 1 else "en")
         url = f"/{lang}/news/{n['slug']}/"
         items.append(
-            f'<article class="card newsitem"><a href="{url}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{n["card_img"]}" width="1200" height="630" alt="" loading="lazy"></a>'
+            f'<article class="card newsitem"><a href="{url}" tabindex="-1" aria-hidden="true">{card_picture(n, "thumb")}</a>'
             f'<div><span class="tag">{esc(t(lang, "cat_" + n["category"]))}</span><span class="tag">{esc(t(lang, "region_" + n["region"]))}</span>'
             f'<h2><a href="{url}">{esc(d["title"])}</a></h2><p class="note"><time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time></p>'
             f'<p>{esc(d["description"])}</p></div></article>'
@@ -1478,6 +1518,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
+    make_thumbs()
     (OUT / "data").mkdir(exist_ok=True)
     (OUT / "data" / "jobs.json").write_text(JOBS_JSON, encoding="utf-8")
     for lang in LANGS:
