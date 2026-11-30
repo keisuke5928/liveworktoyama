@@ -86,5 +86,12 @@
   "source": "https://commons.wikimedia.org/wiki/File:Toyama_Chiho_Railway_Toyama_City_Tram_Line_-_flicker(14).jpg",
   "site": "Wikimedia Commons",
   "tall": "content/photos/tall/toyama-tram-snow.jpg"
+ },
+ "iwase-street-owner": {
+  "src": "/img/photos/iwase-street-owner.jpg",
+  "author": "Live & Work Toyama",
+  "own": true,
+  "tall": "content/photos/tall/iwase-street-owner.jpg",
+  "taken": "2026-11"
  }
 }

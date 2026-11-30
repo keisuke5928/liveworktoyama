@@ -181,7 +181,12 @@ await b.close();
 // Each slide: background with a slow zoom (photo slides drift sideways too), text fades and slides up.
 const FPS = 30, XF = 0.5;
 const args = ['-y'];
-slides.forEach((s, i) => args.push('-i', path.join(tmp, `b${i}.png`)));
+// Owner's video clips (meta.json "reel_videos", paths under content/videos/) move behind the text slides instead of the still photo.
+const vids = (meta.reel_videos || []).map(v => path.join(ROOT, v)).filter(v => fs.existsSync(v));
+const vidFor = (i) => (vids.length && i < slides.length - 1) ? vids[i % vids.length] : null;
+slides.forEach((s, i) => vidFor(i)
+  ? args.push('-stream_loop', '-1', '-t', s.dur.toFixed(2), '-i', vidFor(i))
+  : args.push('-i', path.join(tmp, `b${i}.png`)));
 slides.forEach((s, i) => args.push('-loop', '1', '-framerate', String(FPS), '-t', s.dur.toFixed(2), '-i', path.join(tmp, `t${i}.png`)));
 const totalDur = slides.reduce((a, s) => a + s.dur, 0) - XF * (slides.length - 1);
 args.push('-f', 'lavfi', '-t', totalDur.toFixed(2), '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100');
@@ -190,7 +195,11 @@ let fc = '';
 slides.forEach((s, i) => {
   const d = Math.round(s.dur * FPS);
   const drift = !light && i < n - 1 ? (i % 2 ? `(iw-iw/zoom)*(1-on/${d})` : `(iw-iw/zoom)*(on/${d})`) : `iw/2-(iw/zoom/2)`;
-  fc += `[${i}:v]scale=1296:2304,zoompan=z='1+0.10*on/${d}':d=${d}:x='${drift}':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=${FPS},format=yuv420p,setsar=1[bg${i}];`;
+  if (vidFor(i)) {
+    fc += `[${i}:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=${FPS},eq=brightness=-0.06,trim=duration=${s.dur.toFixed(2)},setpts=PTS-STARTPTS,format=yuv420p,setsar=1[bg${i}];`;
+  } else {
+    fc += `[${i}:v]scale=1296:2304,zoompan=z='1+0.10*on/${d}':d=${d}:x='${drift}':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=${FPS},format=yuv420p,setsar=1[bg${i}];`;
+  }
   if (s.delay === 0) {  // shown at once, so the first frame (the thumbnail) already has the title
     fc += `[${n + i}:v]format=rgba[tx${i}];[bg${i}][tx${i}]overlay=x=0:y=0:shortest=1,format=yuv420p[v${i}];`;
     return;
