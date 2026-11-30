@@ -253,6 +253,44 @@ for _n in NEWS:  # a free photo (content/photos.json) replaces the template imag
     _n["card_img"] = PHOTOS[_n["photo"]]["src"] if _n.get("photo") in PHOTOS else _n["image"]
 GUIDE_BY_SLUG = {g["slug"]: g for g in GUIDES}
 
+
+def make_thumbnails():
+    try:
+        from PIL import Image, ImageOps
+    except ImportError:
+        print("Pillow unavailable; news cards use original images.")
+        return
+    directory = OUT / "img/thumbs"
+    directory.mkdir(parents=True, exist_ok=True)
+    home_slugs = {n["slug"] for n in NEWS[:3]}
+    for n in NEWS:
+        with Image.open(ROOT / "static" / n["card_img"].lstrip("/")) as source:
+            image = source.convert("RGB")
+            variants = [(360, 189), (720, 378)]
+            if n["slug"] in home_slugs:
+                variants += [(120, 120), (240, 240)]
+            for width, height in variants:
+                # Match the existing homepage's 80% horizontal crop on phones.
+                crop = (0.8, 0.5) if width == height else (0.5, 0.5)
+                thumb = ImageOps.fit(image, (width, height), Image.Resampling.LANCZOS, centering=crop)
+                thumb.save(directory / f'{n["slug"]}-{width}.webp', "WEBP", quality=78, method=6)
+
+
+def news_card_image(n, home=False):
+    css_class = "" if home else ' class="thumb"'
+    original = (f'<img{css_class} src="{n["card_img"]}" width="1200" height="630"'
+                ' alt="" loading="lazy" decoding="async">')
+    slug = n["slug"]
+    if not (OUT / "img/thumbs" / f"{slug}-720.webp").is_file():
+        return original
+    stem = f"/img/thumbs/{slug}"
+    mobile = (f'<source type="image/webp" media="(max-width:700px)" sizes="112px" width="240" height="240"'
+              f' srcset="{stem}-120.webp 120w, {stem}-240.webp 240w">') if home else ""
+    sizes = "auto, (max-width:972px) 45vw, 380px" if home else "auto, (max-width:600px) calc(90vw - 42px), 220px"
+    return (f'<picture>{mobile}<source type="image/webp" width="720" height="378" sizes="{sizes}"'
+            f' srcset="{stem}-360.webp 360w, {stem}-720.webp 720w">{original}</picture>')
+
+
 # ---------------------------------------------------------------- layout
 GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>'
 CSS_V = hashlib.md5((ROOT / "static/assets/style.css").read_bytes()).hexdigest()[:8]
@@ -549,7 +587,7 @@ def build_home(lang):
     cards = ""
     for n in NEWS[:3]:
         url = f"/{lang}/news/{n['slug']}/"
-        cards += (f'<article class="card ncard"><a href="{url}" tabindex="-1" aria-hidden="true"><img src="{n["card_img"]}" width="1200" height="630" alt="" loading="lazy"></a>'
+        cards += (f'<article class="card ncard"><a href="{url}" tabindex="-1" aria-hidden="true">{news_card_image(n, home=True)}</a>'
                   f'<p class="nmeta"><time datetime="{n["date"]}">{esc(short_date(n["date"], lang))}</time> · {esc(t(lang, "cat_" + n["category"]))}</p>'
                   f'<h3><a href="{url}">{esc(news_title(n, lang))}</a></h3></article>')
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "home_news"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{cards}</div>', cls="tint")
@@ -612,7 +650,7 @@ def build_news_list(lang):
         d = n["lang"].get(lang) or n["lang"].get(CHAIN[lang][1] if len(CHAIN[lang]) > 1 else "en")
         url = f"/{lang}/news/{n['slug']}/"
         items.append(
-            f'<article class="card newsitem" data-news-topic="{esc(n["category"])}"><a href="{url}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{n["card_img"]}" width="1200" height="630" alt="" loading="lazy"></a>'
+            f'<article class="card newsitem" data-news-topic="{esc(n["category"])}"><a href="{url}" tabindex="-1" aria-hidden="true">{news_card_image(n)}</a>'
             f'<div><span class="tag">{esc(t(lang, "cat_" + n["category"]))}</span><span class="tag">{esc(t(lang, "region_" + n["region"]))}</span>'
             f'<h2><a href="{url}">{esc(d["title"])}</a></h2><p class="note"><time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time></p>'
             f'<p>{esc(d["description"])}</p></div></article>'
@@ -1652,6 +1690,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
+    make_thumbnails()
     (OUT / "data").mkdir(exist_ok=True)
     (OUT / "data" / "jobs.json").write_text(JOBS_JSON, encoding="utf-8")
     for lang in LANGS:
