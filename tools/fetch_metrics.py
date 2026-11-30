@@ -18,6 +18,7 @@ import os
 import sys
 from pathlib import Path
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs/metrics"
@@ -53,8 +54,8 @@ def ga(s, prop, days, dims, mets, limit=50, flt=None, order=None):
     return rows
 
 
-def gsc(s, site, days, dims, limit=100):
-    end = datetime.date.today() - datetime.timedelta(days=3)  # Search Console data is 2–3 days late
+def gsc(s, site, days, dims, today, limit=100):
+    end = today - datetime.timedelta(days=3)  # Search Console data is 2–3 days late
     start = end - datetime.timedelta(days=days - 1)
     body = {"startDate": start.isoformat(), "endDate": end.isoformat(), "dimensions": dims, "rowLimit": limit}
     r = s.post(f"https://www.googleapis.com/webmasters/v3/sites/{quote(site, safe='')}/searchAnalytics/query", json=body, timeout=60)
@@ -70,13 +71,22 @@ def lang_of(path):
 
 
 def main():
+    today = datetime.datetime.now(ZoneInfo("Asia/Tokyo")).date()
+    generated = today.isoformat()
+    try:
+        latest = json.loads((OUT / "latest.json").read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        latest = {}
+    if isinstance(latest, dict) and latest.get("generated") == generated:
+        print(f"docs/metrics/latest.json is current for {generated} JST; skipping.")
+        return 0
     if not os.environ.get("GA_SA_KEY") or not os.environ.get("GA4_PROPERTY_ID"):
         print("GA_SA_KEY / GA4_PROPERTY_ID are not set; nothing to do.")
         return 0
     s = session()
     prop = os.environ["GA4_PROPERTY_ID"].strip()
     site = os.environ.get("GSC_SITE", "sc-domain:liveworktoyama.com")
-    out = {"generated": datetime.date.today().isoformat(), "note": "Aggregated numbers only. No personal data."}
+    out = {"generated": generated, "note": "Aggregated numbers only. No personal data."}
     for days in (7, 28):
         k = f"last{days}d"
         r = {}
@@ -100,8 +110,8 @@ def main():
         typ = ga(s, prop, days, ["customEvent:link_type"], ["eventCount"], limit=5, flt=flt)
         r["apply_clicks_by_type"] = typ if isinstance(typ, list) else {"note": "register custom dimension link_type in GA4"}
         r["events"] = ga(s, prop, days, ["eventName"], ["eventCount"], limit=30)
-        r["search_queries"] = gsc(s, site, days, ["query"], limit=150)
-        r["search_pages"] = gsc(s, site, days, ["page"], limit=150)
+        r["search_queries"] = gsc(s, site, days, ["query"], today, limit=150)
+        r["search_pages"] = gsc(s, site, days, ["page"], today, limit=150)
         # Simple hints for the review: pages seen in Google but rarely clicked, and pages people leave fast.
         if isinstance(r["search_pages"], list):
             r["hint_low_ctr"] = [p for p in r["search_pages"] if p["impressions"] >= 50 and p["ctr"] < 0.02][:20]
@@ -119,7 +129,7 @@ def main():
                        for m in r.json().get("sitemap", [])] if r.status_code == 200 else {"error": r.text[:300]}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    if datetime.date.today().weekday() == 0 or not (OUT / "history").exists():
+    if today.weekday() == 0 or not (OUT / "history").exists():
         (OUT / "history").mkdir(exist_ok=True)
         (OUT / "history" / f"{out['generated']}.json").write_text(json.dumps(out, ensure_ascii=False) + "\n", encoding="utf-8")
     errors = [k for d in ("last7d", "last28d") for k, v in out[d].items() if isinstance(v, dict) and "error" in v]
