@@ -4,8 +4,10 @@
   var list = document.getElementById('content-results');
   var status = document.getElementById('content-status');
   var input = form.querySelector('input[type=search]');
+  var typeChoices = form.elements['content-type'];
   var language = form.dataset.language;
   var query = '';
+  typeChoices.value = new URL(location.href).searchParams.get('type') || '';
 
   function normalize(value) {
     var text = value.normalize('NFKC').toLowerCase();
@@ -30,7 +32,14 @@
   });
 
   function search() {
-    var type = form.elements["content-type"].value;
+    var type = typeChoices.value;
+    var url = new URL(location.href);
+    // Keep the public filter shareable. Search terms stay in the form.
+    if (url.searchParams.get('type') !== (type || null)) {
+      if (type) url.searchParams.set('type', type);
+      else url.searchParams.delete('type');
+      history.replaceState(history.state, '', url);
+    }
     var terms = query ? query.split(' ') : [];
     var ranked = entries.map(function (entry) {
       if (type && entry.type !== type) return { card: entry.card, score: -1 };
@@ -70,8 +79,7 @@
   form.addEventListener('click', function (event) {
     var example = event.target.closest('button[data-search-example]');
     if (!example) return;
-    var type = form.elements["content-type"];
-    if (type.value && type.value !== example.dataset.searchType) type.value = example.dataset.searchType;
+    if (typeChoices.value && typeChoices.value !== example.dataset.searchType) typeChoices.value = example.dataset.searchType;
     input.value = example.dataset.searchExample;
     submitQuery();
   });

@@ -441,6 +441,31 @@ try {
       await form.locator('button[type="reset"]').click();
       await results.first().waitFor();
     }
+    for (const section of ['guides', 'news']) {
+      const searchPath = `/${lang}/search/?type=${section}`;
+      await contentSearch.goto(BASE + `/${lang}/${section}/`);
+      await contentSearch.locator(`main a[href="${searchPath}"]`).click();
+      await form.waitFor();
+      const scopedResults = contentSearch.locator(`#content-results article[data-content-type="${section}"]:visible`);
+      const scopedChoice = form.locator(`input[value="${section}"]`);
+      if (!await scopedChoice.isChecked() || !await scopedResults.count() ||
+          await results.count() !== await scopedResults.count()) {
+        problems.push(`${lang}: entering from ${section} must show only results of that type`);
+      }
+      await input.fill(wages[lang]);
+      await input.press('Enter');
+      if (new URL(contentSearch.url()).search !== `?type=${section}`) {
+        problems.push(`${lang}: only the article type should remain in the search URL`);
+      }
+      await form.locator('button[type="reset"]').click();
+      await contentSearch.waitForURL(url => !url.search);
+      await contentSearch.reload();
+      await form.waitFor();
+      if (!await form.locator('input[value=""]').isChecked() ||
+          await results.count() !== await contentSearch.locator('#content-results article').count()) {
+        problems.push(`${lang}: clearing an index filter must restore all results after reloading`);
+      }
+    }
   }
 } catch (error) {
   problems.push(`content search: ${error.message}`);
