@@ -3,9 +3,10 @@ description: Free official tools for Toyama residents: the Safety tips app (15 l
 image_alt: Illustration of snowy houses in front of the Tateyama mountains
 ---
 +++ short
-1. Install the free Safety tips app. It sends alerts for earthquakes (early warnings), tsunami and special weather warnings in 15 languages.
-2. The Japan Meteorological Agency shows weather warnings and forecasts in 14 languages, including English, Vietnamese and Indonesian.
-3. Do it now, before heavy snow. In an emergency, call 119 (fire, ambulance) or 110 (police).
+1. Who this is for: everyone living in Toyama, especially if Japanese alerts are hard to read. First: install the free Safety tips app today, set your language and allow notifications.
+2. Install the free Safety tips app. It sends alerts for earthquakes (early warnings), tsunami and special weather warnings in 15 languages.
+3. The Japan Meteorological Agency shows weather warnings and forecasts in 14 languages, including English, Vietnamese and Indonesian.
+4. Do it now, before heavy snow. In an emergency, call 119 (fire, ambulance) or 110 (police).
 +++ body
 ## Which app should I install?
 "Safety tips" is a free app supervised by the Japan Tourism Agency. It can send push notifications for earthquake early warnings, tsunami warnings and special weather warnings in Japan. It also has flow charts on what to do, and communication cards. It works in 15 languages, including English, Vietnamese, Indonesian, Burmese, Nepali and Tagalog. It is made for visitors, but anyone in Japan can use it.

@@ -3,9 +3,10 @@ description: Sejak 1 Oktober 2026, upah minimum Prefektur Toyama naik 57 yen men
 image_alt: Ilustrasi pabrik dan slip gaji di depan Pegunungan Tateyama
 ---
 +++ short
-1. Sejak 1 Oktober 2026, upah minimum Prefektur Toyama adalah 1.119 yen per jam.
-2. Naik 57 yen dari 1.062 yen.
-3. Berlaku untuk hampir semua pekerja di prefektur, termasuk pekerja asing, pekerja paruh waktu, dan peserta magang teknis.
+1. Untuk siapa: pekerja yang dibayar per jam di Prefektur Toyama, termasuk pelajar paruh waktu. Langkah pertama: cek slip gaji sejak Oktober. Upah per jam harus 1.119 yen atau lebih.
+2. Sejak 1 Oktober 2026, upah minimum Prefektur Toyama adalah 1.119 yen per jam.
+3. Naik 57 yen dari 1.062 yen.
+4. Berlaku untuk hampir semua pekerja di prefektur, termasuk pekerja asing, pekerja paruh waktu, dan peserta magang teknis.
 +++ body
 Biro Ketenagakerjaan Toyama menaikkan upah minimum Prefektur Toyama sebesar 57 yen. Mulai 1 Oktober 2026, upah minimum adalah 1.119 yen per jam. Sebelumnya 1.062 yen.
 

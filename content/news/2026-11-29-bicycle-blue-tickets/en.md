@@ -3,9 +3,10 @@ description: Since April 1, 2026, cyclists aged 16 and over can get a blue ticke
 image_alt: Illustration of a town street in front of the Tateyama mountains
 ---
 +++ short
-1. Since April 1, 2026, cyclists aged 16 and over can get a "blue ticket" (aokippu) for traffic violations and pay a fine. You do not need a driving license for this to apply.
-2. Examples: ignoring a red light 6,000 yen, riding on the right side of the road 6,000 yen, no light at night 5,000 yen, riding side by side 3,000 yen.
-3. Winter evenings get dark early. Turn on your light.
+1. Who this is for: anyone aged 16 or older who rides a bicycle in Japan. First: ride on the left side of the road, stop at stop signs and red lights, and use a light at night.
+2. Since April 1, 2026, cyclists aged 16 and over can get a "blue ticket" (aokippu) for traffic violations and pay a fine. You do not need a driving license for this to apply.
+3. Examples: ignoring a red light 6,000 yen, riding on the right side of the road 6,000 yen, no light at night 5,000 yen, riding side by side 3,000 yen.
+4. Winter evenings get dark early. Turn on your light.
 +++ body
 ## What changed?
 Before, bicycle violations were handled as criminal cases. Since April 1, 2026, the National Police Agency says many violations are handled with a "blue ticket". If you pay the fine, there is no criminal trial and no criminal record. If you do not pay, the case goes to the criminal process.

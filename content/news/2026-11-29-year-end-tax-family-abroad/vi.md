@@ -3,9 +3,10 @@ description: Tháng 12, công ty quyết toán thuế thu nhập cả năm cho b
 image_alt: Hình minh họa giấy tờ trước dãy núi Tateyama
 ---
 +++ short
-1. Tháng 12, nhiều công ty quyết toán thuế thu nhập cả năm cho bạn. Việc này gọi là nenmatsu chosei (điều chỉnh thuế cuối năm).
-2. Để khai người thân sống ở nước ngoài là người phụ thuộc, bạn phải nộp cho công ty giấy tờ quan hệ gia đình và giấy tờ chứng minh đã gửi tiền cho họ.
-3. Tiền mặt nhờ người quen mang về không được tính. Người thân từ 30 đến 69 tuổi chỉ được tính trong một số trường hợp.
+1. Dành cho: người lao động ở Nhật gửi tiền nuôi gia đình ở nước ngoài. Việc làm trước: hỏi bộ phận lương của công ty cần giấy tờ gì và hạn nộp, rồi bắt đầu gom giấy tờ gia đình và biên lai chuyển tiền ngay.
+2. Tháng 12, nhiều công ty quyết toán thuế thu nhập cả năm cho bạn. Việc này gọi là nenmatsu chosei (điều chỉnh thuế cuối năm).
+3. Để khai người thân sống ở nước ngoài là người phụ thuộc, bạn phải nộp cho công ty giấy tờ quan hệ gia đình và giấy tờ chứng minh đã gửi tiền cho họ.
+4. Tiền mặt nhờ người quen mang về không được tính. Người thân từ 30 đến 69 tuổi chỉ được tính trong một số trường hợp.
 +++ body
 ## Điều chỉnh thuế cuối năm là gì?
 Công ty trừ thuế thu nhập vào lương hằng tháng. Tháng 12, công ty so sánh số đã trừ với số thuế thật của cả năm rồi quyết toán phần chênh lệch. Với phần lớn người lao động, việc này là xong thuế thu nhập của năm. Công ty sẽ nhờ bạn điền các tờ khai, như tờ khai người phụ thuộc (fuyo kojo to shinkokusho).

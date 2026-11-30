@@ -3,9 +3,10 @@ description: Japan's immigration agency, the labor ministry and OTIT work with t
 image_alt: Illustration of a residence card and documents in front of the Tateyama mountains
 ---
 +++ short
-1. Japan's immigration agency, the labor ministry and OTIT published a guide for Vietnamese people in trouble, with the Embassy of Vietnam.
-2. Technical intern trainees can get free phone help in Vietnamese: 0120-250-168.
-3. The guide also explains the departure order system for people who stayed past their visa.
+1. Who this is for: Vietnamese people in Japan with problems at work or in daily life. First: talk early. Technical intern trainees can call OTIT's free Vietnamese line (0120-250-168). Anyone can call the Toyama Foreign Resident Support Center (076-441-6330, weekdays).
+2. Japan's immigration agency, the labor ministry and OTIT published a guide for Vietnamese people in trouble, with the Embassy of Vietnam.
+3. Technical intern trainees can get free phone help in Vietnamese: 0120-250-168.
+4. The guide also explains the departure order system for people who stayed past their visa.
 +++ body
 On October 23, 2026, the Immigration Services Agency of Japan published a guide for Vietnamese people in trouble. It was made with the Ministry of Health, Labour and Welfare, the Organization for Technical Intern Training (OTIT) and the Embassy of Vietnam.
 

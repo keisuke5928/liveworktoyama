@@ -3,9 +3,10 @@ description: Badan Kepolisian Nasional memperingatkan tentang "yami baito": ungg
 image_alt: Ilustrasi dokumen dengan latar Pegunungan Tateyama
 ---
 +++ short
-1. Unggahan di media sosial yang menjanjikan "gaji tinggi", "dibayar hari itu juga", atau "kerja aman dan mudah" tanpa menjelaskan pekerjaannya bisa jadi perekrutan kejahatan ("yami baito"). Banyak pelamar ditangkap karena perampokan dan penipuan.
-2. Menjual atau memberikan rekening bank, kartu ATM, atau ponsel yang Anda kontrak kepada orang lain adalah kejahatan, termasuk saat Anda meninggalkan Jepang.
-3. Jika sudah melamar dan merasa takut, berhenti dan bicaralah dengan polisi. Telepon #9110 atau datang ke kantor polisi.
+1. Untuk siapa: siapa saja yang melihat lowongan "gaji tinggi, kerja mudah" di media sosial. Langkah pertama: jangan membalas atau mengirim kartu identitas. Jika sudah, segera hubungi layanan konsultasi polisi #9110.
+2. Unggahan di media sosial yang menjanjikan "gaji tinggi", "dibayar hari itu juga", atau "kerja aman dan mudah" tanpa menjelaskan pekerjaannya bisa jadi perekrutan kejahatan ("yami baito"). Banyak pelamar ditangkap karena perampokan dan penipuan.
+3. Menjual atau memberikan rekening bank, kartu ATM, atau ponsel yang Anda kontrak kepada orang lain adalah kejahatan, termasuk saat Anda meninggalkan Jepang.
+4. Jika sudah melamar dan merasa takut, berhenti dan bicaralah dengan polisi. Telepon #9110 atau datang ke kantor polisi.
 +++ body
 ## Seperti apa lowongan yang berbahaya?
 Badan Kepolisian Nasional meminta waspada terhadap lowongan yang:

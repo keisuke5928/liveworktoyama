@@ -3,9 +3,10 @@ description: Pada 1–31 Desember 2026, Prefektur Toyama meningkatkan upaya menc
 image_alt: Ilustrasi kawasan permukiman di Toyama yang diselimuti salju
 ---
 +++ short
-1. Kampanye keselamatan saluran irigasi di Toyama berlangsung pada 1–31 Desember.
-2. Pemeriksaan titik berbahaya direncanakan pada 1 Desember di Namerikawa, Kamiichi, Takaoka, dan Tonami.
-3. Salju dapat menutupi tepi saluran. Jauhi bagian jalan yang tepinya tidak terlihat.
+1. Untuk siapa: warga Toyama yang berjalan, bersepeda, atau membersihkan salju di dekat saluran air. Langkah pertama: sebelum salju turun, cek letak saluran di dekat rumah, tempat kerja, dan jalur ke kantor.
+2. Kampanye keselamatan saluran irigasi di Toyama berlangsung pada 1–31 Desember.
+3. Pemeriksaan titik berbahaya direncanakan pada 1 Desember di Namerikawa, Kamiichi, Takaoka, dan Tonami.
+4. Salju dapat menutupi tepi saluran. Jauhi bagian jalan yang tepinya tidak terlihat.
 +++ body
 Pada 26 November, Prefektur Toyama mengumumkan kampanye untuk mencegah orang terjatuh ke saluran irigasi pada musim dingin. Saluran irigasi mengalirkan air ke lahan pertanian. Sebagian saluran berada di dekat rumah atau di sepanjang jalan. Setelah turun salju, letak saluran bisa sulit terlihat bahkan di jalur yang sudah Anda kenal.
 

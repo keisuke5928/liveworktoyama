@@ -3,9 +3,10 @@ description: Các công cụ chính thức miễn phí cho người sống ở T
 image_alt: Hình minh họa nhà phủ tuyết trước dãy núi Tateyama
 ---
 +++ short
-1. Hãy cài ứng dụng miễn phí Safety tips. Ứng dụng gửi cảnh báo động đất (cảnh báo sớm), sóng thần và cảnh báo thời tiết đặc biệt bằng 15 ngôn ngữ.
-2. Cơ quan Khí tượng Nhật Bản có cảnh báo và dự báo thời tiết bằng 14 ngôn ngữ, gồm tiếng Anh, tiếng Việt và tiếng Indonesia.
-3. Hãy chuẩn bị ngay, trước khi tuyết lớn. Khi khẩn cấp, gọi 119 (cháy, cấp cứu) hoặc 110 (cảnh sát).
+1. Dành cho: mọi người sống ở Toyama, nhất là ai khó đọc cảnh báo tiếng Nhật. Việc làm trước: cài ứng dụng miễn phí Safety tips ngay hôm nay, chọn ngôn ngữ và bật thông báo.
+2. Hãy cài ứng dụng miễn phí Safety tips. Ứng dụng gửi cảnh báo động đất (cảnh báo sớm), sóng thần và cảnh báo thời tiết đặc biệt bằng 15 ngôn ngữ.
+3. Cơ quan Khí tượng Nhật Bản có cảnh báo và dự báo thời tiết bằng 14 ngôn ngữ, gồm tiếng Anh, tiếng Việt và tiếng Indonesia.
+4. Hãy chuẩn bị ngay, trước khi tuyết lớn. Khi khẩn cấp, gọi 119 (cháy, cấp cứu) hoặc 110 (cảnh sát).
 +++ body
 ## Nên cài ứng dụng nào?
 "Safety tips" là ứng dụng miễn phí do Cơ quan Du lịch Nhật Bản giám sát. Ứng dụng gửi thông báo đẩy về cảnh báo sớm động đất, cảnh báo sóng thần và cảnh báo thời tiết đặc biệt trong nước Nhật. Có cả sơ đồ cách hành động và thẻ giao tiếp. Hỗ trợ 15 ngôn ngữ, gồm tiếng Anh, tiếng Việt, tiếng Indonesia, tiếng Myanmar, tiếng Nepal và tiếng Tagalog. Ứng dụng làm cho khách du lịch nhưng ai ở Nhật cũng dùng được.

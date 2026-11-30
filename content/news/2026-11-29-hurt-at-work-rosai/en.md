@@ -3,9 +3,10 @@ description: In Japan, workers' accident insurance (rosai hoken) covers foreign 
 image_alt: Illustration of a factory and workers in front of the Tateyama mountains
 ---
 +++ short
-1. If you are hurt or get sick because of your work or your commute, workers' accident insurance (rosai hoken) pays. It covers foreign workers of any nationality, including students with part-time jobs.
-2. Treatment is free at rosai-designated hospitals. Do not use your health insurance card for a work injury.
-3. If you cannot work, you get 80% of your average daily pay from the 4th day off. You can claim even if your company will not sign.
+1. Who this is for: anyone who works in Japan, including part-time students and technical intern trainees. First: if you are hurt at work or on your way, tell your supervisor, go to hospital and say "rosai desu". Claims expire after 2 years.
+2. If you are hurt or get sick because of your work or your commute, workers' accident insurance (rosai hoken) pays. It covers foreign workers of any nationality, including students with part-time jobs.
+3. Treatment is free at rosai-designated hospitals. Do not use your health insurance card for a work injury.
+4. If you cannot work, you get 80% of your average daily pay from the 4th day off. You can claim even if your company will not sign.
 +++ body
 ## Who is covered?
 The Ministry of Health, Labour and Welfare says workers' accident insurance covers everyone who works in Japan as a worker, whatever their nationality. This includes people with a work visa, technical intern trainees, and international students hurt at a part-time job. It covers accidents at work and on your usual way to and from work.

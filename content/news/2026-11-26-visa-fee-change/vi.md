@@ -3,9 +3,10 @@ description: Từ ngày 1/10/2026, lệ phí gia hạn thời gian lưu trú, th
 image_alt: Hình minh họa thẻ lưu trú và đơn xin trước dãy núi Tateyama
 ---
 +++ short
-1. Lệ phí các thủ tục lưu trú đã thay đổi từ ngày 1/10/2026.
-2. Áp dụng cho gia hạn thời gian lưu trú, thay đổi tư cách lưu trú và vĩnh trú.
-3. Lệ phí nay tùy thuộc vào thời gian lưu trú bạn được cấp dài hay ngắn.
+1. Dành cho: người sẽ gia hạn hoặc đổi tư cách lưu trú. Việc làm trước: xem hạn trên thẻ lưu trú và bảng phí mới, chuẩn bị chi phí trước khi nộp hồ sơ.
+2. Lệ phí các thủ tục lưu trú đã thay đổi từ ngày 1/10/2026.
+3. Áp dụng cho gia hạn thời gian lưu trú, thay đổi tư cách lưu trú và vĩnh trú.
+4. Lệ phí nay tùy thuộc vào thời gian lưu trú bạn được cấp dài hay ngắn.
 +++ body
 Cục Quản lý Xuất nhập cảnh và Lưu trú Nhật Bản đã thay đổi lệ phí các thủ tục lưu trú. Lệ phí mới áp dụng cho hồ sơ nộp từ ngày 1/10/2026.
 

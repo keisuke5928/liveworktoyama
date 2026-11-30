@@ -3,9 +3,10 @@ description: Sejak 1 April 2026, pesepeda berusia 16 tahun ke atas bisa mendapat
 image_alt: Ilustrasi jalan kota dengan latar Pegunungan Tateyama
 ---
 +++ short
-1. Sejak 1 April 2026, pesepeda berusia 16 tahun ke atas bisa mendapat "tilang biru" (aokippu) karena pelanggaran lalu lintas dan membayar denda. Berlaku meskipun Anda tidak punya SIM.
-2. Contoh: menerobos lampu merah 6.000 yen, bersepeda di sisi kanan jalan 6.000 yen, malam tanpa lampu 5.000 yen, bersepeda berjajar 3.000 yen.
-3. Di musim dingin hari cepat gelap. Nyalakan lampu sepeda.
+1. Untuk siapa: semua orang berusia 16 tahun ke atas yang bersepeda di Jepang. Langkah pertama: bersepeda di sisi kiri jalan, berhenti di rambu berhenti dan lampu merah, dan nyalakan lampu di malam hari.
+2. Sejak 1 April 2026, pesepeda berusia 16 tahun ke atas bisa mendapat "tilang biru" (aokippu) karena pelanggaran lalu lintas dan membayar denda. Berlaku meskipun Anda tidak punya SIM.
+3. Contoh: menerobos lampu merah 6.000 yen, bersepeda di sisi kanan jalan 6.000 yen, malam tanpa lampu 5.000 yen, bersepeda berjajar 3.000 yen.
+4. Di musim dingin hari cepat gelap. Nyalakan lampu sepeda.
 +++ body
 ## Apa yang berubah?
 Dulu, pelanggaran sepeda ditangani lewat proses pidana. Menurut Badan Kepolisian Nasional, sejak 1 April 2026 banyak pelanggaran ditangani dengan "tilang biru". Jika Anda membayar denda, tidak ada sidang pidana dan tidak ada catatan kriminal. Jika tidak membayar, kasus masuk ke proses pidana.

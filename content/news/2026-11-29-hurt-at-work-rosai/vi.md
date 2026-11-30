@@ -3,9 +3,10 @@ description: Ở Nhật, bảo hiểm tai nạn lao động (rosai hoken) áp d�
 image_alt: Hình minh họa nhà máy và người lao động trước dãy núi Tateyama
 ---
 +++ short
-1. Nếu bị thương hoặc bị bệnh do công việc hoặc trên đường đi làm, bảo hiểm tai nạn lao động (rosai hoken) sẽ chi trả. Áp dụng cho người nước ngoài thuộc mọi quốc tịch, kể cả du học sinh làm thêm.
-2. Chữa trị miễn phí tại bệnh viện chỉ định rosai. Đừng dùng thẻ bảo hiểm y tế cho chấn thương do công việc.
-3. Nếu không làm việc được, từ ngày nghỉ thứ 4 bạn nhận 80% lương bình quân mỗi ngày. Bạn vẫn có thể yêu cầu dù công ty không ký xác nhận.
+1. Dành cho: mọi người làm việc ở Nhật, kể cả du học sinh làm thêm và thực tập sinh kỹ năng. Việc làm trước: nếu bị thương khi làm việc hoặc trên đường đi làm, báo cấp trên, đến bệnh viện và nói "rosai desu". Quyền yêu cầu hết hạn sau 2 năm.
+2. Nếu bị thương hoặc bị bệnh do công việc hoặc trên đường đi làm, bảo hiểm tai nạn lao động (rosai hoken) sẽ chi trả. Áp dụng cho người nước ngoài thuộc mọi quốc tịch, kể cả du học sinh làm thêm.
+3. Chữa trị miễn phí tại bệnh viện chỉ định rosai. Đừng dùng thẻ bảo hiểm y tế cho chấn thương do công việc.
+4. Nếu không làm việc được, từ ngày nghỉ thứ 4 bạn nhận 80% lương bình quân mỗi ngày. Bạn vẫn có thể yêu cầu dù công ty không ký xác nhận.
 +++ body
 ## Ai được áp dụng?
 Theo Bộ Y tế, Lao động và Phúc lợi, bảo hiểm tai nạn lao động áp dụng cho mọi người làm việc ở Nhật với tư cách người lao động, bất kể quốc tịch. Bao gồm người có visa lao động, thực tập sinh kỹ năng và du học sinh bị tai nạn khi làm thêm. Áp dụng cho tai nạn khi làm việc và trên đường đi làm, về nhà thường ngày.

@@ -3,9 +3,10 @@ description: In December, your company settles your income tax for the year (nen
 image_alt: Illustration of documents in front of the Tateyama mountains
 ---
 +++ short
-1. In December, many companies settle your income tax for the year. This is called nenmatsu chosei (year-end tax adjustment).
-2. To claim family members who live abroad as dependents, you must give your company family documents and proof that you sent money to them.
-3. Money carried in cash by a friend does not count. Relatives aged 30 to 69 count only in certain cases.
+1. Who this is for: employees in Japan who support family abroad. First: ask your company's payroll staff which papers they need and by when, and start collecting family and money transfer records now.
+2. In December, many companies settle your income tax for the year. This is called nenmatsu chosei (year-end tax adjustment).
+3. To claim family members who live abroad as dependents, you must give your company family documents and proof that you sent money to them.
+4. Money carried in cash by a friend does not count. Relatives aged 30 to 69 count only in certain cases.
 +++ body
 ## What is the year-end tax adjustment?
 Your company takes income tax from your pay every month. In December, it compares this with the real tax for the whole year and settles the difference. For most employees, this finishes their income tax for the year. Your company asks you to fill in forms, such as the form for dependents (fuyo kojo to shinkokusho).

@@ -3,9 +3,10 @@ description: Cơ quan Cảnh sát Quốc gia cảnh báo về "yami baito": bài
 image_alt: Hình minh họa giấy tờ trước dãy núi Tateyama
 ---
 +++ short
-1. Bài đăng trên mạng xã hội hứa "lương cao", "nhận tiền trong ngày", "việc an toàn, dễ" mà không nói rõ làm gì có thể là tuyển người phạm tội ("yami baito"). Nhiều người đã ứng tuyển và bị bắt vì cướp, lừa đảo.
-2. Bán hoặc cho người khác tài khoản ngân hàng, thẻ rút tiền hay điện thoại bạn đã ký hợp đồng là phạm tội, kể cả khi bạn rời Nhật.
-3. Nếu đã lỡ ứng tuyển và đang sợ, hãy dừng lại và nói với cảnh sát. Gọi #9110 hoặc đến đồn cảnh sát.
+1. Dành cho: ai thấy tin tuyển dụng "lương cao, việc dễ" trên mạng xã hội. Việc làm trước: không trả lời, không gửi giấy tờ tùy thân. Nếu đã gửi, hãy gọi ngay đường dây tư vấn cảnh sát #9110.
+2. Bài đăng trên mạng xã hội hứa "lương cao", "nhận tiền trong ngày", "việc an toàn, dễ" mà không nói rõ làm gì có thể là tuyển người phạm tội ("yami baito"). Nhiều người đã ứng tuyển và bị bắt vì cướp, lừa đảo.
+3. Bán hoặc cho người khác tài khoản ngân hàng, thẻ rút tiền hay điện thoại bạn đã ký hợp đồng là phạm tội, kể cả khi bạn rời Nhật.
+4. Nếu đã lỡ ứng tuyển và đang sợ, hãy dừng lại và nói với cảnh sát. Gọi #9110 hoặc đến đồn cảnh sát.
 +++ body
 ## Tin tuyển dụng nguy hiểm trông như thế nào?
 Cơ quan Cảnh sát Quốc gia khuyên cẩn thận với tin tuyển dụng:

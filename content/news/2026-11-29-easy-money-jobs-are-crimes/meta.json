@@ -65,8 +65,5 @@
       "url": "https://www.moj.go.jp/isa/support/portal/guidebook_all.html"
     }
   ],
-  "related": [
-    "bank-account",
-    "phone-and-sim"
-  ]
+  "related": ["bank-account", "phone-and-sim", "changing-jobs"]
 }

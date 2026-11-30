@@ -3,9 +3,10 @@ description: Toyama City says water pipes can freeze and burst when it is minus 
 image_alt: Illustration of snow on houses in front of the Tateyama mountains
 ---
 +++ short
-1. Toyama City says water pipes can freeze and burst when it is minus 3 degrees or colder.
-2. On cold nights, leave a tap running with a thin stream of water. 12 hours uses about 240 liters and costs about 80 to 100 yen.
-3. If the water stops, warm the tap slowly with a towel and lukewarm water. Never pour hot water on it.
+1. Who this is for: people living in Toyama City. First: on nights forecast at minus 3 degrees or colder, protect pipes outside, and ask your landlord or company what to do if water stops.
+2. Toyama City says water pipes can freeze and burst when it is minus 3 degrees or colder.
+3. On cold nights, leave a tap running with a thin stream of water. 12 hours uses about 240 liters and costs about 80 to 100 yen.
+4. If the water stops, warm the tap slowly with a towel and lukewarm water. Never pour hot water on it.
 +++ body
 December is starting. In January 2023, during a cold wave, many people in Toyama City called the water bureau about frozen and broken pipes. Here is what Toyama City tells residents to do.
 

@@ -3,9 +3,10 @@ description: The Immigration Services Agency asks international students who wil
 image_alt: Illustration of application papers and a pen in front of the Tateyama mountains
 ---
 +++ short
-1. If you are a student and will start a job in April 2027, the Immigration Services Agency asks you to apply to change your status of residence between 1 December and the end of January.
-2. From January to March many people apply, so late or incomplete applications may not finish before your start date.
-3. If your "Student" period of stay ends on or before 31 January and you will still study after that, apply for an extension first, not a change.
+1. Who this is for: international students with a job offer for April 2027. First: check the expiry date on your residence card, then apply between December 1 and the end of January (Toyama Branch Office, 076-495-1580).
+2. If you are a student and will start a job in April 2027, the Immigration Services Agency asks you to apply to change your status of residence between 1 December and the end of January.
+3. From January to March many people apply, so late or incomplete applications may not finish before your start date.
+4. If your "Student" period of stay ends on or before 31 January and you will still study after that, apply for an extension first, not a change.
 +++ body
 ## When should I apply?
 The Immigration Services Agency says: if you want to start work in April, apply between 1 December and the end of January. Every year many applications arrive between January and March. If documents are missing or you apply late, the check may not finish by the day you want to start.

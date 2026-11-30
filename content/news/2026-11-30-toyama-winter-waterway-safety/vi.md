@@ -3,9 +3,10 @@ description: Từ ngày 1 đến 31/12/2026, tỉnh Toyama tăng cường phòng
 image_alt: Hình minh họa khu dân cư ở Toyama phủ tuyết
 ---
 +++ short
-1. Tỉnh Toyama tăng cường phòng ngừa tai nạn ngã xuống kênh tưới từ ngày 1 đến 31/12.
-2. Dự kiến kiểm tra các điểm nguy hiểm vào ngày 1/12 tại Namerikawa, Kamiichi, Takaoka và Tonami.
-3. Tuyết có thể che khuất mép kênh. Hãy tránh xa những nơi không nhìn rõ mép đường.
+1. Dành cho: người ở Toyama đi bộ, đi xe đạp hoặc dọn tuyết gần kênh mương. Việc làm trước: trước khi tuyết rơi, xem kênh nằm ở đâu gần nhà, nơi làm việc và đường đi làm.
+2. Tỉnh Toyama tăng cường phòng ngừa tai nạn ngã xuống kênh tưới từ ngày 1 đến 31/12.
+3. Dự kiến kiểm tra các điểm nguy hiểm vào ngày 1/12 tại Namerikawa, Kamiichi, Takaoka và Tonami.
+4. Tuyết có thể che khuất mép kênh. Hãy tránh xa những nơi không nhìn rõ mép đường.
 +++ body
 Ngày 26/11, tỉnh Toyama công bố đợt tăng cường phòng ngừa tai nạn ngã xuống kênh tưới vào mùa đông. Kênh tưới dẫn nước đến đồng ruộng, có nơi chạy sát nhà ở hoặc đường đi. Khi tuyết phủ, bạn có thể khó nhận ra vị trí kênh ngay cả trên con đường quen thuộc.
 

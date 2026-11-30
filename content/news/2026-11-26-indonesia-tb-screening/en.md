@@ -3,9 +3,10 @@ description: Japan is starting pre-entry tuberculosis screening for people from 
 image_alt: Illustration of an application form and a residence card in front of the Tateyama mountains
 ---
 +++ short
-1. Japan is starting pre-entry tuberculosis (TB) screening in Indonesia.
-2. Checks at designated clinics in Indonesia were planned to start on November 2, 2026.
-3. From January 4, 2027 (planned), a "certificate of not having TB" is needed to apply for a COE or visa.
+1. Who this is for: people from Indonesia planning to live in Japan for a medium or long period, and the companies and schools that bring them. First: before booking a COE or visa application, check the list of designated clinics and add time for the TB check.
+2. Japan is starting pre-entry tuberculosis (TB) screening in Indonesia.
+3. Checks at designated clinics in Indonesia were planned to start on November 2, 2026.
+4. From January 4, 2027 (planned), a "certificate of not having TB" is needed to apply for a COE or visa.
 +++ body
 Japan checks some people for tuberculosis (TB) before they come to live in Japan for a medium or long period. This already applies to people from the Philippines, Nepal and Vietnam. Indonesia is now being added.
 

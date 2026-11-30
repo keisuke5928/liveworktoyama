@@ -3,9 +3,10 @@ description: Cục Xuất nhập cảnh, Bộ Y tế, Lao động và Phúc lợ
 image_alt: Hình minh họa thẻ lưu trú và giấy tờ trước dãy núi Tateyama
 ---
 +++ short
-1. Cục Xuất nhập cảnh, Bộ Y tế, Lao động và Phúc lợi và OTIT đã phát hành thông tin hỗ trợ người Việt gặp khó khăn, phối hợp với Đại sứ quán Việt Nam.
-2. Thực tập sinh có thể được tư vấn miễn phí bằng tiếng Việt: 0120-250-168.
-3. Thông tin cũng giải thích chế độ lệnh xuất cảnh cho người ở quá hạn.
+1. Dành cho: người Việt ở Nhật gặp khó khăn trong công việc hoặc cuộc sống. Việc làm trước: hãy hỏi sớm. Thực tập sinh kỹ năng gọi đường dây miễn phí tiếng Việt của OTIT (0120-250-168). Mọi người đều có thể gọi Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (076-441-6330, ngày thường).
+2. Cục Xuất nhập cảnh, Bộ Y tế, Lao động và Phúc lợi và OTIT đã phát hành thông tin hỗ trợ người Việt gặp khó khăn, phối hợp với Đại sứ quán Việt Nam.
+3. Thực tập sinh có thể được tư vấn miễn phí bằng tiếng Việt: 0120-250-168.
+4. Thông tin cũng giải thích chế độ lệnh xuất cảnh cho người ở quá hạn.
 +++ body
 Ngày 23/10/2026, Cục Quản lý Xuất nhập cảnh và Lưu trú Nhật Bản đã công bố thông tin "Dành cho người Việt Nam đang gặp khó khăn", phối hợp với Bộ Y tế, Lao động và Phúc lợi, Cơ quan Thực tập Kỹ năng Người nước ngoài (OTIT) và Đại sứ quán Việt Nam.
 

@@ -3,9 +3,10 @@ description: Badan Imigrasi Jepang meminta pelajar asing yang akan mulai bekerja
 image_alt: Ilustrasi berkas pengajuan dan pena dengan latar Pegunungan Tateyama
 ---
 +++ short
-1. Jika Anda pelajar dan akan mulai bekerja pada April 2027, Badan Imigrasi meminta Anda mengajukan perubahan status izin tinggal antara 1 Desember dan akhir Januari.
-2. Dari Januari sampai Maret banyak sekali pengajuan, jadi pengajuan yang terlambat atau dokumennya kurang mungkin belum selesai sebelum hari pertama kerja.
-3. Jika masa tinggal "Pelajar" Anda berakhir pada atau sebelum 31 Januari dan Anda masih belajar setelah itu, ajukan perpanjangan dulu, bukan perubahan.
+1. Untuk siapa: pelajar asing yang sudah diterima kerja mulai April 2027. Langkah pertama: cek tanggal berlaku kartu izin tinggal, lalu ajukan antara 1 Desember dan akhir Januari (Kantor Cabang Toyama, 076-495-1580).
+2. Jika Anda pelajar dan akan mulai bekerja pada April 2027, Badan Imigrasi meminta Anda mengajukan perubahan status izin tinggal antara 1 Desember dan akhir Januari.
+3. Dari Januari sampai Maret banyak sekali pengajuan, jadi pengajuan yang terlambat atau dokumennya kurang mungkin belum selesai sebelum hari pertama kerja.
+4. Jika masa tinggal "Pelajar" Anda berakhir pada atau sebelum 31 Januari dan Anda masih belajar setelah itu, ajukan perpanjangan dulu, bukan perubahan.
 +++ body
 ## Kapan saya harus mengajukan?
 Badan Imigrasi Jepang mengatakan: jika ingin mulai bekerja pada bulan April, ajukan antara 1 Desember dan akhir Januari. Setiap tahun banyak pengajuan masuk antara Januari dan Maret. Jika dokumen kurang atau Anda terlambat, pemeriksaan mungkin belum selesai pada tanggal yang Anda inginkan.
