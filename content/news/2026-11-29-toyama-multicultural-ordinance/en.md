@@ -3,9 +3,10 @@ description: Toyama Prefecture is preparing an ordinance on living together with
 image_alt: Illustration of documents in front of the Tateyama mountains
 ---
 +++ short
-1. Toyama Prefecture is preparing a local law (ordinance) on a society where people of all nationalities live and work together.
-2. It is still a draft. The prefectural assembly is discussing it in its November session, and the largest group in the assembly asks for a review.
-3. Nothing changes in your daily life or your residence status now.
+1. Who this is for: everyone living in Toyama. First: nothing changes today and you do not need to do anything. We will update this article when the ordinance is decided.
+2. Toyama Prefecture is preparing a local law (ordinance) on a society where people of all nationalities live and work together.
+3. It is still a draft. The prefectural assembly is discussing it in its November session, and the largest group in the assembly asks for a review.
+4. Nothing changes in your daily life or your residence status now.
 +++ body
 ## What is the ordinance about?
 On September 14, 2026, Toyama Prefecture published a draft of the "Ordinance on Promoting Multicultural Community Building in Toyama" (provisional name) and a draft basic plan. It asked the public for opinions until October 7.

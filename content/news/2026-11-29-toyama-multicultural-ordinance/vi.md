@@ -3,9 +3,10 @@ description: Tỉnh Toyama đang chuẩn bị một điều lệ về việc cù
 image_alt: Hình minh họa giấy tờ trước dãy núi Tateyama
 ---
 +++ short
-1. Tỉnh Toyama đang chuẩn bị một điều lệ địa phương về xã hội nơi mọi người, dù quốc tịch nào, cùng sống và làm việc.
-2. Đây vẫn là dự thảo. Hội đồng tỉnh đang thảo luận trong kỳ họp tháng 11, và nhóm lớn nhất trong hội đồng muốn xem xét lại.
-3. Hiện tại, cuộc sống hằng ngày và tư cách lưu trú của bạn không thay đổi.
+1. Dành cho: mọi người sống ở Toyama. Hiện chưa có gì thay đổi và bạn không cần làm gì. Chúng tôi sẽ cập nhật bài này khi điều lệ được quyết định.
+2. Tỉnh Toyama đang chuẩn bị một điều lệ địa phương về xã hội nơi mọi người, dù quốc tịch nào, cùng sống và làm việc.
+3. Đây vẫn là dự thảo. Hội đồng tỉnh đang thảo luận trong kỳ họp tháng 11, và nhóm lớn nhất trong hội đồng muốn xem xét lại.
+4. Hiện tại, cuộc sống hằng ngày và tư cách lưu trú của bạn không thay đổi.
 +++ body
 ## Điều lệ này nói về điều gì?
 Ngày 14/9/2026, tỉnh Toyama công bố dự thảo "Điều lệ thúc đẩy xây dựng cộng đồng đa văn hóa tỉnh Toyama" (tên tạm thời) và dự thảo kế hoạch cơ bản. Tỉnh lấy ý kiến người dân đến ngày 7/10.

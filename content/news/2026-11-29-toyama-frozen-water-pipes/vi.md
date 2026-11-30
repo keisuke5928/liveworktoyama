@@ -3,9 +3,10 @@ description: Theo TP. Toyama, khi nhiệt độ từ âm 3 độ trở xuống, 
 image_alt: Hình minh họa tuyết phủ trên nhà trước dãy núi Tateyama
 ---
 +++ short
-1. Theo TP. Toyama, khi nhiệt độ từ âm 3 độ trở xuống, ống nước dễ bị đóng băng và vỡ.
-2. Đêm lạnh, hãy để vòi nước chảy một dòng nhỏ. 12 giờ dùng khoảng 240 lít, tốn khoảng 80–100 yên.
-3. Nếu nước không chảy, phủ khăn lên vòi và dội nước ấm từ từ. Không dội nước nóng.
+1. Dành cho: người sống ở thành phố Toyama. Việc làm trước: vào đêm dự báo âm 3 độ trở xuống, giữ ấm ống nước ngoài trời, và hỏi chủ nhà hoặc công ty cần liên hệ ai khi mất nước.
+2. Theo TP. Toyama, khi nhiệt độ từ âm 3 độ trở xuống, ống nước dễ bị đóng băng và vỡ.
+3. Đêm lạnh, hãy để vòi nước chảy một dòng nhỏ. 12 giờ dùng khoảng 240 lít, tốn khoảng 80–100 yên.
+4. Nếu nước không chảy, phủ khăn lên vòi và dội nước ấm từ từ. Không dội nước nóng.
 +++ body
 Tháng 12 sắp bắt đầu. Trong đợt lạnh tháng 1/2023, rất nhiều người ở TP. Toyama đã gọi cho cơ quan cấp nước vì ống nước bị đóng băng và vỡ. Dưới đây là hướng dẫn của TP. Toyama.
 

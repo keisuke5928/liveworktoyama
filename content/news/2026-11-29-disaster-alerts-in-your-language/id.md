@@ -3,9 +3,10 @@ description: Alat resmi gratis untuk penduduk Toyama: aplikasi Safety tips (15 b
 image_alt: Ilustrasi rumah bersalju dengan latar Pegunungan Tateyama
 ---
 +++ short
-1. Pasang aplikasi gratis Safety tips. Aplikasi ini mengirim peringatan gempa (peringatan dini), tsunami, dan peringatan cuaca khusus dalam 15 bahasa.
-2. Badan Meteorologi Jepang menampilkan peringatan dan prakiraan cuaca dalam 14 bahasa, termasuk bahasa Inggris, Vietnam, dan Indonesia.
-3. Siapkan sekarang, sebelum salju lebat. Dalam keadaan darurat, telepon 119 (kebakaran, ambulans) atau 110 (polisi).
+1. Untuk siapa: semua orang yang tinggal di Toyama, terutama yang sulit membaca peringatan bahasa Jepang. Langkah pertama: pasang aplikasi gratis Safety tips hari ini, pilih bahasa, dan izinkan notifikasi.
+2. Pasang aplikasi gratis Safety tips. Aplikasi ini mengirim peringatan gempa (peringatan dini), tsunami, dan peringatan cuaca khusus dalam 15 bahasa.
+3. Badan Meteorologi Jepang menampilkan peringatan dan prakiraan cuaca dalam 14 bahasa, termasuk bahasa Inggris, Vietnam, dan Indonesia.
+4. Siapkan sekarang, sebelum salju lebat. Dalam keadaan darurat, telepon 119 (kebakaran, ambulans) atau 110 (polisi).
 +++ body
 ## Aplikasi apa yang sebaiknya dipasang?
 "Safety tips" adalah aplikasi gratis yang diawasi Badan Pariwisata Jepang. Aplikasi ini bisa mengirim notifikasi peringatan dini gempa, peringatan tsunami, dan peringatan cuaca khusus di Jepang. Ada juga bagan langkah yang harus dilakukan dan kartu komunikasi. Tersedia dalam 15 bahasa, termasuk Inggris, Vietnam, Indonesia, Myanmar, Nepal, dan Tagalog. Dibuat untuk wisatawan, tetapi siapa pun di Jepang bisa memakainya.

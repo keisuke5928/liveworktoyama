@@ -3,9 +3,10 @@ description: Di Jepang, asuransi kecelakaan kerja (rosai hoken) berlaku untuk pe
 image_alt: Ilustrasi pabrik dan pekerja dengan latar Pegunungan Tateyama
 ---
 +++ short
-1. Jika Anda cedera atau sakit karena pekerjaan atau perjalanan ke tempat kerja, asuransi kecelakaan kerja (rosai hoken) yang membayar. Berlaku untuk pekerja asing dari negara mana pun, termasuk pelajar yang kerja paruh waktu.
-2. Pengobatan gratis di rumah sakit yang ditunjuk rosai. Jangan pakai kartu asuransi kesehatan untuk cedera kerja.
-3. Jika tidak bisa bekerja, mulai hari libur ke-4 Anda mendapat 80% upah rata-rata per hari. Anda tetap bisa mengajukan klaim meskipun perusahaan tidak mau tanda tangan.
+1. Untuk siapa: semua orang yang bekerja di Jepang, termasuk pelajar yang kerja paruh waktu dan peserta magang teknis. Langkah pertama: jika cedera saat kerja atau di perjalanan kerja, beri tahu atasan, pergi ke rumah sakit, dan katakan "rosai desu". Klaim kedaluwarsa setelah 2 tahun.
+2. Jika Anda cedera atau sakit karena pekerjaan atau perjalanan ke tempat kerja, asuransi kecelakaan kerja (rosai hoken) yang membayar. Berlaku untuk pekerja asing dari negara mana pun, termasuk pelajar yang kerja paruh waktu.
+3. Pengobatan gratis di rumah sakit yang ditunjuk rosai. Jangan pakai kartu asuransi kesehatan untuk cedera kerja.
+4. Jika tidak bisa bekerja, mulai hari libur ke-4 Anda mendapat 80% upah rata-rata per hari. Anda tetap bisa mengajukan klaim meskipun perusahaan tidak mau tanda tangan.
 +++ body
 ## Siapa yang dilindungi?
 Menurut Kementerian Kesehatan, Ketenagakerjaan dan Kesejahteraan, asuransi kecelakaan kerja berlaku bagi semua orang yang bekerja di Jepang sebagai pekerja, apa pun kewarganegaraannya. Termasuk pemegang visa kerja, peserta magang teknis, dan pelajar yang mengalami kecelakaan saat kerja paruh waktu. Berlaku untuk kecelakaan saat bekerja dan di perjalanan biasa ke dan dari tempat kerja.

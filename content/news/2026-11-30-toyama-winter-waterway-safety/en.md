@@ -3,9 +3,10 @@ description: From December 1 to 31, 2026, Toyama Prefecture is stepping up effor
 image_alt: Illustration of a snowy neighborhood in Toyama
 ---
 +++ short
-1. Toyama Prefecture's winter canal safety campaign runs from December 1 to 31.
-2. Inspections are planned on December 1 in Namerikawa, Kamiichi, Takaoka and Tonami.
-3. Snow can hide the edge of a canal. Keep away if you cannot see where the road ends.
+1. Who this is for: people in Toyama who walk, bike or clear snow near canals. First: check where canals run near your home, workplace and commute before snow falls.
+2. Toyama Prefecture's winter canal safety campaign runs from December 1 to 31.
+3. Inspections are planned on December 1 in Namerikawa, Kamiichi, Takaoka and Tonami.
+4. Snow can hide the edge of a canal. Keep away if you cannot see where the road ends.
 +++ body
 Toyama Prefecture announced its winter canal safety campaign on November 26. Irrigation canals carry water to fields. In Toyama, some run alongside houses and roads. After snow falls, a canal may be hard to see even on a route you know well.
 

@@ -3,9 +3,10 @@ description: Menurut Kota Toyama, pipa air mudah membeku dan pecah pada suhu min
 image_alt: Ilustrasi salju di atas rumah dengan latar Pegunungan Tateyama
 ---
 +++ short
-1. Menurut Kota Toyama, pipa air mudah membeku dan pecah pada suhu minus 3 derajat atau lebih dingin.
-2. Pada malam dingin, biarkan keran mengalir kecil. 12 jam memakai sekitar 240 liter dan biayanya sekitar 80–100 yen.
-3. Jika air tidak keluar, tutup keran dengan handuk dan siram air hangat pelan-pelan. Jangan pakai air panas.
+1. Untuk siapa: warga Kota Toyama. Langkah pertama: pada malam dengan prakiraan minus 3 derajat atau lebih dingin, lindungi pipa di luar, dan tanyakan pemilik rumah atau perusahaan siapa yang dihubungi jika air mati.
+2. Menurut Kota Toyama, pipa air mudah membeku dan pecah pada suhu minus 3 derajat atau lebih dingin.
+3. Pada malam dingin, biarkan keran mengalir kecil. 12 jam memakai sekitar 240 liter dan biayanya sekitar 80–100 yen.
+4. Jika air tidak keluar, tutup keran dengan handuk dan siram air hangat pelan-pelan. Jangan pakai air panas.
 +++ body
 Bulan Desember akan dimulai. Saat gelombang dingin Januari 2023, banyak warga Kota Toyama menelepon kantor air karena pipa membeku dan pecah. Berikut anjuran Kota Toyama.
 

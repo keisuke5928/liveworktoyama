@@ -3,9 +3,10 @@ description: Prefektur Toyama sedang menyiapkan peraturan daerah tentang hidup b
 image_alt: Ilustrasi dokumen dengan latar Pegunungan Tateyama
 ---
 +++ short
-1. Prefektur Toyama sedang menyiapkan peraturan daerah tentang masyarakat tempat orang dari semua kewarganegaraan hidup dan bekerja bersama.
-2. Ini masih rancangan. DPRD prefektur membahasnya dalam sidang November, dan fraksi terbesar meminta peninjauan ulang.
-3. Kehidupan sehari-hari dan status tinggal Anda tidak berubah sekarang.
+1. Untuk siapa: semua orang yang tinggal di Toyama. Saat ini belum ada yang berubah dan Anda tidak perlu melakukan apa pun. Kami akan memperbarui artikel ini saat peraturan diputuskan.
+2. Prefektur Toyama sedang menyiapkan peraturan daerah tentang masyarakat tempat orang dari semua kewarganegaraan hidup dan bekerja bersama.
+3. Ini masih rancangan. DPRD prefektur membahasnya dalam sidang November, dan fraksi terbesar meminta peninjauan ulang.
+4. Kehidupan sehari-hari dan status tinggal Anda tidak berubah sekarang.
 +++ body
 ## Tentang apa peraturan ini?
 Pada 14 September 2026, Prefektur Toyama menerbitkan rancangan "Peraturan tentang Pembangunan Komunitas Multikultural Toyama" (nama sementara) dan rancangan rencana dasar. Prefektur meminta pendapat masyarakat sampai 7 Oktober.

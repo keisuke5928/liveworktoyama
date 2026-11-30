@@ -3,9 +3,10 @@ description: From October 1, 2026, the fees for extending your period of stay, c
 image_alt: Illustration of a residence card and an application form in front of the Tateyama mountains
 ---
 +++ short
-1. The fees for residence procedures changed on October 1, 2026.
-2. This covers extension of period of stay, change of status of residence and permanent residence.
-3. The fee now depends on how long a period of stay you are granted.
+1. Who this is for: anyone who will renew or change their status of residence. First: check the expiry date on your residence card and the new fee table, and plan the cost before you apply.
+2. The fees for residence procedures changed on October 1, 2026.
+3. This covers extension of period of stay, change of status of residence and permanent residence.
+4. The fee now depends on how long a period of stay you are granted.
 +++ body
 The Immigration Services Agency of Japan changed the fees for residence procedures. The new fees apply to applications made on or after October 1, 2026.
 

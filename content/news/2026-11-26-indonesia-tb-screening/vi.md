@@ -3,9 +3,10 @@ description: Nhật Bản bắt đầu sàng lọc lao trước nhập cảnh t�
 image_alt: Hình minh họa đơn xin và thẻ lưu trú trước dãy núi Tateyama
 ---
 +++ short
-1. Nhật Bản bắt đầu sàng lọc bệnh lao trước nhập cảnh tại Indonesia.
-2. Các cơ sở khám được chỉ định ở Indonesia dự kiến bắt đầu nhận khám từ ngày 2/11/2026.
-3. Từ ngày 4/1/2027 (dự kiến), cần "giấy chứng nhận không mắc lao" khi xin COE hoặc visa.
+1. Dành cho: người Indonesia dự định sống ở Nhật trung và dài hạn, cùng công ty, trường tiếp nhận. Việc làm trước: trước khi nộp hồ sơ COE hoặc visa, xem danh sách phòng khám được chỉ định và dành thời gian cho xét nghiệm lao.
+2. Nhật Bản bắt đầu sàng lọc bệnh lao trước nhập cảnh tại Indonesia.
+3. Các cơ sở khám được chỉ định ở Indonesia dự kiến bắt đầu nhận khám từ ngày 2/11/2026.
+4. Từ ngày 4/1/2027 (dự kiến), cần "giấy chứng nhận không mắc lao" khi xin COE hoặc visa.
 +++ body
 Nhật Bản yêu cầu một số người kiểm tra bệnh lao trước khi đến sống ở Nhật trung và dài hạn. Quy định này đã áp dụng cho người quốc tịch Philippines, Nepal và Việt Nam. Nay Indonesia được bổ sung.
 

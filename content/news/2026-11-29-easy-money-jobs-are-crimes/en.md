@@ -3,9 +3,10 @@ description: The National Police Agency warns about "yami baito": posts on socia
 image_alt: Illustration of documents in front of the Tateyama mountains
 ---
 +++ short
-1. Posts on social media that promise "high pay", "paid the same day" or "easy, safe work" without saying what the job is can be recruitment for crime ("yami baito"). Many people who applied were arrested for robbery and fraud.
-2. Selling or giving your bank account, cash card or a phone you contracted to another person is a crime, even when you leave Japan.
-3. If you already applied and feel scared, stop and talk to the police. Call #9110 or go to a police station.
+1. Who this is for: anyone who sees "high pay, easy work" job posts on social media. First: do not reply or send your ID. If you already did, talk to the police consultation line #9110 now.
+2. Posts on social media that promise "high pay", "paid the same day" or "easy, safe work" without saying what the job is can be recruitment for crime ("yami baito"). Many people who applied were arrested for robbery and fraud.
+3. Selling or giving your bank account, cash card or a phone you contracted to another person is a crime, even when you leave Japan.
+4. If you already applied and feel scared, stop and talk to the police. Call #9110 or go to a police station.
 +++ body
 ## What does a dangerous job post look like?
 The National Police Agency says to be careful with job posts that:

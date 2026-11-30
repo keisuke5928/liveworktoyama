@@ -3,9 +3,10 @@ description: Cục Quản lý Xuất nhập cảnh và Lưu trú đề nghị du
 image_alt: Hình minh họa giấy tờ hồ sơ và cây bút trước dãy núi Tateyama
 ---
 +++ short
-1. Nếu bạn là du học sinh và sẽ bắt đầu làm việc từ tháng 4/2027, Cục Xuất nhập cảnh đề nghị bạn nộp hồ sơ đổi tư cách lưu trú từ ngày 1/12 đến cuối tháng 1.
-2. Từ tháng 1 đến tháng 3 có rất nhiều hồ sơ, nên nộp muộn hoặc thiếu giấy tờ có thể không xét xong trước ngày bạn bắt đầu làm việc.
-3. Nếu thời hạn "Du học" của bạn hết vào hoặc trước ngày 31/1 và bạn vẫn tiếp tục học sau đó, hãy xin gia hạn trước, không phải xin đổi.
+1. Dành cho: du học sinh đã có việc làm từ tháng 4/2027. Việc làm trước: xem hạn trên thẻ lưu trú, rồi nộp hồ sơ từ 1/12 đến cuối tháng 1 (Văn phòng Toyama, 076-495-1580).
+2. Nếu bạn là du học sinh và sẽ bắt đầu làm việc từ tháng 4/2027, Cục Xuất nhập cảnh đề nghị bạn nộp hồ sơ đổi tư cách lưu trú từ ngày 1/12 đến cuối tháng 1.
+3. Từ tháng 1 đến tháng 3 có rất nhiều hồ sơ, nên nộp muộn hoặc thiếu giấy tờ có thể không xét xong trước ngày bạn bắt đầu làm việc.
+4. Nếu thời hạn "Du học" của bạn hết vào hoặc trước ngày 31/1 và bạn vẫn tiếp tục học sau đó, hãy xin gia hạn trước, không phải xin đổi.
 +++ body
 ## Khi nào nên nộp hồ sơ?
 Cục Quản lý Xuất nhập cảnh và Lưu trú cho biết: nếu muốn bắt đầu làm việc từ tháng 4, hãy nộp hồ sơ trong khoảng từ ngày 1/12 đến cuối tháng 1. Hằng năm có rất nhiều hồ sơ từ tháng 1 đến tháng 3. Nếu thiếu giấy tờ hoặc nộp muộn, việc xét duyệt có thể không xong trước ngày bạn muốn bắt đầu.

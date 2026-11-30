@@ -28,8 +28,5 @@
       "url": "https://www.tic-toyama.or.jp/life/disaster_information.html"
     }
   ],
-  "related": [
-    "earthquakes-and-heavy-snow",
-    "driving-in-snow"
-  ]
+  "related": ["earthquakes-and-heavy-snow", "help-in-your-language"]
 }

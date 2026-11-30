@@ -3,9 +3,10 @@ description: Từ ngày 1/10/2026, lương tối thiểu tỉnh Toyama tăng 57 
 image_alt: Hình minh họa nhà máy và phiếu lương trước dãy núi Tateyama
 ---
 +++ short
-1. Từ ngày 1/10/2026, lương tối thiểu tỉnh Toyama là 1.119 yên/giờ.
-2. Tăng 57 yên so với mức cũ 1.062 yên.
-3. Áp dụng cho hầu hết người lao động trong tỉnh, kể cả người nước ngoài, người làm thêm và thực tập sinh kỹ năng.
+1. Dành cho: người làm việc tính lương theo giờ ở tỉnh Toyama, kể cả du học sinh làm thêm. Việc làm trước: xem phiếu lương từ tháng 10. Lương giờ phải từ 1.119 yên trở lên.
+2. Từ ngày 1/10/2026, lương tối thiểu tỉnh Toyama là 1.119 yên/giờ.
+3. Tăng 57 yên so với mức cũ 1.062 yên.
+4. Áp dụng cho hầu hết người lao động trong tỉnh, kể cả người nước ngoài, người làm thêm và thực tập sinh kỹ năng.
 +++ body
 Cục Lao động Toyama đã tăng lương tối thiểu của tỉnh Toyama thêm 57 yên. Từ ngày 1/10/2026, mức lương tối thiểu là 1.119 yên/giờ. Trước đây là 1.062 yên.
 

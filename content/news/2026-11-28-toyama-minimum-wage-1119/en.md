@@ -3,9 +3,10 @@ description: Since October 1, 2026, the minimum wage in Toyama Prefecture is 1,1
 image_alt: Illustration of a factory and a pay slip in front of the Tateyama mountains
 ---
 +++ short
-1. Since October 1, 2026, the minimum wage in Toyama Prefecture is 1,119 yen an hour.
-2. It went up 57 yen, from 1,062 yen.
-3. It applies to all workers in the prefecture, including foreign workers, part-timers and technical intern trainees.
+1. Who this is for: people paid by the hour in Toyama Prefecture, including part-time students. First: check your pay slips from October. Your hourly pay should be 1,119 yen or more.
+2. Since October 1, 2026, the minimum wage in Toyama Prefecture is 1,119 yen an hour.
+3. It went up 57 yen, from 1,062 yen.
+4. It applies to all workers in the prefecture, including foreign workers, part-timers and technical intern trainees.
 +++ body
 The Toyama Labour Bureau raised the Toyama Prefecture minimum wage by 57 yen. From October 1, 2026, it is 1,119 yen an hour. Before, it was 1,062 yen.
 

@@ -3,9 +3,10 @@ description: Từ ngày 1/4/2026, người đi xe đạp từ 16 tuổi trở l�
 image_alt: Hình minh họa con phố trước dãy núi Tateyama
 ---
 +++ short
-1. Từ ngày 1/4/2026, người đi xe đạp từ 16 tuổi trở lên có thể bị lập "vé xanh" (aokippu) khi vi phạm giao thông và phải nộp tiền phạt. Không cần có bằng lái xe vẫn bị áp dụng.
-2. Ví dụ: vượt đèn đỏ 6.000 yên, đi bên phải đường 6.000 yên, ban đêm không bật đèn 5.000 yên, đi hàng ngang 3.000 yên.
-3. Mùa đông trời tối sớm. Hãy bật đèn xe.
+1. Dành cho: người từ 16 tuổi trở lên đi xe đạp ở Nhật. Việc làm trước: đi bên trái đường, dừng ở biển dừng và đèn đỏ, bật đèn vào ban đêm.
+2. Từ ngày 1/4/2026, người đi xe đạp từ 16 tuổi trở lên có thể bị lập "vé xanh" (aokippu) khi vi phạm giao thông và phải nộp tiền phạt. Không cần có bằng lái xe vẫn bị áp dụng.
+3. Ví dụ: vượt đèn đỏ 6.000 yên, đi bên phải đường 6.000 yên, ban đêm không bật đèn 5.000 yên, đi hàng ngang 3.000 yên.
+4. Mùa đông trời tối sớm. Hãy bật đèn xe.
 +++ body
 ## Có gì thay đổi?
 Trước đây, vi phạm khi đi xe đạp bị xử lý theo thủ tục hình sự. Theo Cơ quan Cảnh sát Quốc gia, từ ngày 1/4/2026 nhiều vi phạm được xử lý bằng "vé xanh". Nếu nộp tiền phạt, bạn không bị xét xử hình sự và không có tiền án. Nếu không nộp, vụ việc sẽ chuyển sang thủ tục hình sự.

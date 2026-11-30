@@ -3,9 +3,10 @@ description: Mulai 1 Oktober 2026, biaya perpanjangan masa tinggal, perubahan st
 image_alt: Ilustrasi kartu izin tinggal dan formulir permohonan dengan latar Pegunungan Tateyama
 ---
 +++ short
-1. Biaya prosedur izin tinggal berubah pada 1 Oktober 2026.
-2. Berlaku untuk perpanjangan masa tinggal, perubahan status tinggal, dan izin tinggal tetap.
-3. Biaya kini bergantung pada lama masa tinggal yang diberikan kepada Anda.
+1. Untuk siapa: siapa saja yang akan memperpanjang atau mengubah status izin tinggal. Langkah pertama: cek tanggal berlaku kartu izin tinggal dan tabel biaya baru, lalu siapkan biayanya sebelum mengajukan.
+2. Biaya prosedur izin tinggal berubah pada 1 Oktober 2026.
+3. Berlaku untuk perpanjangan masa tinggal, perubahan status tinggal, dan izin tinggal tetap.
+4. Biaya kini bergantung pada lama masa tinggal yang diberikan kepada Anda.
 +++ body
 Badan Layanan Imigrasi Jepang mengubah biaya prosedur izin tinggal. Biaya baru berlaku untuk permohonan yang diajukan pada atau setelah 1 Oktober 2026.
 

@@ -3,9 +3,10 @@ description: Pada bulan Desember, perusahaan menghitung ulang pajak penghasilan 
 image_alt: Ilustrasi dokumen dengan latar Pegunungan Tateyama
 ---
 +++ short
-1. Pada bulan Desember, banyak perusahaan menghitung ulang pajak penghasilan Anda selama setahun. Ini disebut nenmatsu chosei (penyesuaian pajak akhir tahun).
-2. Untuk mengajukan keluarga yang tinggal di luar negeri sebagai tanggungan, Anda harus memberi perusahaan dokumen keluarga dan bukti bahwa Anda mengirim uang kepada mereka.
-3. Uang tunai yang dibawakan teman tidak dihitung. Keluarga berusia 30 sampai 69 tahun hanya dihitung dalam kasus tertentu.
+1. Untuk siapa: karyawan di Jepang yang menanggung keluarga di luar negeri. Langkah pertama: tanyakan ke bagian gaji dokumen apa yang diperlukan dan batas waktunya, lalu mulai kumpulkan dokumen keluarga dan bukti transfer sekarang.
+2. Pada bulan Desember, banyak perusahaan menghitung ulang pajak penghasilan Anda selama setahun. Ini disebut nenmatsu chosei (penyesuaian pajak akhir tahun).
+3. Untuk mengajukan keluarga yang tinggal di luar negeri sebagai tanggungan, Anda harus memberi perusahaan dokumen keluarga dan bukti bahwa Anda mengirim uang kepada mereka.
+4. Uang tunai yang dibawakan teman tidak dihitung. Keluarga berusia 30 sampai 69 tahun hanya dihitung dalam kasus tertentu.
 +++ body
 ## Apa itu penyesuaian pajak akhir tahun?
 Perusahaan memotong pajak penghasilan dari gaji Anda setiap bulan. Pada bulan Desember, perusahaan membandingkannya dengan pajak sebenarnya selama setahun dan menyelesaikan selisihnya. Bagi kebanyakan karyawan, ini menyelesaikan pajak penghasilan tahun itu. Perusahaan akan meminta Anda mengisi formulir, misalnya formulir tanggungan (fuyo kojo to shinkokusho).
