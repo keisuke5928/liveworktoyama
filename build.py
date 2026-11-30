@@ -658,7 +658,7 @@ def build_news_list(lang):
             f'<p>{esc(d["description"])}</p></div></article>'
         )
     body = band(f'<h1>{esc(t(lang, "news_h1"))}</h1>\n<p class="lead">{esc(t(lang, "news_lead"))}</p>'
-                f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
+                f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/?type=news">{esc(t(lang, "content_search_news"))}</a></div>')
     categories = sorted({n["category"] for n in NEWS})
     filters = ""
     if len(categories) > 1:
@@ -844,7 +844,7 @@ def build_guides_list(lang):
     )
     navigation = f'<nav class="btns guide-topics" aria-label="{esc(t(lang, "guide_topics"))}">{topic_links}</nav>' if topics else ""
     body = band(f'<h1>{esc(t(lang, "guides_h1"))}</h1><p class="lead">{esc(t(lang, "guides_lead"))}</p>{navigation}'
-                f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
+                f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/?type=guides">{esc(t(lang, "content_search_guides"))}</a></div>')
     for key, cards in topics.items():
         body += "\n" + band(
             f'<section class="guide-topic" aria-labelledby="topic-{key}">'
