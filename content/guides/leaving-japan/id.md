@@ -25,6 +25,14 @@ Saat meninggalkan Jepang untuk selamanya, ada langkah yang harus dilakukan sebel
 4. Permohonan ditolak jika saat diterima Anda masih punya alamat di Jepang. Serahkan laporan pindah keluar lebih dulu.
 5. Setelah menerimanya, masa kepesertaan itu tidak dihitung lagi. Jika Anda mungkin menerima pensiun Jepang nanti, pertimbangkan dengan baik.
 6. Jepang punya perjanjian jaminan sosial dengan beberapa negara. Masa kepesertaan bisa digabung dengan negara asal Anda.
+
+## Apakah negara saya punya perjanjian jaminan sosial dengan Jepang?
+1. Perjanjian jaminan sosial punya dua tujuan: Anda tidak membayar iuran pensiun di dua negara sekaligus, dan masa kepesertaan pensiun di kedua negara bisa digabung agar lebih mudah memenuhi syarat menerima pensiun.
+2. Menurut Japan Pension Service, Jepang punya perjanjian yang berlaku dengan 24 negara: Jerman, Inggris, Korea Selatan, Amerika Serikat, Belgia, Prancis, Kanada, Australia, Belanda, Ceko, Spanyol, Irlandia, Brasil, Swiss, Hongaria, India, Luksemburg, Filipina, Slowakia, Tiongkok, Finlandia, Swedia, Italia, dan Austria.
+3. Perjanjian dengan Inggris, Korea Selatan, Tiongkok, dan Italia hanya untuk mencegah iuran ganda. Masa kepesertaan tidak digabung.
+4. Vietnam, Indonesia, dan Myanmar tidak ada dalam daftar ini.
+5. Jika negara Anda ada dalam daftar, tanyakan ke Japan Pension Service sebelum mengajukan Pembayaran Penarikan Sekaligus. Masa yang sudah dikembalikan uangnya tidak bisa digabung nanti.
 +++ links
+- [Perjanjian jaminan sosial (Japan Pension Service, bahasa Jepang)](https://www.nenkin.go.jp/service/shaho-kyotei/shaho.html)
 - [Pembayaran Penarikan Sekaligus (Japan Pension Service)](https://www.nenkin.go.jp/shinsei/jukyu/sonota-kyufu/20150406.html)
 - [Buku panduan hidup dan bekerja, Bab 1, 7, dan 8 (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

@@ -25,6 +25,14 @@ Khi rời Nhật Bản hẳn, có những việc phải làm trước khi đi v�
 4. Đơn sẽ bị từ chối nếu khi đơn đến bạn vẫn còn địa chỉ ở Nhật. Hãy nộp thông báo chuyển đi trước.
 5. Sau khi nhận, các thời gian tham gia đó không còn được tính. Nếu sau này có thể nhận lương hưu Nhật, hãy cân nhắc kỹ.
 6. Nhật Bản có hiệp định an sinh xã hội với một số nước. Thời gian tham gia có thể được cộng với nước bạn.
+
+## Nước tôi có hiệp định an sinh xã hội với Nhật không?
+1. Hiệp định an sinh xã hội có hai mục đích: không phải đóng bảo hiểm hưu trí ở cả hai nước cùng lúc, và cộng thời gian tham gia hưu trí ở hai nước để dễ đủ điều kiện nhận lương hưu.
+2. Theo Cơ quan Hưu trí Nhật Bản, Nhật có hiệp định đang có hiệu lực với 24 nước: Đức, Anh, Hàn Quốc, Mỹ, Bỉ, Pháp, Canada, Úc, Hà Lan, Séc, Tây Ban Nha, Ireland, Brazil, Thụy Sĩ, Hungary, Ấn Độ, Luxembourg, Philippines, Slovakia, Trung Quốc, Phần Lan, Thụy Điển, Ý và Áo.
+3. Hiệp định với Anh, Hàn Quốc, Trung Quốc và Ý chỉ để tránh đóng bảo hiểm hai lần. Thời gian tham gia không được cộng lại.
+4. Việt Nam, Indonesia và Myanmar không có trong danh sách này.
+5. Nếu nước bạn có trong danh sách, hãy hỏi Cơ quan Hưu trí Nhật Bản trước khi xin khoản trợ cấp một lần khi rút khỏi chế độ. Thời gian đã được hoàn tiền sẽ không thể cộng lại sau này.
 +++ links
+- [Hiệp định an sinh xã hội (Cơ quan Hưu trí Nhật Bản, tiếng Nhật)](https://www.nenkin.go.jp/service/shaho-kyotei/shaho.html)
 - [Khoản hoàn trả lương hưu một lần (Cơ quan Lương hưu Nhật Bản)](https://www.nenkin.go.jp/shinsei/jukyu/sonota-kyufu/20150406.html)
 - [Sổ tay sinh hoạt và làm việc, Chương 1, 7 và 8 (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
