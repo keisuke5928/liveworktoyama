@@ -1325,7 +1325,13 @@ def build_job_search(lang):
             L[pre + v] = t(lang, pre + v)
     cats = ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]
     opt = lambda vals, pre: "".join(f'<option value="{v}">{esc(t(lang, pre + v))}</option>' for v in vals)
-    pays = "".join(f'<option value="{v}">{fmt_yen(v)}</option>' for v in (180000, 200000, 220000, 250000, 300000))
+    monthly_pays = "".join(f'<option value="{v}">{fmt_yen(v)}</option>' for v in (180000, 200000, 220000, 250000, 300000))
+    hourly_pays = "".join(
+        f'<option value="hour-{v}">{esc(t(lang, "pay_hour", x=fmt_yen(v)))}</option>'
+        for v in (1100, 1150, 1200, 1300, 1500, 1800)
+    )
+    pays = (f'<optgroup label="{esc(t(lang, "f_pay_hour"))}">{hourly_pays}</optgroup>'
+            f'<optgroup label="{esc(t(lang, "f_pay_month"))}">{monthly_pays}</optgroup>')
     checks = "".join(f'<label class="chk"><input type="checkbox" name="{k}" value="1"> {esc(t(lang, "opt_" + k))}</label>'
                      for k in ("housing", "nolicense", "noqual", "hol120", "bonus", "foreign", "official", "new", "saved"))
     form = (f'<form id="jobsearch" class="card sform" action="" method="get">'
@@ -1334,7 +1340,7 @@ def build_job_search(lang):
             f'<label>{esc(t(lang, "f_emp"))}<select name="emp"><option value="">{esc(t(lang, "any"))}</option>{opt(EMPLOYMENT_TYPES, "emp_")}</select></label>'
             f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "any"))}</option>{opt(REGION_ORDER, "region_")}</select></label>'
             f'<label>{esc(t(lang, "f_pay"))}<select name="pay"><option value="">{esc(t(lang, "any"))}</option>{pays}</select></label>'
-            f'<label>{esc(t(lang, "f_sort"))}<select name="sort"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label></div>'
+            f'<label>{esc(t(lang, "f_sort"))}<select name="sort"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hourly">{esc(t(lang, "sort_hourly"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label></div>'
             f'<fieldset><legend>{esc(t(lang, "f_options"))}</legend>{checks}</fieldset>'
             f'<p class="note">{esc(t(lang, "job_qualification_filter_note"))}</p>'
             f'<div class="btns"><button type="reset" class="btn sm ghost">{esc(t(lang, "reset"))}</button></div></form>')

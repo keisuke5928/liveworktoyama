@@ -232,6 +232,11 @@ try {
     { ...job, id: 'newest', k: 'a', t: { en: 'Latest' }, pub: '2026-11-28', hol: 110 },
     { ...job, id: 'highest-pay', k: 'a', t: { en: 'Higher pay' }, p: { min: 3000000, per: 'year' }, hol: 100 },
     { ...job, id: 'most-days', k: 'a', t: { en: 'More days off' }, hol: 130 },
+    { ...job, id: 'hourly-low', k: 'a', m: 'part_time', t: { en: 'Below threshold' }, p: { per: 'hour', min: 1150, max: 1800 } },
+    { ...job, id: 'hourly-exact', k: 'a', m: 'part_time', t: { en: 'At threshold' }, p: { per: 'hour', min: 1200, max: 1700 } },
+    { ...job, id: 'hourly-high', k: 'a', m: 'part_time', t: { en: 'Higher minimum' }, p: { per: 'hour', min: 1400, max: 1500 } },
+    { ...job, id: 'hourly-max-only', k: 'a', m: 'part_time', t: { en: 'Maximum only' }, p: { per: 'hour', max: 2000 } },
+    { ...job, id: 'daily', k: 'a', m: 'part_time', t: { en: 'Daily pay' }, p: { per: 'day', min: 8000 } },
   ] }));
   await sortPage.goto(BASE + '/en/jobs/search/');
   const titles = sortPage.locator('#jresults article h3');
@@ -254,6 +259,25 @@ try {
   await sortPage.locator('#jobsearch [name="kw"]').fill('toyama　latest company');
   if (JSON.stringify(await titles.allTextContents()) !== JSON.stringify(['Latest'])) {
     problems.push('job search: separate keywords must match across listing fields');
+  }
+  await sortPage.goto(BASE + '/en/jobs/search/?emp=part_time&pay=hour-1200&sort=hourly');
+  await titles.first().waitFor();
+  const wageFilter = sortPage.locator('#jobsearch select[name="pay"]');
+  if (await wageFilter.inputValue() !== 'hour-1200' ||
+      JSON.stringify(await titles.allTextContents()) !== JSON.stringify(['Higher minimum', 'At threshold'])) {
+    problems.push('job search: hourly filters and sorting must use the stated minimum and preserve employment filters');
+  }
+  await sortPage.reload();
+  await titles.first().waitFor();
+  if (new URL(sortPage.url()).searchParams.get('pay') !== 'hour-1200' ||
+      await sortPage.locator('header .lang a[data-lang="vi"]').evaluate(link => new URL(link.href).searchParams.get('pay')) !== 'hour-1200') {
+    problems.push('job search: the hourly threshold must survive reload and language switching');
+  }
+  await sortPage.goto(BASE + '/en/jobs/search/?pay=220000');
+  await titles.first().waitFor();
+  if (await wageFilter.inputValue() !== '220000' ||
+      JSON.stringify(await titles.allTextContents()) !== JSON.stringify(['Higher pay'])) {
+    problems.push('job search: numeric monthly filter links must keep their previous behavior');
   }
 } catch (error) {
   problems.push(`job search sort: ${error.message}`);
