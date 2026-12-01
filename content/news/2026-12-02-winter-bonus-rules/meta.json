@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "category": "work",
+  "region": "japan",
+  "image": "/img/news/2026-12-02-winter-bonus-rules.png",
+  "scene": "work",
+  "og_title": ["No winter bonus?", "Check your contract first"],
+  "og_sub": "ふゆの ボーナスは けいやくしょを みて",
+  "easy_summary": "ボーナスは ほうりつで きまって いません。けいやくしょや しゅうぎょうきそくに かいて あるか みましょう。ボーナスからも ほけんりょうと ぜいきんが ひかれます。",
+  "sources": [
+    {"name": {"en": "e-Gov Laws (Ministry of Internal Affairs)", "ja": "e-Gov法令検索（総務省）", "easy": "ほうりつの サイト（e-Gov）", "vi": "e-Gov tra cứu luật (Bộ Nội vụ và Truyền thông)", "id": "e-Gov pencarian hukum (Kementerian Dalam Negeri dan Komunikasi)"},
+     "date": "2026-12-02",
+     "note": {"en": "Labour Standards Act, Article 89 (work rules), checked 2 Dec 2026", "ja": "労働基準法 第89条（就業規則）（2026年12月2日確認）", "easy": "ろうどう きじゅんほう 89じょう", "vi": "Luật Tiêu chuẩn Lao động, Điều 89 (nội quy lao động), kiểm tra 2/12/2026", "id": "UU Standar Ketenagakerjaan, Pasal 89 (peraturan kerja), dicek 2 Des 2026"},
+     "url": "https://laws.e-gov.go.jp/law/322AC0000000049"},
+    {"name": {"en": "Japan Pension Service", "ja": "日本年金機構", "easy": "にほん ねんきん きこう", "vi": "Cơ quan Hưu trí Nhật Bản", "id": "Badan Pensiun Jepang"},
+     "date": "2026-12-02",
+     "note": {"en": "How insurance premiums on bonuses are calculated (FAQ), checked 2 Dec 2026", "ja": "賞与にかかる保険料はどのように計算するのですか（2026年12月2日確認）", "easy": "ボーナスの ほけんりょう", "vi": "Cách tính phí bảo hiểm trên tiền thưởng (Hỏi đáp), kiểm tra 2/12/2026", "id": "Cara menghitung iuran asuransi dari bonus (FAQ), dicek 2 Des 2026"},
+     "url": "https://www.nenkin.go.jp/section/faq/kounen/hokenryo/shoyokeisan.html"},
+    {"name": {"en": "Ministry of Health, Labour and Welfare", "ja": "厚生労働省", "easy": "こうせいろうどうしょう", "vi": "Bộ Y tế, Lao động và Phúc lợi", "id": "Kementerian Kesehatan, Ketenagakerjaan dan Kesejahteraan"},
+     "date": "2026-12-02",
+     "note": {"en": "Labour Conditions Hotline, foreign languages", "ja": "労働条件相談ほっとライン 外国語対応", "easy": "ろうどう そうだん ほっとライン", "vi": "Đường dây nóng tư vấn điều kiện lao động", "id": "Hotline Konsultasi Kondisi Kerja"},
+     "url": "https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html"}
+  ],
+  "related": ["pay-slip", "rights-at-work"]
+}
