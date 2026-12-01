@@ -88,6 +88,10 @@
     return h;
   }
   function monthly(j) { var p = j.p || {}; if (p.per === 'month') return p.max || p.min || 0; if (p.per === 'year') return (p.max || p.min || 0) / 12; return 0; }
+  function hourlyMinimum(j) {
+    var pay = j.p || {};
+    return pay.per === 'hour' ? Number(pay.min) || 0 : 0;
+  }
   function apply() {
     var q = new FormData(form), get = function (k) { return q.get(k) || ''; };
     var query = syncLanguageLinks(q);
@@ -95,7 +99,10 @@
     if (!ready) return;
     var kw = get('kw').trim().toLowerCase();
     var terms = kw ? kw.split(/\s+/) : [];
-    var cat = get('cat'), emp = get('emp'), city = get('city'), pmin = +get('pay') || 0;
+    var cat = get('cat'), emp = get('emp'), city = get('city');
+    var payFilter = get('pay');
+    var pmin = Number(payFilter) || 0;
+    var hourlyThreshold = payFilter.startsWith('hour-') ? Number(payFilter.slice(5)) : 0;
     var savedOnly = get('saved');
     var sv = saved(), week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
     list = all.filter(function (j) {
@@ -103,6 +110,7 @@
       if (emp && j.m !== emp) return false;
       if (city && j.r !== city) return false;
       if (pmin && monthly(j) < pmin) return false;
+      if (hourlyThreshold && hourlyMinimum(j) < hourlyThreshold) return false;
       if (get('housing') && !j.hs) return false;
       if (get('nolicense') && j.nd !== true && j.nq !== true) return false;
       if (get('noqual') && j.nq !== true) return false;
@@ -124,6 +132,7 @@
       if (!s && a.k !== b.k) return a.k === 'c' ? -1 : 1;
       var newest = (b.pub || '').localeCompare(a.pub || '');
       if (s === 'pay') return monthly(b) - monthly(a) || newest;
+      if (s === 'hourly') return hourlyMinimum(b) - hourlyMinimum(a) || newest;
       if (s === 'hol') return (b.hol || 0) - (a.hol || 0) || newest;
       return newest;
     });
