@@ -54,5 +54,12 @@
   },
   "first_listed": "2026-11-26",
   "checked": "2026-11-26",
-  "paid": false
+  "paid": false,
+  "why": {
+    "en": "A typical Toyama factory job with clear tasks: moulding plastic parts for vehicles and construction machines, removing burrs and checking quality. The posting gives an age range of 18 to 35 and needs a car driving licence.",
+    "easy": "とやまに おおい こうじょうの しごと。くるまの ぶひんを つくります。しごとの ないようが わかりやすいです。18〜35さい、くるまの めんきょが いります。",
+    "ja": "富山に多い製造の仕事で、内容（車両・建設機械の樹脂部品の成形、バリ取り、品質確認）がはっきりしています。求人では18〜35歳、普通自動車免許が必要です。",
+    "vi": "Công việc nhà máy điển hình ở Toyama, nội dung rõ ràng: đúc linh kiện nhựa cho xe và máy xây dựng, bỏ bavia và kiểm tra chất lượng. Tin ghi độ tuổi 18–35 và cần bằng lái ô tô.",
+    "id": "Pekerjaan pabrik khas Toyama dengan tugas yang jelas: mencetak komponen plastik untuk kendaraan dan alat berat, membuang bram, dan cek kualitas. Lowongan menyebut usia 18–35 dan perlu SIM mobil."
+  }
 }

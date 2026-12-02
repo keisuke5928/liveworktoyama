@@ -66,5 +66,12 @@
   "vi": "1. Không cần kinh nghiệm, có nhân viên lâu năm hướng dẫn kèm cặp.\n2. Làm việc cùng y tá, cùng trao đổi về chăm sóc bệnh nhân.\n3. Hầu như không làm thêm giờ (theo bệnh viện).\n4. Được cấp đồng phục và giặt miễn phí. Bãi đỗ xe có hệ thống làm tan tuyết.\n5. Hỗ trợ lấy chứng chỉ. Tin Hello Work ghi có nhà ở cho người độc thân và gia đình.",
   "id": "1. Tidak perlu pengalaman, ada staf berpengalaman yang mengajari satu per satu.\n2. Bekerja bersama perawat dan berdiskusi tentang perawatan pasien.\n3. Hampir tidak ada lembur (menurut rumah sakit).\n4. Seragam disediakan dan dicucikan. Parkir dengan sistem pencair salju.\n5. Dukungan untuk mendapat sertifikat. Lowongan Hello Work menyebut ada perumahan untuk lajang dan keluarga."
  },
- "paid": false
+ "paid": false,
+ "why": {
+  "en": "Good for beginners: no experience needed with one-to-one training, the hospital says there is very little overtime, and the Hello Work posting lists housing for singles and families.",
+  "easy": "はじめての ひとにも。けいけんが なくても 1たい1で おしえて もらえます。ざんぎょうは ほとんど ありません。すむ ところも あります（ハローワーク）。",
+  "ja": "未経験でもマンツーマンで教わることができ、病院の採用ページでは残業はほとんどないとされています。ハローワークの求人票には単身用・世帯用の住宅ありと書かれていて、初めての人にも始めやすい仕事です。",
+  "vi": "Phù hợp cho người mới: không cần kinh nghiệm, có người hướng dẫn kèm cặp, bệnh viện cho biết hầu như không làm thêm giờ, và tin Hello Work ghi có nhà ở cho người độc thân và gia đình.",
+  "id": "Cocok untuk pemula: tanpa pengalaman dengan pelatihan satu per satu, rumah sakit menyebut hampir tidak ada lembur, dan lowongan Hello Work mencantumkan perumahan untuk lajang dan keluarga."
+ }
 }

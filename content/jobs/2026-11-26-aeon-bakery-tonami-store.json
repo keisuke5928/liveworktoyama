@@ -54,5 +54,12 @@
   },
   "first_listed": "2026-11-26",
   "checked": "2026-11-26",
-  "paid": false
+  "paid": false,
+  "why": {
+    "en": "A step up for people with bakery experience: the posting says you can become store manager after about 6 months to 1 year.",
+    "easy": "パンを つくった ことが ある ひとに。6かげつ〜1ねんで てんちょうに なれると かいて あります。",
+    "ja": "パンづくりの経験がある人のステップアップに。求人では半年〜1年後に店長になる道が示されています。",
+    "vi": "Bước tiến cho người có kinh nghiệm làm bánh: tin tuyển dụng ghi có thể trở thành cửa hàng trưởng sau khoảng 6 tháng đến 1 năm.",
+    "id": "Langkah maju bagi yang berpengalaman membuat roti: lowongan menyebut bisa menjadi manajer toko setelah sekitar 6 bulan sampai 1 tahun."
+  }
 }

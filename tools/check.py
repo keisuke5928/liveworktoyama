@@ -156,6 +156,11 @@ for f in sorted((ROOT / "content/jobs").glob("*.json")) if (ROOT / "content/jobs
         for lang in LANGS:
             if not j["title"].get(lang) and lang not in ("easy",):
                 problems.append(f"jobs/{f.name}: title missing for {lang}")
+    if j.get("status") == "open":  # every featured job says why it is featured, in all languages (owner request 2026-12-02)
+        why = j.get("why") if isinstance(j.get("why"), dict) else {}
+        for lang in LANGS:
+            if not why.get(lang):
+                problems.append(f"jobs/{f.name}: 'why' (reason it is featured) missing for {lang}")
     if j.get("pay") and j["pay"].get("per") not in ("month", "hour", "year", "day"):
         problems.append(f"jobs/{f.name}: pay.per must be month/hour/year/day")
 

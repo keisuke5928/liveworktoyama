@@ -73,5 +73,12 @@
   "official_name": {
     "en": "Village Field recruitment page",
     "ja": "ビレッジ・フィールド 採用情報"
+  },
+  "why": {
+    "en": "The company's own recruitment page shows a lot: pay by location, the daily schedule, how bathing help works, and part-time options. You can picture the job before you apply.",
+    "easy": "かいしゃの さいようの ページに、きゅうりょう、1にちの ながれ、パートの はたらきかたが くわしく かいて あります。",
+    "ja": "企業の採用ページに、拠点ごとの給与、1日の流れ、入浴介助のやり方、パートの働き方まで詳しく書かれていて、応募の前に仕事をイメージしやすい求人です。",
+    "vi": "Trang tuyển dụng của công ty ghi rất chi tiết: lương theo từng cơ sở, lịch trình trong ngày, cách hỗ trợ tắm, và lựa chọn bán thời gian. Bạn có thể hình dung công việc trước khi ứng tuyển.",
+    "id": "Halaman rekrutmen perusahaan menjelaskan banyak hal: gaji per lokasi, jadwal harian, cara membantu mandi, dan pilihan paruh waktu. Anda bisa membayangkan pekerjaannya sebelum melamar."
   }
 }

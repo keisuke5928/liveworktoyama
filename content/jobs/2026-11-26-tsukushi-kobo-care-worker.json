@@ -54,5 +54,12 @@
   },
   "first_listed": "2026-11-26",
   "checked": "2026-11-26",
-  "paid": false
+  "paid": false,
+  "why": {
+    "en": "For people who already hold the Certified Care Worker (kaigo fukushishi) qualification and a car driving licence: day-service care for children and adults with disabilities.",
+    "easy": "かいごふくしし の しかくと くるまの めんきょが ある ひとへ。しょうがいが ある ひとの デイサービスの しごとです。",
+    "ja": "介護福祉士の資格と普通自動車免許をすでに持っている人向け。障害のある子どもや大人のデイサービスで、資格を生かせる仕事です。",
+    "vi": "Dành cho người đã có chứng chỉ Kaigo Fukushishi (chuyên viên chăm sóc) và bằng lái ô tô: chăm sóc tại dịch vụ ban ngày cho trẻ em và người lớn khuyết tật.",
+    "id": "Untuk yang sudah punya kualifikasi Kaigo Fukushishi (perawat lansia bersertifikat) dan SIM mobil: perawatan di layanan harian untuk anak dan dewasa penyandang disabilitas."
+  }
 }
