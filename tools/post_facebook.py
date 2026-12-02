@@ -22,6 +22,7 @@ LOG = ROOT / "content/social/facebook.json"
 STAGE = ROOT / "static/reels"  # <id>-fb.jpg is put here by post_instagram.py --stage
 API = "https://graph.facebook.com/v27.0"
 SITE = "https://liveworktoyama.com"
+UTM = "?utm_source=facebook&utm_medium=social"  # so GA4 can tell readers who came from our Facebook posts
 
 
 def read_doc(path):
@@ -48,9 +49,9 @@ def message(news_id):
     flags = {"vi": "🇻🇳", "id": "🇮🇩", "easy": "🇯🇵"}
     # Each language gets its own link, so readers land on the page in their language.
     for l, doc in other.items():
-        lines += [f"{flags[l]} {doc['title']}", f"👉 {SITE}/{l}/news/{news_id}/", ""]
+        lines += [f"{flags[l]} {doc['title']}", f"👉 {SITE}/{l}/news/{news_id}/{UTM}", ""]
     lines += ["🇬🇧 English / 5 languages:",
-              f"{SITE}/en/news/{news_id}/", "",
+              f"{SITE}/en/news/{news_id}/{UTM}", "",
               "Private information site, not a public office. For your own visa, ask immigration or a gyoseishoshi.", "",
               "#Toyama #富山 #LiveInJapan #WorkInJapan #NguoiVietTaiNhat #OrangIndonesiaDiJepang"]
     return "\n".join(lines)
@@ -58,7 +59,7 @@ def message(news_id):
 
 def post(news_id, dry):
     msg = message(news_id)
-    link = f"{SITE}/en/news/{news_id}/"
+    link = f"{SITE}/en/news/{news_id}/{UTM}"
     if dry:
         print(f"--- {news_id}\n{msg}\n")
         return None
