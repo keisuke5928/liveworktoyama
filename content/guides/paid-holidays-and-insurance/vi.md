@@ -1,4 +1,4 @@
-title: Nghỉ phép có lương và bảo hiểm
+title: Nghỉ phép có lương, bảo hiểm y tế và tai nạn lao động: quyền của tôi là gì?
 description: Nghỉ phép có lương (yukyu), bảo hiểm y tế, bảo hiểm tai nạn lao động (rosai) và trợ cấp thất nghiệp ở Nhật, giải thích đơn giản cho người lao động nước ngoài ở Toyama.
 ---
 ## Tôi được nghỉ phép có lương bao nhiêu ngày?

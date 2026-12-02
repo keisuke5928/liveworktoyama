@@ -1,4 +1,4 @@
-title: Paid holidays and insurance
+title: Paid holidays, health insurance and work injury: what are my rights?
 description: Paid holidays (yukyu), health insurance, work injury insurance (rosai) and unemployment benefits in Japan, explained simply for foreign workers in Toyama.
 ---
 ## How many paid holidays do I get?

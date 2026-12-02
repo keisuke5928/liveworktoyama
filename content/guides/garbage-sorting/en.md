@@ -1,4 +1,4 @@
-title: Garbage sorting
+title: How do I sort and put out garbage in Toyama?
 description: How to sort and put out garbage in Toyama: rules in Toyama City and Takaoka (bags, times, guides in your language), common garbage types, large items and what to do when you move.
 ---
 Garbage rules are one of the biggest causes of trouble with neighbors. Every city in Toyama has its own rules, bags and calendar.
