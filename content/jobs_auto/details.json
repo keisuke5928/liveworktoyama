@@ -12565,5 +12565,41 @@
 "employees": 15,
 "founded": "1979",
 "website": ""
+},
+"jg-16010-24613561": {
+"quals": [],
+"age": "〜35歳",
+"holidays": 110,
+"weekly2": "その他",
+"overtime": 5,
+"bonus": null,
+"raise": true,
+"commute": true,
+"housing": "",
+"social_ins": true,
+"foreign_text": false,
+"jlpt": "",
+"employees": 321,
+"founded": "1950",
+"website": "https://www.juzen-chem.co.jp"
+},
+"jg-16040-05204161": {
+"quals": [
+"nurse"
+],
+"age": "〜62歳",
+"holidays": 130,
+"weekly2": "その他",
+"overtime": 4,
+"bonus": 4.0,
+"raise": true,
+"commute": true,
+"housing": "なし",
+"social_ins": true,
+"foreign_text": false,
+"jlpt": "",
+"employees": 174,
+"founded": "2001",
+"website": "https://www.kaiboufukushi.com/"
 }
 }
