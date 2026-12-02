@@ -54,5 +54,12 @@
   },
   "first_listed": "2026-11-26",
   "checked": "2026-11-26",
-  "paid": false
+  "paid": false,
+  "why": {
+    "en": "No experience needed: the company trains beginners, and you can learn cutting, assembly, welding and welding-robot work. A car driving licence is required.",
+    "easy": "けいけんが なくても だいじょうぶ。おしえて もらえます。ようせつや ロボットの しごとを おぼえられます。くるまの めんきょが いります。",
+    "ja": "未経験可で、初めての人には指導があります。切断・組立・溶接、溶接ロボットの操作を身につけられる製造の仕事です（普通自動車免許が必要）。",
+    "vi": "Không cần kinh nghiệm: công ty hướng dẫn người mới, bạn có thể học cắt, lắp ráp, hàn và vận hành robot hàn. Cần bằng lái ô tô.",
+    "id": "Tanpa pengalaman: perusahaan melatih pemula, dan Anda bisa belajar memotong, merakit, mengelas, dan mengoperasikan robot las. Perlu SIM mobil."
+  }
 }

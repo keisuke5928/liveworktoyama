@@ -54,5 +54,12 @@
   },
   "first_listed": "2026-11-26",
   "checked": "2026-11-26",
-  "paid": false
+  "paid": false,
+  "why": {
+    "en": "A hotel job that says its Japanese requirement clearly (JLPT N2 or higher for foreign applicants), so you know before you apply. Staff for a new opening start together.",
+    "easy": "ホテルの しごと。がいこくじんは にほんご N2 いじょうと はっきり かいて あります。あたらしい ホテルで みんな いっしょに はじめます。",
+    "ja": "日本語の条件（外国籍の方はN2以上）が求人にはっきり書かれているので、応募の前に判断できるホテルの仕事です。オープニングスタッフなので、みんな同じスタートです。",
+    "vi": "Công việc khách sạn ghi rõ yêu cầu tiếng Nhật (người nước ngoài từ N2 trở lên), nên bạn biết trước khi ứng tuyển. Là nhân viên khai trương nên mọi người cùng bắt đầu.",
+    "id": "Pekerjaan hotel yang menulis syarat bahasa Jepang dengan jelas (N2 ke atas untuk pelamar asing), jadi Anda tahu sebelum melamar. Staf pembukaan, semua mulai bersama."
+  }
 }

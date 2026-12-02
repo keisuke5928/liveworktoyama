@@ -607,7 +607,8 @@ def build_home(lang):
             pay = pick(x["pay_text"], lang) if x.get("pay_text") else ""
             feat += (f'<a class="card jmini" href="/{lang}/jobs/#{esc(x["id"])}"><span class="tag">{esc(t(lang, "job_cat_" + x.get("category", "other")))}</span>'
                      f'<b>{esc(pick(x["title"], lang))}</b><span class="note">{esc(pick(x["employer"], lang))} · {esc(t(lang, "region_" + x["region"]))}</span>'
-                     + (f'<span class="note">{esc(pay)}</span>' if pay else "") + '</a>')
+                     + (f'<span class="note">{esc(pay)}</span>' if pay else "")
+                     + (f'<span class="note why">{esc(t(lang, "job_why"))} {esc(pick(x["why"], lang))}</span>' if x.get("why") else "") + '</a>')
         jobs = (f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_jobs"))}</h2><a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))} →</a></div>'
                 f'<h3>{esc(t(lang, "home_by_cat"))}</h3><div class="chips">{cats}</div>'
                 f'<h3>{esc(t(lang, "home_by_city"))}</h3><div class="chips">{cities}</div>'
@@ -1148,7 +1149,8 @@ def job_card(j, lang):
     src = esc(pick(j["source_name"], lang))
     rows.append((t(lang, "job_checked"), f'{fmt_date(j["checked"], lang)} · {esc(t(lang, "job_source"))}: {src}'))
     dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in rows)
-    summary = f'<p>{esc(pick(j["summary"], lang))}</p>' if j.get("summary") else ""
+    summary = (f'<p class="why"><b>{esc(t(lang, "job_why"))}</b> {esc(pick(j["why"], lang))}</p>' if j.get("why") else "")
+    summary += f'<p>{esc(pick(j["summary"], lang))}</p>' if j.get("summary") else ""
     if j.get("points"):
         summary += f'<details class="pts"><summary>{esc(t(lang, "job_points"))}</summary><div>{md(pick(j["points"], lang))}</div></details>'
     return (
