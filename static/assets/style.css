@@ -198,7 +198,7 @@ details.lang .short{display:none}
 .home-job-jump{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 6px;font-weight:700}
 @media (max-width:700px){
   .home-page .scene.slim{height:60px}
-  .home-page .hphoto img{height:60px;object-position:50% 22%}
+  .home-page .hphoto img{height:140px;object-position:50% 8%}
   .home-page .hphoto figcaption{display:none}
   .home-hero{padding-block:18px 22px}
   .hero-intro .kicker{margin-bottom:6px}

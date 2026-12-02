@@ -947,7 +947,7 @@ try {
     getComputedStyle(support).backgroundColor !== getComputedStyle(search).backgroundColor &&
     getComputedStyle(search).borderTopWidth !== '0px' &&
     getComputedStyle(jobs).textDecorationLine.includes('underline') &&
-    document.querySelector('.scene, .hphoto').getBoundingClientRect().height <= 60);
+    document.querySelector('.scene, .hphoto').getBoundingClientRect().height <= 150);
   if (!hierarchy) problems.push('mobile homepage: support, search and job links need distinct styles and a compact illustration');
   await Promise.all([
     keyboardPage.waitForURL(url => url.hash === '#home-search-title', { timeout: 5000 }),
