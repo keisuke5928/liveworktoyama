@@ -198,6 +198,8 @@ details.lang .short{display:none}
 .home-job-jump{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 6px;font-weight:700}
 @media (max-width:700px){
   .home-page .scene.slim{height:60px}
+  .home-page .hphoto img{height:60px;object-position:50% 22%}
+  .home-page .hphoto figcaption{display:none}
   .home-hero{padding-block:18px 22px}
   .hero-intro .kicker{margin-bottom:6px}
 }
@@ -312,3 +314,6 @@ footer nav a{min-height:44px}
 .job .why{margin:8px 0;padding:10px 14px;border-radius:10px;background:var(--bayf);font-size:15px}
 .job .why b{color:var(--grn)}
 .jmini .why{display:block;margin-top:4px}
+.hphoto{position:relative;margin:0;background:var(--bayf)}
+.hphoto img{display:block;width:100%;height:clamp(170px,26vw,330px);object-fit:cover;object-position:50% 30%}
+.hphoto figcaption{position:absolute;right:max(8px,env(safe-area-inset-right,0px));bottom:6px;font-size:11px;line-height:1.4;color:#fff;background:rgba(0,0,0,.45);padding:1px 8px;border-radius:8px}
