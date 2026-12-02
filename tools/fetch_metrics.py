@@ -90,7 +90,7 @@ def main():
     for days in (7, 28):
         k = f"last{days}d"
         r = {}
-        r["totals"] = ga(s, prop, days, [], ["activeUsers", "newUsers", "sessions", "screenPageViews", "engagementRate", "averageSessionDuration"], limit=1,
+        r["totals"] = ga(s, prop, days, [], ["activeUsers", "newUsers", "sessions", "engagedSessions", "screenPageViews", "engagementRate", "averageSessionDuration"], limit=1,
                          order={"metric": {"metricName": "sessions"}, "desc": True})
         pages = ga(s, prop, days, ["pagePath"], ["screenPageViews", "activeUsers", "userEngagementDuration", "engagementRate"], limit=200)
         r["pages"] = pages[:60] if isinstance(pages, list) else pages
@@ -101,7 +101,8 @@ def main():
                 by[l] = by.get(l, 0) + p["screenPageViews"]
             r["views_by_language"] = by
         r["landing_pages"] = ga(s, prop, days, ["landingPage"], ["sessions", "engagementRate", "averageSessionDuration"], limit=40)
-        r["channels"] = ga(s, prop, days, ["sessionDefaultChannelGroup"], ["sessions", "engagementRate"], limit=20)
+        r["channels"] = ga(s, prop, days, ["sessionDefaultChannelGroup"], ["sessions", "engagedSessions", "engagementRate"], limit=20)
+        r["sources"] = ga(s, prop, days, ["sessionSource", "sessionMedium"], ["sessions", "engagedSessions"], limit=20)
         r["devices"] = ga(s, prop, days, ["deviceCategory"], ["sessions", "engagementRate"], limit=5)
         r["countries"] = ga(s, prop, days, ["country"], ["activeUsers"], limit=20)
         r["browser_languages"] = ga(s, prop, days, ["language"], ["activeUsers"], limit=20)

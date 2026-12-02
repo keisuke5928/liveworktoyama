@@ -33,7 +33,7 @@ def main():
     rows = []
     for key, label in (("last7d", "7日"), ("last28d", "28日")):
         t = m[key]["totals"][0] if isinstance(m[key]["totals"], list) and m[key]["totals"] else {}
-        rows.append({"period": label, "users": t.get("activeUsers", 0), "new_users": t.get("newUsers", 0), "sessions": t.get("sessions", 0),
+        rows.append({"period": label, "users": t.get("activeUsers", 0), "new_users": t.get("newUsers", 0), "sessions": t.get("sessions", 0), "engaged_sessions": t.get("engagedSessions", 0),
                      "pageviews": t.get("screenPageViews", 0), "engagement_rate": t.get("engagementRate", 0),
                      "avg_session_sec": round(t.get("averageSessionDuration", 0))})
     save("traffic", rows, src)
@@ -46,7 +46,7 @@ def main():
                    for p in (r28["pages"] if isinstance(r28["pages"], list) else [])[:20]], src + " (last 28 days)")
     # 4. language, channels, devices, countries
     save("languages", sorted([{"language": k, "views": v} for k, v in r28.get("views_by_language", {}).items()], key=lambda x: -x["views"]), src + " (last 28 days, by URL)")
-    save("channels", [{"channel": c["sessionDefaultChannelGroup"], "sessions": c["sessions"], "engagement_rate": c["engagementRate"]}
+    save("channels", [{"channel": c["sessionDefaultChannelGroup"], "sessions": c["sessions"], "engaged_sessions": c.get("engagedSessions", 0), "engagement_rate": c["engagementRate"]}
                       for c in r28["channels"]] if isinstance(r28["channels"], list) else [], src + " (last 28 days)")
     save("devices", [{"device": c["deviceCategory"], "sessions": c["sessions"]} for c in r28["devices"]] if isinstance(r28["devices"], list) else [], src + " (last 28 days)")
     save("countries", [{"country": c["country"], "users": c["activeUsers"]} for c in r28["countries"][:10]] if isinstance(r28["countries"], list) else [], src + " (last 28 days)")
