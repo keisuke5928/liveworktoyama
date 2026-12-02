@@ -1,4 +1,4 @@
-title: Mendapatkan ponsel dan SIM
+title: Bagaimana cara mendapatkan ponsel atau SIM di Jepang?
 description: Cara membuat kontrak ponsel atau kartu SIM di Jepang: dokumen yang diperlukan, cara memilih paket, dan aturan agar tidak terkena masalah.
 ---
 ## Apa yang saya perlukan untuk kontrak ponsel?

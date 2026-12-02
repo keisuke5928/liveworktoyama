@@ -1,4 +1,4 @@
-title: Getting a phone and SIM
+title: How do I get a phone or SIM card in Japan?
 description: How to get a phone contract or SIM card in Japan: what documents you need, how to choose a plan, and rules to follow so you do not get into trouble.
 ---
 ## What do I need to get a phone contract?

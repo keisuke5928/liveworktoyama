@@ -469,7 +469,11 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
         config = "" if gid.startswith("GTM-") else (
             "(function(){var o={};try{var r=JSON.parse(sessionStorage.getItem('lwt-ref')||'null');sessionStorage.removeItem('lwt-ref');"
             "if(r&&r.r&&Date.now()-r.t<30000)o.page_referrer=r.r}catch(e){}"
-            f"gtag('config','{gid}',o);}})();")
+            # Send the first hit only once the page is really shown: Facebook/Instagram in-app browsers and
+            # browsers' prerender load pages in the background, which counted as 0-second visits (2026-12-02).
+            f"var go=function(){{gtag('config','{gid}',o)}};if(document.visibilityState==='visible')go();"
+            "else{var h=function(){if(document.visibilityState==='visible'){document.removeEventListener('visibilitychange',h);go()}};"
+            "document.addEventListener('visibilitychange',h)}})();")
         lines.append(
             f'<script async src="https://www.googletagmanager.com/{loader}?id={gid}"></script>\n'
             f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());{config}</script>"
