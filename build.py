@@ -492,13 +492,13 @@ def write(path, content):
 
 
 def page(lang, path, title, desc, body, *, section=None, alternates=None, og_image=None, og_type="website",
-         jsonld=(), slim=True, ja_only=False, xdefault=None, lastmod=None, sitemap=True):
+         jsonld=(), slim=True, ja_only=False, xdefault=None, lastmod=None, sitemap=True, banner=None):
     alternates = alternates or {lang: path}
     full_title = title if title.endswith(SITE["name"]) else f"{title} | {SITE['name']}"
     doc = head(lang, full_title, desc, path, alternates, og_image, og_type, jsonld, xdefault)
     body_tag = '<body class="home-page">' if section == "home" else "<body>"
     doc += body_tag + "\n" + header(lang, section, alternates, ja_only)
-    doc += scene(lang if not ja_only else "ja", slim) + "\n"
+    doc += (banner or scene(lang if not ja_only else "ja", slim)) + "\n"
     doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer(lang)
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
@@ -527,6 +527,16 @@ def news_title(n, lang):
 
 
 EMPLOYMENT_TYPES = ("full_time", "contract", "part_time", "dispatch")
+
+
+def home_banner(lang):
+    """A real photo of daily life in Toyama at the top of the home page (owner's photo, no text on it)."""
+    src = "/img/photos/home-hero-uchikawa"
+    return (f'<figure class="hphoto"><picture>'
+            f'<source type="image/webp" srcset="{src}-720.webp 720w, {src}-1080.webp 1080w" sizes="100vw">'
+            f'<img src="{src}-1080.jpg" srcset="{src}-720.jpg 720w, {src}-1080.jpg 1080w" sizes="100vw" width="1080" height="500" '
+            f'alt="{esc(t(lang, "home_photo_alt"))}" fetchpriority="high" decoding="async"></picture>'
+            f'<figcaption>{esc(t(lang, "photo_credit"))}: Live &amp; Work Toyama</figcaption></figure>')
 
 
 def build_home(lang):
@@ -643,7 +653,7 @@ def build_home(lang):
         },
     ]
     page(lang, path, f'{SITE["name"]} | {t(lang, "tagline_short")}', t(lang, "home_desc"), body, section="home",
-         alternates=alts(lambda l: f"/{l}/"), jsonld=ld, slim=True, xdefault="/")
+         alternates=alts(lambda l: f"/{l}/"), jsonld=ld, slim=True, xdefault="/", banner=home_banner(lang))
 
 
 def build_news_list(lang):
