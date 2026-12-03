@@ -100,5 +100,14 @@
   "own": true,
   "taken": "2026-11",
   "tall": "content/photos/tall/kaiwomaru-night-owner.jpg"
+ },
+ "toyama-kirari-exterior": {
+  "src": "/img/photos/toyama-kirari-exterior.jpg",
+  "file": "File:TOYAMA KIRARI exterior in the evening ac (1).jpg",
+  "author": "Asturio Cantabrio",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:TOYAMA_KIRARI_exterior_in_the_evening_ac_(1).jpg",
+  "site": "Wikimedia Commons"
  }
 }
