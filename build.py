@@ -657,7 +657,7 @@ def build_home(lang):
         },
     ]
     page(lang, path, f'{SITE["name"]} | {t(lang, "tagline_short")}', t(lang, "home_desc"), body, section="home",
-         alternates=alts(lambda l: f"/{l}/"), jsonld=ld, slim=True, xdefault="/", banner=home_banner(lang))
+         alternates=alts(lambda l: f"/{l}/"), jsonld=ld, slim=True, xdefault="/")
 
 
 def build_news_list(lang):
