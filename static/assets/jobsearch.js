@@ -87,7 +87,13 @@
     h += '<button type="button" class="btn sm ghost save" data-id="' + esc(j.id) + '" aria-pressed="' + sv + '">' + esc(saveLabel(sv)) + '</button></div></article>';
     return h;
   }
-  function monthly(j) { var p = j.p || {}; if (p.per === 'month') return p.max || p.min || 0; if (p.per === 'year') return (p.max || p.min || 0) / 12; return 0; }
+  function monthlyMinimum(j) {
+    var pay = j.p || {};
+    var minimum = Number(pay.min) || 0;
+    if (pay.per === 'month') return minimum;
+    if (pay.per === 'year') return minimum / 12;
+    return 0;
+  }
   function hourlyMinimum(j) {
     var pay = j.p || {};
     return pay.per === 'hour' ? Number(pay.min) || 0 : 0;
@@ -109,7 +115,7 @@
       if (cat && j.c !== cat) return false;
       if (emp && j.m !== emp) return false;
       if (city && j.r !== city) return false;
-      if (pmin && monthly(j) < pmin) return false;
+      if (pmin && monthlyMinimum(j) < pmin) return false;
       if (hourlyThreshold && hourlyMinimum(j) < hourlyThreshold) return false;
       if (get('housing') && !j.hs) return false;
       if (get('nolicense') && j.nd !== true && j.nq !== true) return false;
@@ -131,7 +137,7 @@
     list.sort(function (a, b) {
       if (!s && a.k !== b.k) return a.k === 'c' ? -1 : 1;
       var newest = (b.pub || '').localeCompare(a.pub || '');
-      if (s === 'pay') return monthly(b) - monthly(a) || newest;
+      if (s === 'pay') return monthlyMinimum(b) - monthlyMinimum(a) || newest;
       if (s === 'hourly') return hourlyMinimum(b) - hourlyMinimum(a) || newest;
       if (s === 'hol') return (b.hol || 0) - (a.hol || 0) || newest;
       return newest;
