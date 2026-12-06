@@ -1845,6 +1845,7 @@ def main():
     build_business_column()
     build_ja_page("business", "business")
     build_ja_page("partners", "business")
+    build_ja_page("training-app", "business")
     build_ja_page("about", None)
     build_root()
     build_myanmar()
