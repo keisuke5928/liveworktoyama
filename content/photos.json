@@ -109,5 +109,14 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:TOYAMA_KIRARI_exterior_in_the_evening_ac_(1).jpg",
   "site": "Wikimedia Commons"
+ },
+ "toyama-grand-plaza": {
+  "src": "/img/photos/toyama-grand-plaza.jpg",
+  "file": "File:Sogawa Ferio Grand Plaza.jpg",
+  "author": "Shoyuramen",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sogawa_Ferio_Grand_Plaza.jpg",
+  "site": "Wikimedia Commons"
  }
 }
