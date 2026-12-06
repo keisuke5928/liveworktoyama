@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "updated": "2026-12-06",
+  "category": "work",
+  "region": "japan",
+  "image": "/img/news/2026-12-06-part-time-social-insurance.png",
+  "scene": "work",
+  "og_title": ["Part-time worker?", "Social insurance rules changed"],
+  "og_sub": "パートの しゃかいほけんが かわりました",
+  "easy_summary": "2026ねん 10がつから、パートの ひとが かいしゃの しゃかいほけんに はいる とき、「つき 8.8まんえん いじょう」の じょうけんが なくなりました。しゅう 20じかん いじょう はたらく ひとは、きゅうりょうめいさいを みましょう。",
+  "sources": [
+    {"name": {"en": "Ministry of Health, Labour and Welfare", "ja": "厚生労働省", "easy": "こうせいろうどうしょう", "vi": "Bộ Y tế, Lao động và Phúc lợi", "id": "Kementerian Kesehatan, Ketenagakerjaan dan Kesejahteraan"},
+     "date": "2026-12-06",
+     "note": {"en": "Social insurance expansion site: part-time workers, checked 6 Dec 2026", "ja": "社会保険適用拡大 特設サイト「短時間労働者」（2026年12月6日確認）", "easy": "パートの しゃかいほけん（こうせいろうどうしょう）", "vi": "Trang đặc biệt về mở rộng bảo hiểm xã hội: người làm bán thời gian, kiểm tra 6/12/2026", "id": "Situs khusus perluasan asuransi sosial: pekerja paruh waktu, dicek 6 Des 2026"},
+     "url": "https://www.mhlw.go.jp/tekiyoukakudai/seido/tanjikan/"},
+    {"name": {"en": "Ministry of Health, Labour and Welfare", "ja": "厚生労働省", "easy": "こうせいろうどうしょう", "vi": "Bộ Y tế, Lao động và Phúc lợi", "id": "Kementerian Kesehatan, Ketenagakerjaan dan Kesejahteraan"},
+     "date": "2026-12-06",
+     "note": {"en": "Social insurance expansion site: individual businesses, checked 6 Dec 2026", "ja": "社会保険適用拡大 特設サイト「個人事業所」（2026年12月6日確認）", "easy": "こじんの おみせの しゃかいほけん", "vi": "Trang đặc biệt: cơ sở kinh doanh cá nhân, kiểm tra 6/12/2026", "id": "Situs khusus: usaha perorangan, dicek 6 Des 2026"},
+     "url": "https://www.mhlw.go.jp/tekiyoukakudai/seido/kojinjigyosyo/"},
+    {"name": {"en": "Japan Pension Service", "ja": "日本年金機構", "easy": "にほん ねんきん きこう", "vi": "Cơ quan Hưu trí Nhật Bản", "id": "Badan Pensiun Jepang"},
+     "date": "2026-12-06",
+     "note": {"en": "Hiring foreign employees (updated 3 Aug 2026), checked 6 Dec 2026", "ja": "外国人従業員を雇用したとき（2026年8月3日更新、12月6日確認）", "easy": "がいこくじんの しゃかいほけん", "vi": "Khi tuyển nhân viên người nước ngoài (cập nhật 3/8/2026), kiểm tra 6/12/2026", "id": "Saat mempekerjakan karyawan asing (diperbarui 3 Agu 2026), dicek 6 Des 2026"},
+     "url": "https://www.nenkin.go.jp/service/kounen/tekiyo/hihokensha1/gaikokujinkoyou.html"},
+    {"name": {"en": "Japan Pension Service", "ja": "日本年金機構", "easy": "にほん ねんきん きこう", "vi": "Cơ quan Hưu trí Nhật Bản", "id": "Badan Pensiun Jepang"},
+     "date": "2026-12-06",
+     "note": {"en": "Lump-sum withdrawal payment (updated 1 Apr 2026), checked 6 Dec 2026", "ja": "脱退一時金（2026年4月1日更新、12月6日確認）", "easy": "だったい いちじきん", "vi": "Tiền trợ cấp rút một lần (cập nhật 1/4/2026), kiểm tra 6/12/2026", "id": "Pembayaran sekaligus saat keluar (diperbarui 1 Apr 2026), dicek 6 Des 2026"},
+     "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html"}
+  ],
+  "related": ["paid-holidays-and-insurance", "pay-slip", "leaving-japan"]
+}
