@@ -1,4 +1,4 @@
-title: Opening a bank account
+title: How do I open a bank account in Japan as a foreigner?
 description: How to open a bank account in Toyama as a foreign resident: what to bring, which banks are common, how long it takes, and what you must never do with your account.
 ---
 You need a bank account to receive your salary and pay rent, phone and utility bills.

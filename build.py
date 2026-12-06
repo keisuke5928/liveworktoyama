@@ -471,6 +471,10 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
             "if(r&&r.r&&Date.now()-r.t<30000)o.page_referrer=r.r}catch(e){}"
             # Send the first hit only once the page is really shown: Facebook/Instagram in-app browsers and
             # browsers' prerender load pages in the background, which counted as 0-second visits (2026-12-02).
+            # Skip automated browsers and Meta's link checkers: visits from m.facebook.com on a desktop browser were
+            # all 0-second visits from the US (2026-12-06). Real Facebook-app readers come with a mobile user agent.
+            "var ua=navigator.userAgent||'',ref=document.referrer||'';"
+            "if(navigator.webdriver||(/m\\.facebook\\.com/.test(ref)&&!/Mobi|Android|iPhone|iPad|FBAN|FBAV|Instagram/.test(ua)))return;"
             f"var go=function(){{gtag('config','{gid}',o)}};if(document.visibilityState==='visible')go();"
             "else{var h=function(){if(document.visibilityState==='visible'){document.removeEventListener('visibilitychange',h);go()}};"
             "document.addEventListener('visibilitychange',h)}})();")
@@ -567,7 +571,11 @@ def build_home(lang):
         heading = heading.replace("、", "、<wbr>", 1)
     body = band(
         f'<div class="hero2"><div class="hero-intro"><p class="kicker">{esc(t(lang, "home_kicker"))}</p>'
+        f'<p class="hlangs hlangs-top"><span class="hl-label">{esc(t(lang, "home_langs"))}</span>{language_links}'
+        '<a href="/my/" lang="my" data-cta="lang_my">မြန်မာ</a></p>'
         f'<h1>{heading}</h1><p class="lead">{esc(t(lang, "home_lead"))}</p>'
+        + (f'<p class="hlatest"><span class="tag">{esc(t(lang, "home_news"))}</span> '
+           f'<a href="/{lang}/news/{NEWS[0]["slug"]}/" data-cta="home_latest">{esc(news_title(NEWS[0], lang))}</a></p>' if NEWS else "") +
         f'<div class="btns home-actions"><a class="btn sm home-help" href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a>'
         f'<a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a>'
         f'<a class="home-job-jump" href="#home-search-title">{esc(t(lang, "home_jobs_jump"))} <span aria-hidden="true">↓</span></a></div></div>'
@@ -575,9 +583,7 @@ def build_home(lang):
         f'<a class="btn ghost" href="/{lang}/guides/first-steps-in-toyama/">{esc(t(lang, "home_new_resident"))}</a>'
         f'<a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
         f'<a class="btn ghost" href="/{lang}/news/">{esc(t(lang, "nav_news"))}</a>'
-        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div>'
-        f'<p class="hlangs"><span class="hl-label">{esc(t(lang, "home_langs"))}</span>{language_links}'
-        '<a href="/my/" lang="my" data-cta="lang_my">မြန်မာ</a></p></div></div>',
+        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div></div></div>',
         cls="home-hero",
     )
     # Seasonal reminder (the site is rebuilt every morning, so this follows the calendar)
