@@ -1606,6 +1606,9 @@ def build_ja_page(name, section):
     if name in ("about", "business"):
         ld.append({"@context": "https://schema.org", **org_ld()})
     body = body.replace("<!--CRUMBS-->", crumbs_html(crumbs, "ja"))
+    if "<!--COLUMNS-->" in body:
+        cols = "".join(f'<li><a href="{p}">{esc(m["title"])}</a></li>' for m, p in BIZ_COLUMNS[:5])
+        body = body.replace("<!--COLUMNS-->", (f'<h2>企業向けコラム</h2><ul class="links">{cols}</ul><p><a href="/business/column/">コラムの一覧を見る</a></p>') if cols else "")
     if "<!--STATS-->" in body:  # numbers that update every day
         n_jobs, n_comp = len(JOBS) + len(AUTO_JOBS), len(COMPANIES)
         stats = (f'<div class="stats"><div><b>{n_jobs:,}</b><span>掲載中の求人</span></div><div><b>{n_comp:,}</b><span>掲載企業</span></div>'
@@ -1614,6 +1617,46 @@ def build_ja_page(name, section):
         body = body.replace("<!--STATS-->", stats)
     page("ja", path, meta["title"], meta["description"], body, section=section, ja_only=True, jsonld=ld, slim=False,
          alternates={"ja": path})
+
+
+def build_business_column():
+    """Japanese-only articles for employers: content/business-column/<slug>.html -> /business/column/<slug>/"""
+    d = C / "business-column"
+    items = []
+    for f in sorted(d.glob("*.html"), reverse=True) if d.exists() else []:
+        meta, sec = read_doc(f)
+        slug = f.stem
+        path = f"/business/column/{slug}/"
+        items.append((meta, path))
+        crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/"), (meta["title"], path)]
+        cta = ('<aside class="card" style="margin-top:28px"><h2>外国人採用の最初の一歩を、富山でお手伝いします</h2>'
+               '<p>多言語の求人ページ制作、外国人に届くSNS広告、面接通訳、受け入れ資料づくり。応募は貴社に直接届きます。まずは無料ヒアリング（30分）でご状況をお聞かせください。</p>'
+               '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/#contact-biz">無料ヒアリングを申し込む</a>'
+               '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a></div></aside>')
+        body = band(crumbs_html(crumbs, "ja") + f'<p class="meta">{esc(meta.get("date", ""))} 更新 ・ 企業向けコラム</p>'
+                    + f'<h1>{esc(meta["title"])}</h1>\n<p class="lead">{esc(meta["description"])}</p>\n'
+                    + sec["body"] + cta, narrow=True)
+        ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Article", "inLanguage": "ja",
+              "headline": meta["title"], "description": meta["description"], "datePublished": meta.get("date"),
+              "dateModified": meta.get("updated", meta.get("date")), "mainEntityOfPage": BASE + path,
+              "author": {"@type": "Organization", "name": SITE["name"]}, "publisher": {"@type": "Organization", "name": SITE["name"]}}]
+        page("ja", path, meta["title"], meta["description"], body, section="business", ja_only=True, jsonld=ld,
+             slim=True, alternates={"ja": path}, lastmod=meta.get("updated", meta.get("date")))
+    global BIZ_COLUMNS
+    BIZ_COLUMNS = items
+    if not items:
+        return
+    lis = "".join(f'<li><a href="{p}">{esc(m["title"])}</a><br><span class="note">{esc(m.get("date", ""))}　{esc(m["description"])}</span></li>' for m, p in items)
+    crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/")]
+    body = band(crumbs_html(crumbs, "ja") + '<h1>企業向けコラム：富山の外国人採用</h1>'
+                '<p class="lead">富山で外国人スタッフを採用・受け入れる企業さま向けに、手続き・制度・受け入れのコツを公的機関の情報をもとにまとめています。</p>'
+                f'<ul class="links">{lis}</ul>'
+                '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/#contact-biz">無料ヒアリングを申し込む</a></div>', narrow=True)
+    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。届出、在留カードの確認、受け入れ準備などを公的機関の情報をもとに解説します。",
+         body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs)], slim=True, alternates={"ja": "/business/column/"})
+
+
+BIZ_COLUMNS = []
 
 
 def build_root():
@@ -1799,6 +1842,7 @@ def main():
                 if not c.get("curated"):
                     build_company(c, lang)
         build_students(lang)
+    build_business_column()
     build_ja_page("business", "business")
     build_ja_page("partners", "business")
     build_ja_page("about", None)
