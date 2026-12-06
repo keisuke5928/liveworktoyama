@@ -1,5 +1,5 @@
-title: Your rights at work: hours, overtime and quitting
-description: Basic Japanese work rules for foreign workers in Toyama: working hours, breaks, days off, overtime pay rates, how wages must be paid, quitting and dismissal.
+title: Your rights at work in Japan: hours, overtime pay and quitting
+description: Basic Japanese work rules for foreign workers: working hours, breaks, days off, overtime pay rates, how wages must be paid, quitting and dismissal, and where to get help in Toyama.
 ---
 Japanese labor law protects every worker, including foreign workers, part-time workers and dispatched workers. These are the basic rules.
 

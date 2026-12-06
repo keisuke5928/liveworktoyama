@@ -1,4 +1,4 @@
-title: Reading your pay slip
+title: How do I read a Japanese pay slip? Pay, insurance and tax explained
 description: How to read a Japanese pay slip (kyuyo meisaisho): basic pay, overtime, insurance, pension, income tax and resident tax, and what to check every month.
 ---
 Your pay slip (kyuyo meisaisho) shows what you earned and what was taken out. Keep every pay slip.

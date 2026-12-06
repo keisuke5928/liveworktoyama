@@ -1,4 +1,4 @@
-title: Leaving Japan: pension refund, tax and other steps
+title: Leaving Japan: how do I get my pension refund and finish my tax?
 description: What to do before you leave Japan: move-out notice, returning your residence card, the pension lump-sum withdrawal payment, resident tax, bank and phone.
 ---
 When you leave Japan for good, some steps must be done before you go, and some after. If you plan to come back, check the re-entry rules first.

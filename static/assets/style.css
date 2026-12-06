@@ -319,3 +319,6 @@ footer nav a{min-height:44px}
 .hphoto{position:relative;margin:0;background:var(--bayf)}
 .hphoto img{display:block;width:100%;height:clamp(170px,26vw,330px);object-fit:cover;object-position:50% 30%}
 .hphoto figcaption{position:absolute;right:max(8px,env(safe-area-inset-right,0px));bottom:6px;font-size:11px;line-height:1.4;color:#fff;background:rgba(0,0,0,.45);padding:1px 8px;border-radius:8px}
+.hlangs-top{margin:0 0 10px}
+.hlatest{margin:10px 0 0;font-size:15px;line-height:1.5}
+.hlatest a{font-weight:700}

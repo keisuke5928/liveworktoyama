@@ -1,5 +1,5 @@
-title: Paid holidays, health insurance and work injury: what are my rights?
-description: Paid holidays (yukyu), health insurance, work injury insurance (rosai) and unemployment benefits in Japan, explained simply for foreign workers in Toyama.
+title: Paid holidays, health insurance and work injury in Japan: what are my rights?
+description: Paid holidays (yukyu), health insurance, work injury insurance (rosai) and unemployment benefits in Japan, explained simply for foreign workers, with where to get help in Toyama.
 ---
 ## How many paid holidays do I get?
 1. After 6 months of work with good attendance (80% or more of work days), full-time workers get at least 10 days of paid holiday a year. The number goes up each year.
