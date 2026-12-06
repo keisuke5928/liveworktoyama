@@ -1,4 +1,4 @@
-title: Meninggalkan Jepang: pengembalian dana pensiun, pajak, dan langkah lain
+title: Pulang dari Jepang: cara mendapat pengembalian dana pensiun (nenkin) dan menyelesaikan pajak
 description: Yang harus dilakukan sebelum meninggalkan Jepang: lapor pindah keluar, mengembalikan kartu izin tinggal, pembayaran pensiun sekaligus, pajak penduduk, bank, dan ponsel.
 ---
 Saat meninggalkan Jepang untuk selamanya, ada langkah yang harus dilakukan sebelum berangkat dan ada yang sesudahnya. Jika Anda berencana kembali, periksa dulu aturan masuk kembali.

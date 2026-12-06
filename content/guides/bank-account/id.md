@@ -1,4 +1,4 @@
-title: Membuka rekening bank
+title: Bagaimana orang asing membuka rekening bank di Jepang?
 description: Cara warga asing membuka rekening bank di Toyama: apa yang dibawa, bank yang umum, berapa lama prosesnya, dan hal yang tidak boleh dilakukan dengan rekening Anda.
 ---
 Anda perlu rekening bank untuk menerima gaji dan membayar sewa, telepon, listrik, dan air.

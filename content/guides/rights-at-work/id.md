@@ -1,4 +1,4 @@
-title: Hak Anda di tempat kerja: jam kerja, lembur, dan berhenti kerja
+title: Hak Anda di tempat kerja di Jepang: jam kerja, upah lembur dan berhenti kerja
 description: Aturan dasar kerja di Jepang untuk pekerja asing di Toyama: jam kerja, istirahat, hari libur, upah lembur, cara pembayaran gaji, berhenti kerja, dan pemecatan.
 ---
 Hukum ketenagakerjaan Jepang melindungi semua pekerja, termasuk pekerja asing, pekerja paruh waktu, dan pekerja alih daya. Berikut aturan dasarnya.

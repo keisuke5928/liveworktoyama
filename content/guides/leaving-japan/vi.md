@@ -1,4 +1,4 @@
-title: Khi rời Nhật Bản: hoàn tiền lương hưu, thuế và các thủ tục khác
+title: Về nước: làm sao nhận tiền rút lương hưu một lần (nenkin) và hoàn tất thuế?
 description: Những việc cần làm trước khi rời Nhật: báo chuyển đi, trả thẻ lưu trú, khoản hoàn trả lương hưu một lần, thuế cư trú, ngân hàng và điện thoại.
 ---
 Khi rời Nhật Bản hẳn, có những việc phải làm trước khi đi và có việc làm sau. Nếu định quay lại, hãy xem quy định tái nhập cảnh trước.

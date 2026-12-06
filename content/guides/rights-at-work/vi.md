@@ -1,4 +1,4 @@
-title: Quyền lợi khi làm việc: giờ làm, làm thêm giờ và nghỉ việc
+title: Quyền lợi khi làm việc ở Nhật: giờ làm, tiền làm thêm giờ và nghỉ việc
 description: Các quy định cơ bản về lao động ở Nhật cho người nước ngoài làm việc tại Toyama: giờ làm, giờ nghỉ, ngày nghỉ, tiền làm thêm giờ, cách trả lương, nghỉ việc và sa thải.
 ---
 Luật lao động Nhật Bản bảo vệ mọi người lao động, kể cả người nước ngoài, người làm bán thời gian và lao động phái cử. Dưới đây là các quy định cơ bản.

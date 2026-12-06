@@ -1,4 +1,4 @@
-title: Cuti berbayar, asuransi kesehatan, dan kecelakaan kerja: apa hak saya?
+title: Cuti berbayar, asuransi kesehatan dan kecelakaan kerja di Jepang: apa hak saya?
 description: Cuti berbayar (yukyu), asuransi kesehatan, asuransi kecelakaan kerja (rosai), dan tunjangan pengangguran di Jepang, dijelaskan sederhana untuk pekerja asing di Toyama.
 ---
 ## Berapa hari cuti berbayar yang saya dapat?
