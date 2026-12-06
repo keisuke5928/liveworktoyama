@@ -8,6 +8,8 @@ photo_alt: Jembatan merah Shin-Yamabiko di atas Sungai Kurobe saat musim gugur, 
 2. Pada 1–6 Desember, hanya ada perjalanan pulang-pergi pendek Unazuki–Sasadaira. Pemesanan hanya lewat telepon.
 3. Setelah itu libur musim dingin. Dari Toyama bisa ke Unazuki Onsen dengan kereta, tanpa mobil.
 +++ body
+**Pembaruan (7 Desember 2026): Musim 2026 sudah selesai. Kereta troli tutup selama musim dingin dan akan beroperasi lagi pada musim semi 2027. Cek tanggalnya di situs web resmi.**
+
 ## Info singkat
 1. Seluruh jalur: sampai Senin, 30 November 2026. Contoh tarif sekali jalan: Unazuki–Kuronagi, dewasa 830 yen.
 2. Hari tambahan: Selasa 1 Desember sampai Minggu 6 Desember. Pulang-pergi Unazuki–Sasadaira, sekitar 30 menit sekali jalan. Dewasa 2.260 yen pulang-pergi (termasuk gerbong Relax). 4 perjalanan per hari.

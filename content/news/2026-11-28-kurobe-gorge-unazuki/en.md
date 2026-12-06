@@ -8,6 +8,8 @@ photo_alt: The red Shin-Yamabiko Bridge over the Kurobe River in autumn, near Un
 2. From December 1 to 6, it runs a short round trip from Unazuki to Sasadaira only. Booking is by phone.
 3. After that, it stops for the winter. You can get to Unazuki Onsen by train from Toyama, without a car.
 +++ body
+**Update (December 7, 2026): The 2026 season has ended. The trolley train is closed for the winter. It will start again in spring 2027. Check the official website for the dates.**
+
 ## At a glance
 1. Whole line: until Monday, November 30, 2026. Example one-way fare: Unazuki to Kuronagi, adults 830 yen.
 2. Extra days: Tuesday, December 1 to Sunday, December 6. Unazuki to Sasadaira round trip, about 30 minutes each way. Adults 2,260 yen round trip (relax car included). Four trips a day.

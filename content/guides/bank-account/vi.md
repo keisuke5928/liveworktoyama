@@ -1,4 +1,4 @@
-title: Mở tài khoản ngân hàng
+title: Người nước ngoài mở tài khoản ngân hàng ở Nhật như thế nào?
 description: Cách người nước ngoài mở tài khoản ngân hàng ở Toyama: cần mang gì, ngân hàng phổ biến, mất bao lâu và những điều tuyệt đối không được làm với tài khoản.
 ---
 Bạn cần tài khoản ngân hàng để nhận lương và trả tiền nhà, tiền điện thoại, điện nước.
