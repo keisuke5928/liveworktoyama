@@ -118,5 +118,14 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Sogawa_Ferio_Grand_Plaza.jpg",
   "site": "Wikimedia Commons"
+ },
+ "winter-electricity-meters": {
+  "src": "/img/photos/winter-electricity-meters.jpg",
+  "file": "File:Electoric meters and wires (2266521135).jpg",
+  "author": "ivva",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Electoric_meters_and_wires_(2266521135).jpg",
+  "site": "Wikimedia Commons"
  }
 }
