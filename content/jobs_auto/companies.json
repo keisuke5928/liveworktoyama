@@ -1109,104 +1109,6 @@
   "site_url": "",
   "site_checked": "2026-11-26"
  },
- "明菱サービス 株式会社": {
-  "employees": 60,
-  "founded": "1985",
-  "hw_checked": "2026-11-26"
- },
- "株式会社 グリーンズ": {
-  "employees": 2201,
-  "founded": "1957",
-  "website": "https://www.kk-greens.jp/",
-  "site_ok": true,
-  "recruit_url": "https://www.kk-greens.jp/recruit/",
-  "links": [
-   [
-    "採用サイト",
-    "https://www.kk-greens.jp/recruit/"
-   ],
-   [
-    "トップメッセージ",
-    "https://www.kk-greens.jp/recruit/topmessage/"
-   ],
-   [
-    "グリーンズについて",
-    "https://www.kk-greens.jp/recruit/about/"
-   ],
-   [
-    "数字で見るグリーンズ",
-    "https://www.kk-greens.jp/recruit/data/"
-   ],
-   [
-    "職種紹介",
-    "https://www.kk-greens.jp/recruit/work/"
-   ],
-   [
-    "人事制度とキャリア支援",
-    "https://www.kk-greens.jp/recruit/career_path/"
-   ],
-   [
-    "福利厚生",
-    "https://www.kk-greens.jp/recruit/welfare/"
-   ],
-   [
-    "社員インタビュー",
-    "https://www.kk-greens.jp/recruit/interview/"
-   ],
-   [
-    "新卒採用情報",
-    "https://www.kk-greens.jp/recruit/newgraduate/"
-   ],
-   [
-    "中途採用情報",
-    "https://greens-recruit.net/jobfind-pc/area/All?jobtype=00006%2C00007%2C00008&amp;_ga=2.10357557.1480935578.1778059690-1125772104.1770273005"
-   ],
-   [
-    "アルバイト・パート採用",
-    "https://greens-recruit.net/jobfind-pc/?_ga=2.10768308.1480935578.1778059690-1125772104.1770273005"
-   ],
-   [
-    "採用情報",
-    "https://www.kk-greens.jp/recruit/news/"
-   ],
-   [
-    "トピックス",
-    "https://www.kk-greens.jp/recruit/topics/"
-   ],
-   [
-    "2026.10.07 その他 グリーンズ採用公式Instagramスタートしました！@greens_saiyo",
-    "http://www.instagram.com/greens_saiyo"
-   ],
-   [
-    "2026.07.14 新卒採用 2028年卒向け 業界・会社説明会、セミナー申込受付中！",
-    "https://job.mynavi.jp/28/pc/corpinfo/displaySeminarList/index?corpId=66799"
-   ],
-   [
-    "新卒採用 2027年卒 内定式を開催しました #セミナー・イベント情報 2026.10.21",
-    "https://www.kk-greens.jp/recruit/topics/13"
-   ],
-   [
-    "特設座談会",
-    "https://www.kk-greens.jp/recruit/interview/roundtable/"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.kk-greens.jp/privacy_policy/"
-   ],
-   [
-    "ソーシャルメディアポリシー",
-    "https://kk-greens.jp/social-media-policy/"
-   ],
-   [
-    "企業目的・理念へ",
-    "https://www.kk-greens.jp/about/purpose_philosophy/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "株式会社グリーンズ",
-  "site_url": "https://www.kk-greens.jp/",
-  "site_checked": "2026-11-26"
- },
  "富山石油 株式会社": {
   "employees": 410,
   "founded": "1949",
@@ -2130,26 +2032,6 @@
   "site_foreign_words": [],
   "site_title": "国内・海外輸送なら日本海側唯一の物流企業｜ニホンパッケージ",
   "site_url": "https://www.n-package.jp/",
-  "site_checked": "2026-11-26"
- },
- "株式会社 NOVA": {
-  "employees": 2695,
-  "founded": "2013",
-  "website": "http://www.nova.co.jp",
-  "site_ok": true,
-  "recruit_url": "https://www.nova.co.jp/lp/staff_recruit_entry/",
-  "links": [
-   [
-    "(校舎一覧はこちら)",
-    "https://www.nova.co.jp/schools/"
-   ]
-  ],
-  "site_foreign_words": [
-   "外国人",
-   "フィリピン"
-  ],
-  "site_title": "駅前留学NOVA【公式】英会話スクール・英会話教室",
-  "site_url": "https://www.nova.co.jp",
   "site_checked": "2026-11-26"
  },
  "株式会社 中田工務店": {
@@ -3365,18 +3247,6 @@
   "site_url": "https://saitomokko.jp/",
   "site_checked": "2026-11-26"
  },
- "株式会社SOYOKAZE 東海・北陸ブロック": {
-  "employees": 11824,
-  "founded": "1975",
-  "website": "https://corp.unimat-rc.co.jp/",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
- },
  "チムニー 株式会社": {
   "employees": 3599,
   "founded": "2009",
@@ -4084,95 +3954,6 @@
   "site_foreign_words": [],
   "site_title": "ケアハウス万葉の杜と朝日山ケアセンターの社会福祉法人萬葉の杜福祉会",
   "site_url": "https://www.manyounomori.jp/",
-  "site_checked": "2026-11-26"
- },
- "株式会社 春日商会": {
-  "employees": 36,
-  "founded": "2008",
-  "website": "http://www.haruhi-shokai.com",
-  "site_ok": true,
-  "recruit_url": "https://www.haruhi-shokai.com/recruit.html",
-  "links": [
-   [
-    "一宮本社",
-    "https://www.haruhi-shokai.com/access_ichinomiya.html"
-   ],
-   [
-    "富山支店",
-    "https://www.haruhi-shokai.com/access_toyama.html"
-   ],
-   [
-    "滋賀支店",
-    "https://www.haruhi-shokai.com/access_shiga.html"
-   ],
-   [
-    "鉄スクラップ買取価格",
-    "https://www.haruhi-shokai.com/scrap_ferrous1.html"
-   ],
-   [
-    "非鉄金属スクラップ買取価格",
-    "https://www.haruhi-shokai.com/scrap_nonferrous1.html"
-   ],
-   [
-    "雑品スクラップ買取価格",
-    "https://www.haruhi-shokai.com/scrap_misc1.html"
-   ],
-   [
-    "プラスチック買取価格",
-    "https://www.haruhi-shokai.com/scrap_plastic1.html"
-   ],
-   [
-    "中古製品買取価格",
-    "https://www.haruhi-shokai.com/scrap_used1.html"
-   ],
-   [
-    "スクラップ定期回収買取サービス",
-    "https://www.haruhi-shokai.com/scrap_recovery.html"
-   ],
-   [
-    "トップページ",
-    "https://www.haruhi-shokai.com/index.html"
-   ],
-   [
-    "春日商会について",
-    "https://www.haruhi-shokai.com/about.html"
-   ],
-   [
-    "会社概要",
-    "https://www.haruhi-shokai.com/company.html"
-   ],
-   [
-    "アクセス・工場紹介",
-    "https://www.haruhi-shokai.com/access.html"
-   ],
-   [
-    "スクラップ買取事業",
-    "https://www.haruhi-shokai.com/scrap.html"
-   ],
-   [
-    "解体工事事業",
-    "https://www.haruhi-shokai.com/demolition.html"
-   ],
-   [
-    "倒産物件整理事業",
-    "https://www.haruhi-shokai.com/bankruptcy.html"
-   ],
-   [
-    "求人情報",
-    "https://www.haruhi-shokai.com/recruit.html"
-   ],
-   [
-    "サイトマップ",
-    "https://www.haruhi-shokai.com/sitemap.html"
-   ],
-   [
-    "お問い合せ",
-    "https://www.haruhi-shokai.com/contact.html"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "株式会社 春日商会 | 愛知・富山・滋賀・一宮・名古屋・射水・福井・石川でスクラップ買取",
-  "site_url": "https://www.haruhi-shokai.com",
   "site_checked": "2026-11-26"
  },
  "株式会社 すかいらーくレストランツ": {
@@ -5085,51 +4866,6 @@
   "employees": 55,
   "founded": "2009",
   "hw_checked": "2026-11-26"
- },
- "中部フーズ 株式会社": {
-  "employees": 3800,
-  "founded": "1985",
-  "website": "http://chubufoods.co.jp",
-  "site_ok": true,
-  "recruit_url": "https://chubufoods.co.jp/recruit/",
-  "links": [
-   [
-    "トップ",
-    "https://chubufoods.co.jp/"
-   ],
-   [
-    "ニュース",
-    "https://chubufoods.co.jp/news/"
-   ],
-   [
-    "会社案内",
-    "https://chubufoods.co.jp/company/"
-   ],
-   [
-    "事業紹介",
-    "https://chubufoods.co.jp/business/"
-   ],
-   [
-    "採用情報",
-    "https://chubufoods.co.jp/recruit/"
-   ],
-   [
-    "求人サイト",
-    "https://chubufoods-job.net/jobfind-pc/"
-   ],
-   [
-    "採用 2026.09.30 採用活動におけるハラスメント防止方針について",
-    "https://chubufoods.co.jp/_wp/wp-content/uploads/2026/09/a63693be60146c659d83babb8af83f96.pdf"
-   ],
-   [
-    "お知らせの一覧はこちら",
-    "https://chubufoods.co.jp/category/%E6%8E%A1%E7%94%A8/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "中部フーズ株式会社 〜バローグループ各店の惣菜部門を全店運営～",
-  "site_url": "https://chubufoods.co.jp",
-  "site_checked": "2026-11-26"
  },
  "株式会社アデランス": {
   "employees": 6119,
@@ -6080,18 +5816,6 @@
   "site_foreign_words": [],
   "site_title": "つるぎ恋月｜立山連峰を望む富山・上市町の天然温泉旅館",
   "site_url": "https://www.tsurugi-koizuki.com",
-  "site_checked": "2026-11-26"
- },
- "有限会社 泰和工業": {
-  "employees": 24,
-  "founded": "2001",
-  "website": "https://www.taiwa-k.com/company.html",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
   "site_checked": "2026-11-26"
  },
  "株式会社 ユーロ富山": {
@@ -7943,30 +7667,6 @@
   "founded": "2015",
   "hw_checked": "2026-11-26"
  },
- "株式会社 アートフォースジャパン": {
-  "employees": 154,
-  "founded": "1990",
-  "website": "https://www.artforcejapan.co.jp/",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
- },
- "株式会社 エアレックス": {
-  "employees": 160,
-  "founded": "1997",
-  "website": "http://www.airexx.co.jp/",
-  "site_ok": true,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "エアレックス　エアー（空気）管理のエキスパート集団",
-  "site_url": "https://www.airexx.co.jp/",
-  "site_checked": "2026-11-26"
- },
  "合名会社 早川屋(セブンイレブン青海八久保店)": {
   "employees": 30,
   "founded": "1926",
@@ -8545,352 +8245,6 @@
   "site_foreign_words": [],
   "site_title": "北菱電興株式会社",
   "site_url": "https://www.hokuryodenko.co.jp",
-  "site_checked": "2026-11-26"
- },
- "株式会社 西原商会東海": {
-  "employees": 2105,
-  "founded": "1971",
-  "website": "http://www.nishihara-shokai.co.jp/",
-  "site_ok": true,
-  "recruit_url": "https://www.nishihara-shokai.co.jp/newgraduate",
-  "links": [
-   [
-    "TOP 採用トップ",
-    "https://www.nishihara-shokai.co.jp/"
-   ],
-   [
-    "代表メッセージ",
-    "https://www.nishihara-shokai.co.jp/message/"
-   ],
-   [
-    "経営理念",
-    "https://www.nishihara-shokai.co.jp/company/"
-   ],
-   [
-    "独自のポジション",
-    "https://www.nishihara-shokai.co.jp/company/position.php"
-   ],
-   [
-    "西原DATEBOOK",
-    "https://www.nishihara-shokai.co.jp/company/databook.php"
-   ],
-   [
-    "グループ会社探訪！",
-    "https://www.nishihara-shokai.co.jp/company/factory.php"
-   ],
-   [
-    "西原商会の履歴書",
-    "https://www.nishihara-shokai.co.jp/company/resume.php"
-   ],
-   [
-    "西原のしごと",
-    "https://www.nishihara-shokai.co.jp/job/"
-   ],
-   [
-    "営業",
-    "https://www.nishihara-shokai.co.jp/workstyle/"
-   ],
-   [
-    "プロジェクト推進室",
-    "https://www.nishihara-shokai.co.jp/workstyle/project.php"
-   ],
-   [
-    "製造会社",
-    "https://www.nishihara-shokai.co.jp/workstyle/manufacturing.php"
-   ],
-   [
-    "営業 水尻 遼汰 男性営業",
-    "https://www.nishihara-shokai.co.jp/realvoice/realvoice07.php"
-   ],
-   [
-    "営業 主任 牧野 愛弓 営業",
-    "https://www.nishihara-shokai.co.jp/realvoice/realvoice02.php"
-   ],
-   [
-    "製造会社 副主任 村尾 柚葉 製造会社",
-    "https://www.nishihara-shokai.co.jp/realvoice/realvoice06.php"
-   ],
-   [
-    "製造会社推進室 副主任 有島 由美 製造会社推進室",
-    "https://www.nishihara-shokai.co.jp/realvoice/realvoice08.php"
-   ],
-   [
-    "営業所長 佐藤 健勝 営業所長",
-    "https://www.nishihara-shokai.co.jp/realvoice/realvoice05.php"
-   ],
-   [
-    "人事メッセージ",
-    "https://www.nishihara-shokai.co.jp/recruit/"
-   ],
-   [
-    "キャリアパス",
-    "https://www.nishihara-shokai.co.jp/recruit/career-path.php"
-   ],
-   [
-    "教育・研修制度",
-    "https://www.nishihara-shokai.co.jp/recruit/educational-system.php"
-   ],
-   [
-    "各種制度・福利厚生",
-    "https://www.nishihara-shokai.co.jp/recruit/system.php"
-   ],
-   [
-    "採用フロー",
-    "https://www.nishihara-shokai.co.jp/recruit/recruitment-flow.php"
-   ],
-   [
-    "募集要項",
-    "https://www.nishihara-shokai.co.jp/recruit/guideline.php"
-   ],
-   [
-    "西原あるある",
-    "https://www.nishihara-shokai.co.jp/special/"
-   ],
-   [
-    "MORE",
-    "https://www.nishihara-shokai.co.jp/realvoice/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "業務用食品卸 株式会社西原商会",
-  "site_url": "https://www.nishihara-shokai.co.jp/",
-  "site_checked": "2026-11-26"
- },
- "株式会社 ビ・メーク": {
-  "employees": 255,
-  "founded": "2002",
-  "website": "https://www.be-make.co.jp/entry",
-  "site_ok": true,
-  "recruit_url": "https://www.be-make.co.jp/entry/media",
-  "links": [
-   [
-    "制度",
-    "https://www.be-make.co.jp/entry/media/%e5%88%b6%e5%ba%a6/"
-   ],
-   [
-    "働く人",
-    "https://www.be-make.co.jp/entry/media/%e5%83%8d%e3%81%8f%e4%ba%ba/"
-   ],
-   [
-    "仕事",
-    "https://www.be-make.co.jp/entry/media/%e4%bb%95%e4%ba%8b/"
-   ],
-   [
-    "新卒",
-    "https://www.be-make.co.jp/entry/media/%e6%96%b0%e5%8d%92/"
-   ],
-   [
-    "VAN-VEAL LETTER",
-    "https://www.be-make.co.jp/entry/media/van-veal%e3%80%80letter/"
-   ],
-   [
-    "独立",
-    "https://www.be-make.co.jp/entry/media/%e7%8b%ac%e7%ab%8b/"
-   ],
-   [
-    "募集要項",
-    "https://www.be-make.co.jp/entry/jobs"
-   ],
-   [
-    "Entry",
-    "https://www.be-make.co.jp/entry/entry"
-   ],
-   [
-    "「ここなら自分らしく働ける」高専の機械工学科からエステティシャンに挑戦。",
-    "https://www.be-make.co.jp/entry/%e3%80%8c%e3%81%93%e3%81%93%e3%81%aa%e3%82%89%e8%87%aa%e5%88%86%e3%82%89%e3%81%97%e3%81%8f%e5%83%8d%e3%81%91%e3%82%8b%e3%80%8d%e9%ab%98%e5%b0%82%e3%81%ae%e6%a9%9f%e6%a2%b0%e5%b7%a5%e5%ad%a6%e7%a7%91/"
-   ],
-   [
-    "ポジティブ部長が語る。VAN-VEALだからこそ実現できた『仕事を通して得た自信。』",
-    "https://www.be-make.co.jp/entry/%e3%83%9d%e3%82%b8%e3%83%86%e3%82%a3%e3%83%96%e9%83%a8%e9%95%b7%e3%81%8c%e8%aa%9e%e3%82%8b%e3%80%82van-veal%e3%81%a0%e3%81%8b%e3%82%89%e3%81%93%e3%81%9d%e5%ae%9f%e7%8f%be%e3%81%a7%e3%81%8d%e3%81%9f/"
-   ],
-   [
-    "新入社員の口コミ公開しちゃいます。",
-    "https://www.be-make.co.jp/entry/%e6%96%b0%e5%85%a5%e7%a4%be%e5%93%a1%e3%81%ae%e5%8f%a3%e3%82%b3%e3%83%9f%e5%85%ac%e9%96%8b%e3%81%97%e3%81%a1%e3%82%83%e3%81%84%e3%81%be%e3%81%99%e3%80%82/"
-   ],
-   [
-    "＼入社してくれた全スタッフに／自社化粧品をプレゼント！！！",
-    "https://www.be-make.co.jp/entry/shinnyuushainpresent/"
-   ],
-   [
-    "エステティシャン一人ひとりが輝くイベント、 「VAN-VEAL AWARD」を突撃レポート！",
-    "https://www.be-make.co.jp/entry/van-veal-award/"
-   ],
-   [
-    "成長",
-    "https://www.be-make.co.jp/entry/keywords/%e6%88%90%e9%95%b7/"
-   ],
-   [
-    "編集部おすすめ記事",
-    "https://www.be-make.co.jp/entry/keywords/recommend/"
-   ],
-   [
-    "VAN-VEAL AWARD",
-    "https://www.be-make.co.jp/entry/keywords/van-veal-award/"
-   ],
-   [
-    "手の技で、美をつくる",
-    "https://www.be-make.co.jp/entry/%e6%89%8b%e3%81%ae%e6%8a%80%e3%81%a7%e3%80%81%e7%be%8e%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b/"
-   ],
-   [
-    "採用コラム",
-    "https://www.be-make.co.jp/entry/media/"
-   ],
-   [
-    "世界にひとつ。VAN-VEALエステティシャンのことだけを想って製作した制服",
-    "https://www.be-make.co.jp/entry/van-veal_uniform/"
-   ],
-   [
-    "愛されるエステティックサロンであり続けるために。 敏腕企画部部長が語る「ヴァン・ベール」の魅力とは？",
-    "https://www.be-make.co.jp/entry/interview_7/"
-   ],
-   [
-    "プロのエステティシャンとしてだけでなく、1人の人間として成長させてくれる会社で社員を全力サポート！",
-    "https://www.be-make.co.jp/entry/interview_6/"
-   ],
-   [
-    "『手に職をつける』この言葉の本当の意味をあなたは知っていますか？",
-    "https://www.be-make.co.jp/entry/tenishoku/"
-   ],
-   [
-    "産休・育休取得後の復帰率は96％！働くママを応援する会社だから、育休取得や仕事復帰もスムーズ。",
-    "https://www.be-make.co.jp/entry/interview_5/"
-   ],
-   [
-    "社内報完成🎵",
-    "https://www.be-make.co.jp/entry/shanaiho/"
-   ],
-   [
-    "ヴァン・ベールの学びが独立後も活かせる！",
-    "https://www.be-make.co.jp/entry/interview_dokuritsu_ono/"
-   ],
-   [
-    "現役サッカー選手がエステティシャンに！ 女性が働きやすい職場で柔軟な働き方を実現。",
-    "https://www.be-make.co.jp/entry/interview_4/"
-   ],
-   [
-    "「ママ」が活躍できるヴァン・ベールで、エステティシャンとしてステップアップ！",
-    "https://www.be-make.co.jp/entry/interview_3/"
-   ],
-   [
-    "社長・宮本裕司『環境に負けない ブライダルエステ業界をリードする成功法則』執筆記念インタビュー",
-    "https://www.be-make.co.jp/entry/interview/"
-   ],
-   [
-    "「VAN-VEAL総選挙 技術部門」入賞。オタク気質が繋がった結果。",
-    "https://www.be-make.co.jp/entry/interview_kamiseven_takahashi/"
-   ],
-   [
-    "「VAN-VEAL総選挙 技術部門」入賞。ご来店いただいた時よりも、心も身体も美しく！がモットーです。",
-    "https://www.be-make.co.jp/entry/interview_kamiseven_kawata/"
-   ],
-   [
-    "ブライダル (2)",
-    "https://www.be-make.co.jp/entry/keywords/%e3%83%96%e3%83%a9%e3%82%a4%e3%83%80%e3%83%ab/"
-   ],
-   [
-    "カウンセラー (2)",
-    "https://www.be-make.co.jp/entry/keywords/%e3%82%ab%e3%82%a6%e3%83%b3%e3%82%bb%e3%83%a9%e3%83%bc/"
-   ],
-   [
-    "やりがい (12)",
-    "https://www.be-make.co.jp/entry/keywords/%e3%82%84%e3%82%8a%e3%81%8c%e3%81%84/"
-   ],
-   [
-    "Uターン (1)",
-    "https://www.be-make.co.jp/entry/keywords/u%e3%82%bf%e3%83%bc%e3%83%b3/"
-   ],
-   [
-    "エステティシャン (6)",
-    "https://www.be-make.co.jp/entry/keywords/%e3%82%a8%e3%82%b9%e3%83%86%e3%83%86%e3%82%a3%e3%82%b7%e3%83%a3%e3%83%b3/"
-   ],
-   [
-    "働き方 (2)",
-    "https://www.be-make.co.jp/entry/keywords/%e5%83%8d%e3%81%8d%e6%96%b9/"
-   ],
-   [
-    "技術 (7)",
-    "https://www.be-make.co.jp/entry/keywords/%e6%8a%80%e8%a1%93/"
-   ],
-   [
-    "教育 (10)",
-    "https://www.be-make.co.jp/entry/keywords/%e6%95%99%e8%82%b2/"
-   ],
-   [
-    "ビジョン (2)",
-    "https://www.be-make.co.jp/entry/keywords/%e3%83%93%e3%82%b8%e3%83%a7%e3%83%b3/"
-   ],
-   [
-    "店舗責任者 (2)",
-    "https://www.be-make.co.jp/entry/keywords/%e5%ba%97%e8%88%97%e8%b2%ac%e4%bb%bb%e8%80%85/"
-   ],
-   [
-    "店舗運営 (4)",
-    "https://www.be-make.co.jp/entry/keywords/%e5%ba%97%e8%88%97%e9%81%8b%e5%96%b6/"
-   ],
-   [
-    "新卒 (5)",
-    "https://www.be-make.co.jp/entry/keywords/%e6%96%b0%e5%8d%92/"
-   ],
-   [
-    "ママさん (3)",
-    "https://www.be-make.co.jp/entry/keywords/%e3%83%9e%e3%83%9e%e3%81%95%e3%82%93/"
-   ],
-   [
-    "施術を通して変化を実感してもらいたい。ヴァン・ベールの技術の最高峰「マイスター」になれた理由とは。",
-    "https://www.be-make.co.jp/entry/interview_1/"
-   ],
-   [
-    "「VAN-VEAL AWARD」でサロン売り上げ1位に！スタッフ全員をお客様に好きになってもらうサロンづくりとは。",
-    "https://www.be-make.co.jp/entry/interview_2/"
-   ],
-   [
-    "新卒2期生（2010年入社／エステティック専門学校卒）。入社から今を振り返って。",
-    "https://www.be-make.co.jp/entry/interview_shinsotsu_nanri/"
-   ],
-   [
-    "新卒8期生（2016年入社／エステティック専門学校卒）。入社から今を振り返って。",
-    "https://www.be-make.co.jp/entry/interview_shinsotsu_yamaguchi/"
-   ],
-   [
-    "Tweets by y_m_vanveal",
-    "https://twitter.com/y_m_vanveal?ref_src=twsrc%5Etfw"
-   ],
-   [
-    "Tweets by VAN_VEAL_Saiyo",
-    "https://twitter.com/VAN_VEAL_Saiyo?ref_src=twsrc%5Etfw"
-   ],
-   [
-    "採用コラム",
-    "https://www.be-make.co.jp/entry/media"
-   ],
-   [
-    "新卒10期生（2018年入社／高卒）。入社当時を振り返って。",
-    "https://www.be-make.co.jp/entry/interview_shinsotsu_igarashi/"
-   ],
-   [
-    "採用トップ",
-    "https://www.be-make.co.jp/entry"
-   ],
-   [
-    "ビ・メーク採用サイト",
-    "https://www.be-make.co.jp/entry/"
-   ],
-   [
-    "山口本社 正社員 美容サロン本社の事務スタッフ",
-    "https://www.be-make.co.jp/entry/jobs/ippanjimu-2/"
-   ],
-   [
-    "「VAN-VEAL LETTER2021 スタッフ部門」最優秀賞。～結い守～",
-    "https://www.be-make.co.jp/entry/interview_vvletter_1/"
-   ],
-   [
-    "「VAN-VEAL LETTER2022 スタッフ部門」最優秀賞。～日々成長させてくれる場所～",
-    "https://www.be-make.co.jp/entry/interview_vvletter_2/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "【ヴァン・ベール】株式会社ビ・メーク | 採用サイト",
-  "site_url": "https://www.be-make.co.jp/entry",
   "site_checked": "2026-11-26"
  },
  "新光モータース 株式会社": {
@@ -13850,551 +13204,10 @@
   "site_url": "https://www.aasg.jp/",
   "site_checked": "2026-11-26"
  },
- "株式会社MyNursing": {
-  "employees": 19,
-  "founded": "2018",
-  "website": "https://kindlife-gifu.com",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
- },
- "ロジスティード中部 株式会社": {
-  "employees": 3085,
-  "founded": "1986",
-  "hw_checked": "2026-11-26",
-  "website": "https://www.logisteed.com/centraljapan",
-  "website_source": "hellowork",
-  "site_ok": true,
-  "recruit_url": "https://www.logisteed.com/centraljapan/recruit/index.html",
-  "links": [
-   [
-    "検索",
-    "https://www.logisteed.com/jp/search/"
-   ],
-   [
-    "サイトマップ",
-    "https://www.logisteed.com/centraljapan/sitemap/index.html"
-   ],
-   [
-    "お問い合わせ",
-    "https://www.logisteed.com/centraljapan/inquirty/index.html"
-   ],
-   [
-    "会社情報",
-    "https://www.logisteed.com/centraljapan/corpo/index.html"
-   ],
-   [
-    "物流サービス",
-    "https://www.logisteed.com/centraljapan/service/index.html"
-   ],
-   [
-    "CSR",
-    "https://www.logisteed.com/centraljapan/csr/index.html"
-   ],
-   [
-    "採用情報",
-    "https://www.logisteed.com/centraljapan/recruit/index.html"
-   ],
-   [
-    "サイトトップ",
-    "https://www.logisteed.com/centraljapan/index.html"
-   ],
-   [
-    "ロジスティードグループYoutubeチャンネルにて、採用ムービーを公開しています。ぜひご覧ください。",
-    "https://youtu.be/rbtK2lT8fok?si=q521Ca9IhIiLMFKy"
-   ],
-   [
-    "新卒採用",
-    "https://www.logisteed.com/centraljapan/recruit/newgraduation/index.html"
-   ],
-   [
-    "経験者採用",
-    "https://www.logisteed.com/centraljapan/recruit/career/index.html"
-   ],
-   [
-    "パート・アルバイト採用",
-    "https://www.logisteed.com/centraljapan/recruit/parttimer/index.html"
-   ],
-   [
-    "ドライバー採用",
-    "https://www.logisteed.com/centraljapan/recruit/driver/index.html"
-   ],
-   [
-    "採用活動における方針",
-    "https://www.logisteed.com/centraljapan/recruit/policy-on-recruitment-activities/index.html"
-   ],
-   [
-    "サイトの利用条件",
-    "https://www.logisteed.com/centraljapan/termofuse/index.html"
-   ],
-   [
-    "個人情報保護に関して",
-    "https://www.logisteed.com/centraljapan/privacy/index.html"
-   ],
-   [
-    "募集要項",
-    "https://www.logisteed.com/centraljapan/recruit/newgraduation/application.html"
-   ],
-   [
-    "インタビュー1日のスケジュール",
-    "https://www.logisteed.com/centraljapan/recruit/newgraduation/interview.html"
-   ],
-   [
-    "人財育成",
-    "https://www.logisteed.com/centraljapan/recruit/newgraduation/resource.html"
-   ],
-   [
-    "福利厚生",
-    "https://www.logisteed.com/centraljapan/recruit/newgraduation/benefit.html"
-   ],
-   [
-    "こちら",
-    "https://www.job-hb.jp"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "ロジスティード中部株式会社",
-  "site_url": "https://www.logisteed.com/centraljapan",
-  "site_checked": "2026-11-26"
- },
- "株式会社 ネクステージ": {
-  "employees": 5200,
-  "founded": "1998",
-  "website": "http://www.nextage.info",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
- },
- "アキタ 株式会社": {
-  "employees": 1070,
-  "founded": "1948",
-  "website": "http://www.akita-inc.co.jp",
-  "site_ok": true,
-  "recruit_url": "https://www.akita-inc.co.jp/recruit/",
-  "links": [
-   [
-    "TOP",
-    "https://akita-inc.co.jp/recruit/"
-   ],
-   [
-    "拠点紹介",
-    "https://akita-inc.co.jp/recruit/group/"
-   ],
-   [
-    "募集要項",
-    "https://akita-inc.co.jp/recruit/requirements/"
-   ],
-   [
-    "ニュース",
-    "https://akita-inc.co.jp/recruit/news/"
-   ],
-   [
-    "データで知るアキタ",
-    "https://akita-inc.co.jp/recruit/data/"
-   ],
-   [
-    "アキタのDX戦略",
-    "https://akita-inc.co.jp/recruit/dx/"
-   ],
-   [
-    "仕事内容",
-    "https://akita-inc.co.jp/recruit/work/"
-   ],
-   [
-    "教育制度",
-    "https://akita-inc.co.jp/recruit/education/"
-   ],
-   [
-    "お問い合わせ",
-    "https://akita-inc.co.jp/recruit/contact/"
-   ],
-   [
-    "求人を見る",
-    "https://akita-inc.co.jp/recruit/job_description/"
-   ],
-   [
-    "採用サイトRECRUIT",
-    "https://www.akita-inc.co.jp/recruit/"
-   ],
-   [
-    "イベント",
-    "https://akita-inc.co.jp/recruit/category/event/"
-   ],
-   [
-    "フレッシュジョブフェスタに参加決定！",
-    "https://akita-inc.co.jp/recruit/2026/09/28/%e3%83%95%e3%83%ac%e3%83%83%e3%82%b7%e3%83%a5%e3%82%b8%e3%83%a7%e3%83%96%e3%83%95%e3%82%a7%e3%82%b9%e3%82%bf%e3%81%ab%e5%8f%82%e5%8a%a0%e6%b1%ba%e5%ae%9a%ef%bc%81/"
-   ],
-   [
-    "トラキャリアフェアに参加決定！",
-    "https://akita-inc.co.jp/recruit/2026/09/28/%e3%83%88%e3%83%a9%e3%82%ad%e3%83%a3%e3%83%aa%e3%82%a2%e3%83%95%e3%82%a7%e3%82%a2%e3%81%ab%e5%8f%82%e5%8a%a0%e6%b1%ba%e5%ae%9a%ef%bc%81/"
-   ],
-   [
-    "スポナビキャリアセミナーに参加決定！",
-    "https://akita-inc.co.jp/recruit/2026/08/21/%e3%82%b9%e3%83%9d%e3%83%8a%e3%83%93%e3%82%ad%e3%83%a3%e3%83%aa%e3%82%a2%e3%82%bb%e3%83%9f%e3%83%8a%e3%83%bc%e3%81%ab%e5%8f%82%e5%8a%a0%e6%b1%ba%e5%ae%9a%ef%bc%81/"
-   ],
-   [
-    "就職セミナーに参加決定！",
-    "https://akita-inc.co.jp/recruit/2026/05/12/%e5%b0%b1%e8%81%b7%e3%82%bb%e3%83%9f%e3%83%8a%e3%83%bc%e3%81%ab%e5%8f%82%e5%8a%a0%e6%b1%ba%e5%ae%9a%ef%bc%81/"
-   ],
-   [
-    "やるときに、当たり前のことを、しっかりやるだけ。平和が一番！ 02 豊田営業所K・S さん勤続 / 4年",
-    "https://akita-inc.co.jp/recruit/interview02/"
-   ],
-   [
-    "ドライバーを経験したからこその配車指示で、全体の運行効率UP！ 03 奈良営業所K・M さん勤続 / 6年",
-    "https://akita-inc.co.jp/recruit/interview03/"
-   ],
-   [
-    "「安全がすべてに優先する」をモットーに今日も一日 ご安全に！ 04 本社K・Y さん勤続 / 9年",
-    "https://akita-inc.co.jp/recruit/interview04/"
-   ],
-   [
-    "アキタのDXで、「働きすぎ」ることがなくて安心！ 05 奈良営業所M・Y さん勤続 / 5年",
-    "https://akita-inc.co.jp/recruit/interview05/"
-   ],
-   [
-    "最高のライフワークバランス！仕事のやりがいもある、いい職場です。 06 京都営業所F・K さん勤続 / 2年",
-    "https://akita-inc.co.jp/recruit/interview06/"
-   ],
-   [
-    "グリーン経営の立役者！車両設備、燃費、すべて“改善”しちゃいます！ 07 本社T・R さん勤続 / 3年",
-    "https://akita-inc.co.jp/recruit/interview07/"
-   ],
-   [
-    "アキタはとにかく安心・安全、そして楽しい会社です！ 08 熊本営業所N・K さん勤続 / 3年",
-    "https://akita-inc.co.jp/recruit/interview08/"
-   ],
-   [
-    "先輩方のフォローが手厚く、未経験者でも安心して働けます！ 09 新潟営業所T・Y さん勤続 / 9年",
-    "https://akita-inc.co.jp/recruit/interview09/"
-   ],
-   [
-    "子育て中の方、是非一緒にお仕事をしましょう。アキタはどんな方にも寄りそう会社です！ 11 本社Y・A さん勤続 / 4年",
-    "https://akita-inc.co.jp/recruit/interview11/"
-   ],
-   [
-    "求人を見る",
-    "https://akita-inc.co.jp/recruit/job_description2/"
-   ],
-   [
-    "お問い合わせ",
-    "https://akita-inc.co.jp/contact.html"
-   ],
-   [
-    "アキタ株式会社コーポレートサイト",
-    "https://akita-inc.co.jp/"
-   ]
-  ],
-  "site_foreign_words": [
-   "外国人",
-   "特定技能",
-   "ネパール"
-  ],
-  "site_title": "アキタ株式会社",
-  "site_url": "https://www.akita-inc.co.jp",
-  "site_checked": "2026-11-26"
- },
- "フジトランスポート株式会社": {
-  "employees": 2134,
-  "founded": "1978",
-  "website": "http://www.fujitransport.com",
-  "site_ok": true,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "フジトランスポート株式会社",
-  "site_url": "https://www.fujitransport.com",
-  "site_checked": "2026-11-26"
- },
  "医療法人社団 七徳会": {
   "employees": 251,
   "founded": "1985",
   "hw_checked": "2026-11-26"
- },
- "株式会社バロー": {
-  "employees": 27569,
-  "founded": "1958",
-  "website": "http://valorholdings.co.jp",
-  "site_ok": true,
-  "recruit_url": "https://valorholdings.co.jp/recruit/",
-  "links": [
-   [
-    "バローHDの5つの強み",
-    "https://valorholdings.co.jp/strength/"
-   ],
-   [
-    "企業情報",
-    "https://valorholdings.co.jp/corporate/"
-   ],
-   [
-    "トップメッセージ",
-    "https://valorholdings.co.jp/corporate/message.html"
-   ],
-   [
-    "経営理念・社名の由来",
-    "https://valorholdings.co.jp/corporate/principle.html"
-   ],
-   [
-    "役員紹介",
-    "https://valorholdings.co.jp/corporate/officers.html"
-   ],
-   [
-    "事業概要",
-    "https://valorholdings.co.jp/corporate/outline.html"
-   ],
-   [
-    "店舗数一覧",
-    "https://valorholdings.co.jp/corporate/stores.html"
-   ],
-   [
-    "沿革",
-    "https://valorholdings.co.jp/corporate/history.html"
-   ],
-   [
-    "アクセス",
-    "https://valorholdings.co.jp/corporate/access.html"
-   ],
-   [
-    "グループ企業紹介",
-    "https://valorholdings.co.jp/group/"
-   ],
-   [
-    "IR情報",
-    "https://valorholdings.co.jp/ir_top/"
-   ],
-   [
-    "経営戦略",
-    "https://valorholdings.co.jp/ir/management/strategy.html"
-   ],
-   [
-    "中期3ヵ年経営計画",
-    "https://valorholdings.co.jp/ir/management/plan.html"
-   ],
-   [
-    "コーポレート・ガバナンス",
-    "https://valorholdings.co.jp/ir/management/governance.html"
-   ],
-   [
-    "ディスクロージャーポリシー",
-    "https://valorholdings.co.jp/ir/management/disclosure-policy.html"
-   ],
-   [
-    "月次営業情報",
-    "https://valorholdings.co.jp/ir/finance/"
-   ],
-   [
-    "業績ハイライト",
-    "https://valorholdings.co.jp/ir/finance/highlight.html"
-   ],
-   [
-    "IRライブラリー",
-    "https://valorholdings.co.jp/ir/library/"
-   ],
-   [
-    "IRカレンダー",
-    "https://valorholdings.co.jp/ir/event/calendar.html"
-   ],
-   [
-    "株主総会",
-    "https://valorholdings.co.jp/ir/event/meeting.html"
-   ],
-   [
-    "株式基本情報",
-    "https://valorholdings.co.jp/ir/stock/"
-   ],
-   [
-    "株主還元（配当等）",
-    "https://valorholdings.co.jp/ir/stock/dividend.html"
-   ],
-   [
-    "株主の状況",
-    "https://valorholdings.co.jp/ir/stock/shareholder.html"
-   ],
-   [
-    "株式事務案内",
-    "https://valorholdings.co.jp/ir/stock/information.html"
-   ],
-   [
-    "IRニュース",
-    "https://valorholdings.co.jp/news-ir/"
-   ],
-   [
-    "電子公告",
-    "https://valorholdings.co.jp/ir/koukoku/"
-   ],
-   [
-    "IR情報に関するお問い合わせ",
-    "https://valorholdings.co.jp/ir/contact/"
-   ],
-   [
-    "社会貢献活動",
-    "https://valorholdings.co.jp/social-contribution/"
-   ],
-   [
-    "サステナビリティ",
-    "https://valorholdings.co.jp/sdgs/"
-   ],
-   [
-    "ESG",
-    "https://valorholdings.co.jp/sdgs/sustainability-vision2030/"
-   ],
-   [
-    "活動報告",
-    "https://valorholdings.co.jp/sdgs/activity/"
-   ],
-   [
-    "採用情報",
-    "https://valorholdings.co.jp/recruit/"
-   ],
-   [
-    "EN",
-    "https://valorholdings.co.jp/en/"
-   ],
-   [
-    "店舗用地・テナント・催事に関するお問い合わせ",
-    "https://valorholdings.co.jp/contact/tenant.html"
-   ],
-   [
-    "M&A案件に関するお問い合わせ",
-    "https://valorholdings.co.jp/contact/ma.html"
-   ],
-   [
-    "店舗営業に関するお問い合わせ",
-    "https://valorholdings.co.jp/contact/soudanshitsu.html"
-   ],
-   [
-    "ホーム",
-    "https://valorholdings.co.jp"
-   ],
-   [
-    "(株)バローホールディングス",
-    "http://valorholdings.co.jp/"
-   ],
-   [
-    "(株)バロー",
-    "http://valor.jp/"
-   ],
-   [
-    "新卒・中途採用",
-    "https://valor-recruit.jp/"
-   ],
-   [
-    "パート/アルバイト",
-    "https://valor-job.net/jobfind-smartphone/"
-   ],
-   [
-    "(株)ホームセンターバロー",
-    "http://homecentervalor.co.jp/"
-   ],
-   [
-    "新卒・中途採用",
-    "https://homecentervalor.co.jp/recruit"
-   ],
-   [
-    "中部薬品(株)",
-    "https://www.vdrug.co.jp/"
-   ],
-   [
-    "採用情報",
-    "https://www.vdrug.co.jp/recruit-2/"
-   ],
-   [
-    "(株)タチヤ",
-    "http://www.tachiya.co.jp/"
-   ],
-   [
-    "採用情報",
-    "https://tachiya.co.jp/recruit/"
-   ],
-   [
-    "(株)食鮮館タイヨー",
-    "http://www.syokusenkan-taiyo.co.jp/"
-   ],
-   [
-    "採用情報",
-    "https://taiyo-saiyo.com/"
-   ],
-   [
-    "(株)八百鮮",
-    "https://yao-sen.co.jp/"
-   ],
-   [
-    "採用情報",
-    "https://yao-sen.co.jp/saiyou_tokusetu/"
-   ],
-   [
-    "(株)ヤマタ",
-    "https://yamata-takoichi.com/"
-   ],
-   [
-    "(株)アクトス",
-    "http://www.axtos.com/"
-   ],
-   [
-    "採用情報",
-    "https://sc1.axtos.com/recruit/"
-   ],
-   [
-    "パート/アルバイト",
-    "https://axtos-saiyo.jp/-/top/index.html"
-   ],
-   [
-    "中部フーズ(株)",
-    "https://chubufoods.co.jp/"
-   ],
-   [
-    "採用情報",
-    "https://chubufoods.co.jp/recruit/"
-   ],
-   [
-    "大東食研(株)",
-    "https://daitoh-shokken.co.jp/"
-   ],
-   [
-    "採用情報",
-    "https://daitoh-shokken.co.jp/recruit/"
-   ],
-   [
-    "中部流通(株)",
-    "http://www.chuburyutu.co.jp/"
-   ],
-   [
-    "採用情報",
-    "http://www.chuburyutu.co.jp/recruit/"
-   ],
-   [
-    "中部興産(株)",
-    "https://www.chubu-kousan.co.jp/"
-   ],
-   [
-    "新卒採用",
-    "https://chubu-kousan.co.jp/newgr_recruit/"
-   ],
-   [
-    "ニュースリリース",
-    "https://valorholdings.co.jp/news/"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://valorholdings.co.jp/privacy-policy/"
-   ],
-   [
-    "サイトのご利用について",
-    "https://valorholdings.co.jp/terms-of-use/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "株式会社バローホールディングス",
-  "site_url": "https://valorholdings.co.jp",
-  "site_checked": "2026-11-26"
  },
  "株式会社 Zima": {
   "employees": 5,
@@ -14762,350 +13575,6 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
- },
- "株式会社 ワンロジスティクス 中部支社": {
-  "employees": 35,
-  "founded": "1990",
-  "hw_checked": "2026-11-26",
-  "website": "https://onelogi.co.jp",
-  "website_source": "hellowork",
-  "site_ok": true,
-  "recruit_url": "https://onelogi.co.jp/recruit/",
-  "links": [
-   [
-    "サービス",
-    "https://onelogi.co.jp/service/"
-   ],
-   [
-    "コールドチェーンプロジェクト",
-    "https://onelogi.co.jp/service/cold-chain-project/"
-   ],
-   [
-    "拠点一覧",
-    "https://onelogi.co.jp/service/center/"
-   ],
-   [
-    "企業情報",
-    "https://onelogi.co.jp/company/"
-   ],
-   [
-    "会社概要/沿革",
-    "https://onelogi.co.jp/company/information/"
-   ],
-   [
-    "経営理念",
-    "https://onelogi.co.jp/company/policy/"
-   ],
-   [
-    "トップメッセージ",
-    "https://onelogi.co.jp/company/top-message/"
-   ],
-   [
-    "サスティナビリティ",
-    "https://onelogi.co.jp/sustainability/"
-   ],
-   [
-    "主な取り組み",
-    "https://onelogi.co.jp/sustainability/efforts/"
-   ],
-   [
-    "ONELOGIジャーナル",
-    "https://onelogi.co.jp/onelogi-journal/"
-   ],
-   [
-    "お知らせ",
-    "https://onelogi.co.jp/news/"
-   ],
-   [
-    "運輸安全マネジメント",
-    "https://onelogi.co.jp/safety-management/"
-   ],
-   [
-    "採用",
-    "https://onelogi.co.jp/recruit/"
-   ],
-   [
-    "お問い合わせ",
-    "https://onelogi.co.jp/contact/"
-   ],
-   [
-    "ONELOGIのお仕事紹介",
-    "https://onelogi.co.jp/recruit/works/"
-   ],
-   [
-    "安定した経営基盤を構築し、社員の生活を守る 常務取締役 営業本部 本部長 T.Kさん",
-    "https://onelogi.co.jp/recruit/interview-tk/"
-   ],
-   [
-    "会社を、社会や従業員に潤いを与える場所に センター運営事業本部エリアマネージャー A.Wさん",
-    "https://onelogi.co.jp/recruit/interview-aw/"
-   ],
-   [
-    "広く深く物流を学べる環境で、自身の可能性を広げる 運輸事業本部配車担当 R.Sさん",
-    "https://onelogi.co.jp/recruit/interview-rs/"
-   ],
-   [
-    "やりたいことをサポートしてもらえる環境で、自分らしく成長する センター運営部フォークリフトオペレーター T.Nさん",
-    "https://onelogi.co.jp/recruit/interview-tn/"
-   ],
-   [
-    "明るく安心して働ける環境で、自分らしく走り続けたい 低温物流部トラックドライバー E.Aさん",
-    "https://onelogi.co.jp/recruit/interview-ea/"
-   ],
-   [
-    "研修制度",
-    "https://onelogi.co.jp/recruit/training-program/"
-   ],
-   [
-    "福利厚生",
-    "https://onelogi.co.jp/recruit/welfare-benefits/"
-   ],
-   [
-    "Q＆A",
-    "https://onelogi.co.jp/recruit/faq/"
-   ],
-   [
-    "新卒採用",
-    "https://onelogi.co.jp/recruit/new-grad/"
-   ],
-   [
-    "中途採用",
-    "https://onelogi-recruit.jp/"
-   ],
-   [
-    "物流倉庫の1日",
-    "https://onelogi.co.jp/recruit/schedule/"
-   ],
-   [
-    "日本中の美味しいを、いつでもどこでも全国コールドチェーンプロジェクトのご紹介",
-    "https://onelogi.co.jp/recruit/cold-chain-project/"
-   ],
-   [
-    "数字で見るONELOGI",
-    "https://onelogi.co.jp/recruit/number/"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://onelogi.co.jp/privacy-policy/"
-   ],
-   [
-    "企業倫理綱領",
-    "https://onelogi.co.jp/ethics/"
-   ],
-   [
-    "反社会的勢力に対する基本方針",
-    "https://onelogi.co.jp/antisocial/"
-   ],
-   [
-    "ホーム",
-    "https://onelogi.co.jp/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "株式会社ワンロジスティクス - 株式会社ワンロジスティクス",
-  "site_url": "https://onelogi.co.jp",
-  "site_checked": "2026-11-26"
- },
- "リ・プロダクツ株式会社": {
-  "employees": 670,
-  "founded": "1980",
-  "website": "http://www.re-products.co.jp/",
-  "site_ok": true,
-  "recruit_url": "https://www.re-products.co.jp/recruit/",
-  "links": [
-   [
-    "お問い合わせ",
-    "https://www.re-products.co.jp/contact/"
-   ],
-   [
-    "資料ダウンロード",
-    "https://www.re-products.co.jp/download/"
-   ],
-   [
-    "サービス一覧",
-    "https://www.re-products.co.jp/service/"
-   ],
-   [
-    "場所から探す",
-    "https://www.re-products.co.jp/place/"
-   ],
-   [
-    "会社情報",
-    "https://www.re-products.co.jp/about/"
-   ],
-   [
-    "導入事例",
-    "https://www.re-products.co.jp/case/"
-   ],
-   [
-    "コラム",
-    "https://www.re-products.co.jp/column/"
-   ],
-   [
-    "採用情報",
-    "https://www.re-products.co.jp/recruit/"
-   ],
-   [
-    "お知らせ",
-    "https://www.re-products.co.jp/news/"
-   ],
-   [
-    "おそうじレンタル",
-    "https://www.re-products.co.jp/pikapika_pro/"
-   ],
-   [
-    "【EC】おそうじ快適サポート",
-    "https://osouji-kaiteki-support.re-products.co.jp/"
-   ],
-   [
-    "Remake",
-    "https://www.re-products.co.jp/service/remake/"
-   ],
-   [
-    "EZシリーズ",
-    "https://www.re-products.co.jp/service/remake/ez/"
-   ],
-   [
-    "Reエコ・コート",
-    "https://www.re-products.co.jp/service/remake/re-eco-coat/"
-   ],
-   [
-    "Recycle",
-    "https://www.re-products.co.jp/service/recycle/"
-   ],
-   [
-    "おそうじ用品の販売",
-    "https://www.re-products.co.jp/service/recycle/cleaning-supplies/"
-   ],
-   [
-    "OEM生産",
-    "https://www.re-products.co.jp/service/recycle/oem/"
-   ],
-   [
-    "マットサービス",
-    "https://www.re-products.co.jp/service/recycle/mat/"
-   ],
-   [
-    "清掃・施設維持管理",
-    "https://www.re-products.co.jp/service/refresh/"
-   ],
-   [
-    "飲食店",
-    "https://www.re-products.co.jp/place/restaurant/"
-   ],
-   [
-    "介護施設",
-    "https://www.re-products.co.jp/place/nursing/"
-   ],
-   [
-    "温浴施設",
-    "https://www.re-products.co.jp/place/spa/"
-   ],
-   [
-    "ゴルフ場",
-    "https://www.re-products.co.jp/place/golf/"
-   ],
-   [
-    "小売店舗",
-    "https://www.re-products.co.jp/place/retail/"
-   ],
-   [
-    "アミューズメント施設",
-    "https://www.re-products.co.jp/place/amusement/"
-   ],
-   [
-    "宿泊施設",
-    "https://www.re-products.co.jp/place/hotel/"
-   ],
-   [
-    "会社概要",
-    "https://www.re-products.co.jp/about/company/"
-   ],
-   [
-    "企業理念",
-    "https://www.re-products.co.jp/about/philosophy/"
-   ],
-   [
-    "私たちが選ばれる理由",
-    "https://www.re-products.co.jp/about/reason/"
-   ],
-   [
-    "メンバー紹介",
-    "https://www.re-products.co.jp/about/member/"
-   ],
-   [
-    "3分でわかる リ・プロダクツ",
-    "https://www.re-products.co.jp/about/3-min/"
-   ],
-   [
-    "よくある質問",
-    "https://www.re-products.co.jp/faq/"
-   ],
-   [
-    "大規模複合ビル（オフィス・マンション）の施設管理",
-    "https://www.re-products.co.jp/recruit/jobs/complex-building-management/"
-   ],
-   [
-    "Indeed",
-    "https://jp.indeed.com/cmp/リ・プロダクツ株式会社"
-   ],
-   [
-    "engage",
-    "https://en-gage.net/re-products_career/"
-   ],
-   [
-    "カジュアル面談を申し込む",
-    "https://www.re-products.co.jp/recruit/meeting/"
-   ],
-   [
-    "製品・サービスに関するご相談・お問い合わせ",
-    "https://www.re-products.co.jp/contact/product-service/"
-   ],
-   [
-    "資料ダウンロード",
-    "https://www.re-products.co.jp/download"
-   ],
-   [
-    "おそうじレンタルについて",
-    "https://www.re-products.co.jp/contact/rental/"
-   ],
-   [
-    "清掃用品の販売EC おそうじ快適サポート について",
-    "https://www.re-products.co.jp/contact/ec/"
-   ],
-   [
-    "TOP",
-    "https://www.re-products.co.jp/"
-   ],
-   [
-    "ろぼあひる",
-    "https://x.com/pikapika_pro"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.re-products.co.jp/privacy-policy/"
-   ],
-   [
-    "サイトマップ",
-    "https://www.re-products.co.jp/sitemap/"
-   ],
-   [
-    "面接をご希望の方はこちら",
-    "https://arwrk.net/recruit/pr6dwdfcrq02983/14003815/"
-   ],
-   [
-    "カジュアル面談を申し込む",
-    "https://www.re-products.co.jp/recruit/meeting/?position=%E5%A4%A7%E8%A6%8F%E6%A8%A1%E8%A4%87%E5%90%88%E3%83%93%E3%83%AB%EF%BC%88%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%83%BB%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89%E3%81%AE%E6%96%BD%E8%A8%AD%E7%AE%A1%E7%90%86"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.re-products.co.jp/privacy/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "リ・プロダクツ株式会社 | 清掃DX・業務用清掃ロボット・清掃サービス",
-  "site_url": "https://www.re-products.co.jp/",
   "site_checked": "2026-11-26"
  },
  "医療法人社団 親和会 サービス付き高齢者向け住宅ラ・サンテ富 山西": {
@@ -15739,18 +14208,6 @@
   "employees": 100,
   "founded": "1969",
   "hw_checked": "2026-11-26"
- },
- "株式会社 平成観光": {
-  "employees": 224,
-  "founded": "1989",
-  "website": "http://www.heiseikankou.com",
-  "site_ok": true,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "株式会社平成観光 - 夢と感動のおもちゃ箱カンパニー - 東海地区を中心とした全国のパチンコホール「KEIZ（ケイズ）」の運営",
-  "site_url": "https://www.heiseikankou.com",
-  "site_checked": "2026-11-26"
  },
  "社会福祉法人 富山聖マリア会 特別養護老人ホーム 常楽園": {
   "employees": 65,
@@ -16865,330 +15322,6 @@
   "site_foreign_words": [],
   "site_title": "大規模修繕・改修工事|建物調査診断|レアテック株式会社|ビル・マンション・住宅",
   "site_url": "https://www.reatec.co.jp",
-  "site_checked": "2026-11-26"
- },
- "株式会社 あきんどスシロー": {
-  "employees": 46138,
-  "founded": "1984",
-  "website": "http://www.akindo-sushiro.co.jp",
-  "site_ok": true,
-  "recruit_url": "https://akindo-sushiro-job.net/jobfind-pc/",
-  "links": [
-   [
-    "HOME",
-    "https://akindo-sushiro-job.net/jobfind-pc/"
-   ],
-   [
-    "現在地から探す",
-    "https://job01.locationsmart.org/map.html?id=sushiro"
-   ],
-   [
-    "店舗から探す",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?brand=1"
-   ],
-   [
-    "奨学金制度",
-    "https://akindo-sushiro-job.net/food-and-life_lp/scholarship.html"
-   ],
-   [
-    "お仕事の流れ",
-    "https://akindo-sushiro-job.net/flow/"
-   ],
-   [
-    "正社員採用 総合サイトへ正社員をご希望のかた",
-    "https://www.akindo-sushiro.co.jp/recruit/"
-   ],
-   [
-    "積極採用中の店舗はこちら",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?merit=1049&brand=1"
-   ],
-   [
-    "北海道・東北",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/HokkaidoTohoku/All"
-   ],
-   [
-    "北海道",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/HokkaidoTohoku/Hokkaido"
-   ],
-   [
-    "青森",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/HokkaidoTohoku/Aomori"
-   ],
-   [
-    "岩手",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/HokkaidoTohoku/Iwate"
-   ],
-   [
-    "宮城",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/HokkaidoTohoku/Miyagi"
-   ],
-   [
-    "秋田",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/HokkaidoTohoku/Akita"
-   ],
-   [
-    "山形",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/HokkaidoTohoku/Yamagata"
-   ],
-   [
-    "福島",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/HokkaidoTohoku/Fukushima"
-   ],
-   [
-    "関東",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kanto/All"
-   ],
-   [
-    "東京",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kanto/Tokyo"
-   ],
-   [
-    "神奈川",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kanto/Kanagawa"
-   ],
-   [
-    "埼玉",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kanto/Saitama"
-   ],
-   [
-    "千葉",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kanto/Chiba"
-   ],
-   [
-    "茨城",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kanto/Ibaraki"
-   ],
-   [
-    "栃木",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kanto/Tochigi"
-   ],
-   [
-    "群馬",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kanto/Gunma"
-   ],
-   [
-    "甲信越・北陸",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KoshinetuHokuriku/All"
-   ],
-   [
-    "山梨",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KoshinetuHokuriku/Yamanashi"
-   ],
-   [
-    "長野",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KoshinetuHokuriku/Nagano"
-   ],
-   [
-    "新潟",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KoshinetuHokuriku/Niigata"
-   ],
-   [
-    "富山",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KoshinetuHokuriku/Toyama"
-   ],
-   [
-    "石川",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KoshinetuHokuriku/Ishikawa"
-   ],
-   [
-    "福井",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KoshinetuHokuriku/Fukui"
-   ],
-   [
-    "東海",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Tokai/All"
-   ],
-   [
-    "愛知",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Tokai/Aichi"
-   ],
-   [
-    "岐阜",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Tokai/Gifu"
-   ],
-   [
-    "三重",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Tokai/Mie"
-   ],
-   [
-    "静岡",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Tokai/Shizuoka"
-   ],
-   [
-    "関西",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kansai/All"
-   ],
-   [
-    "大阪",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kansai/Osaka"
-   ],
-   [
-    "兵庫",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kansai/Hyogo"
-   ],
-   [
-    "京都",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kansai/Kyoto"
-   ],
-   [
-    "滋賀",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kansai/Shiga"
-   ],
-   [
-    "奈良",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kansai/Nara"
-   ],
-   [
-    "和歌山",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/Kansai/Wakayama"
-   ],
-   [
-    "中国・四国",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/All"
-   ],
-   [
-    "岡山",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/Okayama"
-   ],
-   [
-    "広島",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/Hiroshima"
-   ],
-   [
-    "鳥取",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/Tottori"
-   ],
-   [
-    "島根",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/Shimane"
-   ],
-   [
-    "山口",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/Yamaguchi"
-   ],
-   [
-    "香川",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/Kagawa"
-   ],
-   [
-    "徳島",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/Tokushima"
-   ],
-   [
-    "愛媛",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/Ehime"
-   ],
-   [
-    "高知",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/ChugokuShikoku/Kouchi"
-   ],
-   [
-    "九州・沖縄",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KyushuOkinawa/All"
-   ],
-   [
-    "福岡",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KyushuOkinawa/Fukuoka"
-   ],
-   [
-    "佐賀",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KyushuOkinawa/Saga"
-   ],
-   [
-    "長崎",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KyushuOkinawa/Nagasaki"
-   ],
-   [
-    "熊本",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KyushuOkinawa/Kumamoto"
-   ],
-   [
-    "大分",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KyushuOkinawa/Oita"
-   ],
-   [
-    "宮崎",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KyushuOkinawa/Miyazaki"
-   ],
-   [
-    "鹿児島",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KyushuOkinawa/Kagoshima"
-   ],
-   [
-    "沖縄",
-    "https://akindo-sushiro-job.net/jobfind-pc/map/KyushuOkinawa/Okinawa"
-   ],
-   [
-    "土日祝のみOK",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?merit=1042&brand=1"
-   ],
-   [
-    "主婦・主夫歓迎",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?merit=1047&brand=1"
-   ],
-   [
-    "高校生OK",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?merit=1039&brand=1"
-   ],
-   [
-    "大学生歓迎",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?merit=1034&brand=1"
-   ],
-   [
-    "50代・60代のシニア歓迎",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?merit=1053&brand=1"
-   ],
-   [
-    "外国人歓迎",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?merit=1052&brand=1"
-   ],
-   [
-    "フリーター歓迎",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?merit=1044&brand=1"
-   ],
-   [
-    "社員登用あり",
-    "https://akindo-sushiro-job.net/jobfind-pc/area/All?merit=1029&brand=1"
-   ],
-   [
-    "大学生のアルバイトなら",
-    "https://akindo-sushiro-job.net/food-and-life_lp/daigakusei.html"
-   ],
-   [
-    "高校生のアルバイトなら",
-    "https://akindo-sushiro-job.net/food-and-life_lp/koukousei.html"
-   ],
-   [
-    "50代・60代が活躍中シニアアルバイト特集",
-    "https://akindo-sushiro-job.net/senior/"
-   ],
-   [
-    "がいこくじんのかたへjobs for foreigners！",
-    "https://akindo-sushiro-job.net/frgrs/"
-   ],
-   [
-    "就活ハラスメント防止に関する基本方針",
-    "https://food-and-life.co.jp/recruitment-harassment/"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.akindo-sushiro.co.jp/privacy/"
-   ],
-   [
-    "Google Analyticsの利用について",
-    "https://info2.recop.jp/privacy/analytics.pdf"
-   ],
-   [
-    "リクオプ",
-    "https://recop.jp/"
-   ]
-  ],
-  "site_foreign_words": [
-   "外国人",
-   "foreign"
-  ],
-  "site_title": "株式会社あきんどスシロー",
-  "site_url": "https://www.akindo-sushiro.co.jp",
   "site_checked": "2026-11-26"
  },
  "ゲンキー株式会社": {
@@ -19347,119 +17480,6 @@
   "site_title": "福祉コミュニティあいの風",
   "site_checked": "2026-12-04"
  },
- "株式会社 ナショナルメンテナンス": {
-  "employees": 1235,
-  "founded": "1970",
-  "website": "https://nasyomen.co.jp/",
-  "site_ok": true,
-  "site_url": "https://nasyomen.co.jp/",
-  "recruit_url": "https://nasyomen.co.jp/recruit/",
-  "links": [
-   [
-    "ホームHome",
-    "https://nasyomen.co.jp/"
-   ],
-   [
-    "おしらせNews",
-    "https://nasyomen.co.jp/news/"
-   ],
-   [
-    "会社案内Company",
-    "https://nasyomen.co.jp/company/"
-   ],
-   [
-    "企業理念",
-    "https://nasyomen.co.jp/company/philosophy/"
-   ],
-   [
-    "会社概要",
-    "https://nasyomen.co.jp/company/company-profile/"
-   ],
-   [
-    "数字で見るナショナルメンテナンス",
-    "https://nasyomen.co.jp/company/facts/"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://nasyomen.co.jp/privacy-policy/"
-   ],
-   [
-    "事業案内Services",
-    "https://nasyomen.co.jp/services/"
-   ],
-   [
-    "施設保全事業",
-    "https://nasyomen.co.jp/services/maintenance/"
-   ],
-   [
-    "清掃管理事業",
-    "https://nasyomen.co.jp/services/cleaning/"
-   ],
-   [
-    "警備保安事業",
-    "https://nasyomen.co.jp/services/security/"
-   ],
-   [
-    "建設工事事業",
-    "https://nasyomen.co.jp/services/construction/"
-   ],
-   [
-    "採用情報Recruit",
-    "https://nasyomen.co.jp/recruit/"
-   ],
-   [
-    "トップインタビュー",
-    "https://nasyomen.co.jp/company/top-interview/"
-   ],
-   [
-    "先輩インタビュー",
-    "https://nasyomen.co.jp/recruit/staffinterview/"
-   ],
-   [
-    "先輩インタビュー01 / 荒 木 真 衣 さん",
-    "https://nasyomen.co.jp/recruit/araki/"
-   ],
-   [
-    "先輩インタビュー02 / 沖 勇 気 さん",
-    "https://nasyomen.co.jp/recruit/oki/"
-   ],
-   [
-    "先輩インタビュー03 / 山 本 昇 太さん",
-    "https://nasyomen.co.jp/recruit/yamamoto/"
-   ],
-   [
-    "成長支援・福利厚生",
-    "https://nasyomen.co.jp/recruit/career-benefits/"
-   ],
-   [
-    "よくあるご質問",
-    "https://nasyomen.co.jp/recruit/faq/"
-   ],
-   [
-    "新卒採用",
-    "https://nasyomen.co.jp/entry/"
-   ],
-   [
-    "もっとみる",
-    "https://nasyomen.co.jp/recruit/oki"
-   ],
-   [
-    "もっと見る",
-    "https://nasyomen.co.jp/recruit/yamamoto"
-   ],
-   [
-    "お問い合わせ",
-    "https://nasyomen.co.jp/contact"
-   ],
-   [
-    "Home",
-    "https://nasyomen.sakura.ne.jp/wp/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "株式会社ナショナルメンテナンス | 清掃・設備・警備の総合ビルメンテナンス",
-  "site_checked": "2026-12-04"
- },
  "ファーマパック 株式会社": {
   "employees": 322,
   "founded": "1986",
@@ -20461,877 +18481,6 @@
   ],
   "site_foreign_words": [],
   "site_title": "株式会社横山商会",
-  "site_checked": "2026-12-04"
- },
- "株式会社クリエ": {
-  "employees": 14,
-  "founded": "1986",
-  "website": "http://www.c-clie.co.jp",
-  "site_ok": true,
-  "site_url": "https://www.c-clie.co.jp",
-  "recruit_url": "https://www.c-clie.co.jp/recruit/",
-  "links": [
-   [
-    "お問い合わせ",
-    "https://www.c-clie.co.jp/contact/"
-   ],
-   [
-    "製品一覧",
-    "https://www.c-clie.co.jp/products/"
-   ],
-   [
-    "ススのお悩みに",
-    "https://www.c-clie.co.jp/soot/"
-   ],
-   [
-    "薪窯排気煤取装置 ススとり君",
-    "https://www.c-clie.co.jp/products/soot-emission/"
-   ],
-   [
-    "燻煙排気処理装置 ヤニとり君",
-    "https://www.c-clie.co.jp/products/tar_emission/"
-   ],
-   [
-    "火炎遮断装置 Bibo",
-    "https://www.c-clie.co.jp/products/bibo/"
-   ],
-   [
-    "薪窯・薪ストーブ用強制排気装置 DRACO",
-    "https://www.c-clie.co.jp/products/draco/"
-   ],
-   [
-    "においのお悩みに",
-    "https://www.c-clie.co.jp/smell/"
-   ],
-   [
-    "エアークリーン",
-    "https://www.c-clie.co.jp/products/air_clean/"
-   ],
-   [
-    "珈琲焙煎排気処理装置 ばいせん君",
-    "https://www.c-clie.co.jp/products/roast/"
-   ],
-   [
-    "活性炭脱臭装置 C-Box",
-    "https://www.c-clie.co.jp/products/freshener/"
-   ],
-   [
-    "換気のお悩みに",
-    "https://www.c-clie.co.jp/ventilation/"
-   ],
-   [
-    "換気口（天井給気口・給気フード）",
-    "https://www.c-clie.co.jp/products/supply/"
-   ],
-   [
-    "循環式リターンフード",
-    "https://www.c-clie.co.jp/products/range_hood/"
-   ],
-   [
-    "油煙・煤塵のお悩みに",
-    "https://www.c-clie.co.jp/oil_smoke/"
-   ],
-   [
-    "オーバースプレー除去装置「塗装用ドルフィンダンパー」",
-    "https://www.c-clie.co.jp/color_dolphin/"
-   ],
-   [
-    "ガス焚き 溶岩焼グリル",
-    "https://www.c-clie.co.jp/products/lava_grill/"
-   ],
-   [
-    "納入実績",
-    "https://www.c-clie.co.jp/works/"
-   ],
-   [
-    "メンテナンス",
-    "https://www.c-clie.co.jp/maintenance/"
-   ],
-   [
-    "コラム",
-    "https://www.c-clie.co.jp/category/column/"
-   ],
-   [
-    "よくある質問",
-    "https://www.c-clie.co.jp/faq/"
-   ],
-   [
-    "会社概要",
-    "https://www.c-clie.co.jp/company/"
-   ],
-   [
-    "求人募集",
-    "https://www.c-clie.co.jp/recruit/"
-   ],
-   [
-    "資料ダウンロード",
-    "https://www.c-clie.co.jp/dl_form/"
-   ],
-   [
-    "オンラインストア",
-    "https://www.c-clie.co.jp/onlinestore_branch/"
-   ],
-   [
-    "応募フォーム",
-    "https://www.c-clie.co.jp/recruit_form//"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.c-clie.co.jp/policy/"
-   ],
-   [
-    "© CLIE All rights reserved.",
-    "https://www.c-clie.co.jp"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "【公式】株式会社クリエ - 換気装置の総合メーカー",
-  "site_checked": "2026-12-04"
- },
- "三菱ふそうトラック・バス 株式会社 東海ふそう": {
-  "employees": 10000,
-  "founded": "2003",
-  "website": "http://www.mitsubishi-fuso.com",
-  "site_ok": true,
-  "site_url": "https://www.mitsubishi-fuso.com",
-  "recruit_url": "https://www.mitsubishi-fuso.com/ja/career/",
-  "links": [
-   [
-    "製品情報",
-    "https://www.mitsubishi-fuso.com/ja/products/"
-   ],
-   [
-    "パーツ＆サービス",
-    "https://www.mitsubishi-fuso.com/ja/parts-services/parts-accessories/genuine-parts/"
-   ],
-   [
-    "購入サポート",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/dtfs/"
-   ],
-   [
-    "ニュースルーム",
-    "https://www.mitsubishi-fuso.com/ja/newsroom/"
-   ],
-   [
-    "企業情報",
-    "https://www.mitsubishi-fuso.com/ja/corporate-profile/"
-   ],
-   [
-    "採用情報",
-    "https://www.mitsubishi-fuso.com/"
-   ],
-   [
-    "リコール情報",
-    "https://www.mitsubishi-fuso.com/ja/news-recall/recall-information/"
-   ],
-   [
-    "販売店検索",
-    "https://maps.mitsubishi-fuso.com/"
-   ],
-   [
-    "English",
-    "https://www.mitsubishi-fuso.com/en"
-   ],
-   [
-    "高校生・専門学生採用サイト 技能職・メカニック職 Read",
-    "https://www.mitsubishi-fuso.com/highschool/"
-   ],
-   [
-    "障がい者採用サイト Read",
-    "https://www.mitsubishi-fuso.com/disability/"
-   ],
-   [
-    "就職活動におけるハラスメント防止への取り組み Read",
-    "https://www.mitsubishi-fuso.com/recruit/harassment/"
-   ],
-   [
-    "サービス",
-    "https://www.mitsubishi-fuso.com/ja/parts-services/services/genuine-maintenance/"
-   ],
-   [
-    "お問い合わせ",
-    "https://www.mitsubishi-fuso.com/ja/contact/"
-   ],
-   [
-    "ニュース・お知らせ",
-    "https://www.mitsubishi-fuso.com/ja/news-main/press-release/"
-   ],
-   [
-    "採用情報",
-    "https://www.mitsubishi-fuso.com/ja/career/"
-   ],
-   [
-    "特定整備(自動車一覧表）",
-    "https://www.mitsubishi-fuso.com/ja/%e7%89%b9%e5%ae%9a%e6%95%b4%e5%82%99%e8%87%aa%e5%8b%95%e8%bb%8a%e4%b8%80%e8%a6%a7%e8%a1%a8%ef%bc%89/"
-   ],
-   [
-    "ふそうライフ",
-    "https://www.mitsubishi-fuso.com/ja/fusolife/"
-   ],
-   [
-    "ふそうマガジン",
-    "https://www.mitsubishi-fuso.com/ja/fuso-magazine/"
-   ],
-   [
-    "トラック",
-    "https://www.mitsubishi-fuso.com/ja/products/trucks/"
-   ],
-   [
-    "バス",
-    "https://www.mitsubishi-fuso.com/ja/products/buses/"
-   ],
-   [
-    "産業用エンジン",
-    "https://www.mitsubishi-fuso.com/ja/products/industrial-engines/"
-   ],
-   [
-    "デジタル",
-    "https://www.mitsubishi-fuso.com/ja/products/digital/"
-   ],
-   [
-    "中古車",
-    "https://www.mitsubishi-fuso.com/ja/%e4%b8%ad%e5%8f%a4%e8%bb%8a/%e4%b8%ad%e5%8f%a4%e8%bb%8a%e6%a4%9c%e7%b4%a2/"
-   ],
-   [
-    "販売店 検索",
-    "https://www.mitsubishi-fuso.com/maps/"
-   ],
-   [
-    "カタログ請求",
-    "https://www.mitsubishi-fuso.com/ja/physical-form/"
-   ],
-   [
-    "カタログダウンロード",
-    "https://www.mitsubishi-fuso.com/ja/catalog-form/"
-   ],
-   [
-    "ご利用に関して",
-    "https://www.mitsubishi-fuso.com/ja/site-policy/"
-   ],
-   [
-    "個人情報保護についての方針",
-    "https://assets.mitsubishi-fuso.com/fusoassets/2026/03/20260401_MFTBC-PrivacyStatement.pdf"
-   ],
-   [
-    "Cookieの使用に関する方針",
-    "https://www.mitsubishi-fuso.com/ja/cookie%e3%81%ae%e4%bd%bf%e7%94%a8%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e6%96%b9%e9%87%9d/"
-   ],
-   [
-    "コネクテッドビークルデータポリシー",
-    "https://assets.mitsubishi-fuso.com/fusoassets/2026/03/Connected-Vehicle-Data-Policy_JPEN_20260310_confirmed.pdf"
-   ],
-   [
-    "Canter • Canter EX 小型トラック",
-    "https://www.mitsubishi-fuso.com/ja/product/canter/"
-   ],
-   [
-    "eCanter 小型EVトラック",
-    "https://www.mitsubishi-fuso.com/ja/product/new-ecanter/"
-   ],
-   [
-    "Fighter 中型トラック",
-    "https://www.mitsubishi-fuso.com/ja/product/fighter/"
-   ],
-   [
-    "Super Great 大型トラック",
-    "https://www.mitsubishi-fuso.com/ja/product/new-super-great/"
-   ],
-   [
-    "※FUSO BUS株式会社のサイトへ移動します Rosa 小型バス",
-    "https://www.mitsubishi-fuso.com/ja/product/rosa/"
-   ],
-   [
-    "※FUSO BUS株式会社のサイトへ移動します Aero Queen/Ace 大型バス",
-    "https://www.mitsubishi-fuso.com/ja/product/aero-queen/"
-   ],
-   [
-    "※FUSO BUS株式会社のサイトへ移動します Aero Star 大型バス",
-    "https://www.mitsubishi-fuso.com/ja/product/aero-star/"
-   ],
-   [
-    "産業用エンジン 全製品",
-    "https://www.mitsubishi-fuso.com/ja/product/industrial-engines/"
-   ],
-   [
-    "eモビリティ",
-    "https://www.mitsubishi-fuso.com/ja/emobility/"
-   ],
-   [
-    "ボディビルダーポータルサイト",
-    "https://bb-portal2.mitsubishi-fuso.com/"
-   ],
-   [
-    "トラックコネクト テレマティクスソリューション",
-    "https://www.truckonnect.jp/ja"
-   ],
-   [
-    "WISE Systems デジタル製品",
-    "https://www.mitsubishi-fuso.com/ja/product/wise-systems/"
-   ],
-   [
-    "パーツ＆アクセサリー",
-    "https://www.mitsubishi-fuso.com/ja/parts-services/parts-accessories/"
-   ],
-   [
-    "オンラインパーツショップについて",
-    "https://www.mitsubishi-fuso.com/ja/parts-services/parts-accessories/fuso-shop/"
-   ],
-   [
-    "ふそうバリューパーツ",
-    "https://www.mitsubishi-fuso.com/ja/parts-services/parts-accessories/fuso-value-parts/"
-   ],
-   [
-    "純正アクセサリー",
-    "https://www.mitsubishi-fuso.com/ja/parts-services/parts-accessories/genuine-accessories/"
-   ],
-   [
-    "純正油脂ケミカル",
-    "https://www.mitsubishi-fuso.com/ja/parts-services/parts-accessories/genuine-chemicals/"
-   ],
-   [
-    "純正リマニ部品",
-    "https://www.mitsubishi-fuso.com/ja/parts-services/parts-accessories/genuine-reman-parts/"
-   ],
-   [
-    "サービス",
-    "https://www.mitsubishi-fuso.com/ja/parts-services/services/"
-   ],
-   [
-    "FUSO VALUE",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/products/fuso-value/"
-   ],
-   [
-    "材料調査・分析サービス",
-    "https://www.mitsubishi-fuso.com/ja/materiallab/"
-   ],
-   [
-    "三菱ふそう_ショップ",
-    "https://shop.mitsubishi-fuso.com/mftbc/ja/"
-   ],
-   [
-    "レスキューマニュアル・電池の回収・リサイクル",
-    "https://www.mitsubishi-fuso.com/ja/rescue-manuals/"
-   ],
-   [
-    "DTFSA企業情報",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/company/"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/company/privacy-policy/"
-   ],
-   [
-    "DTFSA: 社員等個人情報の取扱いについて",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/company/personal_information/"
-   ],
-   [
-    "反社会的勢力に対する基本方針",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/company/anti-social/"
-   ],
-   [
-    "指定信用情報機関",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/company/credit/"
-   ],
-   [
-    "商品案内",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/products/"
-   ],
-   [
-    "FUSOパワーリース",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/products/power-lease/"
-   ],
-   [
-    "FUSOあんしんリース",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/products/anshin-lease/"
-   ],
-   [
-    "FUSOマイレージリース",
-    "https://mileagelease.mitsubishi-fuso.com/"
-   ],
-   [
-    "オートリース",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/products/auto-lease/"
-   ],
-   [
-    "オートローン",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/products/auto-loan/"
-   ],
-   [
-    "ラフィットプラス",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/products/lafit/"
-   ],
-   [
-    "FUSOアシスト",
-    "https://www.mitsubishi-fuso.com/ja/fuso%e3%82%a2%e3%82%b7%e3%82%b9%e3%83%88/"
-   ],
-   [
-    "FUSOリース カスタマーサポート",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/customer-service/"
-   ],
-   [
-    "重要なお知らせ",
-    "https://www.mitsubishi-fuso.com/ja/financial-services/announcement/"
-   ],
-   [
-    "ニュースリリース",
-    "https://www.mitsubishi-fuso.com/ja/newsroom/news-release/"
-   ],
-   [
-    "ふそうライフ",
-    "https://www.mitsubishi-fuso.com/ja/newsroom/fusolife/"
-   ],
-   [
-    "車両のメンテナンス情報",
-    "https://www.mitsubishi-fuso.com/ja/newsroom/customer-notices/"
-   ],
-   [
-    "企業からのお知らせ",
-    "https://www.mitsubishi-fuso.com/ja/newsroom/corporate-notifications/"
-   ],
-   [
-    "大型車脱輪事故防止活動について",
-    "https://www.mitsubishi-fuso.com/ja/%e5%a4%a7%e5%9e%8b%e8%bb%8a%e8%84%b1%e8%bc%aa%e4%ba%8b%e6%95%85%e9%98%b2%e6%ad%a2%e6%b4%bb%e5%8b%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
-   ],
-   [
-    "販売店検索",
-    "https://www.mitsubishi-fuso.com/ja/maps/"
-   ],
-   [
-    "「こちら」",
-    "https://www.mitsubishi-fuso.com/ja/news-main/corporate-notices/2026/04/01/archion-investor-day-archive/"
-   ],
-   [
-    "詳細はこちら",
-    "https://www.mitsubishi-fuso.com/ja/super-great-30th/"
-   ],
-   [
-    "詳細はこちら",
-    "https://www.mitsubishi-fuso.com/ja/parts-shop-redirect/"
-   ],
-   [
-    "詳細はこちら",
-    "https://www.mitsubishi-fuso.com/ja/evnion-redirect/"
-   ],
-   [
-    "すべて見る",
-    "https://www.mitsubishi-fuso.com/news-main/press-release/"
-   ],
-   [
-    "大型トラック「スーパーグレート」誕生30周年を記念した「30周年特別仕様車」を限定90台で発売",
-    "https://www.mitsubishi-fuso.com/ja/news-main/press-release/2026/11/26/super-great-30th/"
-   ],
-   [
-    "特約販売会社の太平興業株式会社、横手支店を移転",
-    "https://www.mitsubishi-fuso.com/ja/news-main/press-release/2026/11/24/taihei-kogyou-relocation/"
-   ],
-   [
-    "第11回 JAPAN BUILD TOKYOに出展",
-    "https://www.mitsubishi-fuso.com/ja/news-main/press-release/2026/11/18/japan-build-tokyo-11th/"
-   ],
-   [
-    "「2026年度 セールス＆カスタマーサービスコンテスト」を開催",
-    "https://www.mitsubishi-fuso.com/ja/news-main/press-release/2026/11/17/service-contest-2026/"
-   ],
-   [
-    "詳細を見る",
-    "https://www.mitsubishi-fuso.com/ja/emobility"
-   ],
-   [
-    "Read More",
-    "https://www.mitsubishi-fuso.com/ja/fusolife/go-beyond/"
-   ],
-   [
-    "詳細を見る",
-    "https://www.mitsubishi-fuso.com/ja/news-main/"
-   ],
-   [
-    "詳細を見る",
-    "https://www.mitsubishi-fuso.com/ja/truckonnect/"
-   ],
-   [
-    "検索はこちら",
-    "https://www.mitsubishi-fuso.com/ja/maps_redirect/"
-   ],
-   [
-    "個人情報保護についての方針",
-    "https://www.mitsubishi-fuso.com/ja/mftbc-privacy-statement-jp/"
-   ],
-   [
-    "Provider",
-    "https://www.mitsubishi-fuso.com/provider-privacy-statement/"
-   ],
-   [
-    "' + '' + x.title + '' + '' + x.tax + '' + '",
-    "https://www.mitsubishi-fuso.com/' + x.permalink + '"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "ホームページ | 三菱ふそうトラック・バス株式会社",
-  "site_checked": "2026-12-04"
- },
- "株式会社 ジェットシステム": {
-  "employees": 523,
-  "founded": "1988",
-  "website": "http://www.jetsystem.co.jp",
-  "site_ok": true,
-  "site_url": "https://www.jetsystem.co.jp",
-  "recruit_url": "https://www.jetsystem.co.jp/recruit/",
-  "links": [
-   [
-    "求人を探す",
-    "https://www.jetsystem.co.jp/recruit/reserch/"
-   ],
-   [
-    "採用の特長",
-    "https://www.jetsystem.co.jp/recruit/tokucyo/"
-   ],
-   [
-    "インタビュー",
-    "https://www.jetsystem.co.jp/recruit/interview/"
-   ],
-   [
-    "よくある質問",
-    "https://www.jetsystem.co.jp/recruit/faq/"
-   ],
-   [
-    "株式会社ジェットシステム 採用情報",
-    "https://www.jetsystem.co.jp/recruit"
-   ],
-   [
-    "サーバー管理者",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e7%ae%a1%e7%90%86%e8%80%85"
-   ],
-   [
-    "一般事務",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=%e4%b8%80%e8%88%ac%e4%ba%8b%e5%8b%99"
-   ],
-   [
-    "管理本部",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ01"
-   ],
-   [
-    "経理事務",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ02"
-   ],
-   [
-    "法務部",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ03"
-   ],
-   [
-    "総務事務",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ04"
-   ],
-   [
-    "営業",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ05"
-   ],
-   [
-    "営業事務",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ06"
-   ],
-   [
-    "SE・プログラマー",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ07"
-   ],
-   [
-    "WEBデザイナー・グラフィックデザイナー",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ08"
-   ],
-   [
-    "パソコンサポート",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ09"
-   ],
-   [
-    "家電配送・設置",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ10"
-   ],
-   [
-    "IOTエンジニア",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ11"
-   ],
-   [
-    "コールセンター",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ12"
-   ],
-   [
-    "電気工事士",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ13"
-   ],
-   [
-    "システム開発",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ14"
-   ],
-   [
-    "フィールドエンジニア",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ15"
-   ],
-   [
-    "メンテナンススタッフ",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ16"
-   ],
-   [
-    "カスタマーサポート",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ17"
-   ],
-   [
-    "テクニカルサポート",
-    "https://www.jetsystem.co.jp/recruit/reserch/?occupation=occ18"
-   ],
-   [
-    "正社員",
-    "https://www.jetsystem.co.jp/recruit/reserch/?employment=emp01"
-   ],
-   [
-    "契約社員",
-    "https://www.jetsystem.co.jp/recruit/reserch/?employment=emp02"
-   ],
-   [
-    "アルバイト・パート",
-    "https://www.jetsystem.co.jp/recruit/reserch/?employment=emp03"
-   ],
-   [
-    "業務委託",
-    "https://www.jetsystem.co.jp/recruit/reserch/?employment=emp04"
-   ],
-   [
-    "北海道",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref01"
-   ],
-   [
-    "青森",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref02"
-   ],
-   [
-    "岩手",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref03"
-   ],
-   [
-    "宮城",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref04"
-   ],
-   [
-    "秋田",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref05"
-   ],
-   [
-    "山形",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref06"
-   ],
-   [
-    "福島",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref07"
-   ],
-   [
-    "茨城",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref08"
-   ],
-   [
-    "栃木",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref09"
-   ],
-   [
-    "群馬",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref10"
-   ],
-   [
-    "埼玉",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref11"
-   ],
-   [
-    "千葉",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref12"
-   ],
-   [
-    "東京",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref13"
-   ],
-   [
-    "神奈川",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref14"
-   ],
-   [
-    "新潟",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref15"
-   ],
-   [
-    "富山",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref16"
-   ],
-   [
-    "石川",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref17"
-   ],
-   [
-    "福井",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref18"
-   ],
-   [
-    "山梨",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref19"
-   ],
-   [
-    "長野",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref20"
-   ],
-   [
-    "岐阜",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref21"
-   ],
-   [
-    "静岡",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref22"
-   ],
-   [
-    "愛知",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref23"
-   ],
-   [
-    "三重",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref24"
-   ],
-   [
-    "滋賀",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref25"
-   ],
-   [
-    "京都",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref26"
-   ],
-   [
-    "大阪",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref27"
-   ],
-   [
-    "兵庫",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref28"
-   ],
-   [
-    "奈良",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref29"
-   ],
-   [
-    "和歌山",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref30"
-   ],
-   [
-    "鳥取",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref31"
-   ],
-   [
-    "島根",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref32"
-   ],
-   [
-    "岡山",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref33"
-   ],
-   [
-    "広島",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref34"
-   ],
-   [
-    "山口",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref35"
-   ],
-   [
-    "徳島",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref36"
-   ],
-   [
-    "香川",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref37"
-   ],
-   [
-    "愛媛",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref38"
-   ],
-   [
-    "高知",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref39"
-   ],
-   [
-    "福岡",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref40"
-   ],
-   [
-    "佐賀",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref41"
-   ],
-   [
-    "長崎",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref42"
-   ],
-   [
-    "熊本",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref43"
-   ],
-   [
-    "大分",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref44"
-   ],
-   [
-    "宮崎",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref45"
-   ],
-   [
-    "鹿児島",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref46"
-   ],
-   [
-    "沖縄",
-    "https://www.jetsystem.co.jp/recruit/reserch/?area=pref47"
-   ],
-   [
-    "【フィールドサポート】◆最新型レジの設置などをお任せ／応募時の知識はゼロでOK！",
-    "https://www.jetsystem.co.jp/recruit/recruitinfo/01/"
-   ],
-   [
-    "PCのサポートスタッフ◆全国の家電量販店での勤務／未経験スタート9割以上！",
-    "https://www.jetsystem.co.jp/recruit/recruitinfo/02/"
-   ],
-   [
-    "設備管理メンテナンス業務（直行直帰可）",
-    "https://www.jetsystem.co.jp/recruit/recruitinfo/03/"
-   ],
-   [
-    "【配送工事スタッフ】家賃・家族手当など福利厚生が充実◎安定した企業で働きませんか？",
-    "https://www.jetsystem.co.jp/recruit/recruitinfo/04/"
-   ],
-   [
-    "全てのQ&Aを見る",
-    "https://www.jetsystem.co.jp/recruit/faq"
-   ],
-   [
-    "企業サイト",
-    "https://www.jetsystem.co.jp/"
-   ],
-   [
-    "求職者等に対するハラスメント防止に関する基本方針",
-    "https://www.jetsystem.co.jp/wp-content/uploads/2026/09/recruitment-harassment-policy.pdf"
-   ],
-   [
-    "プライバシポリシー",
-    "http://can-tape.jetsystem.co.jp/privacy"
-   ],
-   [
-    "WordPress",
-    "http://wordpress.org"
-   ],
-   [
-    "Themify WordPress Themes",
-    "https://themify.me"
-   ],
-   [
-    "エントリー",
-    "https://www.jetsystem.co.jp/recruit/rightnow/"
-   ],
-   [
-    "【情報システム・ITインフラ管理担当者】東京支社勤務 ★経験者優遇 ［未経験からの挑戦も歓迎！］",
-    "https://www.jetsystem.co.jp/recruit/recruitinfo/%e3%80%90%e6%83%85%e5%a0%b1%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%83%bbit%e3%82%a4%e3%83%b3%e3%83%95%e3%83%a9%e7%ae%a1%e7%90%86%e6%8b%85%e5%bd%93%e8%80%85%e3%80%91%e7%b5%8c%e9%a8%93%e8%80%85%e5%84%aa/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "株式会社ジェットシステム",
   "site_checked": "2026-12-04"
  },
  "株式会社 ビーライン": {
@@ -22682,11 +19831,6 @@
   "site_title": "【公式が一番お得】生地温泉たなかや｜富山・黒部の一軒宿",
   "site_checked": "2026-12-04"
  },
- "株式会社 あかのれん": {
-  "employees": 1000,
-  "founded": "1919",
-  "hw_checked": "2026-12-04"
- },
  "株式会社 サルーン": {
   "employees": 520,
   "founded": "1979",
@@ -23868,157 +21012,6 @@
   ],
   "site_foreign_words": [],
   "site_title": "株式会社 竹田鉄工所",
-  "site_checked": "2026-12-04"
- },
- "一冨士フードサービス株式会社 京滋支社": {
-  "employees": 16333,
-  "founded": "2003",
-  "hw_checked": "2026-12-04",
-  "website": "http://www.ifsco-group.com/",
-  "website_source": "hellowork",
-  "site_ok": true,
-  "site_url": "https://www.ifsco-group.com/",
-  "recruit_url": "https://www.ifsco-group.com/recruittop/",
-  "links": [
-   [
-    "ＨＯＭＥTop Page",
-    "https://www.ifsco-group.com/"
-   ],
-   [
-    "ケーススタディCase Study",
-    "https://www.ifsco-group.com/casestudy/"
-   ],
-   [
-    "お問い合わせContact Us",
-    "https://www.ifsco-group.com/inquiry/"
-   ],
-   [
-    "採用情報Recruit",
-    "https://www.ifsco-group.com/recruittop/"
-   ],
-   [
-    "新卒採用",
-    "https://www.ifsco-group.com/recruitsite/index.html"
-   ],
-   [
-    "中途採用・パート採用",
-    "https://www.ifsco-group.jp/"
-   ],
-   [
-    "購読希望される方はこちら",
-    "https://uh28.asp.cuenote.jp/mypage/regist/TTRbRbgRggss3TkP"
-   ],
-   [
-    "カラダ Smart News",
-    "https://www.ifsco-group.com/smartnews/"
-   ],
-   [
-    "まい香の健康トピ！",
-    "https://www.ifsco-group.com/maikapage/"
-   ],
-   [
-    "お客様相談窓口 ご新規様",
-    "https://www.ifsco-group.com/inquiry/inquiry_new/"
-   ],
-   [
-    "お客様相談窓口 お取引先様",
-    "https://www.ifsco-group.com/inquiry/inquiry_mid/"
-   ],
-   [
-    "WEBサイトに関するポリシー",
-    "https://www.ifsco-group.com/privacy_policy/"
-   ],
-   [
-    "サイトポリシー",
-    "https://www.ifsco-group.com/site_policy/"
-   ],
-   [
-    "ソーシャルメディアポリシー",
-    "https://www.ifsco-group.com/socialmediapolicy/"
-   ],
-   [
-    "事業に関する方針・ルール",
-    "https://www.ifsco-group.com/childsafeguardingpolicy/"
-   ],
-   [
-    "カスタマーハラスメント基本方針",
-    "https://www.ifsco-group.com/customerharassmentpolicy/"
-   ],
-   [
-    "求職活動等に関するルール",
-    "https://www.ifsco-group.com/rulesrecruiting/"
-   ],
-   [
-    "企業情報",
-    "https://www.ifsco-group.com/company/profile/"
-   ],
-   [
-    "誰一人取り残さない雇用の仕組みづくり",
-    "https://www.ifsco-group.com/topics/v010/"
-   ],
-   [
-    "一冨士のCSR 「食でつながる子供の笑顔」",
-    "https://www.ifsco-group.com/topics/v006/"
-   ],
-   [
-    "一冨士がめざす「やさしい食のカタチ」",
-    "https://www.ifsco-group.com/topics/v004/"
-   ],
-   [
-    "一冨士の健康管理サポート",
-    "https://www.ifsco-group.com/topics/v009/"
-   ],
-   [
-    "ともに育てる笑顔の農園",
-    "https://www.ifsco-group.com/topics/v005/"
-   ],
-   [
-    "イフスコ名張ファーム「水耕栽培」",
-    "https://www.ifsco-group.com/topics/v003/"
-   ],
-   [
-    "フードソリューションシステム",
-    "https://www.ifsco-group.com/fss/fss_system/"
-   ],
-   [
-    "バックアップチーム",
-    "https://www.ifsco-group.com/fss/fss_backupteam/"
-   ],
-   [
-    "運営バックアップ体制",
-    "https://www.ifsco-group.com/supt/supt_eisei/"
-   ],
-   [
-    "献立管理体制",
-    "https://www.ifsco-group.com/supt/supt_kondate/"
-   ],
-   [
-    "食材管理体制",
-    "https://www.ifsco-group.com/supt/supt_shokuzai/"
-   ],
-   [
-    "人材育成体制",
-    "https://www.ifsco-group.com/supt/supt_jinzai/"
-   ],
-   [
-    "ＣＳ管理体制",
-    "https://www.ifsco-group.com/supt/supt_cs/"
-   ],
-   [
-    "ENTRY",
-    "https://job.mynavi.jp/27/pc/search/corp72776/outline.html"
-   ],
-   [
-    "採用情報 総合職 ENTER",
-    "https://www.ifsco-group.com/recruitsite/sogo/index.html"
-   ],
-   [
-    "採用情報 技術職 ENTER",
-    "https://www.ifsco-group.com/recruitsite/gijyutsu/index.html"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "HOME - 一冨士フードサービス株式会社",
   "site_checked": "2026-12-04"
  },
  "株式会社URiP": {
@@ -26291,20 +23284,6 @@
   "founded": "1972",
   "hw_checked": "2026-12-04"
  },
- "株式会社ガレーラアンドカンパニー": {
-  "employees": 40,
-  "founded": "2005",
-  "hw_checked": "2026-12-04",
-  "website": "http://www.galleyla.co.jp",
-  "website_source": "hellowork",
-  "site_ok": true,
-  "site_url": "http://www.galleyla.co.jp",
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "ホテルコンサルティングサービスなら株式会社ガレーラアンドカンパニー |",
-  "site_checked": "2026-12-04"
- },
  "株式会社ミトモコーポレーション": {
   "employees": 400,
   "founded": "1992",
@@ -27477,11 +24456,6 @@
   "site_title": "富山県氷見市 ISO9001認定工場 - 株式会社Ｍ’ｐｒｏ",
   "site_checked": "2026-12-04"
  },
- "玉山工業 株式会社": {
-  "employees": 10,
-  "founded": "2024",
-  "hw_checked": "2026-12-04"
- },
  "株式会社 タイワ精機": {
   "employees": 42,
   "founded": "1976",
@@ -27672,408 +24646,6 @@
   "employees": 37,
   "founded": "2001",
   "hw_checked": "2026-12-04"
- },
- "株式会社 TANAX": {
-  "employees": 500,
-  "founded": "1951",
-  "website": "https://www.tana-x.co.jp",
-  "site_ok": true,
-  "site_url": "https://www.tana-x.co.jp",
-  "recruit_url": "https://www.tana-x.co.jp/recruit",
-  "links": [
-   [
-    "TOP",
-    "https://www.tana-x.co.jp/index"
-   ],
-   [
-    "事業内容",
-    "https://www.tana-x.co.jp/business"
-   ],
-   [
-    "プロモーションプランニング",
-    "https://www.tana-x.co.jp/business/promotion"
-   ],
-   [
-    "包装・梱包改善",
-    "https://www.tana-x.co.jp/business/packaging"
-   ],
-   [
-    "物流ソリューション",
-    "https://www.tana-x.co.jp/business/logistics"
-   ],
-   [
-    "店頭DX",
-    "https://www.tana-x.co.jp/business/dx"
-   ],
-   [
-    "コンシューマー事業",
-    "https://www.tana-x.co.jp/business/consumer"
-   ],
-   [
-    "企業情報",
-    "https://www.tana-x.co.jp/information"
-   ],
-   [
-    "トップメッセージ",
-    "https://www.tana-x.co.jp/information/message"
-   ],
-   [
-    "企業理念・企業目的",
-    "https://www.tana-x.co.jp/information/corporatemessage"
-   ],
-   [
-    "会社概要",
-    "https://www.tana-x.co.jp/information/profile"
-   ],
-   [
-    "沿革",
-    "https://www.tana-x.co.jp/information/history"
-   ],
-   [
-    "拠点情報",
-    "https://www.tana-x.co.jp/information/location"
-   ],
-   [
-    "サステナビリティ",
-    "https://www.tana-x.co.jp/csr"
-   ],
-   [
-    "「ちゃんとエコ」ラベル認定制度",
-    "https://www.tana-x.co.jp/csr/eco"
-   ],
-   [
-    "FSC® 森林認証",
-    "https://www.tana-x.co.jp/csr/fsc"
-   ],
-   [
-    "CDPへの参画",
-    "https://www.tana-x.co.jp/csr/cdp"
-   ],
-   [
-    "ISOマネジメントシステム",
-    "https://www.tana-x.co.jp/csr/iso"
-   ],
-   [
-    "Sedex",
-    "https://www.tana-x.co.jp/csr/sedex"
-   ],
-   [
-    "ホワイト物流",
-    "https://www.tana-x.co.jp/csr/white_logistics"
-   ],
-   [
-    "SDGsへの貢献",
-    "https://www.tana-x.co.jp/csr/sdgs"
-   ],
-   [
-    "EcoVadis",
-    "https://www.tana-x.co.jp/csr/ecovadis"
-   ],
-   [
-    "国連グローバル・コンパクト",
-    "https://www.tana-x.co.jp/csr/ungc"
-   ],
-   [
-    "サスティナビリティレポート・各種方針",
-    "https://www.tana-x.co.jp/csr/report"
-   ],
-   [
-    "採用情報",
-    "https://www.tana-x.co.jp/recruit"
-   ],
-   [
-    "新卒者採用情報",
-    "https://www.tana-x.co.jp/recruit/newgraduate"
-   ],
-   [
-    "中途採用情報",
-    "https://www.tana-x.co.jp/recruit/career"
-   ],
-   [
-    "お問い合わせ",
-    "https://www.tana-x.co.jp/contact"
-   ],
-   [
-    "EN",
-    "https://www.tana-x.co.jp/english/index"
-   ],
-   [
-    "よくあるご質問 Q&A",
-    "https://kai-z.net/companies/tana-x/"
-   ],
-   [
-    "ニュース一覧",
-    "https://www.tana-x.co.jp/news"
-   ],
-   [
-    "お問い合わせ",
-    "https://www.tana-x.co.jp/contact_old"
-   ],
-   [
-    "サイトポリシー",
-    "https://www.tana-x.co.jp/sitepolicy"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.tana-x.co.jp/privacy"
-   ],
-   [
-    "TANAX BUSINESS",
-    "https://www.tana-x.co.jp/english/business"
-   ],
-   [
-    "Promotion Planning",
-    "https://www.tana-x.co.jp/english/business/promotion"
-   ],
-   [
-    "Package Solutions",
-    "https://www.tana-x.co.jp/english/business/packaging"
-   ],
-   [
-    "logistics solution",
-    "https://www.tana-x.co.jp/english/business/logistics"
-   ],
-   [
-    "DX",
-    "https://www.tana-x.co.jp/english/business/dx"
-   ],
-   [
-    "Consumer",
-    "https://www.tana-x.co.jp/english/business/consumer"
-   ],
-   [
-    "Company",
-    "https://www.tana-x.co.jp/english/information"
-   ],
-   [
-    "Top message",
-    "https://www.tana-x.co.jp/english/information/message"
-   ],
-   [
-    "Corporate Philosophy / Corporate Purpose",
-    "https://www.tana-x.co.jp/english/information/corporatemessage"
-   ],
-   [
-    "Profile",
-    "https://www.tana-x.co.jp/english/information/profile"
-   ],
-   [
-    "Location",
-    "https://www.tana-x.co.jp/english/information/location"
-   ],
-   [
-    "History",
-    "https://www.tana-x.co.jp/english/information/history"
-   ],
-   [
-    "Sustainability",
-    "https://www.tana-x.co.jp/english/csr"
-   ],
-   [
-    "Chan-to Eco",
-    "https://www.tana-x.co.jp/english/csr/eco"
-   ],
-   [
-    "FSC",
-    "https://www.tana-x.co.jp/english/csr/fsc"
-   ],
-   [
-    "CDP",
-    "https://www.tana-x.co.jp/english/csr/cdp"
-   ],
-   [
-    "ISO",
-    "https://www.tana-x.co.jp/english/csr/iso"
-   ],
-   [
-    "Sedex",
-    "https://www.tana-x.co.jp/english/csr/sedex"
-   ],
-   [
-    "White logistics movement",
-    "https://www.tana-x.co.jp/english/csr/white_logistics"
-   ],
-   [
-    "SDGs",
-    "https://www.tana-x.co.jp/english/csr/sdgs"
-   ],
-   [
-    "EcoVadis",
-    "https://www.tana-x.co.jp/english/csr/ecovadis"
-   ],
-   [
-    "United Nations Global Compact",
-    "https://www.tana-x.co.jp/english/csr/ungc"
-   ],
-   [
-    "Various Policies",
-    "https://www.tana-x.co.jp/english/csr/report"
-   ],
-   [
-    "News",
-    "https://www.tana-x.co.jp/english/news"
-   ],
-   [
-    "Contact Us",
-    "https://www.tana-x.co.jp/english/contact"
-   ],
-   [
-    "Site Policy",
-    "https://www.tana-x.co.jp/english/sitepolicy"
-   ],
-   [
-    "Privacy Policy",
-    "https://www.tana-x.co.jp/english/privacy"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_checked": "2026-12-04"
- },
- "アート引越センター 株式会社": {
-  "employees": 3844,
-  "founded": "1976",
-  "website": "http://www.the0123.com",
-  "site_ok": true,
-  "site_url": "https://www.the0123.com",
-  "recruit_url": "https://www.the0123.com/company/recruit/",
-  "links": [
-   [
-    "会社について",
-    "https://www.the0123.com/company/recruit/company.html"
-   ],
-   [
-    "働く環境について",
-    "https://www.the0123.com/company/recruit/environment.html"
-   ],
-   [
-    "#01 藤原 郁輝",
-    "https://www.the0123.com/company/recruit/new/interview/02.html"
-   ],
-   [
-    "#02 豊嶋 一樹",
-    "https://www.the0123.com/company/recruit/new/interview/04.html"
-   ],
-   [
-    "#03 松岡 菜都",
-    "https://www.the0123.com/company/recruit/new/interview/05.html"
-   ],
-   [
-    "#04 齋藤 拓",
-    "https://www.the0123.com/company/recruit/new/interview/06.html"
-   ],
-   [
-    "#05 七野 紗月",
-    "https://www.the0123.com/company/recruit/new/interview/07.html"
-   ],
-   [
-    "#06 樽澤 茜",
-    "https://www.the0123.com/company/recruit/new/interview/08.html"
-   ],
-   [
-    "#07 金谷 洋佑",
-    "https://www.the0123.com/company/recruit/new/interview/09.html"
-   ],
-   [
-    "新規大卒採用情報",
-    "https://www.the0123.com/company/recruit/new/"
-   ],
-   [
-    "#01 笠井 廣太郎",
-    "https://www.the0123.com/company/recruit/career/interview/09.html"
-   ],
-   [
-    "#02 岡田 良真",
-    "https://www.the0123.com/company/recruit/career/interview/10.html"
-   ],
-   [
-    "#03 藤田 晴也",
-    "https://www.the0123.com/company/recruit/career/interview/11.html"
-   ],
-   [
-    "#04 酒葉 大",
-    "https://www.the0123.com/company/recruit/career/interview/12.html"
-   ],
-   [
-    "#05 森谷 健太郎",
-    "https://www.the0123.com/company/recruit/career/interview/13.html"
-   ],
-   [
-    "#06 嶋岡 将太",
-    "https://www.the0123.com/company/recruit/career/interview/14.html"
-   ],
-   [
-    "#07 鶴林 希美",
-    "https://www.the0123.com/company/recruit/career/interview/15.html"
-   ],
-   [
-    "キャリア採用情報",
-    "https://www.the0123.com/company/recruit/career/"
-   ],
-   [
-    "#01 奥 咲",
-    "https://www.the0123.com/company/recruit/highschool/interview/oku.html"
-   ],
-   [
-    "#02 神保 雄太郎",
-    "https://www.the0123.com/company/recruit/highschool/interview/jinbo.html"
-   ],
-   [
-    "#03 石川 美羽",
-    "https://www.the0123.com/company/recruit/highschool/interview/ishikawa.html"
-   ],
-   [
-    "#04 藤田 寿希斗",
-    "https://www.the0123.com/company/recruit/highschool/interview/fujita.html"
-   ],
-   [
-    "高卒採用情報",
-    "https://www.the0123.com/company/recruit/highschool/"
-   ],
-   [
-    "アルバイトはこちら",
-    "https://the0123-job.net/jobfind-pc/"
-   ],
-   [
-    "採用サイトTOP",
-    "https://www.the0123.com/company/recruit/"
-   ],
-   [
-    "よくある質問",
-    "https://www.the0123.com/company/recruit/faq.html"
-   ],
-   [
-    "採用に関するお問い合わせ",
-    "https://www.the0123.com/webforms/artal/frmartrec00.aspx"
-   ],
-   [
-    "コーポレートサイト",
-    "https://www.the0123.com/company/"
-   ],
-   [
-    "就活ハラスメント防止への取り組み",
-    "https://www.the0123.com/company/recruit/harassment.html"
-   ],
-   [
-    "MAP",
-    "https://maps.app.goo.gl/htv1FxxLsEvKmrUA8"
-   ],
-   [
-    "教育・研修制度",
-    "https://www.the0123.com/company/recruit/new/training.html"
-   ],
-   [
-    "募集について",
-    "https://www.the0123.com/company/recruit/new/description.html"
-   ],
-   [
-    "応募はこちら",
-    "https://job.mynavi.jp/27/pc/corp3956/sem.html"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "引っ越し見積もり無料！｜引越しはアート引越センター【公式】",
-  "site_checked": "2026-12-04"
  },
  "株式会社 日本海ロジテック": {
   "employees": 40,
@@ -28799,95 +25371,6 @@
   "employees": 10,
   "founded": "1978",
   "hw_checked": "2026-12-04"
- },
- "株式会社 マコトフードサービス": {
-  "employees": 1437,
-  "founded": "1999",
-  "website": "http://www.makotofood.co.jp",
-  "site_ok": true,
-  "site_url": "https://www.makotofood.co.jp",
-  "recruit_url": "https://www.makotofood.co.jp/recruit/",
-  "links": [
-   [
-    "求人専用サイト",
-    "https://www.makotofood.co.jp/recruit/"
-   ],
-   [
-    "まこと屋イズム",
-    "https://www.makotofood.co.jp/recruit/makotoyaism.php"
-   ],
-   [
-    "みんなの本音",
-    "https://www.makotofood.co.jp/recruit/staff.html"
-   ],
-   [
-    "仕込み風景",
-    "https://www.makotofood.co.jp/recruit/menu.html"
-   ],
-   [
-    "ギャラリー",
-    "https://www.makotofood.co.jp/recruit/gallery.html"
-   ],
-   [
-    "CSR活動",
-    "https://www.makotofood.co.jp/recruit/csr.html"
-   ],
-   [
-    "採用情報",
-    "https://www.makotofood.co.jp/recruit/recruit.php"
-   ],
-   [
-    "応募フォーム",
-    "https://www.makotofood.co.jp/recruit/form.php"
-   ],
-   [
-    "【まこと屋店長奮闘日記】ラーメンまこと屋大東南新田店の大北です！（店舗ブログ）",
-    "https://www.makotofood.co.jp/makotoya_blog/shop/2026/12/01/%e3%80%90%e3%81%be%e3%81%93%e3%81%a8%e5%b1%8b%e5%ba%97%e9%95%b7%e5%a5%ae%e9%97%98%e6%97%a5%e8%a8%98%e3%80%91%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e3%81%be%e3%81%93%e3%81%a8%e5%b1%8b%e5%a4%a7%e6%9d%b1-2/"
-   ],
-   [
-    "【まこと屋店長奮闘日記】ラーメンまこと屋河内長野千代田店の奥野です！（店舗ブログ）",
-    "https://www.makotofood.co.jp/makotoya_blog/shop/2026/11/27/%e3%80%90%e3%81%be%e3%81%93%e3%81%a8%e5%b1%8b%e5%ba%97%e9%95%b7%e5%a5%ae%e9%97%98%e6%97%a5%e8%a8%98%e3%80%91%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e3%81%be%e3%81%93%e3%81%a8%e5%b1%8b%e6%b2%b3%e5%86%85/"
-   ],
-   [
-    "【まこと屋店長奮闘日記】ラーメンまこと屋旭生江店の棚野です！（店舗ブログ）",
-    "https://www.makotofood.co.jp/makotoya_blog/shop/2026/11/24/%e3%80%90%e3%81%be%e3%81%93%e3%81%a8%e5%b1%8b%e5%ba%97%e9%95%b7%e5%a5%ae%e9%97%98%e6%97%a5%e8%a8%98%e3%80%91%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e3%81%be%e3%81%93%e3%81%a8%e5%b1%8b%e6%97%ad%e7%94%9f-2/"
-   ],
-   [
-    "【まこと屋店長奮闘日記】ラーメンまこと屋イオンモール徳島店の西岡です！（店舗ブログ）",
-    "https://www.makotofood.co.jp/makotoya_blog/shop/2026/11/20/%e3%80%90%e3%81%be%e3%81%93%e3%81%a8%e5%b1%8b%e5%ba%97%e9%95%b7%e5%a5%ae%e9%97%98%e6%97%a5%e8%a8%98%e3%80%91%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e3%81%be%e3%81%93%e3%81%a8%e5%b1%8b%e3%82%a4%e3%82%aa-5/"
-   ],
-   [
-    "【まこと屋奮闘日記】マコトフードサービス本社の鶴岡です！（店舗ブログ）",
-    "https://www.makotofood.co.jp/makotoya_blog/shop/2026/11/17/%e3%80%90%e3%81%be%e3%81%93%e3%81%a8%e5%b1%8b%e5%a5%ae%e9%97%98%e6%97%a5%e8%a8%98%e3%80%91%e3%83%9e%e3%82%b3%e3%83%88%e3%83%95%e3%83%bc%e3%83%89%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e6%9c%ac%e7%a4%be-9/"
-   ],
-   [
-    "ラーメンまこと屋",
-    "https://www.makotofood.co.jp/"
-   ],
-   [
-    "オンラインショップ",
-    "https://makotofood-shop.com/"
-   ],
-   [
-    "基本理念『夢と誠』",
-    "https://www.makotofood.co.jp/recruit/assets/img/makotoya.pdf"
-   ],
-   [
-    "「家族が喜ぶラーメン屋」より一部抜粋",
-    "https://www.makotofood.co.jp/recruit/assets/img/index_01.pdf"
-   ],
-   [
-    "まこと屋メニュー",
-    "https://www.makotofood.co.jp/menu/"
-   ],
-   [
-    "まこと屋ラーメンの店舗一覧",
-    "http://www.makotofood.co.jp/shoplist.html"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "牛骨ラーメンまこと屋",
-  "site_checked": "2026-12-04"
  },
  "社会福祉法人 大山保育会": {
   "employees": 67,
@@ -31677,644 +28160,6 @@
   "site_title": "株式会社ジョイテル -JOYTEL-　ソフトバンク・ワイモバイル携帯電話販売代理店",
   "site_checked": "2026-12-04"
  },
- "株式会社 ヤマダヤ": {
-  "employees": 1020,
-  "founded": "1954",
-  "website": "http://www.ymdy.co.jp",
-  "site_ok": true,
-  "site_url": "https://www.ymdy.co.jp",
-  "recruit_url": "https://www.ymdy.co.jp/recruit",
-  "links": [
-   [
-    "COMPANY COMPANY",
-    "https://www.ymdy.co.jp/company"
-   ],
-   [
-    "SUSTAINABILITY SUSTAINABILITY",
-    "https://www.ymdy.co.jp/sustainability"
-   ],
-   [
-    "BRAND BRAND",
-    "https://www.ymdy.co.jp/brand"
-   ],
-   [
-    "NEWS NEWS",
-    "https://www.ymdy.co.jp/news"
-   ],
-   [
-    "SHOP LIST SHOP LIST",
-    "https://www.ymdy.co.jp/shop-list"
-   ],
-   [
-    "CONTACT CONTACT",
-    "https://www.ymdy.co.jp/contact"
-   ],
-   [
-    "ONLINE STORE ONLINE STORE",
-    "https://store.ymdy.co.jp/"
-   ],
-   [
-    "RECRUIT",
-    "https://www.ymdy.co.jp/recruit"
-   ],
-   [
-    "募集情報",
-    "https://www.ymdy.co.jp/recruit/recruit-info"
-   ],
-   [
-    "私たちの仕事",
-    "https://www.ymdy.co.jp/recruit/our-work"
-   ],
-   [
-    "働く環境",
-    "https://www.ymdy.co.jp/recruit/environment"
-   ],
-   [
-    "interview #09 2018年入社 オンラインショップ ブランドストアマスター 魅力的なサイトを目指して",
-    "https://www.ymdy.co.jp/interviews/interview-09/"
-   ],
-   [
-    "interview #08 2014年入社 リーダー Ample企画サポート YAMADAYAのファンを沢山つくりたい！",
-    "https://www.ymdy.co.jp/interviews/interview-08/"
-   ],
-   [
-    "interview #07 2023年入社 ファッションアドバイザー 強みを活かして顧客様を増やしていきたい",
-    "https://www.ymdy.co.jp/interviews/interview-07/"
-   ],
-   [
-    "READ MORE",
-    "https://www.ymdy.co.jp/interview"
-   ],
-   [
-    "採用チーム公式Instagram",
-    "https://www.instagram.com/ymdy_recruit/"
-   ],
-   [
-    "TOP",
-    "https://www.ymdy.co.jp"
-   ],
-   [
-    "PASSION",
-    "https://www.ymdy.co.jp/passion"
-   ],
-   [
-    "PRIVACY POLICY",
-    "https://www.ymdy.co.jp/privacy-policy"
-   ],
-   [
-    "MEMBER SERVICE",
-    "https://www.ymdy.co.jp/member-service"
-   ],
-   [
-    "オンラインストアに関するお問い合わせはこちら",
-    "https://store.ymdy.co.jp/contact"
-   ],
-   [
-    "新卒採用 ファッションアドバイザー（大学院・大学・短大・専門卒向け）",
-    "https://www.ymdy.co.jp/recruit/recruit-info/college"
-   ],
-   [
-    "新卒採用 EC運営（大学院・大学・短大・専門卒向け）",
-    "https://www.ymdy.co.jp/recruit/recruit-info/ec"
-   ],
-   [
-    "新卒採用 高校",
-    "https://www.ymdy.co.jp/recruit/recruit-info/high-school"
-   ],
-   [
-    "中途採用",
-    "https://www.ymdy.co.jp/recruit/recruit-info/mid-career"
-   ],
-   [
-    "アルバイト採用",
-    "https://www.ymdy.co.jp/recruit/recruit-info/part-time-job"
-   ],
-   [
-    "障がい者採用",
-    "https://www.ymdy.co.jp/recruit/recruit-info/challenged"
-   ],
-   [
-    "RECRUIT TOP",
-    "https://www.ymdy.co.jp/recruit/"
-   ],
-   [
-    "ファッションアドバイザー (FA)",
-    "https://www.ymdy.co.jp/job/fashion-adviser/"
-   ],
-   [
-    "スーパーファッションアドバイザー (SFA)",
-    "https://www.ymdy.co.jp/job/super-fashion-adviser/"
-   ],
-   [
-    "ショップマスター (SM)",
-    "https://www.ymdy.co.jp/job/shop-master/"
-   ],
-   [
-    "ECスタッフ",
-    "https://www.ymdy.co.jp/job/ec-staff/"
-   ],
-   [
-    "バイヤー",
-    "https://www.ymdy.co.jp/job/buyer/"
-   ],
-   [
-    "マネージャー",
-    "https://www.ymdy.co.jp/job/super-visor/"
-   ],
-   [
-    "リーダー",
-    "https://www.ymdy.co.jp/job/area-reader/"
-   ],
-   [
-    "スタッフインタビュー一覧はこちらから READ MORE",
-    "https://www.ymdy.co.jp/recruit/interview"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "YAMADAYA | TOP",
-  "site_checked": "2026-12-04"
- },
- "株式会社 プラス・シー": {
-  "employees": 350,
-  "founded": "2006",
-  "website": "http://www.plusc.co.jp/",
-  "site_ok": true,
-  "site_url": "https://www.plusc.co.jp/",
-  "recruit_url": "https://www.plusc.co.jp/about/recruit/",
-  "links": [
-   [
-    "Home",
-    "https://www.plusc.co.jp/"
-   ],
-   [
-    "お仕事をお探しの方",
-    "https://www.plusc.co.jp/service_01/"
-   ],
-   [
-    "企業のご担当者様",
-    "https://www.plusc.co.jp/service_02/"
-   ],
-   [
-    "販売代行サービス",
-    "https://www.plusc.co.jp/service_02/vicarious_sale/"
-   ],
-   [
-    "運営代行サービス",
-    "https://www.plusc.co.jp/service_02/vicarious_operation/"
-   ],
-   [
-    "企業情報",
-    "https://www.plusc.co.jp/about/"
-   ],
-   [
-    "もうひとつのプラス・シー",
-    "https://www.plusc.co.jp/about/children/"
-   ],
-   [
-    "採用情報",
-    "https://www.plusc.co.jp/about/recruit/"
-   ],
-   [
-    "お仕事情報",
-    "https://plusc-job.jp/job/-/info/list"
-   ],
-   [
-    "+C Original履歴書",
-    "https://www.plusc.co.jp/wp/wp-content/themes/plusc/images/recruit/cva5.pdf"
-   ],
-   [
-    "+C Original職務経歴書",
-    "https://www.plusc.co.jp/wp/wp-content/themes/plusc/images/recruit/rda5.pdf"
-   ],
-   [
-    "寄附報告（2024年1月～2025年6月）を掲載いたしました。",
-    "https://www.plusc.co.jp/2026/%e5%af%84%e9%99%84%e5%a0%b1%e5%91%8a%ef%bc%882024%e5%b9%b41%e6%9c%88%ef%bd%9e2025%e5%b9%b46%e6%9c%88%ef%bc%89%e3%82%92%e6%8e%b2%e8%bc%89%e3%81%84%e3%81%9f%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/"
-   ],
-   [
-    "オフィスステーション 交通費入力マニュアル を掲載いたしました。",
-    "https://www.plusc.co.jp/2026/%e3%82%aa%e3%83%95%e3%82%a3%e3%82%b9%e3%82%b9%e3%83%86%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3-%e4%ba%a4%e9%80%9a%e8%b2%bb%e5%85%a5%e5%8a%9b%e3%83%9e%e3%83%8b%e3%83%a5%e3%82%a2%e3%83%ab/"
-   ],
-   [
-    "Cpointの利用規約改定のお知らせ",
-    "https://www.plusc.co.jp/2026/cpoint%e3%81%ae%e5%88%a9%e7%94%a8%e8%a6%8f%e7%b4%84%e6%94%b9%e5%ae%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2/"
-   ],
-   [
-    "個人情報保護方針",
-    "https://www.plusc.co.jp/privacypolicy/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "アパレル接客のスペシャリストを目指すなら人材サービスのプラスシー",
-  "site_checked": "2026-12-04"
- },
- "西日本フリート株式会社": {
-  "employees": 713,
-  "founded": "1989",
-  "website": "https://www.wjp-fleet.co.jp",
-  "site_ok": true,
-  "site_url": "https://www.wjp-fleet.co.jp",
-  "recruit_url": "https://www.wjp-fleet.co.jp/recruitment/",
-  "links": [
-   [
-    "店舗案内",
-    "https://www.wjp-fleet.co.jp/ss/"
-   ],
-   [
-    "会社案内",
-    "https://www.wjp-fleet.co.jp/profile/"
-   ],
-   [
-    "企業ビジョン",
-    "https://www.wjp-fleet.co.jp/profile/vision.html"
-   ],
-   [
-    "会社概要",
-    "https://www.wjp-fleet.co.jp/profile/profile.html"
-   ],
-   [
-    "拠点・アクセス",
-    "https://www.wjp-fleet.co.jp/profile/office.html"
-   ],
-   [
-    "お知らせ",
-    "https://www.wjp-fleet.co.jp/news/"
-   ],
-   [
-    "イベント情報",
-    "https://www.wjp-fleet.co.jp/campaign/"
-   ],
-   [
-    "採用情報",
-    "https://www.wjp-fleet.co.jp/recruitment/"
-   ],
-   [
-    "新卒採用",
-    "https://www.wjp-fleet.co.jp/recruitment/guideline.html"
-   ],
-   [
-    "SS求人採用",
-    "https://www.wjp-fleet.co.jp/recruitment/ss.html"
-   ],
-   [
-    "JAF会員優待",
-    "https://www.wjp-fleet.co.jp/jaf/"
-   ],
-   [
-    "おすすめ商品",
-    "https://www.wjp-fleet.co.jp/maintenance/"
-   ],
-   [
-    "WEB請求書",
-    "https://www.wjp-fleet-web.co.jp/seikyu/login.aspx"
-   ],
-   [
-    "トップページ",
-    "https://www.wjp-fleet.co.jp/"
-   ],
-   [
-    "一般のお問い合わせはこちら",
-    "https://www.wjp-fleet.co.jp/contact/contact.html"
-   ],
-   [
-    "http://www.wjp-fleet.co.jp/mp/",
-    "http://www.wjp-fleet.co.jp/mp/"
-   ],
-   [
-    "地区限定サービス 北海道地区限定 灯油配達承ります。",
-    "https://www.wjp-fleet.co.jp/profile/hokkaido.html"
-   ],
-   [
-    "エントリーフォーム",
-    "https://www.wjp-fleet.co.jp/recruitment/form.html"
-   ],
-   [
-    "個人情報保護方針",
-    "https://www.wjp-fleet.co.jp/privacy/"
-   ],
-   [
-    "個人番号に関する方針",
-    "https://www.wjp-fleet.co.jp/personal_number/"
-   ],
-   [
-    "サイトポリシー",
-    "https://www.wjp-fleet.co.jp/policy/"
-   ],
-   [
-    "リンク集",
-    "https://www.wjp-fleet.co.jp/link/"
-   ],
-   [
-    "採用フロー",
-    "https://www.wjp-fleet.co.jp/recruitment/flow.html"
-   ],
-   [
-    "営業社員紹介",
-    "https://www.wjp-fleet.co.jp/recruitment/operate_staff.html"
-   ],
-   [
-    "採用情報",
-    "https://www.wjp-fleet.co.jp/recruitment/index.html"
-   ],
-   [
-    "SS社員紹介",
-    "https://www.wjp-fleet.co.jp/recruitment/ss_staff.html"
-   ],
-   [
-    "39号線旭川永山給油所",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-218.html"
-   ],
-   [
-    "１２号線岩見沢岡山SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-154.html"
-   ],
-   [
-    "２３４号線苫小牧沼ノ端SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-157.html"
-   ],
-   [
-    "３８号線釧路星が浦SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-160.html"
-   ],
-   [
-    "函館大野バイパスSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-162.html"
-   ],
-   [
-    "２７５号線江別角山SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-152.html"
-   ],
-   [
-    "ルート25上柘植インターＳＳ",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-213.html"
-   ],
-   [
-    "浜松SA下りSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-216.html"
-   ],
-   [
-    "浜松SA上りSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-53.html"
-   ],
-   [
-    "南条SA下りSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-61.html"
-   ],
-   [
-    "ルート８富山SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-65.html"
-   ],
-   [
-    "ルート27高浜SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-59.html"
-   ],
-   [
-    "ルート23四日市東SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-46.html"
-   ],
-   [
-    "ルート23弥富SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-47.html"
-   ],
-   [
-    "ルート１音羽インターSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-50.html"
-   ],
-   [
-    "ルート１亀山インターSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-41.html"
-   ],
-   [
-    "ルート25白樫インターSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-37.html"
-   ],
-   [
-    "ルート８金沢SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-63.html"
-   ],
-   [
-    "ルート８松任SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-62.html"
-   ],
-   [
-    "ルート８敦賀SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-60.html"
-   ],
-   [
-    "宝塚北SA下りSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-210.html"
-   ],
-   [
-    "宝塚北SA上りSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-217.html"
-   ],
-   [
-    "土山サービスエリア上り",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-38.html"
-   ],
-   [
-    "ルート２相生SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-25.html"
-   ],
-   [
-    "ルート９米子東SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-16.html"
-   ],
-   [
-    "ルート２東広島SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-14.html"
-   ],
-   [
-    "ルート２福山東SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-19.html"
-   ],
-   [
-    "ルート２小月バイパスSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-12.html"
-   ],
-   [
-    "ルート２早島バイパスSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-20.html"
-   ],
-   [
-    "ルート２防府SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-13.html"
-   ],
-   [
-    "ルート11豊浜SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-24.html"
-   ],
-   [
-    "ルート３鳥栖インターSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-5.html"
-   ],
-   [
-    "ルート200飯塚バイパスSS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-6.html"
-   ],
-   [
-    "ルート３八代北SS",
-    "https://www.wjp-fleet.co.jp/recruitment/detail-7.html"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "西日本フリート株式会社",
-  "site_checked": "2026-12-04"
- },
- "株式会社 glob": {
-  "employees": 3068,
-  "founded": "2011",
-  "website": "https://www.glob.co.jp/",
-  "site_ok": true,
-  "site_url": "https://www.glob.co.jp/",
-  "recruit_url": "https://www.glob.co.jp/recruit/",
-  "links": [
-   [
-    "企業情報トップへ",
-    "https://www.glob.co.jp/aboutus/"
-   ],
-   [
-    "globのビジョン",
-    "https://www.glob.co.jp/aboutus/vision/"
-   ],
-   [
-    "沿革",
-    "https://www.glob.co.jp/aboutus/history/"
-   ],
-   [
-    "事業紹介",
-    "https://www.glob.co.jp/aboutus/introduction/"
-   ],
-   [
-    "より良い社会のために",
-    "https://www.glob.co.jp/aboutus/activities/"
-   ],
-   [
-    "会社概要",
-    "https://www.glob.co.jp/aboutus/companyprofile/"
-   ],
-   [
-    "お知らせ",
-    "https://www.glob.co.jp/news/"
-   ],
-   [
-    "事業内容",
-    "https://www.glob.co.jp/businesscontent/"
-   ],
-   [
-    "焼肉きんぐ",
-    "https://www.glob.co.jp/businesscontent/yakiniku-king/"
-   ],
-   [
-    "ゆず庵",
-    "https://www.glob.co.jp/businesscontent/yuzuan/"
-   ],
-   [
-    "PISOLA",
-    "https://www.glob.co.jp/businesscontent/pisola/"
-   ],
-   [
-    "エニタイムフィットネス",
-    "https://www.glob.co.jp/businesscontent/anytimefitness/"
-   ],
-   [
-    "WECLE",
-    "https://www.glob.co.jp/businesscontent/wecle/"
-   ],
-   [
-    "セカンドストリート",
-    "https://www.glob.co.jp/businesscontent/2ndstreet/"
-   ],
-   [
-    "スタッフボイストップへ",
-    "https://www.glob.co.jp/staffvoice/"
-   ],
-   [
-    "焼肉きんぐ 戸田 海希",
-    "https://www.glob.co.jp/staffvoice/interview/01/"
-   ],
-   [
-    "エニタイムフィットネス 伊敷 莉沙",
-    "https://www.glob.co.jp/staffvoice/interview/02/"
-   ],
-   [
-    "セカンドストリート 山田 将馬",
-    "https://www.glob.co.jp/staffvoice/interview/03/"
-   ],
-   [
-    "WECLE 柴野 香奈",
-    "https://www.glob.co.jp/staffvoice/interview/04/"
-   ],
-   [
-    "クロストーク社長×社員編",
-    "https://www.glob.co.jp/staffvoice/crosstalk/01/"
-   ],
-   [
-    "クロストーク社長×インターナショナル社員編",
-    "https://www.glob.co.jp/staffvoice/crosstalk/02/"
-   ],
-   [
-    "採用情報トップへ",
-    "https://www.glob.co.jp/recruit/"
-   ],
-   [
-    "数字で見るglob",
-    "https://www.glob.co.jp/recruit/data/"
-   ],
-   [
-    "成長マップ",
-    "https://www.glob.co.jp/recruit/growthmap/"
-   ],
-   [
-    "パート・アルバイト",
-    "https://www.glob.co.jp/recruit/parttimejob/"
-   ],
-   [
-    "正社員",
-    "https://www.glob.co.jp/recruit/fulltimeemployee/"
-   ],
-   [
-    "HOME",
-    "https://www.glob.co.jp/"
-   ],
-   [
-    "2028年卒",
-    "https://mypage.3010.i-webs.jp/glob2028/applicant/entry/baitai-entry/entrycd/GLB"
-   ],
-   [
-    "その他学年",
-    "https://forms.gle/DJU8EHhzmvwFDB1E8"
-   ],
-   [
-    "応募する",
-    "https://forms.gle/xsmqzmm8zLiYpFUDA"
-   ],
-   [
-    "成長マップ Growth map",
-    "https://www.glob.co.jp/recruit/growthmap"
-   ],
-   [
-    "数字で見るglob Data",
-    "https://www.glob.co.jp/recruit/data"
-   ]
-  ],
-  "site_foreign_words": [
-   "外国人"
-  ],
-  "site_title": "株式会社glob｜焼肉きんぐ｜ゆず庵｜PISOLA｜WECLE｜エニタイムフィットネス｜セカンドストリート",
-  "site_checked": "2026-12-04"
- },
- "株式会社 杉養蜂園": {
-  "employees": 480,
-  "founded": "1971",
-  "website": "http://sugi-bee.com/",
-  "site_ok": false,
-  "site_url": "",
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_checked": "2026-12-04"
- },
  "株式会社 有電社": {
   "employees": 184,
   "founded": "1955",
@@ -32772,16 +28617,705 @@
   "site_title": "運送・物流なら北陸トラック運送株式会社｜福井から全国へ",
   "site_checked": "2026-12-05"
  },
- "株式会社 東信鋼鉄": {
-  "employees": 225,
-  "founded": "1967",
-  "website": "http://www.tohsin.co.jp/",
+ "医療法人社団 藤聖会 八尾老人保健施設 風の庭": {
+  "employees": 1000,
+  "founded": "1984",
+  "website": "http://www.yatsuo.or.jp",
+  "site_ok": true,
+  "site_url": "https://www.yatsuo.or.jp",
+  "recruit_url": "https://yatsuo.or.jp/category/recruit/",
+  "links": [
+   [
+    "当院で働きたい方へ",
+    "https://yatsuo.or.jp/category/recruit/"
+   ],
+   [
+    "ホーム",
+    "https://yatsuo.or.jp"
+   ],
+   [
+    "診療のご案内",
+    "https://yatsuo.or.jp/shinryou/"
+   ],
+   [
+    "八尾クリニックデイケア",
+    "https://yatsuo.or.jp/day_care/"
+   ],
+   [
+    "介護老人保健施設",
+    "https://yatsuo.or.jp/kaigo/"
+   ],
+   [
+    "在宅生活支援",
+    "https://yatsuo.or.jp/zaitak/"
+   ],
+   [
+    "サイトマップ",
+    "https://yatsuo.or.jp/sitemap"
+   ],
+   [
+    "ホーム",
+    "https://yatsuo.or.jp/"
+   ],
+   [
+    "診療担当表",
+    "https://yatsuo.or.jp/shinryou/attending-doctor"
+   ],
+   [
+    "内科",
+    "https://yatsuo.or.jp/shinryou/naika"
+   ],
+   [
+    "整形外科",
+    "https://yatsuo.or.jp/shinryou/seikei"
+   ],
+   [
+    "小児科",
+    "https://yatsuo.or.jp/shinryou/shouni"
+   ],
+   [
+    "眼科",
+    "https://yatsuo.or.jp/shinryou/ganka"
+   ],
+   [
+    "皮膚科",
+    "https://yatsuo.or.jp/shinryou/hifuka"
+   ],
+   [
+    "歯科・口腔外科",
+    "https://yatsuo.or.jp/shinryou/kouku"
+   ],
+   [
+    "健診・人間ドックのご案内",
+    "https://yatsuo.or.jp/check/"
+   ],
+   [
+    "医師のご紹介",
+    "https://yatsuo.or.jp/doctor"
+   ],
+   [
+    "八尾クリニックデイケア",
+    "https://yatsuo.or.jp/day_care"
+   ],
+   [
+    "介護老人保健施設",
+    "https://yatsuo.or.jp/kaigo"
+   ],
+   [
+    "在宅生活支援",
+    "https://yatsuo.or.jp/zaitak"
+   ],
+   [
+    "重要事項説明書等",
+    "https://yatsuo.or.jp/importantmatters"
+   ],
+   [
+    "当院で働きたい方へ",
+    "https://yatsuo.or.jp/category/recruit"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://yatsuo.or.jp/img/privacy.pdf"
+   ],
+   [
+    "お知らせ一覧",
+    "https://yatsuo.or.jp/category/news/"
+   ],
+   [
+    "サイトマップ",
+    "https://yatsuo.or.jp/sitemap/"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "八尾クリニック",
+  "site_checked": "2026-12-08"
+ },
+ "良実国際貿易 株式会社": {
+  "employees": 3,
+  "hw_checked": "2026-12-08"
+ },
+ "ケアパートナー株式会社 ソエルガーデン富山": {
+  "employees": 2954,
+  "founded": "1999",
+  "website": "http://www.care-partner.com/",
+  "site_ok": true,
+  "site_url": "https://www.care-partner.com/",
+  "recruit_url": "https://www.care-partner.com/recruit",
+  "links": [
+   [
+    "● 施設を探す",
+    "https://www.care-partner.com/place"
+   ],
+   [
+    "● サービス",
+    "https://www.care-partner.com/service"
+   ],
+   [
+    "● 企業情報",
+    "https://www.care-partner.com/corporate"
+   ],
+   [
+    "● ニュース",
+    "https://www.care-partner.com/news"
+   ],
+   [
+    "● 採用",
+    "https://www.care-partner.com/recruit"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.care-partner.com/contact"
+   ],
+   [
+    "日本語（JP）",
+    "https://www.care-partner.com/"
+   ],
+   [
+    "English（EN）",
+    "https://www.care-partner.com/en"
+   ],
+   [
+    "Bahasa Indonesia（ID）",
+    "https://www.care-partner.com/id"
+   ],
+   [
+    "介護・看護サービスの選び方",
+    "https://www.care-partner.com/service/guide"
+   ],
+   [
+    "デイサービス",
+    "https://www.care-partner.com/service/dayservice"
+   ],
+   [
+    "住宅型有料老人ホーム",
+    "https://www.care-partner.com/service/soerugarden"
+   ],
+   [
+    "訪問介護",
+    "https://www.care-partner.com/service/homecare"
+   ],
+   [
+    "訪問看護",
+    "https://www.care-partner.com/service/visitingnursing"
+   ],
+   [
+    "居宅介護支援",
+    "https://www.care-partner.com/service/inhomesupport"
+   ],
+   [
+    "サービス付き高齢者向け住宅",
+    "https://www.care-partner.com/service/eldergarden"
+   ],
+   [
+    "高齢者グループホーム",
+    "https://www.care-partner.com/service/grouphome"
+   ],
+   [
+    "認可保育園・小規模保育",
+    "https://www.care-partner.com/service/childcare"
+   ],
+   [
+    "保育業務委託（法人向け）",
+    "https://www.care-partner.com/service/outsourcing"
+   ],
+   [
+    "障がい者グループホーム",
+    "https://www.care-partner.com/service/shogaisha-grouphome"
+   ],
+   [
+    "障がい者総合支援",
+    "https://www.care-partner.com/service/support-disabilities"
+   ],
+   [
+    "福祉用具貸与・販売",
+    "https://www.care-partner.com/service/welfare-equipment"
+   ],
+   [
+    "家政婦紹介センター",
+    "https://www.care-partner.com/service/housekeeper"
+   ],
+   [
+    "会社概要",
+    "https://www.care-partner.com/corporate/overview"
+   ],
+   [
+    "動画一覧",
+    "https://www.care-partner.com/corporate/movie"
+   ],
+   [
+    "企業理念",
+    "https://www.care-partner.com/corporate/philosophy"
+   ],
+   [
+    "サステナビリティ",
+    "https://www.care-partner.com/sustainability"
+   ],
+   [
+    "ダイバーシティ",
+    "https://www.care-partner.com/diversity"
+   ],
+   [
+    "● 保育事業 公開情報",
+    "https://www.care-partner.com/childcare-information"
+   ],
+   [
+    "法人・業務委託のお問い合わせ",
+    "https://www.care-partner.com/contact/?type=business"
+   ],
+   [
+    "新卒採用サイトへ",
+    "https://www.care-partner.com/recruit/recruit_new/"
+   ],
+   [
+    "中途採用サイトへ",
+    "https://www.care-partner.com/recruit/recruit_career/"
+   ],
+   [
+    "健康経営",
+    "https://www.care-partner.com/health"
+   ],
+   [
+    "処遇改善情報公開",
+    "https://www.care-partner.com/improvement"
+   ],
+   [
+    "決算公告",
+    "https://www.care-partner.com/kessan"
+   ],
+   [
+    "サービス利用状況",
+    "https://www.care-partner.com/performance"
+   ],
+   [
+    "虐待防止・指針",
+    "https://www.care-partner.com/prevention"
+   ],
+   [
+    "事業所重要事項 一覧",
+    "https://www.care-partner.com/jigyosho"
+   ],
+   [
+    "新規開設情報 一覧",
+    "https://www.care-partner.com/new-open"
+   ],
+   [
+    "家政婦のお問い合わせ",
+    "https://www.care-partner.com/contact-kaseifu/"
+   ],
+   [
+    "よくある質問一覧",
+    "https://www.care-partner.com/faq"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.care-partner.com/privacy-policy"
+   ],
+   [
+    "カスタマーハラスメントに対する基本方針",
+    "https://www.kentaku.co.jp/site/customerharassment/"
+   ],
+   [
+    "ソーシャルメディア利用規約",
+    "https://www.care-partner.com/sns"
+   ],
+   [
+    "ENTRY",
+    "https://www.care-partner.com/recruit_new-entry/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/dayservice/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/soerugarden/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/grouphome/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/eldergarden/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/homecare/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/inhomesupport/"
+   ],
+   [
+    "GROUP SITE",
+    "https://www.kentaku.co.jp/corporate/group/"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.care-partner.com/privacy-policy/"
+   ],
+   [
+    "PEOPLE社員インタビュー",
+    "https://www.care-partner.com/recruit/recruit_career/people/4/"
+   ],
+   [
+    "募集職種を探す",
+    "https://care-partner-job.net/jobfind-pc/area/All"
+   ],
+   [
+    "近くの勤務地を探す",
+    "https://job01.locationsmart.org/map.html?id=carepartner"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "ケアパートナー株式会社 – 介護、看護、保育、障がい者支援に関するサービスを全国に展開",
+  "site_checked": "2026-12-08"
+ },
+ "山田工業 株式会社": {
+  "employees": 67,
+  "founded": "1938",
+  "hw_checked": "2026-12-08",
+  "website": "https://yamadaindustry.co.jp",
+  "website_source": "hellowork",
+  "site_ok": true,
+  "site_url": "https://yamadaindustry.co.jp",
+  "recruit_url": "https://yamadaindustry.co.jp/recruit/",
+  "links": [
+   [
+    "RECRUITING SITE",
+    "https://yamadaindustry.co.jp/recruit/"
+   ],
+   [
+    "企業サイト",
+    "https://yamadaindustry.co.jp/"
+   ],
+   [
+    "VOICE 先輩の声",
+    "https://yamadaindustry.co.jp/recruit/voice/"
+   ],
+   [
+    "HOW TO WORK 山田工業で働くって？",
+    "https://yamadaindustry.co.jp/recruit/how_to_works/"
+   ],
+   [
+    "INFORMATION 採用情報",
+    "https://yamadaindustry.co.jp/recruit/information/"
+   ],
+   [
+    "ENTRYエントリー",
+    "https://yamadaindustry.co.jp/recruit/entry/"
+   ],
+   [
+    "山田工業インスタ登録はこちら",
+    "https://www.instagram.com/yamadakogyo_toyama/"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "プラント機器の製作・工事を手掛ける山田工業株式会社",
+  "site_checked": "2026-12-08"
+ },
+ "株式会社 田中食品": {
+  "employees": 13,
+  "founded": "1949",
+  "hw_checked": "2026-12-08"
+ },
+ "株式会社 永田メディカル": {
+  "employees": 66,
+  "founded": "1949",
+  "website": "http://nagata-medical.com",
+  "site_ok": true,
+  "site_url": "https://nagata-medical.com",
+  "recruit_url": "",
+  "links": [],
+  "site_foreign_words": [],
+  "site_title": "株式会社 永田メディカル",
+  "site_checked": "2026-12-08"
+ },
+ "有限会社 大橋刺しゅう": {
+  "employees": 22,
+  "founded": "1976",
+  "hw_checked": "2026-12-08"
+ },
+ "株式会社 新川マリン": {
+  "employees": 22,
+  "founded": "1989",
+  "hw_checked": "2026-12-08",
+  "website": "https://ninmari.co.jp/",
+  "website_source": "hellowork",
+  "site_ok": true,
+  "site_url": "https://ninmari.co.jp/",
+  "recruit_url": "https://ninmari.co.jp/free/recruit",
+  "links": [
+   [
+    "トップページ",
+    "https://ninmari.co.jp/"
+   ],
+   [
+    "会社概要",
+    "https://ninmari.co.jp/about"
+   ],
+   [
+    "会社沿革",
+    "https://ninmari.co.jp/free/enkaku"
+   ],
+   [
+    "企業理念",
+    "https://ninmari.co.jp/free/rinen"
+   ],
+   [
+    "施工実績",
+    "https://ninmari.co.jp/photo"
+   ],
+   [
+    "保有重機・船舶",
+    "https://ninmari.co.jp/free/kikai"
+   ],
+   [
+    "お知らせ",
+    "https://ninmari.co.jp/info"
+   ],
+   [
+    "リクルート",
+    "https://ninmari.co.jp/free/recruit"
+   ],
+   [
+    "お問い合わせ",
+    "https://ninmari.co.jp/contact"
+   ],
+   [
+    "社員専用",
+    "https://ninmari.co.jp/free/shain"
+   ],
+   [
+    "株式会社新川マリン",
+    "https://ninmari.co.jp"
+   ],
+   [
+    "グーペ",
+    "https://goope.jp/"
+   ],
+   [
+    "Admin",
+    "https://admin.goope.jp/"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "総合建設業・各種潜水業　株式会社新川マリン",
+  "site_checked": "2026-12-08"
+ },
+ "株式会社鹿嶋クレーン工業": {
+  "employees": 5,
+  "founded": "1974",
+  "hw_checked": "2026-12-08",
+  "website": "https://kashimakuren9225.wixsite.com/my-site-18",
+  "website_source": "hellowork",
+  "site_ok": true,
+  "site_url": "https://kashimakuren9225.wixsite.com/my-site-18",
+  "recruit_url": "https://kashimakuren9225.wixsite.com/my-site-18/careers",
+  "links": [
+   [
+    "で作成",
+    "https://wixharmony.com"
+   ],
+   [
+    "Home",
+    "https://kashimakuren9225.wixsite.com/my-site-18"
+   ],
+   [
+    "私たちについて",
+    "https://kashimakuren9225.wixsite.com/my-site-18/about-us"
+   ],
+   [
+    "業務内容",
+    "https://kashimakuren9225.wixsite.com/my-site-18/blank"
+   ],
+   [
+    "取り扱い重機",
+    "https://kashimakuren9225.wixsite.com/my-site-18/machinery-and-achievements"
+   ],
+   [
+    "屋敷林でお困りの方へ",
+    "https://kashimakuren9225.wixsite.com/my-site-18/forestry-management"
+   ],
+   [
+    "求人",
+    "https://kashimakuren9225.wixsite.com/my-site-18/careers"
+   ],
+   [
+    "お問い合わせ",
+    "https://kashimakuren9225.wixsite.com/my-site-18/contact"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "Home | My Site 18",
+  "site_checked": "2026-12-08"
+ },
+ "社会福祉法人 白寿会 「ほのぼの苑」": {
+  "employees": 94,
+  "founded": "2002",
+  "hw_checked": "2026-12-08",
+  "website": "http://www.hakuju-kai.jp",
+  "website_source": "hellowork",
+  "site_ok": true,
+  "site_url": "https://www.hakuju-kai.jp",
+  "recruit_url": "https://www.hakuju-kai.jp/recruit/index.html",
+  "links": [
+   [
+    "問い合わせ",
+    "https://www.hakuju-kai.jp/contact/contact.html"
+   ],
+   [
+    "ホーム",
+    "https://www.hakuju-kai.jp/index.html"
+   ],
+   [
+    "施設紹介",
+    "https://www.hakuju-kai.jp/overview/index.html"
+   ],
+   [
+    "サービスのご案内",
+    "https://www.hakuju-kai.jp/service/index.html"
+   ],
+   [
+    "特別養護老人ホーム",
+    "https://www.hakuju-kai.jp/service/long.html"
+   ],
+   [
+    "ショートステイ",
+    "https://www.hakuju-kai.jp/service/short.html"
+   ],
+   [
+    "デイサービス",
+    "https://www.hakuju-kai.jp/service/day.html"
+   ],
+   [
+    "居宅介護支援事業所",
+    "https://www.hakuju-kai.jp/service/kyotaku.html"
+   ],
+   [
+    "ほのぼの教室",
+    "https://www.hakuju-kai.jp/service/yobou.html"
+   ],
+   [
+    "公開情報",
+    "https://www.hakuju-kai.jp/information/index.html"
+   ],
+   [
+    "求人情報",
+    "https://www.hakuju-kai.jp/recruit/index.html"
+   ],
+   [
+    "職員募集",
+    "https://www.hakuju-kai.jp/recruit/staff.html"
+   ],
+   [
+    "実習生募集",
+    "https://www.hakuju-kai.jp/recruit/intern.html"
+   ],
+   [
+    "ボランティア募集",
+    "https://www.hakuju-kai.jp/other/volunteer.html"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "特別養護老人ホームほのぼの苑 | 富山県氷見市の特別養護老人ホーム　社会福祉法人白寿会",
+  "site_checked": "2026-12-08"
+ },
+ "株式会社 広和産業社 立山工場": {
+  "employees": 37,
+  "founded": "2011",
+  "hw_checked": "2026-12-08",
+  "website": "http://kowa.main.jp/index.htm",
+  "website_source": "hellowork",
   "site_ok": false,
   "site_url": "",
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
   "site_title": "",
-  "site_checked": "2026-12-05"
+  "site_checked": "2026-12-08"
+ },
+ "株式会社 ミルコン": {
+  "employees": 239,
+  "founded": "1929",
+  "website": "http://www.milcon.co.jp/",
+  "site_ok": true,
+  "site_url": "https://www.milcon.co.jp/",
+  "recruit_url": "https://www.milcon.co.jp/recruit/",
+  "links": [
+   [
+    "株式会社ミルコン",
+    "https://www.milcon.co.jp/recruit/"
+   ],
+   [
+    "ENTRY",
+    "https://www.milcon.co.jp/recruit/recruit.php"
+   ],
+   [
+    "トップメッセージ TOP MESSAGE",
+    "https://www.milcon.co.jp/recruit/message.php"
+   ],
+   [
+    "会社をミル COMPANY",
+    "https://www.milcon.co.jp/recruit/company.php"
+   ],
+   [
+    "仕事をミル WORK",
+    "https://www.milcon.co.jp/recruit/work.php"
+   ],
+   [
+    "人をミル PEOPLE",
+    "https://www.milcon.co.jp/recruit/people.php"
+   ],
+   [
+    "よくある質問 FAQ",
+    "https://www.milcon.co.jp/recruit/faq.php"
+   ],
+   [
+    "3/1(日) 福井県最大の就活イベント「福井の合説」に参加します",
+    "https://www.milcon.co.jp/recruit/news/138.html"
+   ],
+   [
+    "一覧へ",
+    "https://www.milcon.co.jp/recruit/news/"
+   ],
+   [
+    "インタビューをミル",
+    "https://www.milcon.co.jp/recruit/interview-3.php"
+   ],
+   [
+    "インタビューをミル",
+    "https://www.milcon.co.jp/recruit/interview-5.php"
+   ],
+   [
+    "コーポレートサイト",
+    "https://www.milcon.co.jp/"
+   ],
+   [
+    "お問合わせ",
+    "https://www.milcon.co.jp/contact/index.html"
+   ],
+   [
+    "アクセス",
+    "https://www.milcon.co.jp/company/office.html"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.milcon.co.jp/privacy/index.html"
+   ],
+   [
+    "インタビューをミル",
+    "https://www.milcon.co.jp/recruit/interview-4.php"
+   ],
+   [
+    "石川ミルコン採用",
+    "https://www.milcon.co.jp/recruit/recruit_ishimil.php"
+   ]
+  ],
+  "site_foreign_words": [
+   "ミャンマー"
+  ],
+  "site_title": "株式会社ミルコン",
+  "site_checked": "2026-12-08"
  }
 }
