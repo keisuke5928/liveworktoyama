@@ -631,6 +631,7 @@ def build_home(lang):
                      + (f'<span class="note why">{esc(t(lang, "job_why"))} {esc(pick(x["why"], lang))}</span>' if x.get("why") else "") + '</a>')
         jobs = (f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_jobs"))}</h2><a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))} →</a></div>'
                 f'<h3>{esc(t(lang, "home_by_cat"))}</h3><div class="chips">{cats}</div>'
+                + (f'<p><a href="/{lang}/guides/working-in-hotels/" data-cta="hotel_guide">{esc(GUIDE_BY_SLUG["working-in-hotels"]["lang"][lang]["title"])} →</a></p>' if "working-in-hotels" in GUIDE_BY_SLUG else "") +
                 f'<h3>{esc(t(lang, "home_by_city"))}</h3><div class="chips">{cities}</div>'
                 f'<div class="btns"><a class="btn sm" href="/{lang}/jobs/search/?new=1">{esc(t(lang, "home_new_jobs", n=new_n))}</a>'
                 f'<a class="btn sm ghost" href="/{lang}/jobs/search/?emp=part_time">{esc(t(lang, "home_parttime"))} ({pt_n})</a></div>'
@@ -975,6 +976,27 @@ def help_first_steps(lang, emergency):
     )
 
 
+GUIDE_JOBS_H = {"en": "Hotel job listings in Toyama (newest)", "easy": "とやまの ホテルの しごと（あたらしい じゅん）",
+                "ja": "富山のホテル・旅館の求人（新しい順）", "vi": "Tin tuyển dụng khách sạn ở Toyama (mới nhất)",
+                "id": "Lowongan kerja hotel di Toyama (terbaru)"}
+GUIDE_JOBS_ALL = {"en": "See all {n} hotel jobs", "easy": "ホテルの しごと {n}けんを ぜんぶ みる", "ja": "ホテルの求人{n}件をすべて見る",
+                  "vi": "Xem tất cả {n} việc làm khách sạn", "id": "Lihat semua {n} lowongan hotel"}
+
+
+def guide_jobs(cat, lang):
+    """Live job listings of one category inside a guide (rebuilt every morning with the job data)."""
+    jobs = [j for j in AUTO_JOBS if j.get("category") == cat]
+    if not jobs:
+        return ""
+    jobs = sorted(jobs, key=lambda j: j.get("published") or "", reverse=True)
+    cards = "".join(auto_card(j, lang) for j in jobs[:3])
+    more = esc(GUIDE_JOBS_ALL[lang].format(n=len(jobs)))
+    return (f'<section class="sect" aria-labelledby="h-gjobs"><h2 id="h-gjobs">{esc(GUIDE_JOBS_H[lang])}</h2>'
+            f'<div class="newslist">{cards}</div>'
+            f'<div class="btns"><a class="btn" href="/{lang}/jobs/search/?cat={cat}">{more}</a></div>'
+            f'<p class="note">{esc(t(lang, "jobs_note"))}</p></section>')
+
+
 def build_guide(g, lang):
     d = g["lang"][lang]
     path = f"/{lang}/guides/{g['slug']}/"
@@ -1000,6 +1022,8 @@ def build_guide(g, lang):
         contents,
         f'<div class="prose">{body_html}</div>',
     ]
+    if g.get("job_category"):
+        parts.append(guide_jobs(g["job_category"], lang))
     if d.get("links"):
         parts.append(f'<section class="src" aria-labelledby="h-links"><h2 id="h-links" tabindex="-1">{esc(t(lang, "official_links"))}</h2>{md(d["links"])}</section>')
     parts.append(f'<p class="upd">{esc(t(lang, "last_checked"))}: {checked}. {esc(t(lang, "rules_change"))}</p>')
@@ -1281,6 +1305,10 @@ def build_jobs(lang):
             inner += f'<div class="sect"><h2>{esc(t(lang, "jobs_featured"))}</h2><div class="newslist">' + "".join(job_card(j, lang) for j in JOBS) + "</div></div>"
     else:
         inner = f'<div class="card"><p style="margin:0">{esc(t(lang, "jobs_none"))}</p></div>'
+    if "working-in-hotels" in GUIDE_BY_SLUG:
+        inner += (f'<div class="sect"><a class="card gtile" href="/{lang}/guides/working-in-hotels/" data-cta="hotel_guide">'
+                  f'<b>{esc(GUIDE_BY_SLUG["working-in-hotels"]["lang"][lang]["title"])}</b>'
+                  f'<span class="note">{esc(GUIDE_BY_SLUG["working-in-hotels"]["lang"][lang]["description"])}</span></a></div>')
     body += "\n" + band(inner, cls="tint")
     body += "\n" + band(
         f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>'
