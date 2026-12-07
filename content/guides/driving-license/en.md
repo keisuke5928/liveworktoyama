@@ -1,5 +1,5 @@
-title: Driving in Japan: license and rules
-description: Which driver's license you need to drive in Toyama, how to change a foreign license to a Japanese one, and the main traffic rules and penalties.
+title: How do I get a Japanese driver's license? Converting a foreign license and road rules
+description: How to drive legally in Japan as a foreigner: international driving permit, changing a foreign license to a Japanese driver's license (gaimen kirikae), the main road rules and penalties, and where to apply in Toyama.
 ---
 In Toyama, many jobs and daily errands need a car. Driving without a valid license is a crime, so check your license first.
 
