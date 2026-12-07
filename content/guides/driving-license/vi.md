@@ -1,5 +1,5 @@
-title: Lái xe ở Nhật: bằng lái và luật giao thông
-description: Cần bằng lái nào để lái xe ở Toyama, cách đổi bằng lái nước ngoài sang bằng Nhật, các luật giao thông chính và điểm phạt.
+title: Làm sao để có bằng lái xe Nhật? Đổi bằng nước ngoài và luật giao thông
+description: Cách lái xe hợp pháp ở Nhật cho người nước ngoài: bằng lái quốc tế, đổi bằng lái nước ngoài sang bằng Nhật (gaimen kirikae), luật giao thông chính, điểm phạt và nơi làm thủ tục ở Toyama.
 ---
 Ở Toyama, nhiều công việc và việc đi lại hằng ngày cần ô tô. Lái xe không có bằng hợp lệ là phạm tội, vì vậy hãy kiểm tra bằng lái của bạn trước.
 
