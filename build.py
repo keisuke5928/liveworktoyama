@@ -1853,6 +1853,7 @@ def build_llms():
         "",
         "## For employers and partners (Japanese)",
         f"- [企業のみなさまへ]({BASE}/business/): recruitment support for employers in Toyama who want to hire foreign staff (job pages in several languages, ads, interpreting). Not a job placement agency.",
+        f"- [宿のはじめて帳 外国人スタッフ版]({BASE}/yado-app/): app in development for hotels and ryokan to train and support foreign staff in 6 languages (pilot hotels wanted)",
         f"- [学校・自治体のみなさまへ]({BASE}/partners/): for Japanese language schools and local governments",
         f"- [About / 掲載方針]({BASE}/about/): operator and listing policy",
         "",
@@ -1892,7 +1893,7 @@ def main():
     build_business_column()
     build_ja_page("business", "business")
     build_ja_page("partners", "business")
-    # build_ja_page("training-app", "business")  # 研修アプリの販売ページ：オーナーから詳細を受け取るまで公開しない
+    build_ja_page("yado-app", "business")
     build_ja_page("about", None)
     build_root()
     build_myanmar()

@@ -34,7 +34,7 @@ for (const l of LANGS) {
   const n = pick(`${l}/news`); if (n) pages.push(`/${l}/news/${n}/`);
   for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language']) pages.push(`/${l}/guides/${g}/`);
 }
-pages.push('/business/', '/about/', '/partners/', '/my/');
+pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/');
 
 const problems = [];
 const seen = new Set();
