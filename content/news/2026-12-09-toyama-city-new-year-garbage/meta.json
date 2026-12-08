@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "updated": "2026-12-09",
+  "category": "life",
+  "region": "toyama",
+  "image": "/img/news/2026-12-09-toyama-city-new-year-garbage.png",
+  "scene": "town",
+  "og_title": ["Toyama City garbage", "at New Year"],
+  "og_sub": "ねんまつねんしの ごみの ひ",
+  "easy_summary": "とやまし では、12がつ 31にちから 1がつ 3かまで、ごみの しゅうしゅうが ありません。さいごの ひは 12がつ 28にちか 29にちの ちくが おおいです。1がつ 4かから また はじまります。じぶんの ちくの カレンダーを みましょう。",
+  "sources": [
+    {"name": {"en": "Toyama City", "ja": "富山市", "easy": "とやまし", "vi": "Thành phố Toyama", "id": "Kota Toyama"},
+     "date": "2026-12-09",
+     "note": {"en": "Garbage and recyclables collection calendars for FY2026, by district (Sakuradani/Gofuku, Kureha, Kamidaki and others), checked 9 Dec 2026", "ja": "令和8年度 ごみ・資源物 収集カレンダー（地区別。桜谷・五福、呉羽、上滝ほか。2026年12月9日確認）", "easy": "ごみの カレンダー（ちく べつ）", "vi": "Lịch thu gom rác năm tài chính 2026 theo khu vực (Sakuradani/Gofuku, Kureha, Kamidaki…), kiểm tra 9/12/2026", "id": "Kalender pengumpulan sampah tahun fiskal 2026 per wilayah (Sakuradani/Gofuku, Kureha, Kamidaki, dll.), dicek 9 Des 2026"},
+     "url": "https://www.city.toyama.lg.jp/kurashi/gomi/1010228/1010232/1010234/1005414.html"}
+  ],
+  "related": ["garbage-sorting"]
+}
