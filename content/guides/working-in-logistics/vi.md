@@ -1,0 +1,34 @@
+title: Làm việc ở kho hàng hoặc lái xe tại Nhật thế nào? Ngành logistics, tư cách lưu trú và tiếng Nhật
+description: Dành cho người nước ngoài muốn làm kho (lấy hàng, đóng gói, xe nâng) hoặc lái xe tải ở Nhật: ngành Kỹ năng đặc định mới "kho vận" (物流倉庫), điều kiện tài xế xe tải (bằng lái, JLPT N4) và tin tuyển dụng logistics mới nhất ở Toyama.
+---
+## Có những công việc nào?
+1. Kho hàng: lấy hàng từ kệ (ピッキング), phân loại, kiểm hàng, đóng gói, chở hàng bằng xe nâng.
+2. Giao hàng, lái xe tải: chở hàng đến cửa hàng, nhà máy.
+3. Bốc xếp hàng lên, xuống xe tải.
+
+Tin tuyển dụng logistics mới nhất ở Toyama ở cuối trang này.
+
+## Có thể làm kho bằng visa Kỹ năng đặc định không?
+Theo quyết định của Nội các tháng 1/2026, ngành "kho vận" (物流倉庫) được thêm vào Kỹ năng đặc định số 1. Công việc là nhập, xuất, bảo quản hàng và các việc khác trong kho. Thời gian bắt đầu thi và tiếp nhận, hãy xem trang của Cục Xuất nhập cảnh.
+
+## Có thể làm tài xế xe tải không?
+Có. Ngành là "vận tải ô tô" (自動車運送業). Với tài xế xe tải:
+1. Đỗ kỳ thi kỹ năng dành cho xe tải.
+2. Tiếng Nhật: JLPT N4 trở lên hoặc JFT-Basic.
+3. Cần bằng lái xe của Nhật. Người đến từ nước ngoài được lưu trú tối đa 6 tháng trước để lấy bằng.
+4. Tài xế taxi, xe buýt cần JLPT N3 trở lên.
+
+Trường hợp của bạn, hãy hỏi Cục Xuất nhập cảnh hoặc gyoseishoshi.
+
+## Có cần chứng chỉ xe nâng không?
+Để lái xe nâng khi làm việc, cần hoàn thành khóa học (技能講習 cho xe lớn, 特別教育 cho xe nhỏ). Một số công ty trả phí khóa học. Hãy xem từng tin.
+
+## Tiếng Nhật dùng ở kho
+1. 出荷（しゅっか, shukka）— xuất hàng.
+2. 入荷（にゅうか, nyūka）— nhập hàng.
+3. 検品（けんぴん, kenpin）— kiểm hàng.
+4. フォークリフト（fōkurifuto）— xe nâng.
+5. 足元注意（あしもとちゅうい, ashimoto chūi）— chú ý dưới chân.
++++ links
+- [Nội dung công việc các ngành Kỹ năng đặc định số 1 (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/ssw/10_00179.html)
+- [Ngành vận tải ô tô (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/policies/ssw/automobiletransportation.html)
