@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-10",
+  "updated": "2026-12-10",
+  "category": "news",
+  "region": "japan",
+  "image": "/img/news/2026-12-10-ssw-snow-removal-plan.png",
+  "scene": "snow",
+  "og_title": ["Snow removal work", "for SSW construction?"],
+  "og_sub": "けんせつの とくていぎのうで じょせつ",
+  "easy_summary": "くには、けんせつの とくていぎのう などで はたらく がいこくじんが、ゆきの おおい ちいきで じょせつの しごとも できるように する けいかくです。まだ きまって いません。いまは かいしゃに いわれても、かってに じょせつを しないで ください。",
+  "sources": [
+    {"name": {"en": "Hokkoku Shimbun / Toyama Shimbun", "ja": "北國新聞・富山新聞", "easy": "ほっこく しんぶん", "vi": "Báo Hokkoku / Toyama Shimbun", "id": "Hokkoku Shimbun / Toyama Shimbun"},
+     "date": "2026-12-09",
+     "note": {"en": "Foreign skilled workers may do snow removal, possibly from this winter, with conditions", "ja": "技能外国人、除雪可能に 今冬にも導入 「関連業務」で条件付き", "easy": "じょせつの しごと（しんぶん）", "vi": "Lao động kỹ năng nước ngoài có thể dọn tuyết, có thể từ mùa đông này, kèm điều kiện", "id": "Pekerja asing berketerampilan mungkin boleh membersihkan salju, mungkin mulai musim dingin ini, dengan syarat"},
+     "url": "https://www.hokkoku.co.jp/articles/-/2315195"},
+    {"name": {"en": "Nikkan Kensetsu Kogyo Shimbun", "ja": "日刊建設工業新聞", "easy": "けんせつの しんぶん", "vi": "Nikkan Kensetsu Kogyo Shimbun", "id": "Nikkan Kensetsu Kogyo Shimbun"},
+     "date": "2026-12-09",
+     "note": {"en": "LDP land and transport committee approves foreign workers doing snow removal (checked 10 Dec 2026)", "ja": "【自民党】外国人の除雪作業従事／国土交通部会で了承（2026年12月10日確認）", "easy": "じょせつの しごと（しんぶん）", "vi": "Ủy ban Đất đai và Giao thông của LDP thông qua việc lao động nước ngoài dọn tuyết (kiểm tra 10/12/2026)", "id": "Komite pertanahan dan transportasi LDP menyetujui pekerja asing membersihkan salju (dicek 10 Des 2026)"},
+     "url": "https://www.nikoukei.co.jp/news/detail/565814"},
+    {"name": {"en": "Immigration Services Agency of Japan", "ja": "出入国在留管理庁", "easy": "にゅうかん", "vi": "Cục Quản lý Xuất nhập cảnh và Lưu trú", "id": "Badan Imigrasi Jepang"},
+     "date": "2026-12-10",
+     "note": {"en": "Specified Skilled Worker (i): job descriptions of each field, checked 10 Dec 2026", "ja": "特定技能1号の各分野の仕事内容（2026年12月10日確認）", "easy": "とくていぎのうの しごと", "vi": "Nội dung công việc các ngành Kỹ năng đặc định số 1, kiểm tra 10/12/2026", "id": "Isi pekerjaan tiap bidang SSW (i), dicek 10 Des 2026"},
+     "url": "https://www.moj.go.jp/isa/applications/ssw/10_00179.html"}
+  ],
+  "related": ["working-in-construction", "driving-in-snow", "rights-at-work"]
+}
