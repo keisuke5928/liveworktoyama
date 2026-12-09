@@ -29,6 +29,8 @@ description: 倉庫の仕事（ピッキング、仕分け、フォークリフ�
 3. 検品（けんぴん）：荷物を確かめること
 4. フォークリフト：荷物を運ぶ車
 5. 足元注意（あしもとちゅうい）：足もとに気をつけて
+## 倉庫・運送会社の方へ
+特定技能「物流倉庫」の受け入れの条件は[企業向けコラム](/business/column/2026-12-09-tokutei-ginou-logistics-warehouse/)にまとめています。外国人に届く求人づくりは[企業のみなさまへ](/business/)をご覧ください。
 +++ links
 - [特定技能1号の各分野の仕事内容（出入国在留管理庁）](https://www.moj.go.jp/isa/applications/ssw/10_00179.html)
 - [自動車運送業分野（出入国在留管理庁）](https://www.moj.go.jp/isa/policies/ssw/automobiletransportation.html)
