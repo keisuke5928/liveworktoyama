@@ -61,7 +61,10 @@ details .upd{font-size:13px;color:var(--soft);margin-top:10px}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 footer nav a{min-height:36px;font-size:13.5px;color:var(--soft)}
-@media(prefers-reduced-motion:no-preference){.car{animation:drive 16s linear infinite}@keyframes drive{from{transform:translateX(-120px)}to{transform:translateX(1320px)}}}
+@media(prefers-reduced-motion:no-preference){
+  .car{animation:drive 4s ease-out forwards}
+  @keyframes drive{to{transform:translateX(280px)}}
+}
 @media(max-width:600px){.job dl{grid-template-columns:minmax(0,1fr)}.job dt{margin-top:6px}}
 
 /* ---- added for the multi-page site ---- */
