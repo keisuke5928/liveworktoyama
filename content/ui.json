@@ -163,6 +163,13 @@
   "students_lead": "Part-time jobs and life tips for students in Toyama, including Uozu, Kurobe and Namerikawa.",
   "students_cards": [
    {
+    "h": "Winter break: how many hours can I work?",
+    "text": "During your school's winter break you can work up to 8 hours a day. From the day the break ends, go back to 28 hours a week. If you have two jobs, add up the hours.",
+    "until": "2027-01-15",
+    "link": "news/2026-12-11-students-winter-break-part-time",
+    "link_text": "Read: winter break part-time rules"
+   },
+   {
     "h": "Can I work part-time as a student?",
     "items": [
      "You need permission to work outside your status (shikakugai katsudo kyoka).",
@@ -598,6 +605,13 @@
   "students_lead": "とやまの りゅうがくせいの ための アルバイトと くらしの じょうほうです。",
   "students_cards": [
    {
+    "h": "ふゆやすみは なんじかん はたらける？",
+    "text": "がっこうの ふゆやすみの あいだは 1にち 8じかんまで。やすみが おわったら、また しゅう 28じかんまで です。アルバイトが 2つ ある ときは じかんを あわせます。",
+    "until": "2027-01-15",
+    "link": "news/2026-12-11-students-winter-break-part-time",
+    "link_text": "ふゆやすみの アルバイトの きじを よむ"
+   },
+   {
     "h": "りゅうがくせいは アルバイトが できますか？",
     "items": [
      "「しかくがい かつどう きょか」が ひつようです。",
@@ -1021,6 +1035,13 @@
   "students_lead": "魚津・黒部・滑川など、富山で学ぶ留学生のためのアルバイトと暮らしの情報です。",
   "students_cards": [
    {
+    "h": "冬休みは何時間働ける？",
+    "text": "学校の冬休みの間は1日8時間まで。休みが終わった日から、また週28時間までに戻ります。アルバイトを掛け持ちしているときは、時間を合わせて数えます。",
+    "until": "2027-01-15",
+    "link": "news/2026-12-11-students-winter-break-part-time",
+    "link_text": "記事：冬休みのアルバイトのルール"
+   },
+   {
     "h": "留学生はアルバイトができますか？",
     "items": [
      "資格外活動許可が必要です。",
@@ -1443,6 +1464,13 @@
   "students_lead": "Việc làm thêm và mẹo sống cho du học sinh ở Toyama, kể cả Uozu, Kurobe và Namerikawa.",
   "students_cards": [
    {
+    "h": "Kỳ nghỉ đông được làm bao nhiêu giờ?",
+    "text": "Trong kỳ nghỉ đông của trường, tối đa 8 giờ một ngày. Từ ngày kỳ nghỉ kết thúc, trở lại 28 giờ một tuần. Nếu làm 2 nơi, cộng giờ lại.",
+    "until": "2027-01-15",
+    "link": "news/2026-12-11-students-winter-break-part-time",
+    "link_text": "Đọc bài: quy định làm thêm kỳ nghỉ đông"
+   },
+   {
     "h": "Du học sinh có được làm thêm không?",
     "items": [
      "Bạn cần giấy phép hoạt động ngoài tư cách lưu trú (shikakugai katsudo kyoka).",
@@ -1864,6 +1892,13 @@
   "students_desc": "Aturan kerja paruh waktu untuk pelajar internasional di Toyama (28 jam per minggu, 8 jam per hari saat libur panjang) dan tips hidup di Uozu, Kurobe, dan Namerikawa.",
   "students_lead": "Kerja paruh waktu dan tips hidup untuk pelajar di Toyama, termasuk Uozu, Kurobe, dan Namerikawa.",
   "students_cards": [
+   {
+    "h": "Libur musim dingin: berapa jam boleh kerja?",
+    "text": "Selama libur musim dingin sekolah, maksimal 8 jam sehari. Mulai hari libur berakhir, kembali ke 28 jam seminggu. Jika punya dua pekerjaan, jumlahkan jamnya.",
+    "until": "2027-01-15",
+    "link": "news/2026-12-11-students-winter-break-part-time",
+    "link_text": "Baca: aturan kerja saat libur musim dingin"
+   },
    {
     "h": "Apakah pelajar boleh kerja paruh waktu?",
     "items": [
