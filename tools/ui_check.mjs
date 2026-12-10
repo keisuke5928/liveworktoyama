@@ -990,6 +990,32 @@ try {
   await shortViewport.close();
 }
 
+const scenePage = await b.newPage({
+  viewport: { width: 375, height: 800 },
+  javaScriptEnabled: false,
+  reducedMotion: 'no-preference',
+});
+try {
+  await scenePage.goto(BASE + '/ja/');
+  const car = scenePage.locator('.scene .car');
+  const finished = await car.evaluate(async element => {
+    const [animation] = element.getAnimations();
+    const end = animation?.effect?.getComputedTiming().endTime;
+    if (!(end > 0 && end <= 5000)) return false;
+    await animation.finished;
+    return animation.playState === 'finished';
+  });
+  if (!finished) problems.push('scene: the car animation must stop within five seconds');
+  await scenePage.emulateMedia({ reducedMotion: 'reduce' });
+  if (await car.evaluate(element => getComputedStyle(element).animationName) !== 'none') {
+    problems.push('scene: the car must remain still with reduced motion');
+  }
+} catch (error) {
+  problems.push(`scene motion: ${error.message}`);
+} finally {
+  await scenePage.close();
+}
+
 const languagePage = await b.newPage();
 try {
   await languagePage.goto(BASE + '/en/jobs/search/?city=toyama_city&emp=part_time');
