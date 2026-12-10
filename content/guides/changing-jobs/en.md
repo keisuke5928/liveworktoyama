@@ -14,6 +14,7 @@ Whether you can change jobs depends on your status of residence (visa). This pag
 1. Many work visas must send a notice within 14 days after the contract ends. Send another one within 14 days after a new contract.
 2. This includes Specified Skilled Worker, Engineer/Specialist in Humanities/International Services, Nursing Care and Skilled Labor.
 3. You can send it online, at the immigration office, or by mail.
+4. Health insurance, pension, unemployment benefits and resident tax after you leave: see "[Quit or lost your job?](/en/guides/leaving-a-job/)".
 
 ## Can a technical intern trainee change jobs?
 1. In principle, no. You can only do the work at your training company. Part-time jobs are not allowed.
