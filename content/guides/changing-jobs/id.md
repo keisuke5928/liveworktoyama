@@ -14,6 +14,7 @@ Bisa atau tidaknya pindah kerja tergantung status tinggal (visa) Anda. Halaman i
 1. Untuk banyak visa kerja, laporkan dalam 14 hari setelah kontrak berakhir, dan dalam 14 hari setelah menandatangani kontrak baru.
 2. Berlaku untuk Pekerja Berketerampilan Spesifik, Teknik/Humaniora/Layanan Internasional, Perawatan Lansia, Keterampilan, dan lainnya.
 3. Laporan bisa dikirim online, di loket imigrasi, atau lewat pos.
+4. Asuransi kesehatan, pensiun, tunjangan pengangguran dan pajak penduduk setelah berhenti: lihat "[Berhenti kerja?](/id/guides/leaving-a-job/)".
 
 ## Bisakah peserta magang teknis pindah kerja?
 1. Pada prinsipnya tidak. Anda hanya boleh magang di perusahaan magang. Kerja sampingan juga tidak boleh.

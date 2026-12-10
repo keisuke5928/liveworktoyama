@@ -14,6 +14,7 @@ Bạn có thể đổi việc hay không tùy theo tư cách lưu trú (visa). T
 1. Với nhiều visa lao động, phải thông báo trong vòng 14 ngày sau khi hợp đồng kết thúc, và trong vòng 14 ngày sau khi ký hợp đồng mới.
 2. Áp dụng cho Kỹ năng đặc định, Kỹ thuật/Tri thức nhân văn/Nghiệp vụ quốc tế, Điều dưỡng, Kỹ năng, v.v.
 3. Có thể thông báo trực tuyến, tại quầy hoặc qua bưu điện.
+4. Bảo hiểm y tế, lương hưu, trợ cấp thất nghiệp và thuế cư trú sau khi nghỉ việc: xem "[Nghỉ việc thì làm gì trước?](/vi/guides/leaving-a-job/)".
 
 ## Thực tập sinh kỹ năng có đổi việc được không?
 1. Về nguyên tắc là không. Bạn chỉ được thực tập tại công ty thực tập. Không được làm thêm.
