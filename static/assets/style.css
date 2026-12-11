@@ -242,7 +242,7 @@ html[lang=ja] .hero-intro h1{word-break:keep-all;overflow-wrap:anywhere}
 .jmini .tag{align-self:flex-start}
 .ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
 .gtile .note{font-size:13.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-@media (max-width:820px){.hero2{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "search" "links";grid-template-rows:auto;gap:16px}}
+@media (max-width:820px){.hero2{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "search" "links";grid-template-rows:auto;gap:16px}.hero2:has(.hero-map){grid-template-areas:"intro" "map" "search" "links"}}
 @media (max-width:359px){.hrow{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:700px){
   .bar{gap:6px 8px}
@@ -322,3 +322,32 @@ footer nav a{min-height:44px}
 .hlangs-top{margin:0 0 10px}
 .hlatest{margin:10px 0 0;font-size:15px;line-height:1.5}
 .hlatest a{font-weight:700}
+
+/* Design D (2026-12-11): the home page and town pages start with a map of Toyama, town by town, on bay navy */
+.home-hero,.map-hero{color-scheme:dark;--bg:#00255f;--bayf:#0b3576;--card:#0c2f68;--line:#33599a;background:var(--bg);color:var(--ink)}
+@media (min-width:821px){.hero2:has(.hero-map){grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);grid-template-areas:"intro map" "search map" "links map";grid-template-rows:auto auto 1fr}}
+.hero-map{grid-area:map;min-width:0}
+.maph{font-size:clamp(26px,3.4vw,40px);font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:0 0 6px}
+.hero-map .note{margin:0 0 10px}
+.tchips{margin:14px 0 0;gap:6px}
+.tmap{display:block;width:100%;height:auto;overflow:visible}
+.tmap .land{filter:drop-shadow(0 6px 10px rgba(0,8,30,.45))}
+.tmap .town path{fill:#f4efe4;stroke:#00255f;stroke-opacity:.3;stroke-width:1;stroke-linejoin:round;transition:fill .15s}
+.tmap .town:hover path{fill:#c9ecd9}
+.tmap .town[aria-current] path{fill:#c9ecd9;stroke:#037a50;stroke-width:2.5;stroke-opacity:1}
+.tmap .town:focus{outline:none}
+.tmap .town:focus-visible path{fill:#c9ecd9;stroke:#ff7a6e;stroke-width:4;stroke-opacity:1}
+.tmap .deco{pointer-events:none}
+.tmap .peak{fill:#b9c6c4}
+.tmap .snow{fill:#fff}
+.tmap .pin{fill:#00255f;stroke:#fff;stroke-width:2}
+.tmap .pin.on{fill:#037a50}
+.tmap .num{fill:#fff;font-weight:900;text-anchor:middle}
+.tmap .lbl{fill:#00255f;font-size:12px;font-weight:700;text-anchor:middle}
+.tmap .sea{fill:#8fb4d8;font-size:14px;letter-spacing:3px;font-style:italic}
+.town-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px 40px;align-items:center}
+.town-hero h1{font-size:clamp(30px,4.4vw,52px)}
+.tstat{margin:16px 0 0;font-size:20px;font-weight:900;color:var(--grn)}
+@media (max-width:820px){.town-hero{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.tmap .lbl,.tmap .num,.tmap .sea{display:none}}
+@media (prefers-reduced-motion:reduce){.tmap .town path{transition:none}}
