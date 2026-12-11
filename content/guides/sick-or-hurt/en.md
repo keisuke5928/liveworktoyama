@@ -30,6 +30,9 @@ description: What to do if you get sick or injured in Toyama: calling an ambulan
 2. Weekdays 19:00 to 9:00 the next morning. Saturday 13:00 to 9:00. Sundays and holidays 9:00 to 9:00.
 3. They cannot diagnose by phone. If the child is very sick, call 119.
 
+## Who can I call if an adult gets sick at night or on a holiday?
+1. Adults' medical phone line: #7119 or 076-444-4099 (in Japanese). A nurse tells you if you need an ambulance or a hospital now. Weekdays 7 pm–9 am, Saturdays 1 pm–9 am, Sundays, holidays and New Year: 24 hours.
+
 ## How can I find a hospital that speaks my language?
 1. The national Medical Information Net lets you search hospitals and pharmacies by language and by night or holiday service.
 2. If you need an interpreter, the Toyama Foreign Resident Support Center can help by phone on weekdays (076-441-6330), including three-way calls with the hospital.
@@ -38,5 +41,6 @@ description: What to do if you get sick or injured in Toyama: calling an ambulan
 - [Toyama City Medical Association Emergency Center (hours)](https://www.toyamashi-med.or.jp/emergency/)
 - [Takaoka City Emergency Medical Center (hours)](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
 - [Children's medical phone line #8000 (Toyama Prefecture)](https://www.pref.toyama.jp/1204/kurashi/soudanshisetsu/madoguchi/kenkouiryou/kj00018760.html)
+- [Emergency medical phone advice #7119 (Imizu City, about the Toyama Prefecture service)](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [Medical Information Net, Toyama (search by language, night and holiday clinics)](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

@@ -454,7 +454,8 @@
   "town_pref_h": "Latest for all of Toyama",
   "town_guides_h": "Guides for everyone in Toyama",
   "town_other_h": "Other towns",
-  "nav_towns": "Towns"
+  "nav_towns": "Towns",
+  "tel_7119": "Sick at night or on a holiday: ambulance or not? (Japanese)"
  },
  "easy": {
   "article_language_dismiss": "ことばの あんないを とじる",
@@ -897,7 +898,8 @@
   "town_pref_h": "とやまけん ぜんぶの あたらしい ニュース",
   "town_guides_h": "とやまで くらす ひとの ガイド",
   "town_other_h": "ほかの まち",
-  "nav_towns": "まち"
+  "nav_towns": "まち",
+  "tel_7119": "よる・やすみの ひの びょうき そうだん（にほんご）"
  },
  "ja": {
   "article_language_dismiss": "言語の案内を閉じる",
@@ -1342,7 +1344,8 @@
   "town_pref_h": "富山県全体の新しい記事",
   "town_guides_h": "富山で暮らす人のためのガイド",
   "town_other_h": "ほかのまち",
-  "nav_towns": "まち"
+  "nav_towns": "まち",
+  "tel_7119": "夜間・休日の急病相談（15歳以上）"
  },
  "vi": {
   "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
@@ -1786,7 +1789,8 @@
   "town_pref_h": "Tin mới cho cả tỉnh Toyama",
   "town_guides_h": "Hướng dẫn cho mọi người ở Toyama",
   "town_other_h": "Nơi khác",
-  "nav_towns": "Các nơi"
+  "nav_towns": "Các nơi",
+  "tel_7119": "Ốm ban đêm, ngày nghỉ: có cần cấp cứu? (tiếng Nhật)"
  },
  "id": {
   "article_language_dismiss": "Tutup saran bahasa",
@@ -2244,6 +2248,7 @@
   "town_pref_h": "Terbaru untuk seluruh Toyama",
   "town_guides_h": "Panduan untuk semua orang di Toyama",
   "town_other_h": "Kota lain",
-  "nav_towns": "Kota"
+  "nav_towns": "Kota",
+  "tel_7119": "Sakit malam/hari libur: perlu ambulans? (bahasa Jepang)"
  }
 }
