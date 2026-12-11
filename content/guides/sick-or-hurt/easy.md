@@ -26,6 +26,9 @@ description: とやまで びょうきや けがを した とき。きゅうき
 2. へいじつ 19じ〜つぎの あさ 9じ、どよう 13じ〜つぎの あさ 9じ、にちよう・しゅくじつ 9じ〜つぎの あさ 9じ
 3. おもい ときは 119に でんわ して ください。
 
+## おとなが よるや やすみの ひに ぐあいが わるく なったら？
+1. おとなの いりょう でんわ そうだん：#7119 または 076-444-4099（にほんご）。へいじつ よる7じ〜あさ9じ、どようび ひる1じ〜あさ9じ、にちようび・しゅくじつ・ねんまつねんしは 24じかん
+
 ## じぶんの ことばが つうじる びょういんは どう さがしますか？
 1. くにの「いりょう じょうほう ネット」で、ことばや よる・やすみの ひから さがせます。
 2. つうやくが ひつような ときは、とやまけん がいこくじん ワンストップ そうだんセンター（へいじつ、076-441-6330）が てつだいます。
@@ -33,5 +36,6 @@ description: とやまで びょうきや けがを した とき。きゅうき
 - [とやまし・いしかい きゅうかんセンター](https://www.toyamashi-med.or.jp/emergency/)
 - [たかおかし きゅうかん いりょう センター](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
 - [こども いりょう でんわ そうだん #8000（とやまけん）](https://www.pref.toyama.jp/1204/kurashi/soudanshisetsu/madoguchi/kenkouiryou/kj00018760.html)
+- [きゅうきゅう いりょう でんわ そうだん #7119（いみずし）](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [いりょう じょうほう ネット とやまけん](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [とやまけん がいこくじん ワンストップ そうだんセンター](https://www.tic-toyama.or.jp/life/consultation.html)

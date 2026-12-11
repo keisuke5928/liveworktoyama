@@ -602,7 +602,7 @@ def build_home(lang):
         body += "\n" + band(f'<div class="season"><p><span class="tag">{esc(t(lang, "season_label"))}</span> <b>{esc(t(lang, "season_" + season[0]))}</b></p><div class="btns">{gl}</div></div>', top0=True)
     # 2. Phone numbers people need fast (tap to call)
     # 119 and 110 are shown as numbers only (no tap-to-call), to avoid calls by mistake (owner request 2026-11-27)
-    tels = [("119", None, "tel_119", "red"), ("110", None, "tel_110", "red"), ("#8000", "%238000", "tel_8000", ""), ("076-441-6330", "0764416330", "tel_tic", "")]
+    tels = [("119", None, "tel_119", "red"), ("110", None, "tel_110", "red"), ("#7119", "%237119", "tel_7119", ""), ("#8000", "%238000", "tel_8000", ""), ("076-441-6330", "0764416330", "tel_tic", "")]
     tel_html = "".join(
         f'<a class="tel {c}" href="tel:{h}"><b>{esc(n)}</b><span>{esc(t(lang, k))}</span></a>' if h else
         f'<div class="tel {c}"><b>{esc(n)}</b><span>{esc(t(lang, k))}</span></div>' for n, h, k, c in tels)
