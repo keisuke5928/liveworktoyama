@@ -583,7 +583,10 @@ def build_home(lang):
         f'<a class="btn ghost" href="/{lang}/guides/first-steps-in-toyama/">{esc(t(lang, "home_new_resident"))}</a>'
         f'<a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
         f'<a class="btn ghost" href="/{lang}/news/">{esc(t(lang, "nav_news"))}</a>'
-        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div></div></div>',
+        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div></div>'
+        + (f'<div class="hero-map"><h2 class="maph">{esc(t(lang, "home_map_h"))}</h2><p class="note">{esc(t(lang, "home_map_lead"))} {esc(t(lang, "map_jobs_note"))}</p>'
+           f'{town_map(lang)}<div class="chips tchips">{town_chips(lang)}</div></div>' if TOWN_MAP else "")
+        + '</div>',
         cls="home-hero",
     )
     # Seasonal reminder (the site is rebuilt every morning, so this follows the calendar)
@@ -664,7 +667,7 @@ def build_home(lang):
         },
     ]
     page(lang, path, f'{SITE["name"]} | {t(lang, "tagline_short")}', t(lang, "home_desc"), body, section="home",
-         alternates=alts(lambda l: f"/{l}/"), jsonld=ld, slim=True, xdefault="/")
+         alternates=alts(lambda l: f"/{l}/"), jsonld=ld, slim=True, xdefault="/", banner="<!-- map -->" if TOWN_MAP else None)
 
 
 def build_news_list(lang):
@@ -1299,6 +1302,97 @@ def region_slug(r):
     return r.replace("_", "-")
 
 
+TOWN_MAP = json.loads((C / "map" / "toyama.json").read_text(encoding="utf-8")) if (C / "map" / "toyama.json").exists() else None
+MAP_PEAKS = [(615, 345, 26), (645, 375, 20), (585, 395, 18), (655, 300, 16), (560, 440, 14), (625, 240, 14)]
+
+
+def town_path(lang, r):
+    return f"/{lang}/towns/{region_slug(r)}/"
+
+
+def town_map(lang, sel=None):
+    """Toyama Prefecture drawn town by town (国土数値情報). Each town links to its town page; works without JavaScript."""
+    if not TOWN_MAP:
+        return ""
+    w, h = TOWN_MAP["viewBox"]
+    counts = {r: len(all_jobs_in(r)) for r in TOWN_MAP["towns"]}
+    shapes, pins = [], []
+    for r in REGION_ORDER:
+        tm = TOWN_MAP["towns"].get(r)
+        if not tm:
+            continue
+        name = t(lang, "region_" + r)
+        n = counts.get(r, 0)
+        cur = ' aria-current="page"' if r == sel else ""
+        x, y = tm["pin"]
+        rad = max(5, math.sqrt(n) * 1.25)
+        num = f'<text class="num" x="{x}" y="{y + 5}" font-size="{14 if rad > 20 else 12}">{n}</text>' if rad >= 13 else ""
+        lbl = "" if r == "funahashi" else f'<text class="lbl" x="{x}" y="{y + rad + 15:.0f}">{esc(name)}</text>'
+        shapes.append(f'<a href="{town_path(lang, r)}" class="town" data-town="{r}"{cur}><title>{esc(name)}: {esc(t(lang, "jobs_count", n=n))}</title>'
+                      f'<path d="{tm["d"]}"/></a>')
+        pins.append(f'<circle class="pin{" on" if r == sel else ""}" cx="{x}" cy="{y}" r="{rad:.1f}"/>{num}{lbl}')
+    peaks = "".join(f'<path class="peak" d="M{x - s},{y} L{x},{y - s * 1.3:.0f} L{x + s},{y}Z"/>'
+                    f'<path class="snow" d="M{x - s * .38:.0f},{y - s * .8:.0f} L{x},{y - s * 1.3:.0f} L{x + s * .38:.0f},{y - s * .8:.0f}Z"/>' for x, y, s in MAP_PEAKS)
+    return (f'<svg class="tmap" viewBox="0 0 {w} {h}" role="group" aria-label="{esc(t(lang, "map_aria"))}">'
+            f'<g class="land">{"".join(shapes)}</g><g class="deco" aria-hidden="true">{peaks}'
+            '<text class="sea" x="335" y="70">TOYAMA BAY</text><text class="sea" x="640" y="420">NORTHERN ALPS</text>'
+            f'{"".join(pins)}</g></svg>')
+
+
+def town_chips(lang, sel=None):
+    cur = ' aria-current="page"'
+    return "".join(f'<a class="chip" href="{town_path(lang, r)}"{cur if r == sel else ""}>{esc(t(lang, "region_" + r))} <span>{len(all_jobs_in(r))}</span></a>'
+                   for r in REGION_ORDER if TOWN_MAP and r in TOWN_MAP["towns"])
+
+
+TOWN_GUIDES = ["first-steps-in-toyama", "help-in-your-language", "changing-jobs", "driving-in-snow", "garbage-sorting", "sick-or-hurt"]
+
+
+def news_cards(items, lang):
+    out = ""
+    for n in items:
+        url = f"/{lang}/news/{n['slug']}/"
+        out += (f'<article class="card ncard"><a href="{url}" tabindex="-1" aria-hidden="true">{news_card_image(n, home=True)}</a>'
+                f'<p class="nmeta"><time datetime="{n["date"]}">{esc(short_date(n["date"], lang))}</time> · {esc(t(lang, "cat_" + n["category"]))}</p>'
+                f'<h3><a href="{url}">{esc(news_title(n, lang))}</a></h3></article>')
+    return out
+
+
+def build_town(lang, r):
+    city = t(lang, "region_" + r)
+    path = town_path(lang, r)
+    items = all_jobs_in(r)
+    h1 = t(lang, "town_h1", city=city)
+    crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (city, path)]
+    body = band(f'<div class="town-hero"><div>{crumbs_html(crumbs, lang)}<h1>{esc(h1)}</h1><p class="lead">{esc(t(lang, "town_lead", city=city))}</p>'
+                f'<p class="tstat">{esc(t(lang, "jobs_count", n=len(items)))}</p>'
+                + (f'<div class="btns"><a class="btn" href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "town_jobs_all", n=len(items), city=city))}</a></div>' if items else "")
+                + f'</div><div class="town-map">{town_map(lang, r)}</div></div>', cls="map-hero")
+    local = [n for n in NEWS if n.get("region") == r and lang in n["lang"]]
+    if local:
+        body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_news_h", city=city))}</h2></div><div class="ngrid">{news_cards(local[:6], lang)}</div>')
+    newest = sorted(items, key=lambda kj: kj[1].get("published") or kj[1].get("checked") or "", reverse=True)[:4]
+    if newest:
+        cards = "".join(job_card(j, lang) if kind == "c" else auto_card(j, lang) for kind, j in newest)
+        jobs = (f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_jobs_h", city=city))}</h2>'
+                f'<a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "town_jobs_all", n=len(items), city=city))} →</a></div>'
+                f'<div class="newslist">{cards}</div><p class="note">{esc(t(lang, "jobs_note"))}</p>')
+    else:
+        jobs = f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_jobs_h", city=city))}</h2></div><p>{esc(t(lang, "town_jobs_none"))}</p>'
+    body += "\n" + band(jobs, cls="tint")
+    pref = [n for n in NEWS if n.get("region") != r and lang in n["lang"]][:3]
+    if pref:
+        body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_pref_h"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{news_cards(pref, lang)}</div>')
+    gl = [GUIDE_BY_SLUG[g] for g in TOWN_GUIDES if g in GUIDE_BY_SLUG]
+    tiles = "".join(f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/"><b>{esc((g["lang"].get(lang) or g["lang"]["en"])["title"])}</b></a>' for g in gl)
+    body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_guides_h"))}</h2></div><div class="ggrid">{tiles}</div>'
+                         f'<div class="shead" style="margin-top:32px"><h2 class="sh">{esc(t(lang, "town_other_h"))}</h2></div><div class="chips">{town_chips(lang, r)}</div>', cls="tint")
+    body += "\n" + band(f'<p class="note">Map: {esc(TOWN_MAP["source"])}</p>', top0=True)
+    last = max([j["checked"] for _, j in items], default=None)
+    page(lang, path, h1, t(lang, "town_desc", city=city), body, section="towns",
+         alternates=alts(lambda l: town_path(l, r)), jsonld=[crumbs_ld(crumbs)], slim=True, lastmod=last, banner="<!-- map -->")
+
+
 def build_jobs(lang):
     path = f"/{lang}/jobs/"
     total = len(JOBS) + len(AUTO_JOBS)
@@ -1881,6 +1975,10 @@ def main():
             if lang in g["lang"]:
                 build_guide(g, lang)
         build_jobs(lang)
+        if TOWN_MAP:
+            for r in REGION_ORDER:
+                if r in TOWN_MAP["towns"]:
+                    build_town(lang, r)
         build_job_search(lang)
         if EMPLOYERS or COMPANIES:
             build_employers_list(lang)

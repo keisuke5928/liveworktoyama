@@ -33,6 +33,7 @@ for (const l of LANGS) {
   pages.push(`/${l}/`, `/${l}/news/`, `/${l}/guides/`, `/${l}/jobs/`, `/${l}/jobs/search/`, `/${l}/search/`, `/${l}/students/`, `/${l}/employers/`);
   const n = pick(`${l}/news`); if (n) pages.push(`/${l}/news/${n}/`);
   for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language']) pages.push(`/${l}/guides/${g}/`);
+  pages.push(`/${l}/towns/toyama-city/`);
 }
 pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/');
 
@@ -947,7 +948,10 @@ try {
     getComputedStyle(support).backgroundColor !== getComputedStyle(search).backgroundColor &&
     getComputedStyle(search).borderTopWidth !== '0px' &&
     getComputedStyle(jobs).textDecorationLine.includes('underline') &&
-    document.querySelector('.scene, .hphoto').getBoundingClientRect().height <= 150);
+    // Design D (2026-12-11): the map replaces the top illustration; it must come after the three entry points
+    (document.querySelector('.scene, .hphoto')
+      ? document.querySelector('.scene, .hphoto').getBoundingClientRect().height <= 150
+      : document.querySelector('.hero-map').getBoundingClientRect().top >= jobs.getBoundingClientRect().bottom));
   if (!hierarchy) problems.push('mobile homepage: support, search and job links need distinct styles and a compact illustration');
   await Promise.all([
     keyboardPage.waitForURL(url => url.hash === '#home-search-title', { timeout: 5000 }),
