@@ -17,6 +17,11 @@ Datanglah ke kantor pemerintah kota, kota kecil, atau desa yang melayani alamat 
 ## Di mana saya bisa belajar bahasa Jepang atau meminta bantuan?
 - **Kelas bahasa Jepang.** Cari kelas yang mudah Anda jangkau. Tanyakan jadwal dan biaya kepada penyelenggara. Anda juga bisa belajar secara daring. [Kelas bahasa Jepang dan bahan belajar](/id/guides/learning-japanese/)
 - **Bantuan dalam bahasa Anda.** Hubungi Pusat Konsultasi Terpadu untuk Warga Asing di Toyama di [076-441-6330](tel:0764416330), Senin–Jumat pukul 09.00–17.00, kecuali hari libur nasional. Sampaikan bahasa yang ingin Anda gunakan dan bantuan yang Anda perlukan. [Tempat berkonsultasi dalam bahasa Anda](/id/guides/help-in-your-language/)
+## Bagaimana berkeliling Kota Toyama tanpa mobil?
+Di Kota Toyama, trem kota (市内電車) adalah cara paling mudah untuk bepergian tanpa mobil.
+
+- **Tarif.** Sekali naik 240 yen (dewasa), 120 yen (anak). Naik lewat pintu tengah atau belakang, bayar di depan saat turun. Tidak ada uang kembalian, jadi siapkan koin atau uang 1.000 yen.
+- **Tiket 1 hari.** Jika naik 3 kali atau lebih dalam sehari, beli Tiket Bebas 1 Hari (dewasa 650 yen). Bisa dibeli di dalam trem. [Cara memakai tiket 1 hari](/id/news/2026-12-13-toyama-tram-day-pass/)
 +++ links
 - [Kota Toyama: prosedur dan dokumen pindah alamat bagi warga Kota Toyama](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
 - [Pusat Internasional Toyama: panduan hidup dan kontak pemerintah setempat](https://www.tic-toyama.or.jp/life/living_guide.html)
@@ -24,3 +29,4 @@ Datanglah ke kantor pemerintah kota, kota kecil, atau desa yang melayani alamat 
 - [Pusat Internasional Toyama: kelas bahasa Jepang di Toyama](https://www.tic-toyama.or.jp/life/school.html)
 - [Pusat Internasional Toyama: konsultasi untuk warga asing](https://www.tic-toyama.or.jp/life/consultation.html)
 - [Kementerian Pendidikan Jepang: video multibahasa tentang kehidupan di sekolah Jepang](https://casta-net.mext.go.jp/multilingual-contents/videos-for-learners)
+- [Toyama Chiho Railway: cara naik trem kota](https://www.chitetsu.co.jp/?page_id=25341)

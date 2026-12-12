@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "updated": "2026-12-13",
+  "category": "life",
+  "region": "toyama_city",
+  "image": "/img/news/2026-12-13-toyama-tram-day-pass.png",
+  "scene": "town",
+  "photo": "toyama-tram-snow",
+  "og_title": ["Toyama tram day pass", "650 yen, all day"],
+  "og_sub": "しないでんしゃ 1にち 650えん",
+  "easy_summary": "とやまの しないでんしゃは 1かい 240えんです。「しないでんしゃ 1にち フリーきっぷ」は 650えんで、1にち なんかいでも のれます。3かい のると おとくです。でんしゃの なかでも かえます。",
+  "sources": [
+    {"name": {"en": "Toyama Chiho Railway", "ja": "富山地方鉄道", "easy": "ちてつ（とやま ちほう てつどう）", "vi": "Đường sắt Toyama Chiho", "id": "Toyama Chiho Railway"},
+     "date": "2026-10-01",
+     "note": {"en": "Notice: sale of the City Tram 1-Day Free Ticket from 1 October 2026 (price, area, where to buy, how to use, refunds), checked 13 Dec 2026", "ja": "「市内電車1日フリーきっぷ」発売開始について（料金・区間・発売窓口・使い方・払い戻し。2026年12月13日確認）", "easy": "1にち フリーきっぷの おしらせ", "vi": "Thông báo bán vé tàu điện 1 ngày từ 1/10/2026 (giá, khu vực, nơi bán, cách dùng), kiểm tra 13/12/2026", "id": "Pengumuman penjualan tiket bebas trem 1 hari mulai 1 Okt 2026 (harga, area, tempat beli, cara pakai), dicek 13 Des 2026"},
+     "url": "https://www.chitetsu.co.jp/?p=84777"},
+    {"name": {"en": "Toyama Chiho Railway", "ja": "富山地方鉄道", "easy": "ちてつ", "vi": "Đường sắt Toyama Chiho", "id": "Toyama Chiho Railway"},
+     "date": "2026-12-13",
+     "note": {"en": "How to ride the city tram (cash and free tickets): fare 240 yen for adults, no change given", "ja": "市内電車の乗り方（現金・フリーきっぷ編）。運賃 大人240円、おつりは出ない", "easy": "でんしゃの のりかた", "vi": "Cách đi tàu điện: giá 240 yên, không trả tiền thừa", "id": "Cara naik trem: tarif 240 yen, tidak ada kembalian"},
+     "url": "https://www.chitetsu.co.jp/?page_id=25341"},
+    {"name": {"en": "Toyama Chiho Railway", "ja": "富山地方鉄道", "easy": "ちてつ", "vi": "Đường sắt Toyama Chiho", "id": "Toyama Chiho Railway"},
+     "date": "2026-12-13",
+     "note": {"en": "City Tram and Bus 1-Day Free Ticket (750 yen) and digital tickets in apps", "ja": "市内電車・バス1日フリーきっぷ（大人750円）とアプリのデジタル乗車券", "easy": "でんしゃと バスの きっぷ", "vi": "Vé tàu điện và xe buýt 1 ngày (750 yên), vé điện tử", "id": "Tiket bebas trem dan bus 1 hari (750 yen), tiket digital"},
+     "url": "https://www.chitetsu.co.jp/?p=1002"}
+  ],
+  "related": ["first-steps-in-toyama"]
+}
