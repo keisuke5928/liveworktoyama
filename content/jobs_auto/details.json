@@ -18666,23 +18666,6 @@
 "founded": "2011",
 "website": "https://en-gage.net/suncare-life_jobs/"
 },
-"jg-16040-04464061": {
-"quals": [],
-"age": "〜63歳",
-"holidays": 116,
-"weekly2": "毎週",
-"overtime": 1,
-"bonus": 4.0,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 271,
-"founded": "1976",
-"website": "http://niikawa-fukushi.net/"
-},
 "jg-16050-04677961": {
 "quals": [
 "pc"
@@ -28862,28 +28845,6 @@
 "holidays": 116,
 "weekly2": "毎週",
 "overtime": 0,
-"bonus": 4.0,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 271,
-"founded": "1976",
-"website": "http://niikawa-fukushi.net/"
-},
-"jg-16040-05396261": {
-"quals": [
-"license_car",
-"care_worker",
-"care_training",
-"pc"
-],
-"age": "18歳〜63歳",
-"holidays": 114,
-"weekly2": "その他",
-"overtime": 2,
 "bonus": 4.0,
 "raise": true,
 "commute": true,

@@ -17,6 +17,11 @@ Hãy bắt đầu bằng việc đăng ký địa chỉ mới. Sau đó, tìm hi
 ## Tôi có thể học tiếng Nhật hoặc xin hỗ trợ ở đâu?
 - **Lớp tiếng Nhật.** Tìm một lớp bạn có thể đến học, rồi hỏi đơn vị tổ chức về lịch học và chi phí. Bạn cũng có thể học trực tuyến. [Lớp tiếng Nhật và tài liệu học](/vi/guides/learning-japanese/)
 - **Hỗ trợ bằng ngôn ngữ của bạn.** Gọi Trung tâm tư vấn một cửa dành cho người nước ngoài tỉnh Toyama theo số [076-441-6330](tel:0764416330), từ thứ Hai đến thứ Sáu, 9:00–17:00, trừ ngày lễ. Hãy cho biết bạn muốn dùng ngôn ngữ nào và cần hỗ trợ việc gì. [Nơi tư vấn bằng ngôn ngữ của bạn](/vi/guides/help-in-your-language/)
+## Không có ô tô thì đi lại trong thành phố Toyama thế nào?
+Trong thành phố Toyama, tàu điện nội thành (市内電車) là cách đi lại dễ nhất khi không có ô tô.
+
+- **Giá vé.** Mỗi lượt 240 yên (người lớn), 120 yên (trẻ em). Lên bằng cửa giữa hoặc cửa sau, trả tiền ở phía trước khi xuống. Tàu không thối tiền, hãy mang tiền xu hoặc tờ 1.000 yên.
+- **Vé 1 ngày.** Nếu đi từ 3 lần trở lên trong 1 ngày, hãy mua vé tự do 1 ngày (người lớn 650 yên). Có thể mua trên tàu. [Cách dùng vé 1 ngày](/vi/news/2026-12-13-toyama-tram-day-pass/)
 +++ links
 - [Thành phố Toyama: thủ tục và giấy tờ khi chuyển đến hoặc chuyển nhà trong thành phố](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
 - [Trung tâm Quốc tế Toyama: hướng dẫn sinh hoạt và địa chỉ liên hệ của địa phương](https://www.tic-toyama.or.jp/life/living_guide.html)
@@ -24,3 +29,4 @@ Hãy bắt đầu bằng việc đăng ký địa chỉ mới. Sau đó, tìm hi
 - [Trung tâm Quốc tế Toyama: lớp tiếng Nhật ở Toyama](https://www.tic-toyama.or.jp/life/school.html)
 - [Trung tâm Quốc tế Toyama: tư vấn cho người nước ngoài](https://www.tic-toyama.or.jp/life/consultation.html)
 - [Bộ Giáo dục Nhật Bản: video đa ngôn ngữ về sinh hoạt ở trường học Nhật Bản](https://casta-net.mext.go.jp/multilingual-contents/videos-for-learners)
+- [Toyama Chiho Railway: cách đi tàu điện nội thành](https://www.chitetsu.co.jp/?page_id=25341)

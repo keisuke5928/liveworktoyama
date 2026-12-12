@@ -17,6 +17,11 @@ description: 富山で暮らし始めた方向けのチェックリスト。住�
 ## 日本語を勉強したいとき、手続きがわからないときはどこへ？
 - **日本語教室**。通える地域から探し、曜日や費用を教室に確認します。オンラインの教材もあります。[富山の日本語教室と教材](/ja/guides/learning-japanese/)
 - **多言語の相談**。富山県外国人ワンストップ相談センター（[076-441-6330](tel:0764416330)、平日 9:00〜17:00、祝日を除く）に、希望する言語と相談したいことを伝えてください。[母語で相談できる窓口](/ja/guides/help-in-your-language/)
+## 車がないとき、富山市内はどう移動しますか？
+富山市内では、市内電車がいちばん使いやすい移動手段です。
+
+- **運賃。** 大人1回240円、小人120円。中ほどか後ろのドアから乗り、降りるときに前で払います。おつりは出ないので、硬貨か千円札を用意しましょう。
+- **1日フリーきっぷ。** 1日に3回以上乗るなら「市内電車1日フリーきっぷ」（大人650円）がお得です。電車の中で買えます。[1日フリーきっぷの使い方](/ja/news/2026-12-13-toyama-tram-day-pass/)
 +++ links
 - [富山市｜転入・転居の手続きと持ち物（富山市に住む場合）](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
 - [とやま国際センター｜富山の生活ガイド・市町村の窓口](https://www.tic-toyama.or.jp/life/living_guide.html)
@@ -24,3 +29,4 @@ description: 富山で暮らし始めた方向けのチェックリスト。住�
 - [とやま国際センター｜県内の日本語教室](https://www.tic-toyama.or.jp/life/school.html)
 - [とやま国際センター｜富山県外国人ワンストップ相談センター](https://www.tic-toyama.or.jp/life/consultation.html)
 - [文部科学省｜日本の学校生活がわかる多言語の動画](https://casta-net.mext.go.jp/multilingual-contents/videos-for-learners)
+- [富山地方鉄道：市内電車の乗り方](https://www.chitetsu.co.jp/?page_id=25341)
