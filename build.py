@@ -393,6 +393,15 @@ def scene(lang, slim=False):
     return s.replace('class="scene"', 'class="scene slim"') if slim else s
 
 
+def follow_links(lang):
+    """Follow buttons for our Facebook Page and Instagram (2026-12-13: both had 0 followers; readers come mostly from Facebook)."""
+    social = [(k, u) for k, u in SITE.get("social", {}).items() if web_url(u) and k in ("facebook", "instagram")]
+    if not social:
+        return ""
+    btns = "".join(f'<a class="btn sm ghost" href="{esc(u)}" target="_blank" rel="noopener" data-cta="follow_{k}">{esc(k.capitalize())}</a>' for k, u in social)
+    return f'<p class="follow-lead">{esc(t(lang, "follow_lead"))}</p><div class="btns">{btns}</div>'
+
+
 def footer(lang):
     nl = lang if lang in LANGS else "en"
     if lang == "my":
@@ -809,7 +818,8 @@ def build_news_article(n, lang):
         f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button></div>'
         f'<p class="note" data-copy-status role="status"></p>'
         f'<div class="share-url" data-copy-field><label for="article-url">{esc(t(lang, "article_url"))}</label>'
-        f'<input id="article-url" type="url" value="{esc(url)}" readonly></div></section>'
+        f'<input id="article-url" type="url" value="{esc(url)}" readonly></div>'
+        + follow_links(lang) + '</section>'
     )
     rel = [GUIDE_BY_SLUG[s] for s in n.get("related", []) if s in GUIDE_BY_SLUG]
     rel_items = "".join(

@@ -12,6 +12,7 @@ Run only after the article is live on the site (the link preview is read from th
 """
 import json
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -52,6 +53,7 @@ def message(news_id):
         lines += [f"{flags[l]} {doc['title']}", f"👉 {SITE}/{l}/news/{news_id}/{UTM}", ""]
     lines += ["🇬🇧 English / 5 languages:",
               f"{SITE}/en/news/{news_id}/{UTM}", "",
+              "👍 Follow this Page for a short tip about life and work in Toyama every day.", "",
               "Private information site, not a public office. For your own visa, ask immigration or a gyoseishoshi.", "",
               "#Toyama #富山 #LiveInJapan #WorkInJapan #NguoiVietTaiNhat #OrangIndonesiaDiJepang"]
     return "\n".join(lines)
@@ -65,9 +67,18 @@ def post(news_id, dry):
         return None
     # A photo post (photo and headline, made with the reel) gets far more attention than a plain link preview.
     # The links stay in the text. Without a live image, fall back to a link post.
+    # 2026-12-13: post the vertical video (the same one as the Instagram reel) when it is staged.
+    # Facebook shows short vertical videos as reels to people who do not follow the Page yet,
+    # while photo and link posts reach almost only followers (the Page had 0 followers).
     card = STAGE / f"{news_id}-fb.jpg"
     card_url = f"{SITE}/reels/{card.name}"
-    if card.exists() and live(card_url):
+    video = STAGE / f"{news_id}.mp4"
+    video_url = f"{SITE}/reels/{video.name}"
+    if video.exists() and live(video_url):
+        title = message(news_id).split("\n", 1)[0]
+        data = urllib.parse.urlencode({"file_url": video_url, "description": msg, "title": title[:250]}).encode()
+        endpoint = f"{API}/me/videos"
+    elif card.exists() and live(card_url):
         data = urllib.parse.urlencode({"url": card_url, "caption": msg}).encode()
         endpoint = f"{API}/me/photos"
     else:
@@ -75,11 +86,24 @@ def post(news_id, dry):
         endpoint = f"{API}/me/feed"
     # The real token is added by the network proxy; this placeholder is replaced.
     req = urllib.request.Request(endpoint, data=data, headers={"Authorization": "Bearer placeholder"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        res = json.loads(r.read().decode())
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            res = json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        if not endpoint.endswith("/videos") or e.code in (401, 403):
+            raise
+        # The video could not be posted: fall back to the photo post so the article still goes out.
+        print(f"{news_id}: video post failed ({e.code} {e.read().decode()[:200]}); posting the photo instead")
+        if card.exists() and live(card_url):
+            data, endpoint = urllib.parse.urlencode({"url": card_url, "caption": msg}).encode(), f"{API}/me/photos"
+        else:
+            data, endpoint = urllib.parse.urlencode({"message": msg, "link": link}).encode(), f"{API}/me/feed"
+        req = urllib.request.Request(endpoint, data=data, headers={"Authorization": "Bearer placeholder"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            res = json.loads(r.read().decode())
     pid = res.get("post_id") or res.get("id")
     card.unlink(missing_ok=True)  # the removal goes out with the next commit
-    print(f"posted {news_id}: {pid}" + (" (photo)" if endpoint.endswith("photos") else ""))
+    print(f"posted {news_id}: {pid}" + {"photos": " (photo)", "videos": " (video)"}.get(endpoint.rsplit("/", 1)[-1], ""))
     return pid
 
 
