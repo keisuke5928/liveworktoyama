@@ -349,6 +349,7 @@ def lang_switch(lang, alternates, ja_only=False):
         items.append(
             f'<li><a href="{href}" lang="{UI[l]["html_lang"]}" hreflang="{UI[l]["hreflang"]}" data-lang="{l}"{current}>{esc(UI[l]["lang_name"])}</a></li>'
         )
+    items.append('<li><a href="/my/" lang="my" hreflang="my" data-cta="lang_my_menu">မြန်မာ</a></li>')
     note = f'<li><p class="only">{esc(t("ja", "ja_only_note"))}</p></li>' if ja_only else ""
     label = UI[cur]["lang_name"]
     return (
@@ -1837,7 +1838,14 @@ def build_myanmar():
     doc = doc.replace('<html lang="en">', '<html lang="my">', 1)
     doc = doc.replace('content="en_US"', 'content="my_MM"', 1)
     doc = doc.replace("</head>", '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet">\n</head>')
-    doc += "<body>\n" + header("en", None, {}) + scene("en", slim=True) + "\n"
+    hdr = header("en", None, {})
+    # The header is the English one; show Burmese as the current language so the page doesn't look like the English site.
+    hdr = (hdr.replace(' aria-current="true">English</a>', '>English</a>', 1)
+              .replace('aria-label="Language: English"', 'aria-label="Language: Burmese (မြန်မာ)"', 1)
+              .replace('<span class="full">English</span><span class="short">EN</span>',
+                       '<span class="full" lang="my">မြန်မာ</span><span class="short" lang="my">မြန်မာ</span>', 1)
+              .replace('data-cta="lang_my_menu">', 'aria-current="true">', 1))
+    doc += "<body>\n" + hdr + scene("en", slim=True) + "\n"
     doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer("my")
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
