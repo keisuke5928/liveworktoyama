@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Make an Instagram Reel (1080x1920 MP4, about 18 s) and its caption from a news article.
+// Make an Instagram Reel (1080x1920 MP4, about 14 s, with background music) and its caption from a news article.
 //   node tools/make_reel.mjs                      # newest article
 //   node tools/make_reel.mjs 2026-11-27-some-id   # a given article
 // Output (not committed): _reels/<id>.mp4, _reels/<id>.txt (caption), _reels/<id>-cover.jpg (Instagram grid
@@ -14,6 +14,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writeMusic } from './reel_music.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -75,6 +76,7 @@ body{font-family:Nunito,'Zen Kaku Gothic New',sans-serif;color:#0f2433}
 .bg.navy{background:#00255f}
 .bg.navy img.cover{filter:blur(28px) brightness(.5);transform:scale(1.15)}
 .layer{position:absolute;inset:0;padding:110px 80px 120px;display:flex;flex-direction:column}
+.layer.safe{padding:110px 150px 430px 70px}
 .prog{position:absolute;top:56px;left:80px;right:80px;display:flex;gap:10px}
 .prog i{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.35)}
 .prog i.on{background:#fff}
@@ -88,14 +90,19 @@ body{font-family:Nunito,'Zen Kaku Gothic New',sans-serif;color:#0f2433}
 .light .panel{background:none;padding:0;color:#0f2433;backdrop-filter:none}
 .date{font-size:36px;font-weight:800;color:#9fe3c4;margin-bottom:18px}
 .light .date{color:#037a50}
-h1{font-size:78px;line-height:1.08;font-weight:900;letter-spacing:-1px;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+h1{font-size:84px;line-height:1.08;font-weight:900;letter-spacing:-1px;text-shadow:0 2px 18px rgba(0,0,0,.25)}
 .light h1{text-shadow:none;font-size:92px}
 .light .pt{font-size:70px}
 .ez{font-family:'Zen Kaku Gothic New';font-weight:700;font-size:42px;line-height:1.5;color:#b9f0d6;margin-top:24px}
 .light .ez{color:#037a50}
 .num{display:inline-flex;align-items:center;justify-content:center;width:100px;height:100px;border-radius:50px;background:#037a50;color:#fff;font-size:60px;font-weight:900;margin-bottom:24px}
 .light .num{background:#00255f}
-.pt{font-size:62px;line-height:1.2;font-weight:900}
+.pt{font-size:68px;line-height:1.18;font-weight:900}
+.hook{font-size:132px;line-height:1.0;font-weight:900;color:#fff;letter-spacing:-2px;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.hook .b{display:block;color:#ffd84d}
+.hk-ez{font-family:'Zen Kaku Gothic New';font-weight:900;font-size:56px;color:#b9f0d6;margin-top:34px;text-shadow:0 2px 16px rgba(0,0,0,.6)}
+.follow{display:inline-block;background:#ffd84d;color:#00255f;border-radius:60px;padding:22px 44px;font-size:56px;font-weight:900;margin:10px 0 30px}
+.cr2{font-size:24px;font-weight:700;color:rgba(255,255,255,.8);margin-top:18px}
 .bar{height:12px;width:200px;border-radius:6px;background:linear-gradient(90deg,#7cc4ef,#2dbe85);margin:34px 0 0}
 .light .bar{background:linear-gradient(90deg,#00255f,#037a50)}
 .foot{display:flex;justify-content:space-between;align-items:flex-end;font-size:32px;font-weight:800;color:rgba(255,255,255,.85);margin-top:40px}
@@ -124,14 +131,37 @@ const head = (dark) => `<div class="top"><img src="${dark ? logoDark : logo}"><s
 const foot = (n) => `<div class="foot"><span>${SITE}</span><span>${credit && n < total ? `<span class="credit">${esc(credit)}</span>` : `${n}/${total}`}</span></div>`;
 const layer = (n, body, forceDark = false) => {
   const isLight = light && !forceDark;  // white design: text in the middle, above the illustrated mountains
-  return doc(`<div class="layer ${isLight ? 'light' : ''}">${prog(n)}${head(!isLight)}<div class="fill"></div>${body}${isLight ? '<div class="fill" style="flex:1.4"></div>' : ''}${foot(n)}</div>`);
+  // Text sits in the upper-middle "safe zone": Instagram and Facebook cover the bottom and the right edge with buttons and the caption.
+  const cr = credit && n < total ? `<p class="cr2">${esc(credit)}</p>` : '';
+  return doc(`<div class="layer safe ${isLight ? 'light' : ''}">${prog(n)}${head(!isLight)}<div class="fill"></div>${body}${cr}<div class="fill" style="flex:.12"></div></div>`);
 };
+// Short card text: the action ("First: ...") of the who/first point, otherwise the first sentence; long text is cut at a word.
+const shortPoint = (p) => {
+  let s = p;
+  const m = s.match(/\bFirst:\s*(.+)$/);
+  if (m) s = 'First: ' + m[1];
+  else s = s.split(/(?<=[.!?])\s+/)[0];
+  return s;
+};
+const shortEz = (p) => {
+  let s = p || '';
+  const m = s.match(/まず[：:]\s*(.+)$/);
+  if (m) s = 'まず：' + m[1];
+  if (s.length > 60) s = s.slice(0, 58) + '…';
+  return s;
+};
+// Never cut a fact short: long text gets a smaller font instead.
+const ptSize = (t) => t.length > 170 ? 50 : t.length > 110 ? 58 : 68;
+const hookSize = (ls) => Math.max(...ls.map(l => l.length)) > 22 ? 112 : 132;
+const hookLines = (meta.og_title && meta.og_title.length ? meta.og_title : [en.title]);
 
 const slides = [
-  { bg: light ? bgLight : bgPhoto(), txt: layer(1, `<div class="panel"><p class="date">${esc(date)}</p><h1>${esc(en.title)}</h1><p class="ez">${esc(easy ? easy.title : '')}</p></div>`), dur: 5.0, delay: 0 },
-  ...pts.map((p, i) => ({ bg: light ? bgLight : bgPhoto(), txt: layer(i + 2, `<div class="panel"><span class="num">${i + 1}</span><p class="pt">${esc(p)}</p><div class="bar"></div><p class="ez">${esc(easy && easy.points[i] ? easy.points[i] : '')}</p></div>`), dur: 3.8 })),
-  { bg: bgCta, txt: layer(total, `<div><p class="pt" style="color:#fff">Read the full article in 5 languages</p><div class="langs"><span>English</span><span>やさしいにほんご</span><span>日本語</span><span>Tiếng Việt</span><span>Bahasa Indonesia</span></div><p class="url">${SITE}</p><p class="ez">プロフィールの リンクから よめます</p><p class="note">Private information site. Not a public office. For visa questions, ask immigration or a gyoseishoshi.</p></div>`, true), dur: 3.6 },
+  // 1. Hook: the headline in very large type, readable in the first second (it is also the first frame).
+  { bg: light ? bgLight : bgPhoto(), txt: layer(1, `<div><p class="hook" style="font-size:${hookSize(hookLines)}px">${esc(hookLines[0])}${hookLines[1] ? `<span class="b">${esc(hookLines[1])}</span>` : ''}</p>${meta.og_sub ? `<p class="hk-ez">${esc(meta.og_sub)}</p>` : ''}</div>`), dur: 3.0, delay: 0 },
+  ...pts.map((p, i) => ({ bg: light ? bgLight : bgPhoto(), txt: layer(i + 2, `<div class="panel"><span class="num">${i + 1}</span><p class="pt" style="font-size:${ptSize(shortPoint(p))}px">${esc(shortPoint(p))}</p><div class="bar"></div><p class="ez">${esc(shortEz(easy && easy.points[i]))}</p></div>`), dur: 3.4 })),
+  { bg: bgCta, txt: layer(total, `<div><span class="follow">Follow for Toyama tips</span><p class="pt" style="color:#fff">🔖 Save this · 📤 Send it to a friend</p><div class="langs"><span>English</span><span>やさしいにほんご</span><span>日本語</span><span>Tiếng Việt</span><span>Bahasa Indonesia</span></div><p class="url">${SITE}</p><p class="ez">フォロー してね・プロフィールの リンクから よめます</p><p class="note">Private information site. Not a public office. For visa questions, ask immigration or a gyoseishoshi.</p></div>`, true), dur: 3.2 },
 ];
+
 
 fs.mkdirSync(OUT, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(OUT, 'tmp-'));
@@ -189,7 +219,10 @@ slides.forEach((s, i) => vidFor(i)
   : args.push('-i', path.join(tmp, `b${i}.png`)));
 slides.forEach((s, i) => args.push('-loop', '1', '-framerate', String(FPS), '-t', s.dur.toFixed(2), '-i', path.join(tmp, `t${i}.png`)));
 const totalDur = slides.reduce((a, s) => a + s.dur, 0) - XF * (slides.length - 1);
-args.push('-f', 'lavfi', '-t', totalDur.toFixed(2), '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100');
+// Background music (made in tools/reel_music.mjs). Silent reels are shown to fewer people.
+const wav = path.join(tmp, 'music.wav');
+writeMusic(wav, totalDur + 0.5, order);
+args.push('-i', wav);
 const n = slides.length;
 let fc = '';
 slides.forEach((s, i) => {
@@ -220,13 +253,18 @@ execFileSync('ffmpeg', args, { stdio: 'ignore' });
 fs.rmSync(tmp, { recursive: true, force: true });
 
 const url = `https://${SITE}/en/news/${meta.slug || id}/`;
+const EMOJI = { outings: '🗻', work: '💼', life: '🏠', rules: '📌' }[meta.category] || '📰';
 const caption = [
-  `${en.title}`, '', ...en.points.map(x => `・${x}`), '',
+  `${EMOJI} ${hookLines.join(' — ')}`,
+  en.title !== hookLines.join(' ') ? en.title : '', '',
+  ...en.points.slice(0, 3).map(x => `✅ ${x}`), '',
+  '🔖 Save this for later. 📤 Send it to a friend in Toyama.',
+  '➕ Follow @liveworktoyama for daily tips on life and work in Toyama.', '',
   vi ? `🇻🇳 ${vi.title}` : '', idn ? `🇮🇩 ${idn.title}` : '', easy ? `🇯🇵 ${easy.title}` : '', '',
-  `Read in 5 languages: link in bio / ${SITE}`,
+  `Full article in 5 languages: link in bio / ${SITE}`,
   credit ? credit : '',
   'Private information site, not a public office. For your own visa, ask immigration or a gyoseishoshi.', '',
-  '#Toyama #富山 #LiveInJapan #WorkInJapan #外国人 #NguoiVietTaiNhat #OrangIndonesiaDiJepang #LiveWorkToyama',
+  '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #cuocsongnhatban #orangindonesiadijepang #kerjadijepang #liveworktoyama',
 ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');
 fs.writeFileSync(path.join(OUT, `${id}.txt`), caption + '\n');
 const dur = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4]).toString().trim();

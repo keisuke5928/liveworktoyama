@@ -351,3 +351,4 @@ footer nav a{min-height:44px}
 @media (max-width:820px){.town-hero{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.tmap .lbl,.tmap .num,.tmap .sea{display:none}}
 @media (prefers-reduced-motion:reduce){.tmap .town path{transition:none}}
+.share .follow-lead{margin:18px 0 0}
