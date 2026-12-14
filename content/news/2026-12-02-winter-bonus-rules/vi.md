@@ -13,7 +13,7 @@ Không. Tiền thưởng (賞与, shōyo) phổ biến ở Nhật, thường và
 ## Tiền thưởng được ghi ở đâu?
 Hãy xem hai giấy tờ:
 1. Hợp đồng hoặc "thông báo điều kiện lao động" (労働条件通知書). Giấy này nên ghi có thưởng hay không.
-2. Nội quy lao động của công ty (就業規則). Theo Luật Tiêu chuẩn Lao động, nơi làm việc thường xuyên có từ 10 người trở lên phải có nội quy lao động. Nếu công ty có quy định về thưởng, quy định đó phải được ghi trong nội quy.
+2. Nội quy lao động của công ty (就業規則). Nơi làm việc thường xuyên có từ 10 người trở lên phải có nội quy lao động. Nếu công ty có quy định về thưởng, quy định đó phải được ghi trong nội quy.
 
 Nếu giấy tờ hứa có thưởng và cách tính, công ty cần làm theo. Nếu ghi "không có thưởng" hoặc "tùy kết quả kinh doanh", bạn có thể không được thưởng.
 

@@ -1670,6 +1670,23 @@ def build_employer(e, lang):
          alternates=alts(lambda l: f"/{l}/employers/{e['slug']}/"), jsonld=ld, lastmod=e["checked"])
 
 
+
+def short_job_names(jobs, limit=3):
+    """Short job names from the original listing titles, for employer page titles (search: '<company> <job> 求人')."""
+    out = []
+    for j in jobs:
+        t = j.get("title_ja") or ""
+        for seg in re.split(r"[★☆◆◇■□●○【】「」『』\[\]（）()／/|｜!！・、,，～〜\s]+", t):
+            seg = seg.strip()
+            if (2 <= len(seg) <= 12 and not re.search(r"急募|募集|歓迎|未経験|可|週休|有休|賞与|富山|安心|あり|給|タイム|時間|^\d|[市町村]$", seg)
+                    and len(re.findall(r"[ぁ-ん]", seg)) <= 2):
+                if seg not in out:
+                    out.append(seg)
+                break
+        if len(out) >= limit:
+            break
+    return out
+
 def build_company(c, lang):
     path = f"/{lang}/employers/{c['slug']}/"
     name = c["name"]
@@ -1716,7 +1733,10 @@ def build_company(c, lang):
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Organization", "name": name,
           **({"url": info["website"]} if web_url(info.get("website")) and info.get("site_ok") else {}),
           "address": {"@type": "PostalAddress", "addressRegion": "Toyama", "addressCountry": "JP", "addressLocality": t("en", "region_" + c["region"])}}]
-    page(lang, path, f"{name} | {t(lang, 'employers_h1')}", about, body, section="jobs",
+    names = short_job_names(c["jobs"])
+    title = t(lang, "emp_page_title", name=name, city=city, jobs="・".join(names) if names else cat)
+    desc = about + " " + t(lang, "emp_page_desc", n=len(c["jobs"]), jobs="、".join(short_job_names(c["jobs"], 5)) or cat)
+    page(lang, path, title, desc, body, section="jobs",
          alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), jsonld=ld, lastmod=max(j["checked"] for j in c["jobs"]))
 
 

@@ -13,7 +13,7 @@ Tidak. Bonus (賞与, shōyo) umum di Jepang, sering di musim panas dan Desember
 ## Di mana bonus saya tertulis?
 Lihat dua dokumen:
 1. Kontrak atau "pemberitahuan kondisi kerja" (労働条件通知書). Di sini seharusnya tertulis ada bonus atau tidak.
-2. Peraturan kerja perusahaan (就業規則). Menurut UU Standar Ketenagakerjaan, tempat kerja dengan 10 pekerja tetap atau lebih wajib punya peraturan kerja. Jika perusahaan punya aturan tentang bonus, aturan itu harus ditulis di peraturan kerja.
+2. Peraturan kerja perusahaan (就業規則). Tempat kerja dengan 10 pekerja tetap atau lebih wajib punya peraturan kerja. Jika perusahaan punya aturan tentang bonus, aturan itu harus ditulis di peraturan kerja.
 
 Jika dokumen menjanjikan bonus dan cara menentukannya, perusahaan harus mengikutinya. Jika tertulis "tidak ada bonus" atau "tergantung hasil usaha", Anda mungkin tidak mendapat apa-apa.
 
