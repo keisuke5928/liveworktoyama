@@ -814,8 +814,8 @@ try {
   const prices = plans.locator('.plan-price');
   if (new URL(keyboardPage.url()).hash !== '#business-plans' ||
       !await keyboardPage.locator('#business-plans:focus').count() ||
-      await plans.getByRole('listitem').count() !== 6 ||
-      await prices.count() !== 6 ||
+      await plans.getByRole('listitem').count() !== 7 ||
+      await prices.count() !== 7 ||
       !await prices.evaluateAll(items => items.every(item => {
         const card = item.closest('.card');
         return item.getBoundingClientRect().height > 0 && card.scrollWidth <= card.clientWidth;

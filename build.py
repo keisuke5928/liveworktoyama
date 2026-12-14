@@ -639,7 +639,8 @@ def build_home(lang):
         for x in JOBS[:3]:
             pay = pick(x["pay_text"], lang) if x.get("pay_text") else ""
             feat += (f'<a class="card jmini" href="/{lang}/jobs/#{esc(x["id"])}"><span class="tag">{esc(t(lang, "job_cat_" + x.get("category", "other")))}</span>'
-                     f'<b>{esc(pick(x["title"], lang))}</b><span class="note">{esc(pick(x["employer"], lang))} · {esc(t(lang, "region_" + x["region"]))}</span>'
+                     + (f'<span class="sample">{esc(t(lang, "job_paid"))}</span>' if x.get("paid") else "")
+                     + f'<b>{esc(pick(x["title"], lang))}</b><span class="note">{esc(pick(x["employer"], lang))} · {esc(t(lang, "region_" + x["region"]))}</span>'
                      + (f'<span class="note">{esc(pay)}</span>' if pay else "")
                      + (f'<span class="note why">{esc(t(lang, "job_why"))} {esc(pick(x["why"], lang))}</span>' if x.get("why") else "") + '</a>')
         jobs = (f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_jobs"))}</h2><a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))} →</a></div>'
@@ -1116,8 +1117,11 @@ def load_jobs():
         age = (today - datetime.date.fromisoformat(j["checked"])).days
         if age > JOB_MAX_AGE_DAYS:
             continue
+        if j.get("paid") and j.get("paid_until") and j["paid_until"] < today.isoformat():
+            j["paid"] = False  # the paid period has ended: show it as a normal listing
         jobs.append(j)
-    return sorted(jobs, key=lambda j: (j.get("first_listed", j["checked"]), j["id"]), reverse=True)
+    jobs = sorted(jobs, key=lambda j: (j.get("first_listed", j["checked"]), j["id"]), reverse=True)
+    return sorted(jobs, key=lambda j: not j.get("paid"))  # paid (PR) listings first, always labelled
 
 
 JOBS = load_jobs()
@@ -1624,6 +1628,7 @@ def employer_cta(name):
     return ('<aside class="card bizcta" lang="ja"><h2>この企業の採用ご担当者さまへ</h2>'
             '<p>このページは、公開されている求人情報をもとに自動で作成しています。掲載内容の修正・削除のご依頼は無料で、すぐに対応します。</p>'
             '<p>外国人スタッフの採用を進めたい場合は、多言語の求人ページ制作や面接通訳などもご相談いただけます。</p>'
+            '<p>求人を5言語でまとめて一覧の上部に載せる「求人の有料掲載（PR）」は、1求人 月10,000円（税抜）から。<a data-cta="employer_paid" href="/business/#plan-paid">内容を見る</a></p>'
             f'<div class="btns"><a class="btn sm" data-cta="employer_mail" href="mailto:info@liveworktoyama.com?subject={subj}">メールで連絡する</a>'
             '<a class="btn sm ghost" data-cta="employer_biz" href="/business/">企業向けサービスを見る</a></div></aside>')
 
