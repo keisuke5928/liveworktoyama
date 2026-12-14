@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "updated": "2026-12-14",
+  "category": "life",
+  "region": "toyama",
+  "image": "/img/news/2026-12-14-foreign-license-conversion-stricter.png",
+  "scene": "document",
+  "og_title": ["Foreign driver's license?", "Test is now 50 questions"],
+  "og_sub": "がいこくの めんきょの きりかえ",
+  "easy_summary": "がいこくの うんてんめんきょを にほんの めんきょに かえる ときの テストが むずかしく なりました。もんだいは 50もんで、45もん いじょう ただしく こたえます。じゅうみんひょうが ひつようです。とやまでは うんてん きょういく センターに でんわで よやく します。",
+  "sources": [
+    {"name": {"en": "Toyama Prefectural Police", "ja": "富山県警察", "easy": "とやまけん けいさつ", "vi": "Cảnh sát tỉnh Toyama", "id": "Kepolisian Prefektur Toyama"},
+     "date": "2026-11-12",
+     "note": {"en": "How to change a foreign license to a Japanese license: place, appointment phone and hours, documents, steps, countries that skip the tests (Japanese page, checked 14 Dec 2026)", "ja": "外国免許証から日本免許への切替申請。場所、予約電話と時間、必要書類、手続きの流れ、知識・技能の確認が免除される国（2026年12月14日確認）", "easy": "とやまでの きりかえの しかた", "vi": "Cách đổi bằng lái nước ngoài sang bằng Nhật: địa điểm, số điện thoại đặt lịch, giấy tờ, các bước (trang tiếng Nhật, kiểm tra 14/12/2026)", "id": "Cara mengganti SIM asing ke SIM Jepang: tempat, telepon reservasi, dokumen, langkah (halaman bahasa Jepang, dicek 14 Des 2026)"},
+     "url": "https://police.pref.toyama.jp/6117/untenmenkyo/menkyoshou/kj00011419.html"},
+    {"name": {"en": "Ibaraki Prefectural Police", "ja": "茨城県警察", "easy": "いばらきけん けいさつ", "vi": "Cảnh sát tỉnh Ibaraki", "id": "Kepolisian Prefektur Ibaraki"},
+     "date": "2026-09-10",
+     "note": {"en": "From 1 October 2025: no more picture questions, 50 questions, pass with 45 or more; residence certificate required", "ja": "令和7年10月1日からの見直し：イラスト問題を廃止、50問で45問以上、住民票が原則必要", "easy": "2025ねん 10がつから かわりました", "vi": "Từ 1/10/2025: bỏ câu hỏi hình, 50 câu, cần đúng từ 45 câu; cần phiếu cư trú", "id": "Mulai 1 Okt 2025: tidak ada soal gambar, 50 soal, lulus minimal 45; perlu surat keterangan domisili"},
+     "url": "https://www.pref.ibaraki.jp/kenkei/a03_license/exam/gaimen.html"},
+    {"name": {"en": "Kanagawa Prefectural Police", "ja": "神奈川県警察", "easy": "かながわけん けいさつ", "vi": "Cảnh sát tỉnh Kanagawa", "id": "Kepolisian Prefektur Kanagawa"},
+     "date": "2026-03-12",
+     "note": {"en": "Before: 10 picture questions, 70% to pass. Now: 50 written questions, 90% to pass; driving check adds tasks such as a hill start and a railway crossing; short-term visitors cannot apply", "ja": "以前はイラスト10問・70%以上、現在は文章50問・90%以上。技能確認に坂道発進・踏切通過等を追加。短期滞在者は受験不可", "easy": "まえと いまの ちがい", "vi": "Trước: 10 câu hình, 70%. Nay: 50 câu chữ, 90%; thi lái thêm khởi hành dốc, qua đường sắt; người lưu trú ngắn hạn không được thi", "id": "Dulu: 10 soal gambar, 70%. Sekarang: 50 soal tertulis, 90%; ujian praktik tambah start di tanjakan, perlintasan kereta; pengunjung jangka pendek tidak bisa"},
+     "url": "https://www.police.pref.kanagawa.jp/tetsuzuki/menkyo/mes83155.html"}
+  ],
+  "related": ["driving-license", "driving-in-snow"]
+}
