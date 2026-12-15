@@ -458,7 +458,9 @@
   "tel_7119": "Sick at night or on a holiday: ambulance or not? (Japanese)",
   "follow_lead": "Get a short tip about life and work in Toyama every day. Follow us:",
   "emp_page_title": "{name} jobs ({jobs}) in {city}, Toyama – open to foreign applicants",
-  "emp_page_desc": "Open listings: {jobs} ({n} in total). Check pay, hours and how to apply on the original page."
+  "emp_page_desc": "Open listings: {jobs} ({n} in total). Check pay, hours and how to apply on the original page.",
+  "jobs_title": "Jobs in Toyama, Japan for foreigners: {n} full-time and part-time listings",
+  "jobs_desc2": "{n} job listings in Toyama Prefecture open to foreign applicants: factory, care, construction, hotel, logistics and more. Full-time and part-time. Search by town and type; apply on the employer's page. Updated every morning."
  },
  "easy": {
   "article_language_dismiss": "ことばの あんないを とじる",
@@ -905,7 +907,9 @@
   "tel_7119": "よる・やすみの ひの びょうき そうだん（にほんご）",
   "follow_lead": "とやまの くらしと しごとの じょうほうを まいにち とどけます。フォロー してね：",
   "emp_page_title": "{name}の しごと（{jobs}）{city}・がいこくじんも おうぼ できる",
-  "emp_page_desc": "いまの しごと：{jobs}（ぜんぶで {n}けん）。おうぼは もとの ページから します。"
+  "emp_page_desc": "いまの しごと：{jobs}（ぜんぶで {n}けん）。おうぼは もとの ページから します。",
+  "jobs_title": "とやまの しごと（がいこくじん かんげい）{n}けん",
+  "jobs_desc2": "とやまけんの しごと {n}けん。こうじょう、かいご、けんせつ、ホテル など。まちや しごとの しゅるいで さがせます。まいあさ こうしん します。"
  },
  "ja": {
   "article_language_dismiss": "言語の案内を閉じる",
@@ -1354,7 +1358,9 @@
   "tel_7119": "夜間・休日の急病相談（15歳以上）",
   "follow_lead": "富山の暮らしと仕事の情報を毎日お届けします。フォローはこちら：",
   "emp_page_title": "{name}の求人（{jobs}）｜{city}・外国籍の方も応募可",
-  "emp_page_desc": "掲載中の求人：{jobs}（全{n}件）。給与・勤務時間・応募方法を元の求人ページで確認できます。"
+  "emp_page_desc": "掲載中の求人：{jobs}（全{n}件）。給与・勤務時間・応募方法を元の求人ページで確認できます。",
+  "jobs_title": "富山県の外国人歓迎の求人 {n}件（正社員・パート・アルバイト）",
+  "jobs_desc2": "富山県内で外国籍の方の応募を受け付けている求人 {n}件。製造・介護・建設・ホテル・物流など。市町村・職種・雇用形態で探せて、応募は企業のページから。毎朝更新。"
  },
  "vi": {
   "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
@@ -1802,7 +1808,9 @@
   "tel_7119": "Ốm ban đêm, ngày nghỉ: có cần cấp cứu? (tiếng Nhật)",
   "follow_lead": "Mỗi ngày một thông tin ngắn về cuộc sống và công việc ở Toyama. Theo dõi chúng tôi:",
   "emp_page_title": "Việc làm tại {name} ({jobs}) ở {city}, Toyama – người nước ngoài có thể ứng tuyển",
-  "emp_page_desc": "Tin đang đăng: {jobs} (tổng {n} tin). Xem lương, giờ làm và cách ứng tuyển ở trang gốc."
+  "emp_page_desc": "Tin đang đăng: {jobs} (tổng {n} tin). Xem lương, giờ làm và cách ứng tuyển ở trang gốc.",
+  "jobs_title": "Việc làm ở Toyama cho người nước ngoài: {n} tin (toàn thời gian, bán thời gian)",
+  "jobs_desc2": "{n} tin tuyển dụng ở tỉnh Toyama nhận người nước ngoài: nhà máy, điều dưỡng, xây dựng, khách sạn, vận tải... Tìm theo thành phố và ngành, ứng tuyển trên trang của công ty. Cập nhật mỗi sáng."
  },
  "id": {
   "article_language_dismiss": "Tutup saran bahasa",
@@ -2264,6 +2272,8 @@
   "tel_7119": "Sakit malam/hari libur: perlu ambulans? (bahasa Jepang)",
   "follow_lead": "Setiap hari info singkat tentang hidup dan kerja di Toyama. Ikuti kami:",
   "emp_page_title": "Lowongan {name} ({jobs}) di {city}, Toyama – terbuka untuk pelamar asing",
-  "emp_page_desc": "Lowongan aktif: {jobs} (total {n}). Cek gaji, jam kerja, dan cara melamar di halaman asli."
+  "emp_page_desc": "Lowongan aktif: {jobs} (total {n}). Cek gaji, jam kerja, dan cara melamar di halaman asli.",
+  "jobs_title": "Lowongan kerja di Toyama untuk orang asing: {n} lowongan (penuh waktu, paruh waktu)",
+  "jobs_desc2": "{n} lowongan di Prefektur Toyama yang terbuka untuk pelamar asing: pabrik, perawatan lansia, konstruksi, hotel, logistik, dan lainnya. Cari menurut kota dan jenis, lamar di halaman perusahaan. Diperbarui setiap pagi."
  }
 }
