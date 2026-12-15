@@ -1439,7 +1439,8 @@ def build_jobs(lang):
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), path)]
     last = max([j["checked"] for j in JOBS + AUTO_JOBS], default=None)
     body += "\n" + band('<p class="note" lang="ja">求人の掲載・修正のご依頼、外国人スタッフの採用のご相談は <a data-cta="jobs_biz" href="/business/">企業のみなさまへ</a>（無料ヒアリングあり）</p>', top0=True)
-    page(lang, path, t(lang, "jobs_h1"), t(lang, "jobs_desc"), body, section="jobs",
+    n_all = len(JOBS) + len(AUTO_JOBS)
+    page(lang, path, t(lang, "jobs_title", n=f"{n_all:,}"), t(lang, "jobs_desc2", n=f"{n_all:,}"), body, section="jobs",
          alternates=alts(lambda l: f"/{l}/jobs/"), jsonld=[crumbs_ld(crumbs)], slim=False, lastmod=last)
     for r in REGION_ORDER:
         items = all_jobs_in(r)
