@@ -1,5 +1,5 @@
-title: How do I drive safely on snowy roads in Toyama?
-description: How to drive safely in Toyama's winter: when to change to winter tires, what to keep in your car, how to drive on snowy roads and where to check road conditions.
+title: Driving in snow in Japan (Toyama): winter tires, chains and safe driving
+description: Driving in snow in Japan for the first time? When to put on winter tires in Toyama, what to keep in your car, how to brake on ice, and where to check road closures and live cameras.
 ---
 Toyama gets heavy snow, mostly from December to February. Snow can come suddenly and roads can close. If you drive, prepare in November.
 

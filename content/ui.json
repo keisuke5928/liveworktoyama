@@ -467,7 +467,8 @@
   "job_hw_operator": "Source: Hello Work Internet Service. This site is not run by Hello Work. Operator: {op}",
   "job_page_title": "{job} – {emp}, {city} | Job open to foreigners",
   "job_page_desc": "{cat} job, {emp} in {city}, Toyama. Pay: {pay}. Employer: {employer}. Facts in English, checked on Hello Work. Apply on the original page.",
-  "job_more_city": "More jobs in {city}"
+  "job_more_city": "More jobs in {city}",
+  "share_native": "Share"
  },
  "easy": {
   "article_language_dismiss": "ことばの あんないを とじる",
@@ -923,7 +924,8 @@
   "job_hw_operator": "でどころ：ハローワーク インターネット サービス。この サイトは ハローワークの サイトでは ありません。うんえい：{op}",
   "job_page_title": "{job}（{emp}・{city}）",
   "job_page_desc": "{city}の {cat}の しごと（{emp}）。{pay}。",
-  "job_more_city": "{city}の ほかの しごと"
+  "job_more_city": "{city}の ほかの しごと",
+  "share_native": "シェア"
  },
  "ja": {
   "article_language_dismiss": "言語の案内を閉じる",
@@ -1381,7 +1383,8 @@
   "job_hw_operator": "出所：ハローワークインターネットサービス。このサイトはハローワークが運営するサイトではありません。サイト運営：{op}",
   "job_page_title": "{job}｜{emp}・{city}（外国籍の方も応募可）",
   "job_page_desc": "{city}の{cat}の求人（{emp}）。{pay}。{employer}。ハローワークで募集中を確認済み。応募は元の求人ページから。",
-  "job_more_city": "{city}のほかの求人"
+  "job_more_city": "{city}のほかの求人",
+  "share_native": "共有する"
  },
  "vi": {
   "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
@@ -1838,7 +1841,8 @@
   "job_hw_operator": "Nguồn: Hello Work Internet Service. Trang này không do Hello Work điều hành. Đơn vị vận hành: {op}",
   "job_page_title": "{job} – {emp}, {city}",
   "job_page_desc": "Việc {cat} ({emp}) ở {city}, Toyama. Lương: {pay}.",
-  "job_more_city": "Thêm việc ở {city}"
+  "job_more_city": "Thêm việc ở {city}",
+  "share_native": "Chia sẻ"
  },
  "id": {
   "article_language_dismiss": "Tutup saran bahasa",
@@ -2309,6 +2313,7 @@
   "job_hw_operator": "Sumber: Hello Work Internet Service. Situs ini tidak dikelola oleh Hello Work. Pengelola: {op}",
   "job_page_title": "{job} – {emp}, {city}",
   "job_page_desc": "Lowongan {cat} ({emp}) di {city}, Toyama. Gaji: {pay}.",
-  "job_more_city": "Lowongan lain di {city}"
+  "job_more_city": "Lowongan lain di {city}",
+  "share_native": "Bagikan"
  }
 }

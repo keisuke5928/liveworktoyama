@@ -175,6 +175,15 @@
     });
     contact.hidden = false;
   }
+  var sh = document.querySelector('button[data-share]');
+  if (sh && navigator.share) {
+    sh.hidden = false;
+    sh.addEventListener('click', function () {
+      navigator.share({ title: sh.getAttribute('data-title'), url: sh.getAttribute('data-url') }).then(function () {
+        if (window.gtag) gtag('event', 'share', { method: 'native', item_id: location.pathname });
+      }).catch(function () {});
+    });
+  }
   var btn = document.querySelector('button[data-copy]');
   if (btn && navigator.clipboard && navigator.clipboard.writeText) {
     var field = document.querySelector('[data-copy-field]');
