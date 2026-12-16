@@ -290,7 +290,7 @@
   "page_prev": "Previous page",
   "page_n": "Page {n}",
   "job_posted": "Posted",
-  "job_auto_note": "Many of these listings are collected automatically every day from JobsGo, a job site that shows Hello Work postings, in its \"actively hiring foreign nationals\" category. The job title in Japanese is the original title. Please check the details and conditions on the original posting.",
+  "job_auto_note": "Most listings come from Hello Work Internet Service (run by Japan's Ministry of Health, Labour and Welfare). We show a listing only when the posting says foreign nationals can apply, or when the job site JobsGo listed it as \"actively hiring foreign nationals\". We check every listing on Hello Work at least every 3 days and remove closed ones. Job titles are kept as in the original. Check the details on the original page.",
   "jobs_featured": "Featured job listings",
   "jobs_total": "{n} job listings in Toyama Prefecture",
   "job_hw_no": "Hello Work no. {no}",
@@ -460,7 +460,11 @@
   "emp_page_title": "{name} jobs ({jobs}) in {city}, Toyama – open to foreign applicants",
   "emp_page_desc": "Open listings: {jobs} ({n} in total). Check pay, hours and how to apply on the original page.",
   "jobs_title": "Jobs in Toyama, Japan for foreigners: {n} full-time and part-time listings",
-  "jobs_desc2": "{n} job listings in Toyama Prefecture open to foreign applicants: factory, care, construction, hotel, logistics and more. Full-time and part-time. Search by town and type; apply on the employer's page. Updated every morning."
+  "jobs_desc2": "{n} job listings in Toyama Prefecture open to foreign applicants: factory, care, construction, hotel, logistics and more. Full-time and part-time. Search by town and type; apply on the employer's page. Updated every morning.",
+  "job_src_hw": "Hello Work Internet Service",
+  "job_basis_hw": "The Hello Work posting itself says (in Japanese):",
+  "job_basis_jg": "Listed as \"actively hiring foreign nationals\" on JobsGo (checked {date}; not a statement in the posting itself). Still open on Hello Work",
+  "job_hw_operator": "Source: Hello Work Internet Service. This site is not run by Hello Work. Operator: {op}"
  },
  "easy": {
   "article_language_dismiss": "ことばの あんないを とじる",
@@ -753,7 +757,7 @@
   "page_prev": "まえの ページ",
   "page_n": "{n}ページ",
   "job_posted": "のせた ひ",
-  "job_auto_note": "おおくの しごとは、ハローワークの しごとを のせて いる「ジョブズゴー」の「がいこくじん せっきょく さいよう」から、まいにち じどうで あつめて います。くわしい ことは もとの ページで みて ください。",
+  "job_auto_note": "おおくの しごとは ハローワーク インターネット サービスから あつめて います。「がいこくじんも おうぼ できる」と かいて ある しごと などを のせて います。3にちに 1かい いじょう ハローワークで たしかめて、おわった しごとは けします。くわしい ことは もとの ページで たしかめて ください。",
   "jobs_featured": "おすすめの しごと",
   "jobs_total": "とやまけんの しごと {n}けん",
   "job_hw_no": "ハローワーク {no}",
@@ -909,7 +913,11 @@
   "emp_page_title": "{name}の しごと（{jobs}）{city}・がいこくじんも おうぼ できる",
   "emp_page_desc": "いまの しごと：{jobs}（ぜんぶで {n}けん）。おうぼは もとの ページから します。",
   "jobs_title": "とやまの しごと（がいこくじん かんげい）{n}けん",
-  "jobs_desc2": "とやまけんの しごと {n}けん。こうじょう、かいご、けんせつ、ホテル など。まちや しごとの しゅるいで さがせます。まいあさ こうしん します。"
+  "jobs_desc2": "とやまけんの しごと {n}けん。こうじょう、かいご、けんせつ、ホテル など。まちや しごとの しゅるいで さがせます。まいあさ こうしん します。",
+  "job_src_hw": "ハローワーク インターネット サービス",
+  "job_basis_hw": "ハローワークの しごとの じょうほうに かいて あります：",
+  "job_basis_jg": "ジョブズゴーで「がいこくじん せっきょく さいよう」に はいって いました（{date}）。ハローワークで いまも ぼしゅう して います",
+  "job_hw_operator": "でどころ：ハローワーク インターネット サービス。この サイトは ハローワークの サイトでは ありません。うんえい：{op}"
  },
  "ja": {
   "article_language_dismiss": "言語の案内を閉じる",
@@ -1204,7 +1212,7 @@
   "page_prev": "前のページ",
   "page_n": "{n}ページ目",
   "job_posted": "掲載開始",
-  "job_auto_note": "多くの求人は、ハローワーク求人を掲載する求人サイト「ジョブズゴー」の「外国人積極採用」から毎日自動で集めています。求人名は元の求人のままです。詳しい条件は元の求人ページで確認してください。",
+  "job_auto_note": "多くの求人は、厚生労働省の「ハローワークインターネットサービス」から集めています。求人票に外国籍の方の応募についての記載があるもの、または求人サイト「ジョブズゴー」で「外国人積極採用」に分類されていたものを載せています。すべての求人を3日に1回以上ハローワークで確認し、終わった求人は外します。求人名は元の求人のままです。詳しい条件は元の求人ページで確認してください。",
   "jobs_featured": "注目の求人情報",
   "jobs_total": "富山県内の求人 {n}件",
   "job_hw_no": "ハローワーク求人番号 {no}",
@@ -1360,7 +1368,11 @@
   "emp_page_title": "{name}の求人（{jobs}）｜{city}・外国籍の方も応募可",
   "emp_page_desc": "掲載中の求人：{jobs}（全{n}件）。給与・勤務時間・応募方法を元の求人ページで確認できます。",
   "jobs_title": "富山県の外国人歓迎の求人 {n}件（正社員・パート・アルバイト）",
-  "jobs_desc2": "富山県内で外国籍の方の応募を受け付けている求人 {n}件。製造・介護・建設・ホテル・物流など。市町村・職種・雇用形態で探せて、応募は企業のページから。毎朝更新。"
+  "jobs_desc2": "富山県内で外国籍の方の応募を受け付けている求人 {n}件。製造・介護・建設・ホテル・物流など。市町村・職種・雇用形態で探せて、応募は企業のページから。毎朝更新。",
+  "job_src_hw": "ハローワークインターネットサービス",
+  "job_basis_hw": "ハローワークの求人票に記載あり：",
+  "job_basis_jg": "ジョブズゴーで「外国人積極採用」に分類（{date}確認。求人本文の記載ではありません）。ハローワークで募集中を確認",
+  "job_hw_operator": "出所：ハローワークインターネットサービス。このサイトはハローワークが運営するサイトではありません。サイト運営：{op}"
  },
  "vi": {
   "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
@@ -1654,7 +1666,7 @@
   "page_prev": "Trang trước",
   "page_n": "Trang {n}",
   "job_posted": "Ngày đăng",
-  "job_auto_note": "Nhiều tin được tự động thu thập mỗi ngày từ JobsGo, trang đăng tin của Hello Work, trong mục \"tích cực tuyển người nước ngoài\". Tên công việc tiếng Nhật là tên gốc. Hãy xem chi tiết và điều kiện trên tin gốc.",
+  "job_auto_note": "Phần lớn tin lấy từ Hello Work Internet Service (Bộ Y tế, Lao động và Phúc lợi Nhật Bản). Chúng tôi chỉ đăng tin có ghi người nước ngoài được ứng tuyển, hoặc tin JobsGo xếp vào mục \"tích cực tuyển người nước ngoài\". Mọi tin được kiểm tra trên Hello Work ít nhất 3 ngày một lần; tin đã đóng sẽ bị gỡ. Tên công việc giữ nguyên như bản gốc. Hãy xem chi tiết ở trang gốc.",
   "jobs_featured": "Tin tuyển dụng nổi bật",
   "jobs_total": "{n} tin tuyển dụng ở tỉnh Toyama",
   "job_hw_no": "Mã Hello Work {no}",
@@ -1810,7 +1822,11 @@
   "emp_page_title": "Việc làm tại {name} ({jobs}) ở {city}, Toyama – người nước ngoài có thể ứng tuyển",
   "emp_page_desc": "Tin đang đăng: {jobs} (tổng {n} tin). Xem lương, giờ làm và cách ứng tuyển ở trang gốc.",
   "jobs_title": "Việc làm ở Toyama cho người nước ngoài: {n} tin (toàn thời gian, bán thời gian)",
-  "jobs_desc2": "{n} tin tuyển dụng ở tỉnh Toyama nhận người nước ngoài: nhà máy, điều dưỡng, xây dựng, khách sạn, vận tải... Tìm theo thành phố và ngành, ứng tuyển trên trang của công ty. Cập nhật mỗi sáng."
+  "jobs_desc2": "{n} tin tuyển dụng ở tỉnh Toyama nhận người nước ngoài: nhà máy, điều dưỡng, xây dựng, khách sạn, vận tải... Tìm theo thành phố và ngành, ứng tuyển trên trang của công ty. Cập nhật mỗi sáng.",
+  "job_src_hw": "Hello Work Internet Service",
+  "job_basis_hw": "Chính tin trên Hello Work có ghi (tiếng Nhật):",
+  "job_basis_jg": "JobsGo xếp vào mục \"tích cực tuyển người nước ngoài\" (kiểm tra {date}; không phải nội dung trong tin). Vẫn đang tuyển trên Hello Work",
+  "job_hw_operator": "Nguồn: Hello Work Internet Service. Trang này không do Hello Work điều hành. Đơn vị vận hành: {op}"
  },
  "id": {
   "article_language_dismiss": "Tutup saran bahasa",
@@ -2104,7 +2120,7 @@
   "page_prev": "Halaman sebelumnya",
   "page_n": "Halaman {n}",
   "job_posted": "Dipasang",
-  "job_auto_note": "Banyak lowongan dikumpulkan otomatis setiap hari dari JobsGo, situs yang memuat lowongan Hello Work, pada kategori \"aktif merekrut warga asing\". Judul dalam bahasa Jepang adalah judul asli. Silakan periksa detail dan syarat di iklan asli.",
+  "job_auto_note": "Sebagian besar lowongan diambil dari Hello Work Internet Service (Kementerian Kesehatan, Ketenagakerjaan, dan Kesejahteraan Jepang). Kami hanya memuat lowongan yang menulis bahwa warga asing boleh melamar, atau yang dikategorikan JobsGo sebagai \"aktif merekrut warga asing\". Semua lowongan dicek di Hello Work minimal 3 hari sekali; yang sudah tutup dihapus. Judul pekerjaan sesuai aslinya. Cek detail di halaman asli.",
   "jobs_featured": "Lowongan pilihan",
   "jobs_total": "{n} lowongan di Prefektur Toyama",
   "job_hw_no": "No. Hello Work {no}",
@@ -2274,6 +2290,10 @@
   "emp_page_title": "Lowongan {name} ({jobs}) di {city}, Toyama – terbuka untuk pelamar asing",
   "emp_page_desc": "Lowongan aktif: {jobs} (total {n}). Cek gaji, jam kerja, dan cara melamar di halaman asli.",
   "jobs_title": "Lowongan kerja di Toyama untuk orang asing: {n} lowongan (penuh waktu, paruh waktu)",
-  "jobs_desc2": "{n} lowongan di Prefektur Toyama yang terbuka untuk pelamar asing: pabrik, perawatan lansia, konstruksi, hotel, logistik, dan lainnya. Cari menurut kota dan jenis, lamar di halaman perusahaan. Diperbarui setiap pagi."
+  "jobs_desc2": "{n} lowongan di Prefektur Toyama yang terbuka untuk pelamar asing: pabrik, perawatan lansia, konstruksi, hotel, logistik, dan lainnya. Cari menurut kota dan jenis, lamar di halaman perusahaan. Diperbarui setiap pagi.",
+  "job_src_hw": "Hello Work Internet Service",
+  "job_basis_hw": "Iklan di Hello Work sendiri menulis (bahasa Jepang):",
+  "job_basis_jg": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (dicek {date}; bukan tulisan di iklan). Masih dibuka di Hello Work",
+  "job_hw_operator": "Sumber: Hello Work Internet Service. Situs ini tidak dikelola oleh Hello Work. Pengelola: {op}"
  }
 }
