@@ -30,11 +30,11 @@
   "japanese": "unknown",
   "housing": "support",
   "foreign_welcome": {
-    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings",
-    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います",
-    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類",
-    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work)",
-    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work)"
+    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings (as of Dec 14, 2026)",
+    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類（2026年12月14日時点）",
+    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います（2026ねん12がつ14にち）",
+    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work) (tính đến 14/12/2026)",
+    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work) (per 14 Des 2026)"
   },
   "summary": {
     "en": "Baking bread, selling, display and register work at an in-store bakery. You become store manager after 6 months to a year. Bread making and management experience are required.",
@@ -44,16 +44,16 @@
     "id": "Membuat roti, menjual, menata, dan kasir di toko roti dalam pusat belanja. Setelah 6 bulan sampai 1 tahun menjadi manajer toko. Perlu pengalaman membuat roti dan manajemen."
   },
   "students_ok": false,
-  "source_url": "https://www.jobs-go.jp/jobs/detail/12010-36399161",
+  "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1201036399161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
   "source_name": {
-    "en": "JobsGo (Hello Work posting 12010-36399161)",
-    "ja": "ジョブズゴー（ハローワーク求人 12010-36399161）",
-    "easy": "ジョブズゴー（ハローワーク 12010-36399161）",
-    "vi": "JobsGo (tin Hello Work 12010-36399161)",
-    "id": "JobsGo (lowongan Hello Work 12010-36399161)"
+    "en": "Hello Work Internet Service (posting 12010-36399161)",
+    "ja": "ハローワークインターネットサービス（求人番号 12010-36399161）",
+    "easy": "ハローワーク（12010-36399161）",
+    "vi": "Hello Work Internet Service (mã 12010-36399161)",
+    "id": "Hello Work Internet Service (no. 12010-36399161)"
   },
   "first_listed": "2026-11-26",
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "paid": false,
   "why": {
     "en": "A step up for people with bakery experience: the posting says you can become store manager after about 6 months to 1 year.",

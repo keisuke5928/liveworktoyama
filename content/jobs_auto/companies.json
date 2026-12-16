@@ -5760,7 +5760,8 @@
  },
  "NPO法人ダイバーシティこどもの家": {
   "founded": "2024",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-11-26",
+  "employees": 8
  },
  "沢田鉄工株式会社": {
   "employees": 32,
@@ -6713,23 +6714,6 @@
   "employees": 40,
   "founded": "2010",
   "hw_checked": "2026-11-26"
- },
- "株式会社 谷口美装": {
-  "employees": 223,
-  "founded": "1996",
-  "website": "http://www.taniguchi-biso.co.jp",
-  "site_ok": true,
-  "recruit_url": "https://taniguchibiso.itszai.jp/recruit/47",
-  "links": [
-   [
-    "詳細を見る",
-    "https://taniguchibiso.itszai.jp/4d5467314d513d3d/recruitments/12946"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "ВJbreiXb",
-  "site_url": "https://www.taniguchi-biso.co.jp",
-  "site_checked": "2026-11-26"
  },
  "杉木鉄工 株式会社": {
   "employees": 24,
@@ -8373,7 +8357,8 @@
   "site_foreign_words": [],
   "site_title": "豊佳苑｜医療法人社団 継和会｜介護老人保健施設｜富山市婦中町",
   "site_url": "https://www.houka-en.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-11-26",
+  "founded": "1946"
  },
  "医療法人社団 東方会 おおやま病院": {
   "employees": 95,
@@ -10549,79 +10534,6 @@
   "employees": 110,
   "founded": "1969",
   "hw_checked": "2026-11-26"
- },
- "社会福祉法人 めひの野園": {
-  "employees": 107,
-  "founded": "1983",
-  "website": "http://www.mehino.jp",
-  "site_ok": true,
-  "recruit_url": "https://www.mehino.jp/recruit",
-  "links": [
-   [
-    "めひの野園 自分らしく歩いていくこと",
-    "https://www.mehino.jp/"
-   ],
-   [
-    "めひの野園概要",
-    "https://www.mehino.jp/outline"
-   ],
-   [
-    "うさか寮",
-    "https://www.mehino.jp/usaka"
-   ],
-   [
-    "ウォーム・ワークやぶなみ",
-    "https://www.mehino.jp/yabunami"
-   ],
-   [
-    "作業センターふじなみ",
-    "https://www.mehino.jp/fujinami"
-   ],
-   [
-    "やねのうえのガチョウ",
-    "https://www.mehino.jp/gachou"
-   ],
-   [
-    "梨の木苑",
-    "https://www.mehino.jp/kyodo"
-   ],
-   [
-    "飛騨流葉牧場",
-    "https://www.mehino.jp/hida"
-   ],
-   [
-    "めひの自閉症地域生活支援センター",
-    "https://www.mehino.jp/shien"
-   ],
-   [
-    "採用情報",
-    "https://www.mehino.jp/recruit"
-   ],
-   [
-    "リンク集",
-    "https://www.mehino.jp/link"
-   ],
-   [
-    "サイトマップ",
-    "https://www.mehino.jp/sitemap"
-   ],
-   [
-    "お問い合せ",
-    "https://www.mehino.jp/contact"
-   ],
-   [
-    "ホーム",
-    "https://www.mehino.jp"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.mehino.jp/privacypolicy"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "社会福祉法人 めひの野園 | 富山市",
-  "site_url": "https://www.mehino.jp",
-  "site_checked": "2026-11-26"
  },
  "社会福祉法人 富山城南会": {
   "employees": 673,
@@ -18554,7 +18466,9 @@
   "links": [],
   "site_foreign_words": [],
   "site_title": "",
-  "site_checked": "2026-12-04"
+  "site_checked": "2026-12-04",
+  "employees": 3000,
+  "founded": "2016"
  },
  "株式会社アイティ興産": {
   "employees": 114,
