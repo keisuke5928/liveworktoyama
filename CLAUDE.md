@@ -163,7 +163,7 @@
    3. 記事はオーナーの確認を待たずに main に反映し、自動で公開する（2026-11-26 オーナー指示）。公開前に `python3 build.py && python3 tools/check.py` が通ることを必ず確認する
    4. ガイドの追加は週1本程度まで
    5. SNS投稿（Facebookページ https://www.facebook.com/liveworktoyama（2026-11-27開設、`content/site.json` の social に登録するとサイトのトップ・フッター・構造化データに自動で出る）、Instagram（https://www.instagram.com/liveworktoyama/、2026-11-27開設、Facebook ページとリンク済み、site.json に登録済み）。TikTokは2か月目以降、週1本程度）。Facebookへは毎朝、記事の公開を確認したあとに `python3 tools/post_facebook.py` で新しい記事を自動投稿する（2026-12-13 から、static/reels/ に動画があれば写真ではなく動画で投稿する。失敗したら写真に切り替える。そのため Facebook は Instagram より先に投稿する）（2026-11-27 オーナー指示。Meta アプリ「LWT Poster」のページ用トークンを graph.facebook.com 向けの鍵として環境に保存済み。投稿済みは content/social/facebook.json に記録し、同じ記事は2回投稿しない。401/403 が出たらトークン切れなのでオーナーに再発行を頼む）。Instagramはリール動画で投稿する：`node tools/make_reel.mjs <記事ID>` で記事から縦長動画（1080×1920、約14秒、英語＋やさしいにほんご、自作のBGM付き。2026-12-13 改善：最初の1枚は大きな見出し（og_title）、文字はInstagramのボタン・説明文に隠れない位置、要点は短く（事実は切らず、長いときは文字を小さく）、最後にフォローの呼びかけ）と投稿文（英語・ベトナム語・インドネシア語・やさしいにほんご）を `_reels/` に作る（2026-11-27 オーナー指示）。動画の文字は記事の内容だけを使う。Instagram へは自動投稿する（2026-11-27 オーナー指示。同じページ用トークンに instagram_basic・instagram_content_publish を追加済み、IG ユーザーID 17841466716525932）。手順：記事を作るときに `python3 tools/post_instagram.py --stage` で動画を static/reels/ に置き、記事と一緒に main に反映 → 公開を確認したら `python3 tools/post_instagram.py` で投稿（投稿済みは content/social/instagram.json に記録し、動画は static/reels/ から消して次のコミットで反映）。Facebook・Instagram とも本数の上限はなく、作った記事は全部投稿する（2026-11-29 オーナー指示「作ったら作った分だけ投稿して。上限気にせず」。毎朝の自動更新を含む）
-   6. 求人の収集・掲載・見直し（6章10）
+   6. 求人の収集・掲載・見直し（6章10）。毎週土曜は `python3 tools/post_jobs_weekly.py` で、その週の新しい求人を Facebook に1回まとめて投稿する（2026-12-16 から。事実だけ、「おすすめ」などは書かない。投稿済みは content/social/facebook_jobs.json）
    6-2. `docs/運用ノート.md` の「期限つきの案内の見直し日」を見て、今日までに来ているものを処理する（5章10-3）
    7. 最後に日本語のまとめを出す：追加した記事と求人、終了にした求人、事実確認が必要な点
 2. 週1回の見直し
@@ -221,6 +221,10 @@
    3. ロゴ、配色（CSSの色の変数の値）、フォント
    4. 個人情報を集める仕組み、外部の広告や新しい計測ツールの追加、お金がかかること
    5. ページのURLの変更や削除（検索順位に影響するため）
+6. 検索エンジンへの通知と求人ページ（2026-12-16 オーナー指示「サイト訪問者を増やすための取り組みを行って」）
+   1. 公開のたびに GitHub Actions が IndexNow（Bing など。ChatGPT の検索も Bing を使う）に、2日以内に更新したページを知らせる（tools/indexnow.py、鍵のファイルは static/<鍵>.txt。消さない）
+   2. ハローワークから集めた求人は、日本語と英語で1件1ページ（/<言語>/jobs/<id>/）を作り、Google のしごと検索用の構造化データ（JobPosting）を入れる。説明文は自分たちの要約（求人票の文章はコピーしない）。募集が終わった求人は3日以内にページごと消える
+
 5. 公開前の確認（毎日・毎週とも必ず）
    1. `python3 build.py && python3 tools/check.py && node tools/ui_check.mjs` がすべて OK になること
    2. ui_check はスマホ幅375pxとパソコン幅、ダークモードで、横スクロール、タップ範囲44px未満、文字と背景の色の差4.5:1未満、サイト内のリンク切れを調べる。NG のまま公開しない

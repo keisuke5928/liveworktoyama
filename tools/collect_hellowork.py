@@ -278,6 +278,7 @@ def job_from_detail(no, d, today):
         "source_url": DETAIL_URL.format(no=no.replace("-", "")),
         "basis": {"kind": "hw_text", **d["basis"]},
         "checked": today,
+        "valid_through": ymd(d["deadline"]),
         "official_url": "",
     }
 
@@ -376,6 +377,7 @@ def main():
         elif d["basis"]:
             j["basis"] = {"kind": "hw_text", **d["basis"], "jobsgo_date": j.get("basis", {}).get("date", "")}
         j["checked"] = today
+        j["valid_through"] = ymd(d["deadline"]) or j.get("valid_through")
         j["pay"] = cj.parse_pay(d["pay"]) or j.get("pay")
         j["hours"] = hours_text(d["hours"]) or j.get("hours", "")
         details[j["id"]] = {**details.get(j["id"], {}), **{k: v for k, v in d["detail"].items() if v not in (None, "", [])},
