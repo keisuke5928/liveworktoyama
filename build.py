@@ -1128,19 +1128,26 @@ JOBS = load_jobs()
 
 
 def load_auto_jobs():
-    f = C / "jobs_auto" / "jobsgo.json"
+    """Listings collected from Hello Work (tools/collect_hellowork.py). Each one is hidden when it has not been
+    re-checked on Hello Work for JOB_MAX_AGE_DAYS days. Falls back to the old JobsGo snapshot if there is no file."""
+    f = C / "jobs_auto" / "hellowork.json"
+    per_job = f.exists()
+    if not per_job:
+        f = C / "jobs_auto" / "jobsgo.json"
     if not f.exists():
         return []
     data = json.loads(f.read_text(encoding="utf-8"))
     today = max(TODAY_JST, datetime.date.fromisoformat(SITE.get("updated", "2000-01-01")))
-    if (today - datetime.date.fromisoformat(data["collected"])).days > JOB_MAX_AGE_DAYS:
+    if not per_job and (today - datetime.date.fromisoformat(data["collected"])).days > JOB_MAX_AGE_DAYS:
         return []
+    if per_job:
+        data["jobs"] = [j for j in data["jobs"] if (today - datetime.date.fromisoformat(j["checked"])).days <= JOB_MAX_AGE_DAYS]
     curated = {j["source_url"] for j in JOBS}
     details_f = C / "jobs_auto" / "details.json"
     details = json.loads(details_f.read_text(encoding="utf-8")) if details_f.exists() else {}
     out = []
     for j in data["jobs"]:
-        if j.get("status") != "open" or j["source_url"] in curated or not j.get("employer_ja") or "公開していません" in j["employer_ja"]:
+        if j.get("status") != "open" or j["source_url"] in curated or j.get("jobsgo_url", "-") in curated or not j.get("employer_ja") or "公開していません" in j["employer_ja"]:
             continue
         j["detail"] = details.get(j["id"], {})
         out.append(j)
@@ -1278,6 +1285,31 @@ def detail_rows(d, lang):
     return rows
 
 
+def hw_operator_note(lang):
+    """Hello Work site policy: a site that shows its listings must state the operator's name, address and phone."""
+    op = SITE.get("operator") or {}
+    parts = [op.get("name", "")] + [x for x in (op.get("address"), op.get("phone"), op.get("email")) if x]
+    return f'<p class="note">{esc(t(lang, "job_hw_operator", op=" · ".join(p for p in parts if p)))}</p>'
+
+
+def job_source_name(j, lang):
+    src = t(lang, "job_src_hw") if j.get("basis") else "JobsGo"
+    return src + (" · " + t(lang, "job_hw_no", no=j["hellowork_no"]) if j.get("hellowork_no") else "")
+
+
+def job_basis_html(j, lang):
+    """Where the 'foreign applicants welcome' information comes from, stated exactly (CLAUDE.md 6-10-1)."""
+    b = j.get("basis") or {}
+    if b.get("kind") == "hw_text":
+        return f'{esc(t(lang, "job_basis_hw"))} <span lang="ja">「{esc(b["field"])}」：「{esc(b["text"])}」</span>'
+    if b.get("kind") == "jobsgo":
+        txt = t(lang, "job_basis_jg", date=fmt_date(b["date"], lang))
+    else:
+        txt = t(lang, "job_tag_welcome")
+    d = j.get("detail") or {}
+    return esc(txt + (" · " + t(lang, "job_foreign_text") if d.get("foreign_text") else ""))
+
+
 def auto_card(j, lang):
     city = t(lang, "region_" + j["region"])
     cat = t(lang, "job_cat_" + j["category"])
@@ -1301,9 +1333,8 @@ def auto_card(j, lang):
         rows.append((t(lang, "emp_recruit"), f'<a href="{esc(rec)}" target="_blank" rel="noopener nofollow">{esc(rec[:60])}</a>'))
     if j.get("published"):
         rows.append((t(lang, "job_posted"), fmt_date(j["published"], lang)))
-    src = "JobsGo" + (" · " + t(lang, "job_hw_no", no=j["hellowork_no"]) if j.get("hellowork_no") else "")
-    rows.append((t(lang, "job_checked"), f'{fmt_date(j["checked"], lang)} · {esc(t(lang, "job_source"))}: {esc(src)}'))
-    rows.append((t(lang, "job_welcome"), esc(t(lang, "job_foreign_text") if d.get("foreign_text") else t(lang, "job_tag_welcome"))))
+    rows.append((t(lang, "job_checked"), f'{fmt_date(j["checked"], lang)} · {esc(t(lang, "job_source"))}: {esc(job_source_name(j, lang))}'))
+    rows.append((t(lang, "job_welcome"), job_basis_html(j, lang)))
     dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in rows)
     return (f'<article class="card job">{tag_html}{head}<dl>{dl}</dl>'
             f'<div class="btns">{job_buttons(j.get("official_url"), j["source_url"], lang)}</div></article>')
@@ -1421,7 +1452,7 @@ def build_jobs(lang):
             f'<li><a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))}</a> ({len(all_jobs_in(r))})</li>'
             for r in REGION_ORDER if all_jobs_in(r))
         inner += (f'<div><h2>{esc(t(lang, "jobs_by_city"))}</h2><p class="note">{esc(t(lang, "jobs_total", n=total))}</p>'
-                  f'<ul class="cols">{links}</ul><p class="note">{esc(t(lang, "job_auto_note"))}</p></div>')
+                  f'<ul class="cols">{links}</ul><p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}</div>')
         if JOBS:
             inner += f'<div class="sect"><h2>{esc(t(lang, "jobs_featured"))}</h2><div class="newslist">' + "".join(job_card(j, lang) for j in JOBS) + "</div></div>"
     else:
@@ -1555,7 +1586,7 @@ def build_jobs_city(lang, r, items):
         h1 = t(lang, "jobs_city_h1", city=city) + ("" if n == 1 else f" · {t(lang, 'page_n', n=n)}")
         crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (h1, path)]
         body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="lead">{esc(t(lang, "jobs_count", n=len(items)))}</p>'
-                    f'<p class="note">{esc(t(lang, "job_auto_note"))}</p>'
+                    f'<p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}'
                     f'<div class="btns"><a class="btn sm" href="/{lang}/jobs/search/?city={r}">{esc(t(lang, "search_city_link"))}</a></div>')
         body += "\n" + band(f'<div class="newslist">{cards}</div><div class="btns">{"".join(nav)}</div>', cls="tint")
         body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
@@ -1717,7 +1748,9 @@ def build_company(c, lang):
         hiring += f'<p>{esc(t(lang, "job_foreign_text"))}.</p>'
     if words:
         hiring += f'<p>{esc(t(lang, "emp_site_mentions"))}: <b>{esc(", ".join(words))}</b></p>'
-    srcs = f'<li>JobsGo / Hello Work <a href="https://www.jobs-go.jp/toyama/jobs/k9" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
+    srcs = f'<li>{esc(t(lang, "job_src_hw"))} <a href="https://www.hellowork.mhlw.go.jp/" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
+    if any((j.get("basis") or {}).get("kind") != "hw_text" for j in c["jobs"]):
+        srcs += f'<li>JobsGo <a href="https://www.jobs-go.jp/toyama/jobs/k9" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
     if info.get("site_ok") and web_url(info.get("website")):
         srcs += f'<li>{esc(t(lang, "emp_website"))} <a href="{esc(info["website"])}" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
     jobs_html = "".join(auto_card(j, lang) for j in c["jobs"][:60])

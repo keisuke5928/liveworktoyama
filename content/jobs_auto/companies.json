@@ -8801,18 +8801,6 @@
   "site_url": "",
   "site_checked": "2026-11-26"
  },
- "株式会社 KACテクノ": {
-  "employees": 125,
-  "founded": "2006",
-  "website": "http://www.kac-techno.co.jp",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
- },
  "株式会社共立メンテナンス": {
   "employees": 5580,
   "founded": "1979",
@@ -15322,18 +15310,6 @@
   "site_foreign_words": [],
   "site_title": "大規模修繕・改修工事|建物調査診断|レアテック株式会社|ビル・マンション・住宅",
   "site_url": "https://www.reatec.co.jp",
-  "site_checked": "2026-11-26"
- },
- "ゲンキー株式会社": {
-  "employees": 7813,
-  "founded": "1990",
-  "website": "http://www.genky.co.jp/",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
   "site_checked": "2026-11-26"
  },
  "一般財団法人 射水市公園等管理業務公社 太閤山分室": {
@@ -34522,5 +34498,786 @@
   "site_foreign_words": [],
   "site_title": "トナミ運輸株式会社",
   "site_checked": "2026-12-12"
+ },
+ "株式会社 ＡＩＶＩＣＫ": {
+  "employees": 66,
+  "founded": "2005",
+  "website": "http://www.aivick.co.jp",
+  "site_ok": true,
+  "site_url": "https://www.aivick.co.jp",
+  "recruit_url": "https://aivick.co.jp/lp/recruit/",
+  "links": [
+   [
+    "アイヴィック採用特設サイト",
+    "https://aivick.co.jp/lp/recruit/index.html"
+   ],
+   [
+    "新卒エントリー",
+    "https://aivick.co.jp/lp/recruit/27th_form.html"
+   ],
+   [
+    "LINEで話を聞く",
+    "https://lin.ee/7JIp57o"
+   ],
+   [
+    "Wantedly",
+    "https://www.wantedly.com/companies/aivick3"
+   ],
+   [
+    "コーポレートサイト",
+    "https://aivick.co.jp/"
+   ],
+   [
+    "サービスサイトへ",
+    "https://fitfoodhome.life/tsukurioki/"
+   ],
+   [
+    "サービスサイトへ",
+    "https://meal.100kcal.shop/"
+   ],
+   [
+    "サービスサイトへ",
+    "https://store.tavenal.com/"
+   ],
+   [
+    "会社説明会に申し込む",
+    "https://aivick.co.jp/lp/recruit/form.html"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://aivick.co.jp/privacy-info.html"
+   ],
+   [
+    "採用選考に関する個人情報の取扱いについて",
+    "https://aivick.co.jp/lp/recruit/Recruitment_Privacy_Policy.html"
+   ],
+   [
+    "https://aivick.co.jp/privacy.html",
+    "https://aivick.co.jp/privacy.html"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "株式会社AIVICK （アイヴィック） | 【AIVICK】京都発・無添加の宅配食で健康サポート",
+  "site_checked": "2026-12-16"
+ },
+ "株式会社 桑原": {
+  "employees": 29,
+  "founded": "1978",
+  "website": "https://kuwa8ara.bsi.jp",
+  "site_ok": false,
+  "site_url": "",
+  "recruit_url": "",
+  "links": [],
+  "site_foreign_words": [],
+  "site_title": "",
+  "site_checked": "2026-12-16"
+ },
+ "大黒天物産株式会社": {
+  "employees": 19886,
+  "founded": "1986",
+  "website": "http://www.e-dkt.co.jp/",
+  "site_ok": true,
+  "site_url": "https://www.e-dkt.co.jp/",
+  "recruit_url": "https://www.dkt-r.com/",
+  "links": [
+   [
+    "大黒天物産株式会社",
+    "https://www.e-dkt.co.jp/"
+   ],
+   [
+    "採用情報",
+    "https://www.dkt-r.com/"
+   ],
+   [
+    "業務委託契約による販売員募集中！！",
+    "https://www.dkt-r.com/career/mannequin.html"
+   ],
+   [
+    "既存店パート・アルバイト募集中！！",
+    "https://job-gear.net/daikokuten/"
+   ],
+   [
+    "サイトマップ",
+    "https://www.dkt-r.com/sitemap/"
+   ],
+   [
+    "会社概要",
+    "https://www.e-dkt.co.jp/about/profile.html"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.e-dkt.co.jp/privacy/"
+   ],
+   [
+    "西源株式会社",
+    "https://www.nishigen.co.jp/"
+   ],
+   [
+    "マツサカ株式会社",
+    "https://www.matsusaka.store/"
+   ],
+   [
+    "株式会社小田商店",
+    "https://www.oda-shoten.co.jp/"
+   ],
+   [
+    "マミーズ株式会社",
+    "https://www.mammys.jp/"
+   ],
+   [
+    "夜寿司",
+    "https://www.yozushi.com/"
+   ],
+   [
+    "布袋乳業株式会社",
+    "https://www.hotei.biz/"
+   ],
+   [
+    "大黒天物産 公式Facebookページ",
+    "https://www.facebook.com/pages/%E5%A4%A7%E9%BB%92%E5%A4%A9%E7%89%A9%E7%94%A3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/490677471065113"
+   ],
+   [
+    "大黒天物産株式会社",
+    "https://www.e-dkt.co.jp"
+   ],
+   [
+    "中途採用",
+    "https://www.dkt-r.com/career/"
+   ],
+   [
+    "> お問い合わせ",
+    "https://www.e-dkt.co.jp/recruitment/career/contact.php"
+   ],
+   [
+    "> お問い合わせ",
+    "https://www.e-dkt.co.jp/recruitment/career/contact_mnq.php"
+   ],
+   [
+    "経理社員募集",
+    "https://www.dkt-r.com/career/midcareer_keiri.html"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "大黒天物産株式会社 ラ・ムー【LAMU】 ディオ【DIO】 ～ トップページ",
+  "site_checked": "2026-12-16"
+ },
+ "アイ・メンテナンス株式会社": {
+  "employees": 214,
+  "founded": "2012",
+  "website": "http://www.edkt.co.jp/",
+  "site_ok": false,
+  "site_url": "",
+  "recruit_url": "",
+  "links": [],
+  "site_foreign_words": [],
+  "site_title": "",
+  "site_checked": "2026-12-16"
+ },
+ "株式会社 渡製作所": {
+  "employees": 35,
+  "founded": "1977",
+  "website": "http://www.watari-ss.co.jp/",
+  "site_ok": true,
+  "site_url": "https://www.watari-ss.co.jp/",
+  "recruit_url": "https://www.watari-ss.co.jp/recruit",
+  "links": [
+   [
+    "設計実績PRODUCT",
+    "https://www.watari-ss.co.jp/products"
+   ],
+   [
+    "設備紹介EQUIPMENT",
+    "https://www.watari-ss.co.jp/equipment"
+   ],
+   [
+    "納品までの流れORDER FLOW",
+    "https://www.watari-ss.co.jp/order-flow"
+   ],
+   [
+    "採用情報RECRUIT",
+    "https://www.watari-ss.co.jp/recruit"
+   ],
+   [
+    "会社概要COMPANY",
+    "https://www.watari-ss.co.jp/company"
+   ],
+   [
+    "ホーム",
+    "https://www.watari-ss.co.jp/"
+   ],
+   [
+    "産業機械・省力化装置の流れ",
+    "https://www.watari-ss.co.jp/order-flow/flow-laborsaving"
+   ],
+   [
+    "部品加工の流れ",
+    "https://www.watari-ss.co.jp/order-flow/flow-processing"
+   ],
+   [
+    "福利厚生",
+    "https://www.watari-ss.co.jp/welfare"
+   ],
+   [
+    "委員会活動",
+    "https://www.watari-ss.co.jp/committee"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.watari-ss.co.jp/inquiry"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.watari-ss.co.jp/privacypolicy"
+   ],
+   [
+    "サイトマップ",
+    "https://www.watari-ss.co.jp/sitemap"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "株式会社渡製作所 | 産業機械・省力化装置設計製作 部品加工",
+  "site_checked": "2026-12-16"
+ },
+ "ルートインジャパン株式会社 ホテルルートイン高岡駅前": {
+  "employees": 21889,
+  "founded": "1977",
+  "website": "http://www.route-inn.co.jp/",
+  "site_ok": true,
+  "site_url": "https://www.route-inn.co.jp/",
+  "recruit_url": "https://www.route-inn.co.jp/company/recruit/",
+  "links": [
+   [
+    "ルートイングランティア",
+    "https://www.hotel-grantia.co.jp/"
+   ],
+   [
+    "グランヴィリオホテル",
+    "https://www.grandvrio-hotelresort.com/"
+   ],
+   [
+    "アークホテル",
+    "https://www.ark-hotel.co.jp/"
+   ],
+   [
+    "English",
+    "https://www.en.route-inn.co.jp/language/"
+   ],
+   [
+    "简体中文",
+    "https://www.zh-cn.route-inn.co.jp/language/"
+   ],
+   [
+    "繁體中文",
+    "https://www.zh-tw.route-inn.co.jp/language/"
+   ],
+   [
+    "한국어",
+    "https://www.ko.route-inn.co.jp/language/"
+   ],
+   [
+    "日本語",
+    "https://www.route-inn.co.jp/"
+   ],
+   [
+    "予約確認・キャンセル",
+    "https://reserve.route-inn.co.jp/search?code=d82c524c-64cf-4786-9609-16fcbf7c7ed5"
+   ],
+   [
+    "会員ログイン",
+    "https://reserve.route-inn.co.jp/sign-in?code=d82c524c-64cf-4786-9609-16fcbf7c7ed5"
+   ],
+   [
+    "法人ログイン",
+    "https://www.route-inn.co.jp/corporate/"
+   ],
+   [
+    "ホテル・施設一覧",
+    "https://www.route-inn.co.jp/hotel_list/"
+   ],
+   [
+    "ルートインでの過ごし方",
+    "https://www.route-inn.co.jp/stay/"
+   ],
+   [
+    "公式サイト予約特典",
+    "https://www.route-inn.co.jp/benefits/"
+   ],
+   [
+    "ポイントのご案内",
+    "https://routeinnhotels-point.com/"
+   ],
+   [
+    "よくあるご質問",
+    "https://www.route-inn.co.jp/faq/"
+   ],
+   [
+    "2027卒採用MYPAGE",
+    "https://mypage.3010.i-webs.jp/route-inn2027/"
+   ],
+   [
+    "2028卒採用MYPAGE",
+    "https://mypage.3010.i-webs.jp/route-inn2028/"
+   ],
+   [
+    "新卒採用特設サイト",
+    "https://www.route-inn-recruit.jp/"
+   ],
+   [
+    "中途採用情報",
+    "https://route-inn-job.net/career/"
+   ],
+   [
+    "パートアルバイト採用情報",
+    "https://route-inn-job.net/jobfind-pc/"
+   ],
+   [
+    "事前カード決済について",
+    "https://www.route-inn.co.jp/reserve_rules/creditcard/"
+   ],
+   [
+    "宿泊約款",
+    "https://www.route-inn.co.jp/yakkan/"
+   ],
+   [
+    "地図から探す",
+    "https://www.route-inn.co.jp/hotel_list/area/"
+   ],
+   [
+    "新規オープンホテル一覧",
+    "https://www.route-inn.co.jp/open_plan/"
+   ],
+   [
+    "今後のホテルオープン情報一覧",
+    "https://www.route-inn.co.jp/open_plan/detail.php"
+   ],
+   [
+    "ホテルブランド一覧",
+    "https://www.route-inn.co.jp/brand/"
+   ],
+   [
+    "付帯施設",
+    "https://www.route-inn.co.jp/hotel_list/index2.php"
+   ],
+   [
+    "阿蘇リゾート グランヴィリオホテルゴルフ場",
+    "https://www.grandvrio-hotelresort.com/aso/golf/"
+   ],
+   [
+    "上田丸子グランヴィリオ ゴルフ倶楽部",
+    "https://www.grandvrio-golfclub.com/maruko/"
+   ],
+   [
+    "上田菅平高原 グランヴィリオ ゴルフ倶楽部",
+    "https://www.grandvrio-golfclub.com/sugadaira/"
+   ],
+   [
+    "スキー場",
+    "https://ski-davos.jp"
+   ],
+   [
+    "菅平高原 奥ダボススノーパーク",
+    "https://ski-davos.jp/"
+   ],
+   [
+    "ビジネス",
+    "https://www.route-inn.co.jp/stay/stay_business.php"
+   ],
+   [
+    "トラベル",
+    "https://www.route-inn.co.jp/stay/stay_travel.php"
+   ],
+   [
+    "スポーツ",
+    "https://www.route-inn.co.jp/stay/stay_sports.php"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.route-inn.co.jp/contact/"
+   ],
+   [
+    "一般のお客様",
+    "https://www.route-inn.co.jp/contact_public/"
+   ],
+   [
+    "法人のお客様",
+    "https://www.route-inn.co.jp/contact_houjin/"
+   ],
+   [
+    "お知らせ",
+    "https://www.route-inn.co.jp/news/"
+   ],
+   [
+    "おすすめプラン・お得なツアー",
+    "https://www.route-inn.co.jp/internet_tour/"
+   ],
+   [
+    "キャンペーン情報",
+    "https://www.route-inn.co.jp/campaign/"
+   ],
+   [
+    "インターネット会員利用規約",
+    "https://www.route-inn.co.jp/reserve_rules/kiyaku/"
+   ],
+   [
+    "カスタマーハラスメントに対する基本方針",
+    "https://www.route-inn.co.jp/yakkan/images/customerharassment_routeinn.pdf"
+   ],
+   [
+    "ルートインホテルズ公式アプリ",
+    "https://www.route-inn.co.jp/application/"
+   ],
+   [
+    "ルートインのバイキング朝食",
+    "https://www.route-inn.co.jp/breakfast/"
+   ],
+   [
+    "Eco DE ルートイン",
+    "https://www.route-inn.co.jp/news/88/"
+   ],
+   [
+    "オリジナルキャラクター ルートン",
+    "https://www.routeinnhotels-ruton.com/"
+   ],
+   [
+    "ルートンOnlineStore",
+    "https://fan-xross-mall.com/shops/ruton-onlinestore"
+   ],
+   [
+    "FUN!JOY!STADIUM",
+    "http://www.route-inn.co.jp/fjstadium/"
+   ],
+   [
+    "バリアフリールーム",
+    "https://www.route-inn.co.jp/barrierfree/"
+   ],
+   [
+    "電気自動車用充電スタンド設置ホテル一覧",
+    "https://www.route-inn.co.jp/hotel_list/index_e-station.html"
+   ],
+   [
+    "旅びとよ（客室設置情報誌）のご紹介",
+    "https://www.route-inn.co.jp/tabibitoyo/"
+   ],
+   [
+    "食物アレルギー物質の表示について",
+    "https://www.route-inn.co.jp/allergy/"
+   ],
+   [
+    "メールマガジンの登録",
+    "https://www.route-inn.co.jp/dm/"
+   ],
+   [
+    "上田カリーの紹介",
+    "https://www.route-inn.co.jp/ueda_carry/"
+   ],
+   [
+    "ルートイングループ共通お食事券のご案内",
+    "https://www.route-inn.co.jp/news/64/"
+   ],
+   [
+    "インターネット予約について",
+    "https://www.route-inn.co.jp/reserve_rules/"
+   ],
+   [
+    "会社情報",
+    "https://www.route-inn.co.jp/company/"
+   ],
+   [
+    "会社概要",
+    "https://www.route-inn.co.jp/company/about/"
+   ],
+   [
+    "代表挨拶",
+    "https://www.route-inn.co.jp/company/greeting/"
+   ],
+   [
+    "求人情報",
+    "https://www.route-inn.co.jp/company/recruit/"
+   ],
+   [
+    "ルートイングループのSDGs",
+    "https://www.route-inn.co.jp/sdgs/"
+   ],
+   [
+    "TVCM特設サイト",
+    "https://www.route-inn.co.jp/ad_gallery/tv/"
+   ],
+   [
+    "CSR活動について",
+    "https://www.route-inn.co.jp/company/csr/"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.route-inn.co.jp/company/privacy/"
+   ],
+   [
+    "特定商取引法に基づく表記",
+    "https://www.route-inn.co.jp/transaction/"
+   ],
+   [
+    "取材・撮影等に関するご案内",
+    "https://www.route-inn.co.jp/press/"
+   ],
+   [
+    "マルチステークホルダー方針",
+    "https://www.route-inn.co.jp/multistakeholder/"
+   ],
+   [
+    "ルートインホテルズ女子陸上部",
+    "https://www.route-inn.co.jp/track_field/"
+   ],
+   [
+    "ルートインホテルズ女子バレーボール部",
+    "https://www.route-inn.co.jp/volleyball/"
+   ],
+   [
+    "ゴルフ場GOLF",
+    "https://www.route-inn.co.jp/golf/"
+   ],
+   [
+    "女子バレーボール部VOLLEYBALL",
+    "https://route-inn.co.jp/volleyball"
+   ],
+   [
+    "予約確認・キャンセル",
+    "https://reserve.route-inn.co.jp/search?code="
+   ],
+   [
+    "会員ログイン",
+    "https://reserve.route-inn.co.jp/sign-in?code="
+   ],
+   [
+    "旧予約システムの予約確認・キャンセルはこちら",
+    "https://www.route-inn.com/stays/rinn/g_check/"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "【公式なら最安値】ルートインホテルズ | ホテル・ビジネスホテルの宿泊予約",
+  "site_checked": "2026-12-16"
+ },
+ "株式会社 ワールドインテック": {
+  "employees": 19662,
+  "founded": "1993",
+  "website": "https://www.witc.co.jp/",
+  "site_ok": true,
+  "site_url": "https://www.witc.co.jp/",
+  "recruit_url": "https://recruit.witc.co.jp/",
+  "links": [
+   [
+    "トップメッセージ",
+    "https://recruit.witc.co.jp/message/"
+   ],
+   [
+    "インタビュー",
+    "https://recruit.witc.co.jp/interview/"
+   ],
+   [
+    "会社を知るTOP",
+    "https://recruit.witc.co.jp/company/"
+   ],
+   [
+    "ファクトリー事業",
+    "https://recruit.witc.co.jp/company/factory/"
+   ],
+   [
+    "R&D事業",
+    "https://recruit.witc.co.jp/company/r-d/"
+   ],
+   [
+    "テクノ事業",
+    "https://recruit.witc.co.jp/company/techno/"
+   ],
+   [
+    "ITソリューションズ＆サービス事業",
+    "https://recruit.witc.co.jp/company/si-c/"
+   ],
+   [
+    "ニュース",
+    "https://recruit.witc.co.jp/news/"
+   ],
+   [
+    "新卒採用TOP",
+    "https://recruit.witc.co.jp/new/"
+   ],
+   [
+    "ものづくり職",
+    "https://recruit.witc.co.jp/new/factory/"
+   ],
+   [
+    "研究開発職",
+    "https://recruit.witc.co.jp/new/r-d/"
+   ],
+   [
+    "機電エンジニア職",
+    "https://recruit.witc.co.jp/new/techno/"
+   ],
+   [
+    "ITエンジニア職",
+    "https://recruit.witc.co.jp/new/si-c/"
+   ],
+   [
+    "総合職",
+    "https://recruit-s.witc.co.jp/"
+   ],
+   [
+    "第二新卒・既卒採用TOP",
+    "https://recruit.witc.co.jp/second-new/"
+   ],
+   [
+    "ものづくり職",
+    "https://recruit.witc.co.jp/second-new/factory/"
+   ],
+   [
+    "研究開発職",
+    "https://recruit.witc.co.jp/second-new/r-d/"
+   ],
+   [
+    "機電エンジニア職",
+    "https://recruit.witc.co.jp/second-new/techno/"
+   ],
+   [
+    "ITエンジニア職",
+    "https://recruit.witc.co.jp/second-new/si-c/"
+   ],
+   [
+    "その他",
+    "https://recruit.witc.co.jp/second-new/other/"
+   ],
+   [
+    "キャリア採用TOP",
+    "https://recruit.witc.co.jp/career/"
+   ],
+   [
+    "ものづくり職",
+    "https://recruit.witc.co.jp/career/factory/"
+   ],
+   [
+    "研究開発職",
+    "https://recruit.witc.co.jp/career/r-d/"
+   ],
+   [
+    "機電エンジニア職",
+    "https://recruit.witc.co.jp/career/techno/"
+   ],
+   [
+    "ITエンジニア職",
+    "https://recruit.witc.co.jp/career/si-c/"
+   ],
+   [
+    "その他",
+    "https://recruit.witc.co.jp/career/other/"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.witc.co.jp/contact/"
+   ],
+   [
+    "その他",
+    "https://recruit.witc.co.jp/news/?category=other"
+   ],
+   [
+    "#ものづくり職",
+    "https://recruit.witc.co.jp/news/?division=factory"
+   ],
+   [
+    "# 新卒採用",
+    "https://recruit.witc.co.jp/news/?position=new"
+   ],
+   [
+    "# 第二新卒・既卒採用",
+    "https://recruit.witc.co.jp/news/?position=second-new"
+   ],
+   [
+    "# キャリア採用",
+    "https://recruit.witc.co.jp/news/?position=career"
+   ],
+   [
+    "# その他",
+    "https://recruit.witc.co.jp/news/?position=other"
+   ],
+   [
+    "記事詳細を見る",
+    "https://recruit.witc.co.jp/news/uhk5nrwqwylf/"
+   ],
+   [
+    "記事詳細を見る",
+    "https://recruit.witc.co.jp/news/3rv247ao0vr/"
+   ],
+   [
+    "理念・ビジョン",
+    "https://www.witc.co.jp/about/vision/"
+   ],
+   [
+    "会社概要",
+    "https://www.witc.co.jp/about/profile/"
+   ],
+   [
+    "拠点一覧",
+    "https://www.witc.co.jp/about/base/"
+   ],
+   [
+    "関係会社一覧",
+    "https://www.witc.co.jp/about/affiliates/"
+   ],
+   [
+    "求職活動におけるハラスメント防止ルール",
+    "https://files.microcms-assets.io/assets/1249278608f24368b5cf80aef132fc00/cc8fcbf5753d450da31860658ab07daa/harassment_rules.pdf"
+   ],
+   [
+    "-HOME",
+    "https://recruit.witc.co.jp/"
+   ],
+   [
+    "コーポレートサイト",
+    "https://www.witc.co.jp/"
+   ],
+   [
+    "詳細を見る",
+    "https://recruit.witc.co.jp/interview/factory-01/"
+   ],
+   [
+    "詳細を見る",
+    "https://recruit.witc.co.jp/interview/34gyan2xr9a/"
+   ],
+   [
+    "詳細を見る",
+    "https://recruit.witc.co.jp/interview/rd-02/"
+   ],
+   [
+    "詳細を見る",
+    "https://recruit.witc.co.jp/interview/nwye8b/"
+   ],
+   [
+    "詳細を見る",
+    "https://recruit.witc.co.jp/interview/si-01/"
+   ],
+   [
+    "詳細を見る",
+    "https://recruit.witc.co.jp/interview/tlwsavav9/"
+   ],
+   [
+    "詳細を見る",
+    "https://recruit.witc.co.jp/interview/auuid6i2k/"
+   ],
+   [
+    "詳細を見る",
+    "https://recruit.witc.co.jp/interview/techno-02/"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "",
+  "site_checked": "2026-12-16"
+ },
+ "レンタショップカネコ株式会社": {
+  "employees": 53,
+  "founded": "1990",
+  "website": "http://www.rentashopkaneko.com/",
+  "site_ok": false,
+  "site_url": "",
+  "recruit_url": "",
+  "links": [],
+  "site_foreign_words": [],
+  "site_title": "",
+  "site_checked": "2026-12-16"
  }
 }
