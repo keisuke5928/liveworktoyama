@@ -20,6 +20,11 @@ Năm nay TIC cũng có lớp ở Kurobe (đến 15/11) và Nanto (đến 27/9). 
 1. Bộ Giáo dục (MEXT) có trang web miễn phí "Tsunagaru Hirogaru Nihongo de no Kurashi" (Tsunahiro), với video theo các tình huống trong cuộc sống.
 2. Bạn có thể học ở nhà sau giờ làm, theo tốc độ của mình.
 
+## Toyama có trường tiếng Nhật không?
+1. Một trường tiếng Nhật được Bộ Giáo dục Nhật Bản công nhận dự kiến khai giảng tại Uozu vào tháng 4 năm 2027. Đây sẽ là trường được công nhận đầu tiên ở tỉnh Toyama.
+2. Trường dự kiến nhận khoảng 100 học viên, chủ yếu từ châu Á, và hỗ trợ học viên tìm việc ở Toyama sau khi tốt nghiệp.
+3. Cách nộp hồ sơ chưa được công bố. Xem [bài tin tức](/vi/news/2026-11-25-uozu-japanese-school/) để biết thêm.
+
 ## Chọn lớp như thế nào?
 1. Trước tiên hãy chọn theo ngày và địa điểm. Lớp bạn đi được mỗi tuần là lớp tốt nhất.
 2. Nếu làm theo ca, lớp trực tuyến hoặc trang web miễn phí có thể tiện hơn.

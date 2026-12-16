@@ -20,6 +20,11 @@ TIC also ran classes in Kurobe (until November 15) and Nanto (until September 27
 1. The Ministry of Education (MEXT) runs a free website, "Tsunagaru Hirogaru Nihongo de no Kurashi" (Tsunahiro), with videos for daily life situations.
 2. You can study at home, after work, at your own pace.
 
+## Is there a Japanese language school in Toyama?
+1. A Japanese language school approved by the Ministry of Education is planned to open in Uozu in April 2027. It will be the first approved school in Toyama Prefecture.
+2. It plans to accept about 100 students, mainly from Asia, and to help graduates find work in Toyama.
+3. How to apply has not been announced yet. See [our news article](/en/news/2026-11-25-uozu-japanese-school/) for details.
+
 ## How do I choose a class?
 1. Choose by day and place first. A class you can go to every week is the best class.
 2. If you work shifts, an online class or the free website may be easier.

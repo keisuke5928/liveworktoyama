@@ -30,11 +30,11 @@
   "japanese": "unknown",
   "housing": "none",
   "foreign_welcome": {
-    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings",
-    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います",
-    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類",
-    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work)",
-    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work)"
+    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings (as of Dec 14, 2026)",
+    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類（2026年12月14日時点）",
+    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います（2026ねん12がつ14にち）",
+    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work) (tính đến 14/12/2026)",
+    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work) (per 14 Des 2026)"
   },
   "summary": {
     "en": "Cutting, assembling and welding steel columns and beams, and operating welding robots. Training is given. A Japanese driver's license is required.",
@@ -44,16 +44,16 @@
     "id": "Memotong, merakit, dan mengelas kolom serta balok baja, dan mengoperasikan robot las. Ada pelatihan. Wajib punya SIM Jepang."
   },
   "students_ok": false,
-  "source_url": "https://www.jobs-go.jp/jobs/detail/16010-24294861",
+  "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024294861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
   "source_name": {
-    "en": "JobsGo (Hello Work posting 16010-24294861)",
-    "ja": "ジョブズゴー（ハローワーク求人 16010-24294861）",
-    "easy": "ジョブズゴー（ハローワーク 16010-24294861）",
-    "vi": "JobsGo (tin Hello Work 16010-24294861)",
-    "id": "JobsGo (lowongan Hello Work 16010-24294861)"
+    "en": "Hello Work Internet Service (posting 16010-24294861)",
+    "ja": "ハローワークインターネットサービス（求人番号 16010-24294861）",
+    "easy": "ハローワーク（16010-24294861）",
+    "vi": "Hello Work Internet Service (mã 16010-24294861)",
+    "id": "Hello Work Internet Service (no. 16010-24294861)"
   },
   "first_listed": "2026-11-26",
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "paid": false,
   "why": {
     "en": "No experience needed: the company trains beginners, and you can learn cutting, assembly, welding and welding-robot work. A car driving licence is required.",
