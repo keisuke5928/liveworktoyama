@@ -393,6 +393,25 @@ def scene(lang, slim=False):
     return s.replace('class="scene"', 'class="scene slim"') if slim else s
 
 
+def share_block(lang, path, title):
+    """Share buttons. On phones the "Share" button opens the phone's own share menu (LINE, Zalo, Messenger, WhatsApp...)."""
+    url = BASE + path
+    share_text = quote(f"{title} {url}")
+    return (
+        f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(t(lang, "share"))}</h2><div class="btns">'
+        f'<button class="btn sm" type="button" data-share data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
+        f'<a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u={quote(url, safe="")}" target="_blank" rel="noopener">Facebook</a>'
+        f'<a class="btn sm" href="https://wa.me/?text={share_text}" target="_blank" rel="noopener">WhatsApp</a>'
+        f'<a class="btn sm" href="https://social-plugins.line.me/lineit/share?url={quote(url, safe="")}" target="_blank" rel="noopener">LINE</a>'
+        f'<button class="btn sm ghost" type="button" data-copy data-done="{esc(t(lang, "copied"))}" '
+        f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button></div>'
+        f'<p class="note" data-copy-status role="status"></p>'
+        f'<div class="share-url" data-copy-field><label for="article-url">{esc(t(lang, "article_url"))}</label>'
+        f'<input id="article-url" type="url" value="{esc(url)}" readonly></div>'
+        + follow_links(lang) + '</section>'
+    )
+
+
 def follow_links(lang):
     """Follow buttons for our Facebook Page and Instagram (2026-12-13: both had 0 followers; readers come mostly from Facebook)."""
     social = [(k, u) for k, u in SITE.get("social", {}).items() if web_url(u) and k in ("facebook", "instagram")]
@@ -430,6 +449,7 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
         "<head>",
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
+        '<meta name="robots" content="max-image-preview:large">',
         f"<title>{esc(title)}</title>",
         f'<meta name="description" content="{esc(desc)}">',
         f'<link rel="canonical" href="{url}">',
@@ -810,18 +830,7 @@ def build_news_article(n, lang):
         src_items.append(f"<li>{bits}{link}</li>")
     parts.append(f'<section class="src" aria-labelledby="h-src"><h2 id="h-src">{esc(t(lang, "sources"))}</h2><ul>{"".join(src_items)}</ul></section>')
     url = BASE + path
-    share_text = quote(f"{title} {url}")
-    parts.append(
-        f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(t(lang, "share"))}</h2><div class="btns">'
-        f'<a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u={quote(url, safe="")}" target="_blank" rel="noopener">Facebook</a>'
-        f'<a class="btn sm" href="https://wa.me/?text={share_text}" target="_blank" rel="noopener">WhatsApp</a>'
-        f'<button class="btn sm ghost" type="button" data-copy data-done="{esc(t(lang, "copied"))}" '
-        f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button></div>'
-        f'<p class="note" data-copy-status role="status"></p>'
-        f'<div class="share-url" data-copy-field><label for="article-url">{esc(t(lang, "article_url"))}</label>'
-        f'<input id="article-url" type="url" value="{esc(url)}" readonly></div>'
-        + follow_links(lang) + '</section>'
-    )
+    parts.append(share_block(lang, path, title))
     rel = [GUIDE_BY_SLUG[s] for s in n.get("related", []) if s in GUIDE_BY_SLUG]
     rel_items = "".join(
         f'<li><a href="/{lang}/guides/{g["slug"]}/">{esc(pick({l: g["lang"][l]["title"] for l in g["lang"]}, lang))}</a></li>' for g in rel
@@ -1067,6 +1076,7 @@ def build_guide(g, lang):
     idx = GUIDES.index(g)
     others = sorted(others, key=lambda x: (x["pillar"] != g["pillar"], (GUIDES.index(x) - idx) % len(GUIDES)))[:3]
     rel = "".join(f'<li><a href="/{lang}/guides/{x["slug"]}/">{esc(x["lang"][lang]["title"])}</a></li>' for x in others)
+    parts.append(share_block(lang, f"/{lang}/guides/{g['slug']}/", d["title"]))
     parts.append(f'<section class="sect" aria-labelledby="h-rel"><h2 id="h-rel">{esc(t(lang, "more_guides"))}</h2><ul>{rel}</ul></section>')
     parts.append(bizlink(lang))
     body = band("\n".join(parts), narrow=True)
