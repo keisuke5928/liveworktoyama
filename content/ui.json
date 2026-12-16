@@ -464,7 +464,10 @@
   "job_src_hw": "Hello Work Internet Service",
   "job_basis_hw": "The Hello Work posting itself says (in Japanese):",
   "job_basis_jg": "Listed as \"actively hiring foreign nationals\" on JobsGo (checked {date}; not a statement in the posting itself). Still open on Hello Work",
-  "job_hw_operator": "Source: Hello Work Internet Service. This site is not run by Hello Work. Operator: {op}"
+  "job_hw_operator": "Source: Hello Work Internet Service. This site is not run by Hello Work. Operator: {op}",
+  "job_page_title": "{job} – {emp}, {city} | Job open to foreigners",
+  "job_page_desc": "{cat} job, {emp} in {city}, Toyama. Pay: {pay}. Employer: {employer}. Facts in English, checked on Hello Work. Apply on the original page.",
+  "job_more_city": "More jobs in {city}"
  },
  "easy": {
   "article_language_dismiss": "ことばの あんないを とじる",
@@ -917,7 +920,10 @@
   "job_src_hw": "ハローワーク インターネット サービス",
   "job_basis_hw": "ハローワークの しごとの じょうほうに かいて あります：",
   "job_basis_jg": "ジョブズゴーで「がいこくじん せっきょく さいよう」に はいって いました（{date}）。ハローワークで いまも ぼしゅう して います",
-  "job_hw_operator": "でどころ：ハローワーク インターネット サービス。この サイトは ハローワークの サイトでは ありません。うんえい：{op}"
+  "job_hw_operator": "でどころ：ハローワーク インターネット サービス。この サイトは ハローワークの サイトでは ありません。うんえい：{op}",
+  "job_page_title": "{job}（{emp}・{city}）",
+  "job_page_desc": "{city}の {cat}の しごと（{emp}）。{pay}。",
+  "job_more_city": "{city}の ほかの しごと"
  },
  "ja": {
   "article_language_dismiss": "言語の案内を閉じる",
@@ -1372,7 +1378,10 @@
   "job_src_hw": "ハローワークインターネットサービス",
   "job_basis_hw": "ハローワークの求人票に記載あり：",
   "job_basis_jg": "ジョブズゴーで「外国人積極採用」に分類（{date}確認。求人本文の記載ではありません）。ハローワークで募集中を確認",
-  "job_hw_operator": "出所：ハローワークインターネットサービス。このサイトはハローワークが運営するサイトではありません。サイト運営：{op}"
+  "job_hw_operator": "出所：ハローワークインターネットサービス。このサイトはハローワークが運営するサイトではありません。サイト運営：{op}",
+  "job_page_title": "{job}｜{emp}・{city}（外国籍の方も応募可）",
+  "job_page_desc": "{city}の{cat}の求人（{emp}）。{pay}。{employer}。ハローワークで募集中を確認済み。応募は元の求人ページから。",
+  "job_more_city": "{city}のほかの求人"
  },
  "vi": {
   "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
@@ -1826,7 +1835,10 @@
   "job_src_hw": "Hello Work Internet Service",
   "job_basis_hw": "Chính tin trên Hello Work có ghi (tiếng Nhật):",
   "job_basis_jg": "JobsGo xếp vào mục \"tích cực tuyển người nước ngoài\" (kiểm tra {date}; không phải nội dung trong tin). Vẫn đang tuyển trên Hello Work",
-  "job_hw_operator": "Nguồn: Hello Work Internet Service. Trang này không do Hello Work điều hành. Đơn vị vận hành: {op}"
+  "job_hw_operator": "Nguồn: Hello Work Internet Service. Trang này không do Hello Work điều hành. Đơn vị vận hành: {op}",
+  "job_page_title": "{job} – {emp}, {city}",
+  "job_page_desc": "Việc {cat} ({emp}) ở {city}, Toyama. Lương: {pay}.",
+  "job_more_city": "Thêm việc ở {city}"
  },
  "id": {
   "article_language_dismiss": "Tutup saran bahasa",
@@ -2294,6 +2306,9 @@
   "job_src_hw": "Hello Work Internet Service",
   "job_basis_hw": "Iklan di Hello Work sendiri menulis (bahasa Jepang):",
   "job_basis_jg": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (dicek {date}; bukan tulisan di iklan). Masih dibuka di Hello Work",
-  "job_hw_operator": "Sumber: Hello Work Internet Service. Situs ini tidak dikelola oleh Hello Work. Pengelola: {op}"
+  "job_hw_operator": "Sumber: Hello Work Internet Service. Situs ini tidak dikelola oleh Hello Work. Pengelola: {op}",
+  "job_page_title": "{job} – {emp}, {city}",
+  "job_page_desc": "Lowongan {cat} ({emp}) di {city}, Toyama. Gaji: {pay}.",
+  "job_more_city": "Lowongan lain di {city}"
  }
 }

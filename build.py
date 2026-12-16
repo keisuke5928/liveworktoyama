@@ -1310,7 +1310,7 @@ def job_basis_html(j, lang):
     return esc(txt + (" · " + t(lang, "job_foreign_text") if d.get("foreign_text") else ""))
 
 
-def auto_card(j, lang):
+def auto_card(j, lang, linked=True):
     city = t(lang, "region_" + j["region"])
     cat = t(lang, "job_cat_" + j["category"])
     emp = t(lang, "emp_" + j["employment"])
@@ -1321,9 +1321,14 @@ def auto_card(j, lang):
     slug = (comp.get("curated") or comp["slug"]) if comp else None
     emp_link = f'<a href="/{lang}/employers/{slug}/" lang="ja">{esc(j["employer_ja"])}</a>' if slug else esc(j["employer_ja"])
     if lang in ("ja", "easy"):
-        head = f'<h3>{esc(j["title_ja"])}</h3>'
+        head_txt = esc(j["title_ja"])
+        sub = ""
     else:
-        head = f'<h3>{esc(t(lang, "job_auto_title", cat=cat, emp=emp, city=city))}</h3><p class="note" lang="ja" style="margin:0">{esc(j["title_ja"])}</p>'
+        head_txt = esc(t(lang, "job_auto_title", cat=cat, emp=emp, city=city))
+        sub = f'<p class="note" lang="ja" style="margin:0">{esc(j["title_ja"])}</p>'
+    if linked and lang in JOB_PAGE_LANGS:
+        head_txt = f'<a href="{job_path(j, lang)}">{head_txt}</a>'
+    head = f'<h3>{head_txt}</h3>{sub}'
     rows = [(t(lang, "job_employer"), emp_link), (t(lang, "job_pay"), esc(job_pay(j, lang)))]
     if j.get("hours"):
         rows.append((t(lang, "job_hours"), esc(j["hours"])))
@@ -1338,6 +1343,81 @@ def auto_card(j, lang):
     dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in rows)
     return (f'<article class="card job">{tag_html}{head}<dl>{dl}</dl>'
             f'<div class="btns">{job_buttons(j.get("official_url"), j["source_url"], lang)}</div></article>')
+
+
+JOB_PAGE_LANGS = ("ja", "en")  # one page per listing (Google job search); other languages show the card only
+EMP_SCHEMA = {"full_time": "FULL_TIME", "part_time": "PART_TIME", "contract": "TEMPORARY", "dispatch": "TEMPORARY"}
+PER_SCHEMA = {"month": "MONTH", "hour": "HOUR", "day": "DAY", "year": "YEAR"}
+CITY_JA = {"toyama_city": "富山市", "takaoka": "高岡市", "uozu": "魚津市", "himi": "氷見市", "namerikawa": "滑川市",
+           "kurobe": "黒部市", "tonami": "砺波市", "oyabe": "小矢部市", "nanto": "南砺市", "imizu": "射水市",
+           "funahashi": "舟橋村", "kamiichi": "上市町", "tateyama": "立山町", "nyuzen": "入善町", "asahi": "朝日町"}
+
+
+def job_path(j, lang):
+    return f"/{lang}/jobs/{j['id']}/"
+
+
+def job_posting_ld(j, lang):
+    """schema.org JobPosting from the facts we show (our own short summary, not the original text)."""
+    d = j.get("detail") or {}
+    city = t(lang, "region_" + j["region"])
+    facts = [f"{t(lang, 'job_employer')}: {j['employer_ja']}", f"{t(lang, 'job_pay')}: {job_pay(j, lang)}"]
+    if j.get("hours"):
+        facts.append(f"{t(lang, 'job_hours')}: {j['hours']}")
+    facts += [f"{k}: {re.sub(r'<[^>]+>', '', v)}" for k, v in detail_rows(d, lang)]
+    b = j.get("basis") or {}
+    if b.get("kind") == "hw_text":
+        facts.append(f"{t(lang, 'job_welcome')}: 「{b['text']}」")
+    desc = (f"<p>{esc(t(lang, 'job_auto_title', cat=t(lang, 'job_cat_' + j['category']), emp=t(lang, 'emp_' + j['employment']), city=city))}</p>"
+            "<ul>" + "".join(f"<li>{esc(x)}</li>" for x in facts) + "</ul>"
+            f"<p>{esc(t(lang, 'job_hw_operator', op=SITE['name']))}</p>")
+    ld = {
+        "@context": "https://schema.org", "@type": "JobPosting",
+        "title": j["title_ja"], "description": desc,
+        "datePosted": j.get("published") or j["checked"],
+        "employmentType": EMP_SCHEMA.get(j["employment"], "OTHER"),
+        "hiringOrganization": {"@type": "Organization", "name": j["employer_ja"]},
+        "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": CITY_JA.get(j["region"], ""),
+                                                      "addressRegion": "富山県", "addressCountry": "JP"}},
+        "directApply": False,
+        "url": BASE + job_path(j, lang),
+    }
+    if j.get("hellowork_no"):
+        ld["identifier"] = {"@type": "PropertyValue", "name": "ハローワーク求人番号", "value": j["hellowork_no"]}
+    if j.get("valid_through"):
+        ld["validThrough"] = j["valid_through"] + "T23:59:59+09:00"
+    info = (COMPANIES.get(norm_name(j["employer_ja"])) or {}).get("info", {})
+    if info.get("site_ok") and web_url(info.get("website")):
+        ld["hiringOrganization"]["sameAs"] = info["website"]
+    p = j.get("pay") or {}
+    if p.get("min") or p.get("max"):
+        v = {"@type": "QuantitativeValue", "unitText": PER_SCHEMA.get(p.get("per"), "MONTH")}
+        if p.get("min"):
+            v["minValue"] = p["min"]
+        if p.get("max"):
+            v["maxValue"] = p["max"]
+        ld["baseSalary"] = {"@type": "MonetaryAmount", "currency": "JPY", "value": v}
+    return ld
+
+
+def build_auto_job_page(j, lang):
+    city = t(lang, "region_" + j["region"])
+    cat = t(lang, "job_cat_" + j["category"])
+    emp = t(lang, "emp_" + j["employment"])
+    path = job_path(j, lang)
+    h1 = j["title_ja"] if lang == "ja" else t(lang, "job_auto_title", cat=cat, emp=emp, city=city)
+    crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"),
+              (t(lang, "jobs_city_h1", city=city), f"/{lang}/jobs/{region_slug(j['region'])}/"), (h1, path)]
+    title = t(lang, "job_page_title", job=j["title_ja"][:40], emp=j["employer_ja"][:30], city=city)
+    desc = t(lang, "job_page_desc", cat=cat, emp=emp, city=city, pay=job_pay(j, lang), employer=j["employer_ja"][:30])
+    card = auto_card(j, lang, linked=False)
+    more = (f'<p><a class="btn ghost sm" href="/{lang}/jobs/{region_slug(j["region"])}/">{esc(t(lang, "job_more_city", city=city))}</a> '
+            f'<a class="btn ghost sm" href="/{lang}/jobs/search/">{esc(t(lang, "nav_jobs"))}</a></p>')
+    body = band(crumbs_html(crumbs, lang) + f'<h1 lang="ja">{esc(h1)}</h1>' if lang == "ja" else crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="note" lang="ja">{esc(j["title_ja"])}</p>', narrow=True)
+    body += "\n" + band(f'<div class="newslist">{card}</div>{more}<p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}', cls="tint", narrow=True)
+    body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>', narrow=True)
+    page(lang, path, title, desc, body, section="jobs", alternates={l: job_path(j, l) for l in JOB_PAGE_LANGS},
+         xdefault=job_path(j, "en"), jsonld=[job_posting_ld(j, lang), crumbs_ld(crumbs)], slim=True, lastmod=j["checked"])
 
 
 def all_jobs_in(region):
@@ -2057,6 +2137,9 @@ def main():
                 if r in TOWN_MAP["towns"]:
                     build_town(lang, r)
         build_job_search(lang)
+        if lang in JOB_PAGE_LANGS:
+            for j in AUTO_JOBS:
+                build_auto_job_page(j, lang)
         if EMPLOYERS or COMPANIES:
             build_employers_list(lang)
             for e in EMPLOYERS:
