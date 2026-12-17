@@ -127,5 +127,15 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Electoric_meters_and_wires_(2266521135).jpg",
   "site": "Wikimedia Commons"
+ },
+ "auto-2026-12-16-toyama-station": {
+  "src": "/img/photos/auto-2026-12-16-toyama-station.jpg",
+  "file": "File:2024-10-27 Toyama 08.jpg",
+  "author": "Alexkom000",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024-10-27_Toyama_08.jpg",
+  "site": "Wikimedia Commons",
+  "tall": "content/photos/tall/auto-2026-12-16-toyama-station.jpg"
  }
 }

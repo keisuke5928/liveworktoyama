@@ -1,6 +1,7 @@
 title: Bisakah orang asing menjadi sopir truk, taksi, atau bus di Jepang? Ujian, SIM, dan bahasa Jepang
 description: Dengan visa Pekerja Berketerampilan Khusus bidang transportasi otomotif, orang asing bisa bekerja sebagai sopir truk, taksi, dan bus di Jepang. Perlu lulus ujian keterampilan, punya SIM Jepang, dan bahasa Jepang (truk N4, taksi dan bus N3).
 image_alt: Ilustrasi tempat kerja di Toyama dengan pegunungan Tateyama
+photo_alt: Stasiun Toyama
 ---
 +++ short
 1. Untuk siapa: orang yang ingin bekerja sebagai sopir truk, taksi, atau bus di Jepang. Langkah pertama: cek 3 syaratnya: ujian keterampilan mengemudi, SIM Jepang, dan ujian bahasa Jepang (truk N4, taksi dan bus N3).
