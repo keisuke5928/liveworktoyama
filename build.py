@@ -877,6 +877,21 @@ def build_news_article(n, lang):
     ]
     if not ld[0]["isBasedOn"]:
         del ld[0]["isBasedOn"]
+    # Questions and answers for AI answers and Bing (2026-12-17): the title, when it is a question, is answered by
+    # "In short"; question headings in the body are answered by the text under them. Guides already do this.
+    faq = []
+    if title.rstrip().endswith(("?", "？")) and d.get("short"):
+        short = [plain(x) for _, v in parse_blocks(d["short"]) for x in (v if isinstance(v, list) else [v])]
+        if short:
+            faq.append({"q": title, "a": short})
+    faq += faq_from_blocks(parse_blocks(d.get("body", "")))
+    if faq:
+        ld.append({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "inLanguage": UI[lang]["hreflang"],
+            "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": " ".join(f["a"])}} for f in faq],
+        })
     if n["category"] == "outings":
         attraction = outing_attraction(n, lang, url)
         if attraction:
