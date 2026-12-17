@@ -148,13 +148,23 @@ def search(q):
 
 
 def get(title, slug, tall=False):
-    x = info(title, 2560 if tall else 1280)[0]
+    try:
+        return _get(title, slug, tall, 2560 if tall else 1280)
+    except urllib.error.HTTPError as e:
+        if e.code != 429 or not tall:
+            raise
+        print("2560px thumbnail refused (429); retrying with the standard 1920px size")
+        return _get(title, slug, tall, 1920)
+
+
+def _get(title, slug, tall, width):
+    x = info(title, width)[0]
     if not OK.match(x["license"]):
         raise SystemExit(f'license not allowed: {x["license"]}')
     # Thumbnails are now linked on thumb.wikimedia.org; the same path works on upload.wikimedia.org (the allowed host).
     url = x["thumb"].replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/")
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    for wait in (10, 30, 90, 0):
+    for wait in ((10, 30, 90, 0) if width != 2560 else (10, 0)):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 im = Image.open(io.BytesIO(r.read()))

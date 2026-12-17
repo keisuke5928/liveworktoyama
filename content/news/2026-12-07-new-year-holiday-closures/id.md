@@ -1,4 +1,4 @@
-title: Libur Tahun Baru 2026–2027 di Jepang: jadwal tutup kantor kota, imigrasi dan bank
+title: Jadwal libur Tahun Baru 2026–2027 di Jepang: kantor kota & imigrasi tutup 29 Des–3 Jan, bank 31 Des–3 Jan
 description: Kantor kota dan imigrasi tutup 29 Des–3 Jan, bank tutup 31 Des–3 Jan. Urusan apa yang harus selesai sebelum 28 Desember 2026, dan cara ambil uang saat libur.
 image_alt: Ilustrasi dokumen dan kalender di depan pegunungan Tateyama
 ---

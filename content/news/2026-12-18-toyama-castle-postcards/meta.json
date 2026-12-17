@@ -1,0 +1,136 @@
+{
+  "photo": "auto-2026-12-18-toyama-castle",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "category": "outings",
+  "region": "toyama_city",
+  "image": "/img/news/2026-12-18-toyama-castle-postcards.png",
+  "scene": "town",
+  "og_title": [
+    "Toyama Castle: old Toyama",
+    "in picture postcards"
+  ],
+  "og_sub": "とやまじょうで むかしの えはがき",
+  "easy_summary": "とやまじょう（きょうど はくぶつかん）で、12がつ 19にちから 4がつ 18にちまで、むかしの とやまの えはがきの てんじが あります。おとな 210えん、こうこうせい までは むりょう。とやまえきから あるいて 10ぷん。",
+  "sources": [
+    {
+      "name": {
+        "en": "Toyama Municipal Folk Museum: special exhibition",
+        "ja": "富山市郷土博物館：企画展「絵はがきでたどる近代富山」",
+        "easy": "きょうど はくぶつかん：えはがきの てんじ",
+        "vi": "Bảo tàng Lịch sử Địa phương Toyama: triển lãm đặc biệt",
+        "id": "Museum Sejarah Lokal Kota Toyama: pameran khusus"
+      },
+      "date": "2026-12-18",
+      "note": {
+        "en": "19 Dec 2026 to 18 Apr 2027. 9:00 to 17:00 (last entry 16:30). Adults 210 yen, high school students and younger free. Closed days listed (checked 2026-12-18)",
+        "ja": "会期2026年12月19日〜2027年4月18日、9時〜17時（入館は16時30分）、大人210円・高校生以下無料、会期中の休館日（2026年12月18日確認）",
+        "easy": "きかん、じかん、おかね、やすみの ひ",
+        "vi": "19/12/2026–18/4/2027. 9:00–17:00 (vào cửa trước 16:30). Người lớn 210 yên, từ học sinh THPT trở xuống miễn phí. Ngày nghỉ (kiểm tra 18/12/2026)",
+        "id": "19 Des 2026–18 Apr 2027. 9.00–17.00 (masuk terakhir 16.30). Dewasa 210 yen, siswa SMA ke bawah gratis. Hari tutup (dicek 18/12/2026)"
+      },
+      "url": "https://www.city.toyama.toyama.jp/etc/muse/kikakuhaku/kikakuhaku.html"
+    },
+    {
+      "name": {
+        "en": "Toyama Municipal Folk Museum: access",
+        "ja": "富山市郷土博物館：交通アクセス",
+        "easy": "きょうど はくぶつかん：いきかた",
+        "vi": "Bảo tàng Lịch sử Địa phương Toyama: đường đi",
+        "id": "Museum Sejarah Lokal Kota Toyama: akses"
+      },
+      "date": "2026-12-18",
+      "note": {
+        "en": "10 minutes on foot from the south exit of Toyama Station. 2 minutes from the Kokusai Kaigijo-mae tram stop. No steps on the way from the station",
+        "ja": "富山駅南口から徒歩10分、市内電車「国際会議場前」から徒歩2分、駅から段差なし",
+        "easy": "とやまえきから あるいて 10ぷん",
+        "vi": "Đi bộ 10 phút từ cửa Nam ga Toyama. 2 phút từ trạm tàu điện Kokusai Kaigijo-mae. Đường từ ga không có bậc thang",
+        "id": "10 menit jalan kaki dari pintu selatan Stasiun Toyama. 2 menit dari halte trem Kokusai Kaigijo-mae. Tidak ada tangga dari stasiun"
+      },
+      "url": "https://www.city.toyama.toyama.jp/etc/muse/access/main.html"
+    },
+    {
+      "name": {
+        "en": "Toyama Municipal Folk Museum: about the museum",
+        "ja": "富山市郷土博物館：概要",
+        "easy": "きょうど はくぶつかん：せつめい",
+        "vi": "Bảo tàng Lịch sử Địa phương Toyama: giới thiệu",
+        "id": "Museum Sejarah Lokal Kota Toyama: tentang museum"
+      },
+      "date": "2026-12-18",
+      "note": {
+        "en": "Built in 1954 in the shape of a castle. Shows over 400 years of Toyama Castle history. Coin lockers and vending machines inside",
+        "ja": "1954年（昭和29年）に城の形で建てられた建物。400年以上の富山城の歴史を紹介。館内にコインロッカー・自動販売機",
+        "easy": "1954ねんに できた しろの かたちの たてもの",
+        "vi": "Xây năm 1954 theo hình lâu đài. Giới thiệu hơn 400 năm lịch sử lâu đài Toyama. Có tủ khóa và máy bán hàng tự động",
+        "id": "Dibangun tahun 1954 berbentuk kastel. Menampilkan lebih dari 400 tahun sejarah Kastel Toyama. Ada loker koin dan mesin penjual otomatis"
+      },
+      "url": "https://www.city.toyama.toyama.jp/etc/muse/outline/main.html"
+    }
+  ],
+  "related": [
+    "first-steps-in-toyama",
+    "winter-clothes-and-heating"
+  ],
+  "at_a_glance": {
+    "cost": {
+      "en": "Adults 210 yen. High school students and younger are free. The same ticket also covers the permanent exhibition. Walking in the castle park outside is free.",
+      "ja": "大人210円、高校生以下無料。この料金で常設展も見られます。外の城址公園の散歩は無料",
+      "easy": "おとな 210えん。こうこうせい までは むりょう。そとの こうえんは むりょう",
+      "vi": "Người lớn 210 yên. Từ học sinh THPT trở xuống miễn phí. Vé này xem được cả triển lãm thường trực. Đi dạo công viên bên ngoài miễn phí.",
+      "id": "Dewasa 210 yen. Siswa SMA ke bawah gratis. Tiket yang sama juga untuk pameran tetap. Jalan-jalan di taman kastel di luar gratis."
+    },
+    "hours": {
+      "en": "9:00 to 17:00 (last entry 16:30). The special exhibition runs from 19 December 2026 to 18 April 2027.",
+      "ja": "9時〜17時（入館は16時30分まで）。企画展は2026年12月19日〜2027年4月18日",
+      "easy": "9じ〜17じ（はいるのは 16じ30ぷんまで）。てんじは 12がつ 19にち〜4がつ 18にち",
+      "vi": "9:00–17:00 (vào cửa trước 16:30). Triển lãm đặc biệt từ 19/12/2026 đến 18/4/2027.",
+      "id": "9.00–17.00 (masuk terakhir 16.30). Pameran khusus 19 Desember 2026 sampai 18 April 2027."
+    },
+    "closed": {
+      "en": "Closed 23 Dec, 28 Dec to 4 Jan, 27 and 28 Jan, 3 and 4 Feb, and 10 Mar.",
+      "ja": "休館日：12月23日、12月28日〜1月4日、1月27日・28日、2月3日・4日、3月10日",
+      "easy": "やすみ：12がつ 23にち、12がつ 28にち〜1がつ 4か など",
+      "vi": "Nghỉ: 23/12, 28/12–4/1, 27 và 28/1, 3 và 4/2, 10/3.",
+      "id": "Tutup: 23 Des, 28 Des–4 Jan, 27 dan 28 Jan, 3 dan 4 Feb, 10 Mar."
+    },
+    "access": {
+      "en": "10 minutes on foot from the south exit of Toyama Station, with no steps on the way. Or take the city tram (loop line) to Kokusai Kaigijo-mae and walk 2 minutes.",
+      "ja": "富山駅南口から徒歩10分（段差なし）。市内電車環状線「国際会議場前」から徒歩2分",
+      "easy": "とやまえき みなみぐちから あるいて 10ぷん",
+      "vi": "Đi bộ 10 phút từ cửa Nam ga Toyama, không có bậc thang. Hoặc đi tàu điện vòng tròn đến trạm Kokusai Kaigijo-mae, đi bộ 2 phút.",
+      "id": "10 menit jalan kaki dari pintu selatan Stasiun Toyama, tanpa tangga. Atau naik trem jalur lingkar ke halte Kokusai Kaigijo-mae, jalan 2 menit."
+    },
+    "fare": {
+      "en": "Walking costs nothing. The city tram takes ICOCA.",
+      "ja": "歩けば0円。市内電車はICOCAが使えます",
+      "easy": "あるけば 0えん",
+      "vi": "Đi bộ thì không tốn tiền. Tàu điện dùng được ICOCA.",
+      "id": "Jalan kaki gratis. Trem kota menerima ICOCA."
+    },
+    "food": {
+      "en": "There is no restaurant in the museum, only vending machines. There are many places to eat around the station and Sogawa. We could not confirm halal or vegetarian food.",
+      "ja": "館内に食事の場所はなく、自動販売機だけ。食事は駅や総曲輪の周りで。ハラル・ベジタリアン対応は確認していません",
+      "easy": "なかに たべる ところは ありません。じどう はんばいきだけ",
+      "vi": "Trong bảo tàng không có chỗ ăn, chỉ có máy bán hàng tự động. Quanh ga và Sogawa có nhiều quán ăn. Chưa xác nhận món halal hay chay.",
+      "id": "Di museum tidak ada tempat makan, hanya mesin penjual otomatis. Banyak tempat makan di sekitar stasiun dan Sogawa. Halal atau vegetarian belum dipastikan."
+    },
+    "winter": {
+      "en": "The exhibition is indoors, so you can go on snowy or rainy days. Paths in the park can be slippery. Wear shoes that do not slip.",
+      "ja": "展示は屋内なので雪や雨の日でも大丈夫。公園の道は滑りやすいので、滑りにくい靴で",
+      "easy": "なかの てんじなので ゆきの ひも だいじょうぶ。そとの みちは すべるので ちゅうい",
+      "vi": "Triển lãm trong nhà nên ngày tuyết hay mưa vẫn đi được. Đường trong công viên dễ trơn, hãy đi giày không trơn.",
+      "id": "Pameran di dalam ruangan, jadi bisa saat salju atau hujan. Jalan di taman bisa licin, pakai sepatu yang tidak licin."
+    }
+  },
+  "tourist_attraction": {
+    "name": {
+      "en": "Toyama Castle (Toyama Municipal Folk Museum)",
+      "ja": "富山城（富山市郷土博物館）",
+      "easy": "とやまじょう（きょうど はくぶつかん）",
+      "vi": "Lâu đài Toyama (Bảo tàng Lịch sử Địa phương Toyama)",
+      "id": "Kastel Toyama (Museum Sejarah Lokal Kota Toyama)"
+    },
+    "isAccessibleForFree": false
+  }
+}

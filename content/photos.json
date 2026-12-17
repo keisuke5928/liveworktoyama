@@ -137,5 +137,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:2024-10-27_Toyama_08.jpg",
   "site": "Wikimedia Commons",
   "tall": "content/photos/tall/auto-2026-12-16-toyama-station.jpg"
+ },
+ "auto-2026-12-18-toyama-castle": {
+  "src": "/img/photos/auto-2026-12-18-toyama-castle.jpg",
+  "file": "File:Toyama Castle - Jan 23, 2010.jpg",
+  "author": "you-sk",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyama_Castle_-_Jan_23,_2010.jpg",
+  "site": "Wikimedia Commons",
+  "tall": "content/photos/tall/auto-2026-12-18-toyama-castle.jpg"
  }
 }
