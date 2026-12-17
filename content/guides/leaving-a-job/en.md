@@ -36,7 +36,7 @@ After you leave a job, several steps have deadlines. Check them in this order, w
 
 ## What is the withholding slip for?
 1. If you start a new job in the same year, give it to your new company. Your tax is recalculated in the year-end adjustment.
-2. If you do not start a new job that year, or you did not get a year-end adjustment, file a tax return yourself the next year (usually 16 February to 15 March). You may get some tax back.
+2. If you do not start a new job that year, or you did not get a year-end adjustment, file a tax return yourself the next year (usually 16 February to 15 March). You may get some tax back. See "[Do I need to file a tax return?](/en/guides/tax-return/)".
 
 ## Where can I ask in Toyama?
 1. Hello Work Toyama: 45 Okudashinmachi, Toyama City. Phone 076-431-8609. Find other Hello Work offices in the Toyama Labour Bureau list.

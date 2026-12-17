@@ -36,7 +36,7 @@ Setelah berhenti kerja, ada beberapa prosedur dengan batas waktu. Sudah punya pe
 
 ## Untuk apa slip pemotongan pajak?
 1. Jika masuk perusahaan baru di tahun yang sama, serahkan ke perusahaan baru. Pajak dihitung ulang dalam penyesuaian akhir tahun.
-2. Jika tahun itu tidak masuk perusahaan baru, atau tidak ikut penyesuaian akhir tahun, lapor pajak sendiri tahun berikutnya (biasanya 16 Februari sampai 15 Maret). Sebagian pajak bisa kembali.
+2. Jika tahun itu tidak masuk perusahaan baru, atau tidak ikut penyesuaian akhir tahun, lapor pajak sendiri tahun berikutnya (biasanya 16 Februari sampai 15 Maret). Sebagian pajak bisa kembali. Lihat "[Perlu lapor pajak?](/id/guides/tax-return/)".
 
 ## Di Toyama bertanya ke mana?
 1. Hello Work Toyama: 45 Okudashinmachi, Kota Toyama. Telepon 076-431-8609.
