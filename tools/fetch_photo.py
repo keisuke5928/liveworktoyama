@@ -6,6 +6,15 @@
   python3 tools/fetch_photo.py auto 2026-12-16-some-article            # pick a new, never-used photo for an article
   python3 tools/fetch_photo.py auto 2026-12-16-some-article --skip      # the picked photo was not suitable: pick another
 
+  python3 tools/fetch_photo.py own <image file> <article id> --drive-id <id> --alt-en ... --alt-ja ... (and easy, vi, id)
+                                                                        # use an owner photo from the Drive stock folder
+
+"own" (2026-12-17 owner: "make a Drive folder for stock photos and pick a fitting one from there when posting"):
+the owner's own photo, downloaded from the Drive folder "LWT 写真ストック" (folder id in content/site.json
+"photo_stock_drive_folder"). It is cropped to 1200x630 and 1080x1920, all camera data (location) is removed, it is
+credited to "Live & Work Toyama" (no personal name), and its Drive id is recorded so the same photo is not used again.
+Owner photos come first; "auto" (Wikimedia) is used only when the folder has no fitting, unused photo.
+
 "auto" (2026-12-17 owner: SNS posts kept showing the same few photos; "pick a different picture from the web every
 time"): for an article with no photo of its own, it searches Wikimedia Commons for a Toyama place that fits the
 article (town, scene, season), takes the first landscape photo with an allowed license that no page has used before,
@@ -281,9 +290,57 @@ def auto(news_id, skip=False):
     raise SystemExit(f"{news_id}: no new photo found")
 
 
+def used_drive_ids():
+    credits = json.loads(CREDITS.read_text(encoding="utf-8")) if CREDITS.exists() else {}
+    return {c.get("drive_id") for c in credits.values() if c.get("drive_id")}
+
+
+def set_article_photo(news_id, slug, alts):
+    meta_f = NEWS / news_id / "meta.json"
+    text = meta_f.read_text(encoding="utf-8")
+    if re.search(r'"photo"\s*:', text):
+        text = re.sub(r'"photo"\s*:\s*"[^"]*"', f'"photo": "{slug}"', text, count=1)
+    else:
+        text = text.replace("{", f'{{\n  "photo": "{slug}",', 1)
+    json.loads(text)
+    meta_f.write_text(text, encoding="utf-8")
+    for lang, alt in alts.items():
+        f = NEWS / news_id / f"{lang}.md"
+        if not f.exists() or not alt:
+            continue
+        head, sep, body = f.read_text(encoding="utf-8").partition("\n---\n")
+        head = "\n".join(l for l in head.splitlines() if not l.startswith("photo_alt:"))
+        f.write_text(f"{head}\nphoto_alt: {alt}{sep}{body}", encoding="utf-8")
+
+
+def own(path, news_id, drive_id, alts):
+    if drive_id in used_drive_ids():
+        raise SystemExit(f"this Drive photo was already used: {drive_id}")
+    im = Image.open(path)
+    im = ImageOps.exif_transpose(im).convert("RGB")  # new image without EXIF/GPS
+    slug = f"own-{news_id[:10]}-{drive_id[-8:].lower()}"
+    OUT.mkdir(parents=True, exist_ok=True)
+    TALL.mkdir(parents=True, exist_ok=True)
+    wide, tall = OUT / f"{slug}.jpg", TALL / f"{slug}.jpg"
+    ImageOps.fit(im, (1200, 630), Image.LANCZOS).save(wide, "JPEG", quality=80, optimize=True, progressive=True)
+    ImageOps.fit(im, (1080, 1920), Image.LANCZOS).save(tall, "JPEG", quality=82, optimize=True, progressive=True)
+    credits = json.loads(CREDITS.read_text(encoding="utf-8")) if CREDITS.exists() else {}
+    credits[slug] = {"src": f"/img/photos/{slug}.jpg", "own": True, "author": "Live & Work Toyama",
+                     "tall": str(tall.relative_to(ROOT)), "drive_id": drive_id}
+    CREDITS.write_text(json.dumps(credits, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    set_article_photo(news_id, slug, alts)
+    print(f"{news_id}: own photo {slug} ({wide.stat().st_size // 1024} KB, no camera data)")
+
+
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "search":
         search(" ".join(sys.argv[2:]))
+    elif len(sys.argv) >= 4 and sys.argv[1] == "own":
+        a = sys.argv
+        opt = lambda k: a[a.index(k) + 1] if k in a else ""
+        if not opt("--drive-id"):
+            raise SystemExit("--drive-id is required")
+        own(a[2], a[3], opt("--drive-id"), {l: opt("--alt-" + l) for l in LANGS})
     elif len(sys.argv) >= 3 and sys.argv[1] == "auto":
         auto(sys.argv[2], skip="--skip" in sys.argv)
     elif len(sys.argv) == 4 and sys.argv[1] == "get":
