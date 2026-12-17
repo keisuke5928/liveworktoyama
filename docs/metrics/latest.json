@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "note": "Aggregated numbers only. No personal data.",
  "last7d": {
   "totals": [
    {
-    "activeUsers": 522,
-    "newUsers": 525,
-    "sessions": 543,
-    "engagedSessions": 96,
-    "screenPageViews": 611,
-    "engagementRate": 0.1768,
-    "averageSessionDuration": 13.0785
+    "activeUsers": 513,
+    "newUsers": 517,
+    "sessions": 537,
+    "engagedSessions": 84,
+    "screenPageViews": 609,
+    "engagementRate": 0.1564,
+    "averageSessionDuration": 11.3372
    }
   ],
   "pages": [
    {
     "pagePath": "/ja/",
-    "screenPageViews": 25,
-    "activeUsers": 8,
-    "userEngagementDuration": 159,
-    "engagementRate": 0.5263
+    "screenPageViews": 29,
+    "activeUsers": 7,
+    "userEngagementDuration": 174,
+    "engagementRate": 0.45
    },
    {
     "pagePath": "/en/",
-    "screenPageViews": 20,
-    "activeUsers": 18,
+    "screenPageViews": 24,
+    "activeUsers": 22,
     "userEngagementDuration": 16,
-    "engagementRate": 0.1111
+    "engagementRate": 0.0909
    },
    {
     "pagePath": "/en/employers/c-b7e2d8e3c3/",
@@ -41,13 +41,6 @@
     "activeUsers": 12,
     "userEngagementDuration": 0,
     "engagementRate": 0
-   },
-   {
-    "pagePath": "/en/news/2026-12-10-ssw-snow-removal-plan/",
-    "screenPageViews": 10,
-    "activeUsers": 7,
-    "userEngagementDuration": 359,
-    "engagementRate": 0.75
    },
    {
     "pagePath": "/en/employers/c-02d9a6f3ad/",
@@ -71,6 +64,13 @@
     "engagementRate": 0.1667
    },
    {
+    "pagePath": "/en/news/2026-12-10-ssw-snow-removal-plan/",
+    "screenPageViews": 7,
+    "activeUsers": 4,
+    "userEngagementDuration": 346,
+    "engagementRate": 0.8
+   },
+   {
     "pagePath": "/en/employers/c-3f817ebfc1/",
     "screenPageViews": 5,
     "activeUsers": 5,
@@ -90,6 +90,13 @@
     "activeUsers": 5,
     "userEngagementDuration": 0,
     "engagementRate": 0
+   },
+   {
+    "pagePath": "/business/",
+    "screenPageViews": 4,
+    "activeUsers": 2,
+    "userEngagementDuration": 14,
+    "engagementRate": 0.5
    },
    {
     "pagePath": "/en/employers/c-02583b0bba/",
@@ -176,39 +183,11 @@
     "engagementRate": 0.75
    },
    {
-    "pagePath": "/id/news/2026-12-10-ssw-snow-removal-plan/",
-    "screenPageViews": 4,
-    "activeUsers": 4,
-    "userEngagementDuration": 14,
-    "engagementRate": 0.5
-   },
-   {
-    "pagePath": "/ja/news/2026-12-07-new-year-holiday-closures/",
-    "screenPageViews": 4,
-    "activeUsers": 4,
-    "userEngagementDuration": 210,
-    "engagementRate": 0.8
-   },
-   {
     "pagePath": "/my/",
     "screenPageViews": 4,
     "activeUsers": 2,
     "userEngagementDuration": 22,
     "engagementRate": 0.5
-   },
-   {
-    "pagePath": "/business/",
-    "screenPageViews": 3,
-    "activeUsers": 2,
-    "userEngagementDuration": 0,
-    "engagementRate": 0.3333
-   },
-   {
-    "pagePath": "/easy/news/2026-12-10-ssw-snow-removal-plan/",
-    "screenPageViews": 3,
-    "activeUsers": 3,
-    "userEngagementDuration": 14,
-    "engagementRate": 0.6667
    },
    {
     "pagePath": "/easy/news/2026-12-11-students-winter-break-part-time/",
@@ -379,6 +358,13 @@
     "engagementRate": 0.3333
    },
    {
+    "pagePath": "/en/employers/c-f5699a406d/",
+    "screenPageViews": 3,
+    "activeUsers": 3,
+    "userEngagementDuration": 0,
+    "engagementRate": 0
+   },
+   {
     "pagePath": "/en/employers/c-f93edfbe6f/",
     "screenPageViews": 3,
     "activeUsers": 3,
@@ -433,29 +419,43 @@
     "activeUsers": 3,
     "userEngagementDuration": 4,
     "engagementRate": 0.3333
+   },
+   {
+    "pagePath": "/id/news/2026-12-11-tonami-tulip-winter-lights/",
+    "screenPageViews": 3,
+    "activeUsers": 3,
+    "userEngagementDuration": 10,
+    "engagementRate": 0.6667
+   },
+   {
+    "pagePath": "/id/news/2026-12-12-toyama-7119-medical-advice/",
+    "screenPageViews": 3,
+    "activeUsers": 3,
+    "userEngagementDuration": 7,
+    "engagementRate": 0.3333
    }
   ],
   "views_by_language": {
-   "ja": 48,
-   "en": 389,
-   "id": 22,
+   "ja": 55,
+   "en": 391,
+   "ja-only": 5,
    "other": 4,
-   "ja-only": 4,
-   "easy": 24,
-   "vi": 16
+   "easy": 23,
+   "id": 18,
+   "vi": 14
   },
   "landing_pages": [
    {
     "landingPage": "/en",
-    "sessions": 16,
+    "sessions": 20,
     "engagementRate": 0,
     "averageSessionDuration": 0
    },
    {
     "landingPage": "/ja",
-    "sessions": 16,
-    "engagementRate": 0.5,
-    "averageSessionDuration": 37.6419
+    "sessions": 19,
+    "engagementRate": 0.4737,
+    "averageSessionDuration": 37.162
    },
    {
     "landingPage": "/en/employers/c-dcba61a107",
@@ -474,12 +474,6 @@
     "sessions": 8,
     "engagementRate": 0.125,
     "averageSessionDuration": 1.3033
-   },
-   {
-    "landingPage": "/en/news/2026-12-10-ssw-snow-removal-plan",
-    "sessions": 8,
-    "engagementRate": 0.75,
-    "averageSessionDuration": 110.9154
    },
    {
     "landingPage": "/en/employers/c-e8690d25d9",
@@ -504,6 +498,12 @@
     "sessions": 5,
     "engagementRate": 0,
     "averageSessionDuration": 0
+   },
+   {
+    "landingPage": "/en/news/2026-12-10-ssw-snow-removal-plan",
+    "sessions": 5,
+    "engagementRate": 0.8,
+    "averageSessionDuration": 164.7312
    },
    {
     "landingPage": "(not set)",
@@ -570,24 +570,6 @@
     "sessions": 4,
     "engagementRate": 0.75,
     "averageSessionDuration": 19.6863
-   },
-   {
-    "landingPage": "/id/news/2026-12-10-ssw-snow-removal-plan",
-    "sessions": 4,
-    "engagementRate": 0.5,
-    "averageSessionDuration": 14.831
-   },
-   {
-    "landingPage": "/ja/news/2026-12-07-new-year-holiday-closures",
-    "sessions": 4,
-    "engagementRate": 1,
-    "averageSessionDuration": 54.6386
-   },
-   {
-    "landingPage": "/easy/news/2026-12-10-ssw-snow-removal-plan",
-    "sessions": 3,
-    "engagementRate": 0.6667,
-    "averageSessionDuration": 22.675
    },
    {
     "landingPage": "/easy/news/2026-12-11-students-winter-break-part-time",
@@ -684,58 +666,82 @@
     "sessions": 3,
     "engagementRate": 0,
     "averageSessionDuration": 0
+   },
+   {
+    "landingPage": "/en/employers/c-afe955c6f5",
+    "sessions": 3,
+    "engagementRate": 0,
+    "averageSessionDuration": 0
+   },
+   {
+    "landingPage": "/en/employers/c-bae4a47c88",
+    "sessions": 3,
+    "engagementRate": 0,
+    "averageSessionDuration": 0
+   },
+   {
+    "landingPage": "/en/employers/c-c16dfcd5d5",
+    "sessions": 3,
+    "engagementRate": 0,
+    "averageSessionDuration": 0
    }
   ],
   "channels": [
    {
     "sessionDefaultChannelGroup": "Direct",
-    "sessions": 402,
+    "sessions": 410,
     "engagedSessions": 22,
-    "engagementRate": 0.0547
+    "engagementRate": 0.0537
    },
    {
     "sessionDefaultChannelGroup": "Organic Social",
-    "sessions": 76,
-    "engagedSessions": 36,
-    "engagementRate": 0.4737
+    "sessions": 64,
+    "engagedSessions": 28,
+    "engagementRate": 0.4375
    },
    {
     "sessionDefaultChannelGroup": "Organic Search",
-    "sessions": 63,
-    "engagedSessions": 36,
-    "engagementRate": 0.5714
+    "sessions": 61,
+    "engagedSessions": 32,
+    "engagementRate": 0.5246
    },
    {
     "sessionDefaultChannelGroup": "AI Assistant",
     "sessions": 2,
     "engagedSessions": 2,
     "engagementRate": 1
+   },
+   {
+    "sessionDefaultChannelGroup": "Unassigned",
+    "sessions": 1,
+    "engagedSessions": 0,
+    "engagementRate": 0
    }
   ],
   "sources": [
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 402,
+    "sessions": 410,
     "engagedSessions": 22
    },
    {
     "sessionSource": "facebook",
     "sessionMedium": "social",
-    "sessions": 71,
-    "engagedSessions": 35
+    "sessions": 58,
+    "engagedSessions": 27
    },
    {
     "sessionSource": "google",
     "sessionMedium": "organic",
-    "sessions": 47,
-    "engagedSessions": 22
+    "sessions": 46,
+    "engagedSessions": 20
    },
    {
     "sessionSource": "yahoo",
     "sessionMedium": "organic",
-    "sessions": 12,
-    "engagedSessions": 10
+    "sessions": 10,
+    "engagedSessions": 8
    },
    {
     "sessionSource": "bing",
@@ -760,18 +766,36 @@
     "sessionMedium": "referral",
     "sessions": 2,
     "engagedSessions": 1
+   },
+   {
+    "sessionSource": "(not set)",
+    "sessionMedium": "(not set)",
+    "sessions": 1,
+    "engagedSessions": 0
+   },
+   {
+    "sessionSource": "instagram",
+    "sessionMedium": "social",
+    "sessions": 1,
+    "engagedSessions": 0
+   },
+   {
+    "sessionSource": "openai",
+    "sessionMedium": "organic",
+    "sessions": 1,
+    "engagedSessions": 0
    }
   ],
   "devices": [
    {
     "deviceCategory": "desktop",
-    "sessions": 450,
-    "engagementRate": 0.1378
+    "sessions": 447,
+    "engagementRate": 0.1186
    },
    {
     "deviceCategory": "mobile",
-    "sessions": 92,
-    "engagementRate": 0.3696
+    "sessions": 89,
+    "engagementRate": 0.3483
    },
    {
     "deviceCategory": "smart tv",
@@ -782,18 +806,14 @@
   "countries": [
    {
     "country": "United States",
-    "activeUsers": 380
+    "activeUsers": 377
    },
    {
     "country": "Japan",
-    "activeUsers": 52
+    "activeUsers": 47
    },
    {
     "country": "Sweden",
-    "activeUsers": 17
-   },
-   {
-    "country": "Ireland",
     "activeUsers": 15
    },
    {
@@ -806,6 +826,10 @@
    },
    {
     "country": "Germany",
+    "activeUsers": 13
+   },
+   {
+    "country": "Ireland",
     "activeUsers": 13
    },
    {
@@ -833,6 +857,10 @@
     "activeUsers": 1
    },
    {
+    "country": "Estonia",
+    "activeUsers": 1
+   },
+   {
     "country": "Morocco",
     "activeUsers": 1
    },
@@ -843,16 +871,24 @@
    {
     "country": "Russia",
     "activeUsers": 1
+   },
+   {
+    "country": "Taiwan",
+    "activeUsers": 1
+   },
+   {
+    "country": "Vietnam",
+    "activeUsers": 1
    }
   ],
   "browser_languages": [
    {
     "language": "English",
-    "activeUsers": 445
+    "activeUsers": 440
    },
    {
     "language": "Japanese",
-    "activeUsers": 42
+    "activeUsers": 38
    },
    {
     "language": "French",
@@ -901,10 +937,6 @@
     "eventCount": 1
    },
    {
-    "pagePath": "/ja/employers/c-747f817bbd/",
-    "eventCount": 1
-   },
-   {
     "pagePath": "/ja/towns/tateyama/",
     "eventCount": 1
    }
@@ -912,25 +944,25 @@
   "apply_clicks_by_type": [
    {
     "customEvent:link_type": "source",
-    "eventCount": 9
+    "eventCount": 8
    }
   ],
   "events": [
    {
     "eventName": "page_view",
-    "eventCount": 611
+    "eventCount": 609
    },
    {
     "eventName": "session_start",
-    "eventCount": 549
+    "eventCount": 542
    },
    {
     "eventName": "first_visit",
-    "eventCount": 525
+    "eventCount": 517
    },
    {
     "eventName": "user_engagement",
-    "eventCount": 133
+    "eventCount": 129
    },
    {
     "eventName": "scroll",
@@ -942,11 +974,11 @@
    },
    {
     "eventName": "apply_click",
-    "eventCount": 9
+    "eventCount": 8
    },
    {
     "eventName": "cta_click",
-    "eventCount": 7
+    "eventCount": 8
    },
    {
     "eventName": "file_download",
@@ -990,11 +1022,25 @@
     "position": 1
    },
    {
+    "query": "data entry jobs",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
     "query": "ec倉庫 外国人",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 13,
     "ctr": 0,
-    "position": 11.5
+    "position": 9.3
+   },
+   {
+    "query": "fix job insurance",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 26
    },
    {
     "query": "full time",
@@ -1006,7 +1052,7 @@
    {
     "query": "full time jobs near me",
     "clicks": 0,
-    "impressions": 43,
+    "impressions": 51,
     "ctr": 0,
     "position": 2.5
    },
@@ -1023,13 +1069,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 6
-   },
-   {
-    "query": "japan bicycle insurance",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 9
    },
    {
     "query": "job kaigo di jepang",
@@ -1097,23 +1136,23 @@
    {
     "query": "nursing jobs",
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 11,
     "ctr": 0,
-    "position": 1
+    "position": 1.8
    },
    {
     "query": "part time jobs near me",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 4,
     "ctr": 0,
     "position": 1
    },
    {
     "query": "shinminato uchikawa",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 10
+    "position": 11
    },
    {
     "query": "shukuhaku adalah",
@@ -1139,9 +1178,9 @@
    {
     "query": "umr toyama jepang 2026",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 2,
     "ctr": 0,
-    "position": 8.3
+    "position": 8
    },
    {
     "query": "yes please",
@@ -1370,9 +1409,9 @@
    {
     "query": "ヴィクスト 北海道 枝幸郡枝幸町 幸町 181 hokkaido",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 5,
     "ctr": 0,
-    "position": 2.8
+    "position": 3.4
    },
    {
     "query": "中新川郡舟橋村 保育士求人",
@@ -1398,23 +1437,23 @@
    {
     "query": "倉庫 外国人",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 12,
     "ctr": 0,
-    "position": 27.5
+    "position": 18.2
    },
    {
     "query": "倉庫 外国人 在留資格",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 9,
     "ctr": 0,
-    "position": 36.8
+    "position": 23.2
    },
    {
     "query": "倉庫 外国人 採用",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 11,
     "ctr": 0,
-    "position": 25
+    "position": 17.9
    },
    {
     "query": "入善 求人",
@@ -1436,6 +1475,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 18
+   },
+   {
+    "query": "入管 年末年始 2027",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 19
    },
    {
     "query": "内田鉄工",
@@ -1473,6 +1519,13 @@
     "position": 19
    },
    {
+    "query": "南砺 女性 求人",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
     "query": "南砺 市 求人",
     "clicks": 0,
     "impressions": 1,
@@ -1487,11 +1540,11 @@
     "position": 5
    },
    {
-    "query": "国外居住親族 年末調整",
+    "query": "土木 富山 求人",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 1
+    "position": 52
    },
    {
     "query": "在留カード 就労不可 28時間以内",
@@ -1503,16 +1556,16 @@
    {
     "query": "外国人 物流ドライバー",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 8,
     "ctr": 0,
-    "position": 5.2
+    "position": 4.9
    },
    {
     "query": "外国人ドライバー 特定技能 物流",
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 10,
     "ctr": 0,
-    "position": 7.3
+    "position": 7
    },
    {
     "query": "宮木電機製作所",
@@ -1524,7 +1577,7 @@
    {
     "query": "富山 お仕事",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
     "position": 4
    },
@@ -1536,18 +1589,32 @@
     "position": 5
    },
    {
+    "query": "富山 ライン作業 求人",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 45
+   },
+   {
+    "query": "富山 仕事",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "query": "富山 募集",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
     "query": "富山 就職",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
     "position": 2
-   },
-   {
-    "query": "富山 市 転入 届",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 26
    },
    {
     "query": "富山 採用",
@@ -1557,11 +1624,11 @@
     "position": 8.5
    },
    {
-    "query": "富山 自転車 ヘルメット 補助金",
+    "query": "富山 求人情報",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 5
+    "position": 4
    },
    {
     "query": "富山市 ゴミ 分別 2026",
@@ -1573,23 +1640,30 @@
    {
     "query": "富山市 ハローワーク 求人",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
     "position": 5
    },
    {
     "query": "富山市 仕事",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 8,
     "ctr": 0,
-    "position": 5.4
+    "position": 6.1
+   },
+   {
+    "query": "富山市 仕事探し",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
    },
    {
     "query": "富山市 募集",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 6.7
+    "position": 5.5
    },
    {
     "query": "富山市 土木 求人",
@@ -1601,9 +1675,9 @@
    {
     "query": "富山市 求人",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 3,
     "ctr": 0,
-    "position": 3
+    "position": 28.3
    },
    {
     "query": "富山市 求人情報",
@@ -1613,11 +1687,18 @@
     "position": 5
    },
    {
+    "query": "富山市ハローワーク求人情報",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 15
+   },
+   {
     "query": "富山市役所 年末年始 2026",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 6,
     "ctr": 0,
-    "position": 6.5
+    "position": 6.7
    },
    {
     "query": "富山県 外国人 採用",
@@ -1636,9 +1717,9 @@
    {
     "query": "富山県 魚津市 求人",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 5
+    "position": 6
    },
    {
     "query": "富山県射水市 溶接 求人",
@@ -1648,11 +1729,18 @@
     "position": 47
    },
    {
-    "query": "射水 万葉 苑 求人",
+    "query": "富山西郵便局",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 3
+    "position": 13
+   },
+   {
+    "query": "射水 万葉 苑 求人",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 3.3
    },
    {
     "query": "射水 市 求人",
@@ -1699,16 +1787,16 @@
    {
     "query": "射水市 求人",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 7,
     "ctr": 0,
-    "position": 25.5
+    "position": 22.7
    },
    {
     "query": "射水市 求人情報",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 7
+    "position": 8
    },
    {
     "query": "小矢部 バイト",
@@ -1716,6 +1804,13 @@
     "impressions": 2,
     "ctr": 0,
     "position": 30
+   },
+   {
+    "query": "小矢部 女性 求人",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 3
    },
    {
     "query": "小矢部 求人",
@@ -1727,9 +1822,9 @@
    {
     "query": "小矢部市 求人",
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 8,
     "ctr": 0,
-    "position": 38.3
+    "position": 39.4
    },
    {
     "query": "就職 南砺市",
@@ -1760,6 +1855,13 @@
     "position": 34
    },
    {
+    "query": "山田写真製版所",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 2.5
+   },
+   {
     "query": "川村産業所",
     "clicks": 0,
     "impressions": 1,
@@ -1781,11 +1883,18 @@
     "position": 2
    },
    {
+    "query": "廣川建設工業株式会社",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
     "query": "技能実習 倉庫",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 16,
     "ctr": 0,
-    "position": 17
+    "position": 8.1
    },
    {
     "query": "旅館 の 仕事 内容",
@@ -1804,7 +1913,7 @@
    {
     "query": "日本ビルサービス 求人",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
     "position": 10
    },
@@ -1865,6 +1974,20 @@
     "position": 7
    },
    {
+    "query": "東旭産業",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 17
+   },
+   {
+    "query": "株式会社kanaya",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 38
+   },
+   {
     "query": "株式会社アントール",
     "clicks": 0,
     "impressions": 1,
@@ -1886,6 +2009,13 @@
     "position": 3
    },
    {
+    "query": "株式会社ミトモコーポレーション",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 19.5
+   },
+   {
     "query": "株式会社宝運",
     "clicks": 0,
     "impressions": 1,
@@ -1895,7 +2025,7 @@
    {
     "query": "株式会社富山常備薬",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 4,
     "ctr": 0,
     "position": 10.5
    },
@@ -1905,104 +2035,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 10
-   },
-   {
-    "query": "株式会社扇屋西日本",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 10
-   },
-   {
-    "query": "株式会社篠はら",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 28
-   },
-   {
-    "query": "株式会社高志",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 6
-   },
-   {
-    "query": "森組 南砺 市",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 59
-   },
-   {
-    "query": "正社員 射水",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 44
-   },
-   {
-    "query": "求人 南砺市",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "query": "求人 富山",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 6
-   },
-   {
-    "query": "求人 射水 市",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 24
-   },
-   {
-    "query": "求人 小矢部",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 26
-   },
-   {
-    "query": "求人 朝日",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 28
-   },
-   {
-    "query": "求人 朝日村",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 42
-   },
-   {
-    "query": "求人 朝日町",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 38
-   },
-   {
-    "query": "求人 高岡",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 6
-   },
-   {
-    "query": "求人 高岡市",
-    "clicks": 0,
-    "impressions": 8,
-    "ctr": 0,
-    "position": 5.8
    }
   ],
   "search_pages": [
@@ -2014,11 +2046,11 @@
     "position": 1
    },
    {
-    "page": "https://liveworktoyama.com/en/guides/driving-in-snow/",
+    "page": "https://liveworktoyama.com/ja/employers/c-97a47d8e2e/",
     "clicks": 2,
-    "impressions": 25,
-    "ctr": 0.08,
-    "position": 12.6
+    "impressions": 7,
+    "ctr": 0.2857,
+    "position": 6.4
    },
    {
     "page": "https://liveworktoyama.com/business/",
@@ -2028,11 +2060,18 @@
     "position": 9.3
    },
    {
-    "page": "https://liveworktoyama.com/en/guides/learning-japanese/",
+    "page": "https://liveworktoyama.com/en/guides/driving-in-snow/",
     "clicks": 1,
-    "impressions": 2,
-    "ctr": 0.5,
-    "position": 13.5
+    "impressions": 23,
+    "ctr": 0.0435,
+    "position": 10.2
+   },
+   {
+    "page": "https://liveworktoyama.com/en/guides/driving-license/",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr": 1,
+    "position": 5
    },
    {
     "page": "https://liveworktoyama.com/en/news/2026-11-28-kurobe-gorge-unazuki/",
@@ -2044,8 +2083,8 @@
    {
     "page": "https://liveworktoyama.com/en/news/2026-12-06-toyama-eco-link-skating/",
     "clicks": 1,
-    "impressions": 13,
-    "ctr": 0.0769,
+    "impressions": 8,
+    "ctr": 0.125,
     "position": 4.8
    },
    {
@@ -2053,14 +2092,21 @@
     "clicks": 1,
     "impressions": 25,
     "ctr": 0.04,
-    "position": 8.2
+    "position": 7.9
    },
    {
     "page": "https://liveworktoyama.com/en/news/2026-12-10-ssw-snow-removal-plan/",
     "clicks": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 5.8
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 5
+   },
+   {
+    "page": "https://liveworktoyama.com/id/employers/c-aeaceaba4a/",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr": 1,
+    "position": 3
    },
    {
     "page": "https://liveworktoyama.com/id/guides/learning-japanese/",
@@ -2072,16 +2118,16 @@
    {
     "page": "https://liveworktoyama.com/id/guides/working-in-restaurants/",
     "clicks": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 7.2
+    "impressions": 9,
+    "ctr": 0.1111,
+    "position": 6.7
    },
    {
     "page": "https://liveworktoyama.com/id/news/2026-12-07-new-year-holiday-closures/",
     "clicks": 1,
-    "impressions": 74,
-    "ctr": 0.0135,
-    "position": 5.3
+    "impressions": 83,
+    "ctr": 0.012,
+    "position": 5.0
    },
    {
     "page": "https://liveworktoyama.com/id/news/2026-12-09-toyama-city-new-year-garbage/",
@@ -2093,9 +2139,9 @@
    {
     "page": "https://liveworktoyama.com/ja/",
     "clicks": 1,
-    "impressions": 4,
-    "ctr": 0.25,
-    "position": 11.5
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 14.8
    },
    {
     "page": "https://liveworktoyama.com/ja/employers/c-08dbf25067/",
@@ -2126,6 +2172,13 @@
     "position": 7
    },
    {
+    "page": "https://liveworktoyama.com/ja/employers/c-3f32ae706a/",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr": 1,
+    "position": 9
+   },
+   {
     "page": "https://liveworktoyama.com/ja/employers/c-4b7aecc534/",
     "clicks": 1,
     "impressions": 1,
@@ -2135,9 +2188,9 @@
    {
     "page": "https://liveworktoyama.com/ja/employers/c-57a8aa6ed2/",
     "clicks": 1,
-    "impressions": 1,
-    "ctr": 1,
-    "position": 16
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 13
    },
    {
     "page": "https://liveworktoyama.com/ja/employers/c-631af12eed/",
@@ -2154,13 +2207,6 @@
     "position": 5.7
    },
    {
-    "page": "https://liveworktoyama.com/ja/employers/c-97a47d8e2e/",
-    "clicks": 1,
-    "impressions": 6,
-    "ctr": 0.1667,
-    "position": 5
-   },
-   {
     "page": "https://liveworktoyama.com/ja/employers/c-b96377b2f0/",
     "clicks": 1,
     "impressions": 3,
@@ -2175,11 +2221,11 @@
     "position": 1
    },
    {
-    "page": "https://liveworktoyama.com/ja/employers/c-d817866981/",
+    "page": "https://liveworktoyama.com/ja/employers/c-e1f4013557/",
     "clicks": 1,
-    "impressions": 2,
-    "ctr": 0.5,
-    "position": 3
+    "impressions": 1,
+    "ctr": 1,
+    "position": 1
    },
    {
     "page": "https://liveworktoyama.com/ja/employers/c-e652bc44c2/",
@@ -2191,16 +2237,16 @@
    {
     "page": "https://liveworktoyama.com/ja/news/2026-11-25-uozu-japanese-school/",
     "clicks": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 3.6
+    "impressions": 4,
+    "ctr": 0.25,
+    "position": 3.5
    },
    {
     "page": "https://liveworktoyama.com/vi/news/2026-12-07-new-year-holiday-closures/",
     "clicks": 1,
-    "impressions": 62,
-    "ctr": 0.0161,
-    "position": 5.2
+    "impressions": 79,
+    "ctr": 0.0127,
+    "position": 5.4
    },
    {
     "page": "https://liveworktoyama.com/vi/news/2026-12-08-winter-electricity-gas-discount/",
@@ -2233,9 +2279,9 @@
    {
     "page": "https://liveworktoyama.com/business/column/2026-12-07-hiring-international-students-part-time/",
     "clicks": 0,
-    "impressions": 12,
+    "impressions": 15,
     "ctr": 0,
-    "position": 11.2
+    "position": 9.9
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/",
@@ -2261,9 +2307,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-0f589925b3/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0,
-    "position": 10.3
+    "position": 10.4
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-104442f84b/",
@@ -2285,6 +2331,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 42
+   },
+   {
+    "page": "https://liveworktoyama.com/easy/employers/c-23ffd13eae/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-269b5db68c/",
@@ -2357,6 +2410,13 @@
     "position": 24
    },
    {
+    "page": "https://liveworktoyama.com/easy/employers/c-62d27d10f2/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 29
+   },
+   {
     "page": "https://liveworktoyama.com/easy/employers/c-6bcb014583/",
     "clicks": 0,
     "impressions": 1,
@@ -2366,9 +2426,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-6fde8dfdeb/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 34.3
+    "position": 30.5
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-702a5112d4/",
@@ -2422,9 +2482,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-a7815366d9/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 5,
     "ctr": 0,
-    "position": 2.8
+    "position": 3.4
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-af304191dc/",
@@ -2436,9 +2496,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-c05278879e/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 6
+    "position": 5.5
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-c0ab26d9e7/",
@@ -2453,6 +2513,13 @@
     "impressions": 2,
     "ctr": 0,
     "position": 35
+   },
+   {
+    "page": "https://liveworktoyama.com/easy/employers/c-c2530d3e24/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-c4b2fcc7af/",
@@ -2490,6 +2557,13 @@
     "position": 9
    },
    {
+    "page": "https://liveworktoyama.com/easy/employers/c-ec658db727/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
     "page": "https://liveworktoyama.com/easy/employers/c-ec89655430/",
     "clicks": 0,
     "impressions": 2,
@@ -2506,9 +2580,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-f65f644ed9/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 3
+    "position": 7
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-f93edfbe6f/",
@@ -2562,9 +2636,16 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-0070171544/",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0,
-    "position": 6.6
+    "position": 6.8
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-01632a9612/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-01b373731c/",
@@ -2576,30 +2657,30 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-02583b0bba/",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 9,
     "ctr": 0,
-    "position": 7.2
+    "position": 6.8
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-02d5266cf8/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 1
+    "position": 3.5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-02d9a6f3ad/",
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 13,
     "ctr": 0,
     "position": 6
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0435f9c84e/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 1
+    "position": 4
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-044060b3f4/",
@@ -2639,16 +2720,23 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-09a09e9123/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 7
+    "position": 8.5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0a000fde76/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0,
     "position": 5
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-0b27221d19/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 2
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0b299b57c6/",
@@ -2656,6 +2744,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 5
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-0bb290f6d5/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 2
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0bbe539516/",
@@ -2667,16 +2762,23 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-0bf5673704/",
     "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7.5
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-0efa7bf7b0/",
+    "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 6
+    "position": 3
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0f0f6c5a63/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 8
+    "position": 7
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0f63830f90/",
@@ -2684,6 +2786,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 5
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-11e67e8368/",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 4
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-12811c3cf1/",
@@ -2695,9 +2804,9 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-129be903cc/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 4,
     "ctr": 0,
-    "position": 10
+    "position": 7
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-14443a50de/",
@@ -2709,9 +2818,9 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-151302662b/",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 8,
     "ctr": 0,
-    "position": 5.3
+    "position": 5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-15191f8e54/",
@@ -2723,9 +2832,16 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-15ba7e5f59/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0,
-    "position": 8.3
+    "position": 8
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-16f2e96f04/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-173566ba63/",
@@ -2751,16 +2867,23 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-2099c5befd/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 3,
     "ctr": 0,
-    "position": 2
+    "position": 4.3
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-22fb625b10/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 6
+    "position": 6.2
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-234a2f7a09/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-234cf19bca/",
@@ -2770,11 +2893,18 @@
     "position": 7.1
    },
    {
+    "page": "https://liveworktoyama.com/en/employers/c-23ffd13eae/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
     "page": "https://liveworktoyama.com/en/employers/c-2544c1e966/",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 7,
     "ctr": 0,
-    "position": 6.7
+    "position": 6.9
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-25cd144e50/",
@@ -2786,9 +2916,23 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-268eeea93b/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 4,
     "ctr": 0,
-    "position": 9
+    "position": 6
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-269b5db68c/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-26be617663/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2706cb24bf/",
@@ -2805,11 +2949,18 @@
     "position": 25.8
    },
    {
-    "page": "https://liveworktoyama.com/en/employers/c-27eaab5f68/",
+    "page": "https://liveworktoyama.com/en/employers/c-27d242ff8b/",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 8
+    "position": 7
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-27eaab5f68/",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 6.8
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2839185e58/",
@@ -2819,32 +2970,39 @@
     "position": 10
    },
    {
+    "page": "https://liveworktoyama.com/en/employers/c-2a88628443/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
     "page": "https://liveworktoyama.com/en/employers/c-2ab0b9962e/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 6,
     "ctr": 0,
-    "position": 3.8
+    "position": 4.7
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2ab12757bc/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 5,
     "ctr": 0,
-    "position": 8.2
+    "position": 7.4
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2b09ad5b25/",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 8,
     "ctr": 0,
     "position": 5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2b4f32568d/",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 7,
     "ctr": 0,
-    "position": 7
+    "position": 6.9
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2b693e270a/",
@@ -2854,18 +3012,25 @@
     "position": 1
    },
    {
+    "page": "https://liveworktoyama.com/en/employers/c-2b9754f18e/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
     "page": "https://liveworktoyama.com/en/employers/c-2bede87f40/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 4,
     "ctr": 0,
-    "position": 8
+    "position": 6.8
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2cc105a05b/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 6,
     "ctr": 0,
-    "position": 6
+    "position": 5.8
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2e20f66012/",
@@ -2884,16 +3049,16 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-2ec2a91242/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 6,
     "ctr": 0,
-    "position": 5.3
+    "position": 5.7
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-30e023879b/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 4
+    "position": 6.5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-314bf56878/",
@@ -2901,6 +3066,13 @@
     "impressions": 2,
     "ctr": 0,
     "position": 7.5
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-325fc50b53/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-3325f82d02/",
@@ -2912,171 +3084,31 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-349745d9f0/",
     "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 9
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-34f6981b48/",
-    "clicks": 0,
-    "impressions": 4,
-    "ctr": 0,
-    "position": 5.5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3573c92880/",
-    "clicks": 0,
     "impressions": 2,
     "ctr": 0,
-    "position": 7
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-358da42570/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 3
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-360925f0be/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-36ba3c3013/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 11
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-39b41a1ec1/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 9
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-39f323cf18/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 9
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3a21bc7e8e/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 5.5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3b1d2025fb/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 4
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3b9823e38e/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 7
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3ba83219a3/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 2
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3c42d49717/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 4.5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3d128d4950/",
-    "clicks": 0,
-    "impressions": 4,
-    "ctr": 0,
-    "position": 6.5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3d9219435f/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3dc5d15db0/",
-    "clicks": 0,
-    "impressions": 8,
-    "ctr": 0,
-    "position": 5.5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-4083a95ac0/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 10
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-4124de3df3/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-41f5deec0e/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 1
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-42794a1a00/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 69
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-42e00ec4a5/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 6
+    "position": 9.5
    }
   ],
   "hint_low_ctr": [
    {
     "page": "https://liveworktoyama.com/id/news/2026-12-07-new-year-holiday-closures/",
     "clicks": 1,
-    "impressions": 74,
-    "ctr": 0.0135,
-    "position": 5.3
+    "impressions": 83,
+    "ctr": 0.012,
+    "position": 5.0
    },
    {
     "page": "https://liveworktoyama.com/vi/news/2026-12-07-new-year-holiday-closures/",
     "clicks": 1,
-    "impressions": 62,
-    "ctr": 0.0161,
-    "position": 5.2
+    "impressions": 79,
+    "ctr": 0.0127,
+    "position": 5.4
    }
   ],
   "hint_low_engagement": [
    {
     "landingPage": "/en",
-    "sessions": 16,
+    "sessions": 20,
     "engagementRate": 0,
     "averageSessionDuration": 0
    },
@@ -3097,29 +3129,29 @@
  "last28d": {
   "totals": [
    {
-    "activeUsers": 892,
-    "newUsers": 905,
-    "sessions": 973,
-    "engagedSessions": 237,
-    "screenPageViews": 1386,
-    "engagementRate": 0.2436,
-    "averageSessionDuration": 55.413
+    "activeUsers": 906,
+    "newUsers": 919,
+    "sessions": 991,
+    "engagedSessions": 242,
+    "screenPageViews": 1410,
+    "engagementRate": 0.2442,
+    "averageSessionDuration": 55.0569
    }
   ],
   "pages": [
    {
     "pagePath": "/ja/",
-    "screenPageViews": 153,
-    "activeUsers": 24,
-    "userEngagementDuration": 1180,
-    "engagementRate": 0.6377
+    "screenPageViews": 159,
+    "activeUsers": 25,
+    "userEngagementDuration": 1199,
+    "engagementRate": 0.625
    },
    {
     "pagePath": "/en/",
-    "screenPageViews": 138,
-    "activeUsers": 125,
+    "screenPageViews": 143,
+    "activeUsers": 130,
     "userEngagementDuration": 209,
-    "engagementRate": 0.2188
+    "engagementRate": 0.2105
    },
    {
     "pagePath": "/ja/news/2026-11-25-uozu-japanese-school/",
@@ -3137,9 +3169,9 @@
    },
    {
     "pagePath": "/ja/jobs/",
-    "screenPageViews": 31,
+    "screenPageViews": 32,
     "activeUsers": 6,
-    "userEngagementDuration": 172,
+    "userEngagementDuration": 182,
     "engagementRate": 1
    },
    {
@@ -3151,17 +3183,17 @@
    },
    {
     "pagePath": "/ja/guides/",
-    "screenPageViews": 26,
+    "screenPageViews": 27,
     "activeUsers": 6,
-    "userEngagementDuration": 166,
-    "engagementRate": 0.9286
+    "userEngagementDuration": 179,
+    "engagementRate": 0.9333
    },
    {
     "pagePath": "/ja/students/",
-    "screenPageViews": 23,
+    "screenPageViews": 24,
     "activeUsers": 8,
-    "userEngagementDuration": 85,
-    "engagementRate": 0.875
+    "userEngagementDuration": 100,
+    "engagementRate": 0.8824
    },
    {
     "pagePath": "/ja/jobs/search/",
@@ -3186,10 +3218,10 @@
    },
    {
     "pagePath": "/business/",
-    "screenPageViews": 10,
+    "screenPageViews": 11,
     "activeUsers": 5,
-    "userEngagementDuration": 157,
-    "engagementRate": 0.75
+    "userEngagementDuration": 171,
+    "engagementRate": 0.7778
    },
    {
     "pagePath": "/en/news/2026-12-06-part-time-social-insurance/",
@@ -3204,6 +3236,13 @@
     "activeUsers": 7,
     "userEngagementDuration": 359,
     "engagementRate": 0.75
+   },
+   {
+    "pagePath": "/ja/guides/help-in-your-language/",
+    "screenPageViews": 9,
+    "activeUsers": 5,
+    "userEngagementDuration": 86,
+    "engagementRate": 0.8333
    },
    {
     "pagePath": "/en/employers/c-02d9a6f3ad/",
@@ -3239,13 +3278,6 @@
     "activeUsers": 8,
     "userEngagementDuration": 0,
     "engagementRate": 0
-   },
-   {
-    "pagePath": "/ja/guides/help-in-your-language/",
-    "screenPageViews": 8,
-    "activeUsers": 5,
-    "userEngagementDuration": 79,
-    "engagementRate": 0.8
    },
    {
     "pagePath": "/easy/news/2026-11-30-toyama-winter-waterway-safety/",
@@ -3529,26 +3561,26 @@
    }
   ],
   "views_by_language": {
-   "ja": 375,
-   "en": 566,
+   "ja": 385,
+   "en": 576,
    "other": 39,
-   "ja-only": 16,
-   "id": 54,
+   "ja-only": 17,
+   "id": 48,
    "easy": 54,
-   "vi": 36
+   "vi": 39
   },
   "landing_pages": [
    {
     "landingPage": "/en",
-    "sessions": 106,
-    "engagementRate": 0.0566,
-    "averageSessionDuration": 1.1413
+    "sessions": 111,
+    "engagementRate": 0.0541,
+    "averageSessionDuration": 1.0898
    },
    {
     "landingPage": "/ja",
-    "sessions": 44,
-    "engagementRate": 0.4773,
-    "averageSessionDuration": 386.7159
+    "sessions": 47,
+    "engagementRate": 0.4681,
+    "averageSessionDuration": 364.2405
    },
    {
     "landingPage": "/ja/news/2026-11-25-uozu-japanese-school",
@@ -3782,25 +3814,25 @@
   "channels": [
    {
     "sessionDefaultChannelGroup": "Direct",
-    "sessions": 579,
-    "engagedSessions": 78,
-    "engagementRate": 0.1347
+    "sessions": 590,
+    "engagedSessions": 80,
+    "engagementRate": 0.1356
    },
    {
     "sessionDefaultChannelGroup": "Organic Social",
-    "sessions": 265,
+    "sessions": 266,
     "engagedSessions": 84,
-    "engagementRate": 0.317
+    "engagementRate": 0.3158
    },
    {
     "sessionDefaultChannelGroup": "Organic Search",
-    "sessions": 122,
-    "engagedSessions": 73,
+    "sessions": 127,
+    "engagedSessions": 76,
     "engagementRate": 0.5984
    },
    {
     "sessionDefaultChannelGroup": "Unassigned",
-    "sessions": 3,
+    "sessions": 4,
     "engagedSessions": 0,
     "engagementRate": 0
    },
@@ -3815,8 +3847,8 @@
    {
     "sessionSource": "(direct)",
     "sessionMedium": "(none)",
-    "sessions": 579,
-    "engagedSessions": 78
+    "sessions": 590,
+    "engagedSessions": 80
    },
    {
     "sessionSource": "facebook",
@@ -3827,8 +3859,8 @@
    {
     "sessionSource": "google",
     "sessionMedium": "organic",
-    "sessions": 85,
-    "engagedSessions": 44
+    "sessions": 88,
+    "engagedSessions": 46
    },
    {
     "sessionSource": "m.facebook.com",
@@ -3857,8 +3889,14 @@
    {
     "sessionSource": "bing",
     "sessionMedium": "organic",
-    "sessions": 9,
-    "engagedSessions": 9
+    "sessions": 10,
+    "engagedSessions": 10
+   },
+   {
+    "sessionSource": "(not set)",
+    "sessionMedium": "(not set)",
+    "sessions": 4,
+    "engagedSessions": 0
    },
    {
     "sessionSource": "t.co",
@@ -3867,8 +3905,8 @@
     "engagedSessions": 1
    },
    {
-    "sessionSource": "(not set)",
-    "sessionMedium": "(not set)",
+    "sessionSource": "instagram",
+    "sessionMedium": "social",
     "sessions": 3,
     "engagedSessions": 0
    },
@@ -3877,12 +3915,6 @@
     "sessionMedium": "ai-assistant",
     "sessions": 2,
     "engagedSessions": 2
-   },
-   {
-    "sessionSource": "instagram",
-    "sessionMedium": "social",
-    "sessions": 2,
-    "engagedSessions": 0
    },
    {
     "sessionSource": "duckduckgo",
@@ -3895,18 +3927,24 @@
     "sessionMedium": "social",
     "sessions": 1,
     "engagedSessions": 1
+   },
+   {
+    "sessionSource": "openai",
+    "sessionMedium": "organic",
+    "sessions": 1,
+    "engagedSessions": 0
    }
   ],
   "devices": [
    {
     "deviceCategory": "desktop",
-    "sessions": 672,
-    "engagementRate": 0.2068
+    "sessions": 683,
+    "engagementRate": 0.2079
    },
    {
     "deviceCategory": "mobile",
-    "sessions": 298,
-    "engagementRate": 0.3255
+    "sessions": 304,
+    "engagementRate": 0.3257
    },
    {
     "deviceCategory": "smart tv",
@@ -3922,11 +3960,11 @@
   "countries": [
    {
     "country": "United States",
-    "activeUsers": 597
+    "activeUsers": 604
    },
    {
     "country": "Japan",
-    "activeUsers": 121
+    "activeUsers": 125
    },
    {
     "country": "Sweden",
@@ -4004,11 +4042,11 @@
   "browser_languages": [
    {
     "language": "English",
-    "activeUsers": 745
+    "activeUsers": 754
    },
    {
     "language": "Japanese",
-    "activeUsers": 108
+    "activeUsers": 113
    },
    {
     "language": "German",
@@ -4086,27 +4124,27 @@
   "events": [
    {
     "eventName": "page_view",
-    "eventCount": 1386
+    "eventCount": 1410
    },
    {
     "eventName": "session_start",
-    "eventCount": 983
+    "eventCount": 999
    },
    {
     "eventName": "first_visit",
-    "eventCount": 905
+    "eventCount": 919
    },
    {
     "eventName": "user_engagement",
-    "eventCount": 553
+    "eventCount": 566
    },
    {
     "eventName": "scroll",
-    "eventCount": 262
+    "eventCount": 268
    },
    {
     "eventName": "click",
-    "eventCount": 49
+    "eventCount": 50
    },
    {
     "eventName": "apply_click",
@@ -4114,7 +4152,7 @@
    },
    {
     "eventName": "cta_click",
-    "eventCount": 10
+    "eventCount": 11
    },
    {
     "eventName": "file_download",
@@ -4176,6 +4214,13 @@
     "position": 1
    },
    {
+    "query": "data entry jobs",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
     "query": "driving age japan",
     "clicks": 0,
     "impressions": 1,
@@ -4192,9 +4237,16 @@
    {
     "query": "ec倉庫 外国人",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 13,
     "ctr": 0,
-    "position": 11.5
+    "position": 9.3
+   },
+   {
+    "query": "fix job insurance",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 26
    },
    {
     "query": "full time",
@@ -4206,7 +4258,7 @@
    {
     "query": "full time jobs near me",
     "clicks": 0,
-    "impressions": 43,
+    "impressions": 51,
     "ctr": 0,
     "position": 2.5
    },
@@ -4332,14 +4384,14 @@
    {
     "query": "nursing jobs",
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 11,
     "ctr": 0,
-    "position": 1
+    "position": 1.8
    },
    {
     "query": "part time jobs near me",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 4,
     "ctr": 0,
     "position": 1
    },
@@ -4654,9 +4706,9 @@
    {
     "query": "ヴィクスト 北海道 枝幸郡枝幸町 幸町 181 hokkaido",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 5,
     "ctr": 0,
-    "position": 2.8
+    "position": 3.4
    },
    {
     "query": "下新川郡朝日町 看護師求人",
@@ -4689,23 +4741,23 @@
    {
     "query": "倉庫 外国人",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 12,
     "ctr": 0,
-    "position": 27.5
+    "position": 18.2
    },
    {
     "query": "倉庫 外国人 在留資格",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 9,
     "ctr": 0,
-    "position": 36.8
+    "position": 23.2
    },
    {
     "query": "倉庫 外国人 採用",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 11,
     "ctr": 0,
-    "position": 25
+    "position": 17.9
    },
    {
     "query": "入善 求人",
@@ -4734,6 +4786,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 18
+   },
+   {
+    "query": "入管 年末年始 2027",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 19
    },
    {
     "query": "内田鉄工",
@@ -4771,6 +4830,13 @@
     "position": 19
    },
    {
+    "query": "南砺 女性 求人",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
     "query": "南砺 市 求人",
     "clicks": 0,
     "impressions": 1,
@@ -4792,6 +4858,13 @@
     "position": 1.9
    },
    {
+    "query": "土木 富山 求人",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 52
+   },
+   {
     "query": "在留カード 就労不可 28時間以内",
     "clicks": 0,
     "impressions": 1,
@@ -4808,16 +4881,16 @@
    {
     "query": "外国人 物流ドライバー",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 8,
     "ctr": 0,
-    "position": 5.2
+    "position": 4.9
    },
    {
     "query": "外国人ドライバー 特定技能 物流",
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 10,
     "ctr": 0,
-    "position": 7.3
+    "position": 7
    },
    {
     "query": "宮木電機製作所",
@@ -4829,7 +4902,7 @@
    {
     "query": "富山 お仕事",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
     "position": 4
    },
@@ -4839,6 +4912,27 @@
     "impressions": 1,
     "ctr": 0,
     "position": 5
+   },
+   {
+    "query": "富山 ライン作業 求人",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 45
+   },
+   {
+    "query": "富山 仕事",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "query": "富山 募集",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
    },
    {
     "query": "富山 就職",
@@ -4862,6 +4956,13 @@
     "position": 8.5
    },
    {
+    "query": "富山 求人情報",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
     "query": "富山 自転車 ヘルメット 補助金",
     "clicks": 0,
     "impressions": 1,
@@ -4878,23 +4979,30 @@
    {
     "query": "富山市 ハローワーク 求人",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
     "position": 5
    },
    {
     "query": "富山市 仕事",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 8,
     "ctr": 0,
-    "position": 5.4
+    "position": 6.1
+   },
+   {
+    "query": "富山市 仕事探し",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
    },
    {
     "query": "富山市 募集",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 6.7
+    "position": 5.5
    },
    {
     "query": "富山市 土木 求人",
@@ -4913,9 +5021,9 @@
    {
     "query": "富山市 求人",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 3,
     "ctr": 0,
-    "position": 3
+    "position": 28.3
    },
    {
     "query": "富山市 求人情報",
@@ -4932,11 +5040,18 @@
     "position": 11
    },
    {
+    "query": "富山市ハローワーク求人情報",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 15
+   },
+   {
     "query": "富山市役所 年末年始 2026",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 6,
     "ctr": 0,
-    "position": 6.5
+    "position": 6.7
    },
    {
     "query": "富山県 外国人 採用",
@@ -4962,9 +5077,9 @@
    {
     "query": "富山県 魚津市 求人",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 5
+    "position": 6
    },
    {
     "query": "富山県射水市 溶接 求人",
@@ -4974,11 +5089,18 @@
     "position": 47
    },
    {
-    "query": "射水 万葉 苑 求人",
+    "query": "富山西郵便局",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 3
+    "position": 13
+   },
+   {
+    "query": "射水 万葉 苑 求人",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 3.3
    },
    {
     "query": "射水 市 求人",
@@ -5025,16 +5147,16 @@
    {
     "query": "射水市 求人",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 7,
     "ctr": 0,
-    "position": 25.5
+    "position": 22.7
    },
    {
     "query": "射水市 求人情報",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 7
+    "position": 8
    },
    {
     "query": "小矢部 バイト",
@@ -5042,6 +5164,13 @@
     "impressions": 2,
     "ctr": 0,
     "position": 30
+   },
+   {
+    "query": "小矢部 女性 求人",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 3
    },
    {
     "query": "小矢部 求人",
@@ -5053,9 +5182,9 @@
    {
     "query": "小矢部市 求人",
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 8,
     "ctr": 0,
-    "position": 38.3
+    "position": 39.4
    },
    {
     "query": "就業規則 賞与 記載なし",
@@ -5084,97 +5213,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 42
-   },
-   {
-    "query": "山口技研 富山",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 34
-   },
-   {
-    "query": "川村産業所",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 6
-   },
-   {
-    "query": "市役所 転居届",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 10.5
-   },
-   {
-    "query": "年末 調整 外国 人",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 11
-   },
-   {
-    "query": "年末調整 外国人",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 2
-   },
-   {
-    "query": "年末調整 外国人 扶養",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "query": "年末調整 海外扶養親族",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 10
-   },
-   {
-    "query": "扶養家族 海外送金",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 5.3
-   },
-   {
-    "query": "技能実習 倉庫",
-    "clicks": 0,
-    "impressions": 6,
-    "ctr": 0,
-    "position": 17
-   },
-   {
-    "query": "技能実習生 年末調整",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 4
-   },
-   {
-    "query": "旅館 の 仕事 内容",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 76
-   },
-   {
-    "query": "日本ソフテック 転職",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 1
-   },
-   {
-    "query": "日本ビルサービス 求人",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 10
    }
   ],
   "search_pages": [
@@ -5200,6 +5238,13 @@
     "position": 10.7
    },
    {
+    "page": "https://liveworktoyama.com/ja/employers/c-97a47d8e2e/",
+    "clicks": 2,
+    "impressions": 7,
+    "ctr": 0.2857,
+    "position": 6.4
+   },
+   {
     "page": "https://liveworktoyama.com/business/",
     "clicks": 1,
     "impressions": 3,
@@ -5214,11 +5259,18 @@
     "position": 2
    },
    {
+    "page": "https://liveworktoyama.com/en/guides/driving-license/",
+    "clicks": 1,
+    "impressions": 10,
+    "ctr": 0.1,
+    "position": 52.9
+   },
+   {
     "page": "https://liveworktoyama.com/en/guides/garbage-sorting/",
     "clicks": 1,
-    "impressions": 20,
-    "ctr": 0.05,
-    "position": 7.4
+    "impressions": 23,
+    "ctr": 0.0435,
+    "position": 6.6
    },
    {
     "page": "https://liveworktoyama.com/en/guides/learning-japanese/",
@@ -5244,16 +5296,23 @@
    {
     "page": "https://liveworktoyama.com/en/news/2026-12-07-new-year-holiday-closures/",
     "clicks": 1,
-    "impressions": 25,
-    "ctr": 0.04,
-    "position": 8.2
+    "impressions": 26,
+    "ctr": 0.0385,
+    "position": 8.0
    },
    {
     "page": "https://liveworktoyama.com/en/news/2026-12-10-ssw-snow-removal-plan/",
     "clicks": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 5.8
+    "impressions": 6,
+    "ctr": 0.1667,
+    "position": 5
+   },
+   {
+    "page": "https://liveworktoyama.com/id/employers/c-aeaceaba4a/",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr": 1,
+    "position": 3
    },
    {
     "page": "https://liveworktoyama.com/id/guides/learning-japanese/",
@@ -5265,16 +5324,16 @@
    {
     "page": "https://liveworktoyama.com/id/guides/working-in-restaurants/",
     "clicks": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 7.2
+    "impressions": 9,
+    "ctr": 0.1111,
+    "position": 6.7
    },
    {
     "page": "https://liveworktoyama.com/id/news/2026-12-07-new-year-holiday-closures/",
     "clicks": 1,
-    "impressions": 75,
-    "ctr": 0.0133,
-    "position": 5.3
+    "impressions": 88,
+    "ctr": 0.0114,
+    "position": 5.1
    },
    {
     "page": "https://liveworktoyama.com/id/news/2026-12-09-toyama-city-new-year-garbage/",
@@ -5286,9 +5345,9 @@
    {
     "page": "https://liveworktoyama.com/ja/",
     "clicks": 1,
-    "impressions": 5,
-    "ctr": 0.2,
-    "position": 14.6
+    "impressions": 7,
+    "ctr": 0.1429,
+    "position": 19
    },
    {
     "page": "https://liveworktoyama.com/ja/employers/c-08dbf25067/",
@@ -5319,6 +5378,13 @@
     "position": 7
    },
    {
+    "page": "https://liveworktoyama.com/ja/employers/c-3f32ae706a/",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr": 1,
+    "position": 9
+   },
+   {
     "page": "https://liveworktoyama.com/ja/employers/c-4b7aecc534/",
     "clicks": 1,
     "impressions": 1,
@@ -5328,9 +5394,9 @@
    {
     "page": "https://liveworktoyama.com/ja/employers/c-57a8aa6ed2/",
     "clicks": 1,
-    "impressions": 1,
-    "ctr": 1,
-    "position": 16
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 13
    },
    {
     "page": "https://liveworktoyama.com/ja/employers/c-631af12eed/",
@@ -5345,13 +5411,6 @@
     "impressions": 3,
     "ctr": 0.3333,
     "position": 5.7
-   },
-   {
-    "page": "https://liveworktoyama.com/ja/employers/c-97a47d8e2e/",
-    "clicks": 1,
-    "impressions": 6,
-    "ctr": 0.1667,
-    "position": 5
    },
    {
     "page": "https://liveworktoyama.com/ja/employers/c-b96377b2f0/",
@@ -5380,6 +5439,13 @@
     "impressions": 2,
     "ctr": 0.5,
     "position": 3
+   },
+   {
+    "page": "https://liveworktoyama.com/ja/employers/c-e1f4013557/",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr": 1,
+    "position": 1
    },
    {
     "page": "https://liveworktoyama.com/ja/employers/c-e652bc44c2/",
@@ -5419,9 +5485,9 @@
    {
     "page": "https://liveworktoyama.com/vi/news/2026-12-07-new-year-holiday-closures/",
     "clicks": 1,
-    "impressions": 62,
-    "ctr": 0.0161,
-    "position": 5.2
+    "impressions": 79,
+    "ctr": 0.0127,
+    "position": 5.4
    },
    {
     "page": "https://liveworktoyama.com/vi/news/2026-12-08-winter-electricity-gas-discount/",
@@ -5454,9 +5520,9 @@
    {
     "page": "https://liveworktoyama.com/business/column/2026-12-07-hiring-international-students-part-time/",
     "clicks": 0,
-    "impressions": 12,
+    "impressions": 15,
     "ctr": 0,
-    "position": 11.2
+    "position": 9.9
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/",
@@ -5482,9 +5548,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-0f589925b3/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0,
-    "position": 10.3
+    "position": 10.4
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-104442f84b/",
@@ -5506,6 +5572,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 42
+   },
+   {
+    "page": "https://liveworktoyama.com/easy/employers/c-23ffd13eae/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-269b5db68c/",
@@ -5578,6 +5651,13 @@
     "position": 24
    },
    {
+    "page": "https://liveworktoyama.com/easy/employers/c-62d27d10f2/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 29
+   },
+   {
     "page": "https://liveworktoyama.com/easy/employers/c-6bcb014583/",
     "clicks": 0,
     "impressions": 1,
@@ -5587,9 +5667,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-6fde8dfdeb/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 34.3
+    "position": 30.5
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-702a5112d4/",
@@ -5643,9 +5723,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-a7815366d9/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 5,
     "ctr": 0,
-    "position": 2.8
+    "position": 3.4
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-af304191dc/",
@@ -5657,9 +5737,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-c05278879e/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 6
+    "position": 5.5
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-c0ab26d9e7/",
@@ -5674,6 +5754,13 @@
     "impressions": 2,
     "ctr": 0,
     "position": 35
+   },
+   {
+    "page": "https://liveworktoyama.com/easy/employers/c-c2530d3e24/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-c4b2fcc7af/",
@@ -5711,6 +5798,13 @@
     "position": 9
    },
    {
+    "page": "https://liveworktoyama.com/easy/employers/c-ec658db727/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
     "page": "https://liveworktoyama.com/easy/employers/c-ec89655430/",
     "clicks": 0,
     "impressions": 2,
@@ -5727,9 +5821,9 @@
    {
     "page": "https://liveworktoyama.com/easy/employers/c-f65f644ed9/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 3
+    "position": 7
    },
    {
     "page": "https://liveworktoyama.com/easy/employers/c-f93edfbe6f/",
@@ -5811,9 +5905,16 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-0070171544/",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0,
-    "position": 6.6
+    "position": 6.8
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-01632a9612/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-01b373731c/",
@@ -5825,30 +5926,30 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-02583b0bba/",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 9,
     "ctr": 0,
-    "position": 7.2
+    "position": 6.8
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-02d5266cf8/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 1
+    "position": 3.5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-02d9a6f3ad/",
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 13,
     "ctr": 0,
     "position": 6
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0435f9c84e/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 1
+    "position": 4
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-044060b3f4/",
@@ -5888,16 +5989,23 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-09a09e9123/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 7
+    "position": 8.5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0a000fde76/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0,
     "position": 5
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-0b27221d19/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 2
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0b299b57c6/",
@@ -5905,6 +6013,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 5
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-0bb290f6d5/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 2
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0bbe539516/",
@@ -5916,16 +6031,23 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-0bf5673704/",
     "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7.5
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-0efa7bf7b0/",
+    "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 6
+    "position": 3
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0f0f6c5a63/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 8
+    "position": 7
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-0f63830f90/",
@@ -5933,6 +6055,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 5
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-11e67e8368/",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 4
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-12811c3cf1/",
@@ -5944,9 +6073,9 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-129be903cc/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 4,
     "ctr": 0,
-    "position": 10
+    "position": 7
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-14443a50de/",
@@ -5958,9 +6087,9 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-151302662b/",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 8,
     "ctr": 0,
-    "position": 5.3
+    "position": 5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-15191f8e54/",
@@ -5972,9 +6101,16 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-15ba7e5f59/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 5,
     "ctr": 0,
-    "position": 8.3
+    "position": 8
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-16f2e96f04/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-173566ba63/",
@@ -6000,16 +6136,23 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-2099c5befd/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 3,
     "ctr": 0,
-    "position": 2
+    "position": 4.3
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-22fb625b10/",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 6
+    "position": 6.2
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-234a2f7a09/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-234cf19bca/",
@@ -6019,11 +6162,18 @@
     "position": 7.1
    },
    {
+    "page": "https://liveworktoyama.com/en/employers/c-23ffd13eae/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
     "page": "https://liveworktoyama.com/en/employers/c-2544c1e966/",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 7,
     "ctr": 0,
-    "position": 6.7
+    "position": 6.9
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-25cd144e50/",
@@ -6035,9 +6185,23 @@
    {
     "page": "https://liveworktoyama.com/en/employers/c-268eeea93b/",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 4,
     "ctr": 0,
-    "position": 9
+    "position": 6
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-269b5db68c/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-26be617663/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2706cb24bf/",
@@ -6054,11 +6218,18 @@
     "position": 25.8
    },
    {
-    "page": "https://liveworktoyama.com/en/employers/c-27eaab5f68/",
+    "page": "https://liveworktoyama.com/en/employers/c-27d242ff8b/",
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 8
+    "position": 7
+   },
+   {
+    "page": "https://liveworktoyama.com/en/employers/c-27eaab5f68/",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 6.8
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2839185e58/",
@@ -6068,189 +6239,56 @@
     "position": 10
    },
    {
+    "page": "https://liveworktoyama.com/en/employers/c-2a88628443/",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
     "page": "https://liveworktoyama.com/en/employers/c-2ab0b9962e/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 6,
     "ctr": 0,
-    "position": 3.8
+    "position": 4.7
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2ab12757bc/",
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 5,
     "ctr": 0,
-    "position": 8.2
+    "position": 7.4
    },
    {
     "page": "https://liveworktoyama.com/en/employers/c-2b09ad5b25/",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 8,
     "ctr": 0,
     "position": 5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-2b4f32568d/",
-    "clicks": 0,
-    "impressions": 6,
-    "ctr": 0,
-    "position": 7
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-2b693e270a/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 1
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-2bede87f40/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-2cc105a05b/",
-    "clicks": 0,
-    "impressions": 4,
-    "ctr": 0,
-    "position": 6
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-2e20f66012/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 7
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-2ebb2ef318/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 33.5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-2ec2a91242/",
-    "clicks": 0,
-    "impressions": 3,
-    "ctr": 0,
-    "position": 5.3
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-30e023879b/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 4
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-314bf56878/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 7.5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3325f82d02/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 3
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-349745d9f0/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 9
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-34f6981b48/",
-    "clicks": 0,
-    "impressions": 4,
-    "ctr": 0,
-    "position": 5.5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3573c92880/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 7
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-358da42570/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 3
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-360925f0be/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-36ba3c3013/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 11
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-39b41a1ec1/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 9
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-39f323cf18/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 9
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3a21bc7e8e/",
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 5.5
-   },
-   {
-    "page": "https://liveworktoyama.com/en/employers/c-3b1d2025fb/",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 4
    }
   ],
   "hint_low_ctr": [
    {
     "page": "https://liveworktoyama.com/id/news/2026-12-07-new-year-holiday-closures/",
     "clicks": 1,
-    "impressions": 75,
-    "ctr": 0.0133,
-    "position": 5.3
+    "impressions": 88,
+    "ctr": 0.0114,
+    "position": 5.1
    },
    {
     "page": "https://liveworktoyama.com/vi/news/2026-12-07-new-year-holiday-closures/",
     "clicks": 1,
-    "impressions": 62,
-    "ctr": 0.0161,
-    "position": 5.2
+    "impressions": 79,
+    "ctr": 0.0127,
+    "position": 5.4
    }
   ],
   "hint_low_engagement": [
    {
     "landingPage": "/en",
-    "sessions": 106,
-    "engagementRate": 0.0566,
-    "averageSessionDuration": 1.1413
+    "sessions": 111,
+    "engagementRate": 0.0541,
+    "averageSessionDuration": 1.0898
    },
    {
     "landingPage": "/en/employers/c-dcba61a107",
@@ -6396,15 +6434,21 @@
   {
    "date": "2026-12-16",
    "activeUsers": 91,
-   "sessions": 91,
+   "sessions": 92,
    "screenPageViews": 108
+  },
+  {
+   "date": "2026-12-17",
+   "activeUsers": 15,
+   "sessions": 16,
+   "screenPageViews": 24
   }
  ],
  "sitemaps": [
   {
    "path": "https://liveworktoyama.com/sitemap.xml",
    "lastSubmitted": "2026-11-26T03:27:02.787Z",
-   "lastDownloaded": "2026-12-16T17:12:07.015Z",
+   "lastDownloaded": "2026-12-17T17:17:01.385Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0"
