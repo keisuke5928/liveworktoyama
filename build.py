@@ -505,12 +505,26 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
             # all 0-second visits from the US (2026-12-06). Real Facebook-app readers come with a mobile user agent.
             "var ua=navigator.userAgent||'',ref=document.referrer||'';"
             "if(navigator.webdriver||(/m\\.facebook\\.com/.test(ref)&&!/Mobi|Android|iPhone|iPad|FBAN|FBAV|Instagram/.test(ua)))return;"
-            f"var go=function(){{gtag('config','{gid}',o)}};if(document.visibilityState==='visible')go();"
-            "else{var h=function(){if(document.visibilityState==='visible'){document.removeEventListener('visibilitychange',h);go()}};"
-            "document.addEventListener('visibilitychange',h)}})();")
+            # Bot filter (2026-12-17 owner: "ボット対策もしておいて"): from 12/11 most new visits were US desktop
+            # "direct" visits to employer pages that left after 0 seconds. Skip known bot/headless user agents and
+            # browsers with no languages, and send the first hit only after a sign of a person: a tap, click, key,
+            # scroll or mouse move, or the page staying visible for 5 seconds.
+            "if(/bot|crawl|spider|slurp|headless|lighthouse|phantom|puppeteer|playwright|python|curl|wget|scrapy/i.test(ua)"
+            "||!(navigator.languages&&navigator.languages.length))return;"
+            f"var sent=0,t,ev=['pointerdown','keydown','scroll','touchstart','wheel','mousemove'],"
+            f"go=function(){{if(sent)return;sent=1;clearTimeout(t);ev.forEach(function(e){{removeEventListener(e,go,true)}});"
+            f"document.removeEventListener('visibilitychange',v);gtag('config','{gid}',o);"
+            f"var sc=document.createElement('script');sc.async=true;sc.src='https://www.googletagmanager.com/{loader}?id={gid}';"
+            "document.head.appendChild(sc)},"
+            "arm=function(){clearTimeout(t);if(document.visibilityState==='visible')t=setTimeout(go,5000)},"
+            "v=function(){arm()};"
+            "ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});"
+            "document.addEventListener('visibilitychange',v);arm()})();")
         lines.append(
-            f'<script async src="https://www.googletagmanager.com/{loader}?id={gid}"></script>\n'
-            f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());{config}</script>"
+            # gtag.js sends a page_view as soon as it loads, even with no 'config' call (seen 2026-12-17), so it is
+            # loaded only after the bot checks pass (see go() above). For a GTM- container it loads at once.
+            (f'<script async src="https://www.googletagmanager.com/{loader}?id={gid}"></script>\n' if gid.startswith("GTM-") else "")
+            + f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());{config}</script>"
         )
     for ld in jsonld:
         data = json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
