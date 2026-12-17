@@ -36,7 +36,7 @@ Sau khi nghỉ việc, có nhiều thủ tục có hạn chót. Dù đã có vi�
 
 ## Phiếu khấu trừ thuế tại nguồn dùng để làm gì?
 1. Nếu vào công ty mới trong cùng năm, hãy nộp cho công ty mới. Thuế sẽ được tính lại khi quyết toán cuối năm.
-2. Nếu trong năm đó không vào công ty mới, hoặc không được quyết toán cuối năm, năm sau hãy tự khai thuế (thường từ 16/2 đến 15/3). Có thể được hoàn lại một phần thuế.
+2. Nếu trong năm đó không vào công ty mới, hoặc không được quyết toán cuối năm, năm sau hãy tự khai thuế (thường từ 16/2 đến 15/3). Có thể được hoàn lại một phần thuế. Xem "[Có cần khai thuế không?](/vi/guides/tax-return/)".
 
 ## Ở Toyama hỏi ở đâu?
 1. Hello Work Toyama: 45 Okudashinmachi, thành phố Toyama. Điện thoại 076-431-8609.
