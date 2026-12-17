@@ -605,29 +605,21 @@ def build_home(lang):
             f'<button class="btn hwide" type="submit">{esc(t(lang, "home_find_btn"))}</button></div>'
             f'<div class="hfind-links"><a href="/{lang}/jobs/search/">{esc(t(lang, "home_find_all"))}</a>'
             f'<a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))}</a></div></form>')
-    language_links = "".join(
-        f'<a href="/{l}/" lang="{UI[l]["html_lang"]}" data-lang="{l}"'
-        + (' aria-current="true"' if l == lang else "")
-        + f'>{esc(UI[l]["lang_name"])}</a>' for l in LANGS
-    )
     heading = esc(t(lang, "home_h1"))
     if lang == "ja":
         heading = heading.replace("、", "、<wbr>", 1)
     body = band(
         f'<div class="hero2"><div class="hero-intro"><p class="kicker">{esc(t(lang, "home_kicker"))}</p>'
-        f'<p class="hlangs hlangs-top"><span class="hl-label">{esc(t(lang, "home_langs"))}</span>{language_links}'
-        '<a href="/my/" lang="my" data-cta="lang_my">မြန်မာ</a></p>'
         f'<h1>{heading}</h1><p class="lead">{esc(t(lang, "home_lead"))}</p>'
         + (f'<p class="hlatest"><span class="tag">{esc(t(lang, "home_news"))}</span> '
            f'<a href="/{lang}/news/{NEWS[0]["slug"]}/" data-cta="home_latest">{esc(news_title(NEWS[0], lang))}</a></p>' if NEWS else "") +
         f'<div class="btns home-actions"><a class="btn sm home-help" href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a>'
         f'<a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a>'
         f'<a class="home-job-jump" href="#home-search-title">{esc(t(lang, "home_jobs_jump"))} <span aria-hidden="true">↓</span></a></div></div>'
+        # 2026-12-17 owner: "the UI is cluttered". Languages are in the header switch and menu, and guides, news and
+        # students are in the menu, so the hero keeps only the newcomer guide here.
         f'{find}<div class="hero-links"><div class="btns">'
-        f'<a class="btn ghost" href="/{lang}/guides/first-steps-in-toyama/">{esc(t(lang, "home_new_resident"))}</a>'
-        f'<a class="btn ghost" href="/{lang}/guides/">{esc(t(lang, "nav_guides"))}</a>'
-        f'<a class="btn ghost" href="/{lang}/news/">{esc(t(lang, "nav_news"))}</a>'
-        f'<a class="btn ghost" href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></div></div>'
+        f'<a class="btn ghost" href="/{lang}/guides/first-steps-in-toyama/">{esc(t(lang, "home_new_resident"))}</a></div></div>'
         + (f'<div class="hero-map"><h2 class="maph">{esc(t(lang, "home_map_h"))}</h2><p class="note">{esc(t(lang, "home_map_lead"))} {esc(t(lang, "map_jobs_note"))}</p>'
            f'{town_map(lang)}<div class="chips tchips">{town_chips(lang)}</div></div>' if TOWN_MAP else "")
         + '</div>',
@@ -666,7 +658,6 @@ def build_home(lang):
         cc = Counter(j.get("category", "other") for j in allj)
         pt_n = sum(1 for j in allj if j.get("employment") == "part_time")
         cats = "".join(f'<a class="chip" href="/{lang}/jobs/search/?cat={c}">{esc(t(lang, "job_cat_" + c))} <span>{n}</span></a>' for c, n in cc.most_common())
-        cities = "".join(f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))} <span>{len(all_jobs_in(r))}</span></a>' for r in REGION_ORDER if all_jobs_in(r))
         week = (TODAY_JST - datetime.timedelta(days=7)).isoformat()
         new_n = sum(1 for j in allj if (j.get("published") or j.get("first_listed") or "") >= week)
         feat = ""
@@ -679,17 +670,15 @@ def build_home(lang):
                      + (f'<span class="note why">{esc(t(lang, "job_why"))} {esc(pick(x["why"], lang))}</span>' if x.get("why") else "") + '</a>')
         jobs = (f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_jobs"))}</h2><a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))} →</a></div>'
                 f'<h3>{esc(t(lang, "home_by_cat"))}</h3><div class="chips">{cats}</div>'
-                + industry_links(lang) +
-                f'<h3>{esc(t(lang, "home_by_city"))}</h3><div class="chips">{cities}</div>'
                 f'<div class="btns"><a class="btn sm" href="/{lang}/jobs/search/?new=1">{esc(t(lang, "home_new_jobs", n=new_n))}</a>'
                 f'<a class="btn sm ghost" href="/{lang}/jobs/search/?emp=part_time">{esc(t(lang, "home_parttime"))} ({pt_n})</a></div>'
                 f'<p class="note">{esc(t(lang, "home_parttime_note"))} <a href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></p>'
                 + (f'<h3>{esc(t(lang, "home_featured"))}</h3><div class="ngrid">{feat}</div>' if feat else "")
                 + f'<p class="note">{esc(t(lang, "jobs_note"))}</p>')
         body += "\n" + band(jobs)
-    # 5. All life guides as tiles
+    # 5. The first life guides as tiles (all of them made the page very long on phones); the rest are one tap away
     tiles = ""
-    for g in GUIDES:
+    for g in GUIDES[:8]:
         d = g["lang"].get(lang) or g["lang"]["en"]
         tiles += f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/"><b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><div class="ggrid">{tiles}</div>', cls="tint")
@@ -1567,11 +1556,12 @@ def build_jobs(lang):
                 + (f'<a class="btn ghost" href="/{lang}/employers/">{esc(t(lang, "employers_link"))}</a>' if EMPLOYERS or COMPANIES else "") + "</div>")
     inner = ""
     if total:
+        # Town buttons (a 15-line list was long on phones; 2026-12-17)
         links = "".join(
-            f'<li><a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))}</a> ({len(all_jobs_in(r))})</li>'
+            f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))} <span>{len(all_jobs_in(r))}</span></a>'
             for r in REGION_ORDER if all_jobs_in(r))
         inner += (f'<div><h2>{esc(t(lang, "jobs_by_city"))}</h2><p class="note">{esc(t(lang, "jobs_total", n=total))}</p>'
-                  f'<ul class="cols">{links}</ul><p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}</div>')
+                  f'<div class="chips">{links}</div><p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}</div>')
         if JOBS:
             inner += f'<div class="sect"><h2>{esc(t(lang, "jobs_featured"))}</h2><div class="newslist">' + "".join(job_card(j, lang) for j in JOBS) + "</div></div>"
     else:

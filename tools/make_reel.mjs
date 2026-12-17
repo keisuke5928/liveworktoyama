@@ -22,6 +22,14 @@ const NEWS = path.join(ROOT, 'content/news');
 const OUT = path.join(ROOT, '_reels');
 const id = process.argv[2] || fs.readdirSync(NEWS).filter(d => fs.existsSync(path.join(NEWS, d, 'meta.json'))).sort().pop();
 const dir = path.join(NEWS, id);
+// Every post gets a photo no other article has used (2026-12-17 owner: the same photos kept coming back on SNS).
+// fetch_photo.py auto picks a new free photo from Wikimedia Commons when the article has none of its own.
+// If Wikimedia cannot be reached, the reel still gets made with the landscape pool below.
+try {
+  execFileSync('python3', [path.join(ROOT, 'tools/fetch_photo.py'), 'auto', id], { stdio: 'inherit', timeout: 15 * 60 * 1000 });
+} catch (e) {
+  console.warn(`no new photo for ${id} (${e.message.split('\n')[0]}); using the landscape pool`);
+}
 const meta = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8'));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const b64 = (f, type) => `data:${type};base64,` + fs.readFileSync(f).toString('base64');
