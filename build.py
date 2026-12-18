@@ -443,12 +443,20 @@ def share_block(lang, path, title):
     )
 
 
+SOCIAL_LABELS = {"facebook": "Facebook", "instagram": "Instagram", "line": "LINE", "whatsapp": "WhatsApp", "tiktok": "TikTok"}
+FOLLOW_KEYS = ("facebook", "line", "whatsapp", "instagram")  # channels that reach readers again (2026-12-18: LINE / WhatsApp channel show up once their URL is in site.json)
+
+
+def social_label(k):
+    return SOCIAL_LABELS.get(k, k.capitalize())
+
+
 def follow_links(lang):
-    """Follow buttons for our Facebook Page and Instagram (2026-12-13: both had 0 followers; readers come mostly from Facebook)."""
-    social = [(k, u) for k, u in SITE.get("social", {}).items() if web_url(u) and k in ("facebook", "instagram")]
+    """Follow buttons for our channels (2026-12-13: Facebook and Instagram had 0 followers; readers come mostly from Facebook)."""
+    social = [(k, u) for k, u in SITE.get("social", {}).items() if web_url(u) and k in FOLLOW_KEYS]
     if not social:
         return ""
-    btns = "".join(f'<a class="btn sm ghost" href="{esc(u)}" target="_blank" rel="noopener" data-cta="follow_{k}">{esc(k.capitalize())}</a>' for k, u in social)
+    btns = "".join(f'<a class="btn sm ghost" href="{esc(u)}" target="_blank" rel="noopener" data-cta="follow_{k}">{esc(social_label(k))}</a>' for k, u in social)
     return f'<p class="follow-lead">{esc(t(lang, "follow_lead"))}</p><div class="btns">{btns}</div>'
 
 
@@ -464,7 +472,7 @@ def footer(lang):
         f'  <nav aria-label="Footer">{help_link}<a href="/about/" lang="ja">About / 掲載方針</a><a href="/business/" lang="ja">企業のみなさまへ</a>'
         f'<a href="/partners/" lang="ja">学校・自治体のみなさまへ</a>'
         '<a href="/my/" lang="my">မြန်မာ</a>'
-        + "".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(k.capitalize())}</a>' for k, u in SITE.get("social", {}).items() if web_url(u))
+        + "".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(social_label(k))}</a>' for k, u in SITE.get("social", {}).items() if web_url(u))
         + '</nav>\n'
         f'  <p class="note" style="margin:0;flex-basis:100%">{esc(t(nl, "footer_note"))} {esc(t(nl, "footer_note2"))}</p>\n'
         "</div></footer>\n"
@@ -714,7 +722,7 @@ def build_home(lang):
         tiles += f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/"><b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><div class="ggrid">{tiles}</div>', cls="tint")
     body += "\n" + band(f'<div class="card upd"><h2 class="sh">{esc(t(lang, "home_updates_h"))}</h2><p>{esc(t(lang, "home_updates"))}</p>'
-                         f'<div class="btns">' + "".join(f'<a class="btn sm" data-cta="social_{esc(k)}" href="{esc(u)}" rel="noopener" target="_blank">{esc(k.capitalize())}</a>' for k, u in SITE.get("social", {}).items() if web_url(u))
+                         f'<div class="btns">' + "".join(f'<a class="btn sm" data-cta="social_{esc(k)}" href="{esc(u)}" rel="noopener" target="_blank">{esc(social_label(k))}</a>' for k, u in SITE.get("social", {}).items() if web_url(u))
                          + f'<a class="btn sm ghost" href="/{lang}/feed.xml">{esc(t(lang, "home_rss"))}</a></div></div>')
     body += "\n" + band(f'<div class="rule"><p>{esc(t(lang, "disclaimer"))}</p></div>')
     ld = [
@@ -2216,6 +2224,7 @@ def main():
     build_ja_page("partners", "business")
     build_ja_page("yado-app", "business")
     build_ja_page("about", None)
+    build_ja_page("poster", None)
     build_root()
     build_myanmar()
     build_404()
