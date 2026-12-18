@@ -130,6 +130,8 @@ def main():
             if hit:
                 views[hit.group(1)] = views.get(hit.group(1), 0) + int(p["screenPageViews"])
         out["news_views_28d"] = dict(sorted(views.items(), key=lambda kv: -kv[1]))
+    else:
+        out["news_views_error"] = rows
     # Day-by-day numbers for the last 28 days (for the dashboard's trend line)
     daily = ga(s, prop, 28, ["date"], ["activeUsers", "sessions", "screenPageViews"], limit=60,
                order={"dimension": {"dimensionName": "date"}, "desc": False})
