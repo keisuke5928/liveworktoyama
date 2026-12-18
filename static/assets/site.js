@@ -204,3 +204,9 @@
     });
   }
 })();
+
+// Printable poster page (/poster/): the print button
+(function () {
+  var b = document.querySelector('button[data-print]');
+  if (b) b.addEventListener('click', function () { window.print(); });
+})();

@@ -352,3 +352,23 @@ footer nav a{min-height:44px}
 @media (max-width:600px){.tmap .lbl,.tmap .num,.tmap .sea{display:none}}
 @media (prefers-reduced-motion:reduce){.tmap .town path{transition:none}}
 .share .follow-lead{margin:18px 0 0}
+
+/* Printable poster (/poster/) 2026-12-18 */
+.poster{border:2px solid var(--line,#ccd);border-radius:12px;padding:24px;background:#fff;color:#111}
+.poster-brand{font-size:2rem;font-weight:700;margin:0;color:#00255f}
+.poster-sub{margin:0 0 16px;color:#037a50;font-weight:700}
+.poster-langs{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:10px}
+.poster-langs li{line-height:1.5}
+.poster-langs b{display:block;color:#00255f}
+.poster-qr{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:12px 0}
+.poster-qr img{width:220px;height:220px;background:#fff}
+.poster-qr p{margin:0;font-size:1.1rem;color:#111}
+.poster-note{font-size:.9rem;margin:12px 0 0;color:#333}
+@media print{
+  body:has(.poster) header,body:has(.poster) footer,body:has(.poster) .screen-only,body:has(.poster) .skip,body:has(.poster) .crumbs{display:none!important}
+  body:has(.poster){background:#fff}
+  .poster{border:0;padding:0;font-size:14pt}
+  .poster-brand{font-size:36pt}
+  .poster-qr img{width:70mm;height:70mm}
+  @page{size:A4 portrait;margin:15mm}
+}
