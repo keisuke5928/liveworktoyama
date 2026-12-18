@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
 LANGS = json.loads((ROOT / "content/site.json").read_text())["langs"]
 problems = []
-SAFE_SCHEMES = {"http", "https", "mailto", "tel"}
+SAFE_SCHEMES = {"http", "https", "mailto", "tel", "fb-messenger", "viber"}  # the last two: app share links (share_block)
 LEADING_URL_CHARS = "".join(map(chr, range(33)))
 URL_ATTRS = {"href", "src", "action", "formaction", "xlink:href"}
 

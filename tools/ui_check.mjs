@@ -391,19 +391,19 @@ try {
   const homeSearch = entryPage.locator('.hfind');
   const layout = await homeSearch.evaluate(form => {
     const rect = selector => form.querySelector(selector).getBoundingClientRect();
-    const city = rect('[name="city"]'), employment = rect('[name="emp"]');
-    const topics = document.querySelector('.hero-links').getBoundingClientRect();
-    return city.right <= employment.left && form.getBoundingClientRect().bottom <= topics.top &&
+    // 2026-12-18 home redesign: the home form has keyword, job type and city (no employment type)
+    const hero = document.querySelector('.hero3').getBoundingClientRect();
+    return rect('[name="city"]').width > 0 && hero.bottom <= form.getBoundingClientRect().top &&
       Array.from(form.querySelectorAll('input, select')).every(field => field.labels.length === 1);
   });
-  if (!layout) problems.push('homepage: mobile search must show labeled filters side by side before the topic links');
+  if (!layout) problems.push('homepage: the job search form must have labeled fields and come after the hero');
   await homeSearch.locator('[name="city"]').selectOption('toyama_city');
-  await homeSearch.locator('[name="emp"]').selectOption('part_time');
+  await homeSearch.locator('[name="cat"]').selectOption('other');
   await homeSearch.locator('button[type="submit"]').click();
   const results = entryPage.locator('#jresults article h3');
   await results.first().waitFor();
-  if (JSON.stringify(await results.allTextContents()) !== JSON.stringify(['Matching job'])) {
-    problems.push('job search: homepage must transfer both city and employment');
+  if (JSON.stringify((await results.allTextContents()).sort()) !== JSON.stringify(['Matching job', 'Other employment'])) {
+    problems.push('job search: homepage must transfer both city and job type');
   }
   const resultHeading = entryPage.getByRole('heading', { level: 2, name: 'Search results' });
   if (!await resultHeading.isVisible() ||
@@ -878,12 +878,16 @@ try {
     }
     const helpPath = `/${lang}/guides/help-in-your-language/`;
     await keyboardPage.goto(BASE + `/${lang}/`);
-    const newcomer = keyboardPage.locator(`.hero-links a[href="/${lang}/guides/first-steps-in-toyama/"]`);
-    if (!await newcomer.isVisible()) problems.push(`${lang}: the homepage must link to the newcomer guide near the main navigation`);
-    const help = keyboardPage.locator(`a.home-help[href="${helpPath}"]`);
+    if (!await keyboardPage.locator(`a[href="/${lang}/guides/first-steps-in-toyama/"]`).count()) {
+      problems.push(`${lang}: the homepage must link to the newcomer guide`);
+    }
+    const help = keyboardPage.locator(`.hero3 a[href="/${lang}/help/"]`);
     const beforeSearch = await help.evaluate(link =>
       link.getBoundingClientRect().bottom < document.querySelector('.hfind').getBoundingClientRect().top);
-    if (!beforeSearch) problems.push(`${lang}: home help should appear before the search form on mobile`);
+    if (!beforeSearch) problems.push(`${lang}: the help button should appear before the job search form on mobile`);
+    for (const cat of ['sick', 'accident', 'snow-disaster', 'work', 'housing', 'visa', 'money']) {
+      if (!await keyboardPage.locator(`a.hcat[href="/${lang}/help/${cat}/"]`).count()) problems.push(`${lang}: home must link to help/${cat}`);
+    }
     await keyboardPage.goto(BASE + `/${lang}/news/`);
     if (!await keyboardPage.locator(`footer a[href="${helpPath}"]`).isVisible()) {
       problems.push(`${lang}: news footer must link to help in the same language`);
@@ -959,25 +963,21 @@ try {
     }
   }
   await keyboardPage.goto(BASE + '/ja/');
-  const actions = keyboardPage.locator('.home-actions a');
-  if (await actions.count() !== 3 || !await actions.evaluateAll(links =>
+  // 2026-12-18 home redesign: two big buttons (jobs, help) visible without scrolling; the town map comes after the jobs section
+  const actions = keyboardPage.locator('.hero-btns a');
+  if (await actions.count() !== 2 || !await actions.evaluateAll(links =>
     links.every(link => link.getBoundingClientRect().bottom <= window.innerHeight))) {
-    problems.push('mobile homepage: all three entry points must be visible without scrolling');
+    problems.push('mobile homepage: the jobs and help buttons must be visible without scrolling');
   }
-  const hierarchy = await actions.evaluateAll(([support, search, jobs]) =>
-    getComputedStyle(support).backgroundColor !== getComputedStyle(search).backgroundColor &&
-    getComputedStyle(search).borderTopWidth !== '0px' &&
-    getComputedStyle(jobs).textDecorationLine.includes('underline') &&
-    // Design D (2026-12-11): the map replaces the top illustration; it must come after the three entry points
-    (document.querySelector('.scene, .hphoto')
-      ? document.querySelector('.scene, .hphoto').getBoundingClientRect().height <= 150
-      : document.querySelector('.hero-map').getBoundingClientRect().top >= jobs.getBoundingClientRect().bottom));
-  if (!hierarchy) problems.push('mobile homepage: support, search and job links need distinct styles and a compact illustration');
+  const hierarchy = await actions.evaluateAll(([jobs, help]) =>
+    getComputedStyle(jobs).backgroundColor !== getComputedStyle(help).backgroundColor &&
+    document.querySelector('.hero-map').getBoundingClientRect().top >= document.querySelector('.hfind').getBoundingClientRect().bottom);
+  if (!hierarchy) problems.push('mobile homepage: jobs and help buttons need distinct styles, and the map must come after the job search');
   await Promise.all([
-    keyboardPage.waitForURL(url => url.hash === '#home-search-title', { timeout: 5000 }),
+    keyboardPage.waitForURL(url => url.pathname === '/ja/help/', { timeout: 5000 }),
     actions.last().press('Enter'),
   ]);
-  await keyboardPage.locator('#home-search-title:focus').waitFor({ timeout: 5000 });
+  await keyboardPage.goto(BASE + '/ja/');
   const menu = keyboardPage.locator('details.mobile-nav');
   await menu.locator('summary').press('Enter');
   if (!await menu.locator('a[href="/ja/students/"]').isVisible() ||
