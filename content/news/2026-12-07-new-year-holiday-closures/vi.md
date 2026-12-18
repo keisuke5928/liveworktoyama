@@ -1,5 +1,5 @@
-title: Lịch nghỉ Tết 2026–2027 ở Nhật: tòa thị chính, xuất nhập cảnh nghỉ 29/12–3/1, ngân hàng nghỉ 31/12–3/1
-description: Ở Nhật, cơ quan nhà nước (tòa thị chính, cục xuất nhập cảnh…) nghỉ từ 29/12 đến 3/1. Ngân hàng nghỉ từ 31/12 đến 3/1. Những việc nên làm xong trước thứ Hai 28/12/2026 và cách rút tiền trong dịp nghỉ.
+title: Nghỉ Tết ở Nhật 2026: tòa thị chính, xuất nhập cảnh, ngân hàng nghỉ ngày nào?
+description: Tòa thị chính và cục xuất nhập cảnh nghỉ 29/12–3/1, ngân hàng nghỉ 31/12–3/1. Làm xong thủ tục trước thứ Hai 28/12/2026. Cách rút tiền dịp Tết, cho người nước ngoài ở Toyama và cả Nhật.
 image_alt: Hình minh họa giấy tờ và lịch trước dãy núi Tateyama
 ---
 +++ short
