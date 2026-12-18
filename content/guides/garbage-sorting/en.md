@@ -1,5 +1,5 @@
-title: Garbage sorting in Toyama: bags, collection days and rules in English
-description: How to sort garbage in Toyama City, Takaoka and other towns: which bag to use, collection days, large items, and the garbage guides and apps in English, Vietnamese and more.
+title: Garbage sorting in Toyama in English: which bag, which day, which rules
+description: How to sort garbage in Toyama City, Takaoka and other towns: which bag to buy, collection days, large items, and garbage guides and apps in English, Vietnamese and more.
 ---
 Garbage rules are one of the biggest causes of trouble with neighbors. Every city in Toyama has its own rules, bags and calendar.
 
