@@ -251,7 +251,7 @@ try {
   });
   for (const [sort, title] of [['new', 'Latest'], ['pay', 'Higher pay'], ['hol', 'More days off']]) {
     const previousRefreshes = await sortPage.evaluate(() => window.resultRefreshes);
-    await sortPage.locator('#jobsearch [name="sort"]').selectOption(sort);
+    await sortPage.locator('[name="sort"]').selectOption(sort);
     if (await titles.first().textContent() !== title) problems.push(`job search: ${sort} sort must compare all jobs`);
     if (await sortPage.evaluate(() => window.resultRefreshes) !== previousRefreshes + 1) {
       problems.push(`job search: changing sort to ${sort} must refresh results only once`);
@@ -286,6 +286,24 @@ try {
   await sortPage.close();
 }
 
+const chipPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  const job = { k: 'a', c: 'other', r: 'toyama_city', m: 'full_time', e: 'Example Company', u: 'https://example.com/jobs' };
+  await chipPage.route('**/data/jobs.json*', route => route.fulfill({ json: [
+    { ...job, id: 'with-housing', t: 'Housing job', hs: 1 }, { ...job, id: 'no-housing', t: 'Other job' },
+  ] }));
+  await chipPage.goto(BASE + '/en/jobs/search/?housing=1&bonus=1');
+  await chipPage.locator('#jactive .jx').first().waitFor();
+  if (!await chipPage.locator('#jmoreopts').evaluate(d => d.open)) problems.push('job search: More conditions must open when one of its conditions is set');
+  await chipPage.locator('#jactive .jx[data-k="bonus"]').click();
+  await chipPage.locator('#jactive .jx[data-k="housing"]').click();
+  await chipPage.waitForFunction(() => document.querySelectorAll('#jresults article').length === 2);
+  if (new URL(chipPage.url()).search || !await chipPage.locator('#jactive').isHidden()) problems.push('job search: removing condition chips must clear the conditions');
+} catch (error) {
+  problems.push(`job search chips: ${error.message}`);
+} finally {
+  await chipPage.close();
+}
 const moreJobsPage = await b.newPage({ viewport: { width: 375, height: 800 } });
 try {
   const jobs = Array.from({ length: 31 }, (_, i) => ({
@@ -389,10 +407,12 @@ try {
   }
   const resultHeading = entryPage.getByRole('heading', { level: 2, name: 'Search results' });
   if (!await resultHeading.isVisible() ||
-      !await resultHeading.evaluate(heading => heading.nextElementSibling?.id === 'jcount')) {
+      !await resultHeading.evaluate(heading => (heading.closest('.rhead') || heading).nextElementSibling?.id === 'jcount')) {
     problems.push('job search: a level-two heading must introduce the results before job titles');
   }
-  const jump = entryPage.getByRole('link', { name: 'Jump to results' });
+  await entryPage.evaluate(() => window.scrollTo(0, 0));
+  const jump = entryPage.locator('#jfloat');
+  await jump.waitFor();
   await jump.focus();
   await entryPage.keyboard.press('Enter');
   const jumpSucceeded = await entryPage.locator('#jcount').evaluate(target => {

@@ -372,3 +372,28 @@ footer nav a{min-height:44px}
   .poster-qr img{width:70mm;height:70mm}
   @page{size:A4 portrait;margin:15mm}
 }
+/* Job search, 2026-12-18: shorter form on phones, result header with sort, condition chips, floating button */
+.sform .srow.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:330px){.sform .srow.two{grid-template-columns:minmax(0,1fr)}}
+.sform fieldset.quick{border:0;padding:0;gap:8px}
+.sform fieldset.quick legend{padding:0 0 6px}
+.sform .quick .chk{border:1px solid var(--line);border-radius:22px;padding:0 12px 0 8px;font-size:14px;background:var(--card);cursor:pointer}
+.sform .quick .chk:has(input:checked){border-color:var(--bay);background:var(--bayf);font-weight:700}
+.moreopts{border-top:1px solid var(--line);padding-top:6px}
+.moreopts>summary{min-height:44px;display:flex;align-items:center;gap:6px;font-weight:700;cursor:pointer;color:var(--bay)}
+.moreopts[open]>summary{margin-bottom:10px}
+.moreopts .srow{margin-bottom:12px}
+.rhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 16px}
+.rhead h2{margin:0}
+.jsort{display:grid;gap:4px;font-weight:700;font-size:14.5px}
+.jsort select{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink)}
+.jcount{font-weight:700;font-size:17px;margin:12px 0 6px}
+.jactive{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
+.jactive .jx{min-height:44px;font:inherit;font-size:14.5px;cursor:pointer}
+.jactive .jx span{font-size:16px;color:var(--ink)}
+.jdet{margin:8px 0 0}
+.jdet>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:var(--bay);font-size:15px}
+.jfloat{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:30;box-shadow:0 6px 18px rgba(0,0,0,.25);max-width:calc(100% - 32px);white-space:nowrap}
+.jfloat[hidden]{display:none}
+@media(min-width:900px){.jfloat{display:none}}
+#jres-h{scroll-margin-top:96px}

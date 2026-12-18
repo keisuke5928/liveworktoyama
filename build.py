@@ -1669,7 +1669,7 @@ def build_job_search(lang):
             "job_holidays", "job_bonus", "job_housing", "job_posted", "job_employer",
             "job_apply", "job_apply_official", "job_apply_source", "job_foreign_text", "holidays_fmt", "bonus_fmt", "jlpt_fmt",
             "pay_month", "pay_hour", "pay_year", "pay_day", "pay_from", "pay_range", "pay_unknown", "results_n", "show_more",
-            "save", "saved", "saved_temporary", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
+            "save", "saved", "saved_temporary", "show_jobs_n", "active_h", "remove_cond", "more_details", "opt_housing", "opt_hol120", "opt_bonus", "opt_foreign", "opt_official", "opt_new", "opt_saved", "f_cat", "f_emp", "f_city", "f_pay", "f_keyword", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
     L = {k: t(lang, k) for k in keys}
     for pre, vals in (("job_cat_", ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]),
                       ("emp_", EMPLOYMENT_TYPES), ("region_", REGION_ORDER),
@@ -1685,26 +1685,31 @@ def build_job_search(lang):
     )
     pays = (f'<optgroup label="{esc(t(lang, "f_pay_hour"))}">{hourly_pays}</optgroup>'
             f'<optgroup label="{esc(t(lang, "f_pay_month"))}">{monthly_pays}</optgroup>')
-    checks = "".join(f'<label class="chk"><input type="checkbox" name="{k}" value="1"> {esc(t(lang, "opt_" + k))}</label>'
-                     for k in ("housing", "nolicense", "noqual", "hol120", "bonus", "foreign", "official", "new", "saved"))
-    form = (f'<form id="jobsearch" class="card sform" action="" method="get">'
-            f'<label>{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}"></label>'
-            f'<div class="srow"><label>{esc(t(lang, "f_cat"))}<select name="cat"><option value="">{esc(t(lang, "any"))}</option>{opt(cats, "job_cat_")}</select></label>'
-            f'<label>{esc(t(lang, "f_emp"))}<select name="emp"><option value="">{esc(t(lang, "any"))}</option>{opt(EMPLOYMENT_TYPES, "emp_")}</select></label>'
-            f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "any"))}</option>{opt(REGION_ORDER, "region_")}</select></label>'
-            f'<label>{esc(t(lang, "f_pay"))}<select name="pay"><option value="">{esc(t(lang, "any"))}</option>{pays}</select></label>'
-            f'<label>{esc(t(lang, "f_sort"))}<select name="sort"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hourly">{esc(t(lang, "sort_hourly"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label></div>'
-            f'<fieldset><legend>{esc(t(lang, "f_options"))}</legend>{checks}</fieldset>'
-            f'<p class="note">{esc(t(lang, "job_qualification_filter_note"))}</p>'
-            f'<div class="btns"><button type="reset" class="btn sm ghost">{esc(t(lang, "reset"))}</button></div></form>')
+    chk = lambda k: f'<label class="chk"><input type="checkbox" name="{k}" value="1"> {esc(t(lang, "opt_" + k))}</label>'
+    sel = lambda name, label, opts: f'<label>{esc(t(lang, label))}<select name="{name}"><option value="">{esc(t(lang, "any"))}</option>{opts}</select></label>'
+    # 2026-12-18: phones showed 5 selects + 9 checkboxes before any result. Main fields and popular
+    # filters stay visible; the rest fold into "More conditions"; sort moves next to the result count.
+    form = (f'<form id="jobsearch" class="card sform" action="" method="get" role="search">'
+            f'<label>{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}" enterkeyhint="search"></label>'
+            f'<div class="srow two">{sel("cat", "f_cat", opt(cats, "job_cat_"))}'
+            f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "f_any_city"))}</option>{opt(REGION_ORDER, "region_")}</select></label></div>'
+            f'<fieldset class="quick"><legend>{esc(t(lang, "f_quick"))}</legend>' + "".join(chk(k) for k in ("housing", "nolicense", "noqual", "foreign", "new", "saved")) + '</fieldset>'
+            f'<details class="moreopts" id="jmoreopts"><summary>{esc(t(lang, "f_more"))} <span class="mcount"></span></summary>'
+            f'<div class="srow">{sel("emp", "f_emp", opt(EMPLOYMENT_TYPES, "emp_"))}{sel("pay", "f_pay", pays)}</div>'
+            f'<fieldset><legend>{esc(t(lang, "f_options"))}</legend>' + "".join(chk(k) for k in ("hol120", "bonus", "official")) + '</fieldset>'
+            f'<p class="note">{esc(t(lang, "job_qualification_filter_note"))}</p></details></form>')
+    sort_sel = (f'<label class="jsort">{esc(t(lang, "f_sort"))}<select name="sort" form="jobsearch"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hourly">{esc(t(lang, "sort_hourly"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label>')
     cities = "".join(f'<li><a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))}</a></li>' for r in REGION_ORDER if all_jobs_in(r))
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (t(lang, "search_h1"), path)]
     body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(t(lang, "search_h1"))}</h1><p class="lead">{esc(t(lang, "search_desc"))}</p>'
-                + f'<div id="jresult-jump" class="btns" hidden><a class="btn sm ghost" href="#jcount">{esc(t(lang, "search_jump_results"))}</a></div>' + form
+                + form
                 + f'<p class="note">{esc(t(lang, "search_saved_note"))}</p>'
                 + f'<noscript><div class="rule"><p>{esc(t(lang, "search_noscript"))}</p></div><ul class="cols">{cities}</ul></noscript>')
-    body += "\n" + band(f'<h2>{esc(t(lang, "search_results_heading"))}</h2>'
-                         f'<p id="jcount" class="note" role="status" tabindex="-1"></p><div id="jresults" class="newslist"></div>'
+    body += "\n" + band(f'<div class="rhead"><h2 id="jres-h">{esc(t(lang, "search_results_heading"))}</h2>{sort_sel}</div>'
+                         f'<p id="jcount" class="jcount" role="status" tabindex="-1"></p>'
+                         f'<div id="jactive" class="jactive" hidden><span class="note">{esc(t(lang, "active_h"))}</span> <span id="jactive-list"></span>'
+                         f'<button id="jclear-all" class="btn sm ghost" type="reset" form="jobsearch">{esc(t(lang, "reset"))}</button></div>'
+                         f'<div id="jresults" class="newslist"></div>'
                          f'<div class="btns"><button id="jmore" class="btn sm" type="button" hidden>{esc(t(lang, "show_more"))}</button>'
                          f'<button id="jclear" class="btn sm ghost" type="reset" form="jobsearch" hidden>{esc(t(lang, "reset"))}</button></div>'
                          f'<div id="jerror" hidden><div class="btns"><button id="jretry" class="btn sm" type="button">{esc(t(lang, "jobs_retry"))}</button>'
@@ -1712,6 +1717,7 @@ def build_job_search(lang):
     body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
     cfg = json.dumps({"lang": lang, "L": L, "data": f"/data/jobs.json?v={JOBS_V}"}, ensure_ascii=False).replace("</", "<\\/")
     body += f'<script>window.JOBSEARCH={cfg};</script><script src="/assets/jobsearch.js?v={JS_V}" defer></script>'
+    body += f'<a id="jfloat" class="btn jfloat" href="#jres-h" hidden></a>'
     page(lang, path, t(lang, "search_h1"), t(lang, "search_desc"), body, section="jobs",
          alternates=alts(lambda l: f"/{l}/jobs/search/"), jsonld=[crumbs_ld(crumbs)], slim=True)
 
