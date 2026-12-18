@@ -69,10 +69,12 @@ jobs:
         env:
           URL: ${{ vars.LINE_BOT_URL }}
           ADMIN_KEY: ${{ secrets.LINE_ADMIN_KEY }}
-        run: curl -fsS -X POST -H "x-admin-key: $ADMIN_KEY" "$URL/admin/richmenu"
+        run: |
+          curl -fsS -X POST -H "x-admin-key: $ADMIN_KEY" "$URL/admin/richmenu"
       - name: Show what this week's digest would send (sends nothing)
         if: inputs.action == 'digest-preview'
         env:
           URL: ${{ vars.LINE_BOT_URL }}
           ADMIN_KEY: ${{ secrets.LINE_ADMIN_KEY }}
-        run: curl -fsS -X POST -H "x-admin-key: $ADMIN_KEY" "$URL/admin/digest"
+        run: |
+          curl -fsS -X POST -H "x-admin-key: $ADMIN_KEY" "$URL/admin/digest"
