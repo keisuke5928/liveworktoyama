@@ -1732,7 +1732,9 @@ def build_jobs_city(lang, r, items):
         body += "\n" + band(f'<div class="newslist">{cards}</div><div class="btns">{"".join(nav)}</div>', cls="tint")
         body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
         last = max([j["checked"] for _, j in items], default=None)
-        page(lang, path, h1, t(lang, "jobs_city_desc", city=city), body, section="jobs",
+        title = t(lang, "jobs_city_title", city=city, n=f"{len(items):,}") if n == 1 else h1
+        desc = t(lang, "jobs_city_desc2", city=city, n=f"{len(items):,}") if n == 1 else t(lang, "jobs_city_desc", city=city)
+        page(lang, path, title, desc, body, section="jobs",
              alternates=alts(lambda l: f"/{l}/jobs/{region_slug(r)}/" + ("" if n == 1 else f"page/{n}/")),
              jsonld=[crumbs_ld(crumbs)], slim=True, lastmod=last)
 
