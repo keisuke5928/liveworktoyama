@@ -5,7 +5,7 @@ image_alt: Hình minh họa giấy tờ trước dãy núi Tateyama
 +++ short
 1. Dành cho: mọi người sống ở Toyama. Hiện chưa có gì thay đổi và bạn không cần làm gì. Chúng tôi sẽ cập nhật bài này khi điều lệ được quyết định.
 2. Tỉnh Toyama đang chuẩn bị một điều lệ địa phương về xã hội nơi mọi người, dù quốc tịch nào, cùng sống và làm việc.
-3. Đây vẫn là dự thảo. Hội đồng tỉnh đang thảo luận trong kỳ họp tháng 11, và nhóm lớn nhất trong hội đồng muốn xem xét lại.
+3. Vẫn chưa được quyết định. Ngày 30/11, thống đốc nói tại hội đồng tỉnh rằng tỉnh sẽ "xem xét cẩn thận, kể cả việc có cần điều lệ hay không", và sẽ xem lại điều khoản yêu cầu người dân hợp tác.
 4. Hiện tại, cuộc sống hằng ngày và tư cách lưu trú của bạn không thay đổi.
 +++ body
 ## Điều lệ này nói về điều gì?
@@ -22,6 +22,8 @@ Dự thảo không có hình phạt. Tỉnh cho biết sẽ công bố tóm tắ
 
 ## Hiện nay đang có gì?
 Theo báo Kitanippon ngày 28/11, nhóm lớn nhất trong hội đồng tỉnh (nhóm đảng LDP) sẽ yêu cầu tỉnh xem xét lại điều lệ trong kỳ họp tháng 11, kể cả việc có cần điều lệ này hay không. Nhóm này dựa vào chính sách cơ bản mà chính phủ trung ương đang soạn. Điều lệ vẫn chưa được quyết định.
+
+Ngày 30/11, tại hội đồng tỉnh, thống đốc Nitta trả lời rằng tỉnh sẽ "xem xét cẩn thận, kể cả việc có cần điều lệ hay không", dành thời gian và lắng nghe định hướng của chính phủ trung ương cũng như ý kiến của hội đồng. Ông cũng cho biết có thể xem lại điều khoản trong dự thảo về việc người dân cố gắng hợp tác với chính sách cộng sinh đa văn hóa. Có khoảng 11.500 ý kiến gửi về dự thảo từ trong và ngoài tỉnh (Tulip TV, 30/11). Chưa có thời gian trình điều lệ ra hội đồng.
 
 ## Điều này có thay đổi gì với tôi không?
 Không. Dự thảo không phải là luật. Tư cách lưu trú, quy tắc làm việc và các dịch vụ bạn đang dùng vẫn như cũ. Tư vấn miễn phí bằng tiếng mẹ đẻ vẫn tiếp tục.
