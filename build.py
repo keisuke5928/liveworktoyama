@@ -251,6 +251,37 @@ def load_news():
 PHOTOS = json.loads((C / "photos.json").read_text(encoding="utf-8")) if (C / "photos.json").exists() else {}
 GUIDES = load_guides()
 NEWS = load_news()
+
+
+def news_views():
+    """Page views per article (all languages together) in the last 28 days, from docs/metrics/latest.json."""
+    f = ROOT / "docs" / "metrics" / "latest.json"
+    try:
+        m = json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    views = m.get("news_views_28d")
+    if isinstance(views, dict):
+        return {k: int(v) for k, v in views.items()}
+    views = {}  # older files only have the top pages
+    for p in (m.get("last28d") or {}).get("pages") or []:
+        hit = re.match(r"^/[a-z]+/news/([^/]+)/?$", p.get("pagePath", ""))
+        if hit:
+            views[hit.group(1)] = views.get(hit.group(1), 0) + int(p.get("screenPageViews", 0))
+    return views
+
+
+NEWS_VIEWS = news_views()
+NEW_DAYS = 3  # articles this new have no reading data yet, so they stay on top
+
+
+def news_by_reads():
+    """News list order: articles from the last NEW_DAYS days first (newest first), then the most read in the last 28 days."""
+    def is_new(n):
+        return (TODAY_JST - datetime.date.fromisoformat(n["date"])).days < NEW_DAYS
+    fresh = [n for n in NEWS if is_new(n)]
+    rest = sorted((n for n in NEWS if not is_new(n)), key=lambda n: (NEWS_VIEWS.get(n["slug"], 0), n["date"]), reverse=True)
+    return fresh + rest
 for _n in NEWS:  # a free photo (content/photos.json) replaces the template image on the page and in cards; OGP keeps the template card
     _n["card_img"] = PHOTOS[_n["photo"]]["src"] if _n.get("photo") in PHOTOS else _n["image"]
 GUIDE_BY_SLUG = {g["slug"]: g for g in GUIDES}
@@ -707,7 +738,8 @@ def build_home(lang):
 def build_news_list(lang):
     path = f"/{lang}/news/"
     items = []
-    for n in NEWS:
+    ordered = news_by_reads()
+    for n in ordered:
         d = n["lang"].get(lang) or n["lang"].get(CHAIN[lang][1] if len(CHAIN[lang]) > 1 else "en")
         url = f"/{lang}/news/{n['slug']}/"
         items.append(
@@ -716,7 +748,7 @@ def build_news_list(lang):
             f'<h2><a href="{url}">{esc(d["title"])}</a></h2><p class="note"><time datetime="{n["date"]}">{fmt_date(n["date"], lang)}</time></p>'
             f'<p>{esc(d["description"])}</p></div></article>'
         )
-    body = band(f'<h1>{esc(t(lang, "news_h1"))}</h1>\n<p class="lead">{esc(t(lang, "news_lead"))}</p>'
+    body = band(f'<h1>{esc(t(lang, "news_h1"))}</h1>\n<p class="lead">{esc(t(lang, "news_lead"))}</p><p class="note">{esc(t(lang, "news_order"))}</p>'
                 f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/?type=news">{esc(t(lang, "content_search_news"))}</a></div>')
     categories = sorted({n["category"] for n in NEWS})
     filters = ""
@@ -735,7 +767,7 @@ def build_news_list(lang):
     ld = [crumbs_ld(crumbs), {
         "@context": "https://schema.org", "@type": "CollectionPage", "name": t(lang, "news_h1"), "url": BASE + path,
         "inLanguage": UI[lang]["hreflang"],
-        "hasPart": [{"@type": "NewsArticle", "headline": news_title(n, lang), "url": f"{BASE}/{lang}/news/{n['slug']}/", "datePublished": n["date"]} for n in NEWS],
+        "hasPart": [{"@type": "NewsArticle", "headline": news_title(n, lang), "url": f"{BASE}/{lang}/news/{n['slug']}/", "datePublished": n["date"]} for n in ordered],
     }]
     page(lang, path, t(lang, "news_h1"), t(lang, "news_lead"), body, section="news",
          alternates=alts(lambda l: f"/{l}/news/"), jsonld=ld, slim=False, lastmod=NEWS[0]["date"] if NEWS else None)
