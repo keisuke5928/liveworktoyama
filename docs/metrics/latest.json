@@ -7,10 +7,10 @@
     "activeUsers": 513,
     "newUsers": 517,
     "sessions": 537,
-    "engagedSessions": 84,
+    "engagedSessions": 85,
     "screenPageViews": 609,
-    "engagementRate": 0.1564,
-    "averageSessionDuration": 11.3372
+    "engagementRate": 0.1583,
+    "averageSessionDuration": 11.7782
    }
   ],
   "pages": [
@@ -702,20 +702,14 @@
    {
     "sessionDefaultChannelGroup": "Organic Search",
     "sessions": 61,
-    "engagedSessions": 32,
-    "engagementRate": 0.5246
+    "engagedSessions": 33,
+    "engagementRate": 0.541
    },
    {
     "sessionDefaultChannelGroup": "AI Assistant",
     "sessions": 2,
     "engagedSessions": 2,
     "engagementRate": 1
-   },
-   {
-    "sessionDefaultChannelGroup": "Unassigned",
-    "sessions": 1,
-    "engagedSessions": 0,
-    "engagementRate": 0
    }
   ],
   "sources": [
@@ -768,12 +762,6 @@
     "engagedSessions": 1
    },
    {
-    "sessionSource": "(not set)",
-    "sessionMedium": "(not set)",
-    "sessions": 1,
-    "engagedSessions": 0
-   },
-   {
     "sessionSource": "instagram",
     "sessionMedium": "social",
     "sessions": 1,
@@ -783,7 +771,7 @@
     "sessionSource": "openai",
     "sessionMedium": "organic",
     "sessions": 1,
-    "engagedSessions": 0
+    "engagedSessions": 1
    }
   ],
   "devices": [
@@ -795,7 +783,7 @@
    {
     "deviceCategory": "mobile",
     "sessions": 89,
-    "engagementRate": 0.3483
+    "engagementRate": 0.3596
    },
    {
     "deviceCategory": "smart tv",
@@ -3132,10 +3120,10 @@
     "activeUsers": 906,
     "newUsers": 919,
     "sessions": 991,
-    "engagedSessions": 242,
+    "engagedSessions": 243,
     "screenPageViews": 1410,
-    "engagementRate": 0.2442,
-    "averageSessionDuration": 55.0569
+    "engagementRate": 0.2452,
+    "averageSessionDuration": 55.2958
    }
   ],
   "pages": [
@@ -3827,12 +3815,12 @@
    {
     "sessionDefaultChannelGroup": "Organic Search",
     "sessions": 127,
-    "engagedSessions": 76,
-    "engagementRate": 0.5984
+    "engagedSessions": 77,
+    "engagementRate": 0.6063
    },
    {
     "sessionDefaultChannelGroup": "Unassigned",
-    "sessions": 4,
+    "sessions": 3,
     "engagedSessions": 0,
     "engagementRate": 0
    },
@@ -3893,16 +3881,16 @@
     "engagedSessions": 10
    },
    {
-    "sessionSource": "(not set)",
-    "sessionMedium": "(not set)",
-    "sessions": 4,
-    "engagedSessions": 0
-   },
-   {
     "sessionSource": "t.co",
     "sessionMedium": "referral",
     "sessions": 4,
     "engagedSessions": 1
+   },
+   {
+    "sessionSource": "(not set)",
+    "sessionMedium": "(not set)",
+    "sessions": 3,
+    "engagedSessions": 0
    },
    {
     "sessionSource": "instagram",
@@ -3932,7 +3920,7 @@
     "sessionSource": "openai",
     "sessionMedium": "organic",
     "sessions": 1,
-    "engagedSessions": 0
+    "engagedSessions": 1
    }
   ],
   "devices": [
@@ -3944,7 +3932,7 @@
    {
     "deviceCategory": "mobile",
     "sessions": 304,
-    "engagementRate": 0.3257
+    "engagementRate": 0.3289
    },
    {
     "deviceCategory": "smart tv",
@@ -6309,6 +6297,42 @@
     "averageSessionDuration": 0.0079
    }
   ]
+ },
+ "news_views_28d": {
+  "2026-11-25-uozu-japanese-school": 48,
+  "2026-11-30-toyama-winter-waterway-safety": 28,
+  "2026-12-06-part-time-social-insurance": 23,
+  "2026-12-10-ssw-snow-removal-plan": 21,
+  "2026-12-07-new-year-holiday-closures": 17,
+  "2026-11-30-iwase-old-port-town": 17,
+  "2026-12-02-winter-bonus-rules": 14,
+  "2026-12-11-students-winter-break-part-time": 13,
+  "2026-12-04-toyama-glass-art-museum": 13,
+  "2026-12-11-tonami-tulip-winter-lights": 13,
+  "2026-12-12-toyama-7119-medical-advice": 12,
+  "2026-11-28-kansui-park-winter-lights": 11,
+  "2026-11-30-students-work-visa-from-dec-1": 11,
+  "2026-12-16-foreign-truck-taxi-bus-drivers": 11,
+  "2026-12-08-winter-electricity-gas-discount": 10,
+  "2026-11-27-help-for-vietnamese-residents": 9,
+  "2026-12-14-foreign-license-conversion-stricter": 9,
+  "2026-11-26-visa-fee-change": 8,
+  "2026-11-30-kaiwomaru-park": 8,
+  "2026-11-28-kurobe-gorge-unazuki": 7,
+  "2026-11-29-toyama-multicultural-ordinance": 7,
+  "2026-12-06-toyama-eco-link-skating": 6,
+  "2026-12-09-toyama-city-new-year-garbage": 6,
+  "2026-12-13-toyama-tram-day-pass": 6,
+  "2026-11-28-toyama-minimum-wage-1119": 5,
+  "2026-11-29-toyama-frozen-water-pipes": 5,
+  "2026-11-28-takaoka-daibutsu": 5,
+  "2026-11-29-year-end-tax-family-abroad": 3,
+  "2026-11-29-disaster-alerts-in-your-language": 2,
+  "2026-11-29-easy-money-jobs-are-crimes": 2,
+  "2026-11-28-shinminato-uchikawa": 2,
+  "2026-11-29-bicycle-blue-tickets": 1,
+  "2026-11-29-hurt-at-work-rosai": 1,
+  "2026-11-26-indonesia-tb-screening": 1
  },
  "daily": [
   {
