@@ -392,7 +392,11 @@ def lang_switch(lang, alternates, ja_only=False):
 def tagline_html(lang):
     """The line under the logo. On phones "· by Oiyo" is hidden and the rest may wrap, so it is never cut off (2026-12-18)."""
     main, sep, by = t(lang, "tagline").rpartition(" · ")
-    return f'{esc(main)}<span class="by"> · {esc(by)}</span>' if sep else esc(by)
+    if lang == "ja":  # break only between phrases (外国籍の方のための / 富山の仕事と暮らし), never inside one
+        main = "".join(f'<span class="ph">{esc(w)}</span>' for w in main.split(" "))
+    else:
+        main = esc(main)
+    return f'{main}<span class="by"> · {esc(by)}</span>' if sep else esc(by)
 
 
 def header(lang, section, alternates, ja_only=False):
