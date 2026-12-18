@@ -78,7 +78,7 @@ def main():
         latest = json.loads((OUT / "latest.json").read_text(encoding="utf-8"))
     except (FileNotFoundError, ValueError):
         latest = {}
-    if isinstance(latest, dict) and latest.get("generated") == generated:
+    if isinstance(latest, dict) and latest.get("generated") == generated and "news_views_28d" in latest:
         print(f"docs/metrics/latest.json is current for {generated} JST; skipping.")
         return 0
     if not os.environ.get("GA_SA_KEY") or not os.environ.get("GA4_PROPERTY_ID"):
