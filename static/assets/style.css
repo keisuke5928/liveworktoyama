@@ -440,3 +440,8 @@ details.faq>summary{font-size:16.5px}details.faq>p{padding:0 18px 14px;margin:0}
 .jobs2 .hfind{grid-area:auto}
 .season{margin-bottom:26px}
 .logo small .ph{display:inline-block}
+.joblist ol{margin:0 0 18px;padding-left:1.4em}.joblist li{margin:6px 0;line-height:1.5}.joblist a{font-weight:700}
+.card.job[id]{scroll-margin-top:90px}
+.glance .job dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 16px;margin:0}
+.glance .job dt,.glance .job dd{margin:0;padding:0}.glance .job dt{color:var(--soft)}.glance .job dd{font-weight:700}
+.joblist li .note{display:block;margin-top:2px}
