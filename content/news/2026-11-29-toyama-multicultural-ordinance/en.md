@@ -5,7 +5,7 @@ image_alt: Illustration of documents in front of the Tateyama mountains
 +++ short
 1. Who this is for: everyone living in Toyama. First: nothing changes today and you do not need to do anything. We will update this article when the ordinance is decided.
 2. Toyama Prefecture is preparing a local law (ordinance) on a society where people of all nationalities live and work together.
-3. It is still a draft. The prefectural assembly is discussing it in its November session, and the largest group in the assembly asks for a review.
+3. It has not been decided. On November 30, the governor told the assembly the prefecture will "carefully consider, including whether the ordinance is needed," and will review the clause asking residents to cooperate.
 4. Nothing changes in your daily life or your residence status now.
 +++ body
 ## What is the ordinance about?
@@ -22,6 +22,8 @@ The draft has no penalties. The prefecture says it will publish a summary of the
 
 ## What is happening now?
 The Kitanippon Shimbun reported on November 28 that the largest group in the prefectural assembly, the LDP group, will ask the prefecture to review the ordinance in the November session, including whether it is needed at all. The group points to the basic policy that the national government is now preparing. The ordinance has not been decided.
+
+On November 30, Governor Nitta answered in the prefectural assembly that the prefecture will "carefully consider, including whether the ordinance is needed," taking time and listening to the national government's direction and the assembly. He also said the draft clause asking residents to try to cooperate with multicultural policies could be reviewed. About 11,500 comments came in on the draft from inside and outside Toyama (Tulip TV, November 30). No date has been given for sending the ordinance to the assembly.
 
 ## Does this change anything for me now?
 No. A draft is not a law. Your residence status, work rules, and the services you use stay the same. Free consultation in your language also continues.

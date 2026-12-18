@@ -5,7 +5,7 @@ image_alt: Ilustrasi dokumen dengan latar Pegunungan Tateyama
 +++ short
 1. Untuk siapa: semua orang yang tinggal di Toyama. Saat ini belum ada yang berubah dan Anda tidak perlu melakukan apa pun. Kami akan memperbarui artikel ini saat peraturan diputuskan.
 2. Prefektur Toyama sedang menyiapkan peraturan daerah tentang masyarakat tempat orang dari semua kewarganegaraan hidup dan bekerja bersama.
-3. Ini masih rancangan. DPRD prefektur membahasnya dalam sidang November, dan fraksi terbesar meminta peninjauan ulang.
+3. Belum diputuskan. Pada 30 November, gubernur mengatakan di DPRD bahwa prefektur akan "mempertimbangkan dengan cermat, termasuk apakah peraturan ini perlu", dan akan meninjau pasal yang meminta warga ikut bekerja sama.
 4. Kehidupan sehari-hari dan status tinggal Anda tidak berubah sekarang.
 +++ body
 ## Tentang apa peraturan ini?
@@ -22,6 +22,8 @@ Rancangan ini tidak memuat sanksi. Prefektur menyatakan akan menerbitkan ringkas
 
 ## Apa yang terjadi sekarang?
 Menurut Kitanippon Shimbun (28 November), fraksi terbesar di DPRD prefektur, fraksi LDP, akan meminta prefektur meninjau ulang peraturan ini dalam sidang November, termasuk apakah peraturan ini memang perlu. Fraksi ini merujuk pada kebijakan dasar yang sedang disusun pemerintah pusat. Peraturan ini belum diputuskan.
+
+Pada 30 November, Gubernur Nitta menjawab di DPRD prefektur bahwa prefektur akan "mempertimbangkan dengan cermat, termasuk apakah peraturan ini perlu", dengan meluangkan waktu dan mendengarkan arah pemerintah pusat serta pendapat DPRD. Ia juga mengatakan pasal dalam rancangan tentang warga yang berusaha bekerja sama dengan kebijakan multikultural bisa ditinjau ulang. Sekitar 11.500 masukan masuk untuk rancangan ini dari dalam dan luar Toyama (Tulip TV, 30 November). Belum ada jadwal kapan peraturan ini diajukan ke DPRD.
 
 ## Apakah ada yang berubah bagi saya sekarang?
 Tidak. Rancangan bukan hukum. Status tinggal, aturan kerja, dan layanan yang Anda gunakan tetap sama. Konsultasi gratis dalam bahasa Anda juga tetap ada.
