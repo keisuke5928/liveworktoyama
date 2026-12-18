@@ -14,6 +14,7 @@ Output: docs/metrics/latest.json and docs/metrics/history/YYYY-MM-DD.json (Monda
 """
 import datetime
 import json
+import re
 import os
 import sys
 from pathlib import Path
@@ -119,6 +120,16 @@ def main():
         if isinstance(r["landing_pages"], list):
             r["hint_low_engagement"] = [p for p in r["landing_pages"] if p["sessions"] >= 10 and p["engagementRate"] < 0.4][:20]
         out[k] = r
+    # Views of each news article in the last 28 days, all languages added together (the site sorts its news list by this)
+    flt = {"filter": {"fieldName": "pagePath", "stringFilter": {"matchType": "CONTAINS", "value": "/news/"}}}
+    rows = ga(s, prop, 28, ["pagePath"], ["screenPageViews"], limit=2000, flt=flt)
+    if isinstance(rows, list):
+        views = {}
+        for p in rows:
+            hit = re.match(r"^/[a-z]+/news/([^/]+)/?$", p["pagePath"])
+            if hit:
+                views[hit.group(1)] = views.get(hit.group(1), 0) + int(p["screenPageViews"])
+        out["news_views_28d"] = dict(sorted(views.items(), key=lambda kv: -kv[1]))
     # Day-by-day numbers for the last 28 days (for the dashboard's trend line)
     daily = ga(s, prop, 28, ["date"], ["activeUsers", "sessions", "screenPageViews"], limit=60,
                order={"dimension": {"dimensionName": "date"}, "desc": False})
