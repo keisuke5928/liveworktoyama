@@ -1576,7 +1576,7 @@ def auto_card(j, lang, linked=True):
     rows.append((t(lang, "job_checked"), f'{fmt_date(j["checked"], lang)} · {esc(t(lang, "job_source"))}: {esc(job_source_name(j, lang))}'))
     rows.append((t(lang, "job_welcome"), job_basis_html(j, lang)))
     dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in rows)
-    return (f'<article class="card job">{tag_html}{head}<dl>{dl}</dl>'
+    return (f'<article class="card job" id="job-{esc(j["id"])}">{tag_html}{head}<dl>{dl}</dl>'
             f'<div class="btns">{job_buttons(j.get("official_url"), j["source_url"], lang)}</div></article>')
 
 
@@ -2084,6 +2084,82 @@ def short_job_names(jobs, limit=3):
             break
     return out
 
+def _range(vals, lang, per):
+    vals = [v for v in vals if v]
+    if not vals:
+        return None
+    a, b = min(vals), max(vals)
+    x = fmt_yen(a) if a == b else t(lang, "pay_range", a=fmt_yen(a), b=fmt_yen(b))
+    return t(lang, "pay_" + per, x=x)
+
+
+def company_glance(c, lang):
+    """'At a glance' facts for an employer page, counted only from what its listings say (2026-12-18 owner: 企業ページを充実させて)."""
+    jobs = c["jobs"]
+    n = len(jobs)
+    det = [j.get("detail") or {} for j in jobs]
+    from collections import Counter
+    def counted(key, prefix):
+        cnt = Counter(j[key] for j in jobs)
+        return " · ".join(f'{t(lang, prefix + k)}{f" ({v})" if len(cnt) > 1 else ""}' for k, v in cnt.most_common())
+    rows = [(t(lang, "emp_g_jobs"), t(lang, "jobs_count", n=n)), (t(lang, "emp_g_types"), counted("category", "job_cat_")),
+            (t(lang, "emp_g_emp"), counted("employment", "emp_")), (t(lang, "emp_g_cities"), counted("region", "region_"))]
+    pays = {}
+    for per, key in (("month", "emp_g_pay_month"), ("hour", "emp_g_pay_hour")):
+        ps = [j["pay"] for j in jobs if (j.get("pay") or {}).get("per") == per]
+        r = _range([p.get("min") or p.get("max") for p in ps] + [p.get("max") for p in ps], lang, per)
+        if r:
+            rows.append((t(lang, key), r))
+            pays[per] = r
+    hol = [d["holidays"] for d in det if isinstance(d.get("holidays"), int) and d["holidays"] > 0]
+    if hol:
+        a, b = min(hol), max(hol)
+        rows.append((t(lang, "emp_g_holidays"), t(lang, "emp_g_days", x=a if a == b else f"{a}–{b}")))
+    known = [d for d in det if d]
+    housing = sum(1 for d in known if d.get("housing") and d["housing"] != "なし")
+    if known:
+        rows.append((t(lang, "emp_g_housing"), t(lang, "emp_g_has", m=housing, n=len(known))))
+        bonus = sum(1 for d in known if d.get("bonus"))
+        rows.append((t(lang, "emp_g_bonus"), t(lang, "emp_g_has", m=bonus, n=len(known))))
+    jl = Counter(d["jlpt"] for d in known if d.get("jlpt"))
+    if jl:
+        rows.append((t(lang, "emp_g_japanese"), " · ".join(f"{k} ({v})" for k, v in sorted(jl.items()))))
+    dl = "".join(f"<dt>{esc(k)}</dt><dd>{esc(str(v))}</dd>" for k, v in rows)
+    html_ = (f'<section class="box glance"><h2>{esc(t(lang, "emp_glance_h"))}</h2><div class="job"><dl>{dl}</dl></div>'
+             f'<p class="note">{esc(t(lang, "emp_g_note"))}</p></section>')
+    return html_, pays, (housing, len(known))
+
+
+def company_faq(c, lang, pays, housing):
+    name, n = c["name"], len(c["jobs"])
+    date = fmt_date(max(j["checked"] for j in c["jobs"]), lang)
+    qa = [(t(lang, "emp_q_foreign", name=name), t(lang, "emp_a_foreign", name=name, n=n, date=date))]
+    if pays:
+        qa.append((t(lang, "emp_q_pay", name=name), t(lang, "emp_a_pay", pay=" / ".join(pays.values()))))
+    if housing[1]:
+        qa.append((t(lang, "emp_q_housing", name=name), t(lang, "emp_a_housing", m=housing[0], n=housing[1])))
+    qa.append((t(lang, "emp_q_apply", name=name), t(lang, "emp_a_apply")))
+    html_ = (f'<section class="sect"><h2>{esc(t(lang, "emp_faq_h"))}</h2>'
+             + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in qa) + "</section>")
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": UI[lang]["hreflang"],
+          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
+    return html_, ld
+
+
+def company_nearby(c, lang):
+    r, cat = c["region"], c["category"]
+    near = sorted([x for x in COMPANIES.values() if x is not c and x["region"] == r and x["category"] == cat],
+                  key=lambda x: (-len(x["jobs"]), x["name"]))[:8]
+    if not near:
+        return ""
+    city, catn = t(lang, "region_" + r), t(lang, "job_cat_" + cat)
+    lis = "".join(f'<li><a href="/{lang}/employers/{x.get("curated") or x["slug"]}/" lang="ja">{esc(x["name"])}</a> '
+                  f'<span class="note">({esc(t(lang, "emp_jobs_n", n=len(x["jobs"])))})</span></li>' for x in near)
+    more = (f'<p><a href="/{lang}/jobs/{region_slug(r)}/{cat}/">{esc(t(lang, "emp_near_all", city=city, cat=catn))} →</a></p>'
+            if cat in citycat_groups(r) else "")
+    return f'<section class="sect"><h2>{esc(t(lang, "emp_near_h", city=city, cat=catn))}</h2><ul class="cols">{lis}</ul>{more}</section>'
+
+
 def build_company(c, lang):
     path = f"/{lang}/employers/{c['slug']}/"
     name = c["name"]
@@ -2114,15 +2190,25 @@ def build_company(c, lang):
     if info.get("site_ok") and web_url(info.get("website")):
         srcs += f'<li>{esc(t(lang, "emp_website"))} <a href="{esc(info["website"])}" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
     jobs_html = "".join(auto_card(j, lang) for j in c["jobs"][:60])
+    jlist = ""
+    if len(c["jobs"]) >= 3:  # a short list of titles first, so people do not scroll through every card
+        jlist = (f'<nav class="joblist" aria-label="{esc(t(lang, "emp_list_h"))}"><ol>'
+                 + "".join(f'<li><a href="#job-{esc(j["id"])}" lang="ja">{esc(j["title_ja"])}</a> <span class="note">{esc(job_pay(j, lang))}</span></li>' for j in c["jobs"][:60])
+                 + "</ol></nav>")
     about = t(lang, "emp_auto_about", name=name, cat=cat, city=city)
+    glance, pays, housing = company_glance(c, lang)
+    faq_html, faq_ld = company_faq(c, lang, pays, housing)
     parts = [
         crumbs_html(crumbs, lang),
         f'<div><span class="tag">{esc(cat)}</span><span class="tag">{esc(city)}</span></div>',
         f'<h1 lang="ja">{esc(name)}</h1>',
         f'<p class="meta">{esc(t(lang, "last_checked"))}: {fmt_date(max(j["checked"] for j in c["jobs"]), lang)}</p>',
         f'<section class="box short"><h2>{esc(t(lang, "emp_about"))}</h2><p>{esc(about)}</p><div class="job"><dl>{dl}</dl></div></section>',
+        glance,
         f'<section class="box meaning"><h2>{esc(t(lang, "emp_hiring"))}</h2>{hiring}</section>',
-        f'<section class="sect"><h2>{esc(t(lang, "emp_jobs"))}</h2><div class="newslist">{jobs_html}</div></section>',
+        f'<section class="sect"><h2>{esc(t(lang, "emp_jobs"))}</h2>{jlist}<div class="newslist">{jobs_html}</div></section>',
+        faq_html,
+        company_nearby(c, lang),
         f'<section class="src"><h2>{esc(t(lang, "emp_sources"))}</h2><ul>{srcs}</ul></section>',
         f'<p class="upd">{esc(t(lang, "emp_disclaimer"))}</p>',
         f'<div class="rule" style="margin-top:20px"><p>{esc(t(lang, "jobs_note"))}</p></div>',
@@ -2131,7 +2217,9 @@ def build_company(c, lang):
     body = band("\n".join(parts), narrow=True)
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Organization", "name": name,
           **({"url": info["website"]} if web_url(info.get("website")) and info.get("site_ok") else {}),
-          "address": {"@type": "PostalAddress", "addressRegion": "Toyama", "addressCountry": "JP", "addressLocality": t("en", "region_" + c["region"])}}]
+          **({"foundingDate": str(info["founded"])} if info.get("founded") else {}),
+          **({"numberOfEmployees": {"@type": "QuantitativeValue", "value": info["employees"]}} if info.get("employees") else {}),
+          "address": {"@type": "PostalAddress", "addressRegion": "Toyama", "addressCountry": "JP", "addressLocality": t("en", "region_" + c["region"])}}, faq_ld]
     names = short_job_names(c["jobs"])
     title = t(lang, "emp_page_title", name=name, city=city, jobs="・".join(names) if names else cat)
     desc = about + " " + t(lang, "emp_page_desc", n=len(c["jobs"]), jobs="、".join(short_job_names(c["jobs"], 5)) or cat)
