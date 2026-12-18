@@ -445,3 +445,22 @@ details.faq>summary{font-size:16.5px}details.faq>p{padding:0 18px 14px;margin:0}
 .glance .job dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 16px;margin:0}
 .glance .job dt,.glance .job dd{margin:0;padding:0}.glance .job dt{color:var(--soft)}.glance .job dd{font-weight:700}
 .joblist li .note{display:block;margin-top:2px}
+/* business page (2026-12-19) */
+.biz-points{list-style:none;padding:0;margin:18px 0 6px;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.biz-points li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--warm);border-radius:12px;padding:12px 14px;line-height:1.55;font-size:15px}
+.biz-points b{display:block;font-size:17px;color:var(--ink)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+table.cmp{width:100%;border-collapse:collapse;min-width:520px;font-size:15px;background:var(--card)}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;line-height:1.5}
+table.cmp thead th{background:var(--bayf);font-weight:700}
+table.cmp td:last-child,table.cmp th:last-child{font-weight:700}
+#toyama-data ol{margin:6px 0 0;padding-left:1.4em}#toyama-data h3{margin:14px 0 0}
+.choice{list-style:none;padding:0;margin:12px 0}.choice .card{margin:0}.choice .note{margin:0 0 6px}.choice-plan{margin:0;font-weight:700;font-size:17px}.choice .plan-price{margin:4px 0 0}
+@media(max-width:600px){
+ table.cmp.stack,table.cmp.stack tbody{display:block;width:100%;min-width:0;border:0;background:none}table.cmp.stack thead{position:absolute;left:-9999px}
+ table.cmp.stack tr{display:block;border:1px solid var(--line);border-radius:12px;margin:0 0 12px;background:var(--card);overflow:hidden}
+ table.cmp.stack th[scope=row]{display:block;background:var(--bayf);border:0}
+ table.cmp.stack td{display:block;border:0;border-top:1px solid var(--line)}
+ table.cmp.stack td::before{content:attr(data-label);display:block;font-size:13px;font-weight:500;color:var(--soft)}
+}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
