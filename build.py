@@ -1801,7 +1801,7 @@ def employer_cta(name):
     """Japanese box for the company's own staff: free corrections and help with hiring foreign staff (B2B entry)."""
     subj = quote(f"【Live & Work Toyama】{name} の掲載について")
     return ('<aside class="card bizcta" lang="ja"><h2>この企業の採用ご担当者さまへ</h2>'
-            '<p>このページは、公開されている求人情報をもとに自動で作成しています。掲載内容の修正・削除のご依頼は無料で、すぐに対応します。</p>'
+            '<p>このページは、公開されている求人情報をもとに自動で作成しています。掲載は無料で、お申し込みなしに有料へ切り替わることはありません。掲載内容の修正・削除のご依頼も無料で、すぐに対応します。</p>'
             '<p>外国人スタッフの採用を進めたい場合は、多言語の求人ページ制作や面接通訳などもご相談いただけます。</p>'
             '<p>求人を5言語でまとめて一覧の上部に載せる「求人の有料掲載（PR）」は、1求人 月10,000円（税抜）から。<a data-cta="employer_paid" href="/business/#plan-paid">内容を見る</a></p>'
             f'<div class="btns"><a class="btn sm" data-cta="employer_mail" href="mailto:info@liveworktoyama.com?subject={subj}">メールで連絡する</a>'
