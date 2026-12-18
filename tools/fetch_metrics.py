@@ -78,7 +78,7 @@ def main():
         latest = json.loads((OUT / "latest.json").read_text(encoding="utf-8"))
     except (FileNotFoundError, ValueError):
         latest = {}
-    if isinstance(latest, dict) and latest.get("generated") == generated and "news_views_28d" in latest:
+    if isinstance(latest, dict) and latest.get("generated") == generated and "news_views_28d" in latest and "search_daily" in latest:
         print(f"docs/metrics/latest.json is current for {generated} JST; skipping.")
         return 0
     if not os.environ.get("GA_SA_KEY") or not os.environ.get("GA4_PROPERTY_ID"):
@@ -133,10 +133,13 @@ def main():
     else:
         out["news_views_error"] = rows
     # Day-by-day numbers for the last 28 days (for the dashboard's trend line)
-    daily = ga(s, prop, 28, ["date"], ["activeUsers", "sessions", "screenPageViews"], limit=60,
+    daily = ga(s, prop, 28, ["date"], ["activeUsers", "sessions", "screenPageViews", "engagedSessions"], limit=60,
                order={"dimension": {"dimensionName": "date"}, "desc": False})
     out["daily"] = [{"date": f'{r["date"][:4]}-{r["date"][4:6]}-{r["date"][6:]}', **{k: v for k, v in r.items() if k != "date"}}
                     for r in daily] if isinstance(daily, list) else daily
+    # Search Console clicks and impressions day by day (last 28 days of data, 2-3 days late)
+    sd = gsc(s, site, 28, ["date"], today, limit=40)
+    out["search_daily"] = sorted(sd, key=lambda r: r["date"]) if isinstance(sd, list) else sd
     # Which sitemaps Search Console knows about (read-only). Empty list = sitemap not submitted yet.
     r = s.get(f"https://www.googleapis.com/webmasters/v3/sites/{quote(site, safe='')}/sitemaps", timeout=60)
     out["sitemaps"] = [{k: m.get(k) for k in ("path", "lastSubmitted", "lastDownloaded", "isPending", "warnings", "errors")}
