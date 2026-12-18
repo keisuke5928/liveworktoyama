@@ -19,8 +19,13 @@ UA = "Mozilla/5.0 (compatible; LiveWorkToyamaBot/1.0; +https://liveworktoyama.co
 
 def main():
     days = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else 2
-    req = urllib.request.Request(f"https://{HOST}/sitemap.xml", headers={"User-Agent": UA})
-    xml = urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
+    def get(url):
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        return urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
+
+    xml = get(f"https://{HOST}/sitemap.xml")
+    if "<sitemapindex" in xml:  # 2026-12-18: sitemap.xml lists one sitemap per language
+        xml = "".join(get(u) for u in re.findall(r"<sitemap><loc>([^<]+)</loc>", xml))
     since = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
     urls = [u for u, d in re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", xml) if "--all" in sys.argv or d >= since]
     print(f"{len(urls)} URLs to submit")
