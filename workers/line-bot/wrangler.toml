@@ -1,0 +1,22 @@
+# Live & Work Toyama LINE official account bot (Cloudflare Worker)
+# Secrets are set with `wrangler secret put` and never written here:
+#   LINE_CHANNEL_SECRET, LINE_CHANNEL_ACCESS_TOKEN, ADMIN_KEY
+name = "lwt-line-bot"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Weekly digest: Friday 10:00 Japan time (01:00 UTC). It only sends when DIGEST_ENABLED = "true".
+[triggers]
+crons = ["0 1 * * 5"]
+
+[vars]
+SITE = "https://liveworktoyama.com"
+DIGEST_ENABLED = "false"
+# Free plan: 200 push messages a month. One digest to one friend counts as one.
+MONTHLY_PUSH_LIMIT = "200"
+DIGEST_MAX_ITEMS = "3"
+
+# Create with `wrangler kv namespace create USERS` and paste the id here.
+[[kv_namespaces]]
+binding = "USERS"
+id = "REPLACE_WITH_KV_ID"

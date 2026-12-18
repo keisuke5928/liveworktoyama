@@ -1,0 +1,78 @@
+# LINE official account bot (workers/line-bot). Tests run on every change to it.
+# Deploying and the one-time steps run only when the owner starts this workflow by hand
+# (Actions → "LINE bot" → Run workflow). Nothing here runs on merge.
+#
+# Needs, in Settings → Secrets and variables → Actions:
+#   secrets:   CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, LINE_CHANNEL_SECRET, LINE_CHANNEL_ACCESS_TOKEN, LINE_ADMIN_KEY
+#   variables: LINE_KV_ID (the KV namespace id), LINE_BOT_URL (e.g. https://lwt-line-bot.<name>.workers.dev)
+name: LINE bot
+
+on:
+  push:
+    paths: ["workers/line-bot/**", ".github/workflows/line-bot.yml"]
+  pull_request:
+    paths: ["workers/line-bot/**", ".github/workflows/line-bot.yml"]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "deploy / richmenu (one time) / digest-preview"
+        type: choice
+        options: [deploy, richmenu, digest-preview]
+        default: deploy
+
+permissions:
+  contents: read
+
+concurrency:
+  group: line-bot
+  cancel-in-progress: false
+
+jobs:
+  test:
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 build.py > /dev/null   # the tests check that every link the bot sends exists on the built site
+      - run: node --test workers/line-bot/test/*.test.mjs
+
+  run:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: workers/line-bot
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER: npx --yes wrangler@4.176.0
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Deploy the Worker and set its secrets
+        if: inputs.action == 'deploy'
+        env:
+          KV_ID: ${{ vars.LINE_KV_ID }}
+          LINE_CHANNEL_SECRET: ${{ secrets.LINE_CHANNEL_SECRET }}
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          ADMIN_KEY: ${{ secrets.LINE_ADMIN_KEY }}
+        run: |
+          test -n "$KV_ID" || { echo "LINE_KV_ID is not set"; exit 1; }
+          sed -i "s/REPLACE_WITH_KV_ID/$KV_ID/" wrangler.toml
+          $WRANGLER deploy
+          printf '%s' "$LINE_CHANNEL_SECRET" | $WRANGLER secret put LINE_CHANNEL_SECRET
+          printf '%s' "$LINE_CHANNEL_ACCESS_TOKEN" | $WRANGLER secret put LINE_CHANNEL_ACCESS_TOKEN
+          printf '%s' "$ADMIN_KEY" | $WRANGLER secret put ADMIN_KEY
+      - name: Create the rich menu (one time)
+        if: inputs.action == 'richmenu'
+        env:
+          URL: ${{ vars.LINE_BOT_URL }}
+          ADMIN_KEY: ${{ secrets.LINE_ADMIN_KEY }}
+        run: curl -fsS -X POST -H "x-admin-key: $ADMIN_KEY" "$URL/admin/richmenu"
+      - name: Show what this week's digest would send (sends nothing)
+        if: inputs.action == 'digest-preview'
+        env:
+          URL: ${{ vars.LINE_BOT_URL }}
+          ADMIN_KEY: ${{ secrets.LINE_ADMIN_KEY }}
+        run: curl -fsS -X POST -H "x-admin-key: $ADMIN_KEY" "$URL/admin/digest"
