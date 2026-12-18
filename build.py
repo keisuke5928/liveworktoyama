@@ -389,6 +389,12 @@ def lang_switch(lang, alternates, ja_only=False):
     )
 
 
+def tagline_html(lang):
+    """The line under the logo. On phones "· by Oiyo" is hidden and the rest may wrap, so it is never cut off (2026-12-18)."""
+    main, sep, by = t(lang, "tagline").rpartition(" · ")
+    return f'{esc(main)}<span class="by"> · {esc(by)}</span>' if sep else esc(by)
+
+
 def header(lang, section, alternates, ja_only=False):
     nl = "ja" if ja_only else lang
     links = [
@@ -409,7 +415,7 @@ def header(lang, section, alternates, ja_only=False):
     return (
         f'<a class="skip" href="#main">{esc(t(nl, "skip"))}</a>\n<header>\n  <div class="bar">\n'
         f'    <a class="logo" href="/{nl}/"><picture><source srcset="/img/brand/wordmark-dark.png" media="(prefers-color-scheme: dark)">'
-        f'<img src="/img/brand/wordmark.png" width="800" height="143" alt="Live &amp; Work Toyama"></picture><small lang="{UI[nl]["html_lang"]}">{esc(t(nl, "tagline"))}</small></a>\n'
+        f'<img src="/img/brand/wordmark.png" width="800" height="143" alt="Live &amp; Work Toyama"></picture><small lang="{UI[nl]["html_lang"]}">{tagline_html(nl)}</small></a>\n'
         f'    <nav class="desktop-nav" aria-label="{esc(t(nl, "nav_label"))}">{nav}</nav>\n'
         f'    {lang_switch(lang, alternates, ja_only)}\n'
         f'    <details class="mobile-nav" name="header-disclosure"><summary>{esc(t(nl, "mobile_menu"))}</summary>'
