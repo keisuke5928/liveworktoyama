@@ -1,0 +1,235 @@
+{
+  "_note": "Phone numbers used on the help pages (/<lang>/help/). Each number comes from a checked life guide or official page (see content/help/topics.json sources). 119 and 110 have no tel link on purpose (CLAUDE.md 11-9).",
+  "119": {
+    "num": "119",
+    "tel": null,
+    "red": true,
+    "label": {
+      "en": "Fire / ambulance",
+      "easy": "かじ・きゅうきゅうしゃ",
+      "ja": "火事・救急車",
+      "vi": "Cứu hỏa / xe cấp cứu",
+      "id": "Pemadam / ambulans"
+    },
+    "short": {
+      "en": "fire/ambulance",
+      "easy": "かじ・きゅうきゅう",
+      "ja": "火事・救急",
+      "vi": "cứu hỏa/cấp cứu",
+      "id": "pemadam/ambulans"
+    }
+  },
+  "110": {
+    "num": "110",
+    "tel": null,
+    "red": true,
+    "label": {
+      "en": "Police (accidents, crime)",
+      "easy": "けいさつ（じこ・はんざい）",
+      "ja": "警察（事故・事件）",
+      "vi": "Cảnh sát (tai nạn, tội phạm)",
+      "id": "Polisi (kecelakaan, kejahatan)"
+    },
+    "short": {
+      "en": "police",
+      "easy": "けいさつ",
+      "ja": "警察",
+      "vi": "cảnh sát",
+      "id": "polisi"
+    }
+  },
+  "7119": {
+    "num": "#7119",
+    "tel": "%237119",
+    "label": {
+      "en": "Should I call an ambulance? (age 15+, Japanese) · weekday 19:00–9:00, Sat 13:00–9:00, Sun/holidays 24h",
+      "easy": "きゅうきゅうしゃを よぶか まよったら（15さい いじょう・にほんご）",
+      "ja": "救急医療電話相談（15歳以上・日本語）平日19時〜翌9時、土曜13時〜翌9時、日祝24時間",
+      "vi": "Tư vấn cấp cứu (từ 15 tuổi, tiếng Nhật) · ngày thường 19:00–9:00, thứ Bảy 13:00–9:00, CN/lễ 24h",
+      "id": "Konsultasi darurat medis (15 tahun ke atas, bahasa Jepang) · hari kerja 19.00–9.00, Sabtu 13.00–9.00, Minggu/libur 24 jam"
+    }
+  },
+  "8000": {
+    "num": "#8000",
+    "tel": "%238000",
+    "label": {
+      "en": "Sick child at night (Japanese) · weekday 19:00–9:00, Sat 13:00–9:00, Sun/holidays 9:00–9:00",
+      "easy": "よる こどもの ぐあいが わるい とき（にほんご）",
+      "ja": "子ども医療電話相談（日本語）平日19時〜翌9時、土曜13時〜翌9時、日祝9時〜翌9時",
+      "vi": "Tư vấn khi trẻ ốm ban đêm (tiếng Nhật)",
+      "id": "Konsultasi anak sakit malam hari (bahasa Jepang)"
+    }
+  },
+  "tic": {
+    "num": "076-441-6330",
+    "tel": "0764416330",
+    "label": {
+      "en": "Toyama One-Stop Consultation Center for Foreign Residents · Mon–Fri 9:00–17:00, many languages, free (call charges apply)",
+      "easy": "がいこくじんの そうだん センター（へいじつ 9じ〜17じ・いろいろな ことば）",
+      "ja": "富山県外国人ワンストップ相談センター 平日9時〜17時・多言語・相談無料（通話料あり）",
+      "vi": "Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama · thứ Hai–thứ Sáu 9:00–17:00, nhiều ngôn ngữ, miễn phí (mất phí gọi)",
+      "id": "Pusat Konsultasi Satu Atap untuk Warga Asing Toyama · Senin–Jumat 9.00–17.00, banyak bahasa, gratis (biaya telepon)"
+    },
+    "short": {
+      "en": "help in your language (weekdays)",
+      "easy": "そうだん センター（へいじつ）",
+      "ja": "外国人ワンストップ相談センター（平日）",
+      "vi": "tư vấn bằng tiếng mẹ đẻ (ngày thường)",
+      "id": "bantuan dalam bahasa Anda (hari kerja)"
+    }
+  },
+  "9110": {
+    "num": "#9110",
+    "tel": "%239110",
+    "label": {
+      "en": "Police advice line (not an emergency)",
+      "easy": "けいさつの そうだん（きゅうでない とき）",
+      "ja": "警察相談専用電話（緊急でないとき）",
+      "vi": "Đường dây tư vấn cảnh sát (không khẩn cấp)",
+      "id": "Saluran konsultasi polisi (bukan darurat)"
+    }
+  },
+  "kyukan_toyama": {
+    "num": "076-425-9999",
+    "tel": "0764259999",
+    "label": {
+      "en": "Toyama City night & holiday clinic (Imaizumi-hokubumachi 2-76)",
+      "easy": "とやまし よる・やすみの ひの びょういん",
+      "ja": "富山市・医師会急患センター（今泉北部町2-76）",
+      "vi": "Phòng khám đêm và ngày lễ TP Toyama",
+      "id": "Klinik malam & hari libur Kota Toyama"
+    }
+  },
+  "kyukan_takaoka": {
+    "num": "0766-25-7111",
+    "tel": "0766257111",
+    "label": {
+      "en": "Takaoka night & holiday clinic (Honmaru-machi 7-1)",
+      "easy": "たかおかし よる・やすみの ひの びょういん",
+      "ja": "高岡市急患医療センター（本丸町7-1）",
+      "vi": "Phòng khám đêm và ngày lễ Takaoka",
+      "id": "Klinik malam & hari libur Takaoka"
+    }
+  },
+  "hot_ja": {
+    "num": "0120-811-610",
+    "tel": "0120811610",
+    "label": {
+      "en": "Labor hotline in Japanese (free) · weekday 17:00–22:00, weekend/holiday 9:00–21:00",
+      "easy": "しごとの そうだん でんわ（にほんご・むりょう）",
+      "ja": "労働条件相談ほっとライン（日本語・無料）平日17〜22時、土日祝9〜21時",
+      "vi": "Đường dây lao động bằng tiếng Nhật (miễn phí)",
+      "id": "Hotline ketenagakerjaan bahasa Jepang (gratis)"
+    }
+  },
+  "hot_en": {
+    "num": "0120-531-401",
+    "tel": "0120531401",
+    "label": {
+      "en": "Labor hotline in English (free) · weekday 17:00–22:00, weekend/holiday 9:00–21:00",
+      "easy": "しごとの そうだん でんわ（えいご・むりょう）",
+      "ja": "労働条件相談ほっとライン（英語・無料）",
+      "vi": "Đường dây lao động bằng tiếng Anh (miễn phí)",
+      "id": "Hotline ketenagakerjaan bahasa Inggris (gratis)"
+    }
+  },
+  "hot_vi": {
+    "num": "0120-531-406",
+    "tel": "0120531406",
+    "label": {
+      "en": "Labor hotline in Vietnamese (free, Tue/Wed/Fri/Sat/Sun)",
+      "easy": "しごとの そうだん でんわ（ベトナムご・むりょう）",
+      "ja": "労働条件相談ほっとライン（ベトナム語・無料、火水金土日）",
+      "vi": "Đường dây lao động bằng tiếng Việt (miễn phí, thứ Ba/Tư/Sáu/Bảy/CN) · ngày thường 17:00–22:00, cuối tuần/lễ 9:00–21:00",
+      "id": "Hotline ketenagakerjaan bahasa Vietnam (gratis)"
+    }
+  },
+  "hot_id": {
+    "num": "0120-613-803",
+    "tel": "0120613803",
+    "label": {
+      "en": "Labor hotline in Indonesian (free, Thu/Sun)",
+      "easy": "しごとの そうだん でんわ（インドネシアご・むりょう）",
+      "ja": "労働条件相談ほっとライン（インドネシア語・無料、木日）",
+      "vi": "Đường dây lao động bằng tiếng Indonesia (miễn phí)",
+      "id": "Hotline ketenagakerjaan bahasa Indonesia (gratis, Kamis/Minggu) · hari kerja 17.00–22.00, akhir pekan/libur 9.00–21.00"
+    }
+  },
+  "rodo_toyama": {
+    "num": "076-415-8733",
+    "tel": "0764158733",
+    "label": {
+      "en": "Labor consultation corner, Toyama (Japanese, weekdays 9:30–16:30)",
+      "easy": "とやまの しごとの そうだん まどぐち（にほんご・へいじつ）",
+      "ja": "総合労働相談コーナー 富山（日本語・平日9:30〜16:30）",
+      "vi": "Quầy tư vấn lao động Toyama (tiếng Nhật, ngày thường)",
+      "id": "Konter konsultasi ketenagakerjaan Toyama (bahasa Jepang, hari kerja)"
+    }
+  },
+  "otit_vi": {
+    "num": "0120-250-168",
+    "tel": "0120250168",
+    "label": {
+      "en": "Technical intern help line in Vietnamese (OTIT, free, Mon–Sat)",
+      "easy": "ぎのうじっしゅうせいの そうだん（ベトナムご）",
+      "ja": "技能実習生の母国語相談（ベトナム語・無料・月〜土）",
+      "vi": "Tư vấn cho thực tập sinh kỹ năng bằng tiếng Việt (OTIT, miễn phí, thứ Hai–thứ Bảy)",
+      "id": "Konsultasi pemagang bahasa Vietnam (OTIT)"
+    }
+  },
+  "otit_id": {
+    "num": "0120-250-192",
+    "tel": "0120250192",
+    "label": {
+      "en": "Technical intern help line in Indonesian (OTIT, free, Tue/Thu/Sat)",
+      "easy": "ぎのうじっしゅうせいの そうだん（インドネシアご）",
+      "ja": "技能実習生の母国語相談（インドネシア語・無料・火木土）",
+      "vi": "Tư vấn cho thực tập sinh bằng tiếng Indonesia (OTIT)",
+      "id": "Konsultasi untuk peserta magang dalam bahasa Indonesia (OTIT, gratis, Selasa/Kamis/Sabtu)"
+    }
+  },
+  "immig_toyama": {
+    "num": "076-495-1580",
+    "tel": "0764951580",
+    "label": {
+      "en": "Immigration office, Toyama branch (Toyama Airport)",
+      "easy": "にゅうかん とやま しゅっちょうじょ",
+      "ja": "名古屋出入国在留管理局 富山出張所（富山空港）",
+      "vi": "Văn phòng xuất nhập cảnh chi nhánh Toyama (sân bay Toyama)",
+      "id": "Kantor imigrasi cabang Toyama (Bandara Toyama)"
+    }
+  },
+  "immig_info": {
+    "num": "0570-013904",
+    "tel": "0570013904",
+    "label": {
+      "en": "Immigration information center (weekdays)",
+      "easy": "にゅうかんの しつもん でんわ（へいじつ）",
+      "ja": "外国人在留総合インフォメーションセンター（平日）",
+      "vi": "Trung tâm thông tin lưu trú cho người nước ngoài (ngày thường)",
+      "id": "Pusat informasi izin tinggal (hari kerja)"
+    }
+  },
+  "road": {
+    "num": "050-3369-6616",
+    "tel": "05033696616",
+    "label": {
+      "en": "Road conditions in Toyama (Japanese)",
+      "easy": "みちの じょうほう（にほんご）",
+      "ja": "道路交通情報 富山（日本語）",
+      "vi": "Thông tin đường sá Toyama (tiếng Nhật)",
+      "id": "Informasi kondisi jalan Toyama (bahasa Jepang)"
+    }
+  },
+  "jaf": {
+    "num": "#8139",
+    "tel": "%238139",
+    "label": {
+      "en": "JAF road service (car stuck or broken)",
+      "easy": "くるまが うごかない とき（JAF）",
+      "ja": "JAFロードサービス（車が動かないとき）",
+      "vi": "Dịch vụ cứu hộ JAF (xe bị kẹt, hỏng)",
+      "id": "Layanan derek JAF (mobil terjebak/mogok)"
+    }
+  }
+}

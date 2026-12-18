@@ -56,13 +56,17 @@
     var sv = saved().indexOf(j.id) >= 0;
     var tags = [L['job_cat_' + j.c], L['region_' + j.r], L['emp_' + j.m]];
     if (j.ft) tags.push(L.job_foreign_text);
+    if (j.hs) tags.push(L.opt_housing);
+    if (j.hol >= 120) tags.push(L.opt_hol120);
+    if (j.b) tags.push(L.opt_bonus);
     var h = '<article class="card job">' + tags.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('');
-    h += '<h3>' + esc(title(j)) + '</h3>';
+    var tt = esc(title(j));
+    if (j.k === 'a' && (lang === 'ja' || lang === 'en') && /^[A-Za-z0-9_-]+$/.test(j.id)) tt = '<a href="/' + lang + '/jobs/' + j.id + '/">' + tt + '</a>';
+    h += '<h3>' + tt + '</h3>';
     if (typeof j.t !== 'object' && lang !== 'ja' && lang !== 'easy') h += '<p class="note" lang="ja" style="margin:0">' + esc(j.t) + '</p>';
     var rows = [];
     rows.push([L.job_employer, typeof j.es === 'string' && /^[a-z0-9-]+$/.test(j.es) ? '<a href="/' + lang + '/employers/' + esc(j.es) + '/" lang="ja">' + esc(j.e) + '</a>' : esc(j.e)]);
     rows.push([L.job_pay, esc(pay(j))]);
-    if (j.h) rows.push([L.job_hours, esc(j.h)]);
     var known = j.q || [];
     var qualifications = known.map(function (q) { return L['q_' + q]; });
     if (j.nq === true) qualifications.unshift(L.opt_noqual);
@@ -75,12 +79,17 @@
         esc(L.job_qualification_source) + '</a>';
     }
     rows.push([L.job_qualifications, qualificationDetails]);
-    if (j.jl) rows.push([L.job_japanese, esc(f('jlpt_fmt', {lv: j.jl}))]);
-    if (j.hol) rows.push([L.job_holidays, esc(f('holidays_fmt', {n: j.hol}))]);
-    if (j.b) rows.push([L.job_bonus, esc(f('bonus_fmt', {n: j.b}))]);
-    if (j.hs) rows.push([L.job_housing, esc(L.housing_single)]);
-    if (j.pub) rows.push([L.job_posted, esc(fmtDate(j.pub)) + (j.hw ? ' · ' + esc(f('job_hw_no', {no: j.hw})) : '')]);
-    h += '<dl>' + rows.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl><div class="btns">';
+    var extra = [];
+    if (j.h) extra.push([L.job_hours, esc(j.h)]);
+    if (j.jl) extra.push([L.job_japanese, esc(f('jlpt_fmt', {lv: j.jl}))]);
+    if (j.hol) extra.push([L.job_holidays, esc(f('holidays_fmt', {n: j.hol}))]);
+    if (j.b) extra.push([L.job_bonus, esc(f('bonus_fmt', {n: j.b}))]);
+    if (j.hs) extra.push([L.job_housing, esc(L.housing_single)]);
+    if (j.pub) extra.push([L.job_posted, esc(fmtDate(j.pub)) + (j.hw ? ' · ' + esc(f('job_hw_no', {no: j.hw})) : '')]);
+    var dl = function (rs) { return '<dl>' + rs.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl>'; };
+    h += dl(rows);
+    if (extra.length) h += '<details class="jdet"><summary>' + esc(L.more_details) + '</summary>' + dl(extra) + '</details>';
+    h += '<div class="btns">';
     if (j.o) h += '<a class="btn sm" data-apply="official" href="' + esc(j.o) + '" target="_blank" rel="noopener nofollow">' + esc(L.job_apply_official) + '</a>';
     if (j.u) h += '<a class="btn sm' + (j.o ? ' ghost' : '') + '" data-apply="source" href="' + esc(j.u) + '" target="_blank" rel="noopener nofollow">' + esc(j.o ? L.job_apply_source : L.job_apply) + '</a>';
     h += '<p class="vnote">' + esc(L.visa_check) + ' <a href="/' + C.lang + '/guides/changing-jobs/">' + esc(L.visa_check_link) + '</a></p>';
@@ -138,12 +147,59 @@
     });
     shown = 0; out.innerHTML = '';
     var noSavedJobs = !list.length && savedOnly && !all.some(function (job) { return sv.indexOf(job.id) >= 0; });
-    cnt.textContent = list.length ? f('results_n', {n: list.length}) : (noSavedJobs ? L.saved_jobs_empty : L.no_results);
+    cnt.textContent = list.length ? f('results_n', {n: list.length.toLocaleString('en-US')}) : (noSavedJobs ? L.saved_jobs_empty : L.no_results);
     clear.hidden = list.length > 0 || !Array.from(q).some(function (entry) {
       return entry[0] !== 'sort' && entry[1].trim();
     });
     page();
+    showActive(q);
+    updateFloat();
   }
+  var ADV = ['emp', 'pay', 'hol120', 'bonus', 'official'];
+  var details = document.getElementById('jmoreopts'), act = document.getElementById('jactive'), actList = document.getElementById('jactive-list');
+  var flt = document.getElementById('jfloat'), resH = document.getElementById('jres-h'), resInView = false;
+  function fieldLabel(name, value) {
+    var el = form.elements.namedItem(name);
+    if (!el) return value;
+    if (el.type === 'checkbox') return el.parentNode.textContent.trim();
+    if (el.tagName === 'SELECT') { var o = el.options[el.selectedIndex]; return o ? o.textContent : value; }
+    return '“' + value + '”';
+  }
+  function showActive(q) {
+    var items = [], adv = 0;
+    q.forEach(function (v, k) {
+      if (!v || k === 'sort' || !String(v).trim()) return;
+      if (ADV.indexOf(k) >= 0) adv++;
+      items.push('<button type="button" class="chip jx" data-k="' + esc(k) + '" aria-label="' + esc(L.remove_cond + ': ' + fieldLabel(k, v)) + '">' + esc(fieldLabel(k, v)) + ' <span aria-hidden="true">×</span></button>');
+    });
+    actList.innerHTML = items.join(' ');
+    act.hidden = !items.length;
+    details.querySelector('.mcount').textContent = adv ? '(' + adv + ')' : '';
+  }
+  actList.addEventListener('click', function (e) {
+    var b = e.target.closest('button.jx'); if (!b) return;
+    var el = form.elements.namedItem(b.getAttribute('data-k'));
+    if (!el) return;
+    if (el.type === 'checkbox') el.checked = false; else el.value = '';
+    apply();
+    cnt.focus();
+  });
+  function updateFloat() {
+    flt.textContent = f('show_jobs_n', {n: list.length.toLocaleString('en-US')});
+    flt.hidden = !ready || resInView || !list.length;
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      var r = es[0].boundingClientRect;
+      resInView = es[0].isIntersecting || r.top < 0;
+      updateFloat();
+    }).observe(resH);
+  }
+  flt.addEventListener('click', function (e) {
+    e.preventDefault();
+    resH.scrollIntoView({block: 'start'});
+    cnt.focus({preventScroll: true});
+  });
   function syncLanguageLinks(fields) {
     var params = new URLSearchParams();
     fields.forEach(function (v, k) { if (v) params.set(k, v); });
@@ -174,6 +230,8 @@
   form.addEventListener('change', function (e) {
     if (e.target !== form.elements.kw) apply();
   });
+  var sortSel = document.querySelector('select[name="sort"][form="jobsearch"]');
+  if (sortSel) sortSel.addEventListener('change', apply);
   form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
   form.addEventListener('reset', function () {
     var focusResults = document.activeElement === clear;
@@ -222,8 +280,9 @@
     });
   }
   retry.addEventListener('click', loadJobs);
-  document.getElementById('jresult-jump').hidden = false;
   restore();
+  var p0 = new URLSearchParams(location.search);
+  if (window.matchMedia('(min-width: 900px)').matches || ADV.some(function (k) { return p0.get(k); })) details.open = true;
   syncLanguageLinks(new FormData(form));
   loadJobs();
 })();

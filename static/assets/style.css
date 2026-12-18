@@ -188,7 +188,7 @@ details.lang .short{display:none}
 .hl-label{font-weight:700;color:var(--red);margin-right:4px;flex-basis:100%}
 .hlangs a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:18px;text-decoration:none;color:var(--ink);background:var(--card)}
 .hlangs a[aria-current]{background:var(--bay);color:var(--bg);border-color:var(--bay)}
-@media(max-width:600px){.logo small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:60vw}}
+@media(max-width:600px){.logo small{white-space:normal;font-size:11px;line-height:1.3;text-wrap:balance}.logo small .by{display:none}}
 
 /* Home (2026-11 refresh) */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -372,3 +372,76 @@ footer nav a{min-height:44px}
   .poster-qr img{width:70mm;height:70mm}
   @page{size:A4 portrait;margin:15mm}
 }
+/* Job search, 2026-12-18: shorter form on phones, result header with sort, condition chips, floating button */
+.sform .srow.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:330px){.sform .srow.two{grid-template-columns:minmax(0,1fr)}}
+.sform fieldset.quick{border:0;padding:0;gap:8px}
+.sform fieldset.quick legend{padding:0 0 6px}
+.sform .quick .chk{border:1px solid var(--line);border-radius:22px;padding:0 12px 0 8px;font-size:14px;background:var(--card);cursor:pointer}
+.sform .quick .chk:has(input:checked){border-color:var(--bay);background:var(--bayf);font-weight:700}
+.moreopts{border-top:1px solid var(--line);padding-top:6px}
+.moreopts>summary{min-height:44px;display:flex;align-items:center;gap:6px;font-weight:700;cursor:pointer;color:var(--bay)}
+.moreopts[open]>summary{margin-bottom:10px}
+.moreopts .srow{margin-bottom:12px}
+.rhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 16px}
+.rhead h2{margin:0}
+.jsort{display:grid;gap:4px;font-weight:700;font-size:14.5px}
+.jsort select{font:inherit;font-weight:400;min-height:44px;padding:0 12px;border:1px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink)}
+.jcount{font-weight:700;font-size:17px;margin:12px 0 6px}
+.jactive{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
+.jactive .jx{min-height:44px;font:inherit;font-size:14.5px;cursor:pointer}
+.jactive .jx span{font-size:16px;color:var(--ink)}
+.jdet{margin:8px 0 0}
+.jdet>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:var(--bay);font-size:15px}
+.jfloat{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:30;box-shadow:0 6px 18px rgba(0,0,0,.25);max-width:calc(100% - 32px);white-space:nowrap}
+.jfloat[hidden]{display:none}
+@media(min-width:900px){.jfloat{display:none}}
+#jres-h{scroll-margin-top:96px}
+/* Help pages ("困ったとき") and the warm accent, 2026-12-18 */
+:root{--warm:light-dark(#a8480c,#ffb27a);--warmf:light-dark(#fdf1e6,#2a1d12)}
+.ico{width:28px;height:28px;flex:none}
+.ico.big{width:44px;height:44px;padding:9px;border-radius:14px;background:var(--warmf);color:var(--warm);box-sizing:content-box}
+.htop{display:flex;align-items:center;gap:14px;margin-top:8px}.htop h1{margin:0}
+.hcats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px;margin:14px 0}
+.hcat{display:flex;align-items:center;gap:10px;min-height:64px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:700;font-size:16.5px;line-height:1.3}
+.hcat .ico{color:var(--warm);width:30px;height:30px}
+.hcat:hover{border-color:var(--warm)}
+.hcat[aria-current]{border-color:var(--warm);background:var(--warmf);color:var(--ink)}
+@media(max-width:600px){.hcats{grid-template-columns:repeat(2,minmax(0,1fr))}.hcat{flex-direction:column;align-items:flex-start;gap:6px;min-height:84px}}
+.now{border-left:5px solid var(--warm);margin:18px 0}
+.now h2{margin-top:0}
+.steps{padding-left:1.4em;margin:0;font-size:17px}.steps li{margin:8px 0}
+details.faq>summary{font-size:16.5px}details.faq>p{padding:0 18px 14px;margin:0}
+.emerg{margin:14px 0}.emerg .sh{margin-top:0}
+.tels.small{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}.tels.small .tel b{font-size:18px}
+/* Home, 2026-12-18 brief: hero with two buttons, help tiles, jobs + featured, map only */
+.hero3{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px 32px;align-items:center}
+.hero3 h1{font-size:clamp(30px,5vw,46px);line-height:1.2;margin:4px 0 10px}
+.hero3 .lead{font-size:17.5px;margin:0 0 18px}
+.hero-photo{margin:0;position:relative}.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px}
+.hero-photo figcaption{position:absolute;right:10px;bottom:8px;font-size:11.5px;color:#fff;text-shadow:0 1px 3px rgb(0 0 0 / .8)}
+.hero-btns{gap:12px}
+.btn.big{min-height:56px;padding:0 24px;font-size:17.5px;gap:10px}
+.btn.big .ico,.btn .ico{width:22px;height:22px}
+.btn.warm{background:var(--warm);color:light-dark(#fff,#1a0e05)}
+.btn.sm.warm{gap:8px}
+@media(max-width:820px){.hero3{grid-template-columns:minmax(0,1fr)}.hero-photo{order:-1}.hero-photo img{aspect-ratio:2/1;border-radius:14px}
+  .hero-btns{display:grid;grid-template-columns:1fr 1fr}.hero-btns .btn{justify-content:center;padding:0 12px}}
+.jobs2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 28px;align-items:start}
+.jobs2 h3{margin:0 0 10px}
+@media(max-width:820px){.jobs2{grid-template-columns:minmax(0,1fr)}}
+.feat3{display:grid;gap:10px}
+.jmini .why{font-size:14.5px;color:var(--ink);background:var(--bayf);border-radius:10px;padding:8px 12px;margin-top:4px}
+.jmini .why ul{margin:2px 0 0;padding-left:1.2em}
+.noref{margin-top:14px;font-weight:700;color:var(--ink)}
+.two-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}.two-cards .card{margin:0}
+.femerg{margin:6px 0;font-size:13.5px;color:var(--soft)}.femerg b{color:var(--ink)}
+.home-hero{padding-block:22px 26px}
+.jobs2 .hfind{grid-area:auto}
+.season{margin-bottom:26px}
+.logo small .ph{display:inline-block}
+.joblist ol{margin:0 0 18px;padding-left:1.4em}.joblist li{margin:6px 0;line-height:1.5}.joblist a{font-weight:700}
+.card.job[id]{scroll-margin-top:90px}
+.glance .job dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 16px;margin:0}
+.glance .job dt,.glance .job dd{margin:0;padding:0}.glance .job dt{color:var(--soft)}.glance .job dd{font-weight:700}
+.joblist li .note{display:block;margin-top:2px}

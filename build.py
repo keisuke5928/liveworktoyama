@@ -384,18 +384,29 @@ def lang_switch(lang, alternates, ja_only=False):
     note = f'<li><p class="only">{esc(t("ja", "ja_only_note"))}</p></li>' if ja_only else ""
     label = UI[cur]["lang_name"]
     return (
-        f'<details class="lang" name="header-disclosure"><summary aria-label="{esc(t(cur, "language"))}: {esc(label)}">{GLOBE}<span class="full">{esc(label)}</span><span class="short">{esc(UI[cur]["lang_short"])}</span></summary>'
+        f'<details class="lang" name="header-disclosure"><summary aria-label="{esc(UI[cur]["lang_short"])} – {esc(t(cur, "language"))}: {esc(label)}">{GLOBE}<span class="full">{esc(label)}</span><span class="short">{esc(UI[cur]["lang_short"])}</span></summary>'
         f'<ul>{note}{"".join(items)}</ul></details>'
     )
+
+
+def tagline_html(lang):
+    """The line under the logo. On phones "· by Oiyo" is hidden and the rest may wrap, so it is never cut off (2026-12-18)."""
+    main, sep, by = t(lang, "tagline").rpartition(" · ")
+    if lang == "ja":  # break only between phrases (外国籍の方のための / 富山の仕事と暮らし), never inside one
+        main = "".join(f'<span class="ph">{esc(w)}</span>' for w in main.split(" "))
+    else:
+        main = esc(main)
+    return f'{main}<span class="by"> · {esc(by)}</span>' if sep else esc(by)
 
 
 def header(lang, section, alternates, ja_only=False):
     nl = "ja" if ja_only else lang
     links = [
-        ("home", f"/{nl}/", t(nl, "nav_home")),
-        ("news", f"/{nl}/news/", t(nl, "nav_news")),
-        ("guides", f"/{nl}/guides/", t(nl, "nav_guides")),
+        # 2026-12-18: the two pillars first; "Home" is the logo (it was listed twice)
         ("jobs", f"/{nl}/jobs/", t(nl, "nav_jobs")),
+        ("help", f"/{nl}/help/", t(nl, "nav_help")),
+        ("guides", f"/{nl}/guides/", t(nl, "nav_guides")),
+        ("news", f"/{nl}/news/", t(nl, "nav_news")),
         ("students", f"/{nl}/students/", t(nl, "nav_students")),
     ]
     cur_attr = ' aria-current="page"'
@@ -408,7 +419,7 @@ def header(lang, section, alternates, ja_only=False):
     return (
         f'<a class="skip" href="#main">{esc(t(nl, "skip"))}</a>\n<header>\n  <div class="bar">\n'
         f'    <a class="logo" href="/{nl}/"><picture><source srcset="/img/brand/wordmark-dark.png" media="(prefers-color-scheme: dark)">'
-        f'<img src="/img/brand/wordmark.png" width="800" height="143" alt="Live &amp; Work Toyama"></picture><small lang="{UI[nl]["html_lang"]}">{esc(t(nl, "tagline"))}</small></a>\n'
+        f'<img src="/img/brand/wordmark.png" width="800" height="143" alt="Live &amp; Work Toyama"></picture><small lang="{UI[nl]["html_lang"]}">{tagline_html(nl)}</small></a>\n'
         f'    <nav class="desktop-nav" aria-label="{esc(t(nl, "nav_label"))}">{nav}</nav>\n'
         f'    {lang_switch(lang, alternates, ja_only)}\n'
         f'    <details class="mobile-nav" name="header-disclosure"><summary>{esc(t(nl, "mobile_menu"))}</summary>'
@@ -425,15 +436,22 @@ def scene(lang, slim=False):
 
 
 def share_block(lang, path, title):
-    """Share buttons. On phones the "Share" button opens the phone's own share menu (LINE, Zalo, Messenger, WhatsApp...)."""
+    """Share buttons (2026-12-18 brief: Facebook, Messenger, WhatsApp, LINE, Zalo, Viber, copy link).
+    Messenger and Viber open their apps, so they show on phones only (site.js). Zalo has no share link without a
+    registered app, so phones get the system share menu, which lists Zalo when it is installed."""
     url = BASE + path
+    u = quote(url, safe="")
     share_text = quote(f"{title} {url}")
+    a = lambda net, href, label, mobile=False: (f'<a class="btn sm" href="{href}" target="_blank" rel="noopener" data-share-net="{net}"'
+                                               f'{" data-mobile hidden" if mobile else ""}>{label}</a>')
     return (
         f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(t(lang, "share"))}</h2><div class="btns">'
-        f'<button class="btn sm" type="button" data-share data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
-        f'<a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u={quote(url, safe="")}" target="_blank" rel="noopener">Facebook</a>'
-        f'<a class="btn sm" href="https://wa.me/?text={share_text}" target="_blank" rel="noopener">WhatsApp</a>'
-        f'<a class="btn sm" href="https://social-plugins.line.me/lineit/share?url={quote(url, safe="")}" target="_blank" rel="noopener">LINE</a>'
+        + a("facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}", "Facebook")
+        + a("messenger", f"fb-messenger://share/?link={u}", "Messenger", True)
+        + a("whatsapp", f"https://wa.me/?text={share_text}", "WhatsApp")
+        + a("line", f"https://social-plugins.line.me/lineit/share?url={u}", "LINE")
+        + a("viber", f"viber://forward?text={share_text}", "Viber", True)
+        + f'<button class="btn sm" type="button" data-share data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
         f'<button class="btn sm ghost" type="button" data-copy data-done="{esc(t(lang, "copied"))}" '
         f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button></div>'
         f'<p class="note" data-copy-status role="status"></p>'
@@ -474,7 +492,10 @@ def footer(lang):
         '<a href="/my/" lang="my">မြန်မာ</a>'
         + "".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(social_label(k))}</a>' for k, u in SITE.get("social", {}).items() if web_url(u))
         + '</nav>\n'
-        f'  <p class="note" style="margin:0;flex-basis:100%">{esc(t(nl, "footer_note"))} {esc(t(nl, "footer_note2"))}</p>\n'
+        + (f'  <p class="femerg" style="flex-basis:100%"><a href="/{nl}/help/">{esc(t(nl, "nav_help"))}</a>: '
+           + " · ".join(f'<b>{esc(PHONES[k]["num"])}</b> {esc(pick(PHONES[k]["short"], nl))}' for k in ("119", "110", "tic") if k in PHONES)
+           + '</p>\n' if PHONES else "")
+        + f'  <p class="note" style="margin:0;flex-basis:100%">{esc(t(nl, "disclaimer"))} {esc(t(nl, "footer_note2"))}</p>\n'
         "</div></footer>\n"
     )
 
@@ -499,6 +520,8 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
         for l in LANGS:
             if l in alternates:
                 lines.append(f'<link rel="alternate" hreflang="{UI[l]["hreflang"]}" href="{BASE + alternates[l]}">')
+        if "my" in alternates:  # the Burmese entry page (/my/) pairs with the home pages
+            lines.append(f'<link rel="alternate" hreflang="my" href="{BASE + alternates["my"]}">')
         lines.append(f'<link rel="alternate" hreflang="x-default" href="{BASE + (xdefault or alternates.get("en", path))}">')
     img = BASE + (og_image or "/img/og-default.png")
     lines += [
@@ -512,7 +535,7 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
         '<meta property="og:image:height" content="630">',
         f'<meta property="og:locale" content="{UI[lang]["og_locale"]}">',
     ]
-    for l in alternates:
+    for l in (x for x in alternates if x in UI):
         if l != lang and UI[l]["og_locale"] != UI[lang]["og_locale"]:
             lines.append(f'<meta property="og:locale:alternate" content="{UI[l]["og_locale"]}">')
     lines += [
@@ -522,10 +545,11 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
         '<link rel="apple-touch-icon" href="/img/logo.png">',
         '<link rel="preconnect" href="https://fonts.googleapis.com">',
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
-        '<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">',
+        # web fonts load without blocking the first paint (2026-12-18, Lighthouse mobile)
+        '<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet"></noscript>',
     ]
     if lang == "vi":
-        lines.append('<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&subset=vietnamese&display=swap" rel="stylesheet">')
+        lines.append('<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&subset=vietnamese&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&subset=vietnamese&display=swap" rel="stylesheet"></noscript>')
     lines.append(f'<link rel="stylesheet" href="/assets/style.css?v={CSS_V}">')
     if SITE.get("gsc_verification"):
         lines.append(f'<meta name="google-site-verification" content="{esc(SITE["gsc_verification"])}">')
@@ -552,7 +576,7 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
             "||!(navigator.languages&&navigator.languages.length))return;"
             f"var sent=0,t,ev=['pointerdown','keydown','scroll','touchstart','wheel','mousemove'],"
             f"go=function(){{if(sent)return;sent=1;clearTimeout(t);ev.forEach(function(e){{removeEventListener(e,go,true)}});"
-            f"document.removeEventListener('visibilitychange',v);gtag('config','{gid}',o);"
+            f"document.removeEventListener('visibilitychange',v);gtag('config','{gid}',o);var hv=document.querySelector('meta[name=lwt-help]');if(hv)gtag('event','help_view',{{topic:hv.content}});"
             f"var sc=document.createElement('script');sc.async=true;sc.src='https://www.googletagmanager.com/{loader}?id={gid}';"
             "document.head.appendChild(sc)},"
             "arm=function(){clearTimeout(t);if(document.visibilityState==='visible')t=setTimeout(go,5000)},"
@@ -583,10 +607,10 @@ def write(path, content):
 
 
 def page(lang, path, title, desc, body, *, section=None, alternates=None, og_image=None, og_type="website",
-         jsonld=(), slim=True, ja_only=False, xdefault=None, lastmod=None, sitemap=True, banner=None):
+         jsonld=(), slim=True, ja_only=False, xdefault=None, lastmod=None, sitemap=True, banner=None, extra=""):
     alternates = alternates or {lang: path}
     full_title = title if title.endswith(SITE["name"]) else f"{title} | {SITE['name']}"
-    doc = head(lang, full_title, desc, path, alternates, og_image, og_type, jsonld, xdefault)
+    doc = head(lang, full_title, desc, path, alternates, og_image, og_type, jsonld, xdefault, extra=extra)
     body_tag = '<body class="home-page">' if section == "home" else "<body>"
     doc += body_tag + "\n" + header(lang, section, alternates, ja_only)
     doc += (banner or scene(lang if not ja_only else "ja", slim)) + "\n"
@@ -630,117 +654,120 @@ def home_banner(lang):
             f'<figcaption>{esc(t(lang, "photo_credit"))}: Live &amp; Work Toyama</figcaption></figure>')
 
 
+def hero_photo(lang):
+    """Hero photo slot (2026-12-18). Put home.jpg (and optional home.webp), about 1600x900, in static/img/hero/ to replace it.
+    Use only your own photos or images with a clear license. Without it, the owner's Uchikawa photo is used."""
+    custom = ROOT / "static/img/hero/home.jpg"
+    if custom.exists():
+        webp = '<source type="image/webp" srcset="/img/hero/home.webp">' if (ROOT / "static/img/hero/home.webp").exists() else ""
+        img = '<img src="/img/hero/home.jpg" width="1600" height="900"'
+        pic = f'<picture>{webp}{img} alt="{esc(t(lang, "home_photo_alt"))}" fetchpriority="high" decoding="async"></picture>'
+    else:
+        src = "/img/photos/home-hero-uchikawa"
+        pic = (f'<picture><source type="image/webp" srcset="{src}-720.webp 720w, {src}-1080.webp 1080w" sizes="(min-width:900px) 50vw, 100vw">'
+               f'<img src="{src}-1080.jpg" srcset="{src}-720.jpg 720w, {src}-1080.jpg 1080w" sizes="(min-width:900px) 50vw, 100vw" width="1080" height="500" '
+               f'alt="{esc(t(lang, "home_photo_alt"))}" fetchpriority="high" decoding="async"></picture>')
+    return f'<figure class="hero-photo">{pic}<figcaption>{esc(t(lang, "photo_credit"))}: Live &amp; Work Toyama</figcaption></figure>'
+
+
+def card_pdf(lang):
+    return f"/cards/lwt-card-{lang}.pdf" if (ROOT / "static" / "cards" / f"lwt-card-{lang}.pdf").exists() else None
+
+
 def build_home(lang):
+    """Top page (2026-12-18 owner brief): two pillars first (jobs, help), then one thing per section."""
     path = f"/{lang}/"
     allj = JOBS + AUTO_JOBS
-    # 1. Hero: who the site is for, languages, and a job search box (works without JavaScript: plain GET form)
-    city_opts = "".join(f'<option value="{r}">{esc(t(lang, "region_" + r))}</option>' for r in REGION_ORDER if all_jobs_in(r))
-    emp_opts = "".join(f'<option value="{v}">{esc(t(lang, "emp_" + v))}</option>' for v in EMPLOYMENT_TYPES)
-    find = (f'<form class="hfind" action="/{lang}/jobs/search/" method="get" role="search" aria-labelledby="home-search-title">'
-            f'<h2 id="home-search-title" tabindex="-1">{esc(t(lang, "home_find_h"))}</h2><div class="hrow">'
-            f'<label class="hwide">{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}"></label>'
-            f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "any"))}</option>{city_opts}</select></label>'
-            f'<label>{esc(t(lang, "f_emp"))}<select name="emp"><option value="">{esc(t(lang, "any"))}</option>{emp_opts}</select></label>'
-            f'<button class="btn hwide" type="submit">{esc(t(lang, "home_find_btn"))}</button></div>'
-            f'<div class="hfind-links"><a href="/{lang}/jobs/search/">{esc(t(lang, "home_find_all"))}</a>'
-            f'<a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))}</a></div></form>')
     heading = esc(t(lang, "home_h1"))
     if lang == "ja":
         heading = heading.replace("、", "、<wbr>", 1)
+    # 1. Hero: photo, one line, two buttons only
     body = band(
-        f'<div class="hero2"><div class="hero-intro"><p class="kicker">{esc(t(lang, "home_kicker"))}</p>'
-        f'<h1>{heading}</h1><p class="lead">{esc(t(lang, "home_lead"))}</p>'
-        + (f'<p class="hlatest"><span class="tag">{esc(t(lang, "home_news"))}</span> '
-           f'<a href="/{lang}/news/{NEWS[0]["slug"]}/" data-cta="home_latest">{esc(news_title(NEWS[0], lang))}</a></p>' if NEWS else "") +
-        f'<div class="btns home-actions"><a class="btn sm home-help" href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a>'
-        f'<a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a>'
-        f'<a class="home-job-jump" href="#home-search-title">{esc(t(lang, "home_jobs_jump"))} <span aria-hidden="true">↓</span></a></div></div>'
-        # 2026-12-17 owner: "the UI is cluttered". Languages are in the header switch and menu, and guides, news and
-        # students are in the menu, so the hero keeps only the newcomer guide here.
-        f'{find}<div class="hero-links"><div class="btns">'
-        f'<a class="btn ghost" href="/{lang}/guides/first-steps-in-toyama/">{esc(t(lang, "home_new_resident"))}</a></div></div>'
-        + (f'<div class="hero-map"><h2 class="maph">{esc(t(lang, "home_map_h"))}</h2><p class="note">{esc(t(lang, "home_map_lead"))} {esc(t(lang, "map_jobs_note"))}</p>'
-           f'{town_map(lang)}<div class="chips tchips">{town_chips(lang)}</div></div>' if TOWN_MAP else "")
-        + '</div>',
-        cls="home-hero",
-    )
-    # Seasonal reminder (the site is rebuilt every morning, so this follows the calendar)
+        f'<div class="hero3"><div class="hero-text"><p class="kicker">{esc(t(lang, "home_kicker"))}</p><h1>{heading}</h1>'
+        f'<p class="lead">{esc(t(lang, "home_lead"))}</p><div class="btns hero-btns">'
+        f'<a class="btn big" href="/{lang}/jobs/search/" data-cta="home_jobs">{icon("work")}{esc(t(lang, "home_btn_jobs"))}</a>'
+        f'<a class="btn big warm" href="/{lang}/help/" data-cta="home_help">{icon("alert")}{esc(t(lang, "nav_help"))}</a></div></div>'
+        f'{hero_photo(lang)}</div>', cls="home-hero")
+    # 2. Help by problem
+    body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "home_help_h"))}</h2><a href="/{lang}/help/">{esc(t(lang, "help_all"))} →</a></div>{help_nav(lang)}')
+    # 3. Job search + 3 featured jobs
+    city_opts = "".join(f'<option value="{r}">{esc(t(lang, "region_" + r))}</option>' for r in REGION_ORDER if all_jobs_in(r))
+    cats = ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]
+    cat_opts = "".join(f'<option value="{c}">{esc(t(lang, "job_cat_" + c))}</option>' for c in cats)
+    find = (f'<form class="hfind" action="/{lang}/jobs/search/" method="get" role="search" aria-labelledby="home-search-title">'
+            f'<h2 id="home-search-title" tabindex="-1">{esc(t(lang, "home_find_h"))}</h2><div class="hrow">'
+            f'<label class="hwide">{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}" enterkeyhint="search"></label>'
+            f'<label>{esc(t(lang, "f_cat"))}<select name="cat"><option value="">{esc(t(lang, "any"))}</option>{cat_opts}</select></label>'
+            f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "f_any_city"))}</option>{city_opts}</select></label>'
+            f'<button class="btn hwide" type="submit">{esc(t(lang, "home_find_btn"))}</button></div>'
+            f'<div class="hfind-links"><a href="/{lang}/jobs/search/?new=1">{esc(t(lang, "opt_new"))}</a>'
+            f'<a href="/{lang}/jobs/search/?emp=part_time">{esc(t(lang, "home_parttime"))}</a>'
+            f'<a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=f"{len(allj):,}"))}</a></div></form>')
+    feat = ""
+    for x in JOBS[:3]:
+        pay = pick(x["pay_text"], lang) if x.get("pay_text") else ""
+        why = [s.strip() for s in re.split(r"(?<=[。.!?！？])\s*", pick(x["why"], lang)) if s.strip()] if x.get("why") else []
+        feat += (f'<a class="card jmini" href="/{lang}/jobs/#{esc(x["id"])}"><span class="tag">{esc(t(lang, "job_cat_" + x.get("category", "other")))}</span>'
+                 + (f'<span class="sample">{esc(t(lang, "job_paid"))}</span>' if x.get("paid") else "")
+                 + f'<b>{esc(pick(x["title"], lang))}</b><span class="note">{esc(pick(x["employer"], lang))} · {esc(t(lang, "region_" + x["region"]))}</span>'
+                 + (f'<span class="note">{esc(pay)}</span>' if pay else "")
+                 + (f'<span class="why"><b>{esc(t(lang, "job_why"))}</b><ul>' + "".join(f"<li>{esc(w)}</li>" for w in why[:3]) + '</ul></span>' if why else "") + '</a>')
+    jobs = (f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_jobs"))}</h2><a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=f"{len(allj):,}"))} →</a></div>'
+            f'<div class="jobs2">{find}<div>' + (f'<h3>{esc(t(lang, "home_featured"))}</h3><div class="feat3">{feat}</div>' if feat else "") + '</div></div>'
+            f'<p class="note noref">{esc(t(lang, "job_no_referral"))}</p>')
+    body += "\n" + band(jobs, cls="tint")
+    # 4. Town map: job counts by town are shown on the map only
+    if TOWN_MAP:
+        body += "\n" + band(f'<h2 class="sh">{esc(t(lang, "home_town_h"))}</h2><p class="note">{esc(t(lang, "home_map_lead"))} {esc(t(lang, "map_jobs_note"))}</p>'
+                             f'<div class="hero-map">{town_map(lang)}</div>')
+    # 5. Season + latest news
     mon = TODAY_JST.month
     season = {12: ("winter", ["driving-in-snow", "winter-clothes-and-heating"]), 1: ("winter", ["driving-in-snow", "winter-clothes-and-heating"]),
               2: ("winter", ["driving-in-snow", "winter-clothes-and-heating"]), 3: ("spring", ["moving-procedures", "garbage-sorting"]),
               4: ("spring", ["moving-procedures", "garbage-sorting"]), 6: ("rain", ["earthquakes-and-heavy-snow"]),
               7: ("rain", ["earthquakes-and-heavy-snow"]), 8: ("rain", ["earthquakes-and-heavy-snow"]), 9: ("rain", ["earthquakes-and-heavy-snow"]),
               10: ("autumn", ["winter-clothes-and-heating", "driving-in-snow"]), 11: ("autumn", ["driving-in-snow", "winter-clothes-and-heating"])}.get(mon)
+    sea = ""
     if season:
-        gl = "".join(f'<a class="btn sm" href="/{lang}/guides/{g}/">{esc((GUIDE_BY_SLUG[g]["lang"].get(lang) or GUIDE_BY_SLUG[g]["lang"]["en"])["title"])}</a>'
+        feature = (f'<a class="btn sm warm" href="/{lang}/help/snow-disaster/" data-cta="season_feature">{icon("snow")}{esc(t(lang, "season_feature"))}</a>'
+                   if season[0] in ("winter", "rain") and any(h["slug"] == "snow-disaster" for h in HELP) else "")
+        gl = "".join(f'<a class="btn sm ghost" href="/{lang}/guides/{g}/">{esc((GUIDE_BY_SLUG[g]["lang"].get(lang) or GUIDE_BY_SLUG[g]["lang"]["en"])["title"])}</a>'
                      for g in season[1] if g in GUIDE_BY_SLUG)
-        body += "\n" + band(f'<div class="season"><p><span class="tag">{esc(t(lang, "season_label"))}</span> <b>{esc(t(lang, "season_" + season[0]))}</b></p><div class="btns">{gl}</div></div>', top0=True)
-    # 2. Phone numbers people need fast (tap to call)
-    # 119 and 110 are shown as numbers only (no tap-to-call), to avoid calls by mistake (owner request 2026-11-27)
-    tels = [("119", None, "tel_119", "red"), ("110", None, "tel_110", "red"), ("#7119", "%237119", "tel_7119", ""), ("#8000", "%238000", "tel_8000", ""), ("076-441-6330", "0764416330", "tel_tic", "")]
-    tel_html = "".join(
-        f'<a class="tel {c}" href="tel:{h}"><b>{esc(n)}</b><span>{esc(t(lang, k))}</span></a>' if h else
-        f'<div class="tel {c}"><b>{esc(n)}</b><span>{esc(t(lang, k))}</span></div>' for n, h, k, c in tels)
-    body += "\n" + band(f'<h2 class="sh">{esc(t(lang, "home_phone_h"))}</h2><div class="tels">{tel_html}</div>'
-                         f'<p class="note"><a href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a> · <a href="/{lang}/guides/sick-or-hurt/">{esc(pick({l: GUIDE_BY_SLUG["sick-or-hurt"]["lang"][l]["title"] for l in GUIDE_BY_SLUG["sick-or-hurt"]["lang"]}, lang))}</a></p>', top0=True)
-    # 3. Latest news with pictures and dates
+        sea = f'<div class="season"><p><span class="tag">{esc(t(lang, "season_label"))}</span> <b>{esc(t(lang, "season_" + season[0]))}</b></p><div class="btns">{feature}{gl}</div></div>'
     cards = ""
     for n in NEWS[:3]:
         url = f"/{lang}/news/{n['slug']}/"
         cards += (f'<article class="card ncard"><a href="{url}" tabindex="-1" aria-hidden="true">{news_card_image(n, home=True)}</a>'
                   f'<p class="nmeta"><time datetime="{n["date"]}">{esc(short_date(n["date"], lang))}</time> · {esc(t(lang, "cat_" + n["category"]))}</p>'
                   f'<h3><a href="{url}">{esc(news_title(n, lang))}</a></h3></article>')
-    body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "home_news"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{cards}</div>', cls="tint")
-    # 4. Jobs: by type, by area, new, featured
-    if allj:
-        from collections import Counter
-        cc = Counter(j.get("category", "other") for j in allj)
-        pt_n = sum(1 for j in allj if j.get("employment") == "part_time")
-        cats = "".join(f'<a class="chip" href="/{lang}/jobs/search/?cat={c}">{esc(t(lang, "job_cat_" + c))} <span>{n}</span></a>' for c, n in cc.most_common())
-        week = (TODAY_JST - datetime.timedelta(days=7)).isoformat()
-        new_n = sum(1 for j in allj if (j.get("published") or j.get("first_listed") or "") >= week)
-        feat = ""
-        for x in JOBS[:3]:
-            pay = pick(x["pay_text"], lang) if x.get("pay_text") else ""
-            feat += (f'<a class="card jmini" href="/{lang}/jobs/#{esc(x["id"])}"><span class="tag">{esc(t(lang, "job_cat_" + x.get("category", "other")))}</span>'
-                     + (f'<span class="sample">{esc(t(lang, "job_paid"))}</span>' if x.get("paid") else "")
-                     + f'<b>{esc(pick(x["title"], lang))}</b><span class="note">{esc(pick(x["employer"], lang))} · {esc(t(lang, "region_" + x["region"]))}</span>'
-                     + (f'<span class="note">{esc(pay)}</span>' if pay else "")
-                     + (f'<span class="note why">{esc(t(lang, "job_why"))} {esc(pick(x["why"], lang))}</span>' if x.get("why") else "") + '</a>')
-        jobs = (f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_jobs"))}</h2><a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=len(allj)))} →</a></div>'
-                f'<h3>{esc(t(lang, "home_by_cat"))}</h3><div class="chips">{cats}</div>'
-                f'<div class="btns"><a class="btn sm" href="/{lang}/jobs/search/?new=1">{esc(t(lang, "home_new_jobs", n=new_n))}</a>'
-                f'<a class="btn sm ghost" href="/{lang}/jobs/search/?emp=part_time">{esc(t(lang, "home_parttime"))} ({pt_n})</a></div>'
-                f'<p class="note">{esc(t(lang, "home_parttime_note"))} <a href="/{lang}/students/">{esc(t(lang, "btn_students"))}</a></p>'
-                + (f'<h3>{esc(t(lang, "home_featured"))}</h3><div class="ngrid">{feat}</div>' if feat else "")
-                + f'<p class="note">{esc(t(lang, "jobs_note"))}</p>')
-        body += "\n" + band(jobs)
-    # 5. The first life guides as tiles (all of them made the page very long on phones); the rest are one tap away
+    body += "\n" + band(f'{sea}<div class="shead"><h2 class="sh">{esc(t(lang, "home_news"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{cards}</div>', cls="tint")
+    # 6. Life guides
     tiles = ""
-    for g in GUIDES[:8]:
+    for g in GUIDES[:6]:
         d = g["lang"].get(lang) or g["lang"]["en"]
         tiles += f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/"><b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
-    body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><div class="ggrid">{tiles}</div>', cls="tint")
-    body += "\n" + band(f'<div class="card upd"><h2 class="sh">{esc(t(lang, "home_updates_h"))}</h2><p>{esc(t(lang, "home_updates"))}</p>'
-                         f'<div class="btns">' + "".join(f'<a class="btn sm" data-cta="social_{esc(k)}" href="{esc(u)}" rel="noopener" target="_blank">{esc(social_label(k))}</a>' for k, u in SITE.get("social", {}).items() if web_url(u))
-                         + f'<a class="btn sm ghost" href="/{lang}/feed.xml">{esc(t(lang, "home_rss"))}</a></div></div>')
-    body += "\n" + band(f'<div class="rule"><p>{esc(t(lang, "disclaimer"))}</p></div>')
+    body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><div class="ggrid">{tiles}</div>'
+                        f'<div class="btns home-actions"><a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
+    # 7. Contact card (PDF) for people and for companies; 8. follow and updates
+    pdf, biz_pdf = card_pdf(lang), card_pdf("business-ja")
+    card_html = ""
+    if pdf or biz_pdf:
+        card_html = (f'<div class="card upd"><h2 class="sh">{esc(t(lang, "home_cards_h"))}</h2><p>{esc(t(lang, "home_cards_lead"))}</p><div class="btns">'
+                     + (f'<a class="btn sm" href="{pdf}" download data-dl="card_{lang}">{esc(t(lang, "card_personal"))}</a>' if pdf else "")
+                     + (f'<a class="btn sm ghost" href="{biz_pdf}" download data-dl="card_business" lang="ja">{esc(t(lang, "card_business"))}</a>' if biz_pdf else "")
+                     + '</div></div>')
+    follow = (f'<div class="card upd"><h2 class="sh">{esc(t(lang, "home_updates_h"))}</h2><p>{esc(t(lang, "home_updates"))}</p>'
+              f'<div class="btns">' + "".join(f'<a class="btn sm" data-cta="follow_{esc(k)}" href="{esc(u)}" rel="noopener" target="_blank">{esc(social_label(k))}</a>' for k, u in SITE.get("social", {}).items() if web_url(u))
+              + f'<a class="btn sm ghost" href="/{lang}/feed.xml">{esc(t(lang, "home_rss"))}</a></div></div>')
+    body += "\n" + band(f'<div class="two-cards">{card_html}{follow}</div>', cls="tint")
     ld = [
         {"@context": "https://schema.org", **org_ld()},
-        {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "@id": BASE + "/#website",
-            "name": SITE["name"],
-            "alternateName": "liveworktoyama.com",
-            "url": BASE + "/",
-            "inLanguage": UI[lang]["hreflang"],
-            "description": t(lang, "home_desc"),
-            "publisher": {"@id": BASE + "/#org"},
-        },
+        {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE + "/#website", "name": SITE["name"],
+         "alternateName": "liveworktoyama.com", "url": BASE + "/", "inLanguage": UI[lang]["hreflang"],
+         "description": t(lang, "home_desc"), "publisher": {"@id": BASE + "/#org"}},
     ]
     page(lang, path, f'{SITE["name"]} | {t(lang, "tagline_short")}', t(lang, "home_desc"), body, section="home",
-         alternates=alts(lambda l: f"/{l}/"), jsonld=ld, slim=True, xdefault="/", banner="<!-- map -->" if TOWN_MAP else None)
+         alternates={**alts(lambda l: f"/{l}/"), "my": "/my/"}, jsonld=ld, slim=True, xdefault="/", banner="<!-- hero -->", og_image=og_for(lang, "home"))
 
 
 def build_news_list(lang):
@@ -771,6 +798,9 @@ def build_news_list(lang):
             f'{"".join(buttons)}</div><p class="note" role="status" data-count="{esc(t(lang, "news_topic_count"))}"></p></div>'
         )
     body += "\n" + band(f'{filters}<div class="newslist">{"".join(items)}</div>', top0=True)
+    fl = follow_links(lang)
+    if fl:
+        body += "\n" + band(f'<div class="card">{fl}<p class="note"><a href="/{lang}/feed.xml">RSS</a></p></div>', narrow=True)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_news"), path)]
     ld = [crumbs_ld(crumbs), {
         "@context": "https://schema.org", "@type": "CollectionPage", "name": t(lang, "news_h1"), "url": BASE + path,
@@ -1164,8 +1194,145 @@ def build_guide(g, lang):
             "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": " ".join(f["a"])}} for f in faq],
         })
     page(lang, path, title, d["description"], body, section="guides",
-         alternates={l: f"/{l}/guides/{g['slug']}/" for l in g["lang"]}, og_image="/img/og-guides.png", og_type="article",
+         alternates={l: f"/{l}/guides/{g['slug']}/" for l in g["lang"]}, og_image=og_for(lang, "guide-" + g["slug"]) or "/img/og-guides.png", og_type="article",
          jsonld=ld, lastmod=g["checked"] if len(g["checked"]) > 7 else None)
+
+
+# ---------------------------------------------------------------- help ("困ったとき", 2026-12-18 owner brief)
+HELP = json.loads((C / "help" / "topics.json").read_text(encoding="utf-8"))["topics"] if (C / "help" / "topics.json").exists() else []
+PHONES = json.loads((C / "help" / "phones.json").read_text(encoding="utf-8")) if (C / "help" / "phones.json").exists() else {}
+HELP_LOCAL = json.loads((C / "help" / "local.json").read_text(encoding="utf-8")) if (C / "help" / "local.json").exists() else {}
+HELP_CHECKED = "2026-12-18"
+EMERGENCY_KEYS = ["119", "110", "7119", "8000", "tic"]
+MEDICAL_NET = "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16"
+ICONS = {
+    "health": '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>',
+    "car": '<path d="M5 16V11l2-5h10l2 5v5M5 16h14M5 16v3h3v-3M16 16v3h3v-3M4 11h16"/><circle cx="8" cy="13.5" r=".6"/><circle cx="16" cy="13.5" r=".6"/>',
+    "snow": '<path d="M12 2v20M4 7l16 10M20 7L4 17M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/>',
+    "work": '<path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/>',
+    "home": '<path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/>',
+    "card": '<path d="M3 5h18v14H3z"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16c.6-1.6 1.8-2.4 3-2.4s2.4.8 3 2.4M14 10h4M14 13h4"/>',
+    "yen": '<path d="M6 3l6 8 6-8M12 11v10M7 13h10M7 17h10"/>',
+    "alert": '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 17.5v.5"/>',
+}
+
+
+def icon(name, cls="ico"):
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" '
+            f'stroke-linecap="round" stroke-linejoin="round">{ICONS.get(name, "")}</svg>')
+
+
+def phone_item(key, lang):
+    p = PHONES[key]
+    label = esc(pick(p["label"], lang))
+    red = " red" if p.get("red") else ""
+    if p.get("tel"):
+        return f'<a class="tel{red}" href="tel:{p["tel"]}" data-cta="tel_{esc(key)}"><b>{esc(p["num"])}</b><span>{label}</span></a>'
+    return f'<div class="tel{red}"><b>{esc(p["num"])}</b><span>{label}</span></div>'
+
+
+def emergency_block(lang, h="h2", small=False):
+    tels = "".join(phone_item(k, lang) for k in EMERGENCY_KEYS if k in PHONES)
+    cls = "tels small" if small else "tels"
+    return (f'<{h} class="sh" id="emergency">{esc(t(lang, "help_emergency_h"))}</{h}><div class="{cls}">{tels}</div>'
+            f'<p class="note">{esc(t(lang, "help_no_tap"))}</p>')
+
+
+def help_nav(lang, current=None):
+    tiles = "".join(
+        f'<a class="hcat" href="/{lang}/help/{h["slug"]}/" data-cta="help_{h["slug"]}"'
+        f'{" aria-current=\"page\"" if h["slug"] == current else ""}>{icon(h["icon"])}<span>{esc(pick(h["title"], lang))}</span></a>'
+        for h in HELP)
+    return f'<nav class="hcats" aria-label="{esc(t(lang, "help_cats_h"))}">{tiles}</nav>'
+
+
+def build_help_hub(lang):
+    path = f"/{lang}/help/"
+    crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_help"), path)]
+    body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(t(lang, "help_h1"))}</h1>'
+                + f'<div class="emerg card">{emergency_block(lang)}</div>', narrow=True)
+    body += "\n" + band(f'<h2 class="sh">{esc(t(lang, "help_cats_h"))}</h2><p class="lead">{esc(t(lang, "help_lead"))}</p>{help_nav(lang)}'
+                         f'<p class="note">{esc(t(lang, "help_tic_lead"))} <a href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a></p>',
+                         cls="tint", narrow=True)
+    body += "\n" + band(share_block(lang, path, t(lang, "help_h1")), narrow=True)
+    ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "CollectionPage", "name": t(lang, "help_title"),
+          "inLanguage": UI[lang]["hreflang"], "url": BASE + path,
+          "hasPart": [{"@type": "WebPage", "name": pick(h["title"], lang), "url": f"{BASE}/{lang}/help/{h['slug']}/"} for h in HELP]}]
+    page(lang, path, t(lang, "help_title"), t(lang, "help_desc"), body, section="help",
+         alternates=alts(lambda l: f"/{l}/help/"), jsonld=ld, og_image=og_for(lang, "help"))
+
+
+def help_local_frame(h, lang):
+    """Toyama-only practical info. Only official, sourced data is shown; empty frames stay as TODO comments."""
+    out = ""
+    if h["slug"] == "sick":
+        towns = HELP_LOCAL.get("hospitals_by_town") or {}
+        if towns:
+            rows = "".join(f'<li><a href="/{lang}/towns/{region_slug(r)}/hospitals/">{esc(t(lang, "region_" + r))}</a></li>' for r in REGION_ORDER if towns.get(r))
+            out += f'<ul class="cols">{rows}</ul>'
+        else:
+            out += "<!-- TODO(hospitals_by_town): 外国語対応の病院の市町村別リスト。県・市町村の公式データで確認できたら content/help/local.json に入れる -->"
+        if not HELP_LOCAL.get("holiday_doctors"):
+            out += "<!-- TODO(holiday_doctors): 休日当番医の案内（各市町村・医師会の公式ページのURLを確認してから） -->"
+        return (f'<section class="sect" aria-labelledby="h-hosp"><h2 id="h-hosp">{esc(t(lang, "help_hospital_h"))}</h2>'
+                f'<p>{esc(t(lang, "help_hospital_lead"))}</p><p><a class="btn sm" href="{MEDICAL_NET}" target="_blank" rel="noopener">{esc(t(lang, "help_hospital_btn"))}</a></p>{out}</section>')
+    if h["slug"] == "snow-disaster" and not HELP_LOCAL.get("outage"):
+        return "<!-- TODO(outage): 停電情報（北陸電力送配電）と市町村ハザードマップの公式URLを確認して content/help/local.json に入れる -->"
+    return ""
+
+
+def build_help_topic(h, lang):
+    path = f"/{lang}/help/{h['slug']}/"
+    title = pick(h["title"], lang)
+    crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_help"), f"/{lang}/help/"), (title, path)]
+    now = "".join(f"<li>{inline(x)}</li>" for x in pick(h["now"], lang))
+    phones = "".join(phone_item(k, lang) for k in h["phones"] if k in PHONES)
+    native = "".join(f"<li>{inline(x)}</li>" for x in pick(h["native"], lang))
+    native = f'<ul>{native}</ul><div class="tels">{phone_item("tic", lang)}</div>' if "tic" in PHONES else f"<ul>{native}</ul>"
+    gl = ""
+    for s in h.get("guides", []):
+        g = GUIDE_BY_SLUG.get(s)
+        if g:
+            d = g["lang"].get(lang) or g["lang"]["en"]
+            gl += f'<a class="card gtile" href="/{lang}/guides/{s}/"><b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
+    faq = pick(h["faq"], lang)
+    faq_html = "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq)
+    src = "".join(f'<li>{web_link(u, esc(n))}</li>' for n, u in h.get("sources", []))
+    visa = f'<div class="rule"><p lang="ja">{esc(t("ja", "help_visa_note"))}</p>' + (f'<p>{esc(t(lang, "help_visa_note"))}</p>' if lang != "ja" else "") + '</div>' if h["slug"] == "visa" else ""
+    parts = [
+        crumbs_html(crumbs, lang),
+        f'<div class="htop">{icon(h["icon"], "ico big")}<h1>{esc(title)}</h1></div>',
+        f'<p class="lead">{esc(pick(h["desc"], lang))}</p>',
+        visa,
+        f'<section class="now card" aria-labelledby="h-now"><h2 id="h-now">{esc(t(lang, "help_now_h"))}</h2><ol class="steps">{now}</ol></section>',
+        f'<section class="sect" aria-labelledby="h-tel"><h2 id="h-tel">{esc(t(lang, "help_phones_h"))}</h2><div class="tels">{phones}</div>'
+        + (f'<p class="note">{esc(t(lang, "help_no_tap"))}</p>' if any(PHONES[k].get("red") for k in h["phones"] if k in PHONES) else "") + '</section>',
+        f'<section class="sect" aria-labelledby="h-native"><h2 id="h-native">{esc(t(lang, "help_native_h"))}</h2>{native}</section>',
+        help_local_frame(h, lang),
+        f'<section class="sect" aria-labelledby="h-faq"><h2 id="h-faq">{esc(t(lang, "help_faq_h"))}</h2>{faq_html}</section>',
+        (f'<section class="sect" aria-labelledby="h-g"><h2 id="h-g">{esc(t(lang, "help_guides_h"))}</h2><div class="ggrid">{gl}</div></section>' if gl else ""),
+        f'<section class="src" aria-labelledby="h-src"><h2 id="h-src">{esc(t(lang, "help_sources_h"))}</h2><ul>{src}</ul>'
+        f'<p class="note">{esc(t(lang, "help_checked"))}: {fmt_date(HELP_CHECKED, lang)}</p></section>',
+        share_block(lang, path, title),
+        f'<section class="sect" aria-labelledby="h-other"><h2 id="h-other">{esc(t(lang, "help_other_h"))}</h2>{help_nav(lang, h["slug"])}</section>',
+    ]
+    body = band("\n".join(p for p in parts if p), narrow=True)
+    ld = [crumbs_ld(crumbs),
+          {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": UI[lang]["hreflang"],
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+          {"@context": "https://schema.org", "@type": "Article", "headline": pick(h["seo_title"], lang)[:110],
+           "description": pick(h["desc"], lang), "inLanguage": UI[lang]["hreflang"], "url": BASE + path, "mainEntityOfPage": BASE + path,
+           "dateModified": HELP_CHECKED, "image": [BASE + (og_for(lang, "help-" + h["slug"]) or "/img/og-default.png")],
+           "author": {"@type": "Organization", "name": "Oiyo", "url": BASE + "/about/"}, "publisher": org_ld()}]
+    page(lang, path, pick(h["seo_title"], lang), pick(h["desc"], lang), body, section="help",
+         alternates=alts(lambda l: f"/{l}/help/{h['slug']}/"), jsonld=ld, og_type="article",
+         og_image=og_for(lang, "help-" + h["slug"]), lastmod=HELP_CHECKED, extra=f'<meta name="lwt-help" content="{esc(h["slug"])}">')
+
+
+def og_for(lang, key):
+    """Per-language OG image with the page title (made by tools/make_og.mjs); falls back to the default image."""
+    p = f"/img/og/{lang}/{key}.jpg"
+    return p if (ROOT / "static" / p.lstrip("/")).exists() else None
 
 
 JOB_MAX_AGE_DAYS = 14  # a listing not re-checked for this many days is hidden automatically
@@ -1409,7 +1576,7 @@ def auto_card(j, lang, linked=True):
     rows.append((t(lang, "job_checked"), f'{fmt_date(j["checked"], lang)} · {esc(t(lang, "job_source"))}: {esc(job_source_name(j, lang))}'))
     rows.append((t(lang, "job_welcome"), job_basis_html(j, lang)))
     dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in rows)
-    return (f'<article class="card job">{tag_html}{head}<dl>{dl}</dl>'
+    return (f'<article class="card job" id="job-{esc(j["id"])}">{tag_html}{head}<dl>{dl}</dl>'
             f'<div class="btns">{job_buttons(j.get("official_url"), j["source_url"], lang)}</div></article>')
 
 
@@ -1484,6 +1651,7 @@ def build_auto_job_page(j, lang):
     body = band(crumbs_html(crumbs, lang) + f'<h1 lang="ja">{esc(h1)}</h1>' if lang == "ja" else crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="note" lang="ja">{esc(j["title_ja"])}</p>', narrow=True)
     body += "\n" + band(f'<div class="newslist">{card}</div>{more}<p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}', cls="tint", narrow=True)
     body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>', narrow=True)
+    body += "\n" + band(share_block(lang, path, h1), narrow=True)
     page(lang, path, title, desc, body, section="jobs", alternates={l: job_path(j, l) for l in JOB_PAGE_LANGS},
          xdefault=job_path(j, "en"), jsonld=[job_posting_ld(j, lang), crumbs_ld(crumbs)], slim=True, lastmod=j["checked"])
 
@@ -1626,6 +1794,8 @@ def build_jobs(lang):
         items = all_jobs_in(r)
         if items:
             build_jobs_city(lang, r, items)
+            for c, v in citycat_groups(r).items():
+                build_jobs_citycat(lang, r, c, v)
 
 
 def job_qualification_flags(data):
@@ -1669,7 +1839,7 @@ def build_job_search(lang):
             "job_holidays", "job_bonus", "job_housing", "job_posted", "job_employer",
             "job_apply", "job_apply_official", "job_apply_source", "job_foreign_text", "holidays_fmt", "bonus_fmt", "jlpt_fmt",
             "pay_month", "pay_hour", "pay_year", "pay_day", "pay_from", "pay_range", "pay_unknown", "results_n", "show_more",
-            "save", "saved", "saved_temporary", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
+            "save", "saved", "saved_temporary", "show_jobs_n", "active_h", "remove_cond", "more_details", "opt_housing", "opt_hol120", "opt_bonus", "opt_foreign", "opt_official", "opt_new", "opt_saved", "f_cat", "f_emp", "f_city", "f_pay", "f_keyword", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
     L = {k: t(lang, k) for k in keys}
     for pre, vals in (("job_cat_", ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]),
                       ("emp_", EMPLOYMENT_TYPES), ("region_", REGION_ORDER),
@@ -1685,26 +1855,31 @@ def build_job_search(lang):
     )
     pays = (f'<optgroup label="{esc(t(lang, "f_pay_hour"))}">{hourly_pays}</optgroup>'
             f'<optgroup label="{esc(t(lang, "f_pay_month"))}">{monthly_pays}</optgroup>')
-    checks = "".join(f'<label class="chk"><input type="checkbox" name="{k}" value="1"> {esc(t(lang, "opt_" + k))}</label>'
-                     for k in ("housing", "nolicense", "noqual", "hol120", "bonus", "foreign", "official", "new", "saved"))
-    form = (f'<form id="jobsearch" class="card sform" action="" method="get">'
-            f'<label>{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}"></label>'
-            f'<div class="srow"><label>{esc(t(lang, "f_cat"))}<select name="cat"><option value="">{esc(t(lang, "any"))}</option>{opt(cats, "job_cat_")}</select></label>'
-            f'<label>{esc(t(lang, "f_emp"))}<select name="emp"><option value="">{esc(t(lang, "any"))}</option>{opt(EMPLOYMENT_TYPES, "emp_")}</select></label>'
-            f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "any"))}</option>{opt(REGION_ORDER, "region_")}</select></label>'
-            f'<label>{esc(t(lang, "f_pay"))}<select name="pay"><option value="">{esc(t(lang, "any"))}</option>{pays}</select></label>'
-            f'<label>{esc(t(lang, "f_sort"))}<select name="sort"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hourly">{esc(t(lang, "sort_hourly"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label></div>'
-            f'<fieldset><legend>{esc(t(lang, "f_options"))}</legend>{checks}</fieldset>'
-            f'<p class="note">{esc(t(lang, "job_qualification_filter_note"))}</p>'
-            f'<div class="btns"><button type="reset" class="btn sm ghost">{esc(t(lang, "reset"))}</button></div></form>')
+    chk = lambda k: f'<label class="chk"><input type="checkbox" name="{k}" value="1"> {esc(t(lang, "opt_" + k))}</label>'
+    sel = lambda name, label, opts: f'<label>{esc(t(lang, label))}<select name="{name}"><option value="">{esc(t(lang, "any"))}</option>{opts}</select></label>'
+    # 2026-12-18: phones showed 5 selects + 9 checkboxes before any result. Main fields and popular
+    # filters stay visible; the rest fold into "More conditions"; sort moves next to the result count.
+    form = (f'<form id="jobsearch" class="card sform" action="" method="get" role="search">'
+            f'<label>{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}" enterkeyhint="search"></label>'
+            f'<div class="srow two">{sel("cat", "f_cat", opt(cats, "job_cat_"))}'
+            f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "f_any_city"))}</option>{opt(REGION_ORDER, "region_")}</select></label></div>'
+            f'<fieldset class="quick"><legend>{esc(t(lang, "f_quick"))}</legend>' + "".join(chk(k) for k in ("housing", "nolicense", "noqual", "foreign", "new", "saved")) + '</fieldset>'
+            f'<details class="moreopts" id="jmoreopts"><summary>{esc(t(lang, "f_more"))} <span class="mcount"></span></summary>'
+            f'<div class="srow">{sel("emp", "f_emp", opt(EMPLOYMENT_TYPES, "emp_"))}{sel("pay", "f_pay", pays)}</div>'
+            f'<fieldset><legend>{esc(t(lang, "f_options"))}</legend>' + "".join(chk(k) for k in ("hol120", "bonus", "official")) + '</fieldset>'
+            f'<p class="note">{esc(t(lang, "job_qualification_filter_note"))}</p></details></form>')
+    sort_sel = (f'<label class="jsort">{esc(t(lang, "f_sort"))}<select name="sort" form="jobsearch"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hourly">{esc(t(lang, "sort_hourly"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label>')
     cities = "".join(f'<li><a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))}</a></li>' for r in REGION_ORDER if all_jobs_in(r))
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (t(lang, "search_h1"), path)]
     body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(t(lang, "search_h1"))}</h1><p class="lead">{esc(t(lang, "search_desc"))}</p>'
-                + f'<div id="jresult-jump" class="btns" hidden><a class="btn sm ghost" href="#jcount">{esc(t(lang, "search_jump_results"))}</a></div>' + form
+                + form
                 + f'<p class="note">{esc(t(lang, "search_saved_note"))}</p>'
                 + f'<noscript><div class="rule"><p>{esc(t(lang, "search_noscript"))}</p></div><ul class="cols">{cities}</ul></noscript>')
-    body += "\n" + band(f'<h2>{esc(t(lang, "search_results_heading"))}</h2>'
-                         f'<p id="jcount" class="note" role="status" tabindex="-1"></p><div id="jresults" class="newslist"></div>'
+    body += "\n" + band(f'<div class="rhead"><h2 id="jres-h">{esc(t(lang, "search_results_heading"))}</h2>{sort_sel}</div>'
+                         f'<p id="jcount" class="jcount" role="status" tabindex="-1"></p>'
+                         f'<div id="jactive" class="jactive" hidden><span class="note">{esc(t(lang, "active_h"))}</span> <span id="jactive-list"></span>'
+                         f'<button id="jclear-all" class="btn sm ghost" type="reset" form="jobsearch">{esc(t(lang, "reset"))}</button></div>'
+                         f'<div id="jresults" class="newslist"></div>'
                          f'<div class="btns"><button id="jmore" class="btn sm" type="button" hidden>{esc(t(lang, "show_more"))}</button>'
                          f'<button id="jclear" class="btn sm ghost" type="reset" form="jobsearch" hidden>{esc(t(lang, "reset"))}</button></div>'
                          f'<div id="jerror" hidden><div class="btns"><button id="jretry" class="btn sm" type="button">{esc(t(lang, "jobs_retry"))}</button>'
@@ -1712,11 +1887,42 @@ def build_job_search(lang):
     body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
     cfg = json.dumps({"lang": lang, "L": L, "data": f"/data/jobs.json?v={JOBS_V}"}, ensure_ascii=False).replace("</", "<\\/")
     body += f'<script>window.JOBSEARCH={cfg};</script><script src="/assets/jobsearch.js?v={JS_V}" defer></script>'
+    body += f'<a id="jfloat" class="btn jfloat" href="#jres-h" hidden></a>'
     page(lang, path, t(lang, "search_h1"), t(lang, "search_desc"), body, section="jobs",
          alternates=alts(lambda l: f"/{l}/jobs/search/"), jsonld=[crumbs_ld(crumbs)], slim=True)
 
 
 PER_PAGE = 40
+
+
+CITYCAT_MIN = 3  # 2026-12-18: city x job type landing pages; fewer listings than this would be a thin page, so none is made
+
+
+def citycat_groups(r):
+    from collections import defaultdict
+    g = defaultdict(list)
+    for kind, j in all_jobs_in(r):
+        g[j.get("category", "other")].append((kind, j))
+    return {c: v for c, v in g.items() if len(v) >= CITYCAT_MIN and c != "other"}
+
+
+def build_jobs_citycat(lang, r, cat, items):
+    city, catn = t(lang, "region_" + r), t(lang, "job_cat_" + cat)
+    path = f"/{lang}/jobs/{region_slug(r)}/{cat}/"
+    n = f"{len(items):,}"
+    h1 = t(lang, "jobs_citycat_h1", city=city, cat=catn)
+    crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"),
+              (t(lang, "jobs_city_h1", city=city), f"/{lang}/jobs/{region_slug(r)}/"), (h1, path)]
+    cards = "".join(job_card(j, lang) if kind == "c" else auto_card(j, lang) for kind, j in items[:PER_PAGE])
+    more = (f'<div class="btns"><a class="btn sm" href="/{lang}/jobs/search/?city={r}&amp;cat={cat}">{esc(t(lang, "jobs_citycat_more", n=n))}</a></div>'
+            if len(items) > PER_PAGE else "")
+    body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="lead">{esc(t(lang, "jobs_count", n=len(items)))}</p>'
+                f'<p class="note noref">{esc(t(lang, "job_no_referral"))}</p>{hw_operator_note(lang)}')
+    body += "\n" + band(f'<div class="newslist">{cards}</div>{more}', cls="tint")
+    body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
+    last = max([j["checked"] for _, j in items], default=None)
+    page(lang, path, t(lang, "jobs_citycat_title", city=city, cat=catn, n=n), t(lang, "jobs_citycat_desc", city=city, cat=catn, n=n), body,
+         section="jobs", alternates=alts(lambda l: f"/{l}/jobs/{region_slug(r)}/{cat}/"), jsonld=[crumbs_ld(crumbs)], slim=True, lastmod=last)
 
 
 def build_jobs_city(lang, r, items):
@@ -1736,7 +1942,10 @@ def build_jobs_city(lang, r, items):
         crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (h1, path)]
         body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="lead">{esc(t(lang, "jobs_count", n=len(items)))}</p>'
                     f'<p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}'
-                    f'<div class="btns"><a class="btn sm" href="/{lang}/jobs/search/?city={r}">{esc(t(lang, "search_city_link"))}</a></div>')
+                    f'<div class="btns"><a class="btn sm" href="/{lang}/jobs/search/?city={r}">{esc(t(lang, "search_city_link"))}</a></div>'
+                    + (f'<h2 class="sh">{esc(t(lang, "jobs_by_cat_in_city"))}</h2><div class="chips">' + "".join(
+                        f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/{c}/">{esc(t(lang, "job_cat_" + c))} <span>{len(v)}</span></a>'
+                        for c, v in sorted(citycat_groups(r).items(), key=lambda x: -len(x[1]))) + '</div>' if n == 1 and citycat_groups(r) else ""))
         body += "\n" + band(f'<div class="newslist">{cards}</div><div class="btns">{"".join(nav)}</div>', cls="tint")
         body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
         last = max([j["checked"] for _, j in items], default=None)
@@ -1875,6 +2084,82 @@ def short_job_names(jobs, limit=3):
             break
     return out
 
+def _range(vals, lang, per):
+    vals = [v for v in vals if v]
+    if not vals:
+        return None
+    a, b = min(vals), max(vals)
+    x = fmt_yen(a) if a == b else t(lang, "pay_range", a=fmt_yen(a), b=fmt_yen(b))
+    return t(lang, "pay_" + per, x=x)
+
+
+def company_glance(c, lang):
+    """'At a glance' facts for an employer page, counted only from what its listings say (2026-12-18 owner: 企業ページを充実させて)."""
+    jobs = c["jobs"]
+    n = len(jobs)
+    det = [j.get("detail") or {} for j in jobs]
+    from collections import Counter
+    def counted(key, prefix):
+        cnt = Counter(j[key] for j in jobs)
+        return " · ".join(f'{t(lang, prefix + k)}{f" ({v})" if len(cnt) > 1 else ""}' for k, v in cnt.most_common())
+    rows = [(t(lang, "emp_g_jobs"), t(lang, "jobs_count", n=n)), (t(lang, "emp_g_types"), counted("category", "job_cat_")),
+            (t(lang, "emp_g_emp"), counted("employment", "emp_")), (t(lang, "emp_g_cities"), counted("region", "region_"))]
+    pays = {}
+    for per, key in (("month", "emp_g_pay_month"), ("hour", "emp_g_pay_hour")):
+        ps = [j["pay"] for j in jobs if (j.get("pay") or {}).get("per") == per]
+        r = _range([p.get("min") or p.get("max") for p in ps] + [p.get("max") for p in ps], lang, per)
+        if r:
+            rows.append((t(lang, key), r))
+            pays[per] = r
+    hol = [d["holidays"] for d in det if isinstance(d.get("holidays"), int) and d["holidays"] > 0]
+    if hol:
+        a, b = min(hol), max(hol)
+        rows.append((t(lang, "emp_g_holidays"), t(lang, "emp_g_days", x=a if a == b else f"{a}–{b}")))
+    known = [d for d in det if d]
+    housing = sum(1 for d in known if d.get("housing") and d["housing"] != "なし")
+    if known:
+        rows.append((t(lang, "emp_g_housing"), t(lang, "emp_g_has", m=housing, n=len(known))))
+        bonus = sum(1 for d in known if d.get("bonus"))
+        rows.append((t(lang, "emp_g_bonus"), t(lang, "emp_g_has", m=bonus, n=len(known))))
+    jl = Counter(d["jlpt"] for d in known if d.get("jlpt"))
+    if jl:
+        rows.append((t(lang, "emp_g_japanese"), " · ".join(f"{k} ({v})" for k, v in sorted(jl.items()))))
+    dl = "".join(f"<dt>{esc(k)}</dt><dd>{esc(str(v))}</dd>" for k, v in rows)
+    html_ = (f'<section class="box glance"><h2>{esc(t(lang, "emp_glance_h"))}</h2><div class="job"><dl>{dl}</dl></div>'
+             f'<p class="note">{esc(t(lang, "emp_g_note"))}</p></section>')
+    return html_, pays, (housing, len(known))
+
+
+def company_faq(c, lang, pays, housing):
+    name, n = c["name"], len(c["jobs"])
+    date = fmt_date(max(j["checked"] for j in c["jobs"]), lang)
+    qa = [(t(lang, "emp_q_foreign", name=name), t(lang, "emp_a_foreign", name=name, n=n, date=date))]
+    if pays:
+        qa.append((t(lang, "emp_q_pay", name=name), t(lang, "emp_a_pay", pay=" / ".join(pays.values()))))
+    if housing[1]:
+        qa.append((t(lang, "emp_q_housing", name=name), t(lang, "emp_a_housing", m=housing[0], n=housing[1])))
+    qa.append((t(lang, "emp_q_apply", name=name), t(lang, "emp_a_apply")))
+    html_ = (f'<section class="sect"><h2>{esc(t(lang, "emp_faq_h"))}</h2>'
+             + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in qa) + "</section>")
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": UI[lang]["hreflang"],
+          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
+    return html_, ld
+
+
+def company_nearby(c, lang):
+    r, cat = c["region"], c["category"]
+    near = sorted([x for x in COMPANIES.values() if x is not c and x["region"] == r and x["category"] == cat],
+                  key=lambda x: (-len(x["jobs"]), x["name"]))[:8]
+    if not near:
+        return ""
+    city, catn = t(lang, "region_" + r), t(lang, "job_cat_" + cat)
+    lis = "".join(f'<li><a href="/{lang}/employers/{x.get("curated") or x["slug"]}/" lang="ja">{esc(x["name"])}</a> '
+                  f'<span class="note">({esc(t(lang, "emp_jobs_n", n=len(x["jobs"])))})</span></li>' for x in near)
+    more = (f'<p><a href="/{lang}/jobs/{region_slug(r)}/{cat}/">{esc(t(lang, "emp_near_all", city=city, cat=catn))} →</a></p>'
+            if cat in citycat_groups(r) else "")
+    return f'<section class="sect"><h2>{esc(t(lang, "emp_near_h", city=city, cat=catn))}</h2><ul class="cols">{lis}</ul>{more}</section>'
+
+
 def build_company(c, lang):
     path = f"/{lang}/employers/{c['slug']}/"
     name = c["name"]
@@ -1905,15 +2190,25 @@ def build_company(c, lang):
     if info.get("site_ok") and web_url(info.get("website")):
         srcs += f'<li>{esc(t(lang, "emp_website"))} <a href="{esc(info["website"])}" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
     jobs_html = "".join(auto_card(j, lang) for j in c["jobs"][:60])
+    jlist = ""
+    if len(c["jobs"]) >= 3:  # a short list of titles first, so people do not scroll through every card
+        jlist = (f'<nav class="joblist" aria-label="{esc(t(lang, "emp_list_h"))}"><ol>'
+                 + "".join(f'<li><a href="#job-{esc(j["id"])}" lang="ja">{esc(j["title_ja"])}</a> <span class="note">{esc(job_pay(j, lang))}</span></li>' for j in c["jobs"][:60])
+                 + "</ol></nav>")
     about = t(lang, "emp_auto_about", name=name, cat=cat, city=city)
+    glance, pays, housing = company_glance(c, lang)
+    faq_html, faq_ld = company_faq(c, lang, pays, housing)
     parts = [
         crumbs_html(crumbs, lang),
         f'<div><span class="tag">{esc(cat)}</span><span class="tag">{esc(city)}</span></div>',
         f'<h1 lang="ja">{esc(name)}</h1>',
         f'<p class="meta">{esc(t(lang, "last_checked"))}: {fmt_date(max(j["checked"] for j in c["jobs"]), lang)}</p>',
         f'<section class="box short"><h2>{esc(t(lang, "emp_about"))}</h2><p>{esc(about)}</p><div class="job"><dl>{dl}</dl></div></section>',
+        glance,
         f'<section class="box meaning"><h2>{esc(t(lang, "emp_hiring"))}</h2>{hiring}</section>',
-        f'<section class="sect"><h2>{esc(t(lang, "emp_jobs"))}</h2><div class="newslist">{jobs_html}</div></section>',
+        f'<section class="sect"><h2>{esc(t(lang, "emp_jobs"))}</h2>{jlist}<div class="newslist">{jobs_html}</div></section>',
+        faq_html,
+        company_nearby(c, lang),
         f'<section class="src"><h2>{esc(t(lang, "emp_sources"))}</h2><ul>{srcs}</ul></section>',
         f'<p class="upd">{esc(t(lang, "emp_disclaimer"))}</p>',
         f'<div class="rule" style="margin-top:20px"><p>{esc(t(lang, "jobs_note"))}</p></div>',
@@ -1922,7 +2217,9 @@ def build_company(c, lang):
     body = band("\n".join(parts), narrow=True)
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Organization", "name": name,
           **({"url": info["website"]} if web_url(info.get("website")) and info.get("site_ok") else {}),
-          "address": {"@type": "PostalAddress", "addressRegion": "Toyama", "addressCountry": "JP", "addressLocality": t("en", "region_" + c["region"])}}]
+          **({"foundingDate": str(info["founded"])} if info.get("founded") else {}),
+          **({"numberOfEmployees": {"@type": "QuantitativeValue", "value": info["employees"]}} if info.get("employees") else {}),
+          "address": {"@type": "PostalAddress", "addressRegion": "Toyama", "addressCountry": "JP", "addressLocality": t("en", "region_" + c["region"])}}, faq_ld]
     names = short_job_names(c["jobs"])
     title = t(lang, "emp_page_title", name=name, city=city, jobs="・".join(names) if names else cat)
     desc = about + " " + t(lang, "emp_page_desc", n=len(c["jobs"]), jobs="、".join(short_job_names(c["jobs"], 5)) or cat)
@@ -1974,7 +2271,7 @@ def build_ja_page(name, section):
     if "<!--STATS-->" in body:  # numbers that update every day
         n_jobs, n_comp = len(JOBS) + len(AUTO_JOBS), len(COMPANIES)
         stats = (f'<div class="stats"><div><b>{n_jobs:,}</b><span>掲載中の求人</span></div><div><b>{n_comp:,}</b><span>掲載企業</span></div>'
-                 f'<div><b>5</b><span>言語（英語・やさしい日本語・日本語・ベトナム語・インドネシア語）</span></div><div><b>{len(GUIDES)}</b><span>生活・仕事のガイド</span></div></div>'
+                 f'<div><b>6</b><span>言語（英語・やさしい日本語・日本語・ベトナム語・インドネシア語、ミャンマー語は入口ページ）</span></div><div><b>{len(GUIDES)}</b><span>生活・仕事のガイド</span></div></div>'
                  f'<p class="note">{TODAY_JST.month}月{TODAY_JST.day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
         body = body.replace("<!--STATS-->", stats)
     page("ja", path, meta["title"], meta["description"], body, section=section, ja_only=True, jsonld=ld, slim=False,
@@ -2034,7 +2331,7 @@ def build_root():
         "try{sessionStorage.setItem('lwt-ref',JSON.stringify({r:document.referrer,t:Date.now()}))}catch(e){}"
         "location.replace('/'+l+'/'+location.search+location.hash);})();</script>"
     )
-    alternates = alts(lambda l: f"/{l}/")
+    alternates = {**alts(lambda l: f"/{l}/"), "my": "/my/"}
     doc = head("en", f'{SITE["name"]} | Jobs and daily life in Toyama', t("en", "home_desc"), "/", alternates,
                jsonld=[{"@context": "https://schema.org", **org_ld()}], xdefault="/", extra=redirect,
                analytics=False)  # "/" only redirects; counting it too made every visit two page views
@@ -2054,14 +2351,14 @@ def build_myanmar():
     body = (C / "pages-my" / "index.html").read_text(encoding="utf-8")
     title = "မြန်မာဘာသာ အရေးကြီးအချက်များ (Myanmar) | " + SITE["name"]
     desc = "Toyama information in Burmese: emergency 119/110, phone help in Burmese, job-change rules, winter safety. Private site, not a public office."
-    doc = head("en", title, desc, path, {"en": path})
+    doc = head("en", title, desc, path, {**alts(lambda l: f"/{l}/"), "my": path}, xdefault="/")
     doc = doc.replace('<html lang="en">', '<html lang="my">', 1)
     doc = doc.replace('content="en_US"', 'content="my_MM"', 1)
     doc = doc.replace("</head>", '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet">\n</head>')
     hdr = header("en", None, {})
     # The header is the English one; show Burmese as the current language so the page doesn't look like the English site.
     hdr = (hdr.replace(' aria-current="true">English</a>', '>English</a>', 1)
-              .replace('aria-label="Language: English"', 'aria-label="Language: Burmese (မြန်မာ)"', 1)
+              .replace('aria-label="EN – Language: English"', 'aria-label="မြန်မာ – Language: Burmese"', 1)
               .replace('<span class="full">English</span><span class="short">EN</span>',
                        '<span class="full" lang="my">မြန်မာ</span><span class="short" lang="my">မြန်မာ</span>', 1)
               .replace('data-cta="lang_my_menu">', 'aria-current="true">', 1))
@@ -2069,7 +2366,7 @@ def build_myanmar():
     doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer("my")
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
-    PAGES.append({"path": path, "alternates": {}, "lastmod": SITE["updated"], "xdefault": None})
+    PAGES.append({"path": path, "alternates": {**alts(lambda l: f"/{l}/"), "my": path}, "lastmod": SITE["updated"], "xdefault": "/"})
 
 
 def build_404():
@@ -2112,20 +2409,42 @@ def build_feeds():
         out.write_text(xml, encoding="utf-8")
 
 
-def build_sitemap():
+def sitemap_xml(pages):
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for p in PAGES:
+    for p in pages:
         lines.append(f"  <url><loc>{BASE + p['path']}</loc><lastmod>{p['lastmod']}</lastmod>")
         if p["alternates"]:
             for l in LANGS:
                 if l in p["alternates"]:
                     lines.append(f'    <xhtml:link rel="alternate" hreflang="{UI[l]["hreflang"]}" href="{BASE + p["alternates"][l]}"/>')
+            if "my" in p["alternates"]:
+                lines.append(f'    <xhtml:link rel="alternate" hreflang="my" href="{BASE + p["alternates"]["my"]}"/>')
             xd = p.get("xdefault") or p["alternates"].get("en")
             lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE + xd}"/>')
         lines.append("  </url>")
     lines.append("</urlset>")
-    (OUT / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return "\n".join(lines) + "\n"
+
+
+SITEMAPS = []
+
+
+def build_sitemap():
+    """One sitemap per language (2026-12-18 brief) plus one for the Japanese-only and Myanmar pages; sitemap.xml is the index."""
+    groups = {l: [p for p in PAGES if p["path"].startswith(f"/{l}/")] for l in LANGS}
+    groups["other"] = [p for p in PAGES if not any(p["path"].startswith(f"/{l}/") for l in LANGS)]
+    idx = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for name, pages in groups.items():
+        if not pages:
+            continue
+        fn = f"sitemap-{name}.xml"
+        (OUT / fn).write_text(sitemap_xml(pages), encoding="utf-8")
+        SITEMAPS.append(fn)
+        last = max(p["lastmod"] for p in pages)
+        idx.append(f"  <sitemap><loc>{BASE}/{fn}</loc><lastmod>{last}</lastmod></sitemap>")
+    idx.append("</sitemapindex>")
+    (OUT / "sitemap.xml").write_text("\n".join(idx) + "\n", encoding="utf-8")
 
 
 def build_robots():
@@ -2135,7 +2454,7 @@ def build_robots():
     lines = ["# Live & Work Toyama — search engines and AI assistants are welcome.", "User-agent: *", "Allow: /", ""]
     for b in bots:
         lines += [f"User-agent: {b}", "Allow: /", ""]
-    lines += [f"Sitemap: {BASE}/sitemap.xml"]
+    lines += [f"Sitemap: {BASE}/sitemap.xml"] + [f"Sitemap: {BASE}/{fn}" for fn in SITEMAPS]
     (OUT / "robots.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -2144,7 +2463,7 @@ def build_llms():
         f"# {SITE['name']}",
         "",
         "> Practical news and guides for foreign residents who live and work in Toyama Prefecture, Japan, and for people who want to move there. "
-        "Written in plain English, easy Japanese (yasashii nihongo), Japanese, Vietnamese and Indonesian. Run by Oiyo, a small business in Toyama.",
+        "Written in plain English, easy Japanese (yasashii nihongo), Japanese, Vietnamese and Indonesian, plus a Myanmar (Burmese) entry page at /my/. Run by Oiyo, a small business in Toyama.",
         "",
         "Important notes:",
         "- This is a private media site. It is not an official website of Toyama Prefecture or any public office.",
@@ -2152,7 +2471,7 @@ def build_llms():
         "- It does not give individual visa advice. Readers should ask the Immigration Services Agency or a gyoseishoshi (licensed administrative scrivener).",
         "- Each news article cites its sources with date and link. Each guide shows official links and the date it was last checked.",
         "",
-        "Languages: English /en/, Easy Japanese /easy/, Japanese /ja/, Vietnamese /vi/, Indonesian /id/. The same slug is used in every language.",
+        "Languages: English /en/, Easy Japanese /easy/, Japanese /ja/, Vietnamese /vi/, Indonesian /id/, Myanmar entry page /my/. The same slug is used in every language.",
         "",
         "## Main pages (English)",
         f"- [Home]({BASE}/en/): latest news, guides, job listings, where to get help",
@@ -2219,6 +2538,10 @@ def main():
                 if not c.get("curated"):
                     build_company(c, lang)
         build_students(lang)
+        if HELP:
+            build_help_hub(lang)
+            for h in HELP:
+                build_help_topic(h, lang)
     build_business_column()
     build_ja_page("business", "business")
     build_ja_page("partners", "business")
