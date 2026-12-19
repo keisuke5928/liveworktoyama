@@ -9,6 +9,7 @@ description: What to do at the city office after you move to Toyama (address reg
 5. If your company does not give you health insurance and pension, join National Health Insurance and the National Pension at the city office.
 6. Ask for the garbage calendar and information for foreign residents.
 7. Get a copy of your resident record (juminhyo) if your company, bank or phone shop asks for it.
+8. If you have children, apply for the child allowance at the new city office within 15 days. See the [Child allowance guide](/en/guides/child-allowance/).
 
 ## What do I need to report to the Immigration Services Agency?
 1. If you change or leave your company or school, many visa types must report this to immigration within 14 days. You can do it online.

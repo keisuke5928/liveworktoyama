@@ -1,4 +1,4 @@
-title: New Year holidays in Japan: when do city offices, immigration and banks close? (2026–2027)
+title: Japan New Year holidays 2026–2027: when city offices, immigration, banks and ATMs close
 description: In Japan, government offices, including city offices and immigration, close from December 29 to January 3. Banks close from December 31 to January 3. What to finish by Monday, December 28, 2026, and how to get cash over the holidays.
 image_alt: Illustration of a document and a calendar in front of the Tateyama mountains
 ---

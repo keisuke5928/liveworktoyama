@@ -9,6 +9,7 @@ description: Yang harus dilakukan di kantor kota setelah pindah ke Toyama (lapor
 5. Jika perusahaan tidak mendaftarkan Anda ke asuransi kesehatan dan pensiun, ikuti Asuransi Kesehatan Nasional dan Pensiun Nasional di kantor kota.
 6. Minta kalender sampah dan informasi untuk warga asing.
 7. Ambil salinan catatan penduduk (juminhyo) jika perusahaan, bank, atau toko ponsel memintanya.
+8. Jika punya anak, daftarkan tunjangan anak di kantor kota yang baru dalam 15 hari. Lihat [panduan tunjangan anak](/id/guides/child-allowance/).
 
 ## Apa yang harus saya laporkan ke Badan Layanan Imigrasi?
 1. Jika pindah atau keluar dari perusahaan atau sekolah, banyak jenis visa wajib melapor dalam 14 hari. Bisa secara online.

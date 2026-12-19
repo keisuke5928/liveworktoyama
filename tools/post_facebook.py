@@ -42,6 +42,19 @@ def read_doc(path):
     return fm
 
 
+def guide_line(news_id, lang):
+    """The first related life guide (meta.json "related") as ["📘 Guide: <title>", "<url>"], or []."""
+    try:
+        rel = json.loads((NEWS / news_id / "meta.json").read_text(encoding="utf-8")).get("related") or []
+    except (OSError, ValueError):
+        return []
+    for slug in rel:
+        f = ROOT / "content/guides" / slug / f"{lang}.md"
+        if f.exists():
+            return [f"📘 Guide: {read_doc(f)['title']}", f"{SITE}/{lang}/guides/{slug}/{UTM}"]
+    return []
+
+
 def message(news_id):
     d = NEWS / news_id
     en = read_doc(d / "en.md")
@@ -51,9 +64,13 @@ def message(news_id):
     # Each language gets its own link, so readers land on the page in their language.
     for l, doc in other.items():
         lines += [f"{flags[l]} {doc['title']}", f"👉 {SITE}/{l}/news/{news_id}/{UTM}", ""]
+    # 2026-12-19: point readers to the life guide that helps them act next (more visits beyond the news itself).
+    g = guide_line(news_id, "en")
+    if g:
+        lines += g + [""]
     lines += ["🇬🇧 English / 5 languages:",
               f"{SITE}/en/news/{news_id}/{UTM}", "",
-              "👍 Follow this Page for a short tip about life and work in Toyama every day.", "",
+              "👍 Follow this Page for tips about life and work in Toyama, a few times a week.", "",
               "Private information site, not a public office. For your own visa, ask immigration or a gyoseishoshi.", "",
               "#Toyama #富山 #LiveInJapan #WorkInJapan #NguoiVietTaiNhat #OrangIndonesiaDiJepang"]
     return "\n".join(lines)
