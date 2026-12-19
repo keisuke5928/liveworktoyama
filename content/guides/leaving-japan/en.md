@@ -17,6 +17,7 @@ When you leave Japan for good, some steps must be done before you go, and some a
 1. Resident tax is charged by the city where you lived on January 1. You must pay it even if you leave Japan after January 2.
 2. If your company takes it from your salary, ask the company to take the remaining amount from your last salary or severance pay, or pay it yourself.
 3. If you cannot pay it before you leave, choose a tax agent who lives in Japan and tell the city office.
+More: [Resident tax guide](/en/guides/resident-tax/).
 
 ## Can I get my pension payments back?
 1. You may get a Lump-sum Withdrawal Payment if all of these are true: you do not have Japanese nationality; you paid into the Employees' Pension or the National Pension for 6 months or more; your total pension period is less than 10 years; you no longer have an address in Japan; and you never had the right to a Japanese pension.
