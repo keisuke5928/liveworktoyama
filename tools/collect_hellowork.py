@@ -38,7 +38,11 @@ UA = cj.UA
 BASE = "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do"
 DETAIL_URL = (BASE + "?screenId=GECA110010&action=dispDetailBtn&kJNo={no}&kJKbn=1&jGSHNo=&fullPart=1"
               "&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0")
-KEYWORDS = ["外国人", "外国籍", "国籍不問", "国籍問わず", "国籍を問わず", "留学生"]
+# 2026-12-19: more words. The JobsGo seed stopped on 12/15, and the first six words found only known listings.
+# A listing is still kept only when its own text says foreign nationals can apply (foreign_basis).
+KEYWORDS = ["外国人", "外国籍", "国籍不問", "国籍問わず", "国籍を問わず", "留学生",
+            "外国人材", "外国人スタッフ", "多国籍", "特定技能", "技能実習", "在留資格", "日本語能力",
+            "ベトナム", "インドネシア", "フィリピン", "ミャンマー", "ネパール"]
 TOYAMA = "16"
 MABA = ("infTkRiyoDantaiBtn,searchShosaiBtn,searchBtn,searchNoBtn,searchClearBtn,searchNoClearBtn,"
         "searchNoClearBtn_mobile,dispDetailBtn,kyujinhyoBtn,checkedKyujinViewBtn,checkedKyujinhyoIppanBtn,"
