@@ -206,6 +206,7 @@
 14. サイトマップは言語ごと（sitemap-<言語>.xml、それ以外は sitemap-other.xml）。sitemap.xml はその一覧（sitemapindex）で、robots.txt に全部書く。hreflang は5言語＋ミャンマー語の入口ページ（トップと /my/ の間だけ）
 15. 市町村×職種の求人ページ（/<言語>/jobs/<市町村>/<職種>/）：掲載中の求人が3件以上ある組み合わせだけ自動で作る（少ないページは作らない）。市町村×困りごとのページは、市町村ごとの公式の病院・当番医データを content/help/local.json に入れてから作る
 16. GA4 のイベント：help_view（困ったときページの閲覧）、share（シェアボタン。method）、lang_switch、card_download、job_detail_click、cta_click、apply_click。Cookie と計測の説明は About の「個人情報・Cookie・アクセス解析」
+17. AI検索への対策（AIO、2026-12-19 オーナー指示「aioさらに力をいれて」）：build.py の最後に tools/md_export.py が、ガイド・困ったとき・ニュース・留学生・/my/ の各ページの横に Markdown 版（index.md）を作り、HTML に `<link rel="alternate" type="text/markdown">` を入れる。llms.txt には困ったときの7ページ、主な電話番号（content/help/phones.json）、富山県の外国人住民の数字（県の公式、出典つき）、他の言語の入口、市町村の求人、llms-full.txt（英語の全文）を載せる。県の数字は新しい年の発表（毎年2月ごろ）が出たら build.py の build_llms とあわせて /business/ の数字も直す。AI からの訪問は metrics の ai_assistant_sources（chatgpt・perplexity など）で週次に見る
 
 ## 12. データにもとづく自動改善（2026-11-26 オーナー指示：運営をなるべく自動化する）
 

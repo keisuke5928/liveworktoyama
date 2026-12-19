@@ -104,6 +104,9 @@ def main():
         r["landing_pages"] = ga(s, prop, days, ["landingPage"], ["sessions", "engagementRate", "averageSessionDuration"], limit=40)
         r["channels"] = ga(s, prop, days, ["sessionDefaultChannelGroup"], ["sessions", "engagedSessions", "engagementRate"], limit=20)
         r["sources"] = ga(s, prop, days, ["sessionSource", "sessionMedium"], ["sessions", "engagedSessions"], limit=20)
+        # Visits from AI assistants (AIO). Source names seen in GA4: chatgpt.com, openai, perplexity.ai, claude.ai, gemini.google.com, copilot.microsoft.com
+        ai = {"filter": {"fieldName": "sessionSource", "stringFilter": {"matchType": "PARTIAL_REGEXP", "value": "chatgpt|openai|perplexity|claude|gemini|copilot|deepseek|you\\.com|phind"}}}
+        r["ai_assistant_sources"] = ga(s, prop, days, ["sessionSource", "landingPage"], ["sessions", "engagedSessions"], limit=30, flt=ai)
         r["devices"] = ga(s, prop, days, ["deviceCategory"], ["sessions", "engagementRate"], limit=5)
         r["countries"] = ga(s, prop, days, ["country"], ["activeUsers"], limit=20)
         r["browser_languages"] = ga(s, prop, days, ["language"], ["activeUsers"], limit=20)
