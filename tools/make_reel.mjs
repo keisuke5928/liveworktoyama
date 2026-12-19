@@ -262,12 +262,16 @@ fs.rmSync(tmp, { recursive: true, force: true });
 
 const url = `https://${SITE}/en/news/${meta.slug || id}/`;
 const EMOJI = { outings: '🗻', work: '💼', life: '🏠', rules: '📌' }[meta.category] || '📰';
+// 2026-12-19: name the related life guide so readers have a next step on the site.
+const guideSlug = (meta.related || []).find(g => fs.existsSync(path.join(ROOT, 'content/guides', g, 'en.md')));
+const guideTitle = guideSlug ? (fs.readFileSync(path.join(ROOT, 'content/guides', guideSlug, 'en.md'), 'utf8').match(/^title: (.*)$/m) || [])[1] : '';
 const caption = [
   `${EMOJI} ${hookLines.join(' — ')}`,
   en.title !== hookLines.join(' ') ? en.title : '', '',
   ...en.points.slice(0, 3).map(x => `✅ ${x}`), '',
   '🔖 Save this for later. 📤 Send it to a friend in Toyama.',
-  '➕ Follow @liveworktoyama for daily tips on life and work in Toyama.', '',
+  '➕ Follow @liveworktoyama for tips on life and work in Toyama.', '',
+  guideTitle ? `📘 Guide on our site: ${guideTitle}` : '',
   vi ? `🇻🇳 ${vi.title}` : '', idn ? `🇮🇩 ${idn.title}` : '', easy ? `🇯🇵 ${easy.title}` : '', '',
   `Full article in 5 languages: link in bio / ${SITE}`,
   credit ? credit : '',

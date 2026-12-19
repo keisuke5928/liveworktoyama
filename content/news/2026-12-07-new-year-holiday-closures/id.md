@@ -1,4 +1,4 @@
-title: Libur Tahun Baru 2027 di Jepang: kapan kantor kota, imigrasi & bank tutup?
+title: Libur Tahun Baru Jepang 2026–2027: jadwal tutup kantor kota, imigrasi, bank & ATM Yucho
 description: Kantor kota dan imigrasi tutup 29 Des–3 Jan, bank tutup 31 Des–3 Jan. Selesaikan urusan sebelum Senin, 28 Desember 2026. Banyak ATM Yucho tetap bisa dipakai.
 image_alt: Ilustrasi dokumen dan kalender di depan pegunungan Tateyama
 ---

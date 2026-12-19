@@ -1,4 +1,4 @@
-title: Tết 2027 ở Nhật: tòa thị chính, xuất nhập cảnh, ngân hàng nghỉ ngày nào?
+title: Lịch nghỉ Tết Dương lịch 2027 ở Nhật: tòa thị chính, xuất nhập cảnh, ngân hàng, ATM Yucho
 description: Tòa thị chính và xuất nhập cảnh nghỉ 29/12–3/1, ngân hàng nghỉ 31/12–3/1. Hãy làm xong thủ tục trước thứ Hai 28/12/2026. Nhiều ATM Yucho vẫn rút tiền được.
 image_alt: Hình minh họa giấy tờ và lịch trước dãy núi Tateyama
 ---
