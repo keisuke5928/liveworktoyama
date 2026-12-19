@@ -1889,7 +1889,7 @@ def build_job_search(lang):
     cfg = json.dumps({"lang": lang, "L": L, "data": f"/data/jobs.json?v={JOBS_V}"}, ensure_ascii=False).replace("</", "<\\/")
     body += f'<script>window.JOBSEARCH={cfg};</script><script src="/assets/jobsearch.js?v={JS_V}" defer></script>'
     body += f'<a id="jfloat" class="btn jfloat" href="#jres-h" hidden></a>'
-    page(lang, path, t(lang, "search_h1"), t(lang, "search_desc"), body, section="jobs",
+    page(lang, path, t(lang, "search_title"), t(lang, "search_desc"), body, section="jobs",
          alternates=alts(lambda l: f"/{l}/jobs/search/"), jsonld=[crumbs_ld(crumbs)], slim=True)
 
 
