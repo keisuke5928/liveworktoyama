@@ -94,6 +94,8 @@ def publish(dry):
         return
     for f in staged:
         news_id = f.stem
+        if not (NEWS / news_id).exists():
+            continue  # guide reels are posted by tools/post_guide_reel.py
         if news_id in log:
             f.unlink()
             (STAGE / f"{news_id}.jpg").unlink(missing_ok=True)

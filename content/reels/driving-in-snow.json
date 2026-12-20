@@ -1,0 +1,14 @@
+{
+ "guide": "driving-in-snow",
+ "video": "_reels/fal/driving-in-snow.mp4",
+ "ai": true,
+ "emoji": "🚗",
+ "hook": ["Driving in snow", "in Toyama?"],
+ "hook_easy": "ゆきの みちの うんてん 3つの ポイント",
+ "points": [
+  {"en": "Change to winter tires in November.", "easy": "11がつに ふゆの タイヤに かえます。"},
+  {"en": "Leave early. Drive slowly. Brake early and gently.", "easy": "はやく でて、ゆっくり はしります。ブレーキは はやく、やさしく。"},
+  {"en": "Bridges and shaded roads freeze first.", "easy": "はしと ひかげの みちは はやく こおります。"}
+ ],
+ "cta": "Full guide: what to keep in your car, road cameras, what to do if you get stuck"
+}
