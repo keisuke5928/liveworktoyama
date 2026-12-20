@@ -1,4 +1,4 @@
-title: Tidak ada bonus musim dingin? Apa kata hukum dan apa yang perlu dicek dulu
+title: Bonus musim dingin di Jepang: wajib atau tidak? Kalau tidak dapat, apa yang perlu dicek
 description: Banyak perusahaan di Jepang membayar bonus di bulan Desember, tetapi tidak ada hukum yang mewajibkannya. Dapat atau tidaknya bonus tergantung kontrak dan peraturan kerja perusahaan. Bonus juga dipotong asuransi dan pajak. Cara mengecek dan tempat konsultasi gratis.
 image_alt: Ilustrasi pabrik dan slip gaji di depan Pegunungan Tateyama
 ---

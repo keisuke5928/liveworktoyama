@@ -17,6 +17,7 @@ Saat meninggalkan Jepang untuk selamanya, ada langkah yang harus dilakukan sebel
 1. Pajak penduduk ditagih oleh kota tempat Anda tinggal pada 1 Januari. Anda tetap harus membayarnya meskipun meninggalkan Jepang setelah 2 Januari.
 2. Jika perusahaan memotongnya dari gaji, minta perusahaan memotong sisanya dari gaji terakhir atau pesangon, atau bayar sendiri.
 3. Jika tidak bisa membayar sebelum berangkat, tunjuk wakil pembayar pajak yang tinggal di Jepang dan laporkan ke kantor kota.
+Selengkapnya: [Panduan pajak penduduk](/id/guides/resident-tax/).
 
 ## Bisakah iuran pensiun saya dikembalikan?
 1. Anda bisa mendapat Pembayaran Penarikan Sekaligus (Lump-sum Withdrawal Payment) jika memenuhi semua syarat: tidak berkewarganegaraan Jepang; sudah membayar Pensiun Karyawan atau Pensiun Nasional 6 bulan atau lebih; total masa kepesertaan kurang dari 10 tahun; tidak lagi punya alamat di Jepang; dan belum pernah berhak menerima pensiun Jepang.

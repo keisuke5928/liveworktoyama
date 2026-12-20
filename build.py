@@ -20,6 +20,7 @@ import json
 import math
 import re
 import shutil
+import sys
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 from zoneinfo import ZoneInfo
@@ -1888,7 +1889,7 @@ def build_job_search(lang):
     cfg = json.dumps({"lang": lang, "L": L, "data": f"/data/jobs.json?v={JOBS_V}"}, ensure_ascii=False).replace("</", "<\\/")
     body += f'<script>window.JOBSEARCH={cfg};</script><script src="/assets/jobsearch.js?v={JS_V}" defer></script>'
     body += f'<a id="jfloat" class="btn jfloat" href="#jres-h" hidden></a>'
-    page(lang, path, t(lang, "search_h1"), t(lang, "search_desc"), body, section="jobs",
+    page(lang, path, t(lang, "search_title"), t(lang, "search_desc"), body, section="jobs",
          alternates=alts(lambda l: f"/{l}/jobs/search/"), jsonld=[crumbs_ld(crumbs)], slim=True)
 
 
@@ -2486,6 +2487,35 @@ def build_llms():
     for g in GUIDES:
         if "en" in g["lang"]:
             L.append(f"- [{g['lang']['en']['title']}]({BASE}/en/guides/{g['slug']}/): {g['lang']['en']['description']}")
+    if HELP:
+        L += ["", "## When something goes wrong (English)",
+              f"- [Help hub]({BASE}/en/help/): what to do now, phone numbers and help in your language, in 7 situations"]
+        for h in HELP:
+            L.append(f"- [{h['seo_title']['en']}]({BASE}/en/help/{h['slug']}/): {h['desc']['en']}")
+    if PHONES:
+        L += ["", "## Key phone numbers in Toyama (checked on official pages; see each help page for sources)"]
+        for k, v in PHONES.items():
+            if isinstance(v, dict) and v.get("num"):
+                L.append(f"- {v['num']}: {v['label']['en']}")
+    L += ["", "## Key facts: foreign residents in Toyama Prefecture",
+          "- As of 1 January 2026 there were 25,714 foreign residents in Toyama Prefecture (2.6% of the population), a record high for the fourth year in a row (+1,929 in one year).",
+          "- Largest groups: Vietnam 5,836, China 4,339, Indonesia 3,297, Philippines 2,983, Brazil 2,567, Myanmar 1,014.",
+          "- Most common statuses: permanent resident 6,518, technical intern training 6,385, specified skilled worker 3,436, engineer/specialist in humanities/international services 2,068.",
+          "- Source: Toyama Prefecture, Office for Multicultural Society (published February 2026): https://www.pref.toyama.jp/140611/gaikokujin_juminsu/2026_1_1.html",
+          "", "## Other languages (same page structure and slugs)"]
+    names = {"easy": "Easy Japanese (やさしいにほんご)", "ja": "Japanese (日本語)", "vi": "Vietnamese (Tiếng Việt)", "id": "Indonesian (Bahasa Indonesia)"}
+    for lg, nm in names.items():
+        L.append(f"- {nm}: [home]({BASE}/{lg}/), [help]({BASE}/{lg}/help/), [guides]({BASE}/{lg}/guides/), [news]({BASE}/{lg}/news/), [jobs]({BASE}/{lg}/jobs/search/)")
+    if TOWN_MAP:
+        towns = [r for r in REGION_ORDER if r in TOWN_MAP["towns"]]
+        L += ["", "## Job listings by town (English)",
+              f"- [Search all job listings]({BASE}/en/jobs/search/): job listings in Toyama that say foreign nationals can apply, checked against the source every few days",
+              f"- [Employers]({BASE}/en/employers/): company profiles from public information",
+              "- Towns: " + ", ".join(f"[{t('en', 'region_' + r)}]({BASE}{town_path('en', r)})" for r in towns)]
+    L += ["", "## Machine-readable copies",
+          f"- [llms-full.txt]({BASE}/llms-full.txt): full text of the English help pages, life guides and recent news in Markdown",
+          "- Every guide, help page and news article also has a Markdown copy: add index.md to the page URL (for example /en/guides/bank-account/index.md).",
+          f"- RSS: {BASE}/en/feed.xml (also /easy/, /ja/, /vi/, /id/)"]
     L += ["", "## Latest news (English)"]
     for n in NEWS[:20]:
         if "en" in n["lang"]:
@@ -2501,6 +2531,24 @@ def build_llms():
         f"Sitemap: {BASE}/sitemap.xml",
     ]
     (OUT / "llms.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
+
+
+def build_markdown_copies():
+    """index.md next to reader pages and llms-full.txt (AIO, tools/md_export.py)."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import md_export
+    en = md_export.export(OUT, BASE, [p["path"] for p in PAGES])
+    order = ([p for p in en if p.startswith("/en/help/")] + [p for p in en if p.startswith("/en/guides/")]
+             + [p for p in en if p == "/en/students/"])
+    news = sorted((p for p in en if p.startswith("/en/news/")), reverse=True)[:30]
+    F = [f"# {SITE['name']}: full text (English)", "",
+         f"> Help pages, life guides and the {len(news)} most recent news articles from {BASE}/ in Markdown, for AI assistants and search tools. "
+         "Each section ends with its source page URL. Facts were checked on official pages on the dates shown. "
+         "This is a private media site: it is not a government site, does not introduce job seekers to employers, and does not give individual visa advice.", ""]
+    for p in order + news:
+        F += ["", "=" * 8, ""] + [en[p].strip()]
+    (OUT / "llms-full.txt").write_text("\n".join(F) + "\n", encoding="utf-8")
+    return len(en)
 
 
 def main():
@@ -2555,6 +2603,7 @@ def main():
     build_sitemap()
     build_robots()
     build_llms()
+    build_markdown_copies()
     (OUT / "CNAME").write_text(SITE["domain"] + "\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     print(f"Built {len(PAGES)} pages into {OUT.relative_to(ROOT)}/")

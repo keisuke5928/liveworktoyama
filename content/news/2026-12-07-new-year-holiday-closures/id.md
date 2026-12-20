@@ -1,5 +1,5 @@
-title: Libur Tahun Baru di Jepang 2026: kapan kantor kota, imigrasi dan bank tutup?
-description: Kantor kota dan imigrasi tutup 29 Desember–3 Januari, bank tutup 31 Desember–3 Januari. Selesaikan urusan sebelum Senin 28 Desember 2026. Cara ambil uang saat libur, untuk warga asing di Toyama dan seluruh Jepang.
+title: Libur Tahun Baru Jepang 2026–2027: jadwal tutup kantor kota, imigrasi, bank & ATM Yucho
+description: Kantor kota dan imigrasi tutup 29 Des–3 Jan, bank tutup 31 Des–3 Jan. Selesaikan urusan sebelum Senin, 28 Desember 2026. Banyak ATM Yucho tetap bisa dipakai.
 image_alt: Ilustrasi dokumen dan kalender di depan pegunungan Tateyama
 ---
 +++ short

@@ -460,7 +460,7 @@
   "nav_towns": "Towns",
   "tel_7119": "Sick at night or on a holiday: ambulance or not? (Japanese)",
   "follow_lead": "New tips about life and work in Toyama every Monday, Wednesday and Friday. Follow us:",
-  "emp_page_title": "{name} jobs ({jobs}) in {city}, Toyama – open to foreign applicants",
+  "emp_page_title": "{name} 求人: {jobs} jobs in {city}, Toyama – open to foreign applicants",
   "emp_page_desc": "Open listings: {jobs} ({n} in total). Check pay, hours and how to apply on the original page.",
   "jobs_title": "Jobs in Toyama, Japan for foreigners: {n} full-time and part-time listings",
   "jobs_desc2": "{n} job listings in Toyama Prefecture open to foreign applicants: factory, care, construction, hotel, logistics and more. Full-time and part-time. Search by town and type; apply on the employer's page. Updated every morning.",
@@ -541,7 +541,8 @@
   "emp_a_apply": "Apply directly from each job's original page (the company or Hello Work). This site does not accept applications, pass them on, or introduce job seekers.",
   "emp_near_h": "Other {cat} employers in {city}",
   "emp_near_all": "All {cat} jobs in {city}",
-  "emp_g_has": "Yes in {m} of {n} listings"
+  "emp_g_has": "Yes in {m} of {n} listings",
+  "search_title": "Search jobs in Toyama for foreigners: full-time, part-time, by city and job type"
  },
  "easy": {
   "article_language_dismiss": "ことばの あんないを とじる",
@@ -1071,7 +1072,8 @@
   "emp_a_apply": "それぞれの きゅうじんの もとの ページ（かいしゃ や ハローワーク）から ちょくせつ おうぼ して ください。この サイトは おうぼの うけつけ・とりつぎ・しょうかいを しません。",
   "emp_near_h": "{city}の ほかの {cat}の かいしゃ",
   "emp_near_all": "{city}の {cat}の しごとを ぜんぶ みる",
-  "emp_g_has": "{n}けんの うち {m}けんで あり"
+  "emp_g_has": "{n}けんの うち {m}けんで あり",
+  "search_title": "とやまの しごとを さがす（がいこくじんも おうぼ できる）"
  },
  "ja": {
   "article_language_dismiss": "言語の案内を閉じる",
@@ -1603,7 +1605,8 @@
   "emp_a_apply": "各求人の元のページ（企業やハローワーク）から直接応募してください。このサイトは応募の受付・取り次ぎや、求職者の紹介をしていません。",
   "emp_near_h": "{city}のほかの{cat}の企業",
   "emp_near_all": "{city}の{cat}の求人をすべて見る",
-  "emp_g_has": "{n}件中{m}件であり"
+  "emp_g_has": "{n}件中{m}件であり",
+  "search_title": "富山県の求人を探す（外国人歓迎）：正社員・パート・アルバイトを市町村・職種で検索"
  },
  "vi": {
   "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
@@ -2053,7 +2056,7 @@
   "nav_towns": "Các nơi",
   "tel_7119": "Ốm ban đêm, ngày nghỉ: có cần cấp cứu? (tiếng Nhật)",
   "follow_lead": "Thông tin mới về cuộc sống và công việc ở Toyama vào thứ Hai, thứ Tư và thứ Sáu. Theo dõi chúng tôi:",
-  "emp_page_title": "Việc làm tại {name} ({jobs}) ở {city}, Toyama – người nước ngoài có thể ứng tuyển",
+  "emp_page_title": "{name} 求人: việc làm {jobs} ở {city}, Toyama – người nước ngoài có thể ứng tuyển",
   "emp_page_desc": "Tin đang đăng: {jobs} (tổng {n} tin). Xem lương, giờ làm và cách ứng tuyển ở trang gốc.",
   "jobs_title": "Việc làm ở Toyama cho người nước ngoài: {n} tin (toàn thời gian, bán thời gian)",
   "jobs_desc2": "{n} tin tuyển dụng ở tỉnh Toyama nhận người nước ngoài: nhà máy, điều dưỡng, xây dựng, khách sạn, vận tải... Tìm theo thành phố và ngành, ứng tuyển trên trang của công ty. Cập nhật mỗi sáng.",
@@ -2134,7 +2137,8 @@
   "emp_a_apply": "Hãy ứng tuyển trực tiếp từ trang gốc của từng tin (công ty hoặc Hello Work). Trang này không nhận hồ sơ, không chuyển hồ sơ và không giới thiệu người tìm việc.",
   "emp_near_h": "Công ty {cat} khác ở {city}",
   "emp_near_all": "Tất cả việc {cat} ở {city}",
-  "emp_g_has": "Có ở {m}/{n} tin"
+  "emp_g_has": "Có ở {m}/{n} tin",
+  "search_title": "Tìm việc làm ở Toyama cho người nước ngoài: toàn thời gian, bán thời gian, theo thành phố"
  },
  "id": {
   "article_language_dismiss": "Tutup saran bahasa",
@@ -2598,7 +2602,7 @@
   "nav_towns": "Kota",
   "tel_7119": "Sakit malam/hari libur: perlu ambulans? (bahasa Jepang)",
   "follow_lead": "Info baru tentang hidup dan kerja di Toyama setiap Senin, Rabu, dan Jumat. Ikuti kami:",
-  "emp_page_title": "Lowongan {name} ({jobs}) di {city}, Toyama – terbuka untuk pelamar asing",
+  "emp_page_title": "{name} 求人: lowongan {jobs} di {city}, Toyama – terbuka untuk pelamar asing",
   "emp_page_desc": "Lowongan aktif: {jobs} (total {n}). Cek gaji, jam kerja, dan cara melamar di halaman asli.",
   "jobs_title": "Lowongan kerja di Toyama untuk orang asing: {n} lowongan (penuh waktu, paruh waktu)",
   "jobs_desc2": "{n} lowongan di Prefektur Toyama yang terbuka untuk pelamar asing: pabrik, perawatan lansia, konstruksi, hotel, logistik, dan lainnya. Cari menurut kota dan jenis, lamar di halaman perusahaan. Diperbarui setiap pagi.",
@@ -2679,6 +2683,7 @@
   "emp_a_apply": "Lamar langsung dari halaman asli tiap lowongan (perusahaan atau Hello Work). Situs ini tidak menerima lamaran, tidak meneruskannya, dan tidak memperkenalkan pencari kerja.",
   "emp_near_h": "Perusahaan {cat} lain di {city}",
   "emp_near_all": "Semua lowongan {cat} di {city}",
-  "emp_g_has": "Ada di {m} dari {n} lowongan"
+  "emp_g_has": "Ada di {m} dari {n} lowongan",
+  "search_title": "Cari lowongan kerja di Toyama untuk orang asing: penuh waktu, paruh waktu, per kota"
  }
 }

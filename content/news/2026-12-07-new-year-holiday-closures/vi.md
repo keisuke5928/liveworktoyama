@@ -1,5 +1,5 @@
-title: Nghỉ Tết ở Nhật 2026: tòa thị chính, xuất nhập cảnh, ngân hàng nghỉ ngày nào?
-description: Tòa thị chính và cục xuất nhập cảnh nghỉ 29/12–3/1, ngân hàng nghỉ 31/12–3/1. Làm xong thủ tục trước thứ Hai 28/12/2026. Cách rút tiền dịp Tết, cho người nước ngoài ở Toyama và cả Nhật.
+title: Lịch nghỉ Tết Dương lịch 2027 ở Nhật: tòa thị chính, xuất nhập cảnh, ngân hàng, ATM Yucho
+description: Tòa thị chính và xuất nhập cảnh nghỉ 29/12–3/1, ngân hàng nghỉ 31/12–3/1. Hãy làm xong thủ tục trước thứ Hai 28/12/2026. Nhiều ATM Yucho vẫn rút tiền được.
 image_alt: Hình minh họa giấy tờ và lịch trước dãy núi Tateyama
 ---
 +++ short
