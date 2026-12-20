@@ -1,0 +1,27 @@
+{
+ "guide": "child-allowance",
+ "video": "_reels/fal/child-allowance.mp4",
+ "ai": true,
+ "emoji": "👶",
+ "prompt": "A parent seen from behind holding a small child's hand, walking slowly along a quiet Japanese residential street in early winter, low snowy mountains in the distance, gentle golden afternoon light",
+ "hook": [
+  "Child allowance",
+  "for foreigners in Japan"
+ ],
+ "hook_easy": "じどうてあて：がいこくじんも もらえます",
+ "points": [
+  {
+   "en": "15,000 yen a month under age 3.",
+   "easy": "3さい より した：1かげつ 15,000えん"
+  },
+  {
+   "en": "10,000 yen a month up to high school age.",
+   "easy": "こうこうせいの ねんれい まで：1かげつ 10,000えん"
+  },
+  {
+   "en": "Apply at your city office within 15 days.",
+   "easy": "15にち いないに やくしょで もうしこみます。"
+  }
+ ],
+ "cta": "Full guide: who can get it, when it is paid, what to bring"
+}

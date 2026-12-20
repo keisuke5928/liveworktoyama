@@ -1,0 +1,27 @@
+{
+ "guide": "sick-or-hurt",
+ "video": "_reels/fal/sick-or-hurt.mp4",
+ "ai": true,
+ "emoji": "🏥",
+ "prompt": "Close-up of a hand holding a smartphone near a window at night, warm lamp light in a small Japanese room, a thermometer and a glass of water on a wooden table, calm reassuring mood",
+ "hook": [
+  "Sick at night",
+  "in Toyama?"
+ ],
+ "hook_easy": "よる びょうきに なったら",
+ "points": [
+  {
+   "en": "Adults: call #7119 for advice from a nurse.",
+   "easy": "おとな：#7119 に でんわ して そうだん します。"
+  },
+  {
+   "en": "Children: call #8000 at night.",
+   "easy": "こども：よるは #8000 に でんわ します。"
+  },
+  {
+   "en": "Bring your residence card, insurance card and cash.",
+   "easy": "ざいりゅうカード、ほけんしょう、おかねを もって いきます。"
+  }
+ ],
+ "cta": "Full guide: night clinics in Toyama and Takaoka, hospitals in your language"
+}
