@@ -1,0 +1,27 @@
+{
+ "guide": "winter-clothes-and-heating",
+ "video": "_reels/fal/winter-clothes-and-heating.mp4",
+ "ai": true,
+ "emoji": "🔥",
+ "prompt": "Cozy small Japanese apartment room in winter, a kerosene heater glowing, a warm blanket and a thick jacket on a chair, snow falling softly outside the window, slow push-in camera",
+ "hook": [
+  "Warm and safe",
+  "in a Toyama winter"
+ ],
+ "hook_easy": "ふゆの へやと ふく 3つの ポイント",
+ "points": [
+  {
+   "en": "Wear waterproof winter boots with good grip.",
+   "easy": "すべらない ふゆの ながぐつを はきます。"
+  },
+  {
+   "en": "Never use a kerosene heater while sleeping.",
+   "easy": "ねる ときは ストーブを けします。"
+  },
+  {
+   "en": "Below -3°C, leave a tap running with a thin stream.",
+   "easy": "マイナス3ど いかの よるは、すいどうの みずを すこし だします。"
+  }
+ ],
+ "cta": "Full guide: heaters, frozen pipes, mold"
+}

@@ -1,0 +1,27 @@
+{
+ "guide": "garbage-sorting",
+ "video": "_reels/fal/garbage-sorting.mp4",
+ "ai": true,
+ "emoji": "♻️",
+ "prompt": "Hands placing a tied clear garbage bag at a small neighborhood garbage collection spot covered with a green net, early morning in a quiet Japanese residential street, light snow on the ground",
+ "hook": [
+  "Garbage rules",
+  "in Toyama"
+ ],
+ "hook_easy": "ごみの だしかた 3つの ポイント",
+ "points": [
+  {
+   "en": "Get the garbage calendar from your city office.",
+   "easy": "しやくしょで ごみの カレンダーを もらいます。"
+  },
+  {
+   "en": "Toyama City: put it out by 8:00 on collection day.",
+   "easy": "とやまし：あさ 8じまでに だします。"
+  },
+  {
+   "en": "Never put batteries or spray cans in burnable garbage.",
+   "easy": "でんちや スプレーは もえる ごみに いれません。"
+  }
+ ],
+ "cta": "Full guide: bags, large items, guides in your language"
+}
