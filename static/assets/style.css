@@ -499,6 +499,7 @@ table.cmp td:last-child,table.cmp th:last-child{font-weight:700}
 html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 /* help tiles under the hero: icon on a warm chip, a soft lift on hover */
 .hcats .hcat{box-shadow:0 1px 2px rgb(0 37 95 / .06);transition:transform .15s,box-shadow .15s,border-color .15s}
-.hcats .hcat .ico{box-sizing:content-box;padding:7px;border-radius:12px;background:var(--warmf)}
+.hcats .hcat{gap:8px;padding:10px 12px}
+.hcats .hcat .ico{box-sizing:content-box;width:22px;height:22px;padding:6px;border-radius:11px;background:var(--warmf)}
 .hcats .hcat:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgb(0 37 95 / .12)}
 @media (prefers-reduced-motion:reduce){.home-hero .btn.big,.hcats .hcat{transition:none}.home-hero .btn.big:hover,.hcats .hcat:hover{transform:none}}
