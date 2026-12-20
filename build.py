@@ -664,9 +664,12 @@ def hero_photo(lang):
         img = '<img src="/img/hero/home.jpg" width="1600" height="900"'
         pic = f'<picture>{webp}{img} alt="{esc(t(lang, "home_photo_alt"))}" fetchpriority="high" decoding="async"></picture>'
     else:
-        src = "/img/photos/home-hero-uchikawa"
-        pic = (f'<picture><source type="image/webp" srcset="{src}-720.webp 720w, {src}-1080.webp 1080w" sizes="(min-width:900px) 50vw, 100vw">'
-               f'<img src="{src}-1080.jpg" srcset="{src}-720.jpg 720w, {src}-1080.jpg 1080w" sizes="(min-width:900px) 50vw, 100vw" width="1080" height="500" '
+        # 2026-12-20: tall crop of the owner's Uchikawa photo (sky, Tateyama, canal). It fills the hero on phones
+        # and the right side on wider screens, with the text on top of a navy fade.
+        src = "/img/photos/home-hero-uchikawa-tall"
+        sizes = "(min-width:821px) 58vw, 100vw"
+        pic = (f'<picture><source type="image/webp" srcset="{src}-720.webp 720w, {src}-1080.webp 1080w" sizes="{sizes}">'
+               f'<img src="{src}-1080.jpg" srcset="{src}-720.jpg 720w, {src}-1080.jpg 1080w" sizes="{sizes}" width="1080" height="1560" '
                f'alt="{esc(t(lang, "home_photo_alt"))}" fetchpriority="high" decoding="async"></picture>')
     return f'<figure class="hero-photo">{pic}<figcaption>{esc(t(lang, "photo_credit"))}: Live &amp; Work Toyama</figcaption></figure>'
 
@@ -687,7 +690,9 @@ def build_home(lang):
         f'<div class="hero3"><div class="hero-text"><p class="kicker">{esc(t(lang, "home_kicker"))}</p><h1>{heading}</h1>'
         f'<p class="lead">{esc(t(lang, "home_lead"))}</p><div class="btns hero-btns">'
         f'<a class="btn big" href="/{lang}/jobs/search/" data-cta="home_jobs">{icon("work")}{esc(t(lang, "home_btn_jobs"))}</a>'
-        f'<a class="btn big warm" href="/{lang}/help/" data-cta="home_help">{icon("alert")}{esc(t(lang, "nav_help"))}</a></div></div>'
+        f'<a class="btn big warm" href="/{lang}/help/" data-cta="home_help">{icon("alert")}{esc(t(lang, "nav_help"))}</a></div>'
+        f'<p class="hero-facts"><a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=f"{len(allj):,}"))}</a>'
+        f'<a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))}</a></p></div>'
         f'{hero_photo(lang)}</div>', cls="home-hero")
     # 2. Help by problem
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "home_help_h"))}</h2><a href="/{lang}/help/">{esc(t(lang, "help_all"))} →</a></div>{help_nav(lang)}')

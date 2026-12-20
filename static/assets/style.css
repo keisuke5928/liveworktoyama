@@ -415,18 +415,11 @@ details.faq>summary{font-size:16.5px}details.faq>p{padding:0 18px 14px;margin:0}
 .emerg{margin:14px 0}.emerg .sh{margin-top:0}
 .tels.small{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}.tels.small .tel b{font-size:18px}
 /* Home, 2026-12-18 brief: hero with two buttons, help tiles, jobs + featured, map only */
-.hero3{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px 32px;align-items:center}
-.hero3 h1{font-size:clamp(30px,5vw,46px);line-height:1.2;margin:4px 0 10px}
-.hero3 .lead{font-size:17.5px;margin:0 0 18px}
-.hero-photo{margin:0;position:relative}.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px}
-.hero-photo figcaption{position:absolute;right:10px;bottom:8px;font-size:11.5px;color:#fff;text-shadow:0 1px 3px rgb(0 0 0 / .8)}
 .hero-btns{gap:12px}
 .btn.big{min-height:56px;padding:0 24px;font-size:17.5px;gap:10px}
 .btn.big .ico,.btn .ico{width:22px;height:22px}
 .btn.warm{background:var(--warm);color:light-dark(#fff,#1a0e05)}
 .btn.sm.warm{gap:8px}
-@media(max-width:820px){.hero3{grid-template-columns:minmax(0,1fr)}.hero-photo{order:-1}.hero-photo img{aspect-ratio:2/1;border-radius:14px}
-  .hero-btns{display:grid;grid-template-columns:1fr 1fr}.hero-btns .btn{justify-content:center;padding:0 12px}}
 .jobs2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 28px;align-items:start}
 .jobs2 h3{margin:0 0 10px}
 @media(max-width:820px){.jobs2{grid-template-columns:minmax(0,1fr)}}
@@ -436,7 +429,6 @@ details.faq>summary{font-size:16.5px}details.faq>p{padding:0 18px 14px;margin:0}
 .noref{margin-top:14px;font-weight:700;color:var(--ink)}
 .two-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}.two-cards .card{margin:0}
 .femerg{margin:6px 0;font-size:13.5px;color:var(--soft)}.femerg b{color:var(--ink)}
-.home-hero{padding-block:22px 26px}
 .jobs2 .hfind{grid-area:auto}
 .season{margin-bottom:26px}
 .logo small .ph{display:inline-block}
@@ -466,3 +458,47 @@ table.cmp td:last-child,table.cmp th:last-child{font-weight:700}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .choice-cta{margin:8px 0 0;font-size:14px}.choice-cta a{display:inline-flex;align-items:center;min-height:44px}
 .plan-list .card[id]{scroll-margin-top:90px}.plan-list .card:target{border-color:var(--grn);box-shadow:0 0 0 2px var(--grn)}
+/* Home hero v2 (2026-12-20, owner: "the top screen looks dated"). The owner's Uchikawa photo fills the hero on phones
+   and the right side on wider screens; the text sits on a navy fade, not in a box beside a framed photo.
+   Jobs = solid white button, help = solid warm button (still the only accent). */
+.home-hero{position:relative;overflow:hidden;isolation:isolate;--warm:#ff9d57;padding-block:clamp(30px,6vw,84px)}
+.home-hero .wrap,.home-hero .hero3{position:static}
+.hero3{display:flex;align-items:center;min-height:clamp(380px,40vw,500px)}
+.hero-text{position:relative;z-index:2;max-width:min(560px,46%)}
+.hero3 .kicker{display:inline-block;margin:0 0 14px;padding:4px 12px;border-radius:999px;background:rgb(255 255 255 / .12);border:1px solid rgb(255 255 255 / .28);color:#fff;font-weight:700;font-size:14px;letter-spacing:.02em}
+.hero3 h1{font-size:clamp(34px,5vw,58px);line-height:1.12;margin:0 0 14px;color:#fff;letter-spacing:-.015em;text-shadow:0 2px 18px rgb(0 20 60 / .35)}
+.hero3 .lead{font-size:clamp(16.5px,1.5vw,18.5px);line-height:1.7;margin:0 0 24px;color:rgb(255 255 255 / .9)}
+.hero-btns{gap:12px;margin-top:0}
+.home-hero .btn.big{min-height:58px;border-radius:16px;padding:0 26px;box-shadow:0 10px 24px rgb(0 10 40 / .28);transition:transform .15s,box-shadow .15s}
+.home-hero .btn.big:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgb(0 10 40 / .34)}
+.home-hero .btn.big:not(.warm){background:#fff;color:#00255f}
+.home-hero .btn.warm{background:var(--warm);color:#1a0e05}
+.hero-facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 0;font-size:14.5px}
+.hero-facts a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#fff;font-weight:700;text-decoration:none;border-bottom:0}
+.hero-facts a::before{content:"";width:8px;height:8px;border-radius:50%;background:#2dbe85;flex:none}
+.hero-facts a:hover{text-decoration:underline}
+.hero-photo{position:absolute;z-index:0;top:0;right:0;bottom:0;width:58%;margin:0}
+.hero-photo picture,.hero-photo img{display:block;width:100%;height:100%}
+.hero-photo img{object-fit:cover;object-position:50% 62%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#00255f 0%,rgb(0 37 95 / .55) 22%,rgb(0 37 95 / 0) 50%),linear-gradient(0deg,rgb(0 20 55 / .35),rgb(0 20 55 / 0) 30%)}
+.hero-photo figcaption{position:absolute;z-index:1;right:max(5vw,16px);bottom:10px;font-size:11.5px;color:#fff;text-shadow:0 1px 3px rgb(0 0 0 / .8)}
+@media(max-width:820px){
+  .home-hero{padding-block:26px 0}
+  .hero3{display:block;min-height:0}
+  .hero-text{max-width:none;padding-bottom:clamp(170px,48vw,260px)}
+  .hero3 .kicker{font-size:13px;margin-bottom:10px}
+  .hero3 h1{font-size:clamp(30px,8.4vw,40px);margin-bottom:10px}
+  .hero3 .lead{font-size:16px;line-height:1.65;margin-bottom:18px}
+  .hero-btns{display:grid;grid-template-columns:1fr 1fr}.hero-btns .btn{justify-content:center;padding:0 12px}
+  .home-hero .btn.big{min-height:54px;font-size:16.5px}
+  .hero-facts{margin-top:8px;gap:0 16px;font-size:14px}
+  .hero-photo{width:100%;left:0}
+  .hero-photo img{object-position:50% 100%}
+  .hero-photo::after{background:linear-gradient(180deg,#00255f 0%,rgb(0 37 95 / .9) 38%,rgb(0 37 95 / .55) 58%,rgb(0 37 95 / 0) 80%)}
+}
+html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
+/* help tiles under the hero: icon on a warm chip, a soft lift on hover */
+.hcats .hcat{box-shadow:0 1px 2px rgb(0 37 95 / .06);transition:transform .15s,box-shadow .15s,border-color .15s}
+.hcats .hcat .ico{box-sizing:content-box;padding:7px;border-radius:12px;background:var(--warmf)}
+.hcats .hcat:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgb(0 37 95 / .12)}
+@media (prefers-reduced-motion:reduce){.home-hero .btn.big,.hcats .hcat{transition:none}.home-hero .btn.big:hover,.hcats .hcat:hover{transform:none}}
