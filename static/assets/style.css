@@ -464,3 +464,5 @@ table.cmp td:last-child,table.cmp th:last-child{font-weight:700}
  table.cmp.stack td::before{content:attr(data-label);display:block;font-size:13px;font-weight:500;color:var(--soft)}
 }
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.choice-cta{margin:8px 0 0;font-size:14px}.choice-cta a{display:inline-flex;align-items:center;min-height:44px}
+.plan-list .card[id]{scroll-margin-top:90px}.plan-list .card:target{border-color:var(--grn);box-shadow:0 0 0 2px var(--grn)}
