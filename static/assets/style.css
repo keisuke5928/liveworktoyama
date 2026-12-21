@@ -529,3 +529,7 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 .perks .perk h3{font-size:18px;margin:6px 0}
 .perk dl{margin:8px 0 0}.perk dl div{margin:4px 0}.perk dt{font-size:13px;color:var(--soft)}.perk dd{margin:0}
 .perks{list-style:none;padding:0;margin:0}
+#for-business{scroll-margin-top:90px}
+#for-business h3{font-size:17px;margin:18px 0 8px}
+.perk-jump{margin:12px 0 0}
+.perk-jump a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
