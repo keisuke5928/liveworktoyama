@@ -479,6 +479,27 @@ def follow_links(lang):
     return f'<p class="follow-lead">{esc(t(lang, "follow_lead"))}</p><div class="btns">{btns}</div>'
 
 
+def follow_links_my():
+    """Same follow buttons as the other languages, with Burmese copy for /my/."""
+    social = [(k, u) for k, u in SITE.get("social", {}).items() if web_url(u) and k in FOLLOW_KEYS]
+    if not social:
+        return ""
+    btns = "".join(
+        f'<a class="btn sm ghost" href="{esc(u)}" target="_blank" rel="noopener" data-cta="follow_{k}">{esc(social_label(k))}</a>'
+        for k, u in social
+    )
+    return (
+        '<div class="box short" id="follow">'
+        "<h2>အသစ်အချက်အလက်များကို ဘယ်မှာ ကြည့်နိုင်သလဲ။</h2>"
+        "<p>တိုယာမ၏ နေထိုင်မှုနှင့် အလုပ်အကိုင် အချက်အလက်အသစ်များကို တနင်္လာ၊ ဗုဒ္ဓဟူး၊ သောကြာနေ့များတွင် တင်ပါသည်။ "
+        "အောက်ပါ ခလုတ်များမှ လိုက်နာကြည့်ရှုနိုင်ပါသည်။ မှတ်ပုံတင်ရန် သို့မဟုတ် ကိုယ်ရေးအချက်အလက် ပေးရန် မလိုပါ။</p>"
+        f'<div class="btns">{btns}</div>'
+        '<p class="note" lang="en">New life and work updates on Monday, Wednesday and Friday. Follow us. '
+        "No sign-up. We do not collect your personal information.</p>"
+        "</div>"
+    )
+
+
 def footer(lang):
     nl = lang if lang in LANGS else "en"
     if lang == "my":
@@ -2651,6 +2672,11 @@ def build_myanmar():
     """Burmese entry page (/my/): one page of life- and work-critical info. Not a full site language."""
     path = "/my/"
     body = (C / "pages-my" / "index.html").read_text(encoding="utf-8")
+    follow = follow_links_my()
+    if "<!--FOLLOW-->" in body:
+        body = body.replace("<!--FOLLOW-->", follow)
+    elif follow:
+        body = body.replace('<div class="src">', follow + '\n<div class="src">', 1)
     title = "မြန်မာဘာသာ အရေးကြီးအချက်များ (Myanmar) | " + SITE["name"]
     desc = "Toyama information in Burmese: emergency 119/110, phone help in Burmese, job-change rules, winter safety. Private site, not a public office."
     crumbs = [("Home", "/en/"), ("မြန်မာ", path)]

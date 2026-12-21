@@ -5,7 +5,7 @@
     var a = e.target.closest && e.target.closest('a[data-lang]');
     if (a) { try { localStorage.setItem(KEY, a.getAttribute('data-lang')); } catch (_) {} }
     // Count clicks to the original job pages (company recruitment page or job site). No personal data.
-    var cta = e.target.closest && e.target.closest('a[data-cta]');
+    var cta = e.target.closest && e.target.closest('[data-cta]');
     if (cta && typeof window.gtag === 'function') {
       window.gtag('event', 'cta_click', { cta: cta.getAttribute('data-cta'), transport_type: 'beacon' });
     }
