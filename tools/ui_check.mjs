@@ -32,7 +32,7 @@ const pages = [];
 for (const l of LANGS) {
   pages.push(`/${l}/`, `/${l}/news/`, `/${l}/guides/`, `/${l}/jobs/`, `/${l}/jobs/search/`, `/${l}/search/`, `/${l}/students/`, `/${l}/employers/`);
   const n = pick(`${l}/news`); if (n) pages.push(`/${l}/news/${n}/`);
-  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'pension-lump-sum', 'moving-out', 'nursery-and-school', 'pregnancy-and-birth']) pages.push(`/${l}/guides/${g}/`);
+  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'pension-lump-sum', 'moving-out', 'nursery-and-school', 'pregnancy-and-birth', 'bringing-family-to-japan', 'dentist-and-pharmacy']) pages.push(`/${l}/guides/${g}/`);
   pages.push(`/${l}/towns/toyama-city/`);
 }
 pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/',

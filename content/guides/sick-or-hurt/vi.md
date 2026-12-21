@@ -38,6 +38,10 @@ description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: gọi
 2. Nếu cần phiên dịch, Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (ngày thường, 076-441-6330) có thể giúp, kể cả gọi ba bên với bệnh viện. Nhân viên trung tâm nói được tiếng Việt.
 3. Thuốc: đưa đơn thuốc cho nhà thuốc và nói với dược sĩ về dị ứng.
 4. Đang mang thai hoặc vừa sinh con? Xem [Mang thai và sinh con](/vi/guides/pregnancy-and-birth/).
+
+## Đau răng hoặc cần thuốc thì đi đâu?
+1. Nha sĩ, cấp cứu răng ngày nghỉ, nhà thuốc hoặc thuốc không kê đơn: xem [Khám răng và mua thuốc ở Toyama](/vi/guides/dentist-and-pharmacy/).
+2. Phòng khám đêm TP. Toyama không có khoa răng. Chủ nhật và ngày lễ, hãy đến trung tâm nha khoa tỉnh hoặc nha sĩ trực.
 +++ links
 - [Trung tâm cấp cứu Hội Y khoa TP. Toyama (giờ khám)](https://www.toyamashi-med.or.jp/emergency/)
 - [Trung tâm cấp cứu TP. Takaoka (giờ khám)](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
@@ -45,3 +49,4 @@ description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: gọi
 - [Tư vấn y tế khẩn cấp #7119 (thành phố Imizu)](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [Medical Information Net, tỉnh Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Khám răng ngày nghỉ (tiếng Nhật)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)

@@ -38,6 +38,10 @@ description: 富山で病気やけがをしたときの対応。救急車の呼�
 2. 通訳が必要なときは、富山県外国人ワンストップ相談センター（平日、076-441-6330）が、病院との3人通話も含めて手伝ってくれます。
 3. 薬：処方せんを薬局に出します。アレルギーや飲んでいる薬は薬剤師に伝えましょう。
 4. 妊娠した、または子どもが生まれたときは[妊娠したら・子どもが生まれたら](/ja/guides/pregnancy-and-birth/)を見てください。
+
+## 歯が痛いとき、薬がほしいときはどこへ行きますか？
+1. 歯医者、休日の救急歯科、薬局、市販薬は[富山で歯医者に行く・薬を買う](/ja/guides/dentist-and-pharmacy/)を見てください。
+2. 富山市の急患センターに歯科はありません。日曜・祝日は県の歯科センターか当番の歯科へ行きます。
 +++ links
 - [富山市・医師会急患センター（診療時間）](https://www.toyamashi-med.or.jp/emergency/)
 - [高岡市急患医療センター（利用案内）](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
@@ -45,3 +49,4 @@ description: 富山で病気やけがをしたときの対応。救急車の呼�
 - [救急医療電話相談 #7119（射水市の案内）](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [医療情報ネット 富山県（対応言語、夜間・休日の診療で検索）](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [富山県外国人ワンストップ相談センター](https://www.tic-toyama.or.jp/life/consultation.html)
+- [休日等歯科診療（富山県歯科保健医療総合センター）](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
