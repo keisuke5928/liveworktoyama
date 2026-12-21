@@ -26,6 +26,7 @@ Selengkapnya: [Panduan pajak penduduk](/id/guides/resident-tax/).
 4. Permohonan ditolak jika saat diterima Anda masih punya alamat di Jepang. Serahkan laporan pindah keluar lebih dulu.
 5. Setelah menerimanya, masa kepesertaan itu tidak dihitung lagi. Jika Anda mungkin menerima pensiun Jepang nanti, pertimbangkan dengan baik.
 6. Jepang punya perjanjian jaminan sosial dengan beberapa negara. Masa kepesertaan bisa digabung dengan negara asal Anda.
+7. Langkah, dokumen, pajak, dan tempat di Toyama: [Pembayaran sekaligus pensiun](/id/guides/pension-lump-sum/). Kantor kota, utilitas, dan pos: [Keluar dari rumah di Toyama](/id/guides/moving-out/).
 
 ## Apakah negara saya punya perjanjian jaminan sosial dengan Jepang?
 1. Perjanjian jaminan sosial punya dua tujuan: Anda tidak membayar iuran pensiun di dua negara sekaligus, dan masa kepesertaan pensiun di kedua negara bisa digabung agar lebih mudah memenuhi syarat menerima pensiun.

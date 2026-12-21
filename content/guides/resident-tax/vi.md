@@ -34,7 +34,7 @@ Thuế cư trú (jūminzei) là thuế nộp cho thành phố hoặc thị trấ
 ## Khi về nước thì làm gì?
 1. Nếu có thể, hãy nộp hết thuế cư trú trước khi rời Nhật.
 2. Nếu không thể, hãy chọn một người sống ở Nhật nộp thay bạn (người quản lý nộp thuế, nōzei kanrinin) và báo cho tòa thị chính trước khi đi.
-3. Xem thêm hướng dẫn "[Khi rời Nhật Bản](/vi/guides/leaving-japan/)".
+3. Xem thêm hướng dẫn "[Khi rời Nhật Bản](/vi/guides/leaving-japan/)". Tòa thị chính và điện nước: [Khi trả phòng ở Toyama](/vi/guides/moving-out/).
 
 ## Hỏi ở đâu?
 1. Quầy thuế của tòa thị chính nơi bạn sống.

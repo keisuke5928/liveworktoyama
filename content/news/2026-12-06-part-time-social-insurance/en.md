@@ -29,7 +29,7 @@ Yes. The Ministry's schedule makes more companies covered step by step: 36 or mo
 For businesses run by an individual (not a company), only workplaces in 17 listed industries with 5 or more regular workers are covered now. Farming, restaurants and hotels are not covered now. From October 2029, any such business with 5 or more workers will be covered, whatever the industry (businesses that already exist then are excluded for the time being).
 
 ## What happens to my pension when I leave Japan?
-The Japan Pension Service says foreign people who paid into the pension for 6 months or more can claim a "lump-sum withdrawal payment" (脱退一時金) within 2 years after they stop living in Japan. Up to 60 months (5 years) are counted. There are other conditions, so check at a pension office before you leave.
+The Japan Pension Service says foreign people who paid into the pension for 6 months or more can claim a "lump-sum withdrawal payment" (脱退一時金) within 2 years after they stop living in Japan. Up to 60 months (5 years) are counted. There are other conditions, so check at a pension office before you leave. Full steps: [Pension lump-sum withdrawal](/en/guides/pension-lump-sum/).
 
 ## 3 Japanese words from this article
 1. 社会保険（しゃかいほけん, shakai hoken）— social insurance (company health insurance and pension). 例：社会保険に入っていますか。(Are you in social insurance?)

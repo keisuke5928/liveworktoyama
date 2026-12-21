@@ -34,3 +34,4 @@ Situs sekolah menampilkan kalender penerimaan. Jadwal dan dokumen bisa berubah, 
 1. Jika Anda ingin belajar bahasa Jepang di Jepang, Toyama bisa menjadi pilihan mulai April 2027.
 2. Pelajar internasional boleh kerja paruh waktu dengan izin, maksimal 28 jam per minggu selama masa sekolah. Lihat halaman untuk pelajar.
 3. Hidup di Uozu perlu rencana: kereta dan bus tidak sering, dan musim dingin banyak salju.
+4. Jika ingin belajar bahasa Jepang sebelum sekolah dibuka, lihat [Kelas bahasa Jepang di Toyama](/id/guides/learning-japanese/).

@@ -33,7 +33,7 @@ Lembar periksa pemerintah untuk penyewa memuat janji seperti ini:
 1. Beri tahu pemilik atau agen secara tertulis sebelum pindah. Kontrak menyebutkan berapa bulan sebelumnya.
 2. Jangan tinggalkan apa pun di kamar, termasuk sampah. Kembalikan semua kunci.
 3. Jika Anda membuat kamar kotor atau rusak, biayanya bisa diambil dari deposit. Contoh: ganti wallpaper yang sangat kotor karena asap rokok.
-4. Laporkan kepindahan di kantor kota (lihat panduan kami tentang pindah).
+4. Laporkan kepindahan di kantor kota. Listrik, gas, air, dan pos: [Keluar dari rumah di Toyama](/id/guides/moving-out/).
 +++ links
 - [Dukungan bagi warga asing mencari rumah sewa, buku panduan 14 bahasa (Kementerian Pertanahan, Infrastruktur, Transportasi dan Pariwisata)](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html)
 - [Buku panduan hidup dan bekerja, Bab 11 Perumahan (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

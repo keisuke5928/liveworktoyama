@@ -4,7 +4,7 @@ description: Những việc cần làm ở tòa thị chính sau khi chuyển đ
 ## Sau khi chuyển nhà cần làm gì ở tòa thị chính?
 1. Đăng ký địa chỉ ở tòa thị chính trong vòng 14 ngày sau khi chuyển đến. Mang theo thẻ lưu trú. Địa chỉ mới sẽ được ghi ở mặt sau thẻ.
 2. Ở TP. Toyama, quầy làm thủ tục là Phòng Công dân (Shimin-ka) tầng 1 tòa thị chính. Công ty hoặc trường có thể giúp bạn lần đầu.
-3. Khi chuyển sang thành phố khác, báo chuyển đi ở tòa thị chính cũ và báo chuyển đến ở tòa thị chính mới. Trong cùng thành phố chỉ cần một thông báo.
+3. Khi chuyển sang thành phố khác, báo chuyển đi ở tòa thị chính cũ và báo chuyển đến ở tòa thị chính mới. Trong cùng thành phố chỉ cần một thông báo. Điện, gas, nước, bưu điện và quầy ở Toyama: [Khi trả phòng ở Toyama](/vi/guides/moving-out/).
 4. Bạn có thể đăng ký thẻ My Number. Thẻ dùng cho thuế, bảo hiểm, khám sức khỏe và nhiều dịch vụ trực tuyến, và dùng được như thẻ bảo hiểm y tế.
 5. Nếu công ty không cho bạn tham gia bảo hiểm y tế và lương hưu, hãy tham gia Bảo hiểm Y tế Quốc dân và Lương hưu Quốc dân ở tòa thị chính.
 6. Xin lịch thu gom rác và thông tin dành cho cư dân nước ngoài.

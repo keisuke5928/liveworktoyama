@@ -1,5 +1,5 @@
-title: How can I work in nursing care (kaigo) in Japan? Jobs, visa and Japanese
-description: Nursing care (kaigo) jobs for foreign workers in Japan: what the work is, the Specified Skilled Worker (nursing care) tests and Japanese level, the way to a longer stay, useful Japanese at work, and the newest care job listings in Toyama.
+title: Nursing jobs in Japan: how can I work in kaigo? Visa, hours and Japanese
+description: Nursing jobs and kaigo care work for foreigners in Japan: what the work is, Specified Skilled Worker tests, Japanese level, shifts, and the newest care job listings in Toyama.
 ---
 ## What is the work in nursing care?
 1. Helping older people with bathing, eating and using the toilet.
@@ -8,6 +8,9 @@ description: Nursing care (kaigo) jobs for foreign workers in Japan: what the wo
 4. Writing records and passing information to the next shift.
 
 Nursing care has the most job listings for foreign workers in Toyama. The newest listings are at the bottom of this page.
+
+## Where can I find nursing jobs in Toyama?
+This site lists only jobs whose official posting says foreign applicants are welcome. Open a listing, check pay and hours, and apply on the original page. We do not introduce workers or send applications. See also [Job listings](/en/jobs/).
 
 ## Can I work in nursing care as a Specified Skilled Worker?
 Yes.
