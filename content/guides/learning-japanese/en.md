@@ -1,5 +1,5 @@
-title: Where can I learn Japanese in Toyama?
-description: Japanese classes in Toyama for adults: classes by area, the Toyama International Center's low-cost classes (from 2,000 yen per course), and a free online course from the Japanese government.
+title: Japanese classes in Toyama: free and low-cost classes by city
+description: Where to learn Japanese in Toyama: volunteer classes in each city, Toyama International Center courses from 2,000 yen, and a free online course from the Japanese government.
 ---
 ## Where are Japanese classes in Toyama?
 1. The Toyama International Center (TIC) keeps a list of Japanese classes in the prefecture, by city.
@@ -19,6 +19,11 @@ TIC also ran classes in Kurobe (until November 15) and Nanto (until September 27
 ## Can I study for free online?
 1. The Ministry of Education (MEXT) runs a free website, "Tsunagaru Hirogaru Nihongo de no Kurashi" (Tsunahiro), with videos for daily life situations.
 2. You can study at home, after work, at your own pace.
+
+## Is there a Japanese language school in Toyama?
+1. A Japanese language school approved by the Ministry of Education is planned to open in Uozu in April 2027. It will be the first approved school in Toyama Prefecture.
+2. It plans to accept about 100 students, mainly from Asia, and to help graduates find work in Toyama.
+3. How to apply has not been announced yet. See [our news article](/en/news/2026-11-25-uozu-japanese-school/) for details.
 
 ## How do I choose a class?
 1. Choose by day and place first. A class you can go to every week is the best class.

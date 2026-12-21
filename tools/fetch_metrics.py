@@ -14,6 +14,7 @@ Output: docs/metrics/latest.json and docs/metrics/history/YYYY-MM-DD.json (Monda
 """
 import datetime
 import json
+import re
 import os
 import sys
 from pathlib import Path
@@ -77,7 +78,7 @@ def main():
         latest = json.loads((OUT / "latest.json").read_text(encoding="utf-8"))
     except (FileNotFoundError, ValueError):
         latest = {}
-    if isinstance(latest, dict) and latest.get("generated") == generated:
+    if isinstance(latest, dict) and latest.get("generated") == generated and "news_views_28d" in latest and "search_daily" in latest:
         print(f"docs/metrics/latest.json is current for {generated} JST; skipping.")
         return 0
     if not os.environ.get("GA_SA_KEY") or not os.environ.get("GA4_PROPERTY_ID"):
@@ -90,7 +91,7 @@ def main():
     for days in (7, 28):
         k = f"last{days}d"
         r = {}
-        r["totals"] = ga(s, prop, days, [], ["activeUsers", "newUsers", "sessions", "screenPageViews", "engagementRate", "averageSessionDuration"], limit=1,
+        r["totals"] = ga(s, prop, days, [], ["activeUsers", "newUsers", "sessions", "engagedSessions", "screenPageViews", "engagementRate", "averageSessionDuration"], limit=1,
                          order={"metric": {"metricName": "sessions"}, "desc": True})
         pages = ga(s, prop, days, ["pagePath"], ["screenPageViews", "activeUsers", "userEngagementDuration", "engagementRate"], limit=200)
         r["pages"] = pages[:60] if isinstance(pages, list) else pages
@@ -101,7 +102,11 @@ def main():
                 by[l] = by.get(l, 0) + p["screenPageViews"]
             r["views_by_language"] = by
         r["landing_pages"] = ga(s, prop, days, ["landingPage"], ["sessions", "engagementRate", "averageSessionDuration"], limit=40)
-        r["channels"] = ga(s, prop, days, ["sessionDefaultChannelGroup"], ["sessions", "engagementRate"], limit=20)
+        r["channels"] = ga(s, prop, days, ["sessionDefaultChannelGroup"], ["sessions", "engagedSessions", "engagementRate"], limit=20)
+        r["sources"] = ga(s, prop, days, ["sessionSource", "sessionMedium"], ["sessions", "engagedSessions"], limit=20)
+        # Visits from AI assistants (AIO). Source names seen in GA4: chatgpt.com, openai, perplexity.ai, claude.ai, gemini.google.com, copilot.microsoft.com
+        ai = {"filter": {"fieldName": "sessionSource", "stringFilter": {"matchType": "PARTIAL_REGEXP", "value": "chatgpt|openai|perplexity|claude|gemini|copilot|deepseek|you\\.com|phind"}}}
+        r["ai_assistant_sources"] = ga(s, prop, days, ["sessionSource", "landingPage"], ["sessions", "engagedSessions"], limit=30, flt=ai)
         r["devices"] = ga(s, prop, days, ["deviceCategory"], ["sessions", "engagementRate"], limit=5)
         r["countries"] = ga(s, prop, days, ["country"], ["activeUsers"], limit=20)
         r["browser_languages"] = ga(s, prop, days, ["language"], ["activeUsers"], limit=20)
@@ -118,11 +123,26 @@ def main():
         if isinstance(r["landing_pages"], list):
             r["hint_low_engagement"] = [p for p in r["landing_pages"] if p["sessions"] >= 10 and p["engagementRate"] < 0.4][:20]
         out[k] = r
+    # Views of each news article in the last 28 days, all languages added together (the site sorts its news list by this)
+    flt = {"filter": {"fieldName": "pagePath", "stringFilter": {"matchType": "CONTAINS", "value": "/news/"}}}
+    rows = ga(s, prop, 28, ["pagePath"], ["screenPageViews"], limit=2000, flt=flt)
+    if isinstance(rows, list):
+        views = {}
+        for p in rows:
+            hit = re.match(r"^/[a-z]+/news/([^/]+)/?$", p["pagePath"])
+            if hit:
+                views[hit.group(1)] = views.get(hit.group(1), 0) + int(p["screenPageViews"])
+        out["news_views_28d"] = dict(sorted(views.items(), key=lambda kv: -kv[1]))
+    else:
+        out["news_views_error"] = rows
     # Day-by-day numbers for the last 28 days (for the dashboard's trend line)
-    daily = ga(s, prop, 28, ["date"], ["activeUsers", "sessions", "screenPageViews"], limit=60,
+    daily = ga(s, prop, 28, ["date"], ["activeUsers", "sessions", "screenPageViews", "engagedSessions"], limit=60,
                order={"dimension": {"dimensionName": "date"}, "desc": False})
     out["daily"] = [{"date": f'{r["date"][:4]}-{r["date"][4:6]}-{r["date"][6:]}', **{k: v for k, v in r.items() if k != "date"}}
                     for r in daily] if isinstance(daily, list) else daily
+    # Search Console clicks and impressions day by day (last 28 days of data, 2-3 days late)
+    sd = gsc(s, site, 28, ["date"], today, limit=40)
+    out["search_daily"] = sorted(sd, key=lambda r: r["date"]) if isinstance(sd, list) else sd
     # Which sitemaps Search Console knows about (read-only). Empty list = sitemap not submitted yet.
     r = s.get(f"https://www.googleapis.com/webmasters/v3/sites/{quote(site, safe='')}/sitemaps", timeout=60)
     out["sitemaps"] = [{k: m.get(k) for k in ("path", "lastSubmitted", "lastDownloaded", "isPending", "warnings", "errors")}

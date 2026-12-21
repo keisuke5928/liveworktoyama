@@ -1,0 +1,27 @@
+{
+ "guide": "resident-tax",
+ "video": "_reels/fal/resident-tax.mp4",
+ "ai": true,
+ "emoji": "💴",
+ "prompt": "Close-up of hands opening a white envelope at a small wooden table in a cozy Japanese apartment, a calculator and a pay slip beside it, a cup of green tea steaming, soft winter light from the window",
+ "hook": [
+  "Why does my pay",
+  "drop in year 2?"
+ ],
+ "hook_easy": "じゅうみんぜいって なに？",
+ "points": [
+  {
+   "en": "Resident tax is based on last year's pay.",
+   "easy": "じゅうみんぜいは まえの としの きゅうりょうで きまります。"
+  },
+  {
+   "en": "Company workers pay it from salary, June to May.",
+   "easy": "かいしゃの ひとは 6がつから きゅうりょうから はらいます。"
+  },
+  {
+   "en": "Leaving Japan? Pay it, or name a tax representative.",
+   "easy": "くにへ かえる まえに はらいましょう。"
+  }
+ ],
+ "cta": "Full guide: quitting a job, leaving Japan, rates in Toyama"
+}

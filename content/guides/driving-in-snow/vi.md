@@ -1,4 +1,4 @@
-title: Lái xe trên đường tuyết
+title: Lái xe an toàn trên đường tuyết ở Toyama như thế nào?
 description: Cách lái xe an toàn trong mùa đông ở Toyama: khi nào thay lốp mùa đông, cần để gì trong xe, cách lái khi có tuyết và nơi xem tình trạng đường.
 ---
 Toyama có tuyết dày, chủ yếu từ tháng 12 đến tháng 2. Tuyết có thể rơi bất ngờ và đường có thể bị đóng. Nếu bạn lái xe, hãy chuẩn bị từ tháng 11.

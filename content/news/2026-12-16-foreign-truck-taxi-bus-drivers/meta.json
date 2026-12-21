@@ -1,0 +1,23 @@
+{
+  "photo": "auto-2026-12-16-toyama-station",
+  "date": "2026-12-16",
+  "updated": "2026-12-16",
+  "category": "work",
+  "region": "japan",
+  "image": "/img/news/2026-12-16-foreign-truck-taxi-bus-drivers.png",
+  "scene": "work",
+  "og_title": ["Drive a truck in Japan?", "What you need"],
+  "og_sub": "トラック・タクシーの しごと",
+  "easy_summary": "がいこくじんも「とくていぎのう」で トラック・タクシー・バスの うんてんしゅに なれます。テストに ごうかく して、にほんの うんてんめんきょを とります。トラックは にほんご N4、タクシーと バスは N3 が ひつようです。",
+  "sources": [
+    {"name": {"en": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT)", "ja": "国土交通省", "easy": "こくどこうつうしょう", "vi": "Bộ Đất đai, Hạ tầng, Giao thông và Du lịch (MLIT)", "id": "Kementerian Pertanahan, Infrastruktur, Transportasi dan Pariwisata (MLIT)"},
+     "date": "2026-10-31",
+     "note": {"en": "Overview of the Specified Skilled Worker (automobile transport) field: jobs, tests, licenses, Japanese level, Designated Activities period (checked 16 Dec 2026)", "ja": "特定技能制度における自動車運送業分野の制度概要：業務、試験、免許、日本語能力、特定活動の期間（2026年12月16日確認）", "easy": "とくていぎのう（うんてん）の せつめい", "vi": "Tổng quan ngành vận tải ô tô trong Kỹ năng đặc định: công việc, kỳ thi, bằng lái, tiếng Nhật, thời gian lưu trú Hoạt động đặc định (kiểm tra 16/12/2026)", "id": "Ringkasan bidang transportasi otomotif Pekerja Berketerampilan Khusus: pekerjaan, ujian, SIM, bahasa Jepang, masa Aktivitas Khusus (dicek 16 Des 2026)"},
+     "url": "https://www.mlit.go.jp/jidosha/jidosha_tk1_000038.html"},
+    {"name": {"en": "MLIT (policy document)", "ja": "国土交通省（運用方針）", "easy": "こくどこうつうしょう", "vi": "MLIT (chính sách vận hành)", "id": "MLIT (kebijakan pelaksanaan)"},
+     "date": "2026-01-23",
+     "note": {"en": "Expected number of workers: 22,100 in the 5 years from fiscal 2024", "ja": "受入れ見込数：令和6年度から5年間で2万2,100人", "easy": "5ねんで 22,100にん", "vi": "Dự kiến tiếp nhận 22.100 người trong 5 năm từ năm tài chính 2024", "id": "Perkiraan penerimaan 22.100 orang dalam 5 tahun sejak tahun fiskal 2024"},
+     "url": "https://www.mlit.go.jp/jidosha/content/001984769.pdf"}
+  ],
+  "related": ["working-in-logistics", "driving-license"]
+}

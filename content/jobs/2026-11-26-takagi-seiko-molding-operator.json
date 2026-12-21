@@ -30,11 +30,11 @@
   "japanese": "unknown",
   "housing": "none",
   "foreign_welcome": {
-    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings",
-    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います",
-    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類",
-    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work)",
-    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work)"
+    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings (as of Dec 14, 2026)",
+    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類（2026年12月14日時点）",
+    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います（2026ねん12がつ14にち）",
+    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work) (tính đến 14/12/2026)",
+    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work) (per 14 Des 2026)"
   },
   "summary": {
     "en": "Operating molding machines for plastic parts for vehicles and construction machines, removing extra plastic, and quality checks. Ages 18 to 35. A Japanese driver's license is required.",
@@ -44,15 +44,22 @@
     "id": "Mengoperasikan mesin cetak komponen plastik untuk kendaraan dan alat berat, membuang sisa plastik, dan cek kualitas. Usia 18–35 tahun. Wajib punya SIM Jepang."
   },
   "students_ok": false,
-  "source_url": "https://www.jobs-go.jp/jobs/detail/16050-05432561",
+  "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1605005432561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
   "source_name": {
-    "en": "JobsGo (Hello Work posting 16050-05432561)",
-    "ja": "ジョブズゴー（ハローワーク求人 16050-05432561）",
-    "easy": "ジョブズゴー（ハローワーク 16050-05432561）",
-    "vi": "JobsGo (tin Hello Work 16050-05432561)",
-    "id": "JobsGo (lowongan Hello Work 16050-05432561)"
+    "en": "Hello Work Internet Service (posting 16050-05432561)",
+    "ja": "ハローワークインターネットサービス（求人番号 16050-05432561）",
+    "easy": "ハローワーク（16050-05432561）",
+    "vi": "Hello Work Internet Service (mã 16050-05432561)",
+    "id": "Hello Work Internet Service (no. 16050-05432561)"
   },
   "first_listed": "2026-11-26",
-  "checked": "2026-11-26",
-  "paid": false
+  "checked": "2026-12-17",
+  "paid": false,
+  "why": {
+    "en": "A typical Toyama factory job with clear tasks: moulding plastic parts for vehicles and construction machines, removing burrs and checking quality. The posting gives an age range of 18 to 35 and needs a car driving licence.",
+    "easy": "とやまに おおい こうじょうの しごと。くるまの ぶひんを つくります。しごとの ないようが わかりやすいです。18〜35さい、くるまの めんきょが いります。",
+    "ja": "富山に多い製造の仕事で、内容（車両・建設機械の樹脂部品の成形、バリ取り、品質確認）がはっきりしています。求人では18〜35歳、普通自動車免許が必要です。",
+    "vi": "Công việc nhà máy điển hình ở Toyama, nội dung rõ ràng: đúc linh kiện nhựa cho xe và máy xây dựng, bỏ bavia và kiểm tra chất lượng. Tin ghi độ tuổi 18–35 và cần bằng lái ô tô.",
+    "id": "Pekerjaan pabrik khas Toyama dengan tugas yang jelas: mencetak komponen plastik untuk kendaraan dan alat berat, membuang bram, dan cek kualitas. Lowongan menyebut usia 18–35 dan perlu SIM mobil."
+  }
 }

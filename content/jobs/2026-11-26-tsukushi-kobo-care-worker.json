@@ -30,11 +30,11 @@
   "japanese": "unknown",
   "housing": "none",
   "foreign_welcome": {
-    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings",
-    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います",
-    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類",
-    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work)",
-    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work)"
+    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings (as of Dec 14, 2026)",
+    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類（2026年12月14日時点）",
+    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います（2026ねん12がつ14にち）",
+    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work) (tính đến 14/12/2026)",
+    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work) (per 14 Des 2026)"
   },
   "summary": {
     "en": "Care, activities, bathing, meals and transport for children and adults with disabilities. Requires the Certified Care Worker qualification and a Japanese driver's license.",
@@ -44,15 +44,22 @@
     "id": "Perawatan, kegiatan, mandi, makan, dan antar-jemput anak serta orang dewasa penyandang disabilitas. Perlu sertifikat Kaigo Fukushishi dan SIM Jepang."
   },
   "students_ok": false,
-  "source_url": "https://www.jobs-go.jp/jobs/detail/16010-24141161",
+  "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024141161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
   "source_name": {
-    "en": "JobsGo (Hello Work posting 16010-24141161)",
-    "ja": "ジョブズゴー（ハローワーク求人 16010-24141161）",
-    "easy": "ジョブズゴー（ハローワーク 16010-24141161）",
-    "vi": "JobsGo (tin Hello Work 16010-24141161)",
-    "id": "JobsGo (lowongan Hello Work 16010-24141161)"
+    "en": "Hello Work Internet Service (posting 16010-24141161)",
+    "ja": "ハローワークインターネットサービス（求人番号 16010-24141161）",
+    "easy": "ハローワーク（16010-24141161）",
+    "vi": "Hello Work Internet Service (mã 16010-24141161)",
+    "id": "Hello Work Internet Service (no. 16010-24141161)"
   },
   "first_listed": "2026-11-26",
-  "checked": "2026-11-26",
-  "paid": false
+  "checked": "2026-12-17",
+  "paid": false,
+  "why": {
+    "en": "For people who already hold the Certified Care Worker (kaigo fukushishi) qualification and a car driving licence: day-service care for children and adults with disabilities.",
+    "easy": "かいごふくしし の しかくと くるまの めんきょが ある ひとへ。しょうがいが ある ひとの デイサービスの しごとです。",
+    "ja": "介護福祉士の資格と普通自動車免許をすでに持っている人向け。障害のある子どもや大人のデイサービスで、資格を生かせる仕事です。",
+    "vi": "Dành cho người đã có chứng chỉ Kaigo Fukushishi (chuyên viên chăm sóc) và bằng lái ô tô: chăm sóc tại dịch vụ ban ngày cho trẻ em và người lớn khuyết tật.",
+    "id": "Untuk yang sudah punya kualifikasi Kaigo Fukushishi (perawat lansia bersertifikat) dan SIM mobil: perawatan di layanan harian untuk anak dan dewasa penyandang disabilitas."
+  }
 }

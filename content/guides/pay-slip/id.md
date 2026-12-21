@@ -1,4 +1,4 @@
-title: Membaca slip gaji
+title: Cara membaca slip gaji di Jepang: gaji, asuransi dan pajak
 description: Cara membaca slip gaji Jepang (kyuyo meisaisho): gaji pokok, lembur, asuransi, pensiun, pajak penghasilan, pajak penduduk, dan apa yang perlu diperiksa setiap bulan.
 ---
 Slip gaji (kyuyo meisaisho) menunjukkan berapa yang Anda dapat dan apa saja yang dipotong. Simpan semua slip gaji.

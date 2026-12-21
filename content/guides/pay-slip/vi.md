@@ -1,4 +1,4 @@
-title: Cách đọc phiếu lương
+title: Cách đọc phiếu lương ở Nhật: lương, bảo hiểm và thuế bị trừ thế nào?
 description: Cách đọc phiếu lương ở Nhật (kyuyo meisaisho): lương cơ bản, làm thêm giờ, bảo hiểm, lương hưu, thuế thu nhập, thuế cư trú và những gì cần kiểm tra mỗi tháng.
 ---
 Phiếu lương (kyuyo meisaisho) cho biết bạn được trả bao nhiêu và bị trừ những khoản gì. Hãy giữ lại tất cả phiếu lương.

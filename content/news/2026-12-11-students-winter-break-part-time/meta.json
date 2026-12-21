@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "category": "rules",
+  "region": "japan",
+  "image": "/img/news/2026-12-11-students-winter-break-part-time.png",
+  "scene": "document",
+  "og_title": [
+    "Winter break part-time work:",
+    "up to 8 hours a day"
+  ],
+  "og_sub": "ふゆやすみは 1にち 8じかんまで",
+  "easy_summary": "りゅうがくせいの アルバイトは、がっこうの ふゆやすみの あいだ 1にち 8じかんまで です。やすみが おわったら また しゅう 28じかんまで。いくつかの アルバイトは じかんを あわせて かぞえます。",
+  "sources": [
+    {
+      "name": {
+        "en": "Immigration Services Agency of Japan",
+        "ja": "出入国在留管理庁",
+        "easy": "しゅつにゅうこく ざいりゅう かんりちょう",
+        "vi": "Cục Quản lý Xuất nhập cảnh và Lưu trú",
+        "id": "Badan Imigrasi Jepang"
+      },
+      "date": "2026-12-11",
+      "note": {
+        "en": "Permission to engage in activity other than that permitted for \"Student\" (checked 11 Dec 2026)",
+        "ja": "「留学」の在留資格に係る資格外活動許可について（2026年12月11日確認）",
+        "easy": "りゅうがくせいの アルバイトの きょか",
+        "vi": "Giấy phép hoạt động ngoài tư cách cho \"Du học\" (kiểm tra 11/12/2026)",
+        "id": "Izin kegiatan di luar status untuk \"Pelajar\" (dicek 11 Des 2026)"
+      },
+      "url": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html"
+    },
+    {
+      "name": {
+        "en": "Immigration Services Agency of Japan (English)",
+        "ja": "出入国在留管理庁（英語）",
+        "easy": "にゅうかん（えいご）",
+        "vi": "Cục Quản lý Xuất nhập cảnh và Lưu trú (tiếng Anh)",
+        "id": "Badan Imigrasi Jepang (bahasa Inggris)"
+      },
+      "date": "2026-12-11",
+      "note": {
+        "en": "Regarding permission for activities outside the scope of the visa for \"Student\"",
+        "ja": "「留学」の資格外活動許可（英語版）",
+        "easy": "えいごの せつめい",
+        "vi": "Bản tiếng Anh về giấy phép làm thêm cho du học sinh",
+        "id": "Penjelasan bahasa Inggris tentang izin kerja paruh waktu pelajar"
+      },
+      "url": "https://www.moj.go.jp/isa/applications/guide/nyuukokukanri07_00059.html"
+    },
+    {
+      "name": {
+        "en": "Immigration Services Agency: Q&A on immigration and residence",
+        "ja": "出入国在留管理庁：出入国審査・在留審査Q&A",
+        "easy": "にゅうかんの Q&A",
+        "vi": "Cục Xuất nhập cảnh: Hỏi đáp về xuất nhập cảnh và lưu trú",
+        "id": "Badan Imigrasi: Tanya jawab imigrasi dan izin tinggal"
+      },
+      "date": "2026-12-11",
+      "note": {
+        "en": "During long school holidays such as summer and winter breaks, up to 8 hours a day",
+        "ja": "夏期・冬期休業などの教育機関の長期休業中は1日8時間以内",
+        "easy": "ながい やすみは 1にち 8じかん",
+        "vi": "Kỳ nghỉ dài của trường như nghỉ hè, nghỉ đông: tối đa 8 giờ/ngày",
+        "id": "Saat libur panjang sekolah seperti libur musim panas dan dingin: maksimal 8 jam sehari"
+      },
+      "url": "https://www.moj.go.jp/isa/applications/guide/kanri_qa.html"
+    }
+  ],
+  "related": [
+    "rights-at-work",
+    "pay-slip"
+  ]
+}

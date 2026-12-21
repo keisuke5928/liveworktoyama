@@ -1,24 +1,31 @@
 {
-  "name": "Live & Work Toyama",
-  "domain": "liveworktoyama.com",
-  "base_url": "https://liveworktoyama.com",
-  "langs": [
-    "en",
-    "easy",
-    "ja",
-    "vi",
-    "id"
-  ],
-  "updated": "2026-12-02",
-  "featured_guides": [
-    "driving-in-snow",
-    "garbage-sorting",
-    "sick-or-hurt"
-  ],
-  "ga4_id": "G-FXB7F1EDW4",
-  "gsc_verification": "",
-  "social": {
-    "facebook": "https://www.facebook.com/liveworktoyama",
-    "instagram": "https://www.instagram.com/liveworktoyama/"
-  }
+ "photo_stock_drive_folder": "1nOui1S8EsWiFOoIJRc_C2Ywgpf7l2j-r",
+ "name": "Live & Work Toyama",
+ "domain": "liveworktoyama.com",
+ "base_url": "https://liveworktoyama.com",
+ "langs": [
+  "en",
+  "easy",
+  "ja",
+  "vi",
+  "id"
+ ],
+ "updated": "2026-12-20",
+ "featured_guides": [
+  "driving-in-snow",
+  "garbage-sorting",
+  "sick-or-hurt"
+ ],
+ "ga4_id": "G-FXB7F1EDW4",
+ "gsc_verification": "",
+ "social": {
+  "facebook": "https://www.facebook.com/liveworktoyama",
+  "instagram": "https://www.instagram.com/liveworktoyama/"
+ },
+ "operator": {
+  "name": "Oiyo（Live & Work Toyama）",
+  "address": "",
+  "phone": "",
+  "email": "info@liveworktoyama.com"
+ }
 }

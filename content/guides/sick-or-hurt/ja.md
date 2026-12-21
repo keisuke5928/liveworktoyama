@@ -30,6 +30,9 @@ description: 富山で病気やけがをしたときの対応。救急車の呼�
 2. 平日 19:00〜翌朝9:00、土曜 13:00〜翌朝9:00、日曜・祝日 9:00〜翌朝9:00
 3. 電話で診断はできません。重いときは119に電話してください。
 
+## 大人が夜や休日に急に具合が悪くなったら、どこに相談する？
+1. 救急医療電話相談（15歳以上）：#7119 または 076-444-4099（日本語）。救急車が必要か、すぐ病院へ行くべきかを看護師などが助言します。平日19時〜翌9時、土曜13時〜翌9時、日曜・祝日・年末年始は24時間。
+
 ## 外国語が通じる病院はどう探せばいいですか？
 1. 国の「医療情報ネット」で、対応言語や夜間・休日の診療から病院や薬局を探せます。
 2. 通訳が必要なときは、富山県外国人ワンストップ相談センター（平日、076-441-6330）が、病院との3人通話も含めて手伝ってくれます。
@@ -38,5 +41,6 @@ description: 富山で病気やけがをしたときの対応。救急車の呼�
 - [富山市・医師会急患センター（診療時間）](https://www.toyamashi-med.or.jp/emergency/)
 - [高岡市急患医療センター（利用案内）](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
 - [子ども医療電話相談 #8000（富山県）](https://www.pref.toyama.jp/1204/kurashi/soudanshisetsu/madoguchi/kenkouiryou/kj00018760.html)
+- [救急医療電話相談 #7119（射水市の案内）](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [医療情報ネット 富山県（対応言語、夜間・休日の診療で検索）](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [富山県外国人ワンストップ相談センター](https://www.tic-toyama.or.jp/life/consultation.html)

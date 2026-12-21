@@ -1,4 +1,4 @@
-title: Memilah sampah
+title: Bagaimana memilah dan membuang sampah di Toyama?
 description: Cara memilah dan membuang sampah di Toyama: aturan di Kota Toyama dan Takaoka (kantong, jam, panduan bahasa Indonesia), jenis sampah, barang besar, dan saat pindah.
 ---
 Aturan sampah adalah salah satu penyebab terbesar masalah dengan tetangga. Setiap kota di Toyama punya aturan, kantong, dan kalender sendiri.

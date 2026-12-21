@@ -1,4 +1,4 @@
-title: Mua điện thoại và SIM
+title: Làm sao để mua điện thoại hoặc SIM ở Nhật?
 description: Cách ký hợp đồng điện thoại hoặc SIM ở Nhật: cần giấy tờ gì, chọn gói cước thế nào và những quy định cần tuân thủ để không gặp rắc rối.
 ---
 ## Cần gì để ký hợp đồng điện thoại?

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "category": "life",
+  "region": "toyama",
+  "image": "/img/news/2026-12-12-toyama-7119-medical-advice.png",
+  "scene": "town",
+  "og_title": ["Sick at night in Toyama?", "Call #7119"],
+  "og_sub": "よるの びょうきは #7119",
+  "easy_summary": "よるや やすみの ひに きゅうに ぐあいが わるく なったら、#7119 に でんわ できます。かんごしが きゅうきゅうしゃが ひつようか、びょういんに いくかを アドバイス します。15さい みまんの こどもは #8000 です。とても あぶない ときは 119 です。",
+  "sources": [
+    {"name": {"en": "Imizu City Fire Department", "ja": "射水市消防本部", "easy": "いみずしの しょうぼう", "vi": "Sở cứu hỏa thành phố Imizu", "id": "Pemadam Kebakaran Kota Imizu"},
+     "date": "2024-05-20",
+     "note": {"en": "Emergency medical telephone advice #7119: hours, the number for phones that cannot dial #7119, and #8000 for children (checked 12 Dec 2026)", "ja": "救急医療電話相談（#7119）について。相談時間、短縮ダイヤルが使えないときの番号、15歳未満は#8000（2026年12月12日確認）", "easy": "#7119 の じかんと でんわばんごう", "vi": "Tư vấn y tế khẩn cấp qua điện thoại #7119: giờ, số thay thế, #8000 cho trẻ em (kiểm tra 12/12/2026)", "id": "Konsultasi medis darurat lewat telepon #7119: jam layanan, nomor pengganti, #8000 untuk anak (dicek 12 Des 2026)"},
+     "url": "https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563"},
+    {"name": {"en": "Oyabe City", "ja": "小矢部市", "easy": "おやべし", "vi": "Thành phố Oyabe", "id": "Kota Oyabe"},
+     "date": "2024-05-17",
+     "note": {"en": "Toyama Prefecture started #7119 on 7 May 2024; nurses give advice; call 119 if it is serious", "ja": "富山県は2024年5月7日に#7119を開始。看護師などが助言。緊急・重症のときは119番", "easy": "2024ねん 5がつから はじまりました", "vi": "Toyama bắt đầu #7119 từ 7/5/2024; y tá tư vấn; nếu nặng hãy gọi 119", "id": "Toyama memulai #7119 sejak 7 Mei 2024; perawat memberi saran; jika parah hubungi 119"},
+     "url": "https://www.city.oyabe.toyama.jp/kosodatekyoiku/1002592/1006588.html"},
+    {"name": {"en": "Toyama City (city newsletter)", "ja": "富山市（広報とやま）", "easy": "とやまし", "vi": "Thành phố Toyama (bản tin)", "id": "Kota Toyama (buletin kota)"},
+     "date": "2026-12-12",
+     "note": {"en": "Night and holiday clinics; the Toyama Medical Information Guide lists hospitals open at night and on holidays", "ja": "夜間・休日の受診先。「とやま医療情報ガイド」に夜間・休日に受診できる病院・診療所を掲載", "easy": "よると やすみの ひの びょういん", "vi": "Nơi khám ban đêm và ngày nghỉ; trang Toyama Medical Information Guide", "id": "Tempat berobat malam dan hari libur; situs Toyama Medical Information Guide"},
+     "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/015/514/kouhou0460-p12.pdf"}
+  ],
+  "related": ["sick-or-hurt", "help-in-your-language"]
+}

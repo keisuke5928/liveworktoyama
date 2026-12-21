@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-08",
+  "updated": "2026-12-08",
+  "category": "life",
+  "region": "japan",
+  "image": "/img/news/2026-12-08-winter-electricity-gas-discount.png",
+  "scene": "snow",
+  "og_title": [
+    "Electricity and gas",
+    "cheaper this winter"
+  ],
+  "og_sub": "ふゆの でんきだい・ガスだいが やすく",
+  "easy_summary": "2026ねん 12がつから 2027ねん 2がつに つかう でんきと としガスが、すこし やすく なります。てつづきは いりません。「おかねを うけとる てつづき」の メールや でんわは さぎです。",
+  "sources": [
+    {
+      "name": {
+        "en": "Ministry of Economy, Trade and Industry",
+        "ja": "経済産業省",
+        "easy": "けいざいさんぎょうしょう",
+        "vi": "Bộ Kinh tế, Thương mại và Công nghiệp",
+        "id": "Kementerian Ekonomi, Perdagangan dan Industri"
+      },
+      "date": "2026-11-26",
+      "note": {
+        "en": "Electricity and gas price support for use in Dec 2026, Jan and Feb 2027 (press release 26 Nov 2026, checked 8 Dec 2026)",
+        "ja": "2026年12月、2027年1月及び2月使用分の電気・ガス料金支援（2026年11月26日発表、12月8日確認）",
+        "easy": "でんき・ガスの ねびき（2026ねん 11がつ 26にち）",
+        "vi": "Hỗ trợ giá điện và gas cho lượng dùng tháng 12/2026, tháng 1 và 2/2027 (thông cáo 26/11/2026, kiểm tra 8/12/2026)",
+        "id": "Dukungan tarif listrik dan gas untuk pemakaian Des 2026, Jan dan Feb 2027 (siaran pers 26 Nov 2026, dicek 8 Des 2026)"
+      },
+      "url": "https://www.meti.go.jp/press/2026/11/20261126005.html"
+    },
+    {
+      "name": {
+        "en": "Agency for Natural Resources and Energy",
+        "ja": "資源エネルギー庁",
+        "easy": "しげん エネルギーちょう",
+        "vi": "Cơ quan Tài nguyên và Năng lượng",
+        "id": "Badan Sumber Daya Alam dan Energi"
+      },
+      "date": "2026-12-08",
+      "note": {
+        "en": "Warning about scam emails on the electricity and gas support, checked 8 Dec 2026",
+        "ja": "電気・ガス料金支援に関する詐欺メールにご注意ください（2026年12月8日確認）",
+        "easy": "さぎの メールに ちゅうい",
+        "vi": "Cảnh báo email lừa đảo về hỗ trợ giá điện và gas, kiểm tra 8/12/2026",
+        "id": "Peringatan email penipuan soal dukungan listrik dan gas, dicek 8 Des 2026"
+      },
+      "url": "https://www.enecho.meti.go.jp/notice/caution/260625.html"
+    },
+    {
+      "name": {
+        "en": "Agency for Natural Resources and Energy",
+        "ja": "資源エネルギー庁",
+        "easy": "しげん エネルギーちょう",
+        "vi": "Cơ quan Tài nguyên và Năng lượng",
+        "id": "Badan Sumber Daya Alam dan Energi"
+      },
+      "date": "2026-12-08",
+      "note": {
+        "en": "Energy price support (overview page), checked 8 Dec 2026",
+        "ja": "エネルギー価格の支援について（2026年12月8日確認）",
+        "easy": "エネルギーの ねだんの しえん",
+        "vi": "Hỗ trợ giá năng lượng (trang tổng quan), kiểm tra 8/12/2026",
+        "id": "Dukungan harga energi (halaman ringkasan), dicek 8 Des 2026"
+      },
+      "url": "https://www.enecho.meti.go.jp/category/gekihen_lp/"
+    }
+  ],
+  "related": [
+    "winter-clothes-and-heating"
+  ],
+  "photo": "winter-electricity-meters"
+}

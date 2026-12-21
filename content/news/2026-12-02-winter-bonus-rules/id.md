@@ -1,4 +1,4 @@
-title: Tidak ada bonus musim dingin? Apa kata hukum dan apa yang perlu dicek dulu
+title: Bonus musim dingin di Jepang: wajib atau tidak? Kalau tidak dapat, apa yang perlu dicek
 description: Banyak perusahaan di Jepang membayar bonus di bulan Desember, tetapi tidak ada hukum yang mewajibkannya. Dapat atau tidaknya bonus tergantung kontrak dan peraturan kerja perusahaan. Bonus juga dipotong asuransi dan pajak. Cara mengecek dan tempat konsultasi gratis.
 image_alt: Ilustrasi pabrik dan slip gaji di depan Pegunungan Tateyama
 ---
@@ -13,7 +13,7 @@ Tidak. Bonus (賞与, shōyo) umum di Jepang, sering di musim panas dan Desember
 ## Di mana bonus saya tertulis?
 Lihat dua dokumen:
 1. Kontrak atau "pemberitahuan kondisi kerja" (労働条件通知書). Di sini seharusnya tertulis ada bonus atau tidak.
-2. Peraturan kerja perusahaan (就業規則). Menurut UU Standar Ketenagakerjaan, tempat kerja dengan 10 pekerja tetap atau lebih wajib punya peraturan kerja. Jika perusahaan punya aturan tentang bonus, aturan itu harus ditulis di peraturan kerja.
+2. Peraturan kerja perusahaan (就業規則). Tempat kerja dengan 10 pekerja tetap atau lebih wajib punya peraturan kerja. Jika perusahaan punya aturan tentang bonus, aturan itu harus ditulis di peraturan kerja.
 
 Jika dokumen menjanjikan bonus dan cara menentukannya, perusahaan harus mengikutinya. Jika tertulis "tidak ada bonus" atau "tergantung hasil usaha", Anda mungkin tidak mendapat apa-apa.
 

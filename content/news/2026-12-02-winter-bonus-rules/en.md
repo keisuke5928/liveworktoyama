@@ -1,5 +1,5 @@
-title: No winter bonus? What the law says, and what to check first
-description: Many companies in Japan pay a bonus in December, but no law says they must. Whether you get one depends on your contract and the company's work rules. Insurance and tax are also taken from a bonus. Here is what to check, and where to ask for free.
+title: Winter bonus in Japan: does my company have to pay it? What to check if you get none
+description: In Japan, no law says a company must pay a winter bonus. It depends on your contract and the company's work rules. Check 2 papers, see how much tax and insurance come out of a bonus, and where to ask for free.
 image_alt: Illustration of a factory and a pay slip in front of the Tateyama mountains
 ---
 +++ short
@@ -13,7 +13,7 @@ No. A bonus (賞与, shōyo) is common in Japan, often in summer and December. B
 ## Where is my bonus written?
 Look at two papers:
 1. Your contract or "labour conditions notice" (労働条件通知書). It should say if there is a bonus.
-2. The company's work rules (就業規則). Under the Labour Standards Act, a workplace with 10 or more regular workers must have work rules. If the company has rules about bonuses, they must be written in the work rules.
+2. The company's work rules (就業規則). A workplace with 10 or more regular workers must have work rules. If the company has rules about bonuses, they must be written in the work rules.
 
 If the papers promise a bonus and how it is decided, the company should follow them. If the papers say "bonus: none" or "depends on results", you may get nothing.
 

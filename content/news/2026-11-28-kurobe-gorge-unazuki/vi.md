@@ -8,6 +8,8 @@ photo_alt: Cầu đỏ Shin-Yamabiko bắc qua sông Kurobe mùa thu, gần Unaz
 2. Từ ngày 1 đến 6/12, chỉ chạy khứ hồi ngắn Unazuki–Sasadaira. Đặt chỗ chỉ qua điện thoại.
 3. Sau đó tàu nghỉ mùa đông. Từ Toyama có thể đi tàu đến Unazuki Onsen, không cần ô tô.
 +++ body
+**Cập nhật (ngày 7/12/2026): Mùa chạy năm 2026 đã kết thúc. Tàu nghỉ trong mùa đông và sẽ chạy lại vào mùa xuân năm 2027. Hãy xem ngày trên trang web chính thức.**
+
 ## Thông tin nhanh
 1. Toàn tuyến: đến thứ Hai 30/11/2026. Ví dụ giá vé một chiều: Unazuki–Kuronagi, người lớn 830 yên.
 2. Ngày chạy thêm: thứ Ba 1/12 đến Chủ nhật 6/12. Khứ hồi Unazuki–Sasadaira, mỗi chiều khoảng 30 phút. Người lớn 2.260 yên khứ hồi (gồm vé toa Relax). 4 chuyến mỗi ngày.

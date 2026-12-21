@@ -1,0 +1,272 @@
+{
+  "_note": "Help pages by trouble (/<lang>/help/<slug>/). Facts come from the checked life guides and the official pages in sources. No individual visa judgement (CLAUDE.md 5-6). vi/id/easy/en texts are machine-translated from ja: see docs/翻訳確認リスト.md.",
+  "topics": [
+    {
+      "slug": "sick", "icon": "health",
+      "title": {"en": "Sick or hurt", "easy": "びょうき・けが", "ja": "病気・けが", "vi": "Bị ốm, bị thương", "id": "Sakit atau terluka"},
+      "seo_title": {"en": "Sick or injured in Toyama: ambulance, night clinics, hospitals with English",
+                    "easy": "とやまで びょうき・けがの とき：きゅうきゅうしゃ、よるの びょういん",
+                    "ja": "富山で病気・けがのとき：救急車・夜間休日の急患センター・外国語の病院",
+                    "vi": "Bị ốm hoặc bị thương ở Toyama: gọi cấp cứu, phòng khám đêm, bệnh viện nói tiếng nước ngoài",
+                    "id": "Sakit atau terluka di Toyama: ambulans, klinik malam, rumah sakit berbahasa asing"},
+      "desc": {"en": "What to do now if you or your child is sick or hurt in Toyama: 119, #7119, #8000, night and holiday clinics in Toyama City and Takaoka, and help in your language.",
+               "easy": "とやまで びょうき・けがの とき、すぐ する こと。119、#7119、#8000、よると やすみの ひの びょういん、ことばの てつだい。",
+               "ja": "富山で自分や子どもが病気・けがをしたときに今すぐやること。119、#7119、#8000、富山市・高岡市の夜間休日の急患センター、母語での相談先。",
+               "vi": "Việc cần làm ngay khi bạn hoặc con bị ốm, bị thương ở Toyama: 119, #7119, #8000, phòng khám đêm và ngày lễ, tư vấn bằng tiếng mẹ đẻ.",
+               "id": "Yang harus dilakukan saat Anda atau anak sakit atau terluka di Toyama: 119, #7119, #8000, klinik malam dan hari libur, bantuan dalam bahasa Anda."},
+      "now": {
+        "ja": ["重いとき（息が苦しい、胸が痛い、大けが、呼びかけても起きない）は119に電話。「救急です」と言い、住所をゆっくり伝えます。救急車は無料です。", "救急車を呼ぶか迷ったら、大人（15歳以上）は #7119、子どもは #8000 に電話して相談します（日本語）。", "夜・休日は急患センターへ。在留カード、保険証、現金を持って行きます。"],
+        "easy": ["おもい とき（いきが くるしい、むねが いたい、おおけが、よんでも おきない）は 119に でんわ。「きゅうきゅうです」と いって、じゅうしょを ゆっくり いいます。きゅうきゅうしゃは むりょうです。", "まよったら、おとな（15さい いじょう）は #7119、こどもは #8000に でんわして そうだん します（にほんご）。", "よるや やすみの ひは きゅうかん センターへ。ざいりゅうカード、ほけんしょう、おかねを もって いきます。"],
+        "en": ["If it is serious (hard to breathe, chest pain, a bad injury, the person does not wake up), call 119. Say \"kyūkyū desu\" (ambulance) and give your address slowly. The ambulance is free.", "Not sure if you need an ambulance? Adults (15+) call #7119, for children call #8000 (Japanese).", "At night or on holidays, go to a night and holiday clinic. Bring your residence card, health insurance card and cash."],
+        "vi": ["Nếu nặng (khó thở, đau ngực, bị thương nặng, gọi không tỉnh), hãy gọi 119. Nói \"kyūkyū desu\" (cấp cứu) rồi đọc địa chỉ thật chậm. Xe cấp cứu miễn phí.", "Không chắc có cần gọi xe cấp cứu không: người lớn (từ 15 tuổi) gọi #7119, trẻ em gọi #8000 (tiếng Nhật).", "Ban đêm và ngày nghỉ, hãy đến phòng khám cấp cứu. Mang thẻ lưu trú, thẻ bảo hiểm và tiền mặt."],
+        "id": ["Jika berat (sulit bernapas, nyeri dada, luka parah, tidak sadar), telepon 119. Katakan \"kyūkyū desu\" (darurat) lalu sebutkan alamat pelan-pelan. Ambulans gratis.", "Ragu perlu ambulans atau tidak? Dewasa (15 tahun ke atas) telepon #7119, untuk anak telepon #8000 (bahasa Jepang).", "Malam hari dan hari libur, pergi ke klinik darurat. Bawa kartu izin tinggal, kartu asuransi, dan uang tunai."]
+      },
+      "phones": ["119", "7119", "8000", "kyukan_toyama", "kyukan_takaoka", "tic"],
+      "native": {
+        "ja": ["富山県外国人ワンストップ相談センターは、病院との3人通話も含めて通訳を手伝います（平日）。", "国の「[医療情報ネット](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)」で、対応できる外国語から病院や薬局を探せます。"],
+        "easy": ["がいこくじんの そうだん センターは、びょういんと 3にんで はなす でんわも てつだいます（へいじつ）。", "「[いりょう じょうほう ネット](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)」で、がいこくごが つかえる びょういんを さがせます。"],
+        "en": ["The One-Stop Consultation Center can interpret for you, including a three-way call with the hospital (weekdays).", "Search hospitals and pharmacies by language on the national \"[Medical Information Net](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)\"."],
+        "vi": ["Trung tâm tư vấn một cửa có thể phiên dịch, kể cả cuộc gọi ba bên với bệnh viện (ngày thường).", "Tìm bệnh viện, nhà thuốc theo ngôn ngữ trên \"[Medical Information Net](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)\" của chính phủ."],
+        "id": ["Pusat Konsultasi Satu Atap bisa membantu menerjemahkan, termasuk telepon tiga arah dengan rumah sakit (hari kerja).", "Cari rumah sakit dan apotek berdasarkan bahasa di \"[Medical Information Net](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)\" milik pemerintah."]
+      },
+      "guides": ["sick-or-hurt", "help-in-your-language"],
+      "faq": {
+        "ja": [["救急車はお金がかかりますか？", "日本では救急車は無料です。息が苦しい、大けがなど重いときに使いましょう。"], ["富山市で夜や日曜に診てもらえる所は？", "富山市・医師会急患センター（076-425-9999）です。内科・小児科・外科は月〜金19時〜24時、日祝9時〜17時30分と18時30分〜24時など。薬は原則1日分です。"], ["外国語が通じる病院はどう探しますか？", "医療情報ネットで対応言語から探せます。通訳が必要なら、平日は富山県外国人ワンストップ相談センター（076-441-6330）に相談できます。"]],
+        "easy": [["きゅうきゅうしゃは おかねが かかりますか？", "かかりません。むりょうです。おもい ときに つかいます。"], ["とやましで よる・にちようびに みて もらえる ところは？", "とやまし・いしかい きゅうかん センター（076-425-9999）です。くすりは 1にちぶんです。"], ["がいこくごが つかえる びょういんは？", "いりょう じょうほう ネットで さがせます。へいじつは がいこくじんの そうだん センター（076-441-6330）が てつだいます。"]],
+        "en": [["Does an ambulance cost money?", "No. Ambulances are free in Japan. Use one when it is serious, for example trouble breathing or a bad injury."], ["Where can I see a doctor at night or on Sunday in Toyama City?", "Toyama City Medical Association Emergency Clinic (076-425-9999). Internal medicine, pediatrics and surgery: Mon–Fri 19:00–24:00, Sundays and holidays 9:00–17:30 and 18:30–24:00, and more. Medicine is usually for one day."], ["How do I find a hospital that speaks my language?", "Search by language on the Medical Information Net. On weekdays the One-Stop Consultation Center (076-441-6330) can interpret."]],
+        "vi": [["Xe cấp cứu có mất tiền không?", "Không. Ở Nhật xe cấp cứu miễn phí. Hãy gọi khi bệnh nặng như khó thở, bị thương nặng."], ["Ở TP Toyama, ban đêm hoặc Chủ nhật khám ở đâu?", "Phòng khám cấp cứu Hội Y khoa TP Toyama (076-425-9999). Nội khoa, nhi, ngoại: thứ Hai–Sáu 19:00–24:00, Chủ nhật/lễ 9:00–17:30 và 18:30–24:00, v.v. Thuốc thường chỉ cho 1 ngày."], ["Làm sao tìm bệnh viện nói được tiếng nước ngoài?", "Tìm theo ngôn ngữ trên Medical Information Net. Ngày thường, Trung tâm tư vấn một cửa (076-441-6330) có thể phiên dịch."]],
+        "id": [["Apakah ambulans berbayar?", "Tidak. Ambulans di Jepang gratis. Gunakan saat kondisi berat, misalnya sulit bernapas atau luka parah."], ["Di Kota Toyama, ke mana berobat malam hari atau hari Minggu?", "Klinik Darurat Asosiasi Dokter Kota Toyama (076-425-9999). Penyakit dalam, anak, bedah: Senin–Jumat 19.00–24.00, Minggu/libur 9.00–17.30 dan 18.30–24.00, dll. Obat biasanya untuk 1 hari."], ["Bagaimana mencari rumah sakit berbahasa asing?", "Cari berdasarkan bahasa di Medical Information Net. Pada hari kerja, Pusat Konsultasi Satu Atap (076-441-6330) bisa menerjemahkan."]]
+      },
+      "sources": [["富山市・医師会急患センター", "https://www.toyamashi-med.or.jp/emergency/"], ["高岡市急患医療センター", "https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html"], ["子ども医療電話相談 #8000（富山県）", "https://www.pref.toyama.jp/1204/kurashi/soudanshisetsu/madoguchi/kenkouiryou/kj00018760.html"], ["救急医療電話相談 #7119（射水市）", "https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563"], ["富山県外国人ワンストップ相談センター", "https://www.tic-toyama.or.jp/life/consultation.html"]]
+    },
+    {
+      "slug": "accident", "icon": "car",
+      "title": {"en": "Accident", "easy": "じこ", "ja": "事故", "vi": "Tai nạn", "id": "Kecelakaan"},
+      "seo_title": {"en": "Car or bike accident in Japan: what to do first (call 110, 119)",
+                    "easy": "じこに あったら：さいしょに する こと（110、119）",
+                    "ja": "交通事故にあったら最初にすること：110番・119番、警察への連絡",
+                    "vi": "Bị tai nạn giao thông ở Nhật: việc làm đầu tiên (gọi 110, 119)",
+                    "id": "Kecelakaan lalu lintas di Jepang: langkah pertama (telepon 110, 119)"},
+      "desc": {"en": "Had a car or bicycle accident in Toyama? Stop, help injured people, call 119 and 110, and wait for the police. Even small accidents must be reported.",
+               "easy": "くるまや じてんしゃの じこに あったら。とまる、けがの ひとを たすける、119と 110に でんわ、けいさつを まつ。",
+               "ja": "富山で車や自転車の事故にあったら。止まる、けが人を助ける、119・110に電話、警察を待つ。小さな事故でも警察への連絡が必要です。",
+               "vi": "Bị tai nạn ô tô hoặc xe đạp ở Toyama? Dừng lại, giúp người bị thương, gọi 119 và 110, chờ cảnh sát. Tai nạn nhỏ cũng phải báo.",
+               "id": "Mengalami kecelakaan mobil atau sepeda di Toyama? Berhenti, tolong korban, telepon 119 dan 110, tunggu polisi. Kecelakaan kecil pun wajib dilaporkan."},
+      "now": {
+        "ja": ["車を安全な場所に止めて、けが人がいれば119に電話します。けが人はむやみに動かしません（後ろから車が来て危ないときは安全な所へ）。", "小さな事故でも110に電話して警察に知らせます。電話では「事故です」と言い、場所を伝えます。電話中は移動しないでください。", "警察が来るまで、その場を離れません。保険に入っていれば、保険会社にも連絡します。"],
+        "easy": ["くるまを あんぜんな ところに とめて、けがの ひとが いたら 119に でんわ。けがの ひとは あまり うごかしません。", "ちいさな じこでも 110に でんわ。「じこです」と いって、ばしょを いいます。でんわの あいだ うごかないで ください。", "けいさつが くるまで そこに います。ほけんに はいって いたら、ほけんの かいしゃにも れんらく します。"],
+        "en": ["Stop your car in a safe place. If someone is hurt, call 119. Do not move injured people unless cars behind make it dangerous.", "Even for a small accident, call 110 and tell the police. Say \"jiko desu\" (it is an accident) and the place. Do not move around while you are on the phone.", "Stay there until the police come. If you have insurance, also call your insurance company."],
+        "vi": ["Dừng xe ở nơi an toàn. Nếu có người bị thương, gọi 119. Không tùy tiện di chuyển người bị thương (trừ khi xe phía sau gây nguy hiểm).", "Dù tai nạn nhỏ cũng gọi 110 báo cảnh sát. Nói \"jiko desu\" (có tai nạn) và nói địa điểm. Đừng di chuyển khi đang gọi.", "Ở lại hiện trường đến khi cảnh sát tới. Nếu có bảo hiểm, hãy báo cả công ty bảo hiểm."],
+        "id": ["Hentikan mobil di tempat aman. Jika ada yang terluka, telepon 119. Jangan sembarang memindahkan korban (kecuali berbahaya karena mobil dari belakang).", "Kecelakaan kecil pun, telepon 110 dan beri tahu polisi. Katakan \"jiko desu\" (ada kecelakaan) dan lokasinya. Jangan berpindah tempat saat menelepon.", "Tetap di lokasi sampai polisi datang. Jika punya asuransi, hubungi juga perusahaan asuransi."]
+      },
+      "phones": ["110", "119", "9110", "jaf", "tic"],
+      "native": {
+        "ja": ["110番・119番では、日本語で説明しにくければ、話せる言語を伝えてください。", "事故のあとの手続きや保険で分からないことは、富山県外国人ワンストップ相談センターに母語で相談できます（平日）。"],
+        "easy": ["110・119では、にほんごが むずかしい とき、はなせる ことばを いって ください。", "じこの あとで わからない ことは、がいこくじんの そうだん センターに そうだん できます（へいじつ）。"],
+        "en": ["When you call 110 or 119, if Japanese is hard, say which language you speak.", "For questions after the accident, you can talk to the One-Stop Consultation Center in your language (weekdays)."],
+        "vi": ["Khi gọi 110 hoặc 119, nếu khó nói tiếng Nhật, hãy nói ngôn ngữ bạn dùng được.", "Thắc mắc sau tai nạn có thể hỏi Trung tâm tư vấn một cửa bằng tiếng mẹ đẻ (ngày thường)."],
+        "id": ["Saat menelepon 110 atau 119, jika sulit berbahasa Jepang, sebutkan bahasa yang Anda kuasai.", "Pertanyaan setelah kecelakaan bisa dikonsultasikan ke Pusat Konsultasi Satu Atap dalam bahasa Anda (hari kerja)."]
+      },
+      "guides": ["driving-in-snow", "bicycle-safety", "driving-license"],
+      "faq": {
+        "ja": [["小さな事故でも警察に連絡が必要ですか？", "必要です。けが人がいなくても、110に電話して警察に知らせてください。"], ["自転車でぶつかったときも同じですか？", "同じです。けが人の救護と警察への連絡をします。富山県では2026年10月1日から、自転車に乗る人の自転車保険の加入が義務です。"], ["緊急ではない警察への相談は？", "警察相談専用電話 #9110 にかけます。緊急のときは110です。"]],
+        "easy": [["ちいさな じこでも けいさつに れんらく しますか？", "はい。けがの ひとが いなくても 110に でんわ します。"], ["じてんしゃで ぶつかった ときも おなじ？", "おなじです。とやまけんでは じてんしゃの ほけんに はいる ことが きまりです（2026ねん10がつ1にちから）。"], ["きゅうで ない けいさつの そうだんは？", "#9110 に でんわ します。きゅうの ときは 110です。"]],
+        "en": [["Do I need to call the police for a small accident?", "Yes. Even if nobody is hurt, call 110 and tell the police."], ["Is it the same for a bicycle accident?", "Yes. Help anyone hurt and tell the police. In Toyama, bicycle riders must have bicycle liability insurance from October 1, 2026."], ["How do I talk to the police when it is not an emergency?", "Call the police advice line #9110. For emergencies, call 110."]],
+        "vi": [["Tai nạn nhỏ có phải báo cảnh sát không?", "Có. Dù không ai bị thương, hãy gọi 110 báo cảnh sát."], ["Tai nạn xe đạp cũng vậy sao?", "Đúng vậy. Hãy giúp người bị thương và báo cảnh sát. Ở Toyama, từ 1/10/2026 người đi xe đạp bắt buộc có bảo hiểm trách nhiệm xe đạp."], ["Muốn hỏi cảnh sát việc không khẩn cấp thì sao?", "Gọi đường dây tư vấn cảnh sát #9110. Khẩn cấp thì gọi 110."]],
+        "id": [["Apakah kecelakaan kecil harus dilaporkan ke polisi?", "Ya. Meskipun tidak ada yang terluka, telepon 110 dan beri tahu polisi."], ["Apakah sama untuk kecelakaan sepeda?", "Sama. Tolong korban dan lapor polisi. Di Toyama, sejak 1 Oktober 2026 pengendara sepeda wajib punya asuransi tanggung jawab sepeda."], ["Bagaimana menghubungi polisi untuk hal tidak darurat?", "Telepon saluran konsultasi polisi #9110. Untuk darurat, telepon 110."]]
+      },
+      "sources": [["警察庁「Help! 事故が起きました」（多言語ポスター）", "https://www.npa.go.jp/bureau/traffic/anzen/poster/TrafficSafetyRules.pdf"], ["警察庁「交通の方法に関する教則」第10章", "https://www.npa.go.jp/bureau/traffic/20261106kyousoku.pdf"], ["富山県警察「こんなときは迷わず110番を」", "https://police.pref.toyama.jp/documents/4446/nihongo110.pdf"], ["富山県 自転車保険の加入義務", "https://www.pref.toyama.jp/810211/jitensya/20220106.html"]]
+    },
+    {
+      "slug": "snow-disaster", "icon": "snow",
+      "title": {"en": "Snow and disasters", "easy": "ゆき・さいがい", "ja": "雪・災害", "vi": "Tuyết, thiên tai", "id": "Salju dan bencana"},
+      "seo_title": {"en": "Heavy snow, earthquakes and disasters in Toyama: what to do and where to get alerts",
+                    "easy": "とやまの おおゆき・じしん：する こと と しらせの みかた",
+                    "ja": "富山の大雪・地震・災害：今すぐやることと情報の集め方（多言語アプリ）",
+                    "vi": "Tuyết lớn, động đất, thiên tai ở Toyama: việc cần làm và cách nhận cảnh báo",
+                    "id": "Salju lebat, gempa, dan bencana di Toyama: yang harus dilakukan dan cara menerima peringatan"},
+      "desc": {"en": "Heavy snow, earthquakes and tsunami in Toyama: protect yourself, get alerts in 15 languages with the Safety tips app, find your shelter and drive safely in snow.",
+               "easy": "とやまの おおゆき、じしん、つなみ。みを まもる、15の ことばの アプリ「Safety tips」、ひなんじょ、ゆきみちの うんてん。",
+               "ja": "富山の大雪・地震・津波のとき。身を守る、15言語のアプリ「Safety tips」で警報を受ける、避難所の確認、雪道の注意。",
+               "vi": "Tuyết lớn, động đất, sóng thần ở Toyama: bảo vệ bản thân, nhận cảnh báo bằng 15 ngôn ngữ qua ứng dụng Safety tips, tìm nơi sơ tán, lái xe an toàn.",
+               "id": "Salju lebat, gempa, dan tsunami di Toyama: lindungi diri, terima peringatan dalam 15 bahasa lewat aplikasi Safety tips, cari tempat evakuasi, berkendara aman."},
+      "now": {
+        "ja": ["揺れたら机の下に入って頭を守ります。海の近くで強い揺れを感じたり、津波警報が出たりしたら、すぐ高い所へ逃げます。", "無料アプリ「Safety tips」（15言語）を入れ、市町村のハザードマップで近くの避難所を確認します。", "大雪の日は、車のエンジンをかける前にマフラーのまわりの雪を取り除きます。屋根の雪下ろしは一人でしません。"],
+        "easy": ["ゆれたら つくえの したで あたまを まもります。うみの ちかくで つよく ゆれたら、すぐ たかい ところへ にげます。", "むりょうの アプリ「Safety tips」を いれて、ちかくの ひなんじょを たしかめます。", "おおゆきの ひは、くるまの マフラーの まわりの ゆきを とります。やねの ゆきおろしは ひとりで しません。"],
+        "en": ["If the ground shakes, get under a table and protect your head. Near the sea, after strong shaking or a tsunami warning, go to high ground at once.", "Install the free app \"Safety tips\" (15 languages) and check your nearest shelter on your city's hazard map.", "In heavy snow, clear snow from around your car's exhaust pipe before starting the engine. Never clear snow from a roof alone."],
+        "vi": ["Khi rung lắc, chui xuống gầm bàn và bảo vệ đầu. Gần biển, nếu rung mạnh hoặc có cảnh báo sóng thần, hãy lên chỗ cao ngay.", "Cài ứng dụng miễn phí \"Safety tips\" (15 ngôn ngữ) và xem nơi sơ tán gần nhà trên bản đồ nguy cơ của thành phố.", "Khi tuyết lớn, dọn tuyết quanh ống xả trước khi nổ máy xe. Không dọn tuyết trên mái nhà một mình."],
+        "id": ["Saat gempa, masuk ke bawah meja dan lindungi kepala. Di dekat laut, jika guncangan kuat atau ada peringatan tsunami, segera ke tempat tinggi.", "Pasang aplikasi gratis \"Safety tips\" (15 bahasa) dan cek tempat evakuasi terdekat di peta bahaya kota Anda.", "Saat salju lebat, bersihkan salju di sekitar knalpot sebelum menyalakan mesin. Jangan membersihkan salju di atap sendirian."]
+      },
+      "phones": ["119", "110", "road", "jaf", "tic"],
+      "native": {
+        "ja": ["アプリ「Safety tips」（[iPhone](https://apps.apple.com/jp/app/safety-tips/id858357174)・[Android](https://play.google.com/store/apps/details?id=jp.co.rcsc.safetyTips.android)）は、地震・津波・気象の警報を15言語で知らせます。", "富山市は[英語の防災ガイド（PDF）](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/003/000/bousai_en.pdf)を出しています。"],
+        "easy": ["アプリ「Safety tips」（[iPhone](https://apps.apple.com/jp/app/safety-tips/id858357174)・[Android](https://play.google.com/store/apps/details?id=jp.co.rcsc.safetyTips.android)）は 15の ことばで しらせます。", "とやましは [えいごの ぼうさい ガイド](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/003/000/bousai_en.pdf)が あります。"],
+        "en": ["The \"Safety tips\" app ([iPhone](https://apps.apple.com/jp/app/safety-tips/id858357174) / [Android](https://play.google.com/store/apps/details?id=jp.co.rcsc.safetyTips.android)) sends earthquake, tsunami and weather alerts in 15 languages.", "Toyama City has a [disaster guide in English (PDF)](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/003/000/bousai_en.pdf)."],
+        "vi": ["Ứng dụng \"Safety tips\" ([iPhone](https://apps.apple.com/jp/app/safety-tips/id858357174) / [Android](https://play.google.com/store/apps/details?id=jp.co.rcsc.safetyTips.android)) gửi cảnh báo động đất, sóng thần, thời tiết bằng 15 ngôn ngữ.", "TP Toyama có [hướng dẫn phòng chống thiên tai bằng tiếng Anh (PDF)](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/003/000/bousai_en.pdf)."],
+        "id": ["Aplikasi \"Safety tips\" ([iPhone](https://apps.apple.com/jp/app/safety-tips/id858357174) / [Android](https://play.google.com/store/apps/details?id=jp.co.rcsc.safetyTips.android)) mengirim peringatan gempa, tsunami, dan cuaca dalam 15 bahasa.", "Kota Toyama punya [panduan bencana berbahasa Inggris (PDF)](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/003/000/bousai_en.pdf)."]
+      },
+      "guides": ["earthquakes-and-heavy-snow", "driving-in-snow", "winter-clothes-and-heating"],
+      "faq": {
+        "ja": [["避難情報のレベル4とは？", "危険な場所にいる人は全員避難します。レベル3は高齢者や小さい子どもがいる家族など、レベル5はすでに災害が起きていて、命を守る行動をすぐにとる段階です。"], ["避難所に行かないといけませんか？", "避難所だけでなく、安全な知り合いの家やホテルに避難してもかまいません。"], ["雪の日の道路の状況はどこで分かりますか？", "富山県の道路情報（道路カメラ・積雪）や、道路交通情報（050-3369-6616、日本語）で確認できます。"]],
+        "easy": [["ひなん レベル4は？", "あぶない ところに いる ひとは みんな ひなん します。"], ["ひなんじょに いかないと だめ？", "あんぜんな しりあいの いえや ホテルでも いいです。"], ["ゆきの ひの みちの ようすは？", "とやまけんの みちの じょうほう（カメラ）で みられます。"]],
+        "en": [["What does evacuation level 4 mean?", "Everyone in a dangerous place must evacuate. Level 3 is for older people, families with small children and others; level 5 means a disaster is already happening, so act at once to save your life."], ["Do I have to go to a shelter?", "No. You can also go to a safe friend's home or a hotel."], ["Where can I check roads on snowy days?", "Toyama Prefecture road information (road cameras, snow depth), or road traffic information at 050-3369-6616 (Japanese)."]],
+        "vi": [["Mức sơ tán 4 nghĩa là gì?", "Mọi người ở nơi nguy hiểm phải sơ tán. Mức 3 dành cho người cao tuổi, gia đình có trẻ nhỏ…; mức 5 là thiên tai đã xảy ra, phải hành động ngay để bảo vệ tính mạng."], ["Có bắt buộc đến nơi sơ tán không?", "Không. Bạn có thể đến nhà người quen an toàn hoặc khách sạn."], ["Xem tình hình đường khi tuyết rơi ở đâu?", "Thông tin đường của tỉnh Toyama (camera, độ dày tuyết) hoặc gọi 050-3369-6616 (tiếng Nhật)."]],
+        "id": [["Apa arti level evakuasi 4?", "Semua orang di tempat berbahaya harus mengungsi. Level 3 untuk lansia, keluarga dengan anak kecil, dll.; level 5 berarti bencana sudah terjadi, segera selamatkan nyawa."], ["Apakah harus ke tempat evakuasi?", "Tidak. Anda juga boleh mengungsi ke rumah kenalan yang aman atau hotel."], ["Di mana cek kondisi jalan saat salju?", "Informasi jalan Prefektur Toyama (kamera jalan, tebal salju), atau 050-3369-6616 (bahasa Jepang)."]]
+      },
+      "sources": [["Safety tipsについて（観光庁）", "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/jizoku_kankochi/anzenkakuho/inbound/tool.html"], ["富山市 防災ガイド（英語）", "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/003/000/bousai_en.pdf"], ["富山県 道路情報", "https://www.toyama-douro.toyama.toyama.jp/"]],
+      "todo": "停電の情報（北陸電力送配電の停電情報ページ）と、市町村ごとのハザードマップへのリンクは、公式URLを確認してから追加する"
+    },
+    {
+      "slug": "work", "icon": "work",
+      "title": {"en": "Trouble at work", "easy": "しごとの トラブル", "ja": "仕事のトラブル", "vi": "Rắc rối ở nơi làm việc", "id": "Masalah di tempat kerja"},
+      "seo_title": {"en": "Unpaid wages, dismissal or overwork in Japan: free hotlines in English, Vietnamese, Indonesian",
+                    "easy": "きゅうりょうが でない・やめさせられた：しごとの そうだん でんわ",
+                    "ja": "給料未払い・解雇・長時間労働の相談先（外国語の無料ダイヤル・富山の労働相談）",
+                    "vi": "Bị nợ lương, bị sa thải, làm quá giờ ở Nhật: đường dây miễn phí tiếng Việt",
+                    "id": "Gaji tidak dibayar, PHK, kerja berlebihan di Jepang: hotline gratis bahasa Indonesia"},
+      "desc": {"en": "Unpaid wages, sudden dismissal or very long hours in Toyama? Keep records and call a free labor hotline in your language. You do not have to tell your company first.",
+               "easy": "きゅうりょうが でない、きゅうに やめさせられた、じかんが ながすぎる。きろくを のこして、そうだん でんわに かけます。",
+               "ja": "給料が払われない、急に解雇された、労働時間が長すぎる。記録を残し、母語の無料ダイヤルや富山の総合労働相談コーナーに相談できます。",
+               "vi": "Không được trả lương, bị đuổi việc đột ngột, làm quá nhiều giờ ở Toyama? Giữ bằng chứng và gọi đường dây miễn phí bằng tiếng Việt.",
+               "id": "Gaji tidak dibayar, PHK mendadak, jam kerja terlalu panjang di Toyama? Simpan bukti dan telepon hotline gratis berbahasa Indonesia."},
+      "now": {
+        "ja": ["いつ何が起きたか、会社名と勤務地をメモします。雇用契約書、給与明細、シフトや勤怠の記録を残します（そろうまで相談を待つ必要はありません）。", "会社に言いにくいときも、外部の窓口に直接相談できます。", "夜・土日祝は母語の「労働条件相談ほっとライン」（無料）、平日昼は総合労働相談コーナーに電話します。"],
+        "easy": ["いつ なにが あったか、かいしゃの なまえを メモします。けいやくしょ、きゅうりょうの めいさいを のこします。", "かいしゃに いいにくい ときも、そとの まどぐちに そうだん できます。", "よる・どにちは しごとの そうだん でんわ（むりょう）に かけます。"],
+        "en": ["Write down what happened and when, your company name and workplace. Keep your contract, pay slips and shift or time records. You do not need all papers before you ask for help.", "You can go to an outside help line directly, even if it is hard to talk to your company.", "Evenings, weekends and holidays: call the free labor hotline in your language. Weekday daytime: call the labor consultation corner."],
+        "vi": ["Ghi lại sự việc, thời gian, tên công ty và nơi làm việc. Giữ hợp đồng, phiếu lương, lịch ca hoặc bảng chấm công (không cần đủ giấy tờ mới được tư vấn).", "Dù khó nói với công ty, bạn vẫn có thể tư vấn trực tiếp với cơ quan bên ngoài.", "Buổi tối, cuối tuần, ngày lễ: gọi đường dây lao động miễn phí bằng tiếng Việt. Ban ngày ngày thường: gọi quầy tư vấn lao động."],
+        "id": ["Catat kejadian dan waktunya, nama perusahaan dan tempat kerja. Simpan kontrak, slip gaji, catatan shift atau absensi (tidak perlu lengkap dulu untuk berkonsultasi).", "Meski sulit bicara dengan perusahaan, Anda bisa langsung berkonsultasi ke pihak luar.", "Malam, akhir pekan, libur: telepon hotline ketenagakerjaan gratis berbahasa Indonesia. Siang hari kerja: telepon konter konsultasi ketenagakerjaan."]
+      },
+      "phones": ["hot_en", "hot_vi", "hot_id", "hot_ja", "rodo_toyama", "tic", "otit_vi", "otit_id"],
+      "native": {
+        "ja": ["労働条件相談ほっとライン（無料）は英語・ベトナム語・インドネシア語などで相談できます。言語ごとに受付日が違います。", "ほかの言語の番号は[厚生労働省の案内](https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html)で確認できます。技能実習生は外国人技能実習機構の母国語相談も使えます。"],
+        "easy": ["しごとの そうだん でんわは えいご・ベトナムご・インドネシアごなどで はなせます。", "ほかの ことばは [こうせいろうどうしょうの ページ](https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html)で みられます。"],
+        "en": ["The free labor hotline works in English, Vietnamese, Indonesian and more. Each language has its own days.", "Numbers for other languages are on the [Ministry of Health, Labour and Welfare page](https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html). Technical interns can also use OTIT's help line in their language."],
+        "vi": ["Đường dây lao động miễn phí có tiếng Anh, tiếng Việt, tiếng Indonesia và nhiều ngôn ngữ khác. Mỗi ngôn ngữ có ngày tiếp nhận riêng.", "Số cho ngôn ngữ khác có trên [trang của Bộ Y tế, Lao động và Phúc lợi](https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html). Thực tập sinh kỹ năng có thể dùng đường dây tiếng mẹ đẻ của OTIT."],
+        "id": ["Hotline ketenagakerjaan gratis tersedia dalam bahasa Inggris, Vietnam, Indonesia, dll. Setiap bahasa punya hari layanan sendiri.", "Nomor bahasa lain ada di [halaman Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan](https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html). Peserta magang juga bisa memakai saluran OTIT dalam bahasa ibu."]
+      },
+      "guides": ["rights-at-work", "help-in-your-language", "pay-slip", "leaving-a-job", "changing-jobs"],
+      "faq": {
+        "ja": [["会社は自由に解雇できますか？", "できません。客観的で合理的な理由が必要です。解雇するときは少なくとも30日前に予告するか、30日分以上の平均賃金を払う必要があります。"], ["残業代はどれくらい増えますか？", "1日8時間・週40時間を超える残業は25%以上、深夜（22時〜5時）も25%以上増えます。パートや派遣にも適用されます。"], ["会社をやめたら入管に届けますか？", "多くの在留資格で、やめてから14日以内に入管への届出が必要です。自分の場合は入管に確認してください。"]],
+        "easy": [["かいしゃは じゆうに やめさせられますか？", "できません。りゆうが ひつようです。30にち まえに いうか、30にちぶんの おかねを はらいます。"], ["ざんぎょうだいは？", "8じかんを こえると 25% いじょう ふえます。パートも おなじです。"], ["かいしゃを やめたら？", "おおくの ばあい、14にち いないに にゅうかんに とどけます。"]],
+        "en": [["Can my company fire me freely?", "No. There must be an objective, reasonable reason. The company must give at least 30 days' notice or pay at least 30 days of average wages."], ["How much more is overtime pay?", "Work over 8 hours a day or 40 hours a week: at least 25% more. Late night (22:00–5:00): at least 25% more. This includes part-time and dispatch workers."], ["Do I tell immigration when I quit?", "For many statuses of residence, you must notify immigration within 14 days. Check your own case with immigration."]],
+        "vi": [["Công ty có được tự do sa thải không?", "Không. Phải có lý do khách quan, hợp lý. Công ty phải báo trước ít nhất 30 ngày hoặc trả ít nhất 30 ngày lương bình quân."], ["Tiền làm thêm giờ tăng bao nhiêu?", "Quá 8 giờ/ngày hoặc 40 giờ/tuần: tăng ít nhất 25%. Ca đêm (22:00–5:00): tăng ít nhất 25%. Áp dụng cả cho làm thêm, phái cử."], ["Nghỉ việc có phải báo nhập cảnh không?", "Với nhiều tư cách lưu trú, phải báo cho cục xuất nhập cảnh trong 14 ngày. Hãy hỏi nhập cảnh về trường hợp của bạn."]],
+        "id": [["Bolehkah perusahaan memecat dengan bebas?", "Tidak. Harus ada alasan objektif dan wajar. Perusahaan harus memberi tahu minimal 30 hari sebelumnya atau membayar minimal 30 hari upah rata-rata."], ["Berapa tambahan upah lembur?", "Lebih dari 8 jam/hari atau 40 jam/minggu: minimal 25% lebih. Malam (22.00–5.00): minimal 25% lebih. Berlaku juga untuk paruh waktu dan pekerja alih daya."], ["Apakah harus lapor imigrasi saat berhenti kerja?", "Untuk banyak status izin tinggal, wajib lapor ke imigrasi dalam 14 hari. Tanyakan kasus Anda ke imigrasi."]]
+      },
+      "sources": [["厚生労働省｜外国語の労働相談", "https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html"], ["富山労働局｜総合労働相談コーナー", "https://jsite.mhlw.go.jp/toyama-roudoukyoku/roudoukyoku/kanren_shisetsu/kona.html"], ["生活・就労ガイドブック（出入国在留管理庁）", "https://www.moj.go.jp/isa/support/portal/guidebook_all.html"]]
+    },
+    {
+      "slug": "housing", "icon": "home",
+      "title": {"en": "Housing", "easy": "すむ ところ", "ja": "住まい", "vi": "Nhà ở", "id": "Tempat tinggal"},
+      "seo_title": {"en": "Housing trouble in Toyama: renting, moving out and who to ask",
+                    "easy": "すむ ところの こまりごと：かりる・ひっこす・そうだん",
+                    "ja": "富山で住まいに困ったら：部屋探し・退去・相談先（外国人向け）",
+                    "vi": "Gặp khó khăn về nhà ở tại Toyama: thuê nhà, chuyển đi, hỏi ai",
+                    "id": "Masalah tempat tinggal di Toyama: menyewa, pindah, dan tempat bertanya"},
+      "desc": {"en": "Renting a room in Toyama or moving out? First money, guarantors, documents, rules while you live there, and free help in your language.",
+               "easy": "とやまで へやを かりる・ひっこす とき。さいしょの おかね、ほしょうにん、しょるい、そうだん。",
+               "ja": "富山で部屋を借りる・引っ越すとき。最初に払うお金、保証人、審査の書類、住むときの約束、母語での相談先。",
+               "vi": "Thuê phòng hoặc chuyển nhà ở Toyama? Tiền ban đầu, người bảo lãnh, giấy tờ, quy tắc khi ở và tư vấn bằng tiếng mẹ đẻ.",
+               "id": "Menyewa kamar atau pindah di Toyama? Biaya awal, penjamin, dokumen, aturan saat tinggal, dan bantuan dalam bahasa Anda."},
+      "now": {
+        "ja": ["困ったことは、まず契約書を見て、大家さんか不動産会社（管理会社）に連絡します。", "引っ越すときは、何か月前に伝えるかを契約書で確認し、紙に書いて伝えます。市役所で転出・転居の手続きもします。", "言葉が不安なときは、富山県外国人ワンストップ相談センターに相談できます（住まいの相談もできます）。"],
+        "easy": ["こまったら、けいやくしょを みて、おおやさんか ふどうさんやに れんらく します。", "ひっこす ときは、なんかげつ まえに いうか けいやくしょで みて、かみに かいて つたえます。しやくしょの てつづきも します。", "ことばが しんぱいな ときは、がいこくじんの そうだん センターに そうだん できます。"],
+        "en": ["For any problem, first check your contract and contact your landlord or the real estate (management) company.", "When you move out, check in your contract how many months' notice you must give, and tell them in writing. Also do the moving-out procedure at city hall.", "If language is a worry, the One-Stop Consultation Center can help, including with housing."],
+        "vi": ["Khi gặp vấn đề, trước hết xem hợp đồng và liên lạc chủ nhà hoặc công ty bất động sản (quản lý).", "Khi chuyển đi, xem hợp đồng phải báo trước mấy tháng và báo bằng văn bản. Làm thủ tục chuyển đi ở tòa thị chính.", "Nếu lo về ngôn ngữ, Trung tâm tư vấn một cửa có thể giúp, cả về nhà ở."],
+        "id": ["Jika ada masalah, cek kontrak dulu dan hubungi pemilik atau perusahaan properti (pengelola).", "Saat pindah, cek di kontrak berapa bulan sebelumnya harus memberi tahu, lalu sampaikan secara tertulis. Urus juga pindah alamat di balai kota.", "Jika khawatir soal bahasa, Pusat Konsultasi Satu Atap bisa membantu, termasuk soal tempat tinggal."]
+      },
+      "phones": ["tic"],
+      "native": {
+        "ja": ["国土交通省の[部屋探しのガイドブック（14言語）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html)に、契約の流れや住むときの約束が母語で書かれています。"],
+        "easy": ["[へやさがしの ガイドブック（14の ことば）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html)が あります。"],
+        "en": ["The government's [room-hunting guidebook in 14 languages](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html) explains contracts and house rules in your language."],
+        "vi": ["[Sổ tay tìm nhà bằng 14 ngôn ngữ](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html) của chính phủ giải thích hợp đồng và quy tắc khi ở bằng tiếng mẹ đẻ."],
+        "id": ["[Buku panduan mencari tempat tinggal dalam 14 bahasa](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html) dari pemerintah menjelaskan kontrak dan aturan tinggal dalam bahasa Anda."]
+      },
+      "guides": ["renting-an-apartment", "moving-procedures", "garbage-sorting"],
+      "faq": {
+        "ja": [["最初にどんなお金を払いますか？", "家賃だけでなく、敷金・礼金・手数料などを払うことが多いです。契約の前に、全部でいくらか不動産会社に確認しましょう。"], ["保証人がいないと借りられませんか？", "多くの物件で保証会社か連帯保証人が必要です。勤務先や学校が手伝ってくれることもあるので、まず相談してください。"], ["退去のとき敷金は戻りますか？", "部屋を汚したり傷つけたりした場合、修理の費用が敷金から引かれることがあります。"]],
+        "easy": [["さいしょに どんな おかねを はらう？", "やちんの ほかに、しききん・れいきん・てすうりょうなどを はらう ことが おおいです。"], ["ほしょうにんが いないと かりられない？", "ほしょう がいしゃを つかう ことが おおいです。かいしゃや がっこうに そうだん しましょう。"], ["しききんは もどる？", "へやを よごしたり こわしたり すると、しききんから ひかれる ことが あります。"]],
+        "en": [["What money do I pay first?", "Often not only rent but also a deposit (shikikin), key money (reikin) and fees. Ask the real estate company for the total before you sign."], ["Can I rent without a guarantor?", "Many places need a rent guarantee company or a joint guarantor. Your employer or school may help, so ask them first."], ["Will I get my deposit back?", "If you made the room dirty or damaged it, repair costs may be taken from the deposit."]],
+        "vi": [["Ban đầu phải trả những tiền gì?", "Thường không chỉ tiền nhà mà còn tiền đặt cọc (shikikin), tiền lễ (reikin), phí môi giới. Hỏi công ty bất động sản tổng số tiền trước khi ký."], ["Không có người bảo lãnh có thuê được không?", "Nhiều nơi cần công ty bảo lãnh hoặc người bảo lãnh liên đới. Công ty hoặc trường có thể giúp, hãy hỏi trước."], ["Khi trả phòng có được hoàn tiền cọc không?", "Nếu làm bẩn hoặc hư hỏng phòng, chi phí sửa có thể bị trừ vào tiền cọc."]],
+        "id": [["Biaya apa yang dibayar di awal?", "Sering kali bukan hanya sewa, tapi juga deposit (shikikin), uang kunci (reikin), dan biaya agen. Tanyakan totalnya ke perusahaan properti sebelum tanda tangan."], ["Bisakah menyewa tanpa penjamin?", "Banyak tempat butuh perusahaan penjamin sewa atau penjamin. Kantor atau sekolah mungkin bisa membantu, tanyakan dulu."], ["Apakah deposit dikembalikan?", "Jika kamar kotor atau rusak, biaya perbaikan bisa dipotong dari deposit."]]
+      },
+      "sources": [["外国人の民間賃貸住宅への円滑な入居について（国土交通省）", "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html"], ["生活・就労ガイドブック 第11章 住居（出入国在留管理庁）", "https://www.moj.go.jp/isa/support/portal/guidebook_all.html"]]
+    },
+    {
+      "slug": "visa", "icon": "card",
+      "title": {"en": "Residence status", "easy": "ざいりゅう しかく", "ja": "在留資格", "vi": "Tư cách lưu trú", "id": "Status izin tinggal"},
+      "seo_title": {"en": "Residence card and visa questions in Toyama: renewal, changing jobs, where to ask",
+                    "easy": "ざいりゅうカード・ビザの しつもん：こうしん、しごとを かえる、きく ところ",
+                    "ja": "在留カード・在留資格で困ったら：更新・転職時の届出・富山の相談先",
+                    "vi": "Thẻ lưu trú, visa ở Toyama: gia hạn, đổi việc, hỏi ở đâu",
+                    "id": "Kartu izin tinggal dan visa di Toyama: perpanjangan, ganti kerja, tempat bertanya"},
+      "desc": {"en": "Residence card expiring or changing jobs in Toyama? General rules, the Toyama immigration office and where to ask. We do not judge individual cases.",
+               "easy": "ざいりゅうカードの きげん、しごとを かえる とき。きまりと きく ところ。こべつの はんだんは しません。",
+               "ja": "在留カードの期限が近い、転職するとき。一般的なルールと、入管富山出張所・相談先。個別の判断はしません。",
+               "vi": "Thẻ lưu trú sắp hết hạn hoặc đổi việc ở Toyama? Quy định chung, văn phòng nhập cảnh Toyama và nơi hỏi. Chúng tôi không đánh giá từng trường hợp.",
+               "id": "Kartu izin tinggal hampir habis atau ganti kerja di Toyama? Aturan umum, kantor imigrasi Toyama, dan tempat bertanya. Kami tidak menilai kasus pribadi."},
+      "now": {
+        "ja": ["在留カードの表面で在留期間の期限を確認します。在留期間が6か月以上の人は、終わる3か月前から更新を申請でき、終わる日までに申請します。", "会社をやめた・入ったときは、多くの在留資格で14日以内に入管への届出が必要です。", "自分の場合にどうなるかは、入管（富山出張所・インフォメーションセンター）か行政書士に確認します。このサイトでは個別の判断はしません。"],
+        "easy": ["ざいりゅうカードの きげんを みます。おわる 3かげつ まえから こうしんを もうしこめます。", "かいしゃを やめた・はいった ときは、おおくの ばあい 14にち いないに にゅうかんに とどけます。", "じぶんの ばあいは、にゅうかんか ぎょうせいしょしに きいて ください。"],
+        "en": ["Check the expiry date on the front of your residence card. If your period of stay is 6 months or more, you can apply to renew from 3 months before it ends. Apply before the last day.", "When you leave or join a company, many statuses require you to notify immigration within 14 days.", "For your own case, ask immigration (Toyama branch or the information center) or a gyōsei-shoshi (immigration lawyer). This site does not judge individual cases."],
+        "vi": ["Xem hạn lưu trú ở mặt trước thẻ lưu trú. Nếu thời hạn lưu trú từ 6 tháng trở lên, có thể xin gia hạn từ 3 tháng trước khi hết hạn. Nộp trước ngày cuối.", "Khi nghỉ việc hoặc vào công ty mới, nhiều tư cách lưu trú phải báo cho nhập cảnh trong 14 ngày.", "Trường hợp của bạn, hãy hỏi nhập cảnh (chi nhánh Toyama hoặc trung tâm thông tin) hoặc hành chính thư sĩ (gyōsei-shoshi). Trang này không đánh giá từng trường hợp."],
+        "id": ["Cek tanggal habis berlaku di depan kartu izin tinggal. Jika masa tinggal 6 bulan atau lebih, perpanjangan bisa diajukan mulai 3 bulan sebelum berakhir. Ajukan sebelum hari terakhir.", "Saat berhenti atau masuk perusahaan, banyak status mewajibkan lapor ke imigrasi dalam 14 hari.", "Untuk kasus Anda, tanyakan ke imigrasi (cabang Toyama atau pusat informasi) atau gyōsei-shoshi (ahli administrasi). Situs ini tidak menilai kasus pribadi."]
+      },
+      "phones": ["immig_toyama", "immig_info", "tic", "rodo_toyama"],
+      "native": {
+        "ja": ["出入国在留管理庁の[生活・就労ガイドブック（多言語）](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)に、在留手続きの基本が書かれています。", "職場の問題（給料・解雇など）は、労働基準監督署・総合労働相談コーナーでも相談できます。"],
+        "easy": ["[せいかつ・しゅうろう ガイドブック](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)に いろいろな ことばで かいて あります。", "しごとの もんだいは、ろうどう そうだん まどぐちに そうだん できます。"],
+        "en": ["The Immigration Services Agency's [Guidebook on Living and Working (many languages)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html) explains the basic procedures.", "Problems at work (pay, dismissal) can also go to the Labour Standards Inspection Office or the labor consultation corner."],
+        "vi": ["[Sổ tay sinh hoạt và làm việc (nhiều ngôn ngữ)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html) của Cục Quản lý Xuất nhập cảnh giải thích thủ tục cơ bản.", "Vấn đề ở nơi làm việc (lương, sa thải) có thể hỏi Cục Thanh tra tiêu chuẩn lao động hoặc quầy tư vấn lao động."],
+        "id": ["[Buku Panduan Hidup dan Bekerja (banyak bahasa)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html) dari Badan Imigrasi menjelaskan prosedur dasar.", "Masalah di tempat kerja (gaji, PHK) bisa dikonsultasikan ke Kantor Pengawas Standar Ketenagakerjaan atau konter konsultasi ketenagakerjaan."]
+      },
+      "guides": ["renewing-your-stay", "changing-jobs", "leaving-japan"],
+      "faq": {
+        "ja": [["富山ではどこで在留の手続きをしますか？", "名古屋出入国在留管理局 富山出張所（富山市秋ヶ島30番地 富山空港国内線ターミナルビル1階、076-495-1580）です。"], ["書類の書き方はどこに聞けますか？", "外国人在留総合インフォメーションセンター（0570-013904、平日）に聞けます。"], ["自分が転職できるか教えてもらえますか？", "このサイトでは個別の判断はしません。入管か行政書士に確認してください。一般的なルールは「転職できる？」ガイドにあります。"]],
+        "easy": [["とやまでは どこで てつづき しますか？", "にゅうかん とやま しゅっちょうじょ（とやま くうこう、076-495-1580）です。"], ["しょるいの かきかたは どこに きく？", "インフォメーション センター（0570-013904、へいじつ）です。"], ["わたしは しごとを かえられますか？", "このサイトでは こたえられません。にゅうかんか ぎょうせいしょしに きいて ください。"]],
+        "en": [["Where do I do residence procedures in Toyama?", "Nagoya Regional Immigration Services Bureau, Toyama Branch: Toyama Airport domestic terminal 1F, 30 Akigashima, Toyama City, 076-495-1580."], ["Where can I ask how to fill in the forms?", "The Immigration Information Center (0570-013904, weekdays)."], ["Can you tell me if I can change jobs?", "This site does not judge individual cases. Ask immigration or a gyōsei-shoshi. General rules are in our \"Can I change jobs?\" guide."]],
+        "vi": [["Ở Toyama làm thủ tục lưu trú ở đâu?", "Chi nhánh Toyama của Cục Xuất nhập cảnh Nagoya: tầng 1 nhà ga quốc nội sân bay Toyama, 30 Akigashima, TP Toyama, 076-495-1580."], ["Hỏi cách viết giấy tờ ở đâu?", "Trung tâm thông tin lưu trú cho người nước ngoài (0570-013904, ngày thường)."], ["Trang này cho biết tôi có đổi việc được không?", "Trang này không đánh giá từng trường hợp. Hãy hỏi nhập cảnh hoặc hành chính thư sĩ. Quy định chung có trong hướng dẫn \"Có đổi việc được không?\"."]],
+        "id": [["Di Toyama, prosedur izin tinggal di mana?", "Kantor Imigrasi Nagoya cabang Toyama: lantai 1 terminal domestik Bandara Toyama, 30 Akigashima, Kota Toyama, 076-495-1580."], ["Di mana bertanya cara mengisi formulir?", "Pusat Informasi Izin Tinggal (0570-013904, hari kerja)."], ["Bisakah situs ini memberi tahu apakah saya boleh ganti kerja?", "Situs ini tidak menilai kasus pribadi. Tanyakan ke imigrasi atau gyōsei-shoshi. Aturan umum ada di panduan \"Bisakah ganti pekerjaan?\"."]]
+      },
+      "sources": [["在留期間更新許可申請（出入国在留管理庁）", "https://www.moj.go.jp/isa/applications/procedures/16-3.html"], ["所属（契約）機関に関する届出（出入国在留管理庁）", "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html"], ["名古屋出入国在留管理局 富山出張所", "https://www.moj.go.jp/isa/about/region/nagoya/index.html"]]
+    },
+    {
+      "slug": "money", "icon": "yen",
+      "title": {"en": "Money", "easy": "おかね", "ja": "お金", "vi": "Tiền bạc", "id": "Uang"},
+      "seo_title": {"en": "Money trouble in Japan: unpaid wages, scams, selling bank accounts, tax",
+                    "easy": "おかねの こまりごと：きゅうりょう、さぎ、ぎんこう こうざ、ぜいきん",
+                    "ja": "お金で困ったら：給料未払い・詐欺・口座の売買・税金の相談先（外国人向け）",
+                    "vi": "Rắc rối tiền bạc ở Nhật: nợ lương, lừa đảo, bán tài khoản ngân hàng, thuế",
+                    "id": "Masalah uang di Jepang: gaji tidak dibayar, penipuan, jual rekening bank, pajak"},
+      "desc": {"en": "Unpaid wages, \"easy money\" job offers, someone asking for your bank account, or a tax letter? What to do first and who to call in Toyama.",
+               "easy": "きゅうりょうが でない、「かんたんで たかい おかね」の しごと、ぎんこう こうざを ほしいと いわれた、ぜいきんの てがみ。",
+               "ja": "給料が払われない、「楽で高収入」の誘い、口座を売ってと言われた、税金の手紙が来た。今すぐやることと富山の相談先。",
+               "vi": "Không được trả lương, lời mời \"việc nhẹ lương cao\", bị hỏi mua tài khoản ngân hàng, thư về thuế? Việc làm trước và nơi gọi ở Toyama.",
+               "id": "Gaji tidak dibayar, tawaran \"kerja mudah gaji besar\", diminta menjual rekening bank, atau surat pajak? Langkah pertama dan tempat menelepon di Toyama."},
+      "now": {
+        "ja": ["「楽で高収入」「即日即金」の誘いには返信せず、身分証も送りません。口座やキャッシュカード、携帯電話を人に売ったり渡したりするのは犯罪です。", "電話で「お金を振り込んで」と言われたら切ります。警察や入管が電話で振り込みを求めることはありません。不安なときは #9110、緊急は110。", "給料が払われないときは労働条件相談ほっとライン、税金や役所の手紙はワンストップ相談センターに相談します。"],
+        "easy": ["「かんたんで たかい おかね」の さそいに へんじを しません。ぎんこう こうざや カード、でんわを ひとに うったり あげたり するのは はんざいです。", "でんわで「おかねを ふりこんで」と いわれたら きります。こまったら #9110、きゅうな ときは 110。", "きゅうりょうが でない ときは しごとの そうだん でんわ、ぜいきんの てがみは がいこくじんの そうだん センターへ。"],
+        "en": ["Do not reply to \"easy, high-paying\" offers and never send your ID. Selling or giving your bank account, cash card or phone to someone is a crime.", "If a caller asks you to transfer money, hang up. Police and immigration never ask for transfers by phone. If worried, call #9110; in an emergency, 110.", "Unpaid wages: call the labor hotline. A tax or city hall letter: ask the One-Stop Consultation Center."],
+        "vi": ["Đừng trả lời lời mời \"việc nhẹ, lương cao\" và không gửi giấy tờ tùy thân. Bán hoặc cho người khác tài khoản ngân hàng, thẻ, điện thoại là phạm tội.", "Nếu ai gọi điện bảo chuyển tiền, hãy cúp máy. Cảnh sát và nhập cảnh không bao giờ yêu cầu chuyển tiền qua điện thoại. Lo lắng thì gọi #9110, khẩn cấp gọi 110.", "Bị nợ lương: gọi đường dây lao động. Thư về thuế hoặc từ tòa thị chính: hỏi Trung tâm tư vấn một cửa."],
+        "id": ["Jangan membalas tawaran \"mudah, gaji tinggi\" dan jangan kirim kartu identitas. Menjual atau memberikan rekening bank, kartu ATM, atau ponsel kepada orang lain adalah kejahatan.", "Jika penelepon meminta transfer uang, tutup teleponnya. Polisi dan imigrasi tidak pernah meminta transfer lewat telepon. Jika khawatir, telepon #9110; darurat, 110.", "Gaji tidak dibayar: telepon hotline ketenagakerjaan. Surat pajak atau dari balai kota: tanyakan ke Pusat Konsultasi Satu Atap."]
+      },
+      "phones": ["9110", "110", "hot_en", "hot_vi", "hot_id", "hot_ja", "tic"],
+      "native": {
+        "ja": ["富山県外国人ワンストップ相談センターでは、お金や役所の手紙のことも母語で相談できます（平日）。", "帰国の前に、銀行口座と携帯電話を解約しましょう。人に売ったり渡したりしないでください。"],
+        "easy": ["がいこくじんの そうだん センターで、おかねや てがみの ことも そうだん できます（へいじつ）。", "くにに かえる まえに、ぎんこう こうざと でんわを やめましょう。"],
+        "en": ["The One-Stop Consultation Center also helps with money and letters from city hall, in your language (weekdays).", "Before you leave Japan, close your bank account and phone contract. Do not sell them or give them away."],
+        "vi": ["Trung tâm tư vấn một cửa cũng giúp về tiền bạc, thư của tòa thị chính bằng tiếng mẹ đẻ (ngày thường).", "Trước khi về nước, hãy đóng tài khoản ngân hàng và hủy hợp đồng điện thoại. Đừng bán hoặc cho người khác."],
+        "id": ["Pusat Konsultasi Satu Atap juga membantu soal uang dan surat dari balai kota dalam bahasa Anda (hari kerja).", "Sebelum pulang ke negara asal, tutup rekening bank dan kontrak ponsel. Jangan dijual atau diberikan kepada orang lain."]
+      },
+      "guides": ["pay-slip", "resident-tax", "child-allowance", "tax-return", "bank-account", "phone-and-sim", "leaving-japan"],
+      "faq": {
+        "ja": [["もう怪しいバイトに応募してしまいました。", "すぐ警察に相談してください（#9110 か近くの警察署）。警察は相談した人と家族を保護するとしています。"], ["帰国するので口座を友だちにあげてもいいですか？", "いけません。口座の売買や譲渡は、お金をもらわなくても犯罪です。銀行で解約してください。"], ["確定申告はいつですか？", "2026年分は2027年2月16日〜3月15日です。必要かどうかは確定申告のガイドで確認できます。"]],
+        "easy": [["あやしい バイトに もう もうしこみました。", "すぐ けいさつに そうだん して ください（#9110）。"], ["くにに かえるので こうざを ともだちに あげても いい？", "だめです。はんざいです。ぎんこうで やめて ください。"], ["かくていしんこくは いつ？", "2027ねん 2がつ16にち〜3がつ15にちです。"]],
+        "en": [["I already applied to a suspicious job.", "Talk to the police at once (#9110 or a nearby police station). The police say they will protect people who come forward and their families."], ["I am going home. Can I give my bank account to a friend?", "No. Selling or giving away a bank account is a crime, even for free. Close it at the bank."], ["When is the tax return period?", "For 2026 income: February 16 to March 15, 2027. Our tax return guide explains who needs to file."]],
+        "vi": [["Tôi đã lỡ ứng tuyển một việc làm đáng ngờ.", "Hãy báo cảnh sát ngay (#9110 hoặc đồn gần nhất). Cảnh sát cho biết sẽ bảo vệ người đến trình báo và gia đình họ."], ["Tôi về nước, có thể cho bạn tài khoản ngân hàng không?", "Không. Bán hoặc cho tài khoản ngân hàng là phạm tội, kể cả cho miễn phí. Hãy đóng tài khoản ở ngân hàng."], ["Khi nào khai thuế cuối năm?", "Thu nhập năm 2026: từ 16/2 đến 15/3/2027. Hướng dẫn khai thuế của chúng tôi giải thích ai cần khai."]],
+        "id": [["Saya sudah melamar pekerjaan yang mencurigakan.", "Segera hubungi polisi (#9110 atau kantor polisi terdekat). Polisi menyatakan akan melindungi pelapor dan keluarganya."], ["Saya akan pulang. Bolehkah rekening bank diberikan ke teman?", "Tidak. Menjual atau memberikan rekening bank adalah kejahatan, meski gratis. Tutup rekening di bank."], ["Kapan pelaporan pajak tahunan?", "Untuk penghasilan 2026: 16 Februari–15 Maret 2027. Panduan pelaporan pajak kami menjelaskan siapa yang wajib lapor."]]
+      },
+      "sources": [["警察庁｜いわゆる「闇バイト」の危険性について", "https://www.npa.go.jp/bureau/safetylife/yamibaito/hanzaishaboshu.html"], ["生活・就労ガイドブック（出入国在留管理庁）", "https://www.moj.go.jp/isa/support/portal/guidebook_all.html"], ["令和8年分 確定申告特集（国税庁）", "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm"]]
+    }
+  ]
+}

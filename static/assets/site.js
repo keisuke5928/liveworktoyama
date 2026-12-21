@@ -175,6 +175,27 @@
     });
     contact.hidden = false;
   }
+  // 2026-12-18: events for shares, language changes, card downloads and job detail links (no personal data)
+  var touch = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+  document.querySelectorAll('a[data-mobile]').forEach(function (a) { if (touch) a.hidden = false; });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest || typeof window.gtag !== 'function') return;
+    var a = e.target.closest('a');
+    if (!a) return;
+    if (a.hasAttribute('data-share-net')) gtag('event', 'share', { method: a.getAttribute('data-share-net'), item_id: location.pathname, transport_type: 'beacon' });
+    else if (a.hasAttribute('data-lang') && a.closest('details.lang')) gtag('event', 'lang_switch', { from_path: location.pathname, to_lang: a.getAttribute('data-lang'), transport_type: 'beacon' });
+    else if (a.hasAttribute('data-dl')) gtag('event', 'card_download', { card: a.getAttribute('data-dl'), transport_type: 'beacon' });
+    else if (/^\/(en|ja)\/jobs\/[A-Za-z0-9_-]+-\d|^\/(en|ja)\/jobs\/hw-/.test(a.getAttribute('href') || '')) gtag('event', 'job_detail_click', { transport_type: 'beacon' });
+  }, true);
+  var sh = document.querySelector('button[data-share]');
+  if (sh && navigator.share) {
+    sh.hidden = false;
+    sh.addEventListener('click', function () {
+      navigator.share({ title: sh.getAttribute('data-title'), url: sh.getAttribute('data-url') }).then(function () {
+        if (window.gtag) gtag('event', 'share', { method: 'native', item_id: location.pathname });
+      }).catch(function () {});
+    });
+  }
   var btn = document.querySelector('button[data-copy]');
   if (btn && navigator.clipboard && navigator.clipboard.writeText) {
     var field = document.querySelector('[data-copy-field]');
@@ -194,4 +215,10 @@
       });
     });
   }
+})();
+
+// Printable poster page (/poster/): the print button
+(function () {
+  var b = document.querySelector('button[data-print]');
+  if (b) b.addEventListener('click', function () { window.print(); });
 })();

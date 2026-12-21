@@ -20,6 +20,11 @@ Tahun ini TIC juga mengadakan kelas di Kurobe (sampai 15 November) dan Nanto (sa
 1. Kementerian Pendidikan (MEXT) punya situs gratis "Tsunagaru Hirogaru Nihongo de no Kurashi" (Tsunahiro), dengan video situasi sehari-hari.
 2. Anda bisa belajar di rumah setelah kerja, sesuai kecepatan sendiri.
 
+## Apakah ada sekolah bahasa Jepang di Toyama?
+1. Sekolah bahasa Jepang yang diakui Kementerian Pendidikan Jepang direncanakan buka di Uozu pada April 2027. Ini akan menjadi sekolah resmi pertama di Prefektur Toyama.
+2. Sekolah ini berencana menerima sekitar 100 siswa, terutama dari Asia, dan membantu lulusan mendapat pekerjaan di Toyama.
+3. Cara mendaftar belum diumumkan. Lihat [artikel berita kami](/id/news/2026-11-25-uozu-japanese-school/).
+
 ## Bagaimana memilih kelas?
 1. Pilih dulu berdasarkan hari dan tempat. Kelas yang bisa Anda datangi setiap minggu adalah kelas terbaik.
 2. Jika kerja shift, kelas online atau situs gratis mungkin lebih mudah.

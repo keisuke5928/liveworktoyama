@@ -1,5 +1,5 @@
-title: Mengemudi di Jepang: SIM dan aturan lalu lintas
-description: SIM apa yang Anda perlukan untuk mengemudi di Toyama, cara mengganti SIM luar negeri ke SIM Jepang, aturan lalu lintas utama, dan poin pelanggaran.
+title: Bagaimana mendapat SIM Jepang? Mengganti SIM luar negeri dan aturan lalu lintas
+description: Cara mengemudi secara legal di Jepang bagi orang asing: SIM internasional, mengganti SIM luar negeri ke SIM Jepang (gaimen kirikae), aturan lalu lintas utama, poin pelanggaran, dan tempat mengurusnya di Toyama.
 ---
 Di Toyama, banyak pekerjaan dan keperluan sehari-hari membutuhkan mobil. Mengemudi tanpa SIM yang sah adalah kejahatan, jadi periksa SIM Anda lebih dulu.
 
@@ -13,7 +13,7 @@ Di Toyama, banyak pekerjaan dan keperluan sehari-hari membutuhkan mobil. Mengemu
 ## Bagaimana cara mendapat SIM Jepang?
 1. Ganti SIM luar negeri menjadi SIM Jepang (gaimen kirikae). Ajukan di pusat SIM kepolisian prefektur.
 2. Anda harus sudah tinggal di negara yang menerbitkan SIM paling sedikit 3 bulan setelah mendapatkannya.
-3. Jika pengetahuan dan keterampilan Anda dinilai cukup, Anda dibebaskan dari ujian teori dan praktik.
+3. SIM dari beberapa negara/wilayah (misalnya Korea, Taiwan, Inggris, Jerman, Prancis) dibebaskan dari ujian teori dan praktik. Yang lain harus mengikuti keduanya.
 4. Atau ikut ujian di Jepang. Jika lulus kursus di sekolah mengemudi yang ditunjuk, Anda dibebaskan dari ujian praktik.
 5. Tanyakan ke pusat SIM dokumen apa saja yang perlu dibawa.
 
@@ -34,12 +34,15 @@ Di Toyama, banyak pekerjaan dan keperluan sehari-hari membutuhkan mobil. Mengemu
 ## Bagaimana cara mengganti SIM di Toyama?
 1. Ajukan di Pusat Pendidikan Pengemudi Prefektur Toyama, 62-1 Takashima, Kota Toyama. Hanya dengan janji.
 2. Untuk membuat janji, telepon 076-441-2211 (ekstensi 731-243), Senin–Jumat 14:00–17:00.
-3. Penerimaan sesuai janji: Senin–Kamis 8:30–9:00 dan 13:00–13:30, Jumat 8:30–9:00 (libur hari libur nasional dan 29 Desember–3 Januari).
-4. Bawa paspor (termasuk paspor lama), kartu izin tinggal, dan satu lembar asli surat keterangan penduduk (juminhyo) yang mencantumkan kewarganegaraan, status tinggal, dan masa tinggal. Nomor My Number akan dihitamkan jika tertulis.
+3. Penerimaan sesuai janji: Senin–Kamis 8:30–9:00 dan 13:00–13:30 (libur hari libur nasional dan 29 Desember–3 Januari).
+4. Bawa paspor (termasuk paspor lama), kartu izin tinggal, dan satu lembar asli surat keterangan penduduk (juminhyo) yang mencantumkan kewarganegaraan, status tinggal, dan masa tinggal. Ambil yang tidak mencantumkan nomor My Number, bukan fotokopi.
 5. Bawa SIM luar negeri Anda. SIM internasional tidak bisa diganti menjadi SIM Jepang.
 6. Perlu terjemahan bahasa Jepang dari SIM yang dibuat oleh instansi penerbit, kedutaan/konsulat, atau JAF (Japan Automobile Federation).
 7. Anda harus membuktikan tinggal di negara itu paling sedikit 3 bulan setelah mendapat SIM, misalnya dengan cap di paspor.
 8. Jika tidak bisa berbahasa Jepang, datanglah bersama penerjemah. Tanpa penerjemah prosesnya bisa lebih lama.
+9. Sejak Oktober 2025, ujian teori berisi 50 soal tertulis dan harus benar minimal 45. Ujian praktik juga ditambah (misalnya start di tanjakan). Pengunjung jangka pendek tanpa juminhyo pada dasarnya tidak bisa mengganti.
+10. Pemegang SIM Indonesia perlu membawa driving record. Banyak pendaftar sehingga harus menunggu lama, reservasi lebih awal.
 +++ links
 - [Buku panduan hidup dan bekerja, Bab 9 Lalu lintas (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Mengganti SIM luar negeri ke SIM Jepang (Kepolisian Prefektur Toyama, bahasa Inggris)](https://police.pref.toyama.jp/6117/untenmenkyo/menkyoshou/kj00011420.html)
+- [Mengganti SIM luar negeri ke SIM Jepang (Kepolisian Prefektur Toyama, bahasa Jepang, lebih sering diperbarui)](https://police.pref.toyama.jp/6117/untenmenkyo/menkyoshou/kj00011419.html)

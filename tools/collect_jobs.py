@@ -233,8 +233,7 @@ def norm_url(u):
 def hellowork_site(no):
     """Read the 'homepage' field of a public Hello Work job listing."""
     req = urllib.request.Request(HW_URL.format(no=no.replace("-", "")), headers={
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-        "Accept-Language": "ja"})
+        "User-Agent": UA, "Accept-Language": "ja"})
     with urllib.request.urlopen(req, timeout=40) as r:
         page = r.read().decode("utf-8", "ignore")
     m = re.search(r'id="ID_hp"[^>]*>(.*?)</', page, re.S)

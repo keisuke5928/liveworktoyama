@@ -30,11 +30,11 @@
   "japanese": "unknown",
   "housing": "none",
   "foreign_welcome": {
-    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings",
-    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います",
-    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類",
-    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work)",
-    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work)"
+    "en": "Listed in the \"actively hiring foreign nationals\" category on JobsGo, which shows Hello Work postings (as of Dec 14, 2026)",
+    "ja": "ジョブズゴー（ハローワーク求人を掲載）で「外国人積極採用」の求人に分類（2026年12月14日時点）",
+    "easy": "ジョブズゴー（ハローワークの しごと）で「がいこくじん せっきょく さいよう」に はいって います（2026ねん12がつ14にち）",
+    "vi": "Được xếp vào mục \"tích cực tuyển người nước ngoài\" trên JobsGo (trang đăng tin của Hello Work) (tính đến 14/12/2026)",
+    "id": "Masuk kategori \"aktif merekrut warga asing\" di JobsGo (situs yang memuat lowongan Hello Work) (per 14 Des 2026)"
   },
   "summary": {
     "en": "Care work at day service centers for older people that focus on massage-type equipment and exercise. Full-time and part-time jobs. Full-time staff also drive users to and from home.",
@@ -44,16 +44,16 @@
     "id": "Perawatan di pusat layanan harian lansia yang berfokus pada alat pijat dan olahraga. Ada pekerjaan penuh waktu dan paruh waktu. Staf penuh waktu juga mengantar-jemput pengguna."
   },
   "students_ok": false,
-  "source_url": "https://www.jobs-go.jp/jobs/detail/16010-24268561",
+  "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024268561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
   "source_name": {
-    "en": "JobsGo (Hello Work posting 16010-24268561)",
-    "ja": "ジョブズゴー（ハローワーク求人 16010-24268561）",
-    "easy": "ジョブズゴー（ハローワーク 16010-24268561）",
-    "vi": "JobsGo (tin Hello Work 16010-24268561)",
-    "id": "JobsGo (lowongan Hello Work 16010-24268561)"
+    "en": "Hello Work Internet Service (posting 16010-24268561)",
+    "ja": "ハローワークインターネットサービス（求人番号 16010-24268561）",
+    "easy": "ハローワーク（16010-24268561）",
+    "vi": "Hello Work Internet Service (mã 16010-24268561)",
+    "id": "Hello Work Internet Service (no. 16010-24268561)"
   },
   "first_listed": "2026-11-26",
-  "checked": "2026-11-26",
+  "checked": "2026-12-17",
   "paid": false,
   "pay_text": {
     "en": "Full-time: from ¥220,000 a month (Sumiyoshi), ¥230,000 (Nakata), ¥240,000 (Horikawa), plus a care staff allowance from ¥40,000 (varies). Part-time: ¥1,300–1,350 an hour (+¥50 on Saturdays and holidays). +¥10,000 a month with the Certified Care Worker license.",
@@ -73,5 +73,12 @@
   "official_name": {
     "en": "Village Field recruitment page",
     "ja": "ビレッジ・フィールド 採用情報"
+  },
+  "why": {
+    "en": "The company's own recruitment page shows a lot: pay by location, the daily schedule, how bathing help works, and part-time options. You can picture the job before you apply.",
+    "easy": "かいしゃの さいようの ページに、きゅうりょう、1にちの ながれ、パートの はたらきかたが くわしく かいて あります。",
+    "ja": "企業の採用ページに、拠点ごとの給与、1日の流れ、入浴介助のやり方、パートの働き方まで詳しく書かれていて、応募の前に仕事をイメージしやすい求人です。",
+    "vi": "Trang tuyển dụng của công ty ghi rất chi tiết: lương theo từng cơ sở, lịch trình trong ngày, cách hỗ trợ tắm, và lựa chọn bán thời gian. Bạn có thể hình dung công việc trước khi ứng tuyển.",
+    "id": "Halaman rekrutmen perusahaan menjelaskan banyak hal: gaji per lokasi, jadwal harian, cara membantu mandi, dan pilihan paruh waktu. Anda bisa membayangkan pekerjaannya sebelum melamar."
   }
 }

@@ -23,6 +23,7 @@ Pushing to `main` builds and publishes to GitHub Pages (`.github/workflows/pages
 | News article | `content/news/<date>-<slug>/meta.json` + `en.md` `easy.md` `ja.md` `vi.md` `id.md` |
 | Life guide | `content/guides/<slug>/meta.json` + one `.md` per language |
 | Business / partners / about (Japanese) | `content/pages-ja/*.html` |
+| Ads (sponsor slot under guides and news) and partner perks (`/<lang>/perks/`) | `content/sponsors.json` |
 | Design (CSS, JS, icons, images) | `static/` |
 | Template images (news, OGP, logo) | `node tools/make-images.mjs` |
 
@@ -43,3 +44,10 @@ Markdown supported: `## heading`, `1.` lists, `-` lists, paragraphs, `**bold**`,
 Guide headings should be questions (they become FAQ structured data).
 
 Generated automatically: title/description, canonical, hreflang, OGP, JSON-LD (NewsArticle, Article, FAQPage, Organization, WebSite, BreadcrumbList), `sitemap.xml`, `robots.txt`, `llms.txt`, `CNAME`, `404.html`.
+
+## Home hero photo, share images and contact cards (2026-12-18)
+
+1. Hero photo slot: put a 1080×500 photo at `static/img/hero/home.jpg` (and `home.webp`). Without it the home page uses the owner's photo `home-hero-uchikawa`.
+2. Share images with titles: `node tools/make_og.mjs` (only missing ones; `--force` after a title changes) → `static/img/og/<lang>/`.
+3. Contact cards: `pip install segno && python3 tools/make_cards.py` → `static/cards/*.pdf`.
+4. Help pages: `content/help/topics.json` (7 topics × 5 languages) and `content/help/phones.json` (numbers).

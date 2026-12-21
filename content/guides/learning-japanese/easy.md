@@ -16,7 +16,14 @@ description: とやまけんの にほんご きょうしつと、むりょう�
 
 ## むりょうで べんきょう できますか？
 1. もんぶかがくしょうの「つなひろ」で、どうがを みて べんきょう できます。むりょう です。
+
+## とやまに にほんごの がっこうは ありますか？
+1. 2027ねん 4がつに、うおづしに にほんごの がっこうが できる よてい です。
+2. くにが みとめた がっこうで、とやまけんで はじめて です。100にんぐらいが べんきょう できます。
+3. もうしこみの しかたは、まだ わかりません。[ニュース](/easy/news/2026-11-25-uozu-japanese-school/)を みて ください。
+
 +++ links
 - [とやまけんの にほんご きょうしつ（TIC）](https://www.tic-toyama.or.jp/life/school.html)
 - [TIC にほんご きょうしつ 2026](https://www.tic-toyama.or.jp/topics/Japanese%20Language%20Class%20Toyama.html)
 - [つなひろ（もんぶかがくしょう）](https://tsunagarujp.mext.go.jp/)
+

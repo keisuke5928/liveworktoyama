@@ -30,6 +30,9 @@ description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: gọi
 2. Ngày thường 19:00 đến 9:00 sáng hôm sau; thứ Bảy 13:00 đến 9:00; Chủ nhật, ngày lễ 9:00 đến 9:00.
 3. Không chẩn đoán qua điện thoại. Nếu trẻ bệnh nặng, hãy gọi 119.
 
+## Người lớn bị ốm ban đêm hoặc ngày nghỉ thì gọi ai?
+1. Tư vấn y tế khẩn cấp qua điện thoại (từ 15 tuổi): #7119 hoặc 076-444-4099 (tiếng Nhật). Y tá cho biết có cần xe cấp cứu hay đi bệnh viện ngay không. Ngày thường 19:00–9:00, thứ Bảy 13:00–9:00, Chủ nhật, ngày lễ và Tết dương lịch: 24 giờ.
+
 ## Làm sao tìm bệnh viện nói được tiếng của mình?
 1. Trang Medical Information Net của nhà nước giúp tìm bệnh viện, nhà thuốc theo ngôn ngữ và giờ khám ban đêm, ngày nghỉ.
 2. Nếu cần phiên dịch, Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (ngày thường, 076-441-6330) có thể giúp, kể cả gọi ba bên với bệnh viện. Nhân viên trung tâm nói được tiếng Việt.
@@ -38,5 +41,6 @@ description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: gọi
 - [Trung tâm cấp cứu Hội Y khoa TP. Toyama (giờ khám)](https://www.toyamashi-med.or.jp/emergency/)
 - [Trung tâm cấp cứu TP. Takaoka (giờ khám)](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
 - [Đường dây tư vấn y tế trẻ em #8000 (tỉnh Toyama)](https://www.pref.toyama.jp/1204/kurashi/soudanshisetsu/madoguchi/kenkouiryou/kj00018760.html)
+- [Tư vấn y tế khẩn cấp #7119 (thành phố Imizu)](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [Medical Information Net, tỉnh Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

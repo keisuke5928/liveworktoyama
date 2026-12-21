@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "category": "outings",
+  "region": "toyama_city",
+  "image": "/img/news/2026-12-04-toyama-glass-art-museum.png",
+  "scene": "town",
+  "photo": "toyama-kirari-exterior",
+  "og_title": [
+    "Toyama Glass Art Museum:",
+    "warm art by tram"
+  ],
+  "og_sub": "ガラス びじゅつかん",
+  "easy_summary": "とやまし ガラス びじゅつかんは、とやまえきから でんしゃで 12ふん。じょうせつてんは 200えん、こうこうせい いかは むりょう。なかは あたたかいので、ゆきの ひにも いけます。",
+  "sources": [
+    {
+      "name": {
+        "en": "Toyama Glass Art Museum (official site)",
+        "ja": "富山市ガラス美術館（公式サイト）",
+        "easy": "とやまし ガラス びじゅつかん",
+        "vi": "Bảo tàng Nghệ thuật Thủy tinh Toyama (trang chính thức)",
+        "id": "Museum Seni Kaca Toyama (situs resmi)"
+      },
+      "date": "2026-12-04",
+      "note": {
+        "en": "Visitor information: hours, closed days, fees, access, notes (checked 2026-12-04)",
+        "ja": "ご利用案内：開館時間・休館日・観覧料・アクセス・注意事項（2026年12月4日確認）",
+        "easy": "じかん・やすみ・おかね・いきかた",
+        "vi": "Thông tin tham quan: giờ mở cửa, ngày nghỉ, phí, đường đi (kiểm tra 4/12/2026)",
+        "id": "Info pengunjung: jam buka, hari tutup, biaya, akses (dicek 4/12/2026)"
+      },
+      "url": "https://toyama-glass-art-museum.jp/visitor/"
+    },
+    {
+      "name": {
+        "en": "Toyama Glass Art Museum: collection",
+        "ja": "富山市ガラス美術館：コレクション",
+        "easy": "ガラス びじゅつかんの さくひん",
+        "vi": "Bảo tàng: bộ sưu tập",
+        "id": "Museum: koleksi"
+      },
+      "date": "2026-12-04",
+      "note": {
+        "en": "Glass Art Garden and Glass Art Passage",
+        "ja": "グラス・アート・ガーデン、グラス・アート・パサージュ",
+        "easy": "グラス・アート・ガーデン",
+        "vi": "Glass Art Garden và Glass Art Passage",
+        "id": "Glass Art Garden dan Glass Art Passage"
+      },
+      "url": "https://toyama-glass-art-museum.jp/collection/"
+    },
+    {
+      "name": {
+        "en": "Toyama Chiho Railroad",
+        "ja": "富山地方鉄道",
+        "easy": "ちてつ",
+        "vi": "Đường sắt Toyama Chiho",
+        "id": "Toyama Chiho Railroad"
+      },
+      "date": "2026-12-04",
+      "note": {
+        "en": "City tram fare: adults 240 yen (flat)",
+        "ja": "市内電車の運賃：大人240円（均一）",
+        "easy": "しないでんしゃ：おとな 240えん",
+        "vi": "Giá vé tàu điện nội thành: người lớn 240 yên (đồng giá)",
+        "id": "Tarif trem kota: dewasa 240 yen (sama rata)"
+      },
+      "url": "https://www.chitetsu.co.jp/?page_id=656"
+    }
+  ],
+  "related": [
+    "winter-clothes-and-heating",
+    "help-in-your-language"
+  ],
+  "at_a_glance": {
+    "cost": {
+      "en": "Permanent collection and Glass Art Garden: adults and university students 200 yen. High school students and younger: free. Special exhibitions have their own fee.",
+      "ja": "常設展（グラス・アート・ガーデンを含む）：一般・大学生200円。高校生以下は無料。企画展は別料金",
+      "easy": "じょうせつてん：おとな 200えん。こうこうせい いかは むりょう",
+      "vi": "Triển lãm thường trực: người lớn, sinh viên 200 yên. Học sinh cấp 3 trở xuống miễn phí. Triển lãm đặc biệt có phí riêng.",
+      "id": "Koleksi tetap: dewasa dan mahasiswa 200 yen. SMA ke bawah gratis. Pameran khusus ada biaya sendiri."
+    },
+    "hours": {
+      "en": "9:30 to 18:00 (last entry 17:30). Cafe 10:00 to 18:00.",
+      "ja": "9時30分〜18時（入場は17時30分まで）。カフェは10時〜18時",
+      "easy": "9じ30ぷん〜18じ",
+      "vi": "9:30–18:00 (vào trước 17:30). Quán cà phê 10:00–18:00.",
+      "id": "9.30–18.00 (masuk terakhir 17.30). Kafe 10.00–18.00."
+    },
+    "closed": {
+      "en": "1st and 3rd Wednesday of each month, New Year holidays. Check the official calendar.",
+      "ja": "第1・3水曜日、年末年始。公式サイトのカレンダーで確認を",
+      "easy": "だい1・だい3 すいようび、ねんまつ ねんし",
+      "vi": "Thứ Tư tuần 1 và 3 mỗi tháng, dịp năm mới. Xem lịch chính thức.",
+      "id": "Rabu minggu ke-1 dan ke-3, libur Tahun Baru. Cek kalender resmi."
+    },
+    "access": {
+      "en": "From Toyama Station, city tram to \"Nishicho\" (1 min walk) or \"Grand Plaza-mae\" (2 min walk), about 12 minutes.",
+      "ja": "富山駅から市内電車で「西町」（徒歩1分）または「グランドプラザ前」（徒歩2分）、約12分",
+      "easy": "とやまえきから でんしゃで「にしちょう」か「グランドプラザまえ」。12ふん",
+      "vi": "Từ ga Toyama đi tàu điện đến \"Nishicho\" (đi bộ 1 phút) hoặc \"Grand Plaza-mae\" (2 phút), khoảng 12 phút.",
+      "id": "Dari Stasiun Toyama naik trem ke \"Nishicho\" (jalan 1 menit) atau \"Grand Plaza-mae\" (2 menit), sekitar 12 menit."
+    },
+    "fare": {
+      "en": "City tram: adults 240 yen each way.",
+      "ja": "市内電車：大人240円（片道）",
+      "easy": "でんしゃ：おとな 240えん",
+      "vi": "Tàu điện: người lớn 240 yên mỗi chiều.",
+      "id": "Trem: dewasa 240 yen sekali jalan."
+    },
+    "food": {
+      "en": "There is a cafe in the building. We could not confirm halal or vegetarian food in official information.",
+      "ja": "建物内にカフェあり。ハラル・ベジタリアン対応は公式情報では確認できませんでした",
+      "easy": "カフェが あります。ハラルは わかりませんでした",
+      "vi": "Có quán cà phê trong tòa nhà. Chưa xác nhận được món halal hay chay.",
+      "id": "Ada kafe di gedung. Makanan halal atau vegetarian belum bisa dipastikan."
+    },
+    "winter": {
+      "en": "All indoors. No museum parking, so the tram is easier in snow.",
+      "ja": "すべて屋内。駐車場がないので、雪の日は市内電車が便利",
+      "easy": "なかは あたたかい。ゆきの ひは でんしゃで",
+      "vi": "Hoàn toàn trong nhà. Không có bãi đỗ xe, ngày tuyết nên đi tàu điện.",
+      "id": "Semua di dalam ruangan. Tidak ada parkir, saat salju lebih mudah naik trem."
+    },
+    "contact": "076-461-3100 (Toyama Glass Art Museum / 富山市ガラス美術館)"
+  },
+  "tourist_attraction": {
+    "name": {
+      "en": "Toyama Glass Art Museum (TOYAMA Kirari)",
+      "ja": "富山市ガラス美術館（TOYAMAキラリ）",
+      "easy": "とやまし ガラス びじゅつかん",
+      "vi": "Bảo tàng Nghệ thuật Thủy tinh Toyama",
+      "id": "Museum Seni Kaca Toyama"
+    },
+    "address": "富山県富山市西町5番1号",
+    "isAccessibleForFree": false
+  }
+}

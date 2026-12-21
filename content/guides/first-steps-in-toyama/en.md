@@ -17,6 +17,11 @@ Go to the city, town or village office for your new address. If you are a mid- t
 ## Where can I learn Japanese or get help with daily life?
 - **Japanese classes.** Look for a class you can get to and confirm the schedule and cost with the organizer. You can also study online. [Japanese classes and study materials](/en/guides/learning-japanese/)
 - **Help in your language.** Call the Toyama One-Stop Consultation Center for Foreign Residents at [076-441-6330](tel:0764416330), Monday to Friday, 9:00–17:00, except public holidays. Tell them what language you need and what you want help with. [Where to get help in your language](/en/guides/help-in-your-language/)
+## How do I get around Toyama City without a car?
+In Toyama City, the city tram (市内電車) is the easiest way to get around without a car.
+
+- **Fare.** One ride is 240 yen for adults and 120 yen for children. Get on at the middle or back door and pay at the front when you get off. The tram gives no change, so carry coins or a 1,000 yen note.
+- **Day pass.** If you ride 3 times or more in one day, buy the City Tram 1-Day Free Ticket (650 yen for adults). You can buy it on the tram. [How to use the tram day pass](/en/news/2026-12-13-toyama-tram-day-pass/)
 +++ links
 - [Toyama City: moving procedures and documents if you live in Toyama City](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
 - [Toyama International Center: living guide and municipal contacts](https://www.tic-toyama.or.jp/life/living_guide.html)
@@ -24,3 +29,4 @@ Go to the city, town or village office for your new address. If you are a mid- t
 - [Toyama International Center: Japanese classes in Toyama](https://www.tic-toyama.or.jp/life/school.html)
 - [Toyama International Center: consultation for foreign residents](https://www.tic-toyama.or.jp/life/consultation.html)
 - [Education ministry: multilingual videos about life at a Japanese school](https://casta-net.mext.go.jp/multilingual-contents/videos-for-learners)
+- [Toyama Chiho Railway: how to ride the city tram](https://www.chitetsu.co.jp/?page_id=25341)

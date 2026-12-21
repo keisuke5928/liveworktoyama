@@ -40,6 +40,17 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Check mobile, desktop and dark-mode UI
         run: node tools/ui_check.mjs
+      - name: Screenshots of the top page for review (pull requests only)
+        if: github.event_name == 'pull_request' && always()
+        continue-on-error: true
+        run: node tools/screenshot_home.mjs _shots --log
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: github.event_name == 'pull_request' && always()
+        continue-on-error: true
+        with:
+          name: home-screenshots
+          path: _shots
+          retention-days: 14
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
@@ -59,3 +70,7 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Tell search engines about new and changed pages (IndexNow)
+        continue-on-error: true
+        run: sleep 60 && python3 tools/indexnow.py --days 2

@@ -1,4 +1,4 @@
-title: Upah minimum Toyama sekarang 1.119 yen per jam
+title: UMR Toyama 2026: upah minimum Prefektur Toyama sekarang 1.119 yen per jam
 description: Sejak 1 Oktober 2026, upah minimum Prefektur Toyama naik 57 yen menjadi 1.119 yen per jam. Cara mengecek gaji Anda dan tempat konsultasi gratis jika gaji lebih rendah.
 image_alt: Ilustrasi pabrik dan slip gaji di depan Pegunungan Tateyama
 ---

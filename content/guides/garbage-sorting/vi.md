@@ -1,4 +1,4 @@
-title: Phân loại rác
+title: Phân loại và bỏ rác ở Toyama thế nào?
 description: Cách phân loại và vứt rác ở Toyama: quy định của TP. Toyama và Takaoka (túi rác, giờ, tài liệu tiếng Việt), các loại rác, rác cỡ lớn và khi chuyển nhà.
 ---
 Quy định về rác là một trong những nguyên nhân lớn nhất gây mâu thuẫn với hàng xóm. Mỗi thành phố ở Toyama có quy định, túi rác và lịch riêng.

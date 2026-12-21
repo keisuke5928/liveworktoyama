@@ -30,6 +30,9 @@ description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: memangg
 2. Hari kerja 19:00 sampai 9:00 pagi; Sabtu 13:00 sampai 9:00; Minggu dan hari libur 9:00 sampai 9:00.
 3. Tidak bisa diagnosis lewat telepon. Jika anak sakit berat, hubungi 119.
 
+## Siapa yang dihubungi jika orang dewasa sakit malam hari atau hari libur?
+1. Konsultasi medis darurat lewat telepon (15 tahun ke atas): #7119 atau 076-444-4099 (bahasa Jepang). Perawat memberi tahu apakah perlu ambulans atau ke rumah sakit sekarang. Hari kerja 19.00–09.00, Sabtu 13.00–09.00, Minggu, hari libur, dan Tahun Baru: 24 jam.
+
 ## Bagaimana mencari rumah sakit yang bisa berbahasa saya?
 1. Situs Medical Information Net bisa mencari rumah sakit dan apotek berdasarkan bahasa dan layanan malam atau hari libur.
 2. Jika perlu penerjemah, Pusat Dukungan Warga Asing Prefektur Toyama (hari kerja, 076-441-6330) bisa membantu, termasuk telepon bertiga dengan rumah sakit. Ada penerjemah bahasa Indonesia.
@@ -38,5 +41,6 @@ description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: memangg
 - [Pusat Gawat Darurat Asosiasi Dokter Kota Toyama (jam buka)](https://www.toyamashi-med.or.jp/emergency/)
 - [Pusat Gawat Darurat Kota Takaoka (jam buka)](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
 - [Layanan telepon kesehatan anak #8000 (Prefektur Toyama)](https://www.pref.toyama.jp/1204/kurashi/soudanshisetsu/madoguchi/kenkouiryou/kj00018760.html)
+- [Konsultasi medis darurat #7119 (Kota Imizu)](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [Medical Information Net, Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
