@@ -288,6 +288,11 @@ if my.exists():
         if key in ("facebook", "instagram", "line", "whatsapp") and isinstance(url, str) and url.startswith("http"):
             if f'data-cta="follow_{key}"' not in my_html:
                 problems.append(f"my/index.html: missing follow_{key} button")
+    for need in ('class="sect share"', 'data-share-net="facebook"', 'data-cta="share_facebook"',
+                 'data-share-net="line"', 'data-cta="share_line"', 'data-cta="share_copy"',
+                 'data-cta="share_native"', 'ဤစာမျက်နှာကို မျှဝေရန်'):
+        if need not in my_html:
+            problems.append(f"my/index.html: missing {need}")
 
 partners = SITE / "partners" / "index.html"
 if partners.exists():
@@ -495,11 +500,14 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: video must be _reels/fal/{slug}.mp4")
         prompt = str(cfg.get("prompt") or "")
         prompt_l = prompt.lower()
-        if slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth"):
+        if slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
+                    "owning-a-car", "my-number-card"):
             if "no people" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no people")
             if "no readable" not in prompt_l and "no text" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no readable writing or no text")
+            if "no logo" not in prompt_l:
+                problems.append(f"reels/{f.name}: AI prompt must say no logos")
         hook = cfg.get("hook")
         if not isinstance(hook, list) or not (1 <= len(hook) <= 2) or not all(isinstance(x, str) and x.strip() for x in hook):
             problems.append(f"reels/{f.name}: hook must be 1 or 2 non-empty lines")
@@ -515,7 +523,8 @@ if reels_dir.exists():
                 elif len(str(p.get("en"))) > 110:
                     problems.append(f"reels/{f.name}: point {i} en is too long for the reel card")
 
-for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth"):
+for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
+             "owning-a-car", "my-number-card"):
     if not (ROOT / "content" / "reels" / f"{slug}.json").exists():
         problems.append(f"reels/{slug}.json: missing")
 
@@ -532,7 +541,7 @@ for lang in LANGS:
                 if need not in html:
                     problems.append(f"{rel}: missing {need}")
     for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads",
-                 "nursery-and-school", "pregnancy-and-birth"):
+                 "nursery-and-school", "pregnancy-and-birth", "owning-a-car", "my-number-card"):
         page = SITE / lang / "guides" / slug / "index.html"
         if not page.exists():
             problems.append(f"/{lang}/guides/{slug}/: missing")
@@ -579,7 +588,7 @@ for lang in LANGS:
             if f'data-cta="guides_now_{slug.replace("-", "_")}"' not in html:
                 problems.append(f"{lang}/guides/index.html: missing now-guide {slug}")
 
-# SNS share cards: required OGP on home, life guides, /my/, /partners/ and business columns
+# SNS share cards: required OGP on home, life guides, /jobs/, /perks/, /my/, /partners/ and business columns
 OG_TITLE_MAX = 110
 OG_DESC_MAX = 220
 OG_GENERIC = ("/img/og-default.png", "/img/og-guides.png")
@@ -594,6 +603,13 @@ def _meta(html, *, prop=None, name=None):
 og_targets = []
 for lang in LANGS:
     og_targets.append(SITE / lang / "index.html")
+    og_targets.append(SITE / lang / "jobs" / "index.html")
+    og_targets.append(SITE / lang / "perks" / "index.html")
+    og_targets.append(SITE / lang / "students" / "index.html")
+    og_targets.append(SITE / lang / "guides" / "index.html")
+    og_targets.append(SITE / lang / "news" / "index.html")
+    for slug in ("owning-a-car", "my-number-card"):
+        og_targets.append(SITE / lang / "guides" / slug / "index.html")
     guides_root = SITE / lang / "guides"
     if guides_root.exists():
         og_targets.extend(sorted(p for p in guides_root.glob("*/index.html")))
@@ -617,6 +633,9 @@ for page in og_targets:
         "og:url": _meta(html, prop="og:url"),
         "og:type": _meta(html, prop="og:type"),
         "twitter:card": _meta(html, name="twitter:card"),
+        "twitter:title": _meta(html, name="twitter:title"),
+        "twitter:description": _meta(html, name="twitter:description"),
+        "twitter:image": _meta(html, name="twitter:image"),
     }
     for key, value in vals.items():
         if not value:
@@ -625,6 +644,16 @@ for page in og_targets:
         problems.append(f"{rel}: og:title is too long ({len(vals['og:title'])} > {OG_TITLE_MAX})")
     if vals["og:description"] and len(vals["og:description"]) > OG_DESC_MAX:
         problems.append(f"{rel}: og:description is too long ({len(vals['og:description'])} > {OG_DESC_MAX})")
+    if vals["twitter:title"] and len(vals["twitter:title"]) > OG_TITLE_MAX:
+        problems.append(f"{rel}: twitter:title is too long ({len(vals['twitter:title'])} > {OG_TITLE_MAX})")
+    if vals["twitter:description"] and len(vals["twitter:description"]) > OG_DESC_MAX:
+        problems.append(f"{rel}: twitter:description is too long ({len(vals['twitter:description'])} > {OG_DESC_MAX})")
+    if vals["twitter:title"] and vals["og:title"] and vals["twitter:title"] != vals["og:title"]:
+        problems.append(f"{rel}: twitter:title must match og:title")
+    if vals["twitter:description"] and vals["og:description"] and vals["twitter:description"] != vals["og:description"]:
+        problems.append(f"{rel}: twitter:description must match og:description")
+    if vals["twitter:image"] and vals["og:image"] and vals["twitter:image"] != vals["og:image"]:
+        problems.append(f"{rel}: twitter:image must match og:image")
     if vals["og:title"].endswith(" | Live & Work Toyama"):
         problems.append(f"{rel}: og:title should not repeat the site name")
     img = vals["og:image"]

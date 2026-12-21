@@ -1,0 +1,27 @@
+{
+ "guide": "owning-a-car",
+ "video": "_reels/fal/owning-a-car.mp4",
+ "ai": true,
+ "emoji": "🚗",
+ "prompt": "A closed car key fob and a pair of unused winter tires stacked beside a quiet Japanese apartment parking space, light snow on the ground, distant snowy mountains, no people, no hands, no readable writing, no logos, no license plates, no signs",
+ "hook": [
+  "Own a car",
+  "in Toyama?"
+ ],
+ "hook_easy": "とやまで くるまを もつには？",
+ "points": [
+  {
+   "en": "First: check the shaken expiry and that compulsory insurance is valid.",
+   "easy": "まず：しゃけんしょうの きげんと、じばいせきほけんが きれて いないかを みます。"
+  },
+  {
+   "en": "Private passenger cars: first shaken lasts 3 years, then every 2 years.",
+   "easy": "じかようの じょうようしゃは、はじめの しゃけんが 3ねん、そのあとは 2ねんごとです。"
+  },
+  {
+   "en": "Automobile tax notice comes in early May. Pay by the end of May.",
+   "easy": "じどうしゃぜいの かみは 5がつ はじめごろ きます。5がつの おわりまでに はらいます。"
+  }
+ ],
+ "cta": "Full guide: shaken, insurance, tax, parking certificate"
+}

@@ -32,7 +32,7 @@ const pages = [];
 for (const l of LANGS) {
   pages.push(`/${l}/`, `/${l}/news/`, `/${l}/guides/`, `/${l}/jobs/`, `/${l}/jobs/search/`, `/${l}/search/`, `/${l}/students/`, `/${l}/employers/`);
   const n = pick(`${l}/news`); if (n) pages.push(`/${l}/news/${n}/`);
-  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'pension-lump-sum', 'moving-out', 'nursery-and-school', 'pregnancy-and-birth']) pages.push(`/${l}/guides/${g}/`);
+  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'pension-lump-sum', 'moving-out', 'nursery-and-school', 'pregnancy-and-birth', 'owning-a-car', 'my-number-card']) pages.push(`/${l}/guides/${g}/`);
   pages.push(`/${l}/towns/toyama-city/`);
 }
 pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/',
@@ -688,7 +688,7 @@ try {
       } },
     });
   });
-  await guideSharePage.goto(BASE + '/en/guides/tet-2027-in-toyama/');
+  await guideSharePage.goto(BASE + '/en/guides/owning-a-car/');
   const heading = await guideSharePage.locator('#h-share').textContent();
   const copy = guideSharePage.locator('[data-copy]');
   const field = guideSharePage.locator('#article-url');
@@ -1180,6 +1180,12 @@ try {
     problems.push('mobile header: the menu must show student and business links without JavaScript');
   }
   await keyboardPage.goto(BASE + '/my/');
+  if (await keyboardPage.locator('#h-share').textContent() !== 'ဤစာမျက်နှာကို မျှဝေရန်' ||
+      !await keyboardPage.locator('a[data-cta="share_facebook"]').count() ||
+      !await keyboardPage.locator('a[data-cta="share_line"]').count() ||
+      !await keyboardPage.locator('[data-cta="share_copy"]').count()) {
+    problems.push('myanmar page: share, LINE and copy-link buttons must be present');
+  }
   const burmeseHelp = keyboardPage.locator('footer a[href="#phone"]');
   await Promise.all([
     keyboardPage.waitForURL(url => url.hash === '#phone', { timeout: 5000 }),

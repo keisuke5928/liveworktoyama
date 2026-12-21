@@ -479,14 +479,15 @@ def share_block(lang, path, title, kind="article"):
     return (
         f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(t(lang, heading))}</h2>'
         f'<p class="share-lead">{esc(t(lang, lead))}</p><div class="btns">'
+        + f'<button class="btn sm" type="button" data-share data-cta="share_native" data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
+        f'<button class="btn sm" type="button" data-copy data-cta="share_copy" data-done="{esc(t(lang, "copied"))}" '
+        f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button>'
         + a("facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}", "Facebook")
         + a("messenger", f"fb-messenger://share/?link={u}", "Messenger", True)
         + a("whatsapp", f"https://wa.me/?text={share_text}", "WhatsApp")
         + a("line", f"https://social-plugins.line.me/lineit/share?url={u}", "LINE")
         + a("viber", f"viber://forward?text={share_text}", "Viber", True)
-        + f'<button class="btn sm" type="button" data-share data-cta="share_native" data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
-        f'<button class="btn sm ghost" type="button" data-copy data-cta="share_copy" data-done="{esc(t(lang, "copied"))}" '
-        f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button></div>'
+        + "</div>"
         f'<p class="note" data-copy-status role="status"></p>'
         f'<div class="share-url" data-copy-field><label for="article-url">{esc(t(lang, url_label))}</label>'
         f'<input id="article-url" type="url" value="{esc(url)}" readonly></div>'
@@ -540,6 +541,37 @@ def follow_links_my():
         '<p class="note" lang="en">New life and work updates on Monday, Wednesday and Friday. Follow us. '
         "No sign-up. We do not collect your personal information.</p>"
         "</div>"
+    )
+
+
+def share_block_my():
+    """Share buttons for /my/, with Burmese labels. Same tracking as the other languages."""
+    path = "/my/"
+    title = "မြန်မာဘာသာ အရေးကြီးအချက်များ"
+    url = BASE + path
+    u = quote(url, safe="")
+    share_text = quote(f"{title} {url}")
+    a = lambda net, href, label, mobile=False: (
+        f'<a class="btn sm" href="{href}" target="_blank" rel="noopener" data-share-net="{net}" data-cta="share_{net}"'
+        f'{" data-mobile hidden" if mobile else ""}>{label}</a>'
+    )
+    return (
+        '<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">ဤစာမျက်နှာကို မျှဝေရန်</h2>'
+        '<p class="share-lead">အသုံးဝင်ပါက တိုယာမရှိ သူငယ်ချင်းထံ ပို့ပါ။ မှတ်ပုံတင်ရန် မလိုပါ။</p><div class="btns">'
+        f'<button class="btn sm" type="button" data-share data-cta="share_native" data-title="{esc(title)}" data-url="{esc(url)}" hidden>မျှဝေရန်</button>'
+        f'<button class="btn sm" type="button" data-copy data-cta="share_copy" data-done="ကူးယူပြီးပါပြီ" '
+        f'data-manual="အလိုအလျောက် ကူးယူ၍ မရပါ။ ရွေးထားသော လင့်ခ်ကို ကိုယ်တိုင် ကူးယူပါ။" hidden>လင့်ခ်ကို ကူးယူရန်</button>'
+        + a("facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}", "Facebook")
+        + a("messenger", f"fb-messenger://share/?link={u}", "Messenger", True)
+        + a("whatsapp", f"https://wa.me/?text={share_text}", "WhatsApp")
+        + a("line", f"https://social-plugins.line.me/lineit/share?url={u}", "LINE")
+        + a("viber", f"viber://forward?text={share_text}", "Viber", True)
+        + "</div>"
+        '<p class="note" data-copy-status role="status"></p>'
+        '<div class="share-url" data-copy-field><label for="article-url">စာမျက်နှာ လင့်ခ်</label>'
+        f'<input id="article-url" type="url" value="{esc(url)}" readonly></div>'
+        '<p class="note" lang="en">Share this page with a friend in Toyama. No sign-up. We do not collect your personal information.</p>'
+        "</section>"
     )
 
 
@@ -855,7 +887,8 @@ def build_perks(lang):
     # While there are no offers the page stays out of search results and the sitemap (a thin page).
     page(lang, path, t(lang, "perks_h1"), t(lang, "perks_desc"), body, section="perks",
          alternates=alts(lambda l: f"/{l}/perks/"), jsonld=[crumbs_ld(crumbs)], sitemap=bool(perks),
-         extra="" if perks else '<meta name="robots" content="noindex">')
+         extra="" if perks else '<meta name="robots" content="noindex">',
+         og_image=og_for(lang, "perks"))
 
 
 # ---------------------------------------------------------------- pages
@@ -1106,7 +1139,8 @@ def build_news_list(lang):
         "hasPart": [{"@type": "NewsArticle", "headline": news_title(n, lang), "url": f"{BASE}/{lang}/news/{n['slug']}/", "datePublished": n["date"]} for n in ordered],
     }]
     page(lang, path, t(lang, "news_h1"), t(lang, "news_lead"), body, section="news",
-         alternates=alts(lambda l: f"/{l}/news/"), jsonld=ld, slim=False, lastmod=NEWS[0]["date"] if NEWS else None)
+         alternates=alts(lambda l: f"/{l}/news/"), jsonld=ld, slim=False, lastmod=NEWS[0]["date"] if NEWS else None,
+         og_image=og_for(lang, "news"))
 
 
 def photo_credit(ph, lang):
@@ -1296,7 +1330,7 @@ def build_guides_list(lang):
         "hasPart": [{"@type": "Article", "headline": g["lang"][lang]["title"], "url": f"{BASE}/{lang}/guides/{g['slug']}/"} for g in GUIDES if lang in g["lang"]],
     }]
     page(lang, path, t(lang, "guides_h1"), t(lang, "guides_lead"), body, section="guides",
-         alternates=alts(lambda l: f"/{l}/guides/"), jsonld=ld, slim=False)
+         alternates=alts(lambda l: f"/{l}/guides/"), jsonld=ld, slim=False, og_image=og_for(lang, "guides"))
 
 
 def build_content_search(lang):
@@ -2214,7 +2248,8 @@ def build_jobs(lang):
                   for s in JOB_LIFE_GUIDES if s in GUIDE_BY_SLUG and lang in GUIDE_BY_SLUG[s]["lang"]]
     page(lang, path, t(lang, "jobs_title", n=f"{n_all:,}"), t(lang, "jobs_desc2", n=f"{n_all:,}"), body, section="jobs",
          alternates=alts(lambda l: f"/{l}/jobs/"), jsonld=[crumbs_ld(crumbs), collection_ld(t(lang, "jobs_h1"), path, lang, job_parts)],
-         slim=False, lastmod=last)
+         slim=False, lastmod=last, og_image=og_for(lang, "jobs"),
+         og_title=t(lang, "jobs_h1"), og_desc=t(lang, "jobs_desc"))
     for r in REGION_ORDER:
         items = all_jobs_in(r)
         if items:
@@ -2809,7 +2844,7 @@ def build_students(lang):
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_students"), path)]
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": UI[lang]["hreflang"], "mainEntity": faq}]
     page(lang, path, t(lang, "students_h1"), t(lang, "students_desc"), body, section="students",
-         alternates=alts(lambda l: f"/{l}/students/"), jsonld=ld, slim=False)
+         alternates=alts(lambda l: f"/{l}/students/"), jsonld=ld, slim=False, og_image=og_for(lang, "students"))
 
 
 def build_ja_page(name, section):
@@ -3023,10 +3058,15 @@ def build_myanmar():
     path = "/my/"
     body = (C / "pages-my" / "index.html").read_text(encoding="utf-8")
     follow = follow_links_my()
+    share = share_block_my()
     if "<!--FOLLOW-->" in body:
         body = body.replace("<!--FOLLOW-->", follow)
     elif follow:
         body = body.replace('<div class="src">', follow + '\n<div class="src">', 1)
+    if "<!--SHARE-->" in body:
+        body = body.replace("<!--SHARE-->", share)
+    elif share:
+        body = body.replace('<div class="src">', share + '\n<div class="src">', 1)
     title = "မြန်မာဘာသာ အရေးကြီးအချက်များ (Myanmar) | " + SITE["name"]
     desc = "တိုယာမတွင် နေထိုင်၊ အလုပ်လုပ်သူများအတွက် မြန်မာဘာသာ အချက်အလက်။ အရေးပေါ် 119/110၊ မြန်မာဘာသာ တိုင်ပင်ဖုန်း၊ အလုပ်ပြောင်းစည်းမျဉ်း၊ ဆောင်းရာသီ ဘေးကင်းရေး။"
     crumbs = [("Home", "/en/"), ("မြန်မာ", path)]
