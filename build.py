@@ -488,7 +488,7 @@ def footer(lang):
     return (
         '<footer class="band"><div class="wrap">\n'
         f'  <span>© Live &amp; Work Toyama by Oiyo · Toyama, Japan</span>\n'
-        f'  <nav aria-label="Footer">{help_link}<a href="/about/" lang="ja">About / 掲載方針</a><a href="/business/" lang="ja">企業のみなさまへ</a>'
+        f'  <nav aria-label="Footer">{help_link}<a href="/{nl}/perks/">{esc(t(nl, "nav_perks"))}</a><a href="/about/" lang="ja">About / 掲載方針</a><a href="/business/" lang="ja">企業のみなさまへ</a>'
         f'<a href="/partners/" lang="ja">学校・自治体のみなさまへ</a>'
         '<a href="/my/" lang="my">မြန်မာ</a>'
         + "".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(social_label(k))}</a>' for k, u in SITE.get("social", {}).items() if web_url(u))
@@ -635,6 +635,89 @@ def alts(fn):
 
 def bizlink(lang):
     return f'<p class="bizlink"><a href="/business/" lang="ja">{esc(t(lang, "bizlink"))}</a></p>'
+
+
+# ---------------------------------------------------------------- ads and partner perks (2026-12-21, CLAUDE.md 13章7)
+SPONSORS = json.loads((C / "sponsors.json").read_text(encoding="utf-8")) if (C / "sponsors.json").exists() else {}
+PERK_CATS = ("phone", "money", "insurance", "housing", "shop", "other")
+
+
+def sponsor_active(x):
+    today = TODAY_JST.isoformat()
+    return (not x.get("start") or x["start"] <= today) and (not x.get("end") or today <= x["end"])
+
+
+def cta_id(prefix, value):
+    return prefix + re.sub(r"[^a-z0-9_]+", "_", str(value).lower()).strip("_")[:40]
+
+
+def sponsor_slot(lang, places):
+    """One ad slot under a guide or a news article. A paid ad always says 広告/Ad (or PR) and who paid for it
+    (景品表示法のステルスマーケティング規制). With no ad for this page, a small notice from LWT itself is shown."""
+    wanted = {"all", *places}
+    ad = next((a for a in SPONSORS.get("ads", []) if sponsor_active(a) and wanted & set(a.get("places", []))
+               and web_url(a.get("url"))), None)
+    about = f'<a href="/about/#ads">{esc(t(lang, "spon_about"))}</a>'
+    if ad:
+        label = t(lang, "spon_label_pr" if ad.get("label") == "pr" else "spon_label_ad")
+        link = web_link(ad["url"], esc(t(lang, "spon_more")),
+                        f' target="_blank" rel="sponsored noopener" data-cta="{cta_id("ad_", ad["id"])}"')
+        return (f'<aside class="spon" data-ad="{esc(ad["id"])}" aria-label="{esc(label)}">'
+                f'<p class="spon-head"><span class="spon-label">{esc(label)}</span> {esc(t(lang, "spon_by", name=ad["sponsor"]))}</p>'
+                f'<p class="spon-title">{esc(pick(ad["title"], lang))}</p><p>{esc(pick(ad["text"], lang))}</p>'
+                f'<p class="spon-links">{link} · {about}</p></aside>')
+    return (f'<aside class="spon house" aria-label="{esc(t(lang, "house_label"))}">'
+            f'<p class="spon-head"><span class="spon-label">{esc(t(lang, "house_label"))}</span></p>'
+            f'<p class="spon-title">{esc(t(lang, "house_title"))}</p><p>{esc(t(lang, "house_text"))}</p>'
+            f'<p class="spon-links"><a href="/{lang}/perks/#for-business" data-cta="house_perks">{esc(t(lang, "house_link"))}</a></p></aside>')
+
+
+def perk_card(x, lang):
+    rows = "".join(
+        f'<div><dt>{esc(t(lang, key))}</dt><dd>{esc(pick(x[f], lang))}</dd></div>'
+        for f, key in (("how", "perks_use"), ("conditions", "perks_cond")) if x.get(f)
+    )
+    if x.get("end"):
+        rows += f'<div><dt>{esc(t(lang, "perks_until"))}</dt><dd>{fmt_date(x["end"], lang)}</dd></div>'
+    if x.get("checked"):
+        rows += f'<div><dt>{esc(t(lang, "perks_checked"))}</dt><dd>{fmt_date(x["checked"], lang)}</dd></div>'
+    link = web_link(x["url"], esc(t(lang, "perks_go")),
+                    f' class="btn sm" target="_blank" rel="sponsored noopener" data-cta="{cta_id("perk_", x["id"])}"')
+    return (f'<li class="card perk" id="perk-{esc(x["id"])}"><p class="spon-head"><span class="spon-label">{esc(t(lang, "spon_label_pr"))}</span> '
+            f'{esc(x["partner"])}</p><h3>{esc(pick(x["offer"], lang))}</h3><dl>{rows}</dl><p>{link}</p></li>')
+
+
+def build_perks(lang):
+    """/<lang>/perks/: discounts and perks from partners for people living in Toyama. Everything here is PR."""
+    path = f"/{lang}/perks/"
+    perks = [x for x in SPONSORS.get("perks", []) if sponsor_active(x) and web_url(x.get("url"))]
+    crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_perks"), path)]
+    how = "".join(f"<li>{esc(x)}</li>" for x in t(lang, "perks_how"))
+    parts = [
+        crumbs_html(crumbs, lang),
+        f'<h1>{esc(t(lang, "perks_h1"))}</h1>',
+        f'<p class="lead">{esc(t(lang, "perks_lead"))}</p>',
+        f'<section class="box short" aria-labelledby="h-how"><h2 id="h-how">{esc(t(lang, "perks_how_h"))}</h2><ol>{how}</ol>'
+        f'<p class="note"><a href="/about/#ads">{esc(t(lang, "spon_about"))}</a></p></section>',
+    ]
+    if perks:
+        for cat in PERK_CATS:
+            items = [x for x in perks if (x.get("category") if x.get("category") in PERK_CATS else "other") == cat]
+            if items:
+                parts.append(f'<section class="sect" aria-labelledby="h-perk-{cat}"><h2 id="h-perk-{cat}">{esc(t(lang, "perk_cat_" + cat))}</h2>'
+                             f'<ul class="grid perks" role="list">{"".join(perk_card(x, lang) for x in items)}</ul></section>')
+    else:
+        parts.append(f'<p class="card">{esc(t(lang, "perks_empty"))}</p>')
+    subject = quote("【Live & Work Toyama】特典の掲載について / Perk listing", safe="")
+    parts.append(f'<section class="card" id="for-business" aria-labelledby="h-for-business" style="margin-top:28px">'
+                 f'<h2 id="h-for-business">{esc(t(lang, "perks_biz_h"))}</h2><p>{esc(t(lang, "perks_biz_text"))}</p>'
+                 f'<div class="btns"><a class="btn sm" data-cta="perks_biz_mail" href="mailto:info@liveworktoyama.com?subject={subject}">'
+                 f'{esc(t(lang, "perks_biz_mail"))}</a></div></section>')
+    body = band("\n".join(parts), narrow=True)
+    # While there are no offers the page stays out of search results and the sitemap (a thin page).
+    page(lang, path, t(lang, "perks_h1"), t(lang, "perks_desc"), body, section="perks",
+         alternates=alts(lambda l: f"/{l}/perks/"), jsonld=[crumbs_ld(crumbs)], sitemap=bool(perks),
+         extra="" if perks else '<meta name="robots" content="noindex">')
 
 
 # ---------------------------------------------------------------- pages
@@ -909,6 +992,7 @@ def build_news_article(n, lang):
         src_items.append(f"<li>{bits}{link}</li>")
     parts.append(f'<section class="src" aria-labelledby="h-src"><h2 id="h-src">{esc(t(lang, "sources"))}</h2><ul>{"".join(src_items)}</ul></section>')
     url = BASE + path
+    parts.append(sponsor_slot(lang, [f"news:{n['category']}"]))
     parts.append(share_block(lang, path, title))
     rel = [GUIDE_BY_SLUG[s] for s in n.get("related", []) if s in GUIDE_BY_SLUG]
     rel_items = "".join(
@@ -1170,6 +1254,7 @@ def build_guide(g, lang):
     idx = GUIDES.index(g)
     others = sorted(others, key=lambda x: (x["pillar"] != g["pillar"], (GUIDES.index(x) - idx) % len(GUIDES)))[:3]
     rel = "".join(f'<li><a href="/{lang}/guides/{x["slug"]}/">{esc(x["lang"][lang]["title"])}</a></li>' for x in others)
+    parts.append(sponsor_slot(lang, [f"guide:{g['slug']}", f"pillar:{g['pillar']}"]))
     parts.append(share_block(lang, f"/{lang}/guides/{g['slug']}/", d["title"]))
     parts.append(f'<section class="sect" aria-labelledby="h-rel"><h2 id="h-rel">{esc(t(lang, "more_guides"))}</h2><ul>{rel}</ul></section>')
     parts.append(bizlink(lang))
@@ -2591,6 +2676,7 @@ def main():
                 if not c.get("curated"):
                     build_company(c, lang)
         build_students(lang)
+        build_perks(lang)
         if HELP:
             build_help_hub(lang)
             for h in HELP:

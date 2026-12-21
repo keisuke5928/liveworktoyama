@@ -23,6 +23,7 @@ Pushing to `main` builds and publishes to GitHub Pages (`.github/workflows/pages
 | News article | `content/news/<date>-<slug>/meta.json` + `en.md` `easy.md` `ja.md` `vi.md` `id.md` |
 | Life guide | `content/guides/<slug>/meta.json` + one `.md` per language |
 | Business / partners / about (Japanese) | `content/pages-ja/*.html` |
+| Ads (sponsor slot under guides and news) and partner perks (`/<lang>/perks/`) | `content/sponsors.json` |
 | Design (CSS, JS, icons, images) | `static/` |
 | Template images (news, OGP, logo) | `node tools/make-images.mjs` |
 

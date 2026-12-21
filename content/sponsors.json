@@ -1,0 +1,11 @@
+{
+ "_how": [
+  "Ads (sponsor slots) and partner perks. Added 2026-12-21. Rules: CLAUDE.md 13章7.",
+  "ads: shown in guides and news articles, after the article and its sources, always labelled 広告/Ad or PR with the sponsor's name. When no ad matches a page, a small notice from Live & Work Toyama is shown instead (house).",
+  "ad fields: id, sponsor, label (ad or pr), places (list: all, guide:<slug>, pillar:<life|work|...>, news:<category>), title and text ({en, easy, ja, vi, id}), url (https), start and end (YYYY-MM-DD), checked (YYYY-MM-DD).",
+  "perks: shown on /<lang>/perks/, always marked PR. fields: id, partner, category (phone, money, insurance, housing, shop, other), offer, how, conditions ({en, easy, ja, vi, id}), url (https), start, end, checked.",
+  "Never: ads or perks for job introduction, dispatch or visa support (CLAUDE.md 6章・15章), gambling, money lending. Do not change articles, guides or job listings for a sponsor. Do not collect readers' personal data."
+ ],
+ "ads": [],
+ "perks": []
+}
