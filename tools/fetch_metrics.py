@@ -132,7 +132,8 @@ def main():
         typ = ga(s, prop, days, ["customEvent:link_type"], ["eventCount"], limit=5, flt=flt)
         r["apply_clicks_by_type"] = typ if isinstance(typ, list) else {"note": "register custom dimension link_type in GA4"}
         r["events"] = ga(s, prop, days, ["eventName"], ["eventCount"], limit=30)
-        # cta_click by data-cta value (follow_facebook, poster_print, partners_poster, ...).
+        # cta_click by data-cta value (follow_facebook, poster_print, partners_poster,
+        # home_now_*, guides_now_*, home_lang_*, guides_lang_*, lang_menu_*, ...).
         # Needs the event-scoped custom dimension "cta" in GA4. If it is not registered, keep a note and continue.
         cta_flt = {"filter": {"fieldName": "eventName", "stringFilter": {"value": "cta_click"}}}
         r["cta_clicks_by_cta"] = ga_or_note(

@@ -1,0 +1,27 @@
+{
+ "guide": "moving-out",
+ "video": "_reels/fal/moving-out.mp4",
+ "ai": true,
+ "emoji": "📦",
+ "prompt": "Empty small Japanese apartment room with a closed cardboard box and a set of keys on the wooden floor, winter daylight from a window, distant snowy rooftops, no people, no readable writing, no logos",
+ "hook": [
+  "Moving out",
+  "in Toyama?"
+ ],
+ "hook_easy": "へやを でる とき、なにを しますか？",
+ "points": [
+  {
+   "en": "Read your contract for the landlord notice date, then book utility stops.",
+   "easy": "けいやくしょで おおやさんに いう ひを みて、でんき・ガス・すいどうを とめる ひを よやく します。"
+  },
+  {
+   "en": "In Toyama City, file a move-out notice from 1 month before you move.",
+   "easy": "とやましでは、あたらしい じゅうしょに すむ ひの 1かげつ まえから てんしゅつ とどけが だせます。"
+  },
+  {
+   "en": "Tell the Waterworks Bureau at least 3 business days before you stop the water.",
+   "easy": "すいどうは、とめたい ひの 3えいぎょうび まえまでに れんらく します。"
+  }
+ ],
+ "cta": "Full guide: city office, water, electricity, gas, mail"
+}
