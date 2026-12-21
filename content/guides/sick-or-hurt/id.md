@@ -38,6 +38,10 @@ description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: memangg
 2. Jika perlu penerjemah, Pusat Dukungan Warga Asing Prefektur Toyama (hari kerja, 076-441-6330) bisa membantu, termasuk telepon bertiga dengan rumah sakit. Ada penerjemah bahasa Indonesia.
 3. Obat: tunjukkan resep di apotek dan beri tahu apoteker tentang alergi.
 4. Sedang hamil atau baru punya bayi? Lihat [Kehamilan dan kelahiran](/id/guides/pregnancy-and-birth/).
+
+## Ke mana jika sakit gigi atau butuh obat?
+1. Dokter gigi, gigi darurat hari libur, apotek, atau obat tanpa resep: lihat [Dokter gigi dan apotek di Toyama](/id/guides/dentist-and-pharmacy/).
+2. Klinik malam Kota Toyama tidak mencantumkan gigi. Pada Minggu dan hari libur, pergi ke pusat gigi prefektur atau dokter gigi jaga.
 +++ links
 - [Pusat Gawat Darurat Asosiasi Dokter Kota Toyama (jam buka)](https://www.toyamashi-med.or.jp/emergency/)
 - [Pusat Gawat Darurat Kota Takaoka (jam buka)](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
@@ -45,3 +49,4 @@ description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: memangg
 - [Konsultasi medis darurat #7119 (Kota Imizu)](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [Medical Information Net, Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Perawatan gigi hari libur (bahasa Jepang)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)

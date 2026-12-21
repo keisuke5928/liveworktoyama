@@ -1,7 +1,7 @@
 title: Làm sao đăng ký nhà trẻ và cho con vào tiểu học ở Toyama?
 description: Đăng ký nhà trẻ tháng 4/2027 ở TP. Toyama và Takaoka, học phí nhà trẻ miễn cho trẻ 3–5 tuổi, và cách trẻ nước ngoài vào trường tiểu học hoặc trung học cơ sở công lập.
 ---
-Năm học ở Nhật bắt đầu vào tháng 4. Nhà trẻ và trường học đều cần làm thủ tục ở tòa thị chính. Trợ cấp nuôi con là hướng dẫn riêng: [Trợ cấp nuôi con](/vi/guides/child-allowance/). Giấy tờ khi mang thai và sinh con: [Mang thai và sinh con](/vi/guides/pregnancy-and-birth/).
+Năm học ở Nhật bắt đầu vào tháng 4. Nhà trẻ và trường học đều cần làm thủ tục ở tòa thị chính. Trợ cấp nuôi con là hướng dẫn riêng: [Trợ cấp nuôi con](/vi/guides/child-allowance/). Giấy tờ khi mang thai và sinh con: [Mang thai và sinh con](/vi/guides/pregnancy-and-birth/). Nếu đón con từ nước ngoài sang sống cùng, xem [Đưa gia đình sang Nhật](/vi/guides/bringing-family-to-japan/).
 
 ## Dành cho ai, việc làm trước là gì?
 1. Dành cho: cha mẹ cần chỗ nhà trẻ, hoặc con sắp vào tiểu học hay trung học cơ sở ở Toyama. Việc làm trước: gọi phòng giữ trẻ hoặc hội đồng giáo dục của thành phố nơi bạn sống. Hạn nộp khác nhau theo từng thành phố.

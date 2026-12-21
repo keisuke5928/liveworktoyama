@@ -37,6 +37,7 @@ Bisa atau tidaknya pindah kerja tergantung status tinggal (visa) Anda. Halaman i
 
 ## Adakah visa tanpa batasan jenis pekerjaan?
 1. Penduduk Tetap, Pasangan atau Anak Warga Jepang, Pasangan atau Anak Penduduk Tetap, dan Penduduk Jangka Panjang tidak dibatasi jenis pekerjaannya.
+2. Status keluarga berbeda: kerja berbayar butuh izin, biasanya hingga 28 jam seminggu. Lihat [Membawa keluarga ke Jepang](/id/guides/bringing-family-to-japan/).
 
 ## Apa yang perlu dicek sebelum melamar lowongan di situs ini?
 1. Tulisan "warga asing diterima" tidak berarti visa Anda boleh melakukan pekerjaan itu.
