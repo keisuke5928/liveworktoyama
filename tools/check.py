@@ -292,6 +292,37 @@ if partners.exists():
         href = f"/cards/lwt-card-{name}.pdf"
         if pdf.exists() and href not in partners_html:
             problems.append(f"partners/index.html: missing contact card {href}")
+    for need in (
+        'id="intro-kit"',
+        'id="print-kit"',
+        'data-kit-copy="kit-web"',
+        'data-kit-copy="kit-notice"',
+        'data-kit-copy="kit-sns"',
+        'data-kit-copy="kit-html"',
+        'data-kit-copy="kit-html-langs"',
+        'data-kit-copy="kit-url"',
+        'data-cta="partners_copy_web"',
+        'data-cta="partners_copy_notice"',
+        'data-cta="partners_copy_sns"',
+        'data-cta="partners_copy_html"',
+        'data-cta="partners_copy_html_langs"',
+        'data-cta="partners_copy_url"',
+        'data-cta="partners_card_ja"',
+        'data-cta="partners_card_business"',
+        "https://liveworktoyama.com/en/",
+        "https://liveworktoyama.com/easy/",
+        "https://liveworktoyama.com/ja/",
+        "https://liveworktoyama.com/vi/",
+        "https://liveworktoyama.com/id/",
+        "https://liveworktoyama.com/my/",
+        "リンクフリー",
+        "事前の連絡は不要",
+    ):
+        if need not in partners_html:
+            problems.append(f"partners/index.html: missing intro kit item {need}")
+    for banned in ("ONE NEXUS", "ワンネク", "特定技能支援"):
+        if banned in partners_html:
+            problems.append(f"partners/index.html: must not mention {banned}")
 
 # ended listings stay as notice pages, without JobPosting
 archive_file = ROOT / "content/jobs_auto/archive.json"
