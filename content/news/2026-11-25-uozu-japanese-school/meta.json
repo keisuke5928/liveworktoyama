@@ -1,16 +1,16 @@
 {
   "date": "2026-11-25",
-  "updated": "2026-11-26",
+  "updated": "2026-12-21",
   "category": "news",
   "region": "uozu",
   "image": "/img/news/2026-11-25-uozu-japanese-school.png",
   "scene": "school",
   "og_title": [
-    "New Japanese language",
-    "school in Uozu, April 2027"
+    "Uozu Japanese school",
+    "opens April 2027, 100 students"
   ],
-  "og_sub": "うおづしに にほんごがっこうが できます",
-  "easy_summary": "2027ねん 4がつ、うおづしに にほんごがっこうが できる よていです。",
+  "og_sub": "うおづの がっこうは 2027ねん 4がつ",
+  "easy_summary": "うおづの にほんごがっこうは 2027ねん 4がつに はじまる よていです。がくせいの かずは 100にんです。",
   "sources": [
     {
       "name": {
@@ -50,6 +50,42 @@
       },
       "date": "2025-10-01",
       "url": "https://www.city.uozu.toyama.jp/attach/EDIT/076/076562.pdf"
+    },
+    {
+      "name": {
+        "en": "Ministry of Education (certified Japanese language institution portal)",
+        "ja": "文部科学省 日本語教育機関認定法ポータル",
+        "easy": "もんぶかがくしょう",
+        "vi": "Bộ Giáo dục (cổng công nhận cơ sở tiếng Nhật)",
+        "id": "Kementerian Pendidikan (portal lembaga bahasa Jepang)"
+      },
+      "date": "2026-12-21",
+      "note": {
+        "en": "ICA International Conversation Academy Uozu, certification number 20261160125, checked 21 Dec 2026",
+        "ja": "ICA国際会話学院 魚津校、認定番号20261160125（2026年12月21日確認）",
+        "easy": "がっこうの にんてい（2026ねん 12がつ 21にちに たしかめました）",
+        "vi": "ICA International Conversation Academy Uozu, số công nhận 20261160125, kiểm tra 21/12/2026",
+        "id": "ICA International Conversation Academy Uozu, nomor 20261160125, dicek 21 Des 2026"
+      },
+      "url": "https://www.nihongokyouiku.mext.go.jp/top/guide-japanese-language-institution/detail?certification_number=20261160125"
+    },
+    {
+      "name": {
+        "en": "ICA International Conversation Academy Uozu",
+        "ja": "ICA国際会話学院 魚津校",
+        "easy": "がっこうの サイト",
+        "vi": "ICA International Conversation Academy Uozu",
+        "id": "ICA International Conversation Academy Uozu"
+      },
+      "date": "2026-12-21",
+      "note": {
+        "en": "planned opening April 2027, checked 21 Dec 2026",
+        "ja": "開校予定日 2027年4月（2026年12月21日確認）",
+        "easy": "2027ねん 4がつに はじまる よてい（2026ねん 12がつ 21にちに たしかめました）",
+        "vi": "khai giảng dự kiến tháng 4/2027, kiểm tra 21/12/2026",
+        "id": "rencana buka April 2027, dicek 21 Des 2026"
+      },
+      "url": "https://uozu.icaschool.jp/"
     }
   ],
   "related": ["learning-japanese", "first-steps-in-toyama", "moving-procedures"],

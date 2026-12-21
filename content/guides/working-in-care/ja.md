@@ -24,6 +24,9 @@ description: 外国人が日本の介護施設で働くための情報。仕事�
 ## 勤務時間は？
 介護施設は24時間です。早番・日勤・遅番・夜勤があります。夜勤は時間が長いですが、手当が出ます。毎月、給与明細を確認しましょう。
 
+## 介護の労働時間は何時間ですか？
+どの施設でも同じ時間、ということはありません。シフトは職場によって違います。厚生労働省によると、法定の労働時間は原則として1日8時間、1週40時間までです。労働者10人未満の保健衛生業などでは、週44時間の特例があります。時間外労働は少なくとも25%増し、22時から翌朝5時までの深夜労働も少なくとも25%増しです。契約と給与明細を確認してください。
+
 ## 介護で使う日本語は？
 1. 利用者（りようしゃ）
 2. 介助（かいじょ）
@@ -33,3 +36,5 @@ description: 外国人が日本の介護施設で働くための情報。仕事�
 +++ links
 - [特定技能「介護分野」（出入国在留管理庁）](https://www.moj.go.jp/isa/policies/ssw/nursingcare.html)
 - [介護分野における特定技能外国人の受入れについて（厚生労働省）](https://www.mhlw.go.jp/stf/newpage_000117702.html)
+- [労働時間・休日（厚生労働省）](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/roudouzikan/index.html)
+- [法定労働時間と割増賃金（厚生労働省）](https://www.mhlw.go.jp/bunya/roudoukijun/faq_kijyungyosei07.html)

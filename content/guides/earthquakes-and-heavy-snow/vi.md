@@ -20,6 +20,7 @@ Trận động đất bán đảo Noto vào tháng 1 năm 2024 cũng gây thiệ
 1. Trước khi nổ máy xe, gạt tuyết quanh ống xả. Ống xả bị bịt có thể gây ngộ độc khí CO.
 2. Nếu xe bị kẹt trong tuyết, giữ ống xả thông thoáng và mở hé cửa sổ.
 3. Không dọn tuyết trên mái nhà một mình. Mỗi mùa đông có nhiều tai nạn.
+4. Để xem tàu, xe buýt, đường và ống nước đóng băng, xem [Tuyết lớn: tàu, xe buýt, đường và ống nước](/vi/guides/heavy-snow-trains-buses-roads/).
 
 ## Các cấp độ sơ tán có nghĩa là gì?
 1. Thành phố phát thông tin sơ tán theo 5 cấp độ.

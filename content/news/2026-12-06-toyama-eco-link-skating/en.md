@@ -1,5 +1,5 @@
-title: Where can you go ice skating in central Toyama in winter, without a car?
-description: ECO LINK, a skating rink at Grand Plaza in central Toyama, opens from 12 December 2026 to 11 January 2027. Adults pay 1,000 yen, including skate rental. It is about 10 minutes by tram from Toyama Station. You can also see the free lights in front of the station.
+title: When does ECO LINK skating in Toyama end? Prices and hours to 11 January
+description: ECO LINK at Grand Plaza in Toyama runs until 11 January 2027. Adults pay 1,000 yen, including skate rental. Weekdays 13:00-19:00, weekends and holidays 10:00-19:00. About 10 minutes by tram from Toyama Station.
 image_alt: Illustration of a winter town in front of the Tateyama mountains
 photo_alt: Grand Plaza, a glass-roofed square in central Toyama
 ---
@@ -16,6 +16,9 @@ photo_alt: Grand Plaza, a glass-roofed square in central Toyama
 5. From Toyama Station: from the South Exit, take the city tram Loop Line (環状線) about 10 minutes to "Grand Plaza-mae", then walk 1 minute. Or take the tram for Minami-Toyama Ekimae about 7 minutes to "Nishicho", then walk 3 minutes
 6. Food: a drink corner at the entrance (coffee, soup, cocoa and more). It may be closed because of weather
 7. Winter tip: sidewalks can be icy after you get off the tram. Wear shoes that do not slip
+
+## When does ECO LINK end?
+It runs until Monday 11 January 2027, a national holiday. It started on 12 December 2026.
 
 ## What is ECO LINK?
 It is a skating rink made with resin panels instead of ice. It is built only in winter, in a square in the middle of the city. On Thursdays, junior high and high school students skate for free (except 31 December).

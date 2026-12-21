@@ -1,6 +1,9 @@
-title: Bagaimana bekerja di perawatan lansia (kaigo) di Jepang? Pekerjaan, visa dan bahasa Jepang
-description: Informasi untuk orang asing yang ingin bekerja di perawatan lansia (kaigo) di Jepang: isi pekerjaan, Tokutei Ginou bidang perawatan (ujian dan bahasa Jepang), jalan untuk tinggal lebih lama, bahasa Jepang di tempat kerja, dan lowongan terbaru di Toyama.
+title: Kaigo adalah pekerjaan apa? Jam kerja kaigo di Jepang, visa dan bahasa Jepang
+description: Kaigo adalah pekerjaan merawat lansia di Jepang. Isi kerja, jam kerja dan shift, ujian Tokutei Ginou, bahasa Jepang, dan lowongan terbaru di Toyama.
 ---
+## Kaigo adalah pekerjaan apa?
+Kaigo (介護) adalah pekerjaan merawat orang yang membutuhkan bantuan, terutama lansia. Di Jepang, ini pekerjaan membantu kehidupan sehari-hari, bukan pekerjaan dokter atau perawat.
+
 ## Apa pekerjaan perawatan lansia?
 1. Membantu lansia mandi, makan dan ke toilet.
 2. Membantu berpindah, misalnya dari tempat tidur ke kursi roda.
@@ -24,6 +27,9 @@ Anda berbicara dengan lansia dan rekan kerja setiap hari, jadi bahasa Jepang san
 ## Bagaimana dengan shift?
 Panti perawatan buka 24 jam. Ada shift pagi, siang, sore dan malam. Shift malam panjang, tetapi ada tunjangan. Cek slip gaji setiap bulan.
 
+## Jam kerja kaigo di Jepang berapa jam?
+Tidak ada satu jam kerja yang sama untuk semua tempat. Shift tergantung tempat kerja. Menurut Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, jam kerja menurut hukum pada dasarnya paling lama 8 jam sehari dan 40 jam seminggu. Beberapa tempat dengan kurang dari 10 pekerja, termasuk usaha kesehatan dan higiene, punya pengecualian 44 jam seminggu. Lembur dibayar paling sedikit 25% lebih tinggi. Kerja malam dari pukul 22.00 sampai 05.00 juga dibayar paling sedikit 25% lebih tinggi. Cek kontrak dan slip gaji Anda.
+
 ## Bahasa Jepang yang dipakai di perawatan lansia
 1. 利用者（りようしゃ, riyōsha）— pengguna layanan.
 2. 介助（かいじょ, kaijo）— bantuan (makan, mandi, dll.).
@@ -33,3 +39,5 @@ Panti perawatan buka 24 jam. Ada shift pagi, siang, sore dan malam. Shift malam 
 +++ links
 - [Tokutei Ginou bidang perawatan (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/policies/ssw/nursingcare.html)
 - [Penerimaan pekerja Tokutei Ginou bidang perawatan (Kementerian Kesehatan, Ketenagakerjaan dan Kesejahteraan, bahasa Jepang)](https://www.mhlw.go.jp/stf/newpage_000117702.html)
+- [Jam kerja dan hari libur (Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, bahasa Jepang)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/roudouzikan/index.html)
+- [Jam kerja menurut hukum dan upah tambahan (Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, bahasa Jepang)](https://www.mhlw.go.jp/bunya/roudoukijun/faq_kijyungyosei07.html)

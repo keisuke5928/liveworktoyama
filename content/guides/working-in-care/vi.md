@@ -1,6 +1,9 @@
-title: Làm việc điều dưỡng (kaigo) ở Nhật như thế nào? Công việc, visa và tiếng Nhật
-description: Thông tin cho người nước ngoài muốn làm điều dưỡng (kaigo) ở Nhật: nội dung công việc, kỹ năng đặc định ngành điều dưỡng (kỳ thi, tiếng Nhật), con đường ở lại lâu dài, tiếng Nhật dùng khi làm việc và tin tuyển dụng mới nhất ở Toyama.
+title: Kaigo là gì? Việc điều dưỡng ở Nhật: ca làm, visa và tiếng Nhật
+description: Kaigo là gì: công việc chăm sóc người cao tuổi ở Nhật. Nội dung việc, ca sớm, ngày, muộn và đêm, kỳ thi kỹ năng đặc định, tiếng Nhật, và tin tuyển dụng ở Toyama.
 ---
+## Kaigo là gì?
+Kaigo (介護) là công việc chăm sóc người cần hỗ trợ, chủ yếu là người cao tuổi. Ở Nhật, đây là việc giúp người đó sống hàng ngày, không phải việc của bác sĩ hay y tá.
+
 ## Công việc điều dưỡng là gì?
 1. Giúp người cao tuổi tắm, ăn uống, đi vệ sinh.
 2. Giúp di chuyển, ví dụ từ giường sang xe lăn.
@@ -24,6 +27,9 @@ Bạn nói chuyện với người cao tuổi và đồng nghiệp mỗi ngày, 
 ## Ca làm việc thế nào?
 Cơ sở điều dưỡng mở 24 giờ. Có ca sớm, ca ngày, ca muộn và ca đêm. Ca đêm dài nhưng có phụ cấp. Hãy xem phiếu lương mỗi tháng.
 
+## Giờ làm kaigo ở Nhật là bao nhiêu?
+Không có một khung giờ chung cho mọi cơ sở. Ca làm tùy nơi làm việc. Theo Bộ Y tế, Lao động và Phúc lợi, giờ làm theo luật về nguyên tắc là tối đa 8 giờ một ngày và 40 giờ một tuần. Một số nơi có dưới 10 lao động, gồm ngành vệ sinh y tế, được áp dụng ngoại lệ 44 giờ một tuần. Làm thêm giờ cần trả thêm ít nhất 25%. Làm đêm từ 22:00 đến 5:00 cũng được trả thêm ít nhất 25%. Hãy xem hợp đồng và phiếu lương của bạn.
+
 ## Tiếng Nhật dùng trong điều dưỡng
 1. 利用者（りようしゃ, riyōsha）— người sử dụng dịch vụ.
 2. 介助（かいじょ, kaijo）— hỗ trợ (ăn uống, tắm…).
@@ -33,3 +39,5 @@ Cơ sở điều dưỡng mở 24 giờ. Có ca sớm, ca ngày, ca muộn và c
 +++ links
 - [Kỹ năng đặc định ngành điều dưỡng (Cục Quản lý XNC, tiếng Nhật)](https://www.moj.go.jp/isa/policies/ssw/nursingcare.html)
 - [Tiếp nhận lao động kỹ năng đặc định ngành điều dưỡng (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)](https://www.mhlw.go.jp/stf/newpage_000117702.html)
+- [Giờ làm và ngày nghỉ (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/roudouzikan/index.html)
+- [Giờ làm theo luật và lương thêm (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)](https://www.mhlw.go.jp/bunya/roudoukijun/faq_kijyungyosei07.html)

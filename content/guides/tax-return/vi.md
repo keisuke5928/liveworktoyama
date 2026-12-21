@@ -1,5 +1,5 @@
-title: Có cần làm quyết toán thuế (kakutei shinkoku) ở Nhật không? Hướng dẫn 2027 cho người đi làm
-description: Phần lớn nhân viên công ty ở Nhật không cần tự khai thuế. Ai phải khai, ai được hoàn thuế (nghỉ việc giữa năm, chi phí y tế lớn), thời gian năm 2027 (16/2–15/3) và cách khai bằng điện thoại.
+title: Kakutei shinkoku 2027: có cần khai thuế? Hoàn thuế từ 1/1
+description: Phần lớn người đi làm ở Nhật không cần tự khai thuế. Ai phải khai, ai được hoàn thuế, khai hoàn thuế từ 1/1/2027, và thời gian 16/2–15/3/2027.
 ---
 Phần lớn người làm cho một công ty không cần tự khai thuế (kakutei shinkoku). Công ty đã tính xong thuế thu nhập qua điều chỉnh cuối năm (nenmatsu chōsei). Nhưng có người bắt buộc phải khai, và có người khai thì được hoàn thuế.
 

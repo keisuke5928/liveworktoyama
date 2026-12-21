@@ -12,9 +12,9 @@ The newest restaurant and food listings in Toyama are at the bottom of this page
 Yes, with permission for activity outside your status (資格外活動許可). You can work up to 28 hours a week, and up to 8 hours a day during long school holidays. You cannot work at bars or clubs where staff entertain customers.
 
 ## Can I work at a restaurant as a Specified Skilled Worker?
-Yes. "Food service" is a Specified Skilled Worker field. The work is cooking, serving customers and store management. Workers must not entertain customers (接待).
+"Food service" is a Specified Skilled Worker field. The work is cooking, serving customers and store management. Workers must not entertain customers (接待).
 
-There is a limit on the number of workers in this field. The government has said it may stop new certificates when the number reaches the limit. Check the Ministry of Agriculture page below for the latest news. For your own case, ask immigration or a gyoseishoshi (administrative scrivener).
+The Ministry of Agriculture, Forestry and Fisheries says new acceptance of Specified Skilled Worker (i) in food service is currently stopped, because the number of people with this status reached the limit of 50,000. Check the ministry page below for the latest news. Student part-time work is a different rule. For your own case, ask immigration or a gyoseishoshi (administrative scrivener).
 
 ## What Japanese words are used at a restaurant?
 1. いらっしゃいませ (irasshaimase) — welcome.

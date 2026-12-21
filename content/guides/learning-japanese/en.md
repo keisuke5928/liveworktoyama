@@ -1,5 +1,5 @@
-title: Japanese classes in Toyama: free and low-cost classes by city
-description: Where to learn Japanese in Toyama: volunteer classes in each city, Toyama International Center courses from 2,000 yen, and a free online course from the Japanese government.
+title: Where can I take Japanese classes in Toyama? Free and low-cost classes
+description: Japanese classes near you in Toyama: volunteer classes by city, Toyama International Center courses from 2,000 yen, and a free online course from the Japanese government.
 ---
 ## Where are Japanese classes in Toyama?
 1. The Toyama International Center (TIC) keeps a list of Japanese classes in the prefecture, by city.

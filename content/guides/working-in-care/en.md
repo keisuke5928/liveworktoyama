@@ -24,6 +24,9 @@ You talk with older people and coworkers every day, so Japanese is very importan
 ## What about shifts?
 Care homes are open 24 hours. There are early, day, late and night shifts. Night shifts are long, but you get extra pay. Check your pay slip every month.
 
+## How many hours is kaigo work in Japan?
+There is no single timetable for every workplace. Shifts depend on the employer. The Ministry of Health, Labour and Welfare says statutory working hours are, in principle, up to 8 hours a day and 40 hours a week. Some workplaces with fewer than 10 workers, including health and hygiene businesses, have a 44-hour week exception. Overtime must be paid at least 25% more. Night work from 22:00 to 5:00 is also paid at least 25% more. Check your contract and pay slip.
+
 ## What Japanese words are used in nursing care?
 1. 利用者（りようしゃ, riyōsha）— the person who uses the care service.
 2. 介助（かいじょ, kaijo）— helping (with eating, bathing and so on).
@@ -33,3 +36,5 @@ Care homes are open 24 hours. There are early, day, late and night shifts. Night
 +++ links
 - [Specified Skilled Worker: nursing care (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/policies/ssw/nursingcare.html)
 - [Foreign care workers with Specified Skilled Worker status (Ministry of Health, Labour and Welfare, Japanese)](https://www.mhlw.go.jp/stf/newpage_000117702.html)
+- [Working hours and holidays (Ministry of Health, Labour and Welfare, Japanese)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/roudouzikan/index.html)
+- [Statutory working hours and extra pay (Ministry of Health, Labour and Welfare, Japanese)](https://www.mhlw.go.jp/bunya/roudoukijun/faq_kijyungyosei07.html)
