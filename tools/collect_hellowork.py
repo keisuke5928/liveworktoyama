@@ -4,6 +4,7 @@
 Usage: python3 tools/collect_hellowork.py                 # search + re-check, writes content/jobs_auto/hellowork.json
        python3 tools/collect_hellowork.py --recheck-max 300
        python3 tools/collect_hellowork.py --no-search    # only re-check listings we already show
+       python3 tools/collect_hellowork.py --fill-missing # fetch workplace address, postal code and deadline when missing
 
 What it does (CLAUDE.md chapter 6):
 1. Searches public Hello Work listings with a work place in Toyama Prefecture for words such as 外国人・外国籍・国籍不問.
@@ -225,6 +226,10 @@ def parse_detail(page):
         "basis": fb,
         "employer": re.sub(r"\s+", " ", re.sub(r"画像あり|画像有", "", field(page, "jgshMei"))).strip(),
         "place": field(page, "shgBsJusho"),
+        "postal": field(page, "shgBsYubinNo"),
+        "place_kind": field(page, "shgBs"),
+        "office_place": field(page, "szci"),
+        "office_postal": field(page, "szciYbn"),
         "title": field(page, "sksu"),
         "pay": field(page, "chgn"),
         "hours": " ".join(field(page, f"shgJn{i}") for i in (1, 2, 3)),
@@ -239,6 +244,47 @@ def parse_detail(page):
 def ymd(s):
     m = re.search(r"(\d{4})年(\d{1,2})月(\d{1,2})日", s or "")
     return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else None
+
+
+def postal_code(s):
+    """Japanese postal code as 930-0161. Empty when Hello Work did not publish one."""
+    trans = str.maketrans("０１２３４５６７８９－ー−", "0123456789---")
+    m = re.search(r"(\d{3})-?(\d{4})", (s or "").translate(trans))
+    return f"{m.group(1)}-{m.group(2)}" if m else ""
+
+
+def workplace_line(s):
+    """First line of the Hello Work workplace address. Facility names on later lines are not the street."""
+    line = re.split(r"[\r\n]+", s or "")[0]
+    return re.sub(r"\s+", " ", line).strip()
+
+
+def workplace_from_detail(d):
+    """Workplace address and postal code from the job form. Use the office address only when the form says they are the same."""
+    place = workplace_line(d.get("place"))
+    postal = postal_code(d.get("postal"))
+    same = "事業所所在地と同じ" in (d.get("place_kind") or "")
+    if same and not place:
+        place = workplace_line(d.get("office_place"))
+    if same and not postal:
+        postal = postal_code(d.get("office_postal"))
+    return place, postal
+
+
+def apply_workplace(j, d):
+    place, postal = workplace_from_detail(d)
+    if place:
+        j["place"] = place
+    if postal:
+        j["postal_code"] = postal
+    deadline = ymd(d.get("deadline"))
+    if deadline:
+        j["valid_through"] = deadline
+    return j
+
+
+def schema_fields_missing(j):
+    return not (j.get("place") and j.get("postal_code") and j.get("valid_through"))
 
 
 def employment(kind, emp, title):
@@ -260,13 +306,13 @@ def hours_text(s):
 
 
 def job_from_detail(no, d, today):
-    place = d["place"]
-    city = next((v for k, v in cj.CITIES.items() if k in place), None)
-    if not city or not place.startswith("富山県"):
+    place, postal = workplace_from_detail(d)
+    city = next((v for k, v in cj.CITIES.items() if k in (place or d.get("place") or "")), None)
+    if not city or not (place or d.get("place") or "").startswith("富山県"):
         return None
     title = d["title"]
     cat = next((c for c, rx in cj.CATEGORY if re.search(rx, title)), "other")
-    return {
+    job = {
         "id": "hw-" + no,
         "status": "open",
         "title_ja": title[:80],
@@ -285,6 +331,11 @@ def job_from_detail(no, d, today):
         "valid_through": ymd(d["deadline"]),
         "official_url": "",
     }
+    if place:
+        job["place"] = place
+    if postal:
+        job["postal_code"] = postal
+    return job
 
 
 # ---------- main ----------
@@ -316,6 +367,40 @@ def main():
     seen_in_search = set()
     added = closed = 0
     searched_ok = False
+    fill_missing = "--fill-missing" in sys.argv
+
+    if fill_missing:
+        missing = [j for j in jobs.values() if schema_fields_missing(j)]
+        print(f"listings missing workplace or deadline: {len(missing)}", file=sys.stderr)
+        filled = gone = 0
+        for i, j in enumerate(missing):
+            no = j["hellowork_no"]
+            try:
+                d = parse_detail(get(DETAIL_URL.format(no=no.replace("-", ""))))
+            except Exception as e:
+                print(f"fill {no}: {e}", file=sys.stderr)
+                continue
+            if not d:
+                del jobs[no]
+                details.pop(j["id"], None)
+                gone += 1
+                continue
+            apply_workplace(j, d)
+            filled += 1
+            if i % 100 == 0:
+                print(f"  {i}/{len(missing)}", file=sys.stderr)
+        print(f"filled {filled}, removed (no longer on Hello Work): {gone}", file=sys.stderr)
+        out = sorted(jobs.values(), key=lambda j: (j.get("published") or "", j["id"]), reverse=True)
+        if len(out) < 20:
+            print("Too few listings; keeping the old file.", file=sys.stderr)
+            sys.exit(1)
+        if gone:
+            cj.DETAILS.write_text(json.dumps(details, ensure_ascii=False), encoding="utf-8")
+        data = {"source": "Hello Work Internet Service (ハローワークインターネットサービス)",
+                "collected": data.get("collected", today), "jobs": out}
+        OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"saved {len(out)} listings to {OUT.relative_to(ROOT)}", file=sys.stderr)
+        return
 
     if "--no-search" not in sys.argv:
         hits = {}
@@ -333,8 +418,20 @@ def main():
                 continue
             seen_in_search.add(no)
             if no in jobs:
-                if jobs[no].get("basis", {}).get("kind") == "jobsgo":
-                    jobs[no]["checked"] = today  # still listed on Hello Work today
+                j = jobs[no]
+                if not schema_fields_missing(j):
+                    if j.get("basis", {}).get("kind") == "jobsgo":
+                        j["checked"] = today  # still listed on Hello Work today
+                    continue
+                try:
+                    d = parse_detail(get(DETAIL_URL.format(no=no.replace("-", ""))))
+                except Exception as e:
+                    print(f"detail {no}: {e}", file=sys.stderr)
+                    continue
+                if d:
+                    apply_workplace(j, d)
+                    if j.get("basis", {}).get("kind") == "jobsgo":
+                        j["checked"] = today
                 continue
             try:
                 d = parse_detail(get(DETAIL_URL.format(no=no.replace("-", ""))))
@@ -381,7 +478,7 @@ def main():
         elif d["basis"]:
             j["basis"] = {"kind": "hw_text", **d["basis"], "jobsgo_date": j.get("basis", {}).get("date", "")}
         j["checked"] = today
-        j["valid_through"] = ymd(d["deadline"]) or j.get("valid_through")
+        apply_workplace(j, d)
         j["pay"] = cj.parse_pay(d["pay"]) or j.get("pay")
         j["hours"] = hours_text(d["hours"]) or j.get("hours", "")
         details[j["id"]] = {**details.get(j["id"], {}), **{k: v for k, v in d["detail"].items() if v not in (None, "", [])},
