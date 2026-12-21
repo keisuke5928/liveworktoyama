@@ -35,7 +35,9 @@ for (const l of LANGS) {
   for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'nursery-and-school', 'pregnancy-and-birth']) pages.push(`/${l}/guides/${g}/`);
   pages.push(`/${l}/towns/toyama-city/`);
 }
-pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/');
+pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/',
+  '/business/column/2026-12-21-onboarding-life-checklist-toyama/',
+  '/business/column/2026-12-21-first-month-retention-multilingual-rules/');
 for (const l of LANGS) pages.push(`/${l}/perks/`);
 
 const problems = [];
