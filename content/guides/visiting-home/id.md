@@ -18,8 +18,8 @@ Banyak orang pulang kampung saat libur Tahun Baru. Jika Anda tinggal di Jepang d
 ## Apa yang perlu dicek sebelum membeli tiket?
 1. Lihat masa tinggal di kartu izin tinggal. Jika hampir habis, ajukan perpanjangan dulu.
 2. Anda boleh berangkat saat permohonan perpanjangan sedang diproses. Imigrasi bisa menghubungi Anda, jadi tanyakan ke imigrasi sebelum berangkat.
-3. Cek masa berlaku paspor.
-4. Minta hari libur ke perusahaan lebih awal. Anda bisa memakai cuti berbayar.
+3. Cek masa berlaku paspor. Jika hampir habis atau hilang, lihat "[Perpanjang atau paspor hilang](/id/guides/passport-renewal-loss/)".
+4. Minta hari libur ke perusahaan lebih awal. Anda bisa memakai cuti berbayar. Tanggal Tet 2027 dan cuti di Toyama: lihat "[Tet 2027 di Toyama](/id/guides/tet-2027-in-toyama/)".
 5. Peserta magang teknis dan pekerja berketerampilan spesifik: bicarakan rencana Anda dengan perusahaan dan lembaga pengawas atau lembaga pendukung sebelum membeli tiket.
 
 ## Di Toyama bertanya ke mana?
