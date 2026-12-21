@@ -379,7 +379,7 @@ def lang_switch(lang, alternates, ja_only=False):
         href = alternates.get(l) or f"/{l}/"
         current = ' aria-current="true"' if (l == cur and not ja_only) or (ja_only and l == "ja" and alternates.get("ja")) else ""
         items.append(
-            f'<li><a href="{href}" lang="{UI[l]["html_lang"]}" hreflang="{UI[l]["hreflang"]}" data-lang="{l}"{current}>{esc(UI[l]["lang_name"])}</a></li>'
+            f'<li><a href="{href}" lang="{UI[l]["html_lang"]}" hreflang="{UI[l]["hreflang"]}" data-lang="{l}" data-cta="lang_menu_{l}"{current}>{esc(UI[l]["lang_name"])}</a></li>'
         )
     items.append('<li><a href="/my/" lang="my" hreflang="my" data-cta="lang_my_menu">မြန်မာ</a></li>')
     note = f'<li><p class="only">{esc(t("ja", "ja_only_note"))}</p></li>' if ja_only else ""
@@ -590,6 +590,8 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
     ]
     if lang == "vi":
         lines.append('<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&subset=vietnamese&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&subset=vietnamese&display=swap" rel="stylesheet"></noscript>')
+    # Language chips and the header menu show မြန်မာ on every page
+    lines.append('<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet"></noscript>')
     lines.append(f'<link rel="stylesheet" href="/assets/style.css?v={CSS_V}">')
     if SITE.get("gsc_verification"):
         lines.append(f'<meta name="google-site-verification" content="{esc(SITE["gsc_verification"])}">')
@@ -805,6 +807,69 @@ def card_pdf(lang):
     return f"/cards/lwt-card-{lang}.pdf" if (ROOT / "static" / "cards" / f"lwt-card-{lang}.pdf").exists() else None
 
 
+NOW_LABEL = {
+    "heavy-snow-trains-buses-roads": "now_heavy_snow",
+    "tet-2027-in-toyama": "now_tet",
+    "passport-renewal-loss": "now_passport",
+    "moving-out": "now_moving_out",
+    "pension-lump-sum": "now_pension",
+    "driving-in-snow": "now_driving_snow",
+    "moving-procedures": "now_moving_in",
+    "tax-return": "now_tax",
+    "garbage-sorting": "now_garbage",
+    "first-steps-in-toyama": "now_first_steps",
+    "sick-or-hurt": "now_sick",
+    "winter-clothes-and-heating": "now_winter_clothes",
+}
+
+
+def now_guide_slugs():
+    """Guides first-time SNS/QR visitors often need this month. Facts stay on the guide pages."""
+    month = TODAY_JST.month
+    if month in (12, 1, 2):
+        slugs = ["heavy-snow-trains-buses-roads", "driving-in-snow", "tet-2027-in-toyama",
+                 "passport-renewal-loss", "moving-out", "pension-lump-sum"]
+    elif month in (3, 4):
+        slugs = ["moving-out", "moving-procedures", "pension-lump-sum", "tax-return",
+                 "passport-renewal-loss", "garbage-sorting"]
+    elif month in (10, 11):
+        slugs = ["winter-clothes-and-heating", "driving-in-snow", "heavy-snow-trains-buses-roads",
+                 "garbage-sorting", "sick-or-hurt", "first-steps-in-toyama"]
+    else:
+        slugs = list(SITE.get("featured_guides") or []) + ["first-steps-in-toyama", "sick-or-hurt", "passport-renewal-loss"]
+    out = []
+    for slug in slugs:
+        if slug in GUIDE_BY_SLUG and slug not in out:
+            out.append(slug)
+    return out[:6]
+
+
+def now_guide_chips(lang, cta_prefix):
+    chips = []
+    for slug in now_guide_slugs():
+        key = NOW_LABEL.get(slug)
+        label = t(lang, key) if key else (GUIDE_BY_SLUG[slug]["lang"].get(lang) or GUIDE_BY_SLUG[slug]["lang"]["en"])["title"]
+        chips.append(
+            f'<a class="chip" href="/{lang}/guides/{slug}/" data-cta="{cta_prefix}{slug.replace("-", "_")}">{esc(label)}</a>'
+        )
+    if not chips:
+        return ""
+    return (f'<div class="now-guides"><p class="now-lead"><b>{esc(t(lang, "now_h"))}</b> {esc(t(lang, "now_lead"))}</p>'
+            f'<div class="chips">{"".join(chips)}</div></div>')
+
+
+def lang_chips(lang, href_for, cta_prefix):
+    items = [f'<span class="hl-label">{esc(t(lang, "home_langs"))}</span>']
+    for other in LANGS:
+        current = ' aria-current="true"' if other == lang else ""
+        items.append(
+            f'<a href="{href_for(other)}" lang="{UI[other]["html_lang"]}" hreflang="{UI[other]["hreflang"]}" '
+            f'data-lang="{other}" data-cta="{cta_prefix}{other}"{current}>{esc(UI[other]["lang_name"])}</a>'
+        )
+    items.append(f'<a href="/my/" lang="my" hreflang="my" data-cta="{cta_prefix}my">မြန်မာ</a>')
+    return f'<nav class="hlangs hlangs-top" aria-label="{esc(t(lang, "language"))}">{"".join(items)}</nav>'
+
+
 def build_home(lang):
     """Top page (2026-12-18 owner brief): two pillars first (jobs, help), then one thing per section."""
     path = f"/{lang}/"
@@ -818,9 +883,11 @@ def build_home(lang):
         f'<p class="lead">{esc(t(lang, "home_lead"))}</p><div class="btns hero-btns">'
         f'<a class="btn big" href="/{lang}/jobs/search/" data-cta="home_jobs">{icon("work")}{esc(t(lang, "home_btn_jobs"))}</a>'
         f'<a class="btn big warm" href="/{lang}/help/" data-cta="home_help">{icon("alert")}{esc(t(lang, "nav_help"))}</a></div>'
-        f'<p class="hero-facts"><a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=f"{len(allj):,}"))}</a>'
-        f'<a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))}</a></p></div>'
+        f'<p class="hero-facts"><a href="/{lang}/jobs/" data-cta="home_jobs_list">{esc(t(lang, "jobs_total", n=f"{len(allj):,}"))}</a>'
+        f'<a href="/{lang}/guides/" data-cta="home_guides_list">{esc(t(lang, "home_guides_n", n=len(GUIDES)))}</a></p></div>'
         f'{hero_photo(lang)}</div>', cls="home-hero")
+    # First visit from SNS or a poster QR: language and this season's guides, without covering the two hero buttons
+    body += "\n" + band(lang_chips(lang, lambda l: f"/{l}/", "home_lang_") + now_guide_chips(lang, "home_now_"), cls="first-visit")
     # 2. Help by problem
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "home_help_h"))}</h2><a href="/{lang}/help/">{esc(t(lang, "help_all"))} →</a></div>{help_nav(lang)}')
     # 3. Job search + 3 featured jobs
@@ -864,7 +931,7 @@ def build_home(lang):
     if season:
         feature = (f'<a class="btn sm warm" href="/{lang}/help/snow-disaster/" data-cta="season_feature">{icon("snow")}{esc(t(lang, "season_feature"))}</a>'
                    if season[0] in ("winter", "rain") and any(h["slug"] == "snow-disaster" for h in HELP) else "")
-        gl = "".join(f'<a class="btn sm ghost" href="/{lang}/guides/{g}/">{esc((GUIDE_BY_SLUG[g]["lang"].get(lang) or GUIDE_BY_SLUG[g]["lang"]["en"])["title"])}</a>'
+        gl = "".join(f'<a class="btn sm ghost" href="/{lang}/guides/{g}/" data-cta="season_guide">{esc((GUIDE_BY_SLUG[g]["lang"].get(lang) or GUIDE_BY_SLUG[g]["lang"]["en"])["title"])}</a>'
                      for g in season[1] if g in GUIDE_BY_SLUG)
         sea = f'<div class="season"><p><span class="tag">{esc(t(lang, "season_label"))}</span> <b>{esc(t(lang, "season_" + season[0]))}</b></p><div class="btns">{feature}{gl}</div></div>'
     cards = ""
@@ -878,7 +945,7 @@ def build_home(lang):
     tiles = ""
     for g in GUIDES[:6]:
         d = g["lang"].get(lang) or g["lang"]["en"]
-        tiles += f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/"><b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
+        tiles += f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/" data-cta="home_guide"><b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><div class="ggrid">{tiles}</div>'
                         f'<div class="btns home-actions"><a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
     # 7. Contact card (PDF) for people and for companies; 8. follow and updates
@@ -1104,7 +1171,7 @@ def build_guides_list(lang):
         if not d:
             continue
         topics.setdefault(g["pillar"], []).append(
-            f'<article class="card"><h3><a href="/{lang}/guides/{g["slug"]}/">{esc(d["title"])}</a></h3>'
+            f'<article class="card"><h3><a href="/{lang}/guides/{g["slug"]}/" data-cta="guides_list">{esc(d["title"])}</a></h3>'
             f'<p>{esc(d["description"])}</p><p class="note guide-date">{esc(t(lang, "last_checked"))}: {fmt_date(g["checked"], lang)}</p></article>'
         )
     labels = {key: esc(t(lang, "pillar_" + key)) for key in topics}
@@ -1112,8 +1179,10 @@ def build_guides_list(lang):
         f'<a class="btn ghost sm" href="#topic-{key}">{labels[key]}</a>' for key in topics
     )
     navigation = f'<nav class="btns guide-topics" aria-label="{esc(t(lang, "guide_topics"))}">{topic_links}</nav>' if topics else ""
-    body = band(f'<h1>{esc(t(lang, "guides_h1"))}</h1><p class="lead">{esc(t(lang, "guides_lead"))}</p>{navigation}'
-                f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/?type=guides">{esc(t(lang, "content_search_guides"))}</a></div>')
+    body = band(f'<h1>{esc(t(lang, "guides_h1"))}</h1><p class="lead">{esc(t(lang, "guides_lead"))}</p>'
+                f'{lang_chips(lang, lambda l: f"/{l}/guides/", "guides_lang_")}'
+                f'{now_guide_chips(lang, "guides_now_")}{navigation}'
+                f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/?type=guides" data-cta="guides_search">{esc(t(lang, "content_search_guides"))}</a></div>')
     for key, cards in topics.items():
         body += "\n" + band(
             f'<section class="guide-topic" aria-labelledby="topic-{key}">'

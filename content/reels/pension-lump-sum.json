@@ -1,0 +1,27 @@
+{
+ "guide": "pension-lump-sum",
+ "video": "_reels/fal/pension-lump-sum.mp4",
+ "ai": true,
+ "emoji": "💴",
+ "prompt": "A closed envelope and a blank bank passbook on a wooden table in a small Japanese apartment, winter light from the window, a packed suitcase softly out of focus in the background, no people, no readable writing, no logos",
+ "hook": [
+  "Leaving Japan?",
+  "Pension money back?"
+ ],
+ "hook_easy": "だったい いちじきんは もらえますか？",
+ "points": [
+  {
+   "en": "File a move-out notice, then claim within 2 years after you have no address in Japan.",
+   "easy": "てんしゅつ とどけを だして、にほんに じゅうしょが なく なってから 2ねん いないに もうしこみます。"
+  },
+  {
+   "en": "You need 6 months or more of pension payments, and less than 10 years in total.",
+   "easy": "ねんきんを 6かげつ いじょう はらって、きかんが 10ねんより みじかい ひとが もらえます。"
+  },
+  {
+   "en": "The amount is based on months paid, up to 60 months.",
+   "easy": "おかねは はらった つきの かずで きまります。いちばん おおくて 60かげつです。"
+  }
+ ],
+ "cta": "Full guide: who can claim, papers, tax, Toyama Pension Office"
+}
