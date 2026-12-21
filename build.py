@@ -749,11 +749,41 @@ def build_perks(lang):
                              f'<ul class="grid perks" role="list">{"".join(perk_card(x, lang) for x in items)}</ul></section>')
     else:
         parts.append(f'<p class="card">{esc(t(lang, "perks_empty"))}</p>')
-    subject = quote("【Live & Work Toyama】特典の掲載について / Perk listing", safe="")
-    parts.append(f'<section class="card" id="for-business" aria-labelledby="h-for-business" style="margin-top:28px">'
-                 f'<h2 id="h-for-business">{esc(t(lang, "perks_biz_h"))}</h2><p>{esc(t(lang, "perks_biz_text"))}</p>'
-                 f'<div class="btns"><a class="btn sm" data-cta="perks_biz_mail" href="mailto:info@liveworktoyama.com?subject={subject}">'
-                 f'{esc(t(lang, "perks_biz_mail"))}</a></div></section>')
+    subject = quote("【Live & Work Toyama】広告・特典の掲載について / Perk listing", safe="")
+    who = "".join(f"<li>{esc(x)}</li>" for x in t(lang, "perks_biz_who"))
+    how_biz = "".join(f"<li>{esc(x)}</li>" for x in t(lang, "perks_biz_how"))
+    card_pdf = f"/cards/lwt-card-{lang}.pdf"
+    guides = (
+        ("phone-and-sim", "perks_guide_phone"),
+        ("bank-account", "perks_guide_bank"),
+        ("sick-or-hurt", "perks_guide_sick"),
+        ("driving-license", "perks_guide_drive"),
+        ("learning-japanese", "perks_guide_learn"),
+        ("first-steps-in-toyama", "perks_guide_first"),
+    )
+    guide_links = "".join(
+        f'<li><a href="/{lang}/guides/{slug}/">{esc(t(lang, key))}</a></li>' for slug, key in guides
+    )
+    note = "" if lang == "ja" else f'<p class="note">{esc(t(lang, "perks_biz_note"))}</p>'
+    parts.insert(3, f'<p class="perk-jump"><a href="#for-business" data-cta="perks_jump_biz">{esc(t(lang, "perks_jump_biz"))}</a></p>')
+    parts.append(
+        f'<section class="card" id="for-business" aria-labelledby="h-for-business" style="margin-top:28px">'
+        f'<h2 id="h-for-business">{esc(t(lang, "perks_biz_h"))}</h2><p>{esc(t(lang, "perks_biz_text"))}</p>'
+        f'<h3>{esc(t(lang, "perks_biz_who_h"))}</h3><ul>{who}</ul>'
+        f'<h3>{esc(t(lang, "perks_biz_no_h"))}</h3><p>{esc(t(lang, "perks_biz_no"))}</p>'
+        f'<h3>{esc(t(lang, "perks_biz_how_h"))}</h3><ol>{how_biz}</ol>{note}'
+        f'<div class="btns"><a class="btn sm" data-cta="perks_biz_contact" href="/business/?contact=ads#contact-biz">'
+        f'{esc(t(lang, "perks_biz_contact"))}</a>'
+        f'<a class="btn sm ghost" data-cta="perks_biz_mail" href="mailto:info@liveworktoyama.com?subject={subject}">'
+        f'{esc(t(lang, "perks_biz_mail"))}</a>'
+        f'<a class="btn sm ghost" data-cta="perks_biz_ads" href="/business/#ads-perks">{esc(t(lang, "perks_biz_ads"))}</a></div>'
+        f'<h3>{esc(t(lang, "perks_intro_h"))}</h3><p>{esc(t(lang, "perks_intro_text"))}</p>'
+        f'<div class="btns"><a class="btn sm" data-cta="perks_intro_poster" href="/poster/">{esc(t(lang, "perks_intro_poster"))}</a>'
+        f'<a class="btn sm ghost" data-cta="perks_intro_card" href="{card_pdf}" download data-dl="card_{lang}">'
+        f'{esc(t(lang, "perks_intro_card"))}</a>'
+        f'<a class="btn sm ghost" data-cta="perks_intro_partners" href="/partners/">{esc(t(lang, "perks_intro_partners"))}</a></div>'
+        f'<h3>{esc(t(lang, "perks_guides_h"))}</h3><ul class="links">{guide_links}</ul></section>'
+    )
     body = band("\n".join(parts), narrow=True)
     # While there are no offers the page stays out of search results and the sitemap (a thin page).
     page(lang, path, t(lang, "perks_h1"), t(lang, "perks_desc"), body, section="perks",
@@ -2696,20 +2726,39 @@ def build_ja_page(name, section):
 def build_business_column():
     """Japanese-only articles for employers: content/business-column/<slug>.html -> /business/column/<slug>/"""
     d = C / "business-column"
-    items = []
+    docs = []
     for f in sorted(d.glob("*.html"), reverse=True) if d.exists() else []:
         meta, sec = read_doc(f)
-        slug = f.stem
-        path = f"/business/column/{slug}/"
-        items.append((meta, path))
+        docs.append((meta, sec, f"/business/column/{f.stem}/"))
+    items = [(meta, path) for meta, _sec, path in docs]
+    for meta, sec, path in docs:
         crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/"), (meta["title"], path)]
+        others = "".join(
+            f'<li><a href="{p}">{esc(m["title"])}</a></li>'
+            for m, p in items if p != path
+        )
+        related = (
+            '<nav class="card" aria-labelledby="h-col-related" style="margin-top:28px">'
+            '<h2 id="h-col-related">関連ページ</h2>'
+            '<ul class="links">'
+            '<li><a href="/business/" data-cta="column_related_biz">企業のみなさまへ（無料ヒアリング・料金）</a></li>'
+            '<li><a href="/partners/" data-cta="column_related_partners">学校・自治体・支援団体向けの紹介・リンク設置キット</a></li>'
+            '<li><a href="/ja/guides/rights-at-work/">職場のルール（働く人向けガイド）</a></li>'
+            '<li><a href="/ja/guides/pay-slip/">給与明細の読み方</a></li>'
+            '<li><a href="/ja/help/">困ったとき（病気・仕事・住まいなど）</a></li>'
+            '<li><a href="/ja/students/">留学生のアルバイトのルール</a></li>'
+            '</ul>'
+            + (f'<h3>ほかの企業向けコラム</h3><ul class="links">{others}</ul>' if others else "")
+            + '</nav>'
+        )
         cta = ('<aside class="card" style="margin-top:28px"><h2>外国人採用の最初の一歩を、富山でお手伝いします</h2>'
                '<p>多言語の求人ページ制作、外国人に届くSNS広告、面接通訳、受け入れ資料づくり。応募は貴社に直接届きます。まずは無料ヒアリング（30分）でご状況をお聞かせください。</p>'
                '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
-               '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a></div></aside>')
+               '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a>'
+               '<a class="btn ghost" data-cta="column_partners" href="/partners/">紹介キットと配布用カードを見る</a></div></aside>')
         body = band(crumbs_html(crumbs, "ja") + f'<p class="meta">{esc(meta.get("date", ""))} 更新 ・ 企業向けコラム</p>'
                     + f'<h1>{esc(meta["title"])}</h1>\n<p class="lead">{esc(meta["description"])}</p>\n'
-                    + sec["body"] + cta, narrow=True)
+                    + sec["body"] + related + cta, narrow=True)
         ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Article", "inLanguage": "ja",
               "headline": meta["title"], "description": meta["description"], "datePublished": meta.get("date"),
               "dateModified": meta.get("updated", meta.get("date")), "mainEntityOfPage": BASE + path,
@@ -2735,7 +2784,10 @@ def build_business_column():
     body = band(crumbs_html(crumbs, "ja") + '<h1>企業向けコラム：富山の外国人採用</h1>'
                 '<p class="lead">富山で外国人スタッフを採用・受け入れる企業さま向けに、手続き・制度・受け入れのコツを公的機関の情報をもとにまとめています。</p>'
                 f'<ul class="links">{lis}</ul>'
-                '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a></div>', narrow=True)
+                '<p>外国人スタッフへの案内には、<a href="/partners/" data-cta="column_index_partners">紹介・リンク設置キットと配布用カード</a>も使えます。</p>'
+                '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
+                '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a>'
+                '<a class="btn ghost" data-cta="column_partners" href="/partners/">紹介キットを見る</a></div>', narrow=True)
     page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。届出、在留カードの確認、受け入れ準備などを公的機関の情報をもとに解説します。",
          body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs)], slim=True, alternates={"ja": "/business/column/"})
 

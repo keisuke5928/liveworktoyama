@@ -250,7 +250,9 @@ if biz_page.exists():
     biz = biz_page.read_text(encoding="utf-8")
     for need in ('id="contact-biz"', 'data-contact-form', 'data-copy-email', 'id="bizfloat"',
                  'data-cta="biz_draft"', 'data-cta="biz_copy"', 'data-cta="biz_copy_email"',
-                 'data-cta="biz_plans_cta"', 'data-cta="biz_float"', 'data-contact-entry="hiring"'):
+                 'data-cta="biz_plans_cta"', 'data-cta="biz_float"', 'data-contact-entry="hiring"',
+                 'data-contact-entry="ads"', 'id="ads-perks"', 'data-cta="biz_perks_contact"',
+                 'contact=ads', '人材紹介・人材派遣・在留資格の手続き'):
         if need not in biz:
             problems.append(f"business/index.html: missing {need}")
     if 'action=' in biz.split('data-contact-form', 1)[-1][:800]:
@@ -323,6 +325,67 @@ if partners.exists():
     for banned in ("ONE NEXUS", "ワンネク", "特定技能支援"):
         if banned in partners_html:
             problems.append(f"partners/index.html: must not mention {banned}")
+    if "/business/#ads-perks" not in partners_html:
+        problems.append("partners/index.html: missing ads-perks link for shops")
+
+# perks listing path for shops (5 languages) and business columns
+for lang in LANGS:
+    perks_page = SITE / lang / "perks" / "index.html"
+    if not perks_page.exists():
+        problems.append(f"{lang}/perks/index.html: missing")
+        continue
+    perks_html = perks_page.read_text(encoding="utf-8")
+    rel = f"{lang}/perks/index.html"
+    for need in (
+        'id="for-business"',
+        'data-cta="perks_jump_biz"',
+        'data-cta="perks_biz_contact"',
+        'data-cta="perks_biz_mail"',
+        'data-cta="perks_intro_poster"',
+        'data-cta="perks_intro_card"',
+        'data-cta="perks_intro_partners"',
+        "/business/?contact=ads#contact-biz",
+        "/poster/",
+        f"/cards/lwt-card-{lang}.pdf",
+        "/partners/",
+        f"/{lang}/guides/phone-and-sim/",
+    ):
+        if need not in perks_html:
+            problems.append(f"{rel}: missing {need}")
+    banned_needles = ("ONE NEXUS", "ワンネク", "特定技能支援")
+    for banned in banned_needles:
+        if banned in perks_html:
+            problems.append(f"{rel}: must not mention {banned}")
+    if lang == "ja" and "人材紹介・人材派遣・在留資格の手続き" not in perks_html:
+        problems.append(f"{rel}: missing banned-industry notice")
+    if lang == "en" and "job introduction, staffing (dispatch), visa procedures" not in perks_html:
+        problems.append(f"{rel}: missing banned-industry notice")
+
+col_root = SITE / "business" / "column"
+if col_root.exists():
+    index_html = (col_root / "index.html").read_text(encoding="utf-8") if (col_root / "index.html").exists() else ""
+    for need in ('data-cta="column_biz"', 'data-cta="column_partners"', "/partners/"):
+        if need not in index_html:
+            problems.append(f"business/column/index.html: missing {need}")
+    for page_html in sorted(col_root.glob("*/index.html")):
+        text = page_html.read_text(encoding="utf-8")
+        rel = page_html.relative_to(SITE).as_posix()
+        for need in (
+            'data-cta="column_biz"',
+            'data-cta="column_plans"',
+            'data-cta="column_partners"',
+            'data-cta="column_related_biz"',
+            'data-cta="column_related_partners"',
+            "/business/?contact=hiring#contact-biz",
+            "/partners/",
+            "/ja/guides/rights-at-work/",
+            "/ja/help/",
+        ):
+            if need not in text:
+                problems.append(f"{rel}: missing {need}")
+        for banned in ("ONE NEXUS", "ワンネク", "特定技能支援"):
+            if banned in text:
+                problems.append(f"{rel}: must not mention {banned}")
 
 # ended listings stay as notice pages, without JobPosting
 archive_file = ROOT / "content/jobs_auto/archive.json"
