@@ -251,6 +251,7 @@
       status.textContent = '';
       navigator.clipboard.writeText(input.value).then(function () {
         status.textContent = btn.getAttribute('data-done');
+        if (window.gtag) gtag('event', 'share', { method: 'copy', item_id: location.pathname, transport_type: 'beacon' });
       }).catch(function () {
         field.hidden = false;
         input.focus();

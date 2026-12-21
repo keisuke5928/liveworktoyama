@@ -370,6 +370,63 @@ if archive_file.exists():
             if not page.exists():
                 problems.append(f"ended company page missing: /{lang}/employers/{slug}/")
 
+# guide reel settings: facts-only JSON used by tools/make_guide_reel.mjs
+reels_dir = ROOT / "content" / "reels"
+if reels_dir.exists():
+    for f in sorted(reels_dir.glob("*.json")):
+        try:
+            cfg = json.loads(f.read_text(encoding="utf-8"))
+        except ValueError as e:
+            problems.append(f"reels/{f.name}: invalid JSON ({e})")
+            continue
+        slug = cfg.get("guide")
+        if slug != f.stem:
+            problems.append(f"reels/{f.name}: guide must match the file name")
+        if not slug or not (ROOT / "content" / "guides" / slug).is_dir():
+            problems.append(f"reels/{f.name}: guide folder content/guides/{slug} is missing")
+        for key in ("video", "prompt", "hook_easy", "cta"):
+            if not str(cfg.get(key) or "").strip():
+                problems.append(f"reels/{f.name}: missing '{key}'")
+        if cfg.get("ai") is not True:
+            problems.append(f"reels/{f.name}: ai must be true for fal.ai background clips")
+        hook = cfg.get("hook")
+        if not isinstance(hook, list) or not (1 <= len(hook) <= 2) or not all(isinstance(x, str) and x.strip() for x in hook):
+            problems.append(f"reels/{f.name}: hook must be 1 or 2 non-empty lines")
+        points = cfg.get("points")
+        if not isinstance(points, list) or len(points) != 3:
+            problems.append(f"reels/{f.name}: points must be 3 items")
+        else:
+            for i, p in enumerate(points, 1):
+                if not isinstance(p, dict) or not str(p.get("en") or "").strip() or not str(p.get("easy") or "").strip():
+                    problems.append(f"reels/{f.name}: point {i} needs en and easy")
+
+# news and guide pages: share, follow and next-help CTAs
+for lang in LANGS:
+    news_root = SITE / lang / "news"
+    if news_root.exists():
+        sample = next((p for p in sorted(news_root.glob("*/index.html"))), None)
+        if sample:
+            html = sample.read_text(encoding="utf-8")
+            rel = sample.relative_to(SITE).as_posix()
+            for need in ('class="sect share"', 'data-share-net="facebook"', 'data-cta="share_facebook"',
+                         'data-cta="share_copy"', 'data-cta="news_help"'):
+                if need not in html:
+                    problems.append(f"{rel}: missing {need}")
+    for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads"):
+        page = SITE / lang / "guides" / slug / "index.html"
+        if not page.exists():
+            problems.append(f"/{lang}/guides/{slug}/: missing")
+            continue
+        html = page.read_text(encoding="utf-8")
+        rel = page.relative_to(SITE).as_posix()
+        for need in ('class="sect share"', 'data-share-net="line"', 'data-cta="share_line"',
+                     'data-cta="share_copy"', 'data-cta="guide_more"', 'data-cta="guide_help"',
+                     'data-cta="follow_facebook"'):
+            if need not in html:
+                problems.append(f"{rel}: missing {need}")
+        if 'id="h-share"' in html and "Share this guide" not in html and lang == "en":
+            problems.append(f"{rel}: guide share heading must say Share this guide")
+
 if problems:
     print("\n".join(problems))
     print(f"\nFAILED: {len(problems)} problem(s)")

@@ -3,7 +3,7 @@
 
 Runs in GitHub Actions (.github/workflows/metrics.yml) with a Google service account.
 Only aggregated numbers are saved (pages, languages, devices, countries, search queries,
-cta_click by data-cta value, and UTM source/campaign). No personal data is collected or stored.
+cta_click by data-cta value, share by method and page, and UTM source/campaign). No personal data is collected or stored.
 
 Environment:
   GA_SA_KEY         service account key (JSON text)
@@ -139,6 +139,16 @@ def main():
             s, prop, days, ["customEvent:cta"], ["eventCount"],
             "register custom dimension cta in GA4 (event parameter: cta)",
             limit=50, flt=cta_flt)
+        # share by method (facebook, line, copy, native, ...). Needs custom dimension "method" if used as a breakdown.
+        share_flt = {"filter": {"fieldName": "eventName", "stringFilter": {"value": "share"}}}
+        r["share_by_method"] = ga_or_note(
+            s, prop, days, ["customEvent:method"], ["eventCount"],
+            "register custom dimension method in GA4 (event parameter: method)",
+            limit=20, flt=share_flt)
+        r["share_by_page"] = ga_or_note(
+            s, prop, days, ["pagePath"], ["eventCount"],
+            "share events by page unavailable",
+            limit=40, flt=share_flt)
         # Manual UTM tags: poster QR (utm_source=poster), contact cards (utm_source=card), Facebook posts, SNS reels.
         # sessionManual* are standard GA4 dimensions; still fall back so a query error cannot stop the rest of the fetch.
         r["utm_sources"] = ga_or_note(
