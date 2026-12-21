@@ -1,5 +1,5 @@
-title: Do I need to file a tax return in Japan? (kakutei shinkoku 2027 guide for workers)
-description: Most company workers in Japan do not need a tax return. Who must file, who can get tax back (left a job, medical costs), the 2027 dates (16 Feb to 15 Mar), and how to file with a smartphone.
+title: Tax return Japan 2027: do I need kakutei shinkoku? Refunds from 1 January
+description: Most company workers in Japan do not need a tax return. Who must file, who can get a refund (left a job, medical costs), refund filing from 1 January 2027, and the 16 Feb to 15 Mar 2027 period.
 ---
 Most people who work for one company do not need to file a tax return (kakutei shinkoku). The company finishes your income tax in the year-end adjustment (nenmatsu chōsei). But some people must file, and some people can get tax back by filing.
 

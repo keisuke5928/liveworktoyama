@@ -1,5 +1,5 @@
-title: Cara membaca slip gaji di Jepang: gaji, asuransi dan pajak
-description: Cara membaca slip gaji Jepang (kyuyo meisaisho): gaji pokok, lembur, asuransi, pensiun, pajak penghasilan, pajak penduduk, dan apa yang perlu diperiksa setiap bulan.
+title: UMR Toyama 2026: 1.119 yen per jam, dan cara membaca slip gaji
+description: UMR Toyama 2026 adalah 1.119 yen per jam sejak 1 Oktober 2026. Cara membaca slip gaji, lembur, asuransi, pajak, dan apa yang dicek setiap bulan.
 ---
 Slip gaji (kyuyo meisaisho) menunjukkan berapa yang Anda dapat dan apa saja yang dipotong. Simpan semua slip gaji.
 
@@ -21,11 +21,13 @@ Slip gaji (kyuyo meisaisho) menunjukkan berapa yang Anda dapat dan apa saja yang
 2. Pastikan gaji Anda tidak di bawah upah minimum Prefektur Toyama.
 3. Jika ada yang salah, tanyakan dulu ke perusahaan. Jika tidak selesai, hubungi layanan konsultasi tenaga kerja.
 
-## Berapa upah minimum di Toyama?
-1. Mulai 1 Oktober 2026, upah minimum Prefektur Toyama adalah 1.119 yen per jam (sebelumnya 1.062 yen).
+## Berapa UMR Toyama 2026?
+1. UMR (upah minimum) Prefektur Toyama 2026: mulai 1 Oktober 2026, 1.119 yen per jam. Sebelumnya 1.062 yen.
 2. Berlaku untuk semua pekerja, termasuk paruh waktu, peserta magang teknis, dan pekerja asing.
 3. Contoh: 8 jam × 21 hari = 168 jam, jadi minimal sekitar 188.000 yen per bulan sebelum potongan.
 4. Jika upah per jam Anda lebih rendah, tanyakan ke perusahaan atau pojok konsultasi tenaga kerja.
+5. Penjelasan lebih lengkap: [UMR Toyama 2026](/id/news/2026-11-28-toyama-minimum-wage-1119/).
+
 ## Bagaimana pajak penduduk jika saya berhenti kerja?
 1. Selama bekerja, perusahaan memotong pajak penduduk dari gaji setiap bulan dari Juni sampai Mei tahun berikutnya (tokubetsu choshu).
 2. Jika berhenti kerja, biasanya Anda membayar sisanya sendiri dengan slip pembayaran dari kota (futsu choshu). Di Kota Toyama dibagi 4 kali: Juni, Agustus, Oktober, dan Januari.

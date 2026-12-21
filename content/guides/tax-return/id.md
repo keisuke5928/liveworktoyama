@@ -1,5 +1,5 @@
-title: Apakah saya perlu lapor pajak (kakutei shinkoku) di Jepang? Panduan 2027 untuk pekerja
-description: Sebagian besar karyawan di Jepang tidak perlu lapor pajak sendiri. Siapa yang wajib lapor, siapa yang bisa dapat pengembalian pajak (berhenti kerja, biaya medis), jadwal 2027 (16 Feb–15 Mar), dan cara lapor lewat ponsel.
+title: Kakutei shinkoku 2027: perlu lapor pajak? Pengembalian mulai 1 Januari
+description: Sebagian besar karyawan di Jepang tidak perlu lapor pajak sendiri. Siapa yang wajib, siapa yang bisa dapat uang kembali, lapor pengembalian mulai 1 Januari 2027, dan jadwal 16 Feb–15 Mar.
 ---
 Sebagian besar orang yang bekerja di satu perusahaan tidak perlu lapor pajak sendiri (kakutei shinkoku). Perusahaan sudah menyelesaikan pajak penghasilan lewat penyesuaian akhir tahun (nenmatsu chōsei). Tetapi ada orang yang wajib lapor, dan ada yang bisa mendapat pengembalian pajak kalau lapor.
 

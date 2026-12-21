@@ -20,6 +20,7 @@ Pada Januari 2024, gempa bumi Semenanjung Noto juga menimbulkan kerusakan di Toy
 1. Sebelum menyalakan mesin mobil, bersihkan salju di sekitar knalpot. Knalpot yang tertutup bisa menyebabkan keracunan karbon monoksida.
 2. Jika mobil Anda terjebak salju, jaga knalpot tetap bersih dan buka jendela sedikit.
 3. Jangan membersihkan salju di atap sendirian. Banyak kecelakaan terjadi setiap musim dingin.
+4. Untuk cek kereta, bus, jalan, dan pipa beku, lihat [Salju lebat: kereta, bus, jalan, dan pipa air](/id/guides/heavy-snow-trains-buses-roads/).
 
 ## Apa arti tingkat evakuasi?
 1. Kota mengeluarkan informasi evakuasi dalam 5 tingkat.

@@ -1,12 +1,15 @@
-title: Bagaimana bekerja di konstruksi di Jepang? Pekerjaan, visa dan bahasa Jepang
-description: Informasi untuk orang asing yang ingin bekerja di konstruksi di Jepang: jenis pekerjaan, Tokutei Ginou bidang konstruksi (ujian dan bahasa Jepang), keselamatan dan kerja musim dingin, bahasa Jepang di lokasi kerja, dan lowongan terbaru di Toyama.
+title: Job bangunan di Jepang namanya apa? Konstruksi, jenis pekerjaan dan visa
+description: Job bangunan di Jepang disebut konstruksi (建設). Ada teknik sipil, bangunan, serta pipa dan listrik. Syarat Tokutei Ginou, keselamatan, kerja musim dingin, dan lowongan di Toyama.
 ---
-## Pekerjaan apa saja di konstruksi?
+## Job bangunan di Jepang namanya apa?
+Dalam bahasa Jepang, pekerjaan bangunan atau konstruksi disebut kensetsu (建設). Di Tokutei Ginou, bidang ini dibagi menjadi 3: teknik sipil, bangunan, serta infrastruktur dan peralatan.
+
+## Bidang konstruksi di Jepang apa saja?
 1. Teknik sipil (土木): jalan, jembatan, sungai.
 2. Bangunan (建築): rumah dan gedung, perancah, interior.
 3. Infrastruktur dan peralatan: pipa, listrik, insulasi.
 
-Lowongan konstruksi terbaru di Toyama ada di bagian bawah halaman ini.
+Lowongan konstruksi terbaru di Toyama ada di bagian bawah halaman ini. Situs ini tidak menerima lamaran. Lamar langsung dari halaman lowongan asli.
 
 ## Bisakah bekerja di konstruksi dengan visa Tokutei Ginou?
 Bisa. Ada 3 kategori: teknik sipil, bangunan, serta infrastruktur dan peralatan.
@@ -31,4 +34,5 @@ Di Toyama banyak salju saat musim dingin. Sebagian pekerjaan luar ruangan bisa b
 4. 危ない（あぶない, abunai）— bahaya! hati-hati!
 5. 現場（げんば, genba）— lokasi kerja.
 +++ links
+- [Tokutei Ginou bidang konstruksi (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/ssw/construction.html)
 - [Tokutei Ginou (Badan Imigrasi)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)

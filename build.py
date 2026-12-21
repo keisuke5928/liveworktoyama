@@ -2601,6 +2601,16 @@ def build_business_column():
               "headline": meta["title"], "description": meta["description"], "datePublished": meta.get("date"),
               "dateModified": meta.get("updated", meta.get("date")), "mainEntityOfPage": BASE + path,
               "author": {"@type": "Organization", "name": SITE["name"]}, "publisher": {"@type": "Organization", "name": SITE["name"]}}]
+        faq = []
+        for q, a in re.findall(r"<h2>(.+?)</h2>(.*?)(?=<h2>|$)", sec["body"], re.S):
+            q = re.sub(r"<[^>]+>", "", q).strip()
+            text = re.sub(r"<[^>]+>", " ", a)
+            text = re.sub(r"\s+", " ", text).strip()
+            if q.endswith(("?", "？")) and text:
+                faq.append({"q": q, "a": text})
+        if faq:
+            ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja",
+                       "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq]})
         page("ja", path, meta["title"], meta["description"], body, section="business", ja_only=True, jsonld=ld,
              slim=True, alternates={"ja": path}, lastmod=meta.get("updated", meta.get("date")))
     global BIZ_COLUMNS

@@ -1,5 +1,5 @@
-title: Bagaimana bekerja di restoran di Jepang? Pekerjaan, visa dan bahasa Jepang
-description: Informasi untuk orang asing yang ingin bekerja di restoran di Jepang: dapur dan pelayanan, kerja paruh waktu pelajar, Tokutei Ginou bidang jasa makanan, bahasa Jepang di restoran, dan lowongan terbaru di Toyama.
+title: Kerja restoran di Jepang: pekerjaan dapur, pelayanan, visa dan bahasa Jepang
+description: Kerja restoran di Jepang untuk orang asing: dapur dan hall, arubaito pelajar hingga 28 jam seminggu, Tokutei Ginou jasa makanan (penerimaan baru sedang dihentikan), bahasa Jepang di restoran, dan lowongan di Toyama.
 ---
 ## Pekerjaan apa saja di restoran?
 1. Dapur: persiapan bahan (仕込み), memasak, mencuci piring.
@@ -12,9 +12,12 @@ Lowongan restoran dan makanan terbaru di Toyama ada di bagian bawah halaman ini.
 Bisa, jika punya izin kegiatan di luar status (資格外活動許可). Maksimal 28 jam seminggu, dan maksimal 8 jam sehari saat libur panjang sekolah. Tidak boleh bekerja di bar atau klub yang menjamu tamu.
 
 ## Bisakah bekerja di restoran dengan visa Tokutei Ginou?
-Bisa. Tokutei Ginou punya bidang "jasa makanan" (外食業). Pekerjaannya memasak, melayani tamu dan manajemen toko. Pekerja tidak boleh menjamu tamu (接待).
+Tokutei Ginou punya bidang "jasa makanan" (外食業). Pekerjaannya memasak, melayani tamu dan manajemen toko. Pekerja tidak boleh menjamu tamu (接待).
 
-Bidang ini punya batas jumlah pekerja. Pemerintah menyatakan bisa menghentikan penerimaan baru jika jumlahnya mencapai batas. Cek halaman Kementerian Pertanian di bawah untuk informasi terbaru. Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
+Kementerian Pertanian, Kehutanan dan Perikanan menyatakan penerimaan baru Tokutei Ginou No. 1 bidang jasa makanan sedang dihentikan, karena jumlah orang dengan status ini sudah mencapai batas 50.000 orang. Cek halaman kementerian di bawah untuk informasi terbaru. Kerja paruh waktu pelajar adalah aturan yang berbeda. Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
+
+## Di mana lowongan restoran di Toyama?
+Lowongan restoran dan makanan di Toyama ada di bagian bawah halaman ini. Situs ini tidak menerima lamaran dan tidak menjadi perantara. Lamar langsung dari halaman lowongan asli.
 
 ## Bahasa Jepang yang dipakai di restoran
 1. いらっしゃいませ (irasshaimase) — selamat datang.

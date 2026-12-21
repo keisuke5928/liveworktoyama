@@ -12,9 +12,9 @@ Tin tuyển dụng nhà hàng, thực phẩm mới nhất ở Toyama ở cuối 
 Có, nếu có giấy phép hoạt động ngoài tư cách (資格外活動許可). Tối đa 28 giờ/tuần, kỳ nghỉ dài tối đa 8 giờ/ngày. Không được làm ở quán bar, câu lạc bộ có tiếp khách.
 
 ## Có thể làm ở nhà hàng với visa kỹ năng đặc định không?
-Có. Kỹ năng đặc định có ngành "dịch vụ ăn uống" (外食業). Công việc là nấu ăn, phục vụ khách và quản lý cửa hàng. Không được tiếp khách (接待).
+Kỹ năng đặc định có ngành "dịch vụ ăn uống" (外食業). Công việc là nấu ăn, phục vụ khách và quản lý cửa hàng. Không được tiếp khách (接待).
 
-Ngành này có giới hạn số người. Chính phủ cho biết có thể dừng cấp mới khi đạt giới hạn. Hãy xem trang của Bộ Nông Lâm Thủy sản bên dưới để biết tin mới nhất. Về trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi.
+Bộ Nông Lâm Thủy sản cho biết việc tiếp nhận mới kỹ năng đặc định số 1 ngành dịch vụ ăn uống đang bị dừng, vì số người có tư cách này đã đạt giới hạn 50.000 người. Hãy xem trang của bộ bên dưới để biết tin mới nhất. Làm thêm của du học sinh là quy định khác. Về trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi.
 
 ## Tiếng Nhật dùng ở nhà hàng
 1. いらっしゃいませ (irasshaimase) — xin chào quý khách.
