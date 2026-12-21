@@ -252,7 +252,12 @@ if biz_page.exists():
                  'data-cta="biz_draft"', 'data-cta="biz_copy"', 'data-cta="biz_copy_email"',
                  'data-cta="biz_plans_cta"', 'data-cta="biz_float"', 'data-contact-entry="hiring"',
                  'data-contact-entry="ads"', 'id="ads-perks"', 'data-cta="biz_perks_contact"',
-                 'contact=ads', '人材紹介・人材派遣・在留資格の手続き'):
+                 'contact=ads', '人材紹介・人材派遣・在留資格の手続き',
+                 'id="biz-columns"', 'id="topic-hire"', 'id="topic-onboard"', 'id="topic-retain"',
+                 'id="topic-pr"', 'data-cta="column_topic_hire"', 'data-cta="biz_columns_hearing"',
+                 'data-cta="biz_columns_job"', '/business/?contact=job#contact-biz',
+                 '/business/column/2026-12-21-job-posting-for-foreign-workers/',
+                 '/business/column/2026-12-21-easy-japanese-safety-instructions/'):
         if need not in biz:
             problems.append(f"business/index.html: missing {need}")
     if 'action=' in biz.split('data-contact-form', 1)[-1][:800]:
@@ -364,9 +369,19 @@ for lang in LANGS:
 col_root = SITE / "business" / "column"
 if col_root.exists():
     index_html = (col_root / "index.html").read_text(encoding="utf-8") if (col_root / "index.html").exists() else ""
-    for need in ('data-cta="column_biz"', 'data-cta="column_partners"', "/partners/"):
+    for need in ('data-cta="column_biz"', 'data-cta="column_partners"', "/partners/",
+                 'id="topic-hire"', 'id="topic-onboard"', 'id="topic-retain"', 'id="topic-pr"',
+                 'data-cta="column_topic_hire"', 'data-cta="column_topic_onboard"',
+                 'data-cta="column_topic_retain"', 'data-cta="column_topic_pr"',
+                 'data-cta="column_job"', '/business/?contact=job#contact-biz',
+                 '/business/column/2026-12-21-job-posting-for-foreign-workers/',
+                 '/business/column/2026-12-21-easy-japanese-safety-instructions/',
+                 '採用前・求人準備', '受け入れ準備', '定着・現場の多言語化', '店舗・サービスのPR'):
         if need not in index_html:
             problems.append(f"business/column/index.html: missing {need}")
+    col_pages = list(col_root.glob("*/index.html"))
+    if len(col_pages) < 8:
+        problems.append(f"business/column: expected at least 8 articles, found {len(col_pages)}")
     for page_html in sorted(col_root.glob("*/index.html")):
         text = page_html.read_text(encoding="utf-8")
         rel = page_html.relative_to(SITE).as_posix()
@@ -394,6 +409,22 @@ if col_root.exists():
         for banned in ("ONE NEXUS", "ワンネク", "特定技能支援"):
             if banned in text:
                 problems.append(f"{rel}: must not mention {banned}")
+        if "2026-12-21-job-posting-for-foreign-workers" in rel:
+            for need in ("1,119円", "2026年12月21日確認", "/business/?contact=job#contact-biz",
+                         "https://jsite.mhlw.go.jp/toyama-roudoukyoku/",
+                         "/business/column/2026-12-06-hiring-foreign-workers-procedures/"):
+                if need not in text:
+                    problems.append(f"{rel}: missing {need}")
+        if "2026-12-21-easy-japanese-safety-instructions" in rel:
+            for need in ("2026年12月21日確認",
+                         "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kyoiku/92484001.html",
+                         "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000186714.html",
+                         "/ja/guides/working-in-factories/", "/ja/guides/working-in-care/",
+                         "/ja/guides/working-in-restaurants/",
+                         "/cards/lwt-card-easy.pdf",
+                         "/business/column/2026-12-21-first-month-retention-multilingual-rules/"):
+                if need not in text:
+                    problems.append(f"{rel}: missing {need}")
 
 # ended listings stay as notice pages, without JobPosting
 archive_file = ROOT / "content/jobs_auto/archive.json"
