@@ -29,6 +29,7 @@ description: とやまで ざいりゅうきかんを こうしん する とき
 ## わからない ときは？
 1. にゅうかんの でんわ：0570-013904（へいじつ）。
 2. このサイトは ひとりひとりの ことは きめません。にゅうかんか ぎょうせいしょしに きいて ください。
+3. おっと・つまや こどもと くらしたい ときは [かぞくを にほんに よぶ](/easy/guides/bringing-family-to-japan/)を みて ください。
 +++ links
 - [ざいりゅうきかんの こうしん（にゅうかん）](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [あたらしい てすうりょう（にゅうかん）](https://www.moj.go.jp/isa/01_00644.html)

@@ -28,6 +28,7 @@ Jika Anda hamil, atau bayi baru lahir, beberapa kantor perlu pemberitahuan. Bata
 3. Ajukan di kantor imigrasi wilayah sesuai alamat. Di Toyama itu Cabang Toyama Biro Imigrasi Nagoya. Pusat informasi: 0570-013904.
 4. Jika ayah dan ibu sama-sama warga negara asing, daftarkan juga kelahiran di kedutaan atau konsulat dan ambil paspor anak. Tanyakan dokumen yang dibutuhkan.
 5. Untuk kasus Anda, tanyakan imigrasi atau gyoseishoshi. Situs ini tidak memutuskan kasus visa.
+6. Jika nanti suami/istri atau anak datang dari luar negeri, lihat [Membawa keluarga ke Jepang](/id/guides/bringing-family-to-japan/).
 
 ## Berapa tunjangan persalinan?
 1. Jika saat lahir Anda ikut asuransi kesehatan publik Jepang, asuransi membayar sekaligus, pada prinsipnya 500.000 yen per anak. Jika kelahiran tidak tercakup sistem kompensasi obstetri, jumlahnya 488.000 yen.

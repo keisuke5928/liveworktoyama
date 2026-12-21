@@ -33,6 +33,7 @@ Lệ phí trả bằng tem thu nhập (shunyu inshi). Nộp đơn trực tuyến
 1. Giấy tờ cần thiết khác nhau theo tư cách lưu trú. Hãy xem danh sách cho tư cách của bạn trên trang web của Cục Xuất nhập cảnh.
 2. Hỏi về mẫu đơn và giấy tờ: Trung tâm thông tin lưu trú người nước ngoài 0570-013904 (ngày thường).
 3. Trang này không đánh giá trường hợp cá nhân. Nếu không chắc, hãy hỏi Cục Xuất nhập cảnh hoặc gyoseishoshi (chuyên viên thủ tục hành chính).
+4. Nếu muốn vợ/chồng hoặc con sống cùng, xem [Đưa gia đình sang Nhật](/vi/guides/bringing-family-to-japan/).
 +++ links
 - [Gia hạn thời gian lưu trú (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [Lệ phí mới từ 1/10/2026 (tiếng Nhật)](https://www.moj.go.jp/isa/01_00644.html)

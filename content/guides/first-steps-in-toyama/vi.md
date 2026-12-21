@@ -11,7 +11,7 @@ Hãy bắt đầu bằng việc đăng ký địa chỉ mới. Sau đó, tìm hi
 
 ## Tôi nên tìm hiểu gì trong tuần đầu tiên?
 - **Thu gom rác.** Hỏi cơ quan hành chính địa phương hoặc đơn vị quản lý tòa nhà về ngày thu gom, nơi bỏ rác và việc có cần dùng túi rác quy định hay không. [Cách phân loại và bỏ rác](/vi/guides/garbage-sorting/)
-- **Khám bệnh.** Tìm một phòng khám gần nhà. Hỏi giờ khám và xem nơi đó có hỗ trợ ngôn ngữ bạn muốn dùng không. Tìm trước nơi có thể đến khám vào ban đêm hoặc ngày nghỉ. Khi cần xe cấp cứu, gọi **119**. [Làm gì khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/)
+- **Khám bệnh.** Tìm một phòng khám gần nhà. Hỏi giờ khám và xem nơi đó có hỗ trợ ngôn ngữ bạn muốn dùng không. Tìm trước nơi có thể đến khám vào ban đêm hoặc ngày nghỉ. Khi cần xe cấp cứu, gọi **119**. [Làm gì khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/). Nha sĩ và thuốc: [Nha sĩ và nhà thuốc](/vi/guides/dentist-and-pharmacy/)
 - **Nhập học hoặc chuyển trường cho con.** Nếu con bạn sắp học tiểu học hoặc trung học cơ sở, hãy hỏi hội đồng giáo dục nơi ở mới về trường con sẽ theo học, giấy tờ cần mang theo và hỗ trợ tiếng Nhật hoặc phiên dịch. Nếu cần tìm nhà trẻ hay trường mẫu giáo, hãy hỏi cơ quan hành chính địa phương. Xem [Nhà trẻ và trường học](/vi/guides/nursery-and-school/). [Tỉnh Toyama: hướng dẫn về chăm sóc và giáo dục trẻ em dành cho cư dân nước ngoài](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
 
 ## Tôi có thể học tiếng Nhật hoặc xin hỗ trợ ở đâu?

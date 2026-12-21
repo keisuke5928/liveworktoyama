@@ -41,6 +41,20 @@
     "vi": ["mang thai ở Nhật", "khai sinh", "sổ sức khỏe mẹ bé", "tiền hỗ trợ sinh"],
     "id": ["hamil di Jepang", "akta kelahiran", "buku KIA", "tunjangan persalinan"]
   },
+  "bringing-family-to-japan": {
+    "en": ["bring family to Japan", "dependent visa", "family stay visa", "invite spouse to Japan", "kazoku taizai"],
+    "easy": ["かぞくを にほんに よぶ", "かぞくたいざい", "おっとを よぶ", "こどもを よぶ"],
+    "ja": ["家族滞在", "家族を呼ぶ", "配偶者ビザ", "子どもを呼び寄せる", "帯同"],
+    "vi": ["bảo lãnh gia đình sang Nhật", "visa gia đình Nhật", "đưa vợ sang Nhật", "kazoku taizai"],
+    "id": ["bawa keluarga ke Jepang", "visa keluarga Jepang", "undang istri ke Jepang", "kazoku taizai"]
+  },
+  "dentist-and-pharmacy": {
+    "en": ["dentist Toyama", "toothache Sunday Toyama", "pharmacy Toyama", "buy medicine Japan", "holiday dentist"],
+    "easy": ["はいしゃ とやま", "はが いたい", "くすりを かう", "やっきょく にちようび"],
+    "ja": ["富山 歯医者", "休日 歯科", "日曜 薬局", "市販薬", "当番薬局"],
+    "vi": ["nha sĩ Toyama", "đau răng chủ nhật", "nhà thuốc Toyama", "mua thuốc Nhật"],
+    "id": ["dokter gigi Toyama", "sakit gigi hari Minggu", "apotek Toyama", "beli obat Jepang"]
+  },
   "renewing-your-stay": {
     "en": ["renew my visa", "visa renewal", "my visa is about to expire"],
     "easy": ["びざを のばす", "びざの きげんが きれる"],

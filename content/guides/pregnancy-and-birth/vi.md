@@ -28,6 +28,7 @@ Khi mang thai hoặc vừa sinh, cần báo cho vài cơ quan. Hạn rất ngắ
 3. Nộp tại cục xuất nhập cảnh khu vực theo địa chỉ. Ở Toyama là Chi nhánh Toyama của Cục Xuất nhập cảnh Nagoya. Trung tâm thông tin: 0570-013904.
 4. Nếu cả bố và mẹ đều là người nước ngoài, cũng khai sinh với đại sứ quán hoặc lãnh sự quán và lấy hộ chiếu cho trẻ. Hỏi đại sứ quán giấy tờ cần thiết.
 5. Trường hợp của bạn, hỏi nhập cảnh hoặc hành chính thư sĩ. Trang này không quyết định visa.
+6. Nếu sau này đón vợ/chồng hoặc con từ nước ngoài, xem [Đưa gia đình sang Nhật](/vi/guides/bringing-family-to-japan/).
 
 ## Tiền hỗ trợ sinh là bao nhiêu?
 1. Nếu lúc sinh bạn tham gia bảo hiểm y tế công của Nhật, bảo hiểm trả một lần, về nguyên tắc 500.000 yên mỗi trẻ. Nếu ca sinh không thuộc hệ thống bồi thường sản khoa, là 488.000 yên.

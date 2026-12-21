@@ -33,6 +33,7 @@ Biaya dibayar dengan materai pendapatan (shunyu inshi). Pengajuan online punya b
 1. Dokumen yang diperlukan berbeda menurut status tinggal. Cek daftar untuk status Anda di situs imigrasi.
 2. Pertanyaan tentang formulir dan dokumen: Pusat Informasi Tinggal Warga Asing 0570-013904 (hari kerja).
 3. Situs ini tidak menilai kasus pribadi. Jika ragu, tanyakan ke imigrasi atau gyoseishoshi (juru tulis administrasi berlisensi).
+4. Jika ingin suami/istri atau anak tinggal bersama, lihat [Membawa keluarga ke Jepang](/id/guides/bringing-family-to-japan/).
 +++ links
 - [Perpanjangan masa tinggal (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [Biaya baru sejak 1 Oktober 2026 (bahasa Jepang)](https://www.moj.go.jp/isa/01_00644.html)

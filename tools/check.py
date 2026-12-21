@@ -532,7 +532,7 @@ for lang in LANGS:
                 if need not in html:
                     problems.append(f"{rel}: missing {need}")
     for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads",
-                 "nursery-and-school", "pregnancy-and-birth"):
+                 "nursery-and-school", "pregnancy-and-birth", "bringing-family-to-japan", "dentist-and-pharmacy"):
         page = SITE / lang / "guides" / slug / "index.html"
         if not page.exists():
             problems.append(f"/{lang}/guides/{slug}/: missing")

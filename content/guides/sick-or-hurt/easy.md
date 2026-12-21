@@ -33,6 +33,10 @@ description: とやまで びょうきや けがを した とき。きゅうき
 1. くにの「いりょう じょうほう ネット」で、ことばや よる・やすみの ひから さがせます。
 2. つうやくが ひつような ときは、とやまけん がいこくじん ワンストップ そうだんセンター（へいじつ、076-441-6330）が てつだいます。
 3. にんしんした とき、こどもが うまれた ときは [にんしんした とき・こどもが うまれた とき](/easy/guides/pregnancy-and-birth/)を みて ください。
+
+## はが いたい とき、くすりが ほしい ときは？
+1. はいしゃ、やすみの ひの はいしゃ、やっきょく、みせの くすりは [とやまで はいしゃに いく・くすりを かう](/easy/guides/dentist-and-pharmacy/)を みて ください。
+2. とやましの きゅうかん センターに しかは ありません。にちようび・しゅくじつは、けんの しか センターか とうばんの はいしゃへ いきます。
 +++ links
 - [とやまし・いしかい きゅうかんセンター](https://www.toyamashi-med.or.jp/emergency/)
 - [たかおかし きゅうかん いりょう センター](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
@@ -40,3 +44,4 @@ description: とやまで びょうきや けがを した とき。きゅうき
 - [きゅうきゅう いりょう でんわ そうだん #7119（いみずし）](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [いりょう じょうほう ネット とやまけん](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [とやまけん がいこくじん ワンストップ そうだんセンター](https://www.tic-toyama.or.jp/life/consultation.html)
+- [やすみの ひの はいしゃ（とやまけん）](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
