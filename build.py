@@ -612,7 +612,7 @@ def page(lang, path, title, desc, body, *, section=None, alternates=None, og_ima
     alternates = alternates or {lang: path}
     full_title = title if title.endswith(SITE["name"]) else f"{title} | {SITE['name']}"
     doc = head(lang, full_title, desc, path, alternates, og_image, og_type, jsonld, xdefault, extra=extra)
-    body_tag = '<body class="home-page">' if section == "home" else "<body>"
+    body_tag = '<body class="home-page">' if section == "home" else ('<body class="biz-page">' if path == "/business/" else "<body>")
     doc += body_tag + "\n" + header(lang, section, alternates, ja_only)
     doc += (banner or scene(lang if not ja_only else "ja", slim)) + "\n"
     doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer(lang)
@@ -2206,12 +2206,15 @@ def build_employers_list(lang):
 def employer_cta(name):
     """Japanese box for the company's own staff: free corrections and help with hiring foreign staff (B2B entry)."""
     subj = quote(f"【Live & Work Toyama】{name} の掲載について")
+    contact = esc("/business/?contact=hiring&company=" + quote(name, safe="") + "#contact-biz")
     return ('<aside class="card bizcta" lang="ja"><h2>この企業の採用ご担当者さまへ</h2>'
             '<p>このページは、公開されている求人情報をもとに自動で作成しています。掲載は無料で、お申し込みなしに有料へ切り替わることはありません。掲載内容の修正・削除のご依頼も無料で、すぐに対応します。</p>'
             '<p>外国人スタッフの採用を進めたい場合は、多言語の求人ページ制作や面接通訳などもご相談いただけます。</p>'
             '<p>求人を5言語でまとめて一覧の上部に載せる「求人の有料掲載（PR）」は、1求人 月10,000円（税抜）から。<a data-cta="employer_paid" href="/business/#plan-paid">内容を見る</a></p>'
-            f'<div class="btns"><a class="btn sm" data-cta="employer_mail" href="mailto:info@liveworktoyama.com?subject={subj}">メールで連絡する</a>'
-            '<a class="btn sm ghost" data-cta="employer_biz" href="/business/">企業向けサービスを見る</a></div></aside>')
+            f'<div class="btns"><a class="btn sm" data-cta="employer_biz" href="{contact}">無料ヒアリング・掲載内容の確認</a>'
+            f'<a class="btn sm ghost" data-cta="employer_mail" href="mailto:info@liveworktoyama.com?subject={subj}">メールで直接連絡する</a>'
+            '<a class="btn sm ghost" data-cta="employer_plans" href="/business/">企業向けサービスを見る</a></div>'
+            '<p class="note">案内先は日本語の企業向けページです。求職者の方は、各求人の元のページからご応募ください。</p></aside>')
 
 
 def build_employer(e, lang):
@@ -2592,7 +2595,7 @@ def build_business_column():
         crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/"), (meta["title"], path)]
         cta = ('<aside class="card" style="margin-top:28px"><h2>外国人採用の最初の一歩を、富山でお手伝いします</h2>'
                '<p>多言語の求人ページ制作、外国人に届くSNS広告、面接通訳、受け入れ資料づくり。応募は貴社に直接届きます。まずは無料ヒアリング（30分）でご状況をお聞かせください。</p>'
-               '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/#contact-biz">無料ヒアリングを申し込む</a>'
+               '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
                '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a></div></aside>')
         body = band(crumbs_html(crumbs, "ja") + f'<p class="meta">{esc(meta.get("date", ""))} 更新 ・ 企業向けコラム</p>'
                     + f'<h1>{esc(meta["title"])}</h1>\n<p class="lead">{esc(meta["description"])}</p>\n'
@@ -2612,7 +2615,7 @@ def build_business_column():
     body = band(crumbs_html(crumbs, "ja") + '<h1>企業向けコラム：富山の外国人採用</h1>'
                 '<p class="lead">富山で外国人スタッフを採用・受け入れる企業さま向けに、手続き・制度・受け入れのコツを公的機関の情報をもとにまとめています。</p>'
                 f'<ul class="links">{lis}</ul>'
-                '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/#contact-biz">無料ヒアリングを申し込む</a></div>', narrow=True)
+                '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a></div>', narrow=True)
     page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。届出、在留カードの確認、受け入れ準備などを公的機関の情報をもとに解説します。",
          body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs)], slim=True, alternates={"ja": "/business/column/"})
 
