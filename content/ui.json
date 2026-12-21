@@ -579,7 +579,17 @@
   "perk_cat_insurance": "Insurance",
   "perk_cat_housing": "Housing and moving",
   "perk_cat_shop": "Shops and food",
-  "perk_cat_other": "Other"
+  "perk_cat_other": "Other",
+  "job_closed_h": "This listing has ended",
+  "job_closed_lead": "This job is no longer listed on Live & Work Toyama. See current listings from the links below.",
+  "job_closed_title": "{job} – {emp}, {city} | Listing ended",
+  "job_closed_desc": "This job listing in {city} has ended. See current job listings in Toyama.",
+  "emp_closed_lead": "This company has no job listings on this site right now.",
+  "emp_page_title_closed": "{name} | {city}, Toyama",
+  "emp_page_desc_closed": "{name} in {city}, Toyama. There are no open listings on this site right now. See current jobs in {city} and other employers.",
+  "emp_see_city": "Job listings in {city}",
+  "emp_see_search": "Search job listings",
+  "emp_see_employers": "Employers in Toyama"
  },
  "easy": {
   "article_language_dismiss": "ことばの あんないを とじる",
@@ -1147,7 +1157,17 @@
   "perk_cat_insurance": "ほけん",
   "perk_cat_housing": "すむ ところ・ひっこし",
   "perk_cat_shop": "おみせ・たべもの",
-  "perk_cat_other": "その ほか"
+  "perk_cat_other": "その ほか",
+  "job_closed_h": "この しごとの けいさいは おわりました",
+  "job_closed_lead": "この しごとは、いまは この サイトに のせて いません。したの リンクから、いまの しごとを みて ください。",
+  "job_closed_title": "{job}（{emp}・{city}）けいさい おわり",
+  "job_closed_desc": "{city}の この しごとは けいさいが おわりました。とやまの いまの しごとを みて ください。",
+  "emp_closed_lead": "この かいしゃの しごとは、いまは この サイトに ありません。",
+  "emp_page_title_closed": "{name}（{city}）",
+  "emp_page_desc_closed": "{city}の {name}。いまは この サイトに しごとが ありません。{city}の しごとや ほかの かいしゃを みて ください。",
+  "emp_see_city": "{city}の しごと",
+  "emp_see_search": "しごとを さがす",
+  "emp_see_employers": "とやまの かいしゃ"
  },
  "ja": {
   "article_language_dismiss": "言語の案内を閉じる",
@@ -1717,7 +1737,17 @@
   "perk_cat_insurance": "保険",
   "perk_cat_housing": "住まい・引っ越し",
   "perk_cat_shop": "お店・食べ物",
-  "perk_cat_other": "その他"
+  "perk_cat_other": "その他",
+  "job_closed_h": "この求人は掲載終了しました",
+  "job_closed_lead": "この求人は、現在このサイトに掲載していません。下のリンクから、いま掲載中の求人をご覧ください。",
+  "job_closed_title": "{job}｜{emp}・{city}（掲載終了）",
+  "job_closed_desc": "{city}のこの求人は掲載を終了しました。富山県の掲載中の求人をご覧ください。",
+  "emp_closed_lead": "この企業の求人は、現在このサイトに掲載していません。",
+  "emp_page_title_closed": "{name}｜{city}",
+  "emp_page_desc_closed": "富山県{city}の{name}。現在このサイトに掲載中の求人はありません。{city}の求人やほかの企業をご覧ください。",
+  "emp_see_city": "{city}の求人情報",
+  "emp_see_search": "求人を探す",
+  "emp_see_employers": "富山の企業一覧"
  },
  "vi": {
   "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
@@ -2286,7 +2316,17 @@
   "perk_cat_insurance": "Bảo hiểm",
   "perk_cat_housing": "Nhà ở và chuyển nhà",
   "perk_cat_shop": "Cửa hàng và đồ ăn",
-  "perk_cat_other": "Khác"
+  "perk_cat_other": "Khác",
+  "job_closed_h": "Tin tuyển dụng này đã kết thúc",
+  "job_closed_lead": "Tin này hiện không còn được đăng trên Live & Work Toyama. Hãy xem các tin đang tuyển từ các liên kết bên dưới.",
+  "job_closed_title": "{job} – {emp}, {city} | Đã kết thúc",
+  "job_closed_desc": "Tin tuyển dụng này ở {city} đã kết thúc. Xem các việc đang tuyển ở Toyama.",
+  "emp_closed_lead": "Công ty này hiện không có tin tuyển dụng trên trang này.",
+  "emp_page_title_closed": "{name} | {city}, Toyama",
+  "emp_page_desc_closed": "{name} ở {city}, Toyama. Hiện chưa có tin tuyển dụng trên trang này. Xem việc làm ở {city} và các công ty khác.",
+  "emp_see_city": "Việc làm ở {city}",
+  "emp_see_search": "Tìm việc làm",
+  "emp_see_employers": "Công ty ở Toyama"
  },
  "id": {
   "article_language_dismiss": "Tutup saran bahasa",
@@ -2869,6 +2909,16 @@
   "perk_cat_insurance": "Asuransi",
   "perk_cat_housing": "Tempat tinggal dan pindahan",
   "perk_cat_shop": "Toko dan makanan",
-  "perk_cat_other": "Lainnya"
+  "perk_cat_other": "Lainnya",
+  "job_closed_h": "Lowongan ini sudah ditutup",
+  "job_closed_lead": "Lowongan ini tidak lagi ditampilkan di Live & Work Toyama. Lihat lowongan yang masih dibuka dari tautan di bawah.",
+  "job_closed_title": "{job} – {emp}, {city} | Sudah ditutup",
+  "job_closed_desc": "Lowongan di {city} ini sudah ditutup. Lihat lowongan yang masih ada di Toyama.",
+  "emp_closed_lead": "Perusahaan ini saat ini tidak punya lowongan di situs ini.",
+  "emp_page_title_closed": "{name} | {city}, Toyama",
+  "emp_page_desc_closed": "{name} di {city}, Toyama. Saat ini belum ada lowongan di situs ini. Lihat lowongan di {city} dan perusahaan lain.",
+  "emp_see_city": "Lowongan di {city}",
+  "emp_see_search": "Cari lowongan",
+  "emp_see_employers": "Perusahaan di Toyama"
  }
 }

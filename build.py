@@ -860,7 +860,7 @@ def build_home(lang):
          "alternateName": "liveworktoyama.com", "url": BASE + "/", "inLanguage": UI[lang]["hreflang"],
          "description": t(lang, "home_desc"), "publisher": {"@id": BASE + "/#org"}},
     ]
-    page(lang, path, f'{SITE["name"]} | {t(lang, "tagline_short")}', t(lang, "home_desc"), body, section="home",
+    page(lang, path, t(lang, "tagline_short"), t(lang, "home_desc"), body, section="home",
          alternates={**alts(lambda l: f"/{l}/"), "my": "/my/"}, jsonld=ld, slim=True, xdefault="/", banner="<!-- hero -->", og_image=og_for(lang, "home"))
 
 
@@ -1491,6 +1491,8 @@ COMPANY_INFO = json.loads(_cf.read_text(encoding="utf-8")) if _cf.exists() else 
 for _ci in COMPANY_INFO.values():  # show the address that actually opened (https when available)
     if _ci.get("site_url"):
         _ci["website"] = _ci["site_url"]
+_af = C / "jobs_auto" / "archive.json"
+ARCHIVE = json.loads(_af.read_text(encoding="utf-8")) if _af.exists() else {"companies": {}, "jobs": {}}
 
 
 def norm_name(n):
@@ -1518,6 +1520,24 @@ def build_companies():
 COMPANIES = build_companies()
 REGION_ORDER = ["toyama_city", "takaoka", "imizu", "tonami", "nanto", "oyabe", "himi", "uozu", "kurobe", "namerikawa",
                 "kamiichi", "tateyama", "nyuzen", "asahi", "funahashi"]
+
+
+def load_closed_auto_jobs():
+    """Ended listings kept so /<lang>/jobs/<id>/ stays a notice page instead of a 404."""
+    open_ids = {j["id"] for j in AUTO_JOBS}
+    closed = {}
+    f = C / "jobs_auto" / "hellowork.json"
+    if f.exists():
+        for j in json.loads(f.read_text(encoding="utf-8")).get("jobs", []):
+            if j.get("id") and j["id"] not in open_ids and j.get("employer_ja"):
+                closed[j["id"]] = j
+    for jid, j in (ARCHIVE.get("jobs") or {}).items():
+        if jid not in open_ids and j.get("employer_ja"):
+            closed.setdefault(jid, j)
+    return closed
+
+
+CLOSED_AUTO_JOBS = load_closed_auto_jobs()
 
 
 def fmt_yen(n):
@@ -2396,6 +2416,119 @@ def build_company(c, lang):
          alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), jsonld=ld, lastmod=max(j["checked"] for j in c["jobs"]))
 
 
+def city_jobs_href(lang, region):
+    """City listing pages exist only while that town has open jobs."""
+    if region and all_jobs_in(region):
+        return f"/{lang}/jobs/{region_slug(region)}/"
+    return f"/{lang}/jobs/search/"
+
+
+def employer_href(lang, employer_ja):
+    slug = company_slug(employer_ja)
+    live = COMPANIES.get(norm_name(employer_ja))
+    if live:
+        return f"/{lang}/employers/{live.get('curated') or live['slug']}/"
+    for e in EMPLOYERS:
+        name = e["name"].get("ja") if isinstance(e.get("name"), dict) else e.get("name")
+        if norm_name(name) == norm_name(employer_ja):
+            return f"/{lang}/employers/{e['slug']}/"
+    if slug in (ARCHIVE.get("companies") or {}):
+        return f"/{lang}/employers/{slug}/"
+    return f"/{lang}/employers/"
+
+
+def closed_notice_links(lang, region):
+    city = t(lang, "region_" + region) if region else ""
+    city_href = city_jobs_href(lang, region)
+    city_label = t(lang, "emp_see_city", city=city) if city else t(lang, "nav_jobs")
+    return (f'<div class="btns"><a class="btn sm" href="{city_href}">{esc(city_label)}</a>'
+            f'<a class="btn sm ghost" href="/{lang}/jobs/search/">{esc(t(lang, "emp_see_search"))}</a>'
+            f'<a class="btn sm ghost" href="/{lang}/employers/">{esc(t(lang, "emp_see_employers"))}</a></div>')
+
+
+def build_closed_job_page(j, lang):
+    """Ended listing: keep the old URL, say it has ended, and point to live jobs. No JobPosting."""
+    city = t(lang, "region_" + j["region"])
+    path = job_path(j, lang)
+    h1 = j.get("title_ja") or t(lang, "job_closed_h")
+    crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"),
+              (t(lang, "jobs_city_h1", city=city), city_jobs_href(lang, j["region"])), (h1, path)]
+    title = t(lang, "job_closed_title", job=(j.get("title_ja") or "")[:40], emp=j["employer_ja"][:30], city=city)
+    desc = t(lang, "job_closed_desc", city=city)
+    emp = employer_href(lang, j["employer_ja"])
+    body = band(crumbs_html(crumbs, lang)
+                + (f'<h1 lang="ja">{esc(h1)}</h1>' if lang == "ja" else f'<h1>{esc(h1)}</h1>')
+                + f'<p class="lead">{esc(t(lang, "job_closed_h"))}</p>'
+                + f'<p>{esc(t(lang, "job_closed_lead"))}</p>'
+                + f'<p><a href="{emp}" lang="ja">{esc(j["employer_ja"])}</a> · {esc(city)}</p>'
+                + closed_notice_links(lang, j["region"]), narrow=True)
+    body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>', narrow=True)
+    page(lang, path, title, desc, body, section="jobs", alternates={l: job_path(j, l) for l in JOB_PAGE_LANGS},
+         xdefault=job_path(j, "en"), jsonld=[crumbs_ld(crumbs)], slim=True,
+         lastmod=j.get("closed") or j.get("checked") or SITE["updated"], sitemap=False,
+         extra='<meta name="robots" content="noindex">')
+
+
+def closed_companies():
+    """Company pages whose listings have all ended. Hand-written employer profiles stay on their own URLs."""
+    live = {c["slug"] for c in COMPANIES.values()}
+    curated_names = set()
+    for e in EMPLOYERS:
+        name = e["name"].get("ja") if isinstance(e.get("name"), dict) else e.get("name")
+        curated_names.add(norm_name(name))
+    out = []
+    for slug, rec in (ARCHIVE.get("companies") or {}).items():
+        if slug in live or not rec.get("name") or norm_name(rec["name"]) in curated_names:
+            continue
+        if COMPANIES.get(norm_name(rec["name"])):
+            continue
+        out.append({**rec, "slug": slug, "jobs": []})
+    return out
+
+
+def build_company_closed(c, lang):
+    path = f"/{lang}/employers/{c['slug']}/"
+    name = c["name"]
+    info = {**(COMPANY_INFO.get(name) or {}), **(c.get("info") or {})}
+    if info.get("site_url"):
+        info["website"] = info["site_url"]
+    region = c.get("region") if c.get("region") in REGION_ORDER else "toyama_city"
+    category = c.get("category") or "other"
+    city = t(lang, "region_" + region)
+    cat = t(lang, "job_cat_" + category)
+    crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "employers_h1"), f"/{lang}/employers/"), (name, path)]
+    facts = [(t(lang, "emp_hq"), esc(city))]
+    if info.get("founded"):
+        facts.append((t(lang, "emp_founded"), esc(info["founded"])))
+    if info.get("employees"):
+        facts.append((t(lang, "emp_size"), esc(f'{info["employees"]:,}' if isinstance(info["employees"], int) else info["employees"])))
+    if web_url(info.get("website")) and info.get("site_ok"):
+        facts.append((t(lang, "emp_website"), f'<a href="{esc(info["website"])}" target="_blank" rel="noopener nofollow">{esc(info["website"])}</a>'))
+    dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in facts)
+    about = t(lang, "emp_auto_about", name=name, cat=cat, city=city)
+    last = c.get("last_seen") or SITE["updated"]
+    parts = [
+        crumbs_html(crumbs, lang),
+        f'<div><span class="tag">{esc(cat)}</span><span class="tag">{esc(city)}</span></div>',
+        f'<h1 lang="ja">{esc(name)}</h1>',
+        f'<p class="meta">{esc(t(lang, "last_checked"))}: {fmt_date(last, lang)}</p>',
+        f'<section class="box short"><h2>{esc(t(lang, "emp_about"))}</h2><p>{esc(about)}</p><div class="job"><dl>{dl}</dl></div></section>',
+        f'<section class="box meaning"><h2>{esc(t(lang, "emp_hiring"))}</h2><p>{esc(t(lang, "emp_closed_lead"))}</p>'
+        f'{closed_notice_links(lang, region)}</section>',
+        f'<p class="upd">{esc(t(lang, "emp_disclaimer"))}</p>',
+        f'<div class="rule" style="margin-top:20px"><p>{esc(t(lang, "jobs_note"))}</p></div>',
+        employer_cta(name),
+    ]
+    body = band("\n".join(parts), narrow=True)
+    ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Organization", "name": name,
+          **({"url": info["website"]} if web_url(info.get("website")) and info.get("site_ok") else {}),
+          "address": {"@type": "PostalAddress", "addressRegion": "Toyama", "addressCountry": "JP",
+                      "addressLocality": t("en", "region_" + region)}}]
+    page(lang, path, t(lang, "emp_page_title_closed", name=name, city=city),
+         t(lang, "emp_page_desc_closed", name=name, city=city), body, section="jobs",
+         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), jsonld=ld, lastmod=last)
+
+
 def build_students(lang):
     path = f"/{lang}/students/"
     cards, faq = [], []
@@ -2520,7 +2653,9 @@ def build_myanmar():
     body = (C / "pages-my" / "index.html").read_text(encoding="utf-8")
     title = "မြန်မာဘာသာ အရေးကြီးအချက်များ (Myanmar) | " + SITE["name"]
     desc = "Toyama information in Burmese: emergency 119/110, phone help in Burmese, job-change rules, winter safety. Private site, not a public office."
-    doc = head("en", title, desc, path, {**alts(lambda l: f"/{l}/"), "my": path}, xdefault="/")
+    crumbs = [("Home", "/en/"), ("မြန်မာ", path)]
+    jsonld = [{"@context": "https://schema.org", **org_ld()}, crumbs_ld(crumbs)]
+    doc = head("en", title, desc, path, {**alts(lambda l: f"/{l}/"), "my": path}, jsonld=jsonld, xdefault="/")
     doc = doc.replace('<html lang="en">', '<html lang="my">', 1)
     doc = doc.replace('content="en_US"', 'content="my_MM"', 1)
     doc = doc.replace("</head>", '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet">\n</head>')
@@ -2746,13 +2881,18 @@ def main():
         if lang in JOB_PAGE_LANGS:
             for j in AUTO_JOBS:
                 build_auto_job_page(j, lang)
-        if EMPLOYERS or COMPANIES:
+            for j in CLOSED_AUTO_JOBS.values():
+                build_closed_job_page(j, lang)
+        closed = closed_companies()
+        if EMPLOYERS or COMPANIES or closed:
             build_employers_list(lang)
             for e in EMPLOYERS:
                 build_employer(e, lang)
             for c in COMPANIES.values():
                 if not c.get("curated"):
                     build_company(c, lang)
+            for c in closed:
+                build_company_closed(c, lang)
         build_students(lang)
         build_perks(lang)
         if HELP:
