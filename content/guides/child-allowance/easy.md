@@ -36,6 +36,7 @@ description: こどもを そだてている ひとが もらえる おかね �
 ## どこで そうだん できる？
 1. まちの やくしょの じどうてあての まどぐち。
 2. とやまけん がいこくじん ワンストップ そうだん センター（076-441-6330、へいじつ、いろいろな ことば）。
+3. かんれんガイド：「[にんしんした とき・こどもが うまれた とき](/easy/guides/pregnancy-and-birth/)」「[ほいくえんと がっこう](/easy/guides/nursery-and-school/)」
 +++ links
 - [児童手当制度のご案内（こども家庭庁）](https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai/)
 - [児童手当の概要（えいご、こども家庭庁）](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9eb39a0d-e312-445b-acc1-d7fad22147e9/19a648de/20241128-en-02.pptx)

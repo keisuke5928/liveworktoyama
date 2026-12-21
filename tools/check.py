@@ -376,10 +376,18 @@ if col_root.exists():
             'data-cta="column_partners"',
             'data-cta="column_related_biz"',
             'data-cta="column_related_partners"',
+            'data-cta="column_prep"',
+            'data-cta="column_card"',
             "/business/?contact=hiring#contact-biz",
+            "/business/#plan-prep",
             "/partners/",
+            "/cards/lwt-card-business-ja.pdf",
             "/ja/guides/rights-at-work/",
+            "/ja/guides/first-steps-in-toyama/",
+            "/ja/guides/renting-an-apartment/",
+            "/ja/guides/bank-account/",
             "/ja/help/",
+            '"@type":"FAQPage"',
         ):
             if need not in text:
                 problems.append(f"{rel}: missing {need}")
@@ -492,7 +500,8 @@ for lang in LANGS:
                          'data-cta="share_copy"', 'data-cta="news_help"'):
                 if need not in html:
                     problems.append(f"{rel}: missing {need}")
-    for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads"):
+    for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads",
+                 "nursery-and-school", "pregnancy-and-birth"):
         page = SITE / lang / "guides" / slug / "index.html"
         if not page.exists():
             problems.append(f"/{lang}/guides/{slug}/: missing")

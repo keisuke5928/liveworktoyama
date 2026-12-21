@@ -9,7 +9,7 @@ description: Những việc cần làm ở tòa thị chính sau khi chuyển đ
 5. Nếu công ty không cho bạn tham gia bảo hiểm y tế và lương hưu, hãy tham gia Bảo hiểm Y tế Quốc dân và Lương hưu Quốc dân ở tòa thị chính.
 6. Xin lịch thu gom rác và thông tin dành cho cư dân nước ngoài.
 7. Lấy bản sao phiếu cư trú (juminhyo) nếu công ty, ngân hàng hoặc cửa hàng điện thoại yêu cầu.
-8. Nếu có con, hãy đăng ký trợ cấp nuôi con ở tòa thị chính mới trong 15 ngày. Xem [hướng dẫn trợ cấp nuôi con](/vi/guides/child-allowance/).
+8. Nếu có con, hãy đăng ký trợ cấp nuôi con ở tòa thị chính mới trong 15 ngày. Xem [hướng dẫn trợ cấp nuôi con](/vi/guides/child-allowance/). Nhà trẻ và trường: [Nhà trẻ và trường học](/vi/guides/nursery-and-school/).
 
 ## Cần báo những gì cho Cục Quản lý Xuất nhập cảnh?
 1. Khi đổi hoặc nghỉ công ty, trường học, nhiều loại visa phải báo trong vòng 14 ngày. Có thể làm trực tuyến.

@@ -37,6 +37,7 @@ description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: memangg
 1. Situs Medical Information Net bisa mencari rumah sakit dan apotek berdasarkan bahasa dan layanan malam atau hari libur.
 2. Jika perlu penerjemah, Pusat Dukungan Warga Asing Prefektur Toyama (hari kerja, 076-441-6330) bisa membantu, termasuk telepon bertiga dengan rumah sakit. Ada penerjemah bahasa Indonesia.
 3. Obat: tunjukkan resep di apotek dan beri tahu apoteker tentang alergi.
+4. Sedang hamil atau baru punya bayi? Lihat [Kehamilan dan kelahiran](/id/guides/pregnancy-and-birth/).
 +++ links
 - [Pusat Gawat Darurat Asosiasi Dokter Kota Toyama (jam buka)](https://www.toyamashi-med.or.jp/emergency/)
 - [Pusat Gawat Darurat Kota Takaoka (jam buka)](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)

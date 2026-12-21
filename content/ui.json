@@ -458,8 +458,8 @@
   "home_map_lead": "Tap a town to see its job listings, news and places to go.",
   "map_aria": "Map of Toyama Prefecture with the number of job listings in each town",
   "map_jobs_note": "Numbers on the map: job listings in each town.",
-  "town_h1": "{city}: jobs, news and places to go",
-  "town_desc": "Job listings open to foreign workers, news and outings in {city}, Toyama. In English, easy Japanese, Japanese, Vietnamese and Indonesian.",
+  "town_h1": "{city}: jobs, life guides, news and places to go",
+  "town_desc": "Job listings open to foreign workers, life guides, news and outings in {city}, Toyama. In English, easy Japanese, Japanese, Vietnamese and Indonesian.",
   "town_lead": "For people who live or work in {city}, or want to.",
   "town_jobs_h": "Job listings in {city}",
   "town_jobs_all": "See all {n} job listings in {city}",
@@ -645,7 +645,10 @@
   "perks_guide_sick": "When you are sick or hurt",
   "perks_guide_drive": "Driving licence",
   "perks_guide_learn": "Learning Japanese",
-  "perks_guide_first": "First steps in Toyama"
+  "perks_guide_first": "First steps in Toyama",
+  "jobs_life_h": "Life guides for people working in Toyama",
+  "jobs_life_lead": "Pay, job changes, nursery and daily life. These guides sit next to the job listings.",
+  "citycat_guide_h": "Working in this industry"
  },
  "easy": {
   "article_language_dismiss": "ことばの あんないを とじる",
@@ -1092,8 +1095,8 @@
   "home_map_lead": "まちを おすと、しごと・ニュース・あそびに いく ところが みられます。",
   "map_aria": "とやまけんの ちず。まちごとの しごとの かず",
   "map_jobs_note": "ちずの すうじ：まちの しごとの かず",
-  "town_h1": "{city}：しごと・ニュース・あそびに いく ところ",
-  "town_desc": "{city}の しごと、ニュース、あそびに いく ところ。やさしい にほんごで。",
+  "town_h1": "{city}：しごと・せいかつガイド・ニュース",
+  "town_desc": "{city}の しごと、せいかつガイド、ニュース、あそびに いく ところ。やさしい にほんごで。",
   "town_lead": "{city}に すんで いる ひと、はたらく ひと、これから くる ひとへ。",
   "town_jobs_h": "{city}の しごと",
   "town_jobs_all": "{city}の しごと {n}けんを ぜんぶ みる",
@@ -1279,7 +1282,10 @@
   "perks_guide_sick": "びょうき・けがの とき",
   "perks_guide_drive": "うんてんめんきょ",
   "perks_guide_learn": "にほんごを べんきょうする",
-  "perks_guide_first": "とやまに きたら さいしょに する こと"
+  "perks_guide_first": "とやまに きたら さいしょに する こと",
+  "jobs_life_h": "とやまで はたらく ひとの せいかつガイド",
+  "jobs_life_lead": "きゅうりょう、しごとの へんこう、ほいくえん、まいにちの せいかつ。しごとの ページから よめます。",
+  "citycat_guide_h": "この しごとの ガイド"
  },
  "ja": {
   "article_language_dismiss": "言語の案内を閉じる",
@@ -1728,8 +1734,8 @@
   "home_map_lead": "まちを選ぶと、そのまちの求人・ニュース・おでかけ情報が見られます。",
   "map_aria": "富山県の地図。まちごとの求人の数",
   "map_jobs_note": "地図の数字は、まちごとの求人の数です。",
-  "town_h1": "{city}の求人・ニュース・おでかけ",
-  "town_desc": "富山県{city}の外国籍の方を歓迎する求人、ニュース、おでかけ情報。5つの言語で。",
+  "town_h1": "{city}の求人・生活ガイド・ニュース",
+  "town_desc": "富山県{city}の外国籍の方を歓迎する求人、生活ガイド、ニュース、おでかけ情報。5つの言語で。",
   "town_lead": "{city}で暮らす人・働く人、これから来たい人へ。",
   "town_jobs_h": "{city}の求人",
   "town_jobs_all": "{city}の求人 {n}件をすべて見る",
@@ -1915,7 +1921,10 @@
   "perks_guide_sick": "病気やけがのとき",
   "perks_guide_drive": "運転免許",
   "perks_guide_learn": "日本語を学ぶ",
-  "perks_guide_first": "富山に引っ越したら最初にやること"
+  "perks_guide_first": "富山に引っ越したら最初にやること",
+  "jobs_life_h": "富山で働く人の生活ガイド",
+  "jobs_life_lead": "給料、転職、保育園、毎日の暮らし。求人ページから読めます。",
+  "citycat_guide_h": "この業種で働くには"
  },
  "vi": {
   "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
@@ -2363,8 +2372,8 @@
   "home_map_lead": "Chọn một nơi để xem việc làm, tin tức và chỗ đi chơi.",
   "map_aria": "Bản đồ tỉnh Toyama và số việc làm ở từng nơi",
   "map_jobs_note": "Số trên bản đồ: số việc làm ở từng nơi.",
-  "town_h1": "{city}: việc làm, tin tức và chỗ đi chơi",
-  "town_desc": "Việc làm chào đón người nước ngoài, tin tức và chỗ đi chơi ở {city}, Toyama.",
+  "town_h1": "{city}: việc làm, hướng dẫn đời sống và tin tức",
+  "town_desc": "Việc làm chào đón người nước ngoài, hướng dẫn đời sống, tin tức và chỗ đi chơi ở {city}, Toyama.",
   "town_lead": "Dành cho người đang sống, làm việc hoặc muốn đến {city}.",
   "town_jobs_h": "Việc làm ở {city}",
   "town_jobs_all": "Xem tất cả {n} việc làm ở {city}",
@@ -2550,7 +2559,10 @@
   "perks_guide_sick": "Khi bị ốm hoặc bị thương",
   "perks_guide_drive": "Bằng lái xe",
   "perks_guide_learn": "Học tiếng Nhật",
-  "perks_guide_first": "Việc cần làm khi mới đến Toyama"
+  "perks_guide_first": "Việc cần làm khi mới đến Toyama",
+  "jobs_life_h": "Hướng dẫn đời sống cho người làm việc ở Toyama",
+  "jobs_life_lead": "Lương, đổi việc, nhà trẻ và đời sống hằng ngày. Đọc từ trang việc làm.",
+  "citycat_guide_h": "Làm việc trong ngành này"
  },
  "id": {
   "article_language_dismiss": "Tutup saran bahasa",
@@ -3012,8 +3024,8 @@
   "home_map_lead": "Pilih kota untuk melihat lowongan, berita, dan tempat jalan-jalan.",
   "map_aria": "Peta Prefektur Toyama dan jumlah lowongan di tiap kota",
   "map_jobs_note": "Angka di peta: jumlah lowongan di tiap kota.",
-  "town_h1": "{city}: lowongan, berita, dan tempat jalan-jalan",
-  "town_desc": "Lowongan yang terbuka untuk orang asing, berita, dan tempat jalan-jalan di {city}, Toyama.",
+  "town_h1": "{city}: lowongan, panduan hidup, dan berita",
+  "town_desc": "Lowongan yang terbuka untuk orang asing, panduan hidup, berita, dan tempat jalan-jalan di {city}, Toyama.",
   "town_lead": "Untuk yang tinggal, bekerja, atau ingin datang ke {city}.",
   "town_jobs_h": "Lowongan di {city}",
   "town_jobs_all": "Lihat semua {n} lowongan di {city}",
@@ -3199,6 +3211,9 @@
   "perks_guide_sick": "Saat sakit atau cedera",
   "perks_guide_drive": "SIM mengemudi",
   "perks_guide_learn": "Belajar bahasa Jepang",
-  "perks_guide_first": "Langkah pertama di Toyama"
+  "perks_guide_first": "Langkah pertama di Toyama",
+  "jobs_life_h": "Panduan hidup untuk orang yang bekerja di Toyama",
+  "jobs_life_lead": "Gaji, ganti kerja, penitipan anak, dan hidup sehari-hari. Bisa dibaca dari halaman lowongan.",
+  "citycat_guide_h": "Bekerja di bidang ini"
  }
 }
