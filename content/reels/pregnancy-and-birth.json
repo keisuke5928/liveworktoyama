@@ -1,0 +1,27 @@
+{
+ "guide": "pregnancy-and-birth",
+ "video": "_reels/fal/pregnancy-and-birth.mp4",
+ "ai": true,
+ "emoji": "🍼",
+ "prompt": "A closed pale booklet and a small pair of unused baby socks on a wooden table by a window in a small Japanese apartment, winter daylight, no people, no readable writing, no logos",
+ "hook": [
+  "Pregnant in Japan?",
+  "What to file first"
+ ],
+ "hook_easy": "にんしんした とき、まず なにを しますか？",
+ "points": [
+  {
+   "en": "After a doctor confirms pregnancy, get the Maternal and Child Health Handbook.",
+   "easy": "いしゃが にんしんを たしかめたら、ぼしけんこうてちょうを もらいます。"
+  },
+  {
+   "en": "File the birth registration within 14 days, counting the day of birth.",
+   "easy": "うまれた ひを いれて 14にち いないに しゅっしょうとどけを だします。"
+  },
+  {
+   "en": "If the baby stays over 60 days, apply for residence status within 30 days.",
+   "easy": "60にちより ながく いる ときは、30にち いないに ざいりゅうしかくを もうしこみます。"
+  }
+ ],
+ "cta": "Full guide: handbook, birth papers, residence status, lump-sum"
+}

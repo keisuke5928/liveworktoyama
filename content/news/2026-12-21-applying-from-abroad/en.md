@@ -1,5 +1,7 @@
 title: Looking for a job in Toyama from outside Japan? How to apply, who handles the visa papers, and how to avoid brokers
 description: If you live outside Japan and want to work in Toyama, apply to the company directly. The company that hires you usually applies for your Certificate of Eligibility (COE) in Japan. Check agency licenses and never pay a deposit.
+og_title: Looking for a job in Toyama from outside Japan?
+og_description: If you live outside Japan and want to work in Toyama, apply to the company directly. The company that hires you usually applies for your Certificate of Eligibility (COE) in Japan.
 image_alt: Illustration of application papers in front of the Tateyama mountains
 photo_alt: Rice fields and snowy mountains in Kurobe, Toyama, seen from a train window
 ---
