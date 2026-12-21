@@ -182,6 +182,48 @@ for f in sorted((ROOT / "content/employers").glob("*.json")) if (ROOT / "content
         if e.get(k) and pre + e[k] not in UI["en"]:
             problems.append(f"employers/{f.name}: unknown {k} '{e[k]}'")
 
+# ads and partner perks (2026-12-21): every paid item says 広告/Ad or PR and who paid (ステマ規制), links are rel="sponsored"
+sp_file = ROOT / "content/sponsors.json"
+if sp_file.exists():
+    try:
+        sp = json.loads(sp_file.read_text(encoding="utf-8"))
+    except ValueError as err:
+        problems.append(f"sponsors.json: invalid JSON ({err})"); sp = {}
+    for kind, name_key, text_keys in (("ads", "sponsor", ("title", "text")), ("perks", "partner", ("offer",))):
+        seen = set()
+        for i, x in enumerate(sp.get(kind, [])):
+            where = f"sponsors.json {kind}[{i}]"
+            if not x.get("id") or x["id"] in seen:
+                problems.append(f"{where}: missing or duplicate 'id'")
+            seen.add(x.get("id"))
+            if not x.get(name_key):
+                problems.append(f"{where}: missing '{name_key}' (the name of who pays is always shown)")
+            if not str(x.get("url", "")).lower().startswith("https://"):
+                problems.append(f"{where}: url must start with https://")
+            for k in text_keys:
+                if not isinstance(x.get(k), dict) or not all(x[k].get(l) for l in LANGS):
+                    problems.append(f"{where}: '{k}' needs text in all languages ({', '.join(LANGS)})")
+            for k in ("start", "end", "checked"):
+                if x.get(k):
+                    try:
+                        datetime.date.fromisoformat(x[k])
+                    except ValueError:
+                        problems.append(f"{where}: '{k}' must be YYYY-MM-DD")
+            if kind == "ads":
+                if x.get("label") not in ("ad", "pr"):
+                    problems.append(f"{where}: label must be ad or pr")
+                if not x.get("places"):
+                    problems.append(f"{where}: missing 'places'")
+            elif x.get("category") not in ("phone", "money", "insurance", "housing", "shop", "other"):
+                problems.append(f"{where}: unknown category '{x.get('category')}'")
+for f, text in pages.items():
+    for block in re.findall(r'<aside class="spon"[^>]*data-ad=.*?</aside>', text, re.S):
+        if 'class="spon-label"' not in block or 'rel="sponsored noopener"' not in block:
+            problems.append(f"{f.relative_to(SITE)}: ad without a visible label or rel=sponsored")
+    for block in re.findall(r'<li class="card perk".*?</li>', text, re.S):
+        if 'class="spon-label"' not in block or 'rel="sponsored noopener"' not in block:
+            problems.append(f"{f.relative_to(SITE)}: perk without a PR label or rel=sponsored")
+
 if problems:
     print("\n".join(problems))
     print(f"\nFAILED: {len(problems)} problem(s)")

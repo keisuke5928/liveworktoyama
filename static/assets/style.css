@@ -503,3 +503,13 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 .hcats .hcat .ico{box-sizing:content-box;width:22px;height:22px;padding:6px;border-radius:11px;background:var(--warmf)}
 .hcats .hcat:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgb(0 37 95 / .12)}
 @media (prefers-reduced-motion:reduce){.home-hero .btn.big,.hcats .hcat{transition:none}.home-hero .btn.big:hover,.hcats .hcat:hover{transform:none}}
+/* ads and partner perks (2026-12-21): always labelled 広告/Ad or PR, kept apart from the article */
+.spon{border:1px dashed var(--line);border-radius:14px;padding:14px 18px;margin:32px 0 0;background:var(--card);font-size:15px}
+.spon p{margin:6px 0 0}
+.spon .spon-head,.perk .spon-head{margin:0;font-size:13px;color:var(--soft)}
+.spon-label{display:inline-block;font-size:12px;font-weight:700;line-height:1.6;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:4px}
+.spon-title{font-weight:700}
+.spon-links{font-size:14px}
+.perks .perk h3{font-size:18px;margin:6px 0}
+.perk dl{margin:8px 0 0}.perk dl div{margin:4px 0}.perk dt{font-size:13px;color:var(--soft)}.perk dd{margin:0}
+.perks{list-style:none;padding:0;margin:0}
