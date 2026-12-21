@@ -19,7 +19,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
 _postal_file = ROOT / "content" / "jobs_auto" / "postal_toyama.json"
 POSTAL_TOYAMA = json.loads(_postal_file.read_text(encoding="utf-8")) if _postal_file.exists() else {}
-LANGS = json.loads((ROOT / "content/site.json").read_text())["langs"]
+SITE_CFG = json.loads((ROOT / "content/site.json").read_text())
+LANGS = SITE_CFG["langs"]
 problems = []
 SAFE_SCHEMES = {"http", "https", "mailto", "tel", "fb-messenger", "viber"}  # the last two: app share links (share_block)
 LEADING_URL_CHARS = "".join(map(chr, range(33)))
@@ -276,6 +277,21 @@ if my.exists():
     my_html = my.read_text(encoding="utf-8")
     if '"@type":"Organization"' not in my_html or '"@type":"BreadcrumbList"' not in my_html:
         problems.append("my/index.html: missing Organization or BreadcrumbList JSON-LD")
+    for key, url in (SITE_CFG.get("social") or {}).items():
+        if key in ("facebook", "instagram", "line", "whatsapp") and isinstance(url, str) and url.startswith("http"):
+            if f'data-cta="follow_{key}"' not in my_html:
+                problems.append(f"my/index.html: missing follow_{key} button")
+
+partners = SITE / "partners" / "index.html"
+if partners.exists():
+    partners_html = partners.read_text(encoding="utf-8")
+    if 'href="/poster/"' not in partners_html:
+        problems.append("partners/index.html: missing poster link")
+    for name in ("en", "easy", "ja", "vi", "id", "business-ja"):
+        pdf = ROOT / "static" / "cards" / f"lwt-card-{name}.pdf"
+        href = f"/cards/lwt-card-{name}.pdf"
+        if pdf.exists() and href not in partners_html:
+            problems.append(f"partners/index.html: missing contact card {href}")
 
 # ended listings stay as notice pages, without JobPosting
 archive_file = ROOT / "content/jobs_auto/archive.json"

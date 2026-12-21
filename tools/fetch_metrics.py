@@ -2,8 +2,8 @@
 """Fetch site data from GA4 and Search Console and save a small summary for the automatic review.
 
 Runs in GitHub Actions (.github/workflows/metrics.yml) with a Google service account.
-Only aggregated numbers are saved (pages, languages, devices, countries, search queries).
-No personal data is collected or stored.
+Only aggregated numbers are saved (pages, languages, devices, countries, search queries,
+cta_click by data-cta value, and UTM source/campaign). No personal data is collected or stored.
 
 Environment:
   GA_SA_KEY         service account key (JSON text)
@@ -42,7 +42,10 @@ def ga(s, prop, days, dims, mets, limit=50, flt=None, order=None):
     if flt:
         body["dimensionFilter"] = flt
     body["orderBys"] = [order or {"metric": {"metricName": mets[0]}, "desc": True}]
-    r = s.post(f"https://analyticsdata.googleapis.com/v1beta/properties/{prop}:runReport", json=body, timeout=60)
+    try:
+        r = s.post(f"https://analyticsdata.googleapis.com/v1beta/properties/{prop}:runReport", json=body, timeout=60)
+    except Exception as e:
+        return {"error": str(e)[:300]}
     if r.status_code != 200:
         return {"error": r.text[:300]}
     rows = []
@@ -71,6 +74,18 @@ def lang_of(path):
     return seg if seg in LANGS else ("ja-only" if seg in ("business", "partners", "about") else "other")
 
 
+def ga_or_note(s, prop, days, dims, mets, note, **kwargs):
+    """Like ga(), but a missing dimension or API error becomes a note so the rest of the fetch still saves."""
+    try:
+        rows = ga(s, prop, days, dims, mets, **kwargs)
+    except Exception as e:
+        return {"note": note, "detail": str(e)[:200]}
+    if isinstance(rows, list):
+        return rows
+    detail = rows.get("error", "")[:200] if isinstance(rows, dict) else str(rows)[:200]
+    return {"note": note, "detail": detail} if detail else {"note": note}
+
+
 def main():
     today = datetime.datetime.now(ZoneInfo("Asia/Tokyo")).date()
     generated = today.isoformat()
@@ -78,7 +93,9 @@ def main():
         latest = json.loads((OUT / "latest.json").read_text(encoding="utf-8"))
     except (FileNotFoundError, ValueError):
         latest = {}
-    if isinstance(latest, dict) and latest.get("generated") == generated and "news_views_28d" in latest and "search_daily" in latest:
+    last7 = latest.get("last7d") if isinstance(latest, dict) else None
+    if (isinstance(latest, dict) and latest.get("generated") == generated and "news_views_28d" in latest and "search_daily" in latest
+            and isinstance(last7, dict) and "cta_clicks_by_cta" in last7 and "utm_sources" in last7):
         print(f"docs/metrics/latest.json is current for {generated} JST; skipping.")
         return 0
     if not os.environ.get("GA_SA_KEY") or not os.environ.get("GA4_PROPERTY_ID"):
@@ -115,6 +132,21 @@ def main():
         typ = ga(s, prop, days, ["customEvent:link_type"], ["eventCount"], limit=5, flt=flt)
         r["apply_clicks_by_type"] = typ if isinstance(typ, list) else {"note": "register custom dimension link_type in GA4"}
         r["events"] = ga(s, prop, days, ["eventName"], ["eventCount"], limit=30)
+        # cta_click by data-cta value (follow_facebook, poster_print, partners_poster, ...).
+        # Needs the event-scoped custom dimension "cta" in GA4. If it is not registered, keep a note and continue.
+        cta_flt = {"filter": {"fieldName": "eventName", "stringFilter": {"value": "cta_click"}}}
+        r["cta_clicks_by_cta"] = ga_or_note(
+            s, prop, days, ["customEvent:cta"], ["eventCount"],
+            "register custom dimension cta in GA4 (event parameter: cta)",
+            limit=50, flt=cta_flt)
+        # Manual UTM tags: poster QR (utm_source=poster), contact cards (utm_source=card), Facebook posts, SNS reels.
+        # sessionManual* are standard GA4 dimensions; still fall back so a query error cannot stop the rest of the fetch.
+        r["utm_sources"] = ga_or_note(
+            s, prop, days, ["sessionManualSource", "sessionManualMedium"], ["sessions", "engagedSessions"],
+            "UTM source report unavailable", limit=30)
+        r["utm_campaigns"] = ga_or_note(
+            s, prop, days, ["sessionManualCampaignName", "sessionManualSource"], ["sessions", "engagedSessions"],
+            "UTM campaign report unavailable", limit=30)
         r["search_queries"] = gsc(s, site, days, ["query"], today, limit=150)
         r["search_pages"] = gsc(s, site, days, ["page"], today, limit=150)
         # Simple hints for the review: pages seen in Google but rarely clicked, and pages people leave fast.
