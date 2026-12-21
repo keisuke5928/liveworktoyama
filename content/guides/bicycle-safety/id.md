@@ -14,6 +14,9 @@ Asuransi mobil atau asuransi kebakaran mungkin memiliki perlindungan tambahan un
 - Patuhi lampu lalu lintas. Di persimpangan dengan rambu berhenti, berhentilah dan lihat ke kedua arah.
 - Nyalakan lampu sepeda pada malam hari. Jangan bersepeda setelah minum alkohol dan kenakan helm saat bersepeda.
 
+
+## Apa yang dilakukan setelah kecelakaan sepeda?
+Berhenti, tolong orang yang terluka, dan telepon 110. Kecelakaan kecil pun harus dilaporkan. Jika luka berat, telepon 119. Lihat [Kecelakaan](/id/help/accident/).
 +++ links
 - [Panduan Prefektur Toyama dan daftar periksa asuransi dalam bahasa Jepang](https://www.pref.toyama.jp/810211/jitensya/20220106.html)
 - [Aturan bersepeda Badan Kepolisian Nasional Jepang dalam bahasa Jepang](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)

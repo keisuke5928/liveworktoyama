@@ -46,6 +46,8 @@ If your withholding slip shows 0 yen of income tax taken, there is nothing to ge
 1. Your tax office: you can ask about your own tax return.
 2. Toyama Foreign Resident Support Center: 076-441-6330 (weekdays 9:00 to 17:00). You can ask in many languages.
 3. If you supported family abroad, see "[Year-end tax adjustment and family abroad](/en/news/2026-11-29-year-end-tax-family-abroad/)".
+
+Online filing can use the signature electronic certificate on a My Number Card. If the certificate expired after a move or a visa extension, update it first. See [My Number Card](/en/guides/my-number-card/).
 +++ links
 - [Income tax return 2026 special page (National Tax Agency, Japanese)](https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm)
 - [Dates for 2026 tax returns (National Tax Agency, Japanese)](https://www.nta.go.jp/publication/pamph/koho/kurashi/html/06_1.htm)

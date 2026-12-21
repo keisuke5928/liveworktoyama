@@ -55,6 +55,7 @@ Khi rời phòng ở Toyama, tòa thị chính, công ty điện nước và bư
 2. Nước: 076-432-8588.
 3. Hỗ trợ ngôn ngữ: Trung tâm tư vấn một cửa, 076-441-6330, ngày thường 9:00–17:00.
 4. Các thành phố khác ở Toyama có quầy riêng. Hỏi tòa thị chính nơi đó.
+Các bước khi gia hạn visa, đổi địa chỉ, in giấy ở cửa hàng tiện lợi và mất thẻ: [Thẻ My Number](/vi/guides/my-number-card/).
 +++ links
 - [Thay đổi địa chỉ (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
 - [Thông báo chuyển đi khi rời thành phố Toyama (tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008499.html)

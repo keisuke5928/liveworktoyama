@@ -33,6 +33,7 @@ You pay with revenue stamps (shunyu inshi). Online applications have their own f
 1. The documents depend on your status of residence. Check the list for your status on the immigration website.
 2. For questions about forms and documents, call the Immigration Services Agency information center: 0570-013904 (weekdays).
 3. We do not judge individual cases. If you are not sure, ask immigration or a gyoseishoshi (licensed administrative scrivener).
+After immigration extends your period of stay, also update your My Number Card before the date printed on the card. See [My Number Card](/en/guides/my-number-card/).
 +++ links
 - [Extension of period of stay (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [New fees from October 1, 2026 (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/01_00644.html)

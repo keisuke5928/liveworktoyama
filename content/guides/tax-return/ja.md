@@ -46,6 +46,8 @@ description: 会社員の多くは確定申告が不要です。申告が必要�
 1. 住所の税務署：自分の申告について相談できます。
 2. 富山県外国人ワンストップ相談センター：076-441-6330（平日9時〜17時）。多くの言語で相談できます。
 3. 海外の家族を養っている人は「[年末調整と海外の家族](/ja/news/2026-11-29-year-end-tax-family-abroad/)」も見てください。
+
+オンラインの申告では、マイナンバーカードの署名用電子証明書を使うことがあります。引っ越しや在留延長のあとで証明書が切れているときは、先に更新します。[マイナンバーカード](/ja/guides/my-number-card/)。
 +++ links
 - [令和8年分 確定申告特集（国税庁）](https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm)
 - [申告と納付の期限（国税庁）](https://www.nta.go.jp/publication/pamph/koho/kurashi/html/06_1.htm)

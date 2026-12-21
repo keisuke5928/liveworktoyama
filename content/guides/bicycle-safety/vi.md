@@ -14,6 +14,9 @@ Bảo hiểm ô tô hoặc bảo hiểm cháy có thể có điều khoản bổ
 - Tuân thủ đèn giao thông. Tại giao lộ có biển dừng, hãy dừng hẳn và quan sát hai bên.
 - Bật đèn xe khi đi ban đêm. Không đi xe sau khi uống rượu, bia và hãy đội mũ bảo hiểm khi đi xe.
 
+
+## Tai nạn xe đạp thì làm gì?
+Dừng lại, giúp người bị thương và gọi 110. Tai nạn nhỏ cũng phải báo cảnh sát. Nếu bị thương nặng, gọi 119. Xem [Tai nạn](/vi/help/accident/).
 +++ links
 - [Hướng dẫn của tỉnh Toyama và danh sách kiểm tra bảo hiểm bằng tiếng Nhật](https://www.pref.toyama.jp/810211/jitensya/20220106.html)
 - [Quy tắc giao thông cho xe đạp của Cơ quan Cảnh sát Quốc gia Nhật Bản bằng tiếng Nhật](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)

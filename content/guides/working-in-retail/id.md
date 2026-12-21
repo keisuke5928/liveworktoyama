@@ -30,6 +30,9 @@ Di kasir Anda berbicara dengan pelanggan, jadi bahasa Jepang dasar sangat memban
 3. 品出し（しなだし, shinadashi）— menata barang di rak.
 4. 袋はご利用ですか — perlu kantong?
 5. 賞味期限（しょうみきげん, shōmi kigen）— tanggal baik dikonsumsi.
+
+## Apakah kerja toko bisa dengan Tokutei Ginou?
+Ritel tidak termasuk bidang Tokutei Ginou. Pelajar dan pemegang visa keluarga bisa kerja paruh waktu jika punya izin.
 +++ links
 - [Izin kegiatan di luar status (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html)
 - [Isi pekerjaan tiap bidang Pekerja Berketerampilan Spesifik (i) (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/ssw/10_00179.html)

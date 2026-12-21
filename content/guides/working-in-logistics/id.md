@@ -29,6 +29,9 @@ Untuk mengemudikan forklift di tempat kerja, perlu menyelesaikan kursus (技能�
 3. 検品（けんぴん, kenpin）— pemeriksaan barang.
 4. フォークリフト（fōkurifuto）— forklift.
 5. 足元注意（あしもとちゅうい, ashimoto chūi）— hati-hati langkah Anda.
+
+## Di mana mencari lowongan gudang di Toyama?
+Lowongan logistik terbaru di Toyama ada di bagian bawah halaman ini. Lamar dari halaman lowongan asli.
 +++ links
 - [Isi pekerjaan tiap bidang Pekerja Berketerampilan Spesifik (i) (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/ssw/10_00179.html)
 - [Bidang transportasi mobil (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/policies/ssw/automobiletransportation.html)

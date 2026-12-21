@@ -46,6 +46,8 @@ Jika slip potongan pajak menulis pajak penghasilan 0 yen, tidak ada uang yang ke
 1. Kantor pajak sesuai alamat: bisa bertanya tentang laporan pajak Anda.
 2. Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9.00–17.00). Bisa bertanya dalam banyak bahasa.
 3. Jika Anda menanggung keluarga di luar negeri, lihat "[Penyesuaian pajak akhir tahun dan keluarga di luar negeri](/id/news/2026-11-29-year-end-tax-family-abroad/)".
+
+Lapor daring bisa memakai sertifikat elektronik tanda tangan di Kartu My Number. Jika sertifikat habis setelah pindah atau visa diperpanjang, perbarui dulu. Lihat [Kartu My Number](/id/guides/my-number-card/).
 +++ links
 - [Halaman khusus lapor pajak 2026 (Badan Pajak Nasional, bahasa Jepang)](https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm)
 - [Batas waktu lapor dan bayar (Badan Pajak Nasional, bahasa Jepang)](https://www.nta.go.jp/publication/pamph/koho/kurashi/html/06_1.htm)
