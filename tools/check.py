@@ -17,6 +17,8 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
+_postal_file = ROOT / "content" / "jobs_auto" / "postal_toyama.json"
+POSTAL_TOYAMA = json.loads(_postal_file.read_text(encoding="utf-8")) if _postal_file.exists() else {}
 LANGS = json.loads((ROOT / "content/site.json").read_text())["langs"]
 problems = []
 SAFE_SCHEMES = {"http", "https", "mailto", "tel", "fb-messenger", "viber"}  # the last two: app share links (share_block)
@@ -65,9 +67,26 @@ for f, s in pages.items():
     rel = f.relative_to(SITE)
     for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
         try:
-            json.loads(m)
+            ld = json.loads(m)
         except ValueError as e:
             problems.append(f"{rel}: invalid JSON-LD ({e})")
+            continue
+        blocks = ld if isinstance(ld, list) else [ld]
+        for item in blocks:
+            if not isinstance(item, dict) or item.get("@type") != "JobPosting":
+                continue
+            addr = ((item.get("jobLocation") or {}).get("address") or {})
+            pc = addr.get("postalCode")
+            if pc is not None and not re.fullmatch(r"\d{3}-\d{4}", str(pc)):
+                problems.append(f"{rel}: JobPosting postalCode is not a Japanese code ({pc})")
+            elif pc and POSTAL_TOYAMA and str(pc) not in POSTAL_TOYAMA:
+                problems.append(f"{rel}: JobPosting postalCode {pc} is not a Toyama code in postal_toyama.json")
+            street = addr.get("streetAddress")
+            if street is not None and not str(street).strip():
+                problems.append(f"{rel}: JobPosting streetAddress is empty")
+            vt = item.get("validThrough")
+            if vt is not None and not re.match(r"\d{4}-\d{2}-\d{2}", str(vt)):
+                problems.append(f"{rel}: JobPosting validThrough is not an ISO date ({vt})")
     links = LinkCheck(rel)
     links.feed(s)
     link_checks[rel] = links

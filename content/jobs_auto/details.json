@@ -2812,23 +2812,6 @@
 "founded": "1968",
 "website": "http://www.baron-jp.com"
 },
-"jg-16010-23754361": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 3,
-"bonus": null,
-"raise": false,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "",
-"employees": 162,
-"founded": "2004",
-"website": "https://furusatonokaze.com/"
-},
 "jg-16010-23755661": {
 "quals": [
 "care_training"
@@ -6164,25 +6147,6 @@
 "employees": 640,
 "founded": "1968",
 "website": "http://www.baron-jp.com"
-},
-"jg-16010-22610861": {
-"quals": [
-"license_car"
-],
-"age": "〜44歳",
-"holidays": 115,
-"weekly2": "その他",
-"overtime": 5,
-"bonus": 3.8,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 36,
-"founded": "1986",
-"website": "http://www.sasakura-ss.co.jp"
 },
 "jg-16010-22611961": {
 "quals": [],

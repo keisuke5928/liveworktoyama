@@ -1661,8 +1661,13 @@ def auto_card(j, lang, linked=True):
         head_txt = f'<a href="{job_path(j, lang)}">{head_txt}</a>'
     head = f'<h3>{head_txt}</h3>{sub}'
     rows = [(t(lang, "job_employer"), emp_link), (t(lang, "job_pay"), esc(job_pay(j, lang)))]
+    place = job_place_text(j)
+    if place:
+        rows.append((t(lang, "job_place"), f'<span lang="ja">{esc(place)}</span>'))
     if j.get("hours"):
         rows.append((t(lang, "job_hours"), esc(j["hours"])))
+    if DATE_RE.fullmatch(j.get("valid_through") or ""):
+        rows.append((t(lang, "job_deadline"), fmt_date(j["valid_through"], lang)))
     rows += detail_rows(d, lang)
     rec = (comp or {}).get("info", {}).get("recruit_url") if comp else ""
     if web_url(rec) and not web_url(j.get("official_url")):
@@ -1682,6 +1687,61 @@ PER_SCHEMA = {"month": "MONTH", "hour": "HOUR", "day": "DAY", "year": "YEAR"}
 CITY_JA = {"toyama_city": "富山市", "takaoka": "高岡市", "uozu": "魚津市", "himi": "氷見市", "namerikawa": "滑川市",
            "kurobe": "黒部市", "tonami": "砺波市", "oyabe": "小矢部市", "nanto": "南砺市", "imizu": "射水市",
            "funahashi": "舟橋村", "kamiichi": "上市町", "tateyama": "立山町", "nyuzen": "入善町", "asahi": "朝日町"}
+POSTAL_RE = re.compile(r"\d{3}-\d{4}")
+DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
+_pf = C / "jobs_auto" / "postal_toyama.json"  # Japan Post: postal code -> Toyama municipality
+POSTAL_TOYAMA = json.loads(_pf.read_text(encoding="utf-8")) if _pf.exists() else {}
+
+
+def job_workplace_cities(place):
+    """Municipalities named in the Hello Work workplace address. More than one means no single site."""
+    s = re.sub(r"\s+", " ", place or "")
+    if "富山県" in s:
+        s = s[s.index("富山県"):]
+    return [name for name in CITY_JA.values() if name in s]
+
+
+def job_locality(j):
+    cities = job_workplace_cities(j.get("place"))
+    if len(cities) == 1:
+        return cities[0]
+    return CITY_JA.get(j.get("region"), "")
+
+
+def job_postal_code(j):
+    """Postal code only when Japan Post assigns it to the same municipality as the workplace."""
+    pc = j.get("postal_code") or ""
+    cities = job_workplace_cities(j.get("place"))
+    if not POSTAL_RE.fullmatch(pc) or len(cities) != 1:
+        return ""
+    return pc if cities[0] in (POSTAL_TOYAMA.get(pc) or []) else ""
+
+
+def job_street_address(j):
+    """Street part of one Hello Work workplace. Empty when the posting names no street, or more than one town."""
+    place = re.sub(r"\s+", " ", (j.get("place") or "")).strip()
+    cities = job_workplace_cities(place)
+    if len(cities) != 1 or not place:
+        return ""
+    if "富山県" in place:
+        place = place[place.index("富山県") + len("富山県"):]
+    city = cities[0]
+    if city in place:
+        place = place.split(city, 1)[1]
+    place = re.split(r"又は|または|及び", place)[0]
+    place = re.split(r"[（(＜<：:]", place)[0]
+    place = place.strip(" 　・）)「」、")
+    return place
+
+
+def job_place_text(j):
+    parts = []
+    pc = job_postal_code(j)
+    if pc:
+        parts.append("〒" + pc)
+    if j.get("place"):
+        parts.append(j["place"])
+    return " ".join(parts)
 
 
 def job_path(j, lang):
@@ -1693,8 +1753,13 @@ def job_posting_ld(j, lang):
     d = j.get("detail") or {}
     city = t(lang, "region_" + j["region"])
     facts = [f"{t(lang, 'job_employer')}: {j['employer_ja']}", f"{t(lang, 'job_pay')}: {job_pay(j, lang)}"]
+    place = job_place_text(j)
+    if place:
+        facts.append(f"{t(lang, 'job_place')}: {place}")
     if j.get("hours"):
         facts.append(f"{t(lang, 'job_hours')}: {j['hours']}")
+    if DATE_RE.fullmatch(j.get("valid_through") or ""):
+        facts.append(f"{t(lang, 'job_deadline')}: {fmt_date(j['valid_through'], lang)}")
     facts += [f"{k}: {re.sub(r'<[^>]+>', '', v)}" for k, v in detail_rows(d, lang)]
     b = j.get("basis") or {}
     if b.get("kind") == "hw_text":
@@ -1708,15 +1773,23 @@ def job_posting_ld(j, lang):
         "datePosted": j.get("published") or j["checked"],
         "employmentType": EMP_SCHEMA.get(j["employment"], "OTHER"),
         "hiringOrganization": {"@type": "Organization", "name": j["employer_ja"]},
-        "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": CITY_JA.get(j["region"], ""),
+        "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": job_locality(j),
                                                       "addressRegion": "富山県", "addressCountry": "JP"}},
         "directApply": False,
         "url": BASE + job_path(j, lang),
     }
+    addr = ld["jobLocation"]["address"]
+    street = job_street_address(j)
+    if street:
+        addr["streetAddress"] = street
+    pc = job_postal_code(j)
+    if pc:
+        addr["postalCode"] = pc
     if j.get("hellowork_no"):
         ld["identifier"] = {"@type": "PropertyValue", "name": "ハローワーク求人番号", "value": j["hellowork_no"]}
-    if j.get("valid_through"):
-        ld["validThrough"] = j["valid_through"] + "T23:59:59+09:00"
+    vt = j.get("valid_through") or ""
+    if DATE_RE.fullmatch(vt):
+        ld["validThrough"] = vt + "T23:59:59+09:00"
     info = (COMPANIES.get(norm_name(j["employer_ja"])) or {}).get("info", {})
     if info.get("site_ok") and web_url(info.get("website")):
         ld["hiringOrganization"]["sameAs"] = info["website"]
