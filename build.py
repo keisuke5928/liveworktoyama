@@ -2673,10 +2673,16 @@ def build_business_column():
             '<h2 id="h-col-related">関連ページ</h2>'
             '<ul class="links">'
             '<li><a href="/business/" data-cta="column_related_biz">企業のみなさまへ（無料ヒアリング・料金）</a></li>'
+            '<li><a href="/business/#plan-prep" data-cta="column_related_prep">受け入れ準備セット（料金）</a></li>'
             '<li><a href="/partners/" data-cta="column_related_partners">学校・自治体・支援団体向けの紹介・リンク設置キット</a></li>'
+            '<li><a href="/cards/lwt-card-business-ja.pdf" download data-dl="card_business" data-cta="column_related_card">企業向け連絡先カード（PDF）</a></li>'
+            '<li><a href="/ja/guides/first-steps-in-toyama/" data-cta="column_related_city">富山に引っ越したら最初にやること</a></li>'
+            '<li><a href="/ja/guides/renting-an-apartment/" data-cta="column_related_housing">富山で部屋を借りるには？</a></li>'
+            '<li><a href="/ja/guides/bank-account/" data-cta="column_related_bank">銀行口座の作り方</a></li>'
             '<li><a href="/ja/guides/rights-at-work/">職場のルール（働く人向けガイド）</a></li>'
             '<li><a href="/ja/guides/pay-slip/">給与明細の読み方</a></li>'
-            '<li><a href="/ja/help/">困ったとき（病気・仕事・住まいなど）</a></li>'
+            '<li><a href="/ja/help/" data-cta="column_related_help">困ったとき（病気・仕事・住まいなど）</a></li>'
+            '<li><a href="/ja/help/housing/">住まいで困ったとき</a></li>'
             '<li><a href="/ja/students/">留学生のアルバイトのルール</a></li>'
             '</ul>'
             + (f'<h3>ほかの企業向けコラム</h3><ul class="links">{others}</ul>' if others else "")
@@ -2686,8 +2692,12 @@ def build_business_column():
                '<p>多言語の求人ページ制作、外国人に届くSNS広告、面接通訳、受け入れ資料づくり。応募は貴社に直接届きます。まずは無料ヒアリング（30分）でご状況をお聞かせください。</p>'
                '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
                '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a>'
-               '<a class="btn ghost" data-cta="column_partners" href="/partners/">紹介キットと配布用カードを見る</a></div></aside>')
-        body = band(crumbs_html(crumbs, "ja") + f'<p class="meta">{esc(meta.get("date", ""))} 更新 ・ 企業向けコラム</p>'
+               '<a class="btn ghost" data-cta="column_prep" href="/business/#plan-prep">受け入れ準備セットを見る</a>'
+               '<a class="btn ghost" data-cta="column_partners" href="/partners/">紹介キットと配布用カードを見る</a>'
+               '<a class="btn ghost" data-cta="column_card" href="/cards/lwt-card-business-ja.pdf" download data-dl="card_business">連絡先カードを保存する</a></div></aside>')
+        shown = meta.get("updated") or meta.get("date", "")
+        date_label = "更新" if meta.get("updated") else "公開"
+        body = band(crumbs_html(crumbs, "ja") + f'<p class="meta">{esc(shown)} {date_label} ・ 企業向けコラム</p>'
                     + f'<h1>{esc(meta["title"])}</h1>\n<p class="lead">{esc(meta["description"])}</p>\n'
                     + sec["body"] + related + cta, narrow=True)
         ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Article", "inLanguage": "ja",
@@ -2718,8 +2728,9 @@ def build_business_column():
                 '<p>外国人スタッフへの案内には、<a href="/partners/" data-cta="column_index_partners">紹介・リンク設置キットと配布用カード</a>も使えます。</p>'
                 '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
                 '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a>'
+                '<a class="btn ghost" data-cta="column_prep" href="/business/#plan-prep">受け入れ準備セットを見る</a>'
                 '<a class="btn ghost" data-cta="column_partners" href="/partners/">紹介キットを見る</a></div>', narrow=True)
-    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。届出、在留カードの確認、受け入れ準備などを公的機関の情報をもとに解説します。",
+    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。届出、在留カードの確認、生活の立ち上げ、定着フォロー、受け入れ準備などを公的機関の情報をもとに解説します。",
          body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs)], slim=True, alternates={"ja": "/business/column/"})
 
 
