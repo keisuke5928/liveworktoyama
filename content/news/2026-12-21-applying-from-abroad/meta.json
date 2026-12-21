@@ -1,0 +1,27 @@
+{
+  "photo": "auto-2026-12-21-asahi-toyama-funakawa",
+  "date": "2026-12-21",
+  "updated": "2026-12-21",
+  "category": "work",
+  "region": "japan",
+  "image": "/img/news/2026-12-21-applying-from-abroad.png",
+  "scene": "document",
+  "og_title": ["Job hunting from abroad?", "Apply to the company directly"],
+  "og_sub": "かいがいから しごとを さがす ひとへ",
+  "easy_summary": "かいがいから とやまの しごとに おうぼ する ときは、かいしゃに ちょくせつ おうぼ します。ビザの ための しょうめいしょ（COE）は、ふつう かいしゃが にほんで しんせい します。おかねを ほしがる ブローカーに きを つけて ください。",
+  "sources": [
+    {"name": {"en": "Immigration Services Agency of Japan", "ja": "出入国在留管理庁", "easy": "しゅつにゅうこく ざいりゅう かんりちょう", "vi": "Cục Quản lý Xuất nhập cảnh và Lưu trú", "id": "Badan Imigrasi Jepang"},
+     "date": "2026-12-21",
+     "note": {"en": "Application for a Certificate of Eligibility (who can apply, where, hours), checked 2026-12-21", "ja": "在留資格認定証明書交付申請（申請できる人・提出先・受付時間、2026年12月21日確認）", "easy": "ざいりゅうしかく にんてい しょうめいしょの しんせい", "vi": "Đơn xin Giấy chứng nhận tư cách lưu trú (ai được nộp, nộp ở đâu), kiểm tra 21/12/2026", "id": "Permohonan Sertifikat Kelayakan (siapa yang mengajukan, di mana), dicek 21/12/2026"},
+     "url": "https://www.moj.go.jp/isa/applications/procedures/16-1.html"},
+    {"name": {"en": "Immigration Services Agency of Japan", "ja": "出入国在留管理庁", "easy": "しゅつにゅうこく ざいりゅう かんりちょう", "vi": "Cục Quản lý Xuất nhập cảnh và Lưu trú", "id": "Badan Imigrasi Jepang"},
+     "date": "2026-12-21",
+     "note": {"en": "Specified Skilled Worker: points for employers (no deposits or penalty contracts; support costs paid by the employer), checked 2026-12-21", "ja": "特定技能 雇用における注意点（保証金の徴収・違約金契約の禁止、支援費用は受入れ機関が負担、2026年12月21日確認）", "easy": "とくていぎのう：かいしゃが まもる こと", "vi": "Kỹ năng đặc định: lưu ý cho doanh nghiệp (cấm thu tiền đặt cọc, hợp đồng phạt; chi phí hỗ trợ do doanh nghiệp trả), kiểm tra 21/12/2026", "id": "Pekerja Berketerampilan Spesifik: hal penting bagi pemberi kerja (dilarang memungut uang jaminan atau kontrak denda; biaya dukungan ditanggung pemberi kerja), dicek 21/12/2026"},
+     "url": "https://www.moj.go.jp/isa/policies/ssw/chuui.html"},
+    {"name": {"en": "Ministry of Health, Labour and Welfare", "ja": "厚生労働省", "easy": "こうせいろうどうしょう", "vi": "Bộ Y tế, Lao động và Phúc lợi", "id": "Kementerian Kesehatan, Ketenagakerjaan dan Kesejahteraan"},
+     "date": "2026-12-21",
+     "note": {"en": "Human Resources Service General Site (search licensed job placement agencies and their license numbers)", "ja": "人材サービス総合サイト（職業紹介事業者の許可番号を検索できる）", "easy": "しょうかいの かいしゃを しらべる サイト", "vi": "Trang tổng hợp dịch vụ nhân lực (tra cứu số giấy phép của công ty giới thiệu việc làm)", "id": "Situs Layanan SDM (cek nomor izin agen penyalur kerja)"},
+     "url": "https://jinzai.hellowork.mhlw.go.jp/JinzaiWeb"}
+  ],
+  "related": ["changing-jobs", "first-steps-in-toyama"]
+}
