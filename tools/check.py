@@ -243,6 +243,65 @@ for f, text in pages.items():
         if 'class="spon-label"' not in block or 'rel="sponsored noopener"' not in block:
             problems.append(f"{f.relative_to(SITE)}: perk without a PR label or rel=sponsored")
 
+# homepage titles: site name once; /my/ has Organization + BreadcrumbList
+for lang in LANGS:
+    home = SITE / lang / "index.html"
+    if home.exists():
+        title = re.search(r"<title>(.*?)</title>", home.read_text(encoding="utf-8"))
+        if not title or title.group(1).count("Live &amp; Work Toyama") != 1:
+            problems.append(f"{lang}/index.html: homepage title must contain the site name once")
+my = SITE / "my" / "index.html"
+if my.exists():
+    my_html = my.read_text(encoding="utf-8")
+    if '"@type":"Organization"' not in my_html or '"@type":"BreadcrumbList"' not in my_html:
+        problems.append("my/index.html: missing Organization or BreadcrumbList JSON-LD")
+
+# ended listings stay as notice pages, without JobPosting
+archive_file = ROOT / "content/jobs_auto/archive.json"
+if archive_file.exists():
+    archive = json.loads(archive_file.read_text(encoding="utf-8"))
+    open_ids = set()
+    hw = ROOT / "content/jobs_auto/hellowork.json"
+    if hw.exists():
+        open_ids = {j["id"] for j in json.loads(hw.read_text(encoding="utf-8")).get("jobs", []) if j.get("status", "open") == "open"}
+    for jid, job in (archive.get("jobs") or {}).items():
+        if jid in open_ids:
+            problems.append(f"archive.json: open listing {jid} must not stay in the ended-jobs archive")
+            continue
+        for lang in ("ja", "en"):
+            page = SITE / lang / "jobs" / jid / "index.html"
+            if not page.exists():
+                problems.append(f"ended job page missing: /{lang}/jobs/{jid}/")
+                continue
+            html = page.read_text(encoding="utf-8")
+            if "JobPosting" in html:
+                problems.append(f"/{lang}/jobs/{jid}/: ended listing still has JobPosting")
+            if 'content="noindex"' not in html:
+                problems.append(f"/{lang}/jobs/{jid}/: ended listing must be noindex")
+    live_slugs = set()
+    curated_names = set()
+    emp_dir = ROOT / "content/employers"
+    if emp_dir.exists():
+        for ef in emp_dir.glob("*.json"):
+            e = json.loads(ef.read_text(encoding="utf-8"))
+            name = e["name"].get("ja") if isinstance(e.get("name"), dict) else e.get("name")
+            curated_names.add(re.sub(r"[\s\u3000]", "", name or ""))
+    if hw.exists():
+        import hashlib
+        def _slug(name):
+            n = re.sub(r"[\s\u3000]", "", name or "")
+            return "c-" + hashlib.md5(n.encode("utf-8")).hexdigest()[:10]
+        live_slugs = {_slug(j.get("employer_ja")) for j in json.loads(hw.read_text(encoding="utf-8")).get("jobs", [])}
+    for slug, rec in (archive.get("companies") or {}).items():
+        if slug in live_slugs:
+            continue
+        if re.sub(r"[\s\u3000]", "", rec.get("name") or "") in curated_names:
+            continue
+        for lang in LANGS:
+            page = SITE / lang / "employers" / slug / "index.html"
+            if not page.exists():
+                problems.append(f"ended company page missing: /{lang}/employers/{slug}/")
+
 if problems:
     print("\n".join(problems))
     print(f"\nFAILED: {len(problems)} problem(s)")

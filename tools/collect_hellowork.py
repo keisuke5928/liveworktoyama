@@ -31,6 +31,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import collect_jobs as cj  # noqa: E402  (shared helpers: CITIES, CATEGORY, QUALS, parse_pay, parse_hours, enrich)
+import archive_listings as archive  # noqa: E402  (keep ended job/company URLs as notice pages)
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "content/jobs_auto/hellowork.json"
@@ -360,6 +361,7 @@ def load():
 def main():
     today = today_jst()
     data = load()
+    prev_jobs = [dict(j) for j in data["jobs"]]
     jobs = {j["hellowork_no"]: j for j in data["jobs"]}
     details = json.loads(cj.DETAILS.read_text(encoding="utf-8")) if cj.DETAILS.exists() else {}
     recheck_days = int(sys.argv[sys.argv.index("--recheck-days") + 1]) if "--recheck-days" in sys.argv else RECHECK_DAYS
@@ -399,6 +401,7 @@ def main():
         data = {"source": "Hello Work Internet Service (ハローワークインターネットサービス)",
                 "collected": data.get("collected", today), "jobs": out}
         OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        archive.update_from_hellowork(prev_jobs, out, closed_on=today)
         print(f"saved {len(out)} listings to {OUT.relative_to(ROOT)}", file=sys.stderr)
         return
 
@@ -497,6 +500,7 @@ def main():
     data = {"source": "Hello Work Internet Service (ハローワークインターネットサービス)",
             "collected": today if (searched_ok or due) else data["collected"], "jobs": out}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    archive.update_from_hellowork(prev_jobs, out, closed_on=today)
     print(f"saved {len(out)} listings to {OUT.relative_to(ROOT)}", file=sys.stderr)
 
 
