@@ -32,7 +32,7 @@ const pages = [];
 for (const l of LANGS) {
   pages.push(`/${l}/`, `/${l}/news/`, `/${l}/guides/`, `/${l}/jobs/`, `/${l}/jobs/search/`, `/${l}/search/`, `/${l}/students/`, `/${l}/employers/`);
   const n = pick(`${l}/news`); if (n) pages.push(`/${l}/news/${n}/`);
-  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language']) pages.push(`/${l}/guides/${g}/`);
+  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads']) pages.push(`/${l}/guides/${g}/`);
   pages.push(`/${l}/towns/toyama-city/`);
 }
 pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/');
@@ -671,6 +671,44 @@ try {
   problems.push(`article sharing: ${error.message}`);
 } finally {
   await sharePage.close();
+}
+
+const guideSharePage = await b.newPage();
+try {
+  await guideSharePage.addInitScript(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      value: { writeText: async value => {
+        if (!window.allowCopy) throw new Error('Clipboard denied');
+        window.copiedLink = value;
+      } },
+    });
+  });
+  await guideSharePage.goto(BASE + '/en/guides/tet-2027-in-toyama/');
+  const heading = await guideSharePage.locator('#h-share').textContent();
+  const copy = guideSharePage.locator('[data-copy]');
+  const field = guideSharePage.locator('#article-url');
+  const status = guideSharePage.locator('[data-copy-status]');
+  const canonical = await guideSharePage.locator('link[rel="canonical"]').getAttribute('href');
+  if (heading !== 'Share this guide' ||
+      !await guideSharePage.locator('a[data-cta="share_facebook"]').count() ||
+      !await guideSharePage.locator('a[data-cta="share_line"]').count() ||
+      !await guideSharePage.locator('[data-cta="share_copy"]').count() ||
+      !await guideSharePage.locator('a[data-cta="guide_more"]').count() ||
+      !await guideSharePage.locator('a[data-cta="guide_help"]').isVisible() ||
+      !await guideSharePage.locator('a[data-cta="follow_facebook"]').count()) {
+    problems.push('guide sharing: share, follow, more guides and help CTAs must be present');
+  }
+  await guideSharePage.evaluate(() => { window.allowCopy = true; });
+  await copy.click();
+  await guideSharePage.waitForFunction(() => window.copiedLink);
+  if (await guideSharePage.evaluate(() => window.copiedLink) !== canonical ||
+      await status.textContent() !== 'Link copied' || await field.isVisible()) {
+    problems.push('guide sharing: copy must use the canonical URL and announce success');
+  }
+} catch (error) {
+  problems.push(`guide sharing: ${error.message}`);
+} finally {
+  await guideSharePage.close();
 }
 
 for (const lang of ['vi', 'id', 'ja']) {

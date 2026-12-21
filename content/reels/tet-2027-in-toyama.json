@@ -1,0 +1,27 @@
+{
+ "guide": "tet-2027-in-toyama",
+ "video": "_reels/fal/tet-2027-in-toyama.mp4",
+ "ai": true,
+ "emoji": "🧧",
+ "prompt": "Quiet small Japanese apartment in early February, light snow falling outside the window, a warm cup of tea on a wooden table, distant snowy mountains, calm evening light, no people",
+ "hook": [
+  "Tet 2027 in",
+  "Toyama?"
+ ],
+ "hook_easy": "2027ねんの テトは いつ？",
+ "points": [
+  {
+   "en": "Tet 2027 is Saturday, 6 February. In Japan it is a normal Saturday.",
+   "easy": "テトは 2027ねん 2がつ 6にち（どようび）です。にほんでは やすみでは ありません。"
+  },
+  {
+   "en": "Ask your company early. Write the dates you want.",
+   "easy": "はやめに かいしゃに そうだん します。やすみたい ひを かいて わたします。"
+  },
+  {
+   "en": "Check your passport expiry before you go home.",
+   "easy": "くにへ かえる まえに、パスポートの きげんを みます。"
+  }
+ ],
+ "cta": "Full guide: days off, going home, staying in Toyama"
+}

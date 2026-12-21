@@ -1,0 +1,27 @@
+{
+ "guide": "heavy-snow-trains-buses-roads",
+ "video": "_reels/fal/heavy-snow-trains-buses-roads.mp4",
+ "ai": true,
+ "emoji": "❄️",
+ "prompt": "Heavy snow falling over snow-covered railway tracks and a quiet Japanese town street, distant mountains, winter morning light, no people, no readable signs",
+ "hook": [
+  "Heavy snow in",
+  "Toyama today?"
+ ],
+ "hook_easy": "おおゆきの ひ、でんしゃは うごく？",
+ "points": [
+  {
+   "en": "On a heavy-snow day, check train, bus and road pages before you leave home.",
+   "easy": "おおゆきの ひは、いえを でる まえに でんしゃ・バスと みちの ページを みます。"
+  },
+  {
+   "en": "Pipes can freeze when it is minus 3°C or lower.",
+   "easy": "きおんが マイナス3ど いかに なると、すいどうかんが こおりやすいです。"
+  },
+  {
+   "en": "On a cold night, leave a tap running in a thin stream.",
+   "easy": "さむい よるは、じゃぐちから みずを ほそく だして おきます。"
+  }
+ ],
+ "cta": "Full guide: train and bus status, road cameras, frozen pipes"
+}

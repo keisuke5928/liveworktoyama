@@ -132,7 +132,9 @@ details.lang .only{font-size:12.5px;color:var(--soft);padding:6px 12px 4px;margi
 .upd{font-size:13.5px;color:var(--soft);margin-top:12px}
 .sect{margin-top:30px}
 .sect h2{font-size:20px;margin:0 0 10px}
+.share-lead{margin:0 0 8px;font-size:15px;line-height:1.5;color:var(--soft)}
 .share .btns{margin-top:6px}
+.next-help .btn{margin-top:4px}
 .share [data-copy-status]:empty{margin:0}
 .share-url label{display:block}
 .share-url input{width:100%;min-height:44px;padding:0 10px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px}

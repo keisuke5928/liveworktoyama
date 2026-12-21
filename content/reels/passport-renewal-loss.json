@@ -1,0 +1,27 @@
+{
+ "guide": "passport-renewal-loss",
+ "video": "_reels/fal/passport-renewal-loss.mp4",
+ "ai": true,
+ "emoji": "🛂",
+ "prompt": "A closed dark travel pouch and a blank plastic card sleeve on a wooden table by a window in a small Japanese apartment, winter light, no readable writing, no people",
+ "hook": [
+  "Passport expiring",
+  "or lost in Toyama?"
+ ],
+ "hook_easy": "パスポートの きげん・なくした とき",
+ "points": [
+  {
+   "en": "If you live in Toyama, Vietnamese and Indonesian passports are handled in Tokyo, not Osaka.",
+   "easy": "とやまに すむ ベトナム・インドネシアの ひとは、とうきょうの たいしかんで てつづき します。"
+  },
+  {
+   "en": "If your passport is lost, report it to the police the same day.",
+   "easy": "なくしたら、その ひに けいさつに とどけます。"
+  },
+  {
+   "en": "Keep your residence card. A new passport number is not printed on it.",
+   "easy": "ざいりゅうカードは そのまま つかいます。"
+  }
+ ],
+ "cta": "Full guide: Tokyo embassies, lost passport, residence card"
+}

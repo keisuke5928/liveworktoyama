@@ -436,29 +436,47 @@ def scene(lang, slim=False):
     return s.replace('class="scene"', 'class="scene slim"') if slim else s
 
 
-def share_block(lang, path, title):
+def share_block(lang, path, title, kind="article"):
     """Share buttons (2026-12-18 brief: Facebook, Messenger, WhatsApp, LINE, Zalo, Viber, copy link).
     Messenger and Viber open their apps, so they show on phones only (site.js). Zalo has no share link without a
-    registered app, so phones get the system share menu, which lists Zalo when it is installed."""
+    registered app, so phones get the system share menu, which lists Zalo when it is installed.
+    kind is article, guide or page: the heading and lead match the page the reader just finished."""
     url = BASE + path
     u = quote(url, safe="")
     share_text = quote(f"{title} {url}")
-    a = lambda net, href, label, mobile=False: (f'<a class="btn sm" href="{href}" target="_blank" rel="noopener" data-share-net="{net}"'
-                                               f'{" data-mobile hidden" if mobile else ""}>{label}</a>')
+    heading = {"guide": "share_guide", "page": "share_page"}.get(kind, "share")
+    lead = {"guide": "share_guide_lead", "page": "share_lead"}.get(kind, "share_lead")
+    url_label = {"guide": "guide_url", "page": "page_url"}.get(kind, "article_url")
+    a = lambda net, href, label, mobile=False: (
+        f'<a class="btn sm" href="{href}" target="_blank" rel="noopener" data-share-net="{net}" data-cta="share_{net}"'
+        f'{" data-mobile hidden" if mobile else ""}>{label}</a>'
+    )
     return (
-        f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(t(lang, "share"))}</h2><div class="btns">'
+        f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(t(lang, heading))}</h2>'
+        f'<p class="share-lead">{esc(t(lang, lead))}</p><div class="btns">'
         + a("facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}", "Facebook")
         + a("messenger", f"fb-messenger://share/?link={u}", "Messenger", True)
         + a("whatsapp", f"https://wa.me/?text={share_text}", "WhatsApp")
         + a("line", f"https://social-plugins.line.me/lineit/share?url={u}", "LINE")
         + a("viber", f"viber://forward?text={share_text}", "Viber", True)
-        + f'<button class="btn sm" type="button" data-share data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
-        f'<button class="btn sm ghost" type="button" data-copy data-done="{esc(t(lang, "copied"))}" '
+        + f'<button class="btn sm" type="button" data-share data-cta="share_native" data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
+        f'<button class="btn sm ghost" type="button" data-copy data-cta="share_copy" data-done="{esc(t(lang, "copied"))}" '
         f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button></div>'
         f'<p class="note" data-copy-status role="status"></p>'
-        f'<div class="share-url" data-copy-field><label for="article-url">{esc(t(lang, "article_url"))}</label>'
+        f'<div class="share-url" data-copy-field><label for="article-url">{esc(t(lang, url_label))}</label>'
         f'<input id="article-url" type="url" value="{esc(url)}" readonly></div>'
         + follow_links(lang) + '</section>'
+    )
+
+
+def next_help_block(lang, cta):
+    """After a news article or life guide: send readers who still need help to the help hub."""
+    return (
+        f'<section class="sect next-help" aria-labelledby="h-next-help">'
+        f'<h2 id="h-next-help">{esc(t(lang, "next_help_h"))}</h2>'
+        f'<p>{esc(t(lang, "next_help_lead"))}</p>'
+        f'<div class="btns"><a class="btn" href="/{lang}/help/" data-cta="{esc(cta)}">{esc(t(lang, "next_help_cta"))}</a></div>'
+        f'</section>'
     )
 
 
@@ -1022,12 +1040,13 @@ def build_news_article(n, lang):
     parts.append(share_block(lang, path, title))
     rel = [GUIDE_BY_SLUG[s] for s in n.get("related", []) if s in GUIDE_BY_SLUG]
     rel_items = "".join(
-        f'<li><a href="/{lang}/guides/{g["slug"]}/">{esc(pick({l: g["lang"][l]["title"] for l in g["lang"]}, lang))}</a></li>' for g in rel
+        f'<li><a href="/{lang}/guides/{g["slug"]}/" data-cta="news_related_guide">{esc(pick({l: g["lang"][l]["title"] for l in g["lang"]}, lang))}</a></li>' for g in rel
     )
     for p in n.get("related_pages", []):
-        rel_items += f'<li><a href="/{lang}/{p}/">{esc(t(lang, p + "_h1"))}</a></li>'
+        rel_items += f'<li><a href="/{lang}/{p}/" data-cta="news_related_page">{esc(t(lang, p + "_h1"))}</a></li>'
     if rel_items:
         parts.append(f'<section class="sect" aria-labelledby="h-rel"><h2 id="h-rel">{esc(t(lang, "related"))}</h2><ul>{rel_items}</ul></section>')
+    parts.append(next_help_block(lang, "news_help"))
     parts.append(bizlink(lang))
     body = band("\n".join(parts), narrow=True)
     img = BASE + n["image"]
@@ -1270,7 +1289,7 @@ def build_guide(g, lang):
     related_news = [n for n in NEWS if g["slug"] in n.get("related", []) and lang in n["lang"]][:3]
     if related_news:
         items = "".join(
-            f'<li><a href="/{lang}/news/{n["slug"]}/">{esc(n["lang"][lang]["title"])}</a>'
+            f'<li><a href="/{lang}/news/{n["slug"]}/" data-cta="guide_related_news">{esc(n["lang"][lang]["title"])}</a>'
             f'<time class="note" datetime="{esc(n["date"])}">{fmt_date(n["date"], lang)}</time></li>'
             for n in related_news
         )
@@ -1279,10 +1298,11 @@ def build_guide(g, lang):
     others = [x for x in GUIDES if x["slug"] != g["slug"] and lang in x["lang"]]
     idx = GUIDES.index(g)
     others = sorted(others, key=lambda x: (x["pillar"] != g["pillar"], (GUIDES.index(x) - idx) % len(GUIDES)))[:3]
-    rel = "".join(f'<li><a href="/{lang}/guides/{x["slug"]}/">{esc(x["lang"][lang]["title"])}</a></li>' for x in others)
+    rel = "".join(f'<li><a href="/{lang}/guides/{x["slug"]}/" data-cta="guide_more">{esc(x["lang"][lang]["title"])}</a></li>' for x in others)
     parts.append(sponsor_slot(lang, [f"guide:{g['slug']}", f"pillar:{g['pillar']}"]))
-    parts.append(share_block(lang, f"/{lang}/guides/{g['slug']}/", d["title"]))
+    parts.append(share_block(lang, f"/{lang}/guides/{g['slug']}/", d["title"], kind="guide"))
     parts.append(f'<section class="sect" aria-labelledby="h-rel"><h2 id="h-rel">{esc(t(lang, "more_guides"))}</h2><ul>{rel}</ul></section>')
+    parts.append(next_help_block(lang, "guide_help"))
     parts.append(bizlink(lang))
     body = band("\n".join(parts), narrow=True)
     url = BASE + path
@@ -1371,7 +1391,7 @@ def build_help_hub(lang):
     body += "\n" + band(f'<h2 class="sh">{esc(t(lang, "help_cats_h"))}</h2><p class="lead">{esc(t(lang, "help_lead"))}</p>{help_nav(lang)}'
                          f'<p class="note">{esc(t(lang, "help_tic_lead"))} <a href="/{lang}/guides/help-in-your-language/">{esc(t(lang, "home_help_link"))}</a></p>',
                          cls="tint", narrow=True)
-    body += "\n" + band(share_block(lang, path, t(lang, "help_h1")), narrow=True)
+    body += "\n" + band(share_block(lang, path, t(lang, "help_h1"), kind="page"), narrow=True)
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "CollectionPage", "name": t(lang, "help_title"),
           "inLanguage": UI[lang]["hreflang"], "url": BASE + path,
           "hasPart": [{"@type": "WebPage", "name": pick(h["title"], lang), "url": f"{BASE}/{lang}/help/{h['slug']}/"} for h in HELP]}]
@@ -1430,7 +1450,7 @@ def build_help_topic(h, lang):
         (f'<section class="sect" aria-labelledby="h-g"><h2 id="h-g">{esc(t(lang, "help_guides_h"))}</h2><div class="ggrid">{gl}</div></section>' if gl else ""),
         f'<section class="src" aria-labelledby="h-src"><h2 id="h-src">{esc(t(lang, "help_sources_h"))}</h2><ul>{src}</ul>'
         f'<p class="note">{esc(t(lang, "help_checked"))}: {fmt_date(HELP_CHECKED, lang)}</p></section>',
-        share_block(lang, path, title),
+        share_block(lang, path, title, kind="page"),
         f'<section class="sect" aria-labelledby="h-other"><h2 id="h-other">{esc(t(lang, "help_other_h"))}</h2>{help_nav(lang, h["slug"])}</section>',
     ]
     body = band("\n".join(p for p in parts if p), narrow=True)
@@ -1861,7 +1881,7 @@ def build_auto_job_page(j, lang):
     body = band(crumbs_html(crumbs, lang) + f'<h1 lang="ja">{esc(h1)}</h1>' if lang == "ja" else crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="note" lang="ja">{esc(j["title_ja"])}</p>', narrow=True)
     body += "\n" + band(f'<div class="newslist">{card}</div>{more}<p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}', cls="tint", narrow=True)
     body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>', narrow=True)
-    body += "\n" + band(share_block(lang, path, h1), narrow=True)
+    body += "\n" + band(share_block(lang, path, h1, kind="page"), narrow=True)
     page(lang, path, title, desc, body, section="jobs", alternates={l: job_path(j, l) for l in JOB_PAGE_LANGS},
          xdefault=job_path(j, "en"), jsonld=[job_posting_ld(j, lang), crumbs_ld(crumbs)], slim=True, lastmod=j["checked"])
 
