@@ -475,7 +475,8 @@ for lang in LANGS:
                          'data-cta="share_copy"', 'data-cta="news_help"'):
                 if need not in html:
                     problems.append(f"{rel}: missing {need}")
-    for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads"):
+    for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads",
+                 "nursery-and-school", "pregnancy-and-birth"):
         page = SITE / lang / "guides" / slug / "index.html"
         if not page.exists():
             problems.append(f"/{lang}/guides/{slug}/: missing")

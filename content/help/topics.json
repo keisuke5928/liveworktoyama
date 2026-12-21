@@ -29,7 +29,7 @@
         "vi": ["Trung tâm tư vấn một cửa có thể phiên dịch, kể cả cuộc gọi ba bên với bệnh viện (ngày thường).", "Tìm bệnh viện, nhà thuốc theo ngôn ngữ trên \"[Medical Information Net](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)\" của chính phủ."],
         "id": ["Pusat Konsultasi Satu Atap bisa membantu menerjemahkan, termasuk telepon tiga arah dengan rumah sakit (hari kerja).", "Cari rumah sakit dan apotek berdasarkan bahasa di \"[Medical Information Net](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)\" milik pemerintah."]
       },
-      "guides": ["sick-or-hurt", "help-in-your-language"],
+      "guides": ["sick-or-hurt", "help-in-your-language", "pregnancy-and-birth"],
       "faq": {
         "ja": [["救急車はお金がかかりますか？", "日本では救急車は無料です。息が苦しい、大けがなど重いときに使いましょう。"], ["富山市で夜や日曜に診てもらえる所は？", "富山市・医師会急患センター（076-425-9999）です。内科・小児科・外科は月〜金19時〜24時、日祝9時〜17時30分と18時30分〜24時など。薬は原則1日分です。"], ["外国語が通じる病院はどう探しますか？", "医療情報ネットで対応言語から探せます。通訳が必要なら、平日は富山県外国人ワンストップ相談センター（076-441-6330）に相談できます。"]],
         "easy": [["きゅうきゅうしゃは おかねが かかりますか？", "かかりません。むりょうです。おもい ときに つかいます。"], ["とやましで よる・にちようびに みて もらえる ところは？", "とやまし・いしかい きゅうかん センター（076-425-9999）です。くすりは 1にちぶんです。"], ["がいこくごが つかえる びょういんは？", "いりょう じょうほう ネットで さがせます。へいじつは がいこくじんの そうだん センター（076-441-6330）が てつだいます。"]],
@@ -258,7 +258,7 @@
         "vi": ["Trung tâm tư vấn một cửa cũng giúp về tiền bạc, thư của tòa thị chính bằng tiếng mẹ đẻ (ngày thường).", "Trước khi về nước, hãy đóng tài khoản ngân hàng và hủy hợp đồng điện thoại. Đừng bán hoặc cho người khác."],
         "id": ["Pusat Konsultasi Satu Atap juga membantu soal uang dan surat dari balai kota dalam bahasa Anda (hari kerja).", "Sebelum pulang ke negara asal, tutup rekening bank dan kontrak ponsel. Jangan dijual atau diberikan kepada orang lain."]
       },
-      "guides": ["pay-slip", "resident-tax", "child-allowance", "tax-return", "bank-account", "phone-and-sim", "leaving-japan"],
+      "guides": ["pay-slip", "resident-tax", "child-allowance", "pregnancy-and-birth", "nursery-and-school", "tax-return", "bank-account", "phone-and-sim", "leaving-japan"],
       "faq": {
         "ja": [["もう怪しいバイトに応募してしまいました。", "すぐ警察に相談してください（#9110 か近くの警察署）。警察は相談した人と家族を保護するとしています。"], ["帰国するので口座を友だちにあげてもいいですか？", "いけません。口座の売買や譲渡は、お金をもらわなくても犯罪です。銀行で解約してください。"], ["確定申告はいつですか？", "2026年分は2027年2月16日〜3月15日です。必要かどうかは確定申告のガイドで確認できます。"]],
         "easy": [["あやしい バイトに もう もうしこみました。", "すぐ けいさつに そうだん して ください（#9110）。"], ["くにに かえるので こうざを ともだちに あげても いい？", "だめです。はんざいです。ぎんこうで やめて ください。"], ["かくていしんこくは いつ？", "2027ねん 2がつ16にち〜3がつ15にちです。"]],

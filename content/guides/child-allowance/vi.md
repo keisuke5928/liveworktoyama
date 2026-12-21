@@ -40,7 +40,7 @@ Trợ cấp nuôi con (jidō teate) là tiền Nhật Bản trả cho người �
 ## Có thể hỏi ở đâu?
 1. Quầy trợ cấp nuôi con ở tòa thị chính nơi bạn sống.
 2. Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama (076-441-6330, ngày thường, nhiều ngôn ngữ) có thể giúp bạn trao đổi với tòa thị chính.
-3. Xem thêm: "[Thủ tục khi chuyển nhà](/vi/guides/moving-procedures/)" và "[Tư vấn bằng tiếng mẹ đẻ](/vi/guides/help-in-your-language/)".
+3. Xem thêm: "[Thủ tục khi chuyển nhà](/vi/guides/moving-procedures/)", "[Mang thai và sinh con](/vi/guides/pregnancy-and-birth/)", "[Nhà trẻ và trường học](/vi/guides/nursery-and-school/)" và "[Tư vấn bằng tiếng mẹ đẻ](/vi/guides/help-in-your-language/)".
 +++ links
 - [Hướng dẫn trợ cấp nuôi con (Cơ quan Trẻ em và Gia đình, tiếng Nhật)](https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai/)
 - [Thay đổi từ tháng 10/2024 (Cơ quan Trẻ em và Gia đình, tiếng Nhật)](https://www.cfa.go.jp/policies/kokoseido/jidouteate/mottoouen)

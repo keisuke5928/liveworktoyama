@@ -351,6 +351,31 @@ def org_ld():
     }
 
 
+def collection_ld(name, path, lang, parts):
+    return {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": name,
+        "url": BASE + path,
+        "inLanguage": UI[lang]["hreflang"],
+        "hasPart": parts,
+    }
+
+
+def guide_tiles(lang, slugs):
+    tiles = []
+    for slug in slugs:
+        g = GUIDE_BY_SLUG.get(slug)
+        if not g or lang not in g["lang"]:
+            continue
+        d = g["lang"][lang]
+        tiles.append(
+            f'<a class="card gtile" href="/{lang}/guides/{slug}/" data-cta="hub_guide">'
+            f'<b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
+        )
+    return "".join(tiles)
+
+
 def crumbs_ld(items):
     return {
         "@context": "https://schema.org",
@@ -1967,7 +1992,21 @@ def town_chips(lang, sel=None):
                    for r in REGION_ORDER if TOWN_MAP and r in TOWN_MAP["towns"])
 
 
-TOWN_GUIDES = ["first-steps-in-toyama", "help-in-your-language", "changing-jobs", "driving-in-snow", "garbage-sorting", "sick-or-hurt"]
+TOWN_GUIDES = [
+    "first-steps-in-toyama", "help-in-your-language", "changing-jobs", "driving-in-snow",
+    "garbage-sorting", "sick-or-hurt", "nursery-and-school", "pregnancy-and-birth",
+    "moving-procedures", "child-allowance",
+]
+JOB_LIFE_GUIDES = ["changing-jobs", "rights-at-work", "pay-slip", "first-steps-in-toyama", "nursery-and-school", "help-in-your-language"]
+INDUSTRY_GUIDE = {
+    "care": "working-in-care",
+    "manufacturing": "working-in-factories",
+    "food": "working-in-restaurants",
+    "retail": "working-in-retail",
+    "construction": "working-in-construction",
+    "logistics": "working-in-logistics",
+    "hotel": "working-in-hotels",
+}
 
 
 def news_cards(items, lang):
@@ -2005,14 +2044,17 @@ def build_town(lang, r):
     pref = [n for n in NEWS if n.get("region") != r and lang in n["lang"]][:3]
     if pref:
         body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_pref_h"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{news_cards(pref, lang)}</div>')
-    gl = [GUIDE_BY_SLUG[g] for g in TOWN_GUIDES if g in GUIDE_BY_SLUG]
-    tiles = "".join(f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/"><b>{esc((g["lang"].get(lang) or g["lang"]["en"])["title"])}</b></a>' for g in gl)
+    tiles = guide_tiles(lang, TOWN_GUIDES)
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_guides_h"))}</h2></div><div class="ggrid">{tiles}</div>'
                          f'<div class="shead" style="margin-top:32px"><h2 class="sh">{esc(t(lang, "town_other_h"))}</h2></div><div class="chips">{town_chips(lang, r)}</div>', cls="tint")
     body += "\n" + band(f'<p class="note">Map: {esc(TOWN_MAP["source"])}</p>', top0=True)
     last = max([j["checked"] for _, j in items], default=None)
+    town_parts = [{"@type": "WebPage", "name": t(lang, "jobs_city_h1", city=city), "url": BASE + f"/{lang}/jobs/{region_slug(r)}/"}]
+    town_parts += [{"@type": "Article", "headline": GUIDE_BY_SLUG[s]["lang"][lang]["title"], "url": f"{BASE}/{lang}/guides/{s}/"}
+                   for s in TOWN_GUIDES if s in GUIDE_BY_SLUG and lang in GUIDE_BY_SLUG[s]["lang"]]
     page(lang, path, h1, t(lang, "town_desc", city=city), body, section="towns",
-         alternates=alts(lambda l: town_path(l, r)), jsonld=[crumbs_ld(crumbs)], slim=True, lastmod=last, banner="<!-- map -->")
+         alternates=alts(lambda l: town_path(l, r)),
+         jsonld=[crumbs_ld(crumbs), collection_ld(h1, path, lang, town_parts)], slim=True, lastmod=last, banner="<!-- map -->")
 
 
 def build_jobs(lang):
@@ -2046,10 +2088,19 @@ def build_jobs(lang):
     )
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), path)]
     last = max([j["checked"] for j in JOBS + AUTO_JOBS], default=None)
+    life = guide_tiles(lang, JOB_LIFE_GUIDES)
+    if life:
+        body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "jobs_life_h"))}</h2></div>'
+                             f'<p class="note">{esc(t(lang, "jobs_life_lead"))}</p><div class="ggrid">{life}</div>')
     body += "\n" + band('<p class="note" lang="ja">求人の掲載・修正のご依頼、外国人スタッフの採用のご相談は <a data-cta="jobs_biz" href="/business/">企業のみなさまへ</a>（無料ヒアリングあり）</p>', top0=True)
     n_all = len(JOBS) + len(AUTO_JOBS)
+    job_parts = [{"@type": "WebPage", "name": t(lang, "jobs_city_h1", city=t(lang, "region_" + r)),
+                  "url": BASE + f"/{lang}/jobs/{region_slug(r)}/"} for r in REGION_ORDER if all_jobs_in(r)]
+    job_parts += [{"@type": "Article", "headline": GUIDE_BY_SLUG[s]["lang"][lang]["title"], "url": f"{BASE}/{lang}/guides/{s}/"}
+                  for s in JOB_LIFE_GUIDES if s in GUIDE_BY_SLUG and lang in GUIDE_BY_SLUG[s]["lang"]]
     page(lang, path, t(lang, "jobs_title", n=f"{n_all:,}"), t(lang, "jobs_desc2", n=f"{n_all:,}"), body, section="jobs",
-         alternates=alts(lambda l: f"/{l}/jobs/"), jsonld=[crumbs_ld(crumbs)], slim=False, lastmod=last)
+         alternates=alts(lambda l: f"/{l}/jobs/"), jsonld=[crumbs_ld(crumbs), collection_ld(t(lang, "jobs_h1"), path, lang, job_parts)],
+         slim=False, lastmod=last)
     for r in REGION_ORDER:
         items = all_jobs_in(r)
         if items:
@@ -2179,10 +2230,17 @@ def build_jobs_citycat(lang, r, cat, items):
     body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="lead">{esc(t(lang, "jobs_count", n=len(items)))}</p>'
                 f'<p class="note noref">{esc(t(lang, "job_no_referral"))}</p>{hw_operator_note(lang)}')
     body += "\n" + band(f'<div class="newslist">{cards}</div>{more}', cls="tint")
+    cat_guides = [s for s in (INDUSTRY_GUIDE.get(cat), "changing-jobs", "rights-at-work") if s]
+    cat_tiles = guide_tiles(lang, cat_guides)
+    if cat_tiles:
+        body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "citycat_guide_h"))}</h2></div><div class="ggrid">{cat_tiles}</div>')
     body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
     last = max([j["checked"] for _, j in items], default=None)
+    cat_parts = [{"@type": "Article", "headline": GUIDE_BY_SLUG[s]["lang"][lang]["title"], "url": f"{BASE}/{lang}/guides/{s}/"}
+                 for s in cat_guides if s in GUIDE_BY_SLUG and lang in GUIDE_BY_SLUG[s]["lang"]]
     page(lang, path, t(lang, "jobs_citycat_title", city=city, cat=catn, n=n), t(lang, "jobs_citycat_desc", city=city, cat=catn, n=n), body,
-         section="jobs", alternates=alts(lambda l: f"/{l}/jobs/{region_slug(r)}/{cat}/"), jsonld=[crumbs_ld(crumbs)], slim=True, lastmod=last)
+         section="jobs", alternates=alts(lambda l: f"/{l}/jobs/{region_slug(r)}/{cat}/"),
+         jsonld=[crumbs_ld(crumbs), collection_ld(h1, path, lang, cat_parts)], slim=True, lastmod=last)
 
 
 def build_jobs_city(lang, r, items):
@@ -2207,13 +2265,25 @@ def build_jobs_city(lang, r, items):
                         f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/{c}/">{esc(t(lang, "job_cat_" + c))} <span>{len(v)}</span></a>'
                         for c, v in sorted(citycat_groups(r).items(), key=lambda x: -len(x[1]))) + '</div>' if n == 1 and citycat_groups(r) else ""))
         body += "\n" + band(f'<div class="newslist">{cards}</div><div class="btns">{"".join(nav)}</div>', cls="tint")
+        if n == 1:
+            life = guide_tiles(lang, JOB_LIFE_GUIDES)
+            if life:
+                body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "jobs_life_h"))}</h2></div>'
+                                     f'<p class="note">{esc(t(lang, "jobs_life_lead"))}</p><div class="ggrid">{life}</div>'
+                                     f'<p><a href="{town_path(lang, r)}">{esc(t(lang, "town_h1", city=city))}</a></p>')
         body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
         last = max([j["checked"] for _, j in items], default=None)
         title = t(lang, "jobs_city_title", city=city, n=f"{len(items):,}") if n == 1 else h1
         desc = t(lang, "jobs_city_desc2", city=city, n=f"{len(items):,}") if n == 1 else t(lang, "jobs_city_desc", city=city)
+        city_ld = [crumbs_ld(crumbs)]
+        if n == 1:
+            city_parts = [{"@type": "WebPage", "name": t(lang, "town_h1", city=city), "url": BASE + town_path(lang, r)}]
+            city_parts += [{"@type": "Article", "headline": GUIDE_BY_SLUG[s]["lang"][lang]["title"], "url": f"{BASE}/{lang}/guides/{s}/"}
+                           for s in JOB_LIFE_GUIDES if s in GUIDE_BY_SLUG and lang in GUIDE_BY_SLUG[s]["lang"]]
+            city_ld.append(collection_ld(h1, path, lang, city_parts))
         page(lang, path, title, desc, body, section="jobs",
              alternates=alts(lambda l: f"/{l}/jobs/{region_slug(r)}/" + ("" if n == 1 else f"page/{n}/")),
-             jsonld=[crumbs_ld(crumbs)], slim=True, lastmod=last)
+             jsonld=city_ld, slim=True, lastmod=last)
 
 
 def load_employers():
