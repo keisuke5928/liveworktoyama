@@ -114,6 +114,7 @@
     var contactEmail = document.querySelector('[data-contact-email]');
     var params = new URL(location.href).searchParams;
     var entryType = params.get('contact') || 'hiring';
+    if (entryType === 'job') entryType = 'hiring';
     var entryOption = Array.from(contactType.options).find(function (option) {
       return option.dataset.contactEntry === entryType;
     });

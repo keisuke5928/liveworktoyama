@@ -539,3 +539,13 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 #for-business h3{font-size:17px;margin:18px 0 8px}
 .perk-jump{margin:12px 0 0}
 .perk-jump a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+/* employer columns: topic groups (2026-12-21) */
+.col-topic-nav{margin:12px 0 16px}
+.col-topics{display:grid;gap:16px;margin:8px 0 18px}
+.col-topic{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--card)}
+.col-topic h2,.col-topic h3{margin:0 0 8px}
+.col-topic .note{margin:0 0 8px}
+.col-topic ul.links{margin:0}
+#topic-hire,#topic-onboard,#topic-retain,#topic-pr,#biz-columns{scroll-margin-top:96px}
+#biz-columns{margin-top:28px}
+@media(min-width:821px){.col-topics{grid-template-columns:repeat(2,minmax(0,1fr))}}
