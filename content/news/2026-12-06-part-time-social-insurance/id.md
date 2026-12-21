@@ -29,7 +29,7 @@ Ya. Menurut jadwal Kementerian: mulai Oktober 2027 perusahaan dengan 36 karyawan
 Untuk usaha perorangan, saat ini hanya tempat kerja di 17 bidang usaha yang ditentukan hukum dengan 5 pekerja tetap atau lebih yang termasuk. Pertanian, restoran, dan penginapan saat ini belum termasuk. Mulai Oktober 2029, usaha dengan 5 pekerja atau lebih akan termasuk apa pun bidangnya (usaha yang sudah ada saat itu untuk sementara dikecualikan).
 
 ## Bagaimana dengan iuran pensiun saat pulang ke negara asal?
-Menurut Badan Pensiun Jepang, orang asing yang ikut pensiun 6 bulan atau lebih dapat mengajukan "pembayaran sekaligus saat keluar" (脱退一時金) dalam 2 tahun setelah tidak lagi beralamat di Jepang. Maksimal dihitung 60 bulan (5 tahun). Ada syarat lain, jadi tanyakan di kantor pensiun sebelum pulang.
+Menurut Badan Pensiun Jepang, orang asing yang ikut pensiun 6 bulan atau lebih dapat mengajukan "pembayaran sekaligus saat keluar" (脱退一時金) dalam 2 tahun setelah tidak lagi beralamat di Jepang. Maksimal dihitung 60 bulan (5 tahun). Ada syarat lain, jadi tanyakan di kantor pensiun sebelum pulang. Langkah lengkap: [Pembayaran sekaligus pensiun](/id/guides/pension-lump-sum/).
 
 ## 3 kata bahasa Jepang dari artikel ini
 1. 社会保険（しゃかいほけん, shakai hoken）— asuransi sosial (asuransi kesehatan dan pensiun perusahaan). 例：社会保険に入っていますか。(Apakah Anda ikut asuransi sosial?)

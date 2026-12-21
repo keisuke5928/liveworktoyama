@@ -26,6 +26,7 @@ Chi tiết: [Hướng dẫn về thuế cư trú](/vi/guides/resident-tax/).
 4. Đơn sẽ bị từ chối nếu khi đơn đến bạn vẫn còn địa chỉ ở Nhật. Hãy nộp thông báo chuyển đi trước.
 5. Sau khi nhận, các thời gian tham gia đó không còn được tính. Nếu sau này có thể nhận lương hưu Nhật, hãy cân nhắc kỹ.
 6. Nhật Bản có hiệp định an sinh xã hội với một số nước. Thời gian tham gia có thể được cộng với nước bạn.
+7. Các bước, giấy tờ, thuế và nơi hỏi ở Toyama: [Tiền rút lương hưu một lần](/vi/guides/pension-lump-sum/). Tòa thị chính, điện nước và bưu điện: [Khi trả phòng ở Toyama](/vi/guides/moving-out/).
 
 ## Nước tôi có hiệp định an sinh xã hội với Nhật không?
 1. Hiệp định an sinh xã hội có hai mục đích: không phải đóng bảo hiểm hưu trí ở cả hai nước cùng lúc, và cộng thời gian tham gia hưu trí ở hai nước để dễ đủ điều kiện nhận lương hưu.

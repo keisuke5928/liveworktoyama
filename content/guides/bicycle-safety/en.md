@@ -1,5 +1,5 @@
-title: Before you ride a bicycle in Toyama
-description: What bicycle liability insurance Toyama requires, how to check your current cover, and basic safety rules for cycling to work or school.
+title: Do I need bicycle insurance in Toyama? Japan bicycle insurance rules
+description: Toyama requires bicycle liability insurance. How to check if you are already covered, and basic safety rules for cycling to work or school.
 ---
 If you ride a bicycle to work or school in Toyama, check your insurance and learn the basic road rules before you set out.
 

@@ -40,7 +40,7 @@ Jika slip potongan pajak menulis pajak penghasilan 0 yen, tidak ada uang yang ke
 
 ## Bagaimana jika saya meninggalkan Jepang?
 1. Jika wajib lapor, lapor dan bayar pajak sebelum keluar Jepang. Atau tunjuk wakil pajak yang tinggal di Jepang.
-2. Untuk pensiun dan pajak penduduk, lihat "[Meninggalkan Jepang](/id/guides/leaving-japan/)".
+2. Untuk pensiun dan pajak penduduk, lihat "[Meninggalkan Jepang](/id/guides/leaving-japan/)". Untuk pembayaran sekaligus dan pajak 20,42%, lihat [Pembayaran sekaligus pensiun](/id/guides/pension-lump-sum/).
 
 ## Di mana bertanya di Toyama?
 1. Kantor pajak sesuai alamat: bisa bertanya tentang laporan pajak Anda.

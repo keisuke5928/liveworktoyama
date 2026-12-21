@@ -26,5 +26,6 @@ description: にほんで へやを かりる とき の おかね、ほしょ�
 1. まえもって かみに かいて つたえます。
 2. へやに なにも のこさない。かぎを かえす。
 3. へやを よごしたら、しききんから おかねが ひかれる ことが あります。
+4. しやくしょ、でんき、ガス、すいどう、ゆうびんは「[へやを でる とき](/easy/guides/moving-out/)」。
 +++ links
 - [へやさがしの ガイドブック（こくどこうつうしょう）](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html)

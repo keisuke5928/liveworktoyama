@@ -40,7 +40,7 @@ If your withholding slip shows 0 yen of income tax taken, there is nothing to ge
 
 ## I am leaving Japan. What about my tax?
 1. If you need to file, do it and pay before you leave. Or choose a tax agent who lives in Japan.
-2. See "[Leaving Japan](/en/guides/leaving-japan/)" for pension and resident tax.
+2. See "[Leaving Japan](/en/guides/leaving-japan/)" for pension and resident tax. For the lump-sum payment and the 20.42% tax, see [Pension lump-sum withdrawal](/en/guides/pension-lump-sum/).
 
 ## Where can I ask in Toyama?
 1. Your tax office: you can ask about your own tax return.

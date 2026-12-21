@@ -34,7 +34,7 @@ Pajak penduduk (jūminzei) adalah pajak yang dibayar ke kota atau desa tempat An
 ## Apa yang harus dilakukan saat pulang ke negara asal?
 1. Jika bisa, bayar semua pajak penduduk sebelum meninggalkan Jepang.
 2. Jika tidak bisa, pilih orang yang tinggal di Jepang untuk membayar atas nama Anda (pengelola pajak, nōzei kanrinin) dan laporkan ke kantor kota sebelum berangkat.
-3. Lihat juga panduan "[Meninggalkan Jepang](/id/guides/leaving-japan/)".
+3. Lihat juga panduan "[Meninggalkan Jepang](/id/guides/leaving-japan/)". Kantor kota dan utilitas: [Keluar dari rumah di Toyama](/id/guides/moving-out/).
 
 ## Di mana bisa bertanya?
 1. Loket pajak di kantor kota atau desa tempat Anda tinggal.

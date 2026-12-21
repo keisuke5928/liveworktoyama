@@ -33,7 +33,7 @@ The government's check sheet for tenants lists promises like these:
 1. Tell the landlord or agent in writing before you move. The contract says how many months before.
 2. Leave nothing in the room, including garbage. Return all keys.
 3. If you made the room dirty or damaged it, the cost can be taken from your deposit. For example, new wallpaper if it is badly stained by cigarette smoke.
-4. Report your move at the city office (see our guide on moving).
+4. Report your move at the city office. City notice, utilities and mail: [Moving out of a home in Toyama](/en/guides/moving-out/).
 +++ links
 - [Support for foreign nationals looking for rental housing, guidebook in 14 languages (Ministry of Land, Infrastructure, Transport and Tourism)](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html)
 - [Guidebook on Living and Working, Chapter 11 Housing (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

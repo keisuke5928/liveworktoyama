@@ -29,7 +29,7 @@ Có. Theo lộ trình của Bộ: từ tháng 10/2027 là công ty từ 36 ngư�
 Với cơ sở do cá nhân kinh doanh, hiện chỉ những nơi thuộc 17 ngành theo luật và có thường xuyên từ 5 người trở lên mới thuộc đối tượng. Nông nghiệp, nhà hàng, khách sạn hiện chưa thuộc đối tượng. Từ tháng 10/2029, cơ sở có từ 5 người sẽ thuộc đối tượng dù ngành nào (cơ sở đã có từ trước khi đó tạm thời chưa áp dụng).
 
 ## Khi về nước, tiền lương hưu đã đóng thì sao?
-Theo Cơ quan Hưu trí Nhật Bản, người nước ngoài đã tham gia lương hưu từ 6 tháng trở lên có thể yêu cầu "tiền trợ cấp rút một lần" (脱退一時金) trong vòng 2 năm sau khi không còn địa chỉ ở Nhật. Tối đa tính 60 tháng (5 năm). Còn có điều kiện khác, hãy hỏi văn phòng lương hưu trước khi về.
+Theo Cơ quan Hưu trí Nhật Bản, người nước ngoài đã tham gia lương hưu từ 6 tháng trở lên có thể yêu cầu "tiền trợ cấp rút một lần" (脱退一時金) trong vòng 2 năm sau khi không còn địa chỉ ở Nhật. Tối đa tính 60 tháng (5 năm). Còn có điều kiện khác, hãy hỏi văn phòng lương hưu trước khi về. Các bước đầy đủ: [Tiền rút lương hưu một lần](/vi/guides/pension-lump-sum/).
 
 ## 3 từ tiếng Nhật trong bài
 1. 社会保険（しゃかいほけん, shakai hoken）— bảo hiểm xã hội (bảo hiểm y tế và lương hưu qua công ty). 例：社会保険に入っていますか。(Bạn có tham gia bảo hiểm xã hội không?)
