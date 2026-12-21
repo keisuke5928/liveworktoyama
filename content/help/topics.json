@@ -67,7 +67,7 @@
         "vi": ["Khi gọi 110 hoặc 119, nếu khó nói tiếng Nhật, hãy nói ngôn ngữ bạn dùng được.", "Thắc mắc sau tai nạn có thể hỏi Trung tâm tư vấn một cửa bằng tiếng mẹ đẻ (ngày thường)."],
         "id": ["Saat menelepon 110 atau 119, jika sulit berbahasa Jepang, sebutkan bahasa yang Anda kuasai.", "Pertanyaan setelah kecelakaan bisa dikonsultasikan ke Pusat Konsultasi Satu Atap dalam bahasa Anda (hari kerja)."]
       },
-      "guides": ["driving-in-snow", "bicycle-safety", "driving-license"],
+      "guides": ["driving-in-snow", "bicycle-safety", "driving-license", "owning-a-car"],
       "faq": {
         "ja": [["小さな事故でも警察に連絡が必要ですか？", "必要です。けが人がいなくても、110に電話して警察に知らせてください。"], ["自転車でぶつかったときも同じですか？", "同じです。けが人の救護と警察への連絡をします。富山県では2026年10月1日から、自転車に乗る人の自転車保険の加入が義務です。"], ["緊急ではない警察への相談は？", "警察相談専用電話 #9110 にかけます。緊急のときは110です。"]],
         "easy": [["ちいさな じこでも けいさつに れんらく しますか？", "はい。けがの ひとが いなくても 110に でんわ します。"], ["じてんしゃで ぶつかった ときも おなじ？", "おなじです。とやまけんでは じてんしゃの ほけんに はいる ことが きまりです（2026ねん10がつ1にちから）。"], ["きゅうで ない けいさつの そうだんは？", "#9110 に でんわ します。きゅうの ときは 110です。"]],
@@ -182,7 +182,7 @@
         "vi": ["[Sổ tay tìm nhà bằng 14 ngôn ngữ](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html) của chính phủ giải thích hợp đồng và quy tắc khi ở bằng tiếng mẹ đẻ."],
         "id": ["[Buku panduan mencari tempat tinggal dalam 14 bahasa](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html) dari pemerintah menjelaskan kontrak dan aturan tinggal dalam bahasa Anda."]
       },
-      "guides": ["renting-an-apartment", "moving-procedures", "garbage-sorting"],
+      "guides": ["renting-an-apartment", "moving-procedures", "garbage-sorting", "owning-a-car"],
       "faq": {
         "ja": [["最初にどんなお金を払いますか？", "家賃だけでなく、敷金・礼金・手数料などを払うことが多いです。契約の前に、全部でいくらか不動産会社に確認しましょう。"], ["保証人がいないと借りられませんか？", "多くの物件で保証会社か連帯保証人が必要です。勤務先や学校が手伝ってくれることもあるので、まず相談してください。"], ["退去のとき敷金は戻りますか？", "部屋を汚したり傷つけたりした場合、修理の費用が敷金から引かれることがあります。"]],
         "easy": [["さいしょに どんな おかねを はらう？", "やちんの ほかに、しききん・れいきん・てすうりょうなどを はらう ことが おおいです。"], ["ほしょうにんが いないと かりられない？", "ほしょう がいしゃを つかう ことが おおいです。かいしゃや がっこうに そうだん しましょう。"], ["しききんは もどる？", "へやを よごしたり こわしたり すると、しききんから ひかれる ことが あります。"]],
@@ -220,7 +220,7 @@
         "vi": ["[Sổ tay sinh hoạt và làm việc (nhiều ngôn ngữ)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html) của Cục Quản lý Xuất nhập cảnh giải thích thủ tục cơ bản.", "Vấn đề ở nơi làm việc (lương, sa thải) có thể hỏi Cục Thanh tra tiêu chuẩn lao động hoặc quầy tư vấn lao động."],
         "id": ["[Buku Panduan Hidup dan Bekerja (banyak bahasa)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html) dari Badan Imigrasi menjelaskan prosedur dasar.", "Masalah di tempat kerja (gaji, PHK) bisa dikonsultasikan ke Kantor Pengawas Standar Ketenagakerjaan atau konter konsultasi ketenagakerjaan."]
       },
-      "guides": ["renewing-your-stay", "changing-jobs", "bringing-family-to-japan", "leaving-japan", "passport-renewal-loss"],
+      "guides": ["renewing-your-stay", "changing-jobs", "bringing-family-to-japan", "leaving-japan", "passport-renewal-loss", "my-number-card"],
       "faq": {
         "ja": [["富山ではどこで在留の手続きをしますか？", "名古屋出入国在留管理局 富山出張所（富山市秋ヶ島30番地 富山空港国内線ターミナルビル1階、076-495-1580）です。"], ["書類の書き方はどこに聞けますか？", "外国人在留総合インフォメーションセンター（0570-013904、平日）に聞けます。"], ["自分が転職できるか教えてもらえますか？", "このサイトでは個別の判断はしません。入管か行政書士に確認してください。一般的なルールは「転職できる？」ガイドにあります。"], ["配偶者や子どもを日本に呼べますか？", "在留資格によって違います。家族滞在の一般的なルールは「家族を日本に呼ぶ」ガイドにあります。個別の判断はしません。"]],
         "easy": [["とやまでは どこで てつづき しますか？", "にゅうかん とやま しゅっちょうじょ（とやま くうこう、076-495-1580）です。"], ["しょるいの かきかたは どこに きく？", "インフォメーション センター（0570-013904、へいじつ）です。"], ["わたしは しごとを かえられますか？", "このサイトでは こたえられません。にゅうかんか ぎょうせいしょしに きいて ください。"], ["かぞくを にほんに よべますか？", "ざいりゅうしかくで ちがいます。だいたいの きまりは「かぞくを にほんに よぶ」ガイドに あります。ひとりひとりの ことは きめません。"]],
@@ -258,7 +258,7 @@
         "vi": ["Trung tâm tư vấn một cửa cũng giúp về tiền bạc, thư của tòa thị chính bằng tiếng mẹ đẻ (ngày thường).", "Trước khi về nước, hãy đóng tài khoản ngân hàng và hủy hợp đồng điện thoại. Đừng bán hoặc cho người khác."],
         "id": ["Pusat Konsultasi Satu Atap juga membantu soal uang dan surat dari balai kota dalam bahasa Anda (hari kerja).", "Sebelum pulang ke negara asal, tutup rekening bank dan kontrak ponsel. Jangan dijual atau diberikan kepada orang lain."]
       },
-      "guides": ["pay-slip", "resident-tax", "child-allowance", "pregnancy-and-birth", "nursery-and-school", "tax-return", "bank-account", "phone-and-sim", "leaving-japan"],
+      "guides": ["pay-slip", "resident-tax", "child-allowance", "pregnancy-and-birth", "nursery-and-school", "tax-return", "bank-account", "phone-and-sim", "leaving-japan", "my-number-card"],
       "faq": {
         "ja": [["もう怪しいバイトに応募してしまいました。", "すぐ警察に相談してください（#9110 か近くの警察署）。警察は相談した人と家族を保護するとしています。"], ["帰国するので口座を友だちにあげてもいいですか？", "いけません。口座の売買や譲渡は、お金をもらわなくても犯罪です。銀行で解約してください。"], ["確定申告はいつですか？", "2026年分は2027年2月16日〜3月15日です。必要かどうかは確定申告のガイドで確認できます。"]],
         "easy": [["あやしい バイトに もう もうしこみました。", "すぐ けいさつに そうだん して ください（#9110）。"], ["くにに かえるので こうざを ともだちに あげても いい？", "だめです。はんざいです。ぎんこうで やめて ください。"], ["かくていしんこくは いつ？", "2027ねん 2がつ16にち〜3がつ15にちです。"]],

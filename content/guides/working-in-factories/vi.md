@@ -30,6 +30,9 @@ Nhiều nhà máy có ca ngày và ca đêm (交代勤務). Làm đêm và làm 
 3. 不良品（ふりょうひん, furyōhin）— hàng lỗi.
 4. 交代勤務（こうたいきんむ, kōtai kinmu）— làm ca.
 5. 残業（ざんぎょう, zangyō）— làm thêm giờ.
+
+## Tìm việc nhà máy ở Toyama ở đâu?
+Tin tuyển dụng nhà máy mới nhất ở Toyama ở cuối trang này. Trang này không nhận hồ sơ. Hãy nộp từ trang tin gốc.
 +++ links
 - [Kỹ năng đặc định ngành sản xuất sản phẩm công nghiệp (Cục Quản lý XNC, tiếng Nhật)](https://www.moj.go.jp/isa/policies/ssw/manufacturing.html)
 - [Kỹ năng đặc định (Cục Quản lý XNC)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)

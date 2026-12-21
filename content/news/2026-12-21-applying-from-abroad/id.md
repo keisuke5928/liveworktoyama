@@ -1,5 +1,7 @@
 title: Mencari kerja di Toyama dari luar Jepang? Cara melamar, siapa yang mengurus dokumen visa, dan cara menghindari calo
 description: Jika Anda tinggal di luar Jepang dan ingin bekerja di Toyama, lamar langsung ke perusahaan. Perusahaan yang menerima Anda biasanya mengajukan Sertifikat Kelayakan (COE) di Jepang. Cek izin agen dan jangan pernah membayar uang jaminan.
+og_title: Mencari kerja di Toyama dari luar Jepang?
+og_description: Jika Anda tinggal di luar Jepang dan ingin bekerja di Toyama, lamar langsung ke perusahaan. Perusahaan yang menerima Anda biasanya mengajukan Sertifikat Kelayakan (COE) di Jepang.
 image_alt: Ilustrasi berkas lamaran dengan latar Pegunungan Tateyama
 photo_alt: Sawah dan gunung bersalju di Kurobe, Toyama, dilihat dari jendela kereta
 ---

@@ -30,5 +30,8 @@ Toyama có nhiều tuyết vào mùa đông. Một số việc ngoài trời có
 3. 安全帯（あんぜんたい, anzentai）— dây an toàn.
 4. 危ない（あぶない, abunai）— nguy hiểm! cẩn thận!
 5. 現場（げんば, genba）— công trường.
+
+## Công việc xây dựng tiếng Nhật gọi là gì?
+Tiếng Nhật gọi là kensetsu (建設). Trong kỹ năng đặc định, ngành này chia 3: dân dụng, kiến trúc, hạ tầng và thiết bị.
 +++ links
 - [Kỹ năng đặc định (Cục Quản lý XNC)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)

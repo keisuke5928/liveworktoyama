@@ -29,6 +29,9 @@ Trường hợp của bạn, hãy hỏi Cục Xuất nhập cảnh hoặc gyosei
 3. 検品（けんぴん, kenpin）— kiểm hàng.
 4. フォークリフト（fōkurifuto）— xe nâng.
 5. 足元注意（あしもとちゅうい, ashimoto chūi）— chú ý dưới chân.
+
+## Việc kho ở Toyama tìm ở đâu?
+Tin logistics mới nhất ở Toyama ở cuối trang này. Nộp hồ sơ từ trang tin gốc.
 +++ links
 - [Nội dung công việc các ngành Kỹ năng đặc định số 1 (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/ssw/10_00179.html)
 - [Ngành vận tải ô tô (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/policies/ssw/automobiletransportation.html)

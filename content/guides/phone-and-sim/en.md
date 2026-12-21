@@ -22,5 +22,8 @@ description: How to get a phone contract or SIM card in Japan: what documents yo
 2. Messages with a link that asks you to log in or pay. Do not open the link.
 3. Japanese police and immigration never ask you to send money by phone.
 4. If you are worried, hang up and call the police consultation line #9110, or 110 in an emergency.
+
+## Can I use a My Number Card at the phone shop?
+Some shops accept a My Number Card as photo ID, together with your residence card or instead of other papers. Ask the shop. Card rules: [My Number Card](/en/guides/my-number-card/).
 +++ links
 - [Guidebook on Living and Working, Chapter 12, 3-4 Mobile phones (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

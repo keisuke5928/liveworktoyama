@@ -495,7 +495,7 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: video must be _reels/fal/{slug}.mp4")
         prompt = str(cfg.get("prompt") or "")
         prompt_l = prompt.lower()
-        if slug in ("pension-lump-sum", "moving-out"):
+        if slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth"):
             if "no people" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no people")
             if "no readable" not in prompt_l and "no text" not in prompt_l:
@@ -515,7 +515,7 @@ if reels_dir.exists():
                 elif len(str(p.get("en"))) > 110:
                     problems.append(f"reels/{f.name}: point {i} en is too long for the reel card")
 
-for slug in ("pension-lump-sum", "moving-out"):
+for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth"):
     if not (ROOT / "content" / "reels" / f"{slug}.json").exists():
         problems.append(f"reels/{slug}.json: missing")
 
@@ -578,6 +578,68 @@ for lang in LANGS:
         for slug in _now:
             if f'data-cta="guides_now_{slug.replace("-", "_")}"' not in html:
                 problems.append(f"{lang}/guides/index.html: missing now-guide {slug}")
+
+# SNS share cards: required OGP on home, life guides, /my/, /partners/ and business columns
+OG_TITLE_MAX = 110
+OG_DESC_MAX = 220
+OG_GENERIC = ("/img/og-default.png", "/img/og-guides.png")
+
+
+def _meta(html, *, prop=None, name=None):
+    key = f'property="{prop}"' if prop else f'name="{name}"'
+    m = re.search(rf'<meta {key} content="([^"]*)">', html)
+    return m.group(1).strip() if m else ""
+
+
+og_targets = []
+for lang in LANGS:
+    og_targets.append(SITE / lang / "index.html")
+    guides_root = SITE / lang / "guides"
+    if guides_root.exists():
+        og_targets.extend(sorted(p for p in guides_root.glob("*/index.html")))
+og_targets += [SITE / "my" / "index.html", SITE / "partners" / "index.html", SITE / "business" / "column" / "index.html"]
+col_root = SITE / "business" / "column"
+if col_root.exists():
+    og_targets.extend(sorted(p for p in col_root.glob("*/index.html")))
+for lang in LANGS:
+    og_targets.append(SITE / lang / "news" / "2026-12-21-applying-from-abroad" / "index.html")
+
+for page in og_targets:
+    rel = page.relative_to(SITE).as_posix() if page.exists() else str(page)
+    if not page.exists():
+        problems.append(f"{rel}: OGP target page is missing")
+        continue
+    html = page.read_text(encoding="utf-8")
+    vals = {
+        "og:title": _meta(html, prop="og:title"),
+        "og:description": _meta(html, prop="og:description"),
+        "og:image": _meta(html, prop="og:image"),
+        "og:url": _meta(html, prop="og:url"),
+        "og:type": _meta(html, prop="og:type"),
+        "twitter:card": _meta(html, name="twitter:card"),
+    }
+    for key, value in vals.items():
+        if not value:
+            problems.append(f"{rel}: missing or empty {key}")
+    if vals["og:title"] and len(vals["og:title"]) > OG_TITLE_MAX:
+        problems.append(f"{rel}: og:title is too long ({len(vals['og:title'])} > {OG_TITLE_MAX})")
+    if vals["og:description"] and len(vals["og:description"]) > OG_DESC_MAX:
+        problems.append(f"{rel}: og:description is too long ({len(vals['og:description'])} > {OG_DESC_MAX})")
+    if vals["og:title"].endswith(" | Live & Work Toyama"):
+        problems.append(f"{rel}: og:title should not repeat the site name")
+    img = vals["og:image"]
+    if img:
+        path = img.split("liveworktoyama.com", 1)[-1] if "liveworktoyama.com" in img else img
+        if not path.startswith("/"):
+            problems.append(f"{rel}: og:image must be a site path or absolute site URL")
+        else:
+            local = SITE / path.lstrip("/")
+            if not local.is_file():
+                problems.append(f"{rel}: og:image file is missing ({path})")
+            if any(path.endswith(g) or path == g for g in OG_GENERIC):
+                problems.append(f"{rel}: og:image is a generic fallback ({path})")
+    if vals["twitter:card"] and vals["twitter:card"] != "summary_large_image":
+        problems.append(f"{rel}: twitter:card must be summary_large_image")
 
 if problems:
     print("\n".join(problems))

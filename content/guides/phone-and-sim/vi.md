@@ -22,5 +22,8 @@ description: Cách ký hợp đồng điện thoại hoặc SIM ở Nhật: cầ
 2. Tin nhắn có đường dẫn yêu cầu đăng nhập hoặc thanh toán. Đừng mở đường dẫn.
 3. Cảnh sát và Cục Xuất nhập cảnh Nhật không bao giờ yêu cầu chuyển tiền qua điện thoại.
 4. Nếu lo lắng, hãy cúp máy và gọi đường dây tư vấn cảnh sát #9110, hoặc 110 khi khẩn cấp.
+
+## Cửa hàng điện thoại có nhận thẻ My Number không?
+Một số cửa hàng nhận thẻ My Number làm giấy tờ có ảnh, cùng thẻ lưu trú hoặc thay giấy khác. Hỏi cửa hàng. Thủ tục thẻ: [Thẻ My Number](/vi/guides/my-number-card/).
 +++ links
 - [Sổ tay sinh hoạt và làm việc, Chương 12, 3-4 Điện thoại di động (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

@@ -14,6 +14,9 @@ Go to the city, town or village office for your new address. If you are a mid- t
 - **Healthcare.** Find a nearby clinic. Check its hours and ask whether it can help you in your language. Find out where to go at night, on weekends or on public holidays. If you need an ambulance, call **119**. [What to do when you are sick or hurt](/en/guides/sick-or-hurt/). Dentist and medicine: [Dentist and pharmacy](/en/guides/dentist-and-pharmacy/)
 - **School for your child.** If your child will attend elementary or junior high school, ask the board of education for your new address which school to contact, what documents to bring, and what Japanese-language or interpreting support is available. If you need a nursery or kindergarten, ask at your local office. See [Nursery and school](/en/guides/nursery-and-school/). [Toyama Prefecture: childcare and education guides for foreign residents](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
 
+- **My Number Card.** If you already have a card, update the address after you register. Convenience-store certificates and visa-extension updates: [My Number Card](/en/guides/my-number-card/).
+- **Car.** If you bring or buy a car, you also need inspection, insurance, tax and a parking paper. [Owning a car in Toyama](/en/guides/owning-a-car/)
+
 ## Where can I learn Japanese or get help with daily life?
 - **Japanese classes.** Look for a class you can get to and confirm the schedule and cost with the organizer. You can also study online. [Japanese classes and study materials](/en/guides/learning-japanese/)
 - **Help in your language.** Call the Toyama One-Stop Consultation Center for Foreign Residents at [076-441-6330](tel:0764416330), Monday to Friday, 9:00–17:00, except public holidays. Tell them what language you need and what you want help with. [Where to get help in your language](/en/guides/help-in-your-language/)

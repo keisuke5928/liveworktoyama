@@ -41,6 +41,8 @@ description: かいしゃで はたらく ひとの おおくは かくていし
 ## とやまで どこに きけますか？
 1. すんで いる ところの ぜいむしょ。
 2. とやまけん がいこくじん ワンストップ そうだん センター：076-441-6330（へいじつ 9:00〜17:00）。いろいろな ことばで そうだん できます。
+
+オンラインで だす ときは、マイナンバーカードの でんししょうめいしょを つかう ことが あります。ひっこしや ビザの あとで きれて いたら、さきに こうしん します。[マイナンバーカード](/easy/guides/my-number-card/)。
 +++ links
 - [令和8年分 確定申告特集（国税庁）](https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm)
 - [給与所得者で確定申告が必要な人（国税庁）](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm)

@@ -22,6 +22,9 @@ Bộ Nông Lâm Thủy sản cho biết việc tiếp nhận mới kỹ năng đ
 3. 少々お待ちください (shōshō omachi kudasai) — xin vui lòng chờ một chút.
 4. 仕込み（しこみ, shikomi）— sơ chế trước giờ mở cửa.
 5. まかない (makanai) — bữa ăn cho nhân viên.
+
+## Tin nhà hàng ở Toyama ở đâu?
+Tin nhà hàng và thực phẩm mới nhất ở Toyama ở cuối trang này. Trang này không nhận hồ sơ và không chuyển hồ sơ. Hãy nộp từ trang tin gốc.
 +++ links
 - [Kỹ năng đặc định ngành dịch vụ ăn uống (Cục Quản lý XNC, tiếng Nhật)](https://www.moj.go.jp/isa/policies/ssw/foodservice.html)
 - [Tiếp nhận lao động nước ngoài ngành dịch vụ ăn uống (Bộ Nông Lâm Thủy sản, tiếng Nhật)](https://www.maff.go.jp/j/shokusan/gaisyoku/gaikokujinzai.html)

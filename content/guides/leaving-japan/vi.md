@@ -34,6 +34,7 @@ Chi tiết: [Hướng dẫn về thuế cư trú](/vi/guides/resident-tax/).
 3. Hiệp định với Anh, Hàn Quốc, Trung Quốc và Ý chỉ để tránh đóng bảo hiểm hai lần. Thời gian tham gia không được cộng lại.
 4. Việt Nam, Indonesia và Myanmar không có trong danh sách này.
 5. Nếu nước bạn có trong danh sách, hãy hỏi Cơ quan Hưu trí Nhật Bản trước khi xin khoản trợ cấp một lần khi rút khỏi chế độ. Thời gian đã được hoàn tiền sẽ không thể cộng lại sau này.
+Nếu có thẻ My Number, hỏi tòa thị chính phải làm gì với thẻ khi nộp giấy chuyển đi ra nước ngoài. Xem [Thẻ My Number](/vi/guides/my-number-card/). Nếu có ô tô, hãy hủy hoặc sang tên trước khi về nước.
 +++ links
 - [Hiệp định an sinh xã hội (Cơ quan Hưu trí Nhật Bản, tiếng Nhật)](https://www.nenkin.go.jp/service/shaho-kyotei/shaho.html)
 - [Khoản hoàn trả lương hưu một lần (Cơ quan Lương hưu Nhật Bản)](https://www.nenkin.go.jp/shinsei/jukyu/sonota-kyufu/20150406.html)

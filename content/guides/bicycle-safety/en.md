@@ -14,6 +14,9 @@ A car or fire insurance policy may have an add-on that covers bicycle accidents.
 - Obey traffic lights. At an intersection with a stop sign, stop and look both ways.
 - Use your light at night. Never ride after drinking alcohol, and wear a helmet.
 
+
+## What should I do after a bicycle accident?
+Stop, help anyone who is hurt, and call 110. Even a small accident must be reported. If someone is badly hurt, call 119. See [Accident](/en/help/accident/).
 +++ links
 - [Toyama Prefecture guide and insurance checklist in Japanese](https://www.pref.toyama.jp/810211/jitensya/20220106.html)
 - [National Police Agency bicycle traffic rules in Japanese](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)

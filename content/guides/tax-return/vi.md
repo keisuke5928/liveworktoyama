@@ -46,6 +46,8 @@ Nếu phiếu khấu trừ thuế ghi thuế thu nhập là 0 yên thì không c
 1. Cục thuế nơi bạn ở: có thể hỏi về tờ khai của mình.
 2. Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Có thể hỏi bằng nhiều ngôn ngữ.
 3. Nếu bạn nuôi gia đình ở nước ngoài, xem "[Điều chỉnh thuế cuối năm và gia đình ở nước ngoài](/vi/news/2026-11-29-year-end-tax-family-abroad/)".
+
+Khai trực tuyến có thể dùng chứng thư điện tử chữ ký trên thẻ My Number. Nếu chứng thư hết hạn sau khi chuyển nhà hoặc gia hạn visa, hãy cập nhật trước. Xem [Thẻ My Number](/vi/guides/my-number-card/).
 +++ links
 - [Trang đặc biệt khai thuế năm 2026 (Cục Thuế Quốc gia, tiếng Nhật)](https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm)
 - [Thời hạn khai và nộp thuế (Cục Thuế Quốc gia, tiếng Nhật)](https://www.nta.go.jp/publication/pamph/koho/kurashi/html/06_1.htm)

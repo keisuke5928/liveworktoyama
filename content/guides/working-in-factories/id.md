@@ -30,6 +30,9 @@ Banyak pabrik punya shift siang dan malam (交代勤務). Kerja malam dan lembur
 3. 不良品（ふりょうひん, furyōhin）— produk cacat.
 4. 交代勤務（こうたいきんむ, kōtai kinmu）— kerja shift.
 5. 残業（ざんぎょう, zangyō）— lembur.
+
+## Di mana mencari lowongan pabrik di Toyama?
+Lowongan pabrik terbaru di Toyama ada di bagian bawah halaman ini. Situs ini tidak menerima lamaran. Lamar dari halaman lowongan asli.
 +++ links
 - [Tokutei Ginou bidang manufaktur produk industri (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/policies/ssw/manufacturing.html)
 - [Tokutei Ginou (Badan Imigrasi)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)

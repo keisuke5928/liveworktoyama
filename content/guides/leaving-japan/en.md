@@ -34,6 +34,7 @@ More: [Resident tax guide](/en/guides/resident-tax/).
 3. The agreements with the UK, South Korea, China and Italy only stop double premiums. Periods are not added together.
 4. Vietnam, Indonesia and Myanmar are not on this list.
 5. If your country is on the list, ask the Japan Pension Service before you apply for the Lump-sum Withdrawal Payment. Periods you were paid back for cannot be added together later.
+If you have a My Number Card, ask the city office what to do with it when you file the overseas move-out notice. See [My Number Card](/en/guides/my-number-card/). If you own a car, scrap or transfer it before you leave.
 +++ links
 - [Social security agreements (Japan Pension Service, Japanese)](https://www.nenkin.go.jp/service/shaho-kyotei/shaho.html)
 - [Lump-sum Withdrawal Payments (Japan Pension Service)](https://www.nenkin.go.jp/shinsei/jukyu/sonota-kyufu/20150406.html)

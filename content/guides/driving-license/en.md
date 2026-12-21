@@ -42,6 +42,7 @@ In Toyama, many jobs and daily errands need a car. Driving without a valid licen
 8. If you cannot speak Japanese, come with an interpreter. Without one, the process can take longer.
 9. Since October 2025 the knowledge test has 50 written questions and you need 45 correct. The driving check has more tasks (for example a hill start). Short-term visitors who cannot get a residence certificate generally cannot apply.
 10. Many people are applying, so the wait for a date is long. Book early.
+If you buy or keep a car after you get a license, see [Owning a car in Toyama](/en/guides/owning-a-car/).
 +++ links
 - [Guidebook on Living and Working, Chapter 9 Traffic (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [How to convert a foreign driver's license (Toyama Prefectural Police)](https://police.pref.toyama.jp/6117/untenmenkyo/menkyoshou/kj00011420.html)

@@ -61,5 +61,19 @@
     "ja": ["ビザを更新したい", "ビザが切れそう", "ビザ更新"],
     "vi": ["gia hạn visa", "visa sắp hết hạn", "gia hạn thị thực"],
     "id": ["perpanjang visa", "visa hampir habis", "masa berlaku visa"]
+  },
+  "owning-a-car": {
+    "en": ["shaken Toyama", "car inspection Japan", "jibaiseki insurance", "shako shomei Toyama", "automobile tax May", "kei car tax Toyama"],
+    "easy": ["しゃけん とやま", "くるまの ほけん", "しゃこしょうめい", "じどうしゃぜい 5がつ", "けいじどうしゃぜい"],
+    "ja": ["富山 車検", "自賠責保険", "車庫証明 富山", "自動車税 5月", "軽自動車税 富山市"],
+    "vi": ["đăng kiểm xe Toyama", "bảo hiểm bắt buộc ô tô Nhật", "giấy đậu xe Toyama", "thuế ô tô tháng 5", "shaken"],
+    "id": ["uji KIR Toyama", "asuransi wajib mobil Jepang", "surat parkir Toyama", "pajak mobil Mei", "shaken"]
+  },
+  "my-number-card": {
+    "en": ["My Number Card renewal Japan", "My Number Card visa extension", "convenience store juminhyo", "My Number Card expiry foreigner", "lost My Number Card"],
+    "easy": ["マイナンバーカード こうしん", "ビザが のびた カード", "コンビニ じゅうみんひょう", "マイナンバーカード なくした"],
+    "ja": ["マイナンバーカード 更新 外国人", "在留期間 マイナンバーカード", "コンビニ交付 富山市", "マイナンバーカード 紛失"],
+    "vi": ["gia hạn thẻ My Number", "thẻ My Number hết hạn visa", "in giấy cư trú konbini", "mất thẻ My Number"],
+    "id": ["perpanjang kartu My Number", "kartu My Number habis visa", "cetak surat penduduk minimarket", "kartu My Number hilang"]
   }
 }

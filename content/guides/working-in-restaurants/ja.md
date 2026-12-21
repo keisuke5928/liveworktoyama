@@ -22,6 +22,9 @@ description: 外国人が日本の飲食店で働くための情報。キッチ�
 3. 少々お待ちください
 4. 仕込み（しこみ）
 5. まかない
+
+## 富山のレストランの求人はどこにありますか？
+富山のレストラン・食品の最新の求人は、このページの下にあります。このサイトは応募を受け付けず、取り次ぎもしません。応募は元の求人ページからしてください。
 +++ links
 - [特定技能「外食業分野」（出入国在留管理庁）](https://www.moj.go.jp/isa/policies/ssw/foodservice.html)
 - [外食業分野における外国人材の受入れ（農林水産省）](https://www.maff.go.jp/j/shokusan/gaisyoku/gaikokujinzai.html)

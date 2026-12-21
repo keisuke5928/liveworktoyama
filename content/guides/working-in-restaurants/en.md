@@ -22,6 +22,9 @@ The Ministry of Agriculture, Forestry and Fisheries says new acceptance of Speci
 3. 少々お待ちください (shōshō omachi kudasai) — please wait a moment.
 4. 仕込み（しこみ, shikomi）— preparing food before opening.
 5. まかない (makanai) — free or cheap staff meal.
+
+## Where are restaurant jobs in Toyama?
+The newest restaurant and food listings in Toyama are at the bottom of this page. This site does not take applications or send them on. Apply on the original listing page.
 +++ links
 - [Specified Skilled Worker: food service (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/policies/ssw/foodservice.html)
 - [Foreign workers in food service (Ministry of Agriculture, Forestry and Fisheries, Japanese)](https://www.maff.go.jp/j/shokusan/gaisyoku/gaikokujinzai.html)

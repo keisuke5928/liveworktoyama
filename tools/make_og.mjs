@@ -51,22 +51,53 @@ for (const lang of LANGS) {
   }
 }
 
-const html = (j) => `<!doctype html><html lang="${UI[j.lang].html_lang}"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans:wght@500;700;900&display=block" rel="stylesheet">
+function jaDoc(file) {
+  const text = fs.readFileSync(file, 'utf8');
+  const title = (text.match(/^title:\s*(.+)$/m) || [])[1];
+  return title ? title.trim() : null;
+}
+
+jobs.push({ lang: 'ja', key: 'partners', label: '学校・自治体のみなさまへ', title: '紹介・リンク設置キット', sub: 'ポスター、連絡先カード、紹介文を無料で使えます', icon: 'book' });
+jobs.push({ lang: 'ja', key: 'column', label: '企業向けコラム', title: '富山の外国人採用', sub: '届出、在留カード、受け入れ準備、定着フォロー', icon: 'work' });
+const colDir = path.join(ROOT, 'content/business-column');
+if (fs.existsSync(colDir)) {
+  for (const name of fs.readdirSync(colDir).filter((n) => n.endsWith('.html'))) {
+    const title = jaDoc(path.join(colDir, name));
+    if (title) jobs.push({ lang: 'ja', key: 'column-' + name.replace(/\.html$/, ''), label: '企業向けコラム', title, icon: 'work' });
+  }
+}
+jobs.push({ lang: 'my', key: 'home', label: 'မြန်မာ', title: 'တိုယာမတွင် နေထိုင်၊ အလုပ်လုပ်သူများအတွက် အရေးကြီးအချက်များ', sub: 'အရေးပေါ် 119/110၊ တိုင်ပင်ဖုန်း၊ အလုပ်ပြောင်း၊ ဆောင်းရာသီ', icon: 'alert' });
+
+const htmlLang = (lang) => (UI[lang] && UI[lang].html_lang) || (lang === 'my' ? 'my' : 'ja');
+const heading = (j) => {
+  if (String(j.key).startsWith('column-') && j.title.length > 22) {
+    const m = j.title.match(/^(.{8,28}[？?：:])(.+)$/);
+    if (m) {
+      const rest = m[2].trim();
+      const htmlRest = rest.includes('（')
+        ? rest.split('（').map((part, i) => (i ? '（' : '') + esc(part)).join('<br>')
+        : esc(rest);
+      return `${esc(m[1])}<br>${htmlRest}`;
+    }
+  }
+  return esc(j.title);
+};
+const html = (j) => `<!doctype html><html lang="${htmlLang(j.lang)}"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans:wght@500;700;900&family=Noto+Sans+Myanmar:wght@500;700;900&display=block" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
-body{width:1200px;height:630px;font-family:${j.lang === 'vi' ? "'Noto Sans'," : ''}'Zen Kaku Gothic New',sans-serif;background:#00255f;color:#fff;position:relative;overflow:hidden}
+body{width:1200px;height:630px;font-family:${j.lang === 'vi' ? "'Noto Sans'," : j.lang === 'my' ? "'Noto Sans Myanmar'," : ''}'Zen Kaku Gothic New',sans-serif;background:#00255f;color:#fff;position:relative;overflow:hidden}
 .band{position:absolute;left:0;top:0;bottom:0;width:22px;background:#e07a2e}
 .wrap{position:absolute;inset:56px 70px 150px 86px;display:flex;flex-direction:column;justify-content:center;gap:22px}
 .label{display:inline-flex;align-items:center;gap:14px;font-size:30px;font-weight:700;color:#ffc999}
 .label svg{width:46px;height:46px}
-h1{font-size:${j.title.length > 34 ? 54 : j.title.length > 20 ? 66 : 80}px;line-height:1.22;font-weight:900;letter-spacing:.01em}
+h1{font-size:${String(j.key).startsWith('column') ? (j.title.length > 36 ? 38 : j.title.length > 28 ? 42 : 56) : (j.title.length > 34 ? 54 : j.title.length > 20 ? 66 : 80)}px;line-height:1.22;font-weight:900;letter-spacing:.01em}
 .sub{font-size:28px;line-height:1.4;color:#cfe0f2;font-weight:500}
 .foot{position:absolute;left:86px;right:70px;bottom:44px;height:86px;display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:18px;padding:0 28px}
 .foot img{height:54px}.foot span{color:#00255f;font-weight:700;font-size:26px}
 </style></head><body><div class="band"></div><div class="wrap">
 <div class="label"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc999" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[j.icon] || ''}</svg>${esc(j.label)}</div>
-<h1>${esc(j.title)}</h1>${j.sub && j.sub !== j.title ? `<p class="sub">${esc(j.sub)}</p>` : ''}</div>
+<h1>${heading(j)}</h1>${j.sub && j.sub !== j.title ? `<p class="sub">${esc(j.sub)}</p>` : ''}</div>
 <div class="foot"><img src="${logo}" alt=""><span>liveworktoyama.com</span></div></body></html>`;
 
 const todo = jobs.filter((j) => FORCE || !fs.existsSync(path.join(ROOT, 'static/img/og', j.lang, j.key + '.jpg')));

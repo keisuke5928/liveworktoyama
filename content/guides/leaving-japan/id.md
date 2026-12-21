@@ -34,6 +34,7 @@ Selengkapnya: [Panduan pajak penduduk](/id/guides/resident-tax/).
 3. Perjanjian dengan Inggris, Korea Selatan, Tiongkok, dan Italia hanya untuk mencegah iuran ganda. Masa kepesertaan tidak digabung.
 4. Vietnam, Indonesia, dan Myanmar tidak ada dalam daftar ini.
 5. Jika negara Anda ada dalam daftar, tanyakan ke Japan Pension Service sebelum mengajukan Pembayaran Penarikan Sekaligus. Masa yang sudah dikembalikan uangnya tidak bisa digabung nanti.
+Jika punya Kartu My Number, tanyakan ke balai kota apa yang harus dilakukan dengan kartu saat mengajukan pindah ke luar negeri. Lihat [Kartu My Number](/id/guides/my-number-card/). Jika punya mobil, hapus atau balik nama sebelum pulang.
 +++ links
 - [Perjanjian jaminan sosial (Japan Pension Service, bahasa Jepang)](https://www.nenkin.go.jp/service/shaho-kyotei/shaho.html)
 - [Pembayaran Penarikan Sekaligus (Japan Pension Service)](https://www.nenkin.go.jp/shinsei/jukyu/sonota-kyufu/20150406.html)
