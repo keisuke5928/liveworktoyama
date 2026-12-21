@@ -138,6 +138,17 @@ details.lang .only{font-size:12.5px;color:var(--soft);padding:6px 12px 4px;margi
 .share [data-copy-status]:empty{margin:0}
 .share-url label{display:block}
 .share-url input{width:100%;min-height:44px;padding:0 10px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px}
+.kit-jump{margin:16px 0 0}
+.kit-jump a{display:inline-flex;align-items:center;min-height:44px;margin-right:12px;font-weight:700}
+.kit-urls{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.kit-urls li{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.kit-urls span{display:inline-block;min-width:12em;font-weight:700}
+.kit-urls a{overflow-wrap:anywhere}
+.kit-copy label{display:block;font-weight:700;margin:10px 0 6px}
+.kit-copy textarea{width:100%;min-height:8.5em;padding:10px 12px;font:inherit;font-size:16px;line-height:1.6;color:var(--ink);background:var(--bg);border:1px solid var(--soft);border-radius:10px;resize:vertical}
+.kit-copy .btns{margin-top:10px}
+.kit-copy [data-kit-status]:empty{margin:0}
+#intro-kit,#print-kit{scroll-margin-top:90px}
 .btn.sm{min-height:44px;padding:0 16px;font-size:14.5px}
 button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
 .bizlink{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}

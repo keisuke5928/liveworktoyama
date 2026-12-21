@@ -34,3 +34,4 @@ The school site shows a yearly recruitment calendar. Dates and documents can cha
 1. If you want to study Japanese in Japan, Toyama may become an option from April 2027.
 2. International students can work part-time with permission, up to 28 hours a week during school terms. See our page for students.
 3. Life in Uozu is easier with a plan: trains and buses are not frequent, and winters are snowy.
+4. If you want to study Japanese before the school opens, see [Japanese classes in Toyama](/en/guides/learning-japanese/).

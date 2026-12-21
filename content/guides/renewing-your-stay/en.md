@@ -1,12 +1,12 @@
-title: How do I renew my period of stay?
-description: When and where to apply to extend your period of stay in Toyama, the new fees since October 2026 (10,000 to 75,000 yen), how long it takes, and what happens if your card expires while you wait.
+title: Toyama immigration: how do I renew my period of stay?
+description: Toyama immigration office at the airport: when to apply to extend your period of stay, fees since October 2026 (10,000 to 75,000 yen), how long it takes, and what if your card expires while you wait.
 ---
 ## When can I apply?
 1. If your period of stay is 6 months or longer, you can apply from 3 months before it ends.
 2. Apply before your period of stay ends. Check the date on the front of your residence card.
 3. In special cases (for example study abroad, a long business trip or childbirth), immigration may accept an application earlier. Ask the office first.
 
-## Where do I apply in Toyama?
+## Where is Toyama immigration, and where do I apply?
 1. Toyama Branch Office, Nagoya Regional Immigration Services Bureau: Toyama Airport domestic terminal building 1F, 30 Akigashima, Toyama City. Phone 076-495-1580.
 2. Hours: 9:00 to 16:00 on weekdays (closed on Saturdays, Sundays and holidays). The application window is open 9:00 to 12:00 and 13:00 to 16:00.
 3. Buses run from around Toyama Station to Toyama Airport.

@@ -260,6 +260,27 @@
       });
     });
   }
+  document.querySelectorAll('button[data-kit-copy]').forEach(function (kitBtn) {
+    var kitField = document.getElementById(kitBtn.getAttribute('data-kit-copy'));
+    var kitStatus = kitBtn.closest('.kit-copy') && kitBtn.closest('.kit-copy').querySelector('[data-kit-status]');
+    if (!kitField) return;
+    kitBtn.hidden = false;
+    kitBtn.addEventListener('click', function () {
+      if (kitStatus) kitStatus.textContent = '';
+      function kitFallback() {
+        kitField.focus();
+        kitField.select();
+        if (kitStatus) kitStatus.textContent = 'コピーできませんでした。枠内の文を選んでコピーしてください。';
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(kitField.value).then(function () {
+          if (kitStatus) kitStatus.textContent = 'コピーしました。';
+        }).catch(kitFallback);
+      } else {
+        kitFallback();
+      }
+    });
+  });
 })();
 
 // Printable poster page (/poster/): the print button

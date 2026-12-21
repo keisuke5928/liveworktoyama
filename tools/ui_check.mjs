@@ -711,6 +711,55 @@ try {
   await guideSharePage.close();
 }
 
+const partnersKitPage = await b.newPage();
+try {
+  await partnersKitPage.addInitScript(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      value: { writeText: async value => {
+        if (!window.allowCopy) throw new Error('Clipboard denied');
+        window.copiedKit = value;
+      } },
+    });
+  });
+  await partnersKitPage.goto(BASE + '/partners/');
+  const copy = partnersKitPage.locator('button[data-kit-copy="kit-web"]');
+  const field = partnersKitPage.locator('#kit-web');
+  const status = partnersKitPage.locator('#kit-web').locator('xpath=ancestor::*[contains(@class,"kit-copy")]').locator('[data-kit-status]');
+  if (await copy.isHidden() || await copy.getAttribute('data-cta') !== 'partners_copy_web') {
+    problems.push('partners kit: the website blurb copy button must be visible and tagged for CTA measurement');
+  }
+  await partnersKitPage.evaluate(() => { window.allowCopy = true; window.gtag = (...args) => { window.kitEvent = args; }; });
+  await copy.click();
+  await partnersKitPage.waitForFunction(() => window.copiedKit);
+  const copied = await partnersKitPage.evaluate(() => window.copiedKit);
+  const event = await partnersKitPage.evaluate(() => window.kitEvent);
+  if (!copied.includes('https://liveworktoyama.com/') || await status.textContent() !== 'コピーしました。') {
+    problems.push('partners kit: copy must place the website blurb on the clipboard and announce success');
+  }
+  if (event?.[0] !== 'event' || event[1] !== 'cta_click' || event[2].cta !== 'partners_copy_web' ||
+      Object.keys(event[2]).some(key => !['cta', 'transport_type'].includes(key))) {
+    problems.push('partners kit: copy clicks must send only the existing non-PII cta_click payload');
+  }
+  await partnersKitPage.evaluate(() => { window.allowCopy = false; window.copiedKit = ''; });
+  await copy.click();
+  const selected = await field.evaluate(area => document.activeElement === area &&
+    area.selectionStart === 0 && area.selectionEnd === area.value.length);
+  if (!selected || !await status.textContent()) {
+    problems.push('partners kit: clipboard failure must expose and select the blurb text');
+  }
+  const htmlCopy = partnersKitPage.locator('button[data-kit-copy="kit-html"]');
+  await partnersKitPage.evaluate(() => { window.allowCopy = true; });
+  await htmlCopy.click();
+  await partnersKitPage.waitForFunction(() => window.copiedKit && window.copiedKit.includes('<a href="https://liveworktoyama.com/"'));
+  if (!(await partnersKitPage.locator('#kit-html').inputValue()).includes('<a href="https://liveworktoyama.com/"')) {
+    problems.push('partners kit: HTML link sample must be copyable as real markup');
+  }
+} catch (error) {
+  problems.push(`partners kit: ${error.message}`);
+} finally {
+  await partnersKitPage.close();
+}
+
 for (const lang of ['vi', 'id', 'ja']) {
   const article = pages.find(url => /^\/en\/news\/[^/]+\/$/.test(url));
   const alternate = article.replace('/en/', `/${lang}/`);

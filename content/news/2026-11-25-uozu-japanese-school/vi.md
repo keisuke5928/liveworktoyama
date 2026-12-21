@@ -34,3 +34,4 @@ Trang trường có lịch tuyển sinh trong năm. Thời hạn và giấy tờ
 1. Nếu bạn muốn học tiếng Nhật ở Nhật Bản, từ tháng 4/2027 Toyama có thể là một lựa chọn.
 2. Du học sinh có thể làm thêm khi có giấy phép, tối đa 28 giờ mỗi tuần trong học kỳ. Xem trang dành cho du học sinh.
 3. Sống ở Uozu cần có kế hoạch: tàu và xe buýt ít chuyến, mùa đông nhiều tuyết.
+4. Nếu muốn học tiếng Nhật trước khi trường mở, xem [Lớp tiếng Nhật ở Toyama](/vi/guides/learning-japanese/).

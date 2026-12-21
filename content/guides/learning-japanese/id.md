@@ -1,7 +1,7 @@
-title: Di mana bisa belajar bahasa Jepang di Toyama?
-description: Kelas bahasa Jepang untuk orang dewasa di Toyama: kelas per daerah, kelas murah Pusat Internasional Toyama (mulai 2.000 yen per kursus), dan kursus online gratis dari pemerintah Jepang.
+title: Kelas bahasa Jepang gratis di Toyama: di mana bisa belajar?
+description: Kelas bahasa Jepang gratis dan murah di Toyama: kelas relawan per kota, kursus Pusat Internasional Toyama mulai 2.000 yen, dan kursus online gratis dari pemerintah Jepang.
 ---
-## Di mana ada kelas bahasa Jepang di Toyama?
+## Di mana ada kelas bahasa Jepang gratis atau murah di Toyama?
 1. Pusat Internasional Toyama (TIC) punya daftar kelas bahasa Jepang di prefektur, per kota.
 2. Ada kelas di Kota Toyama, Takaoka, Imizu, Uozu, Kurobe, Namerikawa, Himi, Oyabe, dan Nanto. Banyak yang diadakan oleh sukarelawan.
 3. Tanyakan langsung ke kelasnya tentang hari, biaya, dan tingkat. Jadwal bisa berubah.

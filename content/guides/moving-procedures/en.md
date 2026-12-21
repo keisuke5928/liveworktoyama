@@ -4,7 +4,7 @@ description: What to do at the city office after you move to Toyama (address reg
 ## What do I need to do at the city office after I move?
 1. Register your address at the city office within 14 days after you move in. Bring your residence card. Your new address is written on the back.
 2. In Toyama City, the Citizens Section (Shimin-ka) is on the 1st floor of City Hall. Your company or school may help you with the first visit.
-3. When you move to another city, report your move-out at the old city office and your move-in at the new one. Within the same city, one moving notice is enough.
+3. When you move to another city, report your move-out at the old city office and your move-in at the new one. Within the same city, one moving notice is enough. Utilities, mail and Toyama City counters: [Moving out of a home in Toyama](/en/guides/moving-out/).
 4. You can apply for a My Number card. It is used for taxes, insurance, health checks and many online services. It also works as your health insurance card.
 5. If your company does not give you health insurance and pension, join National Health Insurance and the National Pension at the city office.
 6. Ask for the garbage calendar and information for foreign residents.

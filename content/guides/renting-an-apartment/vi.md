@@ -33,7 +33,7 @@ Bảng kiểm tra của chính phủ cho người thuê nhà có những cam k�
 1. Báo bằng văn bản cho chủ nhà hoặc công ty môi giới trước khi chuyển. Hợp đồng ghi phải báo trước bao nhiêu tháng.
 2. Không để lại gì trong phòng, kể cả rác. Trả lại tất cả chìa khóa.
 3. Nếu làm bẩn hay hư hỏng phòng, chi phí có thể bị trừ vào tiền đặt cọc. Ví dụ: thay giấy dán tường bị ố nặng do khói thuốc lá.
-4. Báo chuyển nhà ở tòa thị chính (xem hướng dẫn về chuyển nhà của chúng tôi).
+4. Báo chuyển nhà ở tòa thị chính. Điện, gas, nước và bưu điện: [Khi trả phòng ở Toyama](/vi/guides/moving-out/).
 +++ links
 - [Hỗ trợ người nước ngoài tìm nhà thuê, sách hướng dẫn 14 ngôn ngữ (Bộ Đất đai, Hạ tầng, Giao thông và Du lịch)](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html)
 - [Sổ tay sinh hoạt và làm việc, Chương 11 Nhà ở (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

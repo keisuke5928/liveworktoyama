@@ -35,7 +35,7 @@ Resident tax (jūminzei) is a tax you pay to your city or town. Foreigners pay i
 1. Pay all your resident tax before you leave, if you can.
 2. If you cannot, choose a person who lives in Japan to pay for you (a tax representative, nōzei kanrinin) and tell your city office before you leave.
 3. If you leave between January and May, remember you still owe tax for that year.
-4. See also our guide "[Leaving Japan](/en/guides/leaving-japan/)".
+4. See also our guide "[Leaving Japan](/en/guides/leaving-japan/)". City office and utilities: [Moving out of a home in Toyama](/en/guides/moving-out/).
 
 ## Where can I ask?
 1. The tax section of your city or town office.

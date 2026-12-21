@@ -26,6 +26,7 @@ More: [Resident tax guide](/en/guides/resident-tax/).
 4. Your application is rejected if you still have an address in Japan when it arrives. Submit the move-out notice first.
 5. After you receive it, those pension periods no longer count. If you might get a Japanese pension later, think carefully first.
 6. Japan has social security agreements with some countries. Your periods may be added together with your home country.
+7. Full steps, papers, tax and Toyama offices: [Pension lump-sum withdrawal](/en/guides/pension-lump-sum/). City office, utilities and mail: [Moving out of a home in Toyama](/en/guides/moving-out/).
 
 ## Does my country have a social security agreement with Japan?
 1. A social security agreement does two things: you do not pay pension premiums in both countries at the same time, and your pension periods in both countries can be added together to meet the minimum period for a pension.

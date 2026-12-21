@@ -40,7 +40,7 @@ Nếu phiếu khấu trừ thuế ghi thuế thu nhập là 0 yên thì không c
 
 ## Nếu tôi rời Nhật thì sao?
 1. Nếu cần khai, hãy khai và nộp thuế trước khi xuất cảnh. Hoặc chọn người đại diện nộp thuế sống ở Nhật.
-2. Về lương hưu và thuế cư trú, xem "[Khi rời Nhật](/vi/guides/leaving-japan/)".
+2. Về lương hưu và thuế cư trú, xem "[Khi rời Nhật](/vi/guides/leaving-japan/)". Về tiền rút một lần và thuế 20,42%, xem [Tiền rút lương hưu một lần](/vi/guides/pension-lump-sum/).
 
 ## Hỏi ở đâu tại Toyama?
 1. Cục thuế nơi bạn ở: có thể hỏi về tờ khai của mình.
