@@ -2818,12 +2818,14 @@ def build_ja_page(name, section):
     body = sec["body"]
     crumbs = [("ホーム", "/ja/"), (meta["crumb"], path)]
     ld = [crumbs_ld(crumbs)]
-    qa = re.findall(r"<details><summary>(.+?)</summary><div>(.+?)</div></details>", body, re.S)
+    qa = faq_pairs_from_html(body)
     if qa:
-        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja",
-                   "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a).strip()}} for q, a in qa]})
+        ld.append(faq_ld(qa))
     if name in ("about", "business"):
         ld.append({"@context": "https://schema.org", **org_ld()})
+    if name == "business":
+        ld.append(business_webpage_ld(meta))
+        ld.append(business_service_ld())
     body = body.replace("<!--CRUMBS-->", crumbs_html(crumbs, "ja"))
     if "<!--COLUMNS-->" in body:
         body = body.replace("<!--COLUMNS-->", biz_column_groups_html(compact=True) if BIZ_COLUMNS else "")
@@ -2838,11 +2840,85 @@ def build_ja_page(name, section):
 
 
 BIZ_TOPICS = (
-    ("hire", "採用前・求人準備", "求人票、届出、在留カード、留学生の時間など", "column_topic_hire"),
+    ("hire", "採用前・求人準備", "求人票、届出、在留カード、在留期間の更新、留学生の時間など", "column_topic_hire"),
     ("onboard", "受け入れ準備", "住まい、市役所、銀行、生活の立ち上げ", "column_topic_onboard"),
     ("retain", "定着・現場の多言語化", "入社初月、残業、やさしい日本語、安全の伝え方", "column_topic_retain"),
-    ("pr", "店舗・サービスのPR", "広告・特典の掲載、紹介キット、配布用カード", "column_topic_pr"),
+    ("pr", "店舗・サービスのPR", "多言語メニュー、店頭案内、広告・特典の掲載、紹介キット、配布用カード", "column_topic_pr"),
 )
+
+
+def html_visible(s):
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def faq_pairs_from_html(body):
+    """Visible Q&A from details/summary or question headings, for FAQPage JSON-LD."""
+    pairs = []
+    for q, a in re.findall(r"<details><summary>(.+?)</summary><div>(.+?)</div></details>", body, re.S):
+        q, a = html_visible(q), html_visible(a)
+        if q and a:
+            pairs.append((q, a))
+    if pairs:
+        return pairs
+    for q, a in re.findall(r"<h2>(.+?)</h2>(.*?)(?=<h2>|$)", body, re.S):
+        q = html_visible(q)
+        text = html_visible(a)
+        if q.endswith(("?", "？")) and text:
+            pairs.append((q, text))
+    return pairs
+
+
+def faq_ld(pairs, lang="ja"):
+    return {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs]}
+
+
+def business_webpage_ld(meta):
+    return {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": meta["title"],
+        "description": meta["description"],
+        "url": BASE + "/business/",
+        "inLanguage": "ja",
+        "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"},
+        "about": {"@id": BASE + "/#org"},
+        "publisher": {"@id": BASE + "/#org"},
+    }
+
+
+def business_service_ld():
+    """Employer services already shown on /business/. Prices stay tax-exclusive; no placement or dispatch."""
+    offers = [
+        ("お試しプラン", "30000", "今の求人を、英語とやさしい日本語の求人ページに作り直し、Live & Work Toyamaに掲載します。税抜。"),
+        ("求人の有料掲載（PR）", "10000", "1求人あたり月額。5言語でまとめ、PRと表示して掲載します。税抜。"),
+        ("採用スタートパック", None, "初期100,000円（税抜）、月30,000円（税抜）。多言語の求人ページ、SNS広告の設定と運用、月1回の報告。"),
+        ("留学生アルバイト採用プラン", None, "初期30,000円（税抜）、月15,000円（税抜）。魚津・黒部・滑川周辺向け。"),
+        ("受け入れ準備セット", None, "50,000円〜（税抜）。多言語の生活ガイド、就業規則等の多言語版、職場の掲示物。"),
+        ("通訳（対面）", "10000", "1時間あたり。2時間から。税抜。応募者の推薦や合否の判断はしません。"),
+        ("通訳（オンライン）", "5000", "30分あたり。税抜。"),
+    ]
+    offer_ld = []
+    for name, price, desc in offers:
+        item = {"@type": "Offer", "name": name, "description": desc, "priceCurrency": "JPY",
+                "availability": "https://schema.org/InStock", "url": BASE + "/business/#business-plans"}
+        if price:
+            item["price"] = price
+        offer_ld.append(item)
+    return {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "富山の外国人採用支援",
+        "serviceType": "多言語の求人ページ制作、SNS広告、求人掲載、面接通訳、受け入れ資料づくり",
+        "description": "英語・やさしい日本語・ベトナム語・インドネシア語の求人ページ制作、SNS広告、面接通訳、受け入れ準備。応募は企業に直接届きます。料金は税抜です。",
+        "url": BASE + "/business/",
+        "provider": {"@id": BASE + "/#org"},
+        "areaServed": {"@type": "AdministrativeArea", "name": "富山県"},
+        "availableLanguage": ["ja", "en", "vi", "id"],
+        "offers": offer_ld,
+    }
 
 
 def biz_column_groups_html(compact=False):
@@ -2854,8 +2930,21 @@ def biz_column_groups_html(compact=False):
     blocks = []
     for key, label, lead, cta in BIZ_TOPICS:
         grouped = [(m, p) for m, p in BIZ_COLUMNS if m.get("topic") == key]
+        article_links = ""
+        if grouped:
+            if compact:
+                article_links = '<ul class="links">' + "".join(
+                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a></li>' for m, p in grouped
+                ) + "</ul>"
+            else:
+                article_links = '<ul class="links">' + "".join(
+                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a>'
+                    f'<br><span class="note">{esc(m.get("date", ""))}　{esc(m["description"])}</span></li>'
+                    for m, p in grouped
+                ) + "</ul>"
+        pr_links = ""
         if key == "pr":
-            links = (
+            pr_links = (
                 '<ul class="links">'
                 '<li><a href="/business/#ads-perks" data-cta="column_topic_pr_ads">広告・特典の掲載案内</a></li>'
                 '<li><a href="/ja/perks/" data-cta="column_topic_pr_perks">割引・特典のページ</a></li>'
@@ -2863,18 +2952,8 @@ def biz_column_groups_html(compact=False):
                 '<li><a href="/business/?contact=ads#contact-biz" data-cta="column_topic_pr_contact">広告・特典の掲載フォームを開く</a></li>'
                 "</ul>"
             )
-        elif grouped:
-            if compact:
-                links = '<ul class="links">' + "".join(
-                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a></li>' for m, p in grouped
-                ) + "</ul>"
-            else:
-                links = '<ul class="links">' + "".join(
-                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a>'
-                    f'<br><span class="note">{esc(m.get("date", ""))}　{esc(m["description"])}</span></li>'
-                    for m, p in grouped
-                ) + "</ul>"
-        else:
+        links = article_links + pr_links
+        if not links:
             links = '<p class="note">この課題のコラムは準備中です。</p>'
         heading = "h3" if compact else "h2"
         blocks.append(
@@ -2964,16 +3043,9 @@ def build_business_column():
               "headline": meta["title"], "description": meta["description"], "datePublished": meta.get("date"),
               "dateModified": meta.get("updated", meta.get("date")), "mainEntityOfPage": BASE + path,
               "author": {"@type": "Organization", "name": SITE["name"]}, "publisher": {"@type": "Organization", "name": SITE["name"]}}]
-        faq = []
-        for q, a in re.findall(r"<h2>(.+?)</h2>(.*?)(?=<h2>|$)", sec["body"], re.S):
-            q = re.sub(r"<[^>]+>", "", q).strip()
-            text = re.sub(r"<[^>]+>", " ", a)
-            text = re.sub(r"\s+", " ", text).strip()
-            if q.endswith(("?", "？")) and text:
-                faq.append({"q": q, "a": text})
+        faq = faq_pairs_from_html(sec["body"])
         if faq:
-            ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja",
-                       "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq]})
+            ld.append(faq_ld(faq))
         page("ja", path, meta["title"], meta["description"], body, section="business", ja_only=True, jsonld=ld,
              slim=True, alternates={"ja": path}, lastmod=meta.get("updated", meta.get("date")), og_type="article",
              og_image=og_for("ja", "column-" + Path(path.rstrip("/")).name) or og_for("ja", "column"))
@@ -2983,8 +3055,33 @@ def build_business_column():
         return
     crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/")]
     body = band(crumbs_html(crumbs, "ja") + biz_column_groups_html(compact=False), narrow=True)
-    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、生活の立ち上げ、定着フォロー、現場のやさしい日本語などを課題別に案内します。",
-         body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs)], slim=True, alternates={"ja": "/business/column/"},
+    item_list = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "@id": BASE + "/business/column/#list",
+        "name": "企業向けコラム一覧",
+        "numberOfItems": len(items),
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "url": BASE + path, "name": meta["title"]}
+            for i, (meta, path) in enumerate(items)
+        ],
+    }
+    collection = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "企業向けコラム：富山の外国人採用",
+        "description": "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、定着フォロー、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+        "url": BASE + "/business/column/",
+        "inLanguage": "ja",
+        "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"},
+        "mainEntity": {"@id": BASE + "/business/column/#list"},
+        "hasPart": [
+            {"@type": "Article", "headline": meta["title"], "url": BASE + path, "datePublished": meta.get("date")}
+            for meta, path in items
+        ],
+    }
+    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、定着フォロー、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+         body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs), collection, item_list], slim=True, alternates={"ja": "/business/column/"},
          og_image=og_for("ja", "column"))
 
 
