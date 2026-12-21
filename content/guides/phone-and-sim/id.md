@@ -22,5 +22,8 @@ description: Cara membuat kontrak ponsel atau kartu SIM di Jepang: dokumen yang 
 2. Pesan berisi tautan yang meminta login atau pembayaran. Jangan buka tautannya.
 3. Polisi dan imigrasi Jepang tidak pernah meminta Anda mengirim uang lewat telepon.
 4. Jika khawatir, tutup telepon dan hubungi layanan konsultasi polisi #9110, atau 110 saat darurat.
+
+## Apakah toko ponsel menerima Kartu My Number?
+Beberapa toko menerima Kartu My Number sebagai identitas berfoto, bersama kartu izin tinggal atau sebagai pengganti dokumen lain. Tanyakan ke toko. Aturan kartu: [Kartu My Number](/id/guides/my-number-card/).
 +++ links
 - [Buku panduan hidup dan bekerja, Bab 12, 3-4 Ponsel (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

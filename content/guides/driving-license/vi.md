@@ -42,6 +42,7 @@ description: Cách lái xe hợp pháp ở Nhật cho người nước ngoài: b
 8. Nếu không nói được tiếng Nhật, hãy đi cùng người phiên dịch. Không có phiên dịch thủ tục có thể lâu hơn.
 9. Từ tháng 10/2025, thi lý thuyết có 50 câu viết, cần đúng từ 45 câu. Thi lái thêm bài như khởi hành trên dốc. Khách lưu trú ngắn hạn không có phiếu cư trú về nguyên tắc không đổi được.
 10. Người có bằng Việt Nam cần thêm giấy chứng nhận của Đại sứ quán. Nhiều người nộp nên phải chờ lâu, hãy đặt lịch sớm.
+Sau khi có bằng lái, nếu mua hoặc giữ ô tô, xem [Sở hữu ô tô ở Toyama](/vi/guides/owning-a-car/).
 +++ links
 - [Sổ tay sinh hoạt và làm việc, Chương 9 Giao thông (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Đổi bằng lái nước ngoài sang bằng Nhật (Cảnh sát tỉnh Toyama, tiếng Anh)](https://police.pref.toyama.jp/6117/untenmenkyo/menkyoshou/kj00011420.html)

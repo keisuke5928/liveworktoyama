@@ -33,6 +33,9 @@ Tùy công việc. Lễ tân cần nhiều tiếng Nhật. Dọn phòng, làm b�
 
 ## Giờ làm việc cần biết gì?
 Khách sạn mở cửa mỗi ngày. Có nhiều ca sáng sớm, tối và đêm, thường phải làm cả cuối tuần và ngày lễ. Mùa đông, hãy nghĩ trước cách đi làm vào buổi sáng có tuyết.
+
+## Kỳ nghỉ dài được làm thêm bao nhiêu giờ?
+Du học sinh có giấy phép hoạt động ngoài tư cách được làm tối đa 8 giờ một ngày trong kỳ nghỉ dài của trường. Ngày thường tối đa 28 giờ một tuần.
 +++ links
 - [Kỹ năng đặc định ngành lưu trú (Cục Quản lý XNC, tiếng Nhật)](https://www.moj.go.jp/isa/policies/ssw/accommodation.html)
 - [Kỹ năng đặc định (Cục Quản lý XNC)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)

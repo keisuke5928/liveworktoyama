@@ -13,6 +13,8 @@ Datanglah ke kantor pemerintah kota, kota kecil, atau desa yang melayani alamat 
 - **Pengumpulan sampah.** Tanyakan jadwal pengumpulan, lokasi pembuangan, dan apakah perlu memakai kantong khusus kepada kantor pemerintah setempat atau pengelola gedung. [Cara memilah dan membuang sampah](/id/guides/garbage-sorting/)
 - **Layanan kesehatan.** Cari satu klinik terdekat. Tanyakan jam buka dan apakah klinik dapat melayani Anda dalam bahasa yang Anda gunakan. Cari juga tempat berobat pada malam hari atau hari libur. Jika membutuhkan ambulans, hubungi **119**. [Panduan jika sakit atau cedera](/id/guides/sick-or-hurt/)
 - **Sekolah untuk anak.** Jika anak akan masuk SD atau SMP, tanyakan ke dewan pendidikan di wilayah alamat baru tentang sekolah yang akan dituju, dokumen yang diperlukan, dan bantuan bahasa Jepang atau penerjemah. Untuk mencari tempat penitipan anak atau taman kanak-kanak, tanyakan ke kantor pemerintah setempat. Lihat [Penitipan dan sekolah](/id/guides/nursery-and-school/). [Prefektur Toyama: panduan pengasuhan dan pendidikan anak bagi warga asing](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
+- **Kartu My Number.** Jika sudah punya kartu, perbarui alamat setelah daftar. Cetak surat di minimarket dan pembaruan setelah visa: [Kartu My Number](/id/guides/my-number-card/).
+- **Mobil.** Jika membawa atau membeli mobil, perlu juga uji KIR, asuransi, pajak, dan surat parkir. [Memiliki mobil di Toyama](/id/guides/owning-a-car/)
 
 ## Di mana saya bisa belajar bahasa Jepang atau meminta bantuan?
 - **Kelas bahasa Jepang.** Cari kelas yang mudah Anda jangkau. Tanyakan jadwal dan biaya kepada penyelenggara. Anda juga bisa belajar secara daring. [Kelas bahasa Jepang dan bahan belajar](/id/guides/learning-japanese/)

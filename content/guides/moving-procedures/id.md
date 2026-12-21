@@ -5,7 +5,7 @@ description: Yang harus dilakukan di kantor kota setelah pindah ke Toyama (lapor
 1. Daftarkan alamat di kantor kota dalam 14 hari setelah pindah. Bawa kartu izin tinggal. Alamat baru ditulis di bagian belakang kartu.
 2. Di Kota Toyama, loketnya adalah Bagian Warga (Shimin-ka) di lantai 1 balai kota. Perusahaan atau sekolah bisa membantu pada kunjungan pertama.
 3. Saat pindah ke kota lain, laporkan pindah keluar di kantor kota lama dan pindah masuk di kantor kota baru. Di dalam kota yang sama cukup satu laporan. Listrik, gas, air, pos, dan loket di Toyama: [Keluar dari rumah di Toyama](/id/guides/moving-out/).
-4. Anda bisa mengajukan kartu My Number. Kartu ini dipakai untuk pajak, asuransi, pemeriksaan kesehatan, banyak layanan online, dan juga sebagai kartu asuransi kesehatan.
+4. Anda bisa mengajukan kartu My Number. Kartu ini dipakai untuk pajak, asuransi, pemeriksaan kesehatan, banyak layanan online, dan juga sebagai kartu asuransi kesehatan. Jika sudah punya kartu, perbarui setelah pindah. Lihat [Kartu My Number](/id/guides/my-number-card/). Jika punya mobil, ubah juga dokumen kendaraan: [Memiliki mobil](/id/guides/owning-a-car/).
 5. Jika perusahaan tidak mendaftarkan Anda ke asuransi kesehatan dan pensiun, ikuti Asuransi Kesehatan Nasional dan Pensiun Nasional di kantor kota.
 6. Minta kalender sampah dan informasi untuk warga asing.
 7. Ambil salinan catatan penduduk (juminhyo) jika perusahaan, bank, atau toko ponsel memintanya.
@@ -20,6 +20,9 @@ description: Yang harus dilakukan di kantor kota setelah pindah ke Toyama (lapor
 1. Jika berusia 16 tahun ke atas, selalu bawa kartu izin tinggal.
 2. Jika hilang, ajukan kartu baru di imigrasi dalam 14 hari sejak Anda mengetahuinya. Bawa paspor, foto (4 cm x 3 cm), dan dokumen alasan kehilangan, misalnya laporan kehilangan dari polisi.
 3. Saat pulang untuk selamanya, kembalikan kartu di bandara. Lihat juga panduan [Meninggalkan Jepang](/id/guides/leaving-japan/).
+
+## Bagaimana jika sudah punya Kartu My Number saat pindah?
+Perbarui kartu setelah lapor alamat. Di Kota Toyama, pindah masuk dari kota lain perlu pembaruan dalam 90 hari sejak pemberitahuan pindah masuk, atau kartu bisa tidak berlaku. Lihat [Kartu My Number](/id/guides/my-number-card/).
 +++ links
 - [Buku panduan hidup dan bekerja di Jepang (bab prosedur di kantor kota)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Pusat Dukungan Warga Asing Prefektur Toyama (bantuan prosedur)](https://www.tic-toyama.or.jp/life/consultation.html)

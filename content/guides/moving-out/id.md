@@ -55,6 +55,7 @@ Saat meninggalkan kamar di Toyama, kantor kota, perusahaan utilitas, dan kantor 
 2. Air: 076-432-8588.
 3. Bantuan bahasa: Pusat Konsultasi Satu Pintu, 076-441-6330, hari kerja 9:00–17:00.
 4. Kota lain di Toyama punya loket sendiri. Tanyakan ke kantor kota itu.
+Langkah saat visa diperpanjang, ganti alamat, cetak surat di minimarket, dan kartu hilang: [Kartu My Number](/id/guides/my-number-card/).
 +++ links
 - [Perubahan alamat (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
 - [Pemberitahuan pindah keluar saat meninggalkan Kota Toyama (bahasa Jepang)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008499.html)

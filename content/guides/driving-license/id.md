@@ -42,6 +42,7 @@ Di Toyama, banyak pekerjaan dan keperluan sehari-hari membutuhkan mobil. Mengemu
 8. Jika tidak bisa berbahasa Jepang, datanglah bersama penerjemah. Tanpa penerjemah prosesnya bisa lebih lama.
 9. Sejak Oktober 2025, ujian teori berisi 50 soal tertulis dan harus benar minimal 45. Ujian praktik juga ditambah (misalnya start di tanjakan). Pengunjung jangka pendek tanpa juminhyo pada dasarnya tidak bisa mengganti.
 10. Pemegang SIM Indonesia perlu membawa driving record. Banyak pendaftar sehingga harus menunggu lama, reservasi lebih awal.
+Setelah punya SIM, jika membeli atau menjaga mobil, lihat [Memiliki mobil di Toyama](/id/guides/owning-a-car/).
 +++ links
 - [Buku panduan hidup dan bekerja, Bab 9 Lalu lintas (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Mengganti SIM luar negeri ke SIM Jepang (Kepolisian Prefektur Toyama, bahasa Inggris)](https://police.pref.toyama.jp/6117/untenmenkyo/menkyoshou/kj00011420.html)

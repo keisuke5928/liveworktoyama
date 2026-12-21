@@ -30,6 +30,9 @@ Trường hợp của bạn, hãy hỏi Cục Xuất nhập cảnh hoặc gyosei
 3. 品出し（しなだし, shinadashi）— xếp hàng lên kệ.
 4. 袋はご利用ですか — quý khách có cần túi không?
 5. 賞味期限（しょうみきげん, shōmi kigen）— hạn dùng ngon nhất.
+
+## Việc cửa hàng có làm bằng kỹ năng đặc định được không?
+Bán lẻ không nằm trong các ngành kỹ năng đặc định. Du học sinh và người có visa gia đình có thể làm thêm nếu có giấy phép.
 +++ links
 - [Giấy phép hoạt động ngoài tư cách (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00003.html)
 - [Nội dung công việc các ngành Kỹ năng đặc định số 1 (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/ssw/10_00179.html)

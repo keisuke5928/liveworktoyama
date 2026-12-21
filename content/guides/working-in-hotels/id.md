@@ -33,6 +33,9 @@ Tergantung pekerjaan. Resepsionis butuh banyak bahasa Jepang. Membersihkan kamar
 
 ## Apa yang perlu diketahui tentang jam kerja?
 Hotel buka setiap hari. Banyak shift pagi buta, malam, dan tengah malam, dan sering bekerja di akhir pekan dan hari libur. Di musim dingin, pikirkan cara pergi kerja saat pagi bersalju.
+
+## Saat libur panjang, berapa jam boleh kerja paruh waktu?
+Pelajar dengan izin kegiatan di luar status boleh bekerja maksimal 8 jam sehari saat libur panjang sekolah. Hari biasa maksimal 28 jam seminggu.
 +++ links
 - [Tokutei Ginou bidang akomodasi (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/policies/ssw/accommodation.html)
 - [Tokutei Ginou (Badan Imigrasi)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
