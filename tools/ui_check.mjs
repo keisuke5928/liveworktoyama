@@ -35,7 +35,8 @@ for (const l of LANGS) {
   for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads']) pages.push(`/${l}/guides/${g}/`);
   pages.push(`/${l}/towns/toyama-city/`);
 }
-pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/');
+pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/');
+for (const l of LANGS) pages.push(`/${l}/perks/`);
 
 const problems = [];
 const seen = new Set();
@@ -894,6 +895,8 @@ try {
     ['/partners/', '学校・自治体との連携を相談する', '学校・自治体との連携の相談'],
     ['/about/', '掲載内容の修正・削除を依頼する', '掲載内容の修正・削除'],
     ['/about/', '意見・苦情を送る', 'サイトへのご意見・その他'],
+    ['/business/', '広告・特典の掲載を相談する', '広告・特典の掲載の相談'],
+    ['/ja/perks/', '広告・特典の掲載を相談する', '広告・特典の掲載の相談'],
   ];
   for (const [path, label, expected] of entries) {
     await contactPage.goto(BASE + path);
@@ -952,7 +955,7 @@ try {
 
 const keyboardPage = await b.newPage({ viewport: { width: 375, height: 800 }, javaScriptEnabled: false });
 try {
-  for (const url of ['/en/news/', '/en/guides/', '/en/jobs/', '/en/students/', '/business/', '/partners/', '/about/', '/my/']) {
+  for (const url of ['/en/news/', '/en/guides/', '/en/jobs/', '/en/students/', '/business/', '/partners/', '/about/', '/my/', '/ja/perks/', '/en/perks/']) {
     await keyboardPage.goto(BASE + url);
     await keyboardPage.keyboard.press('Tab');
     await keyboardPage.keyboard.press('Enter');
