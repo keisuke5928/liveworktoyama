@@ -1,7 +1,7 @@
 title: Tìm việc ở Toyama từ nước ngoài? Cách ứng tuyển, ai lo giấy tờ visa, và cách tránh môi giới
 description: Nếu bạn sống ở nước ngoài và muốn làm việc ở Toyama, hãy ứng tuyển trực tiếp với công ty. Công ty tuyển bạn thường nộp hồ sơ xin Giấy chứng nhận tư cách lưu trú (COE) tại Nhật. Hãy kiểm tra giấy phép của công ty môi giới và không bao giờ trả tiền đặt cọc.
 image_alt: Hình minh họa giấy tờ ứng tuyển trước dãy núi Tateyama
-photo_alt: Thị trấn Asahi
+photo_alt: Ruộng lúa và núi tuyết ở Kurobe, Toyama, nhìn từ cửa sổ tàu
 ---
 +++ short
 1. Dành cho: người đang sống ở nước ngoài muốn làm việc ở Toyama. Việc làm trước: ứng tuyển trên trang tuyển dụng của chính công ty hoặc qua liên hệ công ty đưa ra, và hỏi công ty có xin COE cho bạn không.
