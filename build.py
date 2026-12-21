@@ -1258,7 +1258,8 @@ def build_news_article(n, lang):
             ld.append(attraction)
     page(lang, path, title, d["description"], body, section="news",
          alternates={l: f"/{l}/news/{n['slug']}/" for l in n["lang"]}, og_image=n["image"], og_type="article",
-         jsonld=ld, lastmod=n.get("updated", n["date"]))
+         jsonld=ld, lastmod=n.get("updated", n["date"]),
+         og_title=d.get("og_title") or title, og_desc=d.get("og_description") or d["description"])
 
 
 def build_guides_list(lang):
@@ -2825,8 +2826,7 @@ def build_ja_page(name, section):
         ld.append({"@context": "https://schema.org", **org_ld()})
     body = body.replace("<!--CRUMBS-->", crumbs_html(crumbs, "ja"))
     if "<!--COLUMNS-->" in body:
-        cols = "".join(f'<li><a href="{p}">{esc(m["title"])}</a></li>' for m, p in BIZ_COLUMNS[:5])
-        body = body.replace("<!--COLUMNS-->", (f'<h2>企業向けコラム</h2><ul class="links">{cols}</ul><p><a href="/business/column/">コラムの一覧を見る</a></p>') if cols else "")
+        body = body.replace("<!--COLUMNS-->", biz_column_groups_html(compact=True) if BIZ_COLUMNS else "")
     if "<!--STATS-->" in body:  # numbers that update every day
         n_jobs, n_comp = len(JOBS) + len(AUTO_JOBS), len(COMPANIES)
         stats = (f'<div class="stats"><div><b>{n_jobs:,}</b><span>掲載中の求人</span></div><div><b>{n_comp:,}</b><span>掲載企業</span></div>'
@@ -2835,6 +2835,83 @@ def build_ja_page(name, section):
         body = body.replace("<!--STATS-->", stats)
     page("ja", path, meta["title"], meta["description"], body, section=section, ja_only=True, jsonld=ld, slim=False,
          alternates={"ja": path}, og_image=og_for("ja", name) if name in ("partners", "business", "about") else None)
+
+
+BIZ_TOPICS = (
+    ("hire", "採用前・求人準備", "求人票、届出、在留カード、留学生の時間など", "column_topic_hire"),
+    ("onboard", "受け入れ準備", "住まい、市役所、銀行、生活の立ち上げ", "column_topic_onboard"),
+    ("retain", "定着・現場の多言語化", "入社初月、残業、やさしい日本語、安全の伝え方", "column_topic_retain"),
+    ("pr", "店舗・サービスのPR", "広告・特典の掲載、紹介キット、配布用カード", "column_topic_pr"),
+)
+
+
+def biz_column_groups_html(compact=False):
+    """Group employer columns by hiring stage, with a PR path that is not a column article."""
+    chips = "".join(
+        f'<a class="chip" href="#topic-{key}" data-cta="{cta}">{esc(label)}</a>'
+        for key, label, _lead, cta in BIZ_TOPICS
+    )
+    blocks = []
+    for key, label, lead, cta in BIZ_TOPICS:
+        grouped = [(m, p) for m, p in BIZ_COLUMNS if m.get("topic") == key]
+        if key == "pr":
+            links = (
+                '<ul class="links">'
+                '<li><a href="/business/#ads-perks" data-cta="column_topic_pr_ads">広告・特典の掲載案内</a></li>'
+                '<li><a href="/ja/perks/" data-cta="column_topic_pr_perks">割引・特典のページ</a></li>'
+                '<li><a href="/partners/" data-cta="column_topic_pr_partners">紹介・リンク設置キットと配布用カード</a></li>'
+                '<li><a href="/business/?contact=ads#contact-biz" data-cta="column_topic_pr_contact">広告・特典の掲載フォームを開く</a></li>'
+                "</ul>"
+            )
+        elif grouped:
+            if compact:
+                links = '<ul class="links">' + "".join(
+                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a></li>' for m, p in grouped
+                ) + "</ul>"
+            else:
+                links = '<ul class="links">' + "".join(
+                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a>'
+                    f'<br><span class="note">{esc(m.get("date", ""))}　{esc(m["description"])}</span></li>'
+                    for m, p in grouped
+                ) + "</ul>"
+        else:
+            links = '<p class="note">この課題のコラムは準備中です。</p>'
+        heading = "h3" if compact else "h2"
+        blocks.append(
+            f'<section class="col-topic" id="topic-{key}" aria-labelledby="h-topic-{key}">'
+            f'<{heading} id="h-topic-{key}">{esc(label)}</{heading}>'
+            f'<p class="note">{esc(lead)}</p>{links}</section>'
+        )
+    title = "h2" if compact else "h2"
+    intro = (
+        f'<{title} id="biz-columns">企業向けコラム</{title}>'
+        '<p>採用担当者・現場責任者の方が、今の課題から記事と無料ヒアリングへ進めるように分けています。</p>'
+        if compact else
+        '<h1>企業向けコラム：富山の外国人採用</h1>'
+        '<p class="lead">富山で外国人スタッフを採用・受け入れる企業さま向けに、手続き・制度・受け入れのコツを公的機関の情報をもとにまとめています。課題から記事を選べます。</p>'
+    )
+    more = (
+        '<p><a href="/business/column/" data-cta="column_index">コラムの一覧を見る</a></p>'
+        if compact else
+        '<p>外国人スタッフへの案内には、<a href="/partners/" data-cta="column_index_partners">紹介・リンク設置キットと配布用カード</a>も使えます。</p>'
+    )
+    cta = (
+        ""
+        if compact else
+        '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
+        '<a class="btn ghost" data-cta="column_job" href="/business/?contact=job#contact-biz">求人掲載を相談する</a>'
+        '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a>'
+        '<a class="btn ghost" data-cta="column_prep" href="/business/#plan-prep">受け入れ準備セットを見る</a>'
+        '<a class="btn ghost" data-cta="column_partners" href="/partners/">紹介キットを見る</a></div>'
+    )
+    nav = f'<nav class="chips col-topic-nav" aria-label="課題から探す">{chips}</nav>'
+    wrap = f'<div class="col-topics">{"".join(blocks)}</div>'
+    extra = (
+        '<div class="btns"><a class="btn red" data-cta="biz_columns_hearing" href="#contact-biz">無料ヒアリングを申し込む</a>'
+        '<a class="btn ghost" data-cta="biz_columns_job" href="/business/?contact=job#contact-biz">求人掲載を相談する</a></div>'
+        if compact else ""
+    )
+    return intro + nav + wrap + more + extra + cta
 
 
 def build_business_column():
@@ -2904,17 +2981,9 @@ def build_business_column():
     BIZ_COLUMNS = items
     if not items:
         return
-    lis = "".join(f'<li><a href="{p}">{esc(m["title"])}</a><br><span class="note">{esc(m.get("date", ""))}　{esc(m["description"])}</span></li>' for m, p in items)
     crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/")]
-    body = band(crumbs_html(crumbs, "ja") + '<h1>企業向けコラム：富山の外国人採用</h1>'
-                '<p class="lead">富山で外国人スタッフを採用・受け入れる企業さま向けに、手続き・制度・受け入れのコツを公的機関の情報をもとにまとめています。</p>'
-                f'<ul class="links">{lis}</ul>'
-                '<p>外国人スタッフへの案内には、<a href="/partners/" data-cta="column_index_partners">紹介・リンク設置キットと配布用カード</a>も使えます。</p>'
-                '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
-                '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a>'
-                '<a class="btn ghost" data-cta="column_prep" href="/business/#plan-prep">受け入れ準備セットを見る</a>'
-                '<a class="btn ghost" data-cta="column_partners" href="/partners/">紹介キットを見る</a></div>', narrow=True)
-    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。届出、在留カードの確認、生活の立ち上げ、定着フォロー、受け入れ準備などを公的機関の情報をもとに解説します。",
+    body = band(crumbs_html(crumbs, "ja") + biz_column_groups_html(compact=False), narrow=True)
+    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、生活の立ち上げ、定着フォロー、現場のやさしい日本語などを課題別に案内します。",
          body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs)], slim=True, alternates={"ja": "/business/column/"},
          og_image=og_for("ja", "column"))
 

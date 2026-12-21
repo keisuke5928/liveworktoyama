@@ -37,7 +37,9 @@ for (const l of LANGS) {
 }
 pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/',
   '/business/column/2026-12-21-onboarding-life-checklist-toyama/',
-  '/business/column/2026-12-21-first-month-retention-multilingual-rules/');
+  '/business/column/2026-12-21-first-month-retention-multilingual-rules/',
+  '/business/column/2026-12-21-job-posting-for-foreign-workers/',
+  '/business/column/2026-12-21-easy-japanese-safety-instructions/');
 for (const l of LANGS) pages.push(`/${l}/perks/`);
 
 const problems = [];
@@ -879,6 +881,10 @@ try {
       !await planField.isVisible()) {
     problems.push('contact form: contact=hiring and company must preselect hiring and fill the company name');
   }
+  await contactPage.goto(BASE + '/business/?contact=job#contact-biz');
+  if (await select.inputValue() !== hiringCategory || !await planField.isVisible()) {
+    problems.push('contact form: contact=job must preselect the hiring category for job-listing questions');
+  }
   await message.fill(body);
   await planField.selectOption('');
   await openDraft.click();
@@ -1011,6 +1017,25 @@ try {
     problems.push('business page: the floating hearing button must stay hidden on a wide screen');
   }
   await keyboardPage.setViewportSize({ width: 375, height: 800 });
+  await keyboardPage.goto(BASE + '/business/column/');
+  if (!await keyboardPage.locator('#topic-hire').isVisible() ||
+      !await keyboardPage.locator('#topic-pr').isVisible() ||
+      await keyboardPage.locator('.col-topic-nav a.chip').count() !== 4 ||
+      !await keyboardPage.locator('a[href="/business/column/2026-12-21-job-posting-for-foreign-workers/"]').first().isVisible() ||
+      !await keyboardPage.locator('a[href="/business/column/2026-12-21-easy-japanese-safety-instructions/"]').first().isVisible()) {
+    problems.push('business column index: topic groups and the two new articles must be visible without JavaScript');
+  }
+  await keyboardPage.locator('.col-topic-nav a[href="#topic-retain"]').press('Enter');
+  if (new URL(keyboardPage.url()).hash !== '#topic-retain' ||
+      !await keyboardPage.locator('#topic-retain').isVisible()) {
+    problems.push('business column index: topic chips must jump to the matching group');
+  }
+  await keyboardPage.goto(BASE + '/business/');
+  if (!await keyboardPage.locator('#biz-columns').isVisible() ||
+      !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-21-job-posting-for-foreign-workers/"]').isVisible() ||
+      !await keyboardPage.locator('a[data-cta="biz_columns_hearing"]').isVisible()) {
+    problems.push('business page: grouped columns and the hearing CTA must be visible without JavaScript');
+  }
   await keyboardPage.goto(BASE + '/en/news/?topic=rules');
   if (await keyboardPage.locator('[data-news-filter]').isVisible() ||
       await keyboardPage.locator('[data-news-topic]:visible').count() !== await keyboardPage.locator('[data-news-topic]').count()) {
