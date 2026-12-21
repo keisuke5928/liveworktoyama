@@ -40,7 +40,7 @@ description: 日本に住んで子どもを育てている外国人も児童手�
 ## どこで相談できる？
 1. 住んでいる市区町村の児童手当の窓口
 2. 富山県外国人ワンストップ相談センター（076-441-6330、平日、多言語）。市役所とのやりとりも手伝ってもらえます。
-3. 関連ガイド：「[引っ越しの手続き](/ja/guides/moving-procedures/)」「[母国語で相談できるところ](/ja/guides/help-in-your-language/)」
+3. 関連ガイド：「[引っ越しの手続き](/ja/guides/moving-procedures/)」「[妊娠したら・子どもが生まれたら](/ja/guides/pregnancy-and-birth/)」「[保育園と学校](/ja/guides/nursery-and-school/)」「[母国語で相談できるところ](/ja/guides/help-in-your-language/)」
 +++ links
 - [児童手当制度のご案内（こども家庭庁）](https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai/)
 - [もっと子育て応援！児童手当（こども家庭庁、2024年10月からの変更）](https://www.cfa.go.jp/policies/kokoseido/jidouteate/mottoouen)

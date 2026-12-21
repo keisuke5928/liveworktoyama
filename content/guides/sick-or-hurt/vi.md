@@ -37,6 +37,7 @@ description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: gọi
 1. Trang Medical Information Net của nhà nước giúp tìm bệnh viện, nhà thuốc theo ngôn ngữ và giờ khám ban đêm, ngày nghỉ.
 2. Nếu cần phiên dịch, Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (ngày thường, 076-441-6330) có thể giúp, kể cả gọi ba bên với bệnh viện. Nhân viên trung tâm nói được tiếng Việt.
 3. Thuốc: đưa đơn thuốc cho nhà thuốc và nói với dược sĩ về dị ứng.
+4. Đang mang thai hoặc vừa sinh con? Xem [Mang thai và sinh con](/vi/guides/pregnancy-and-birth/).
 +++ links
 - [Trung tâm cấp cứu Hội Y khoa TP. Toyama (giờ khám)](https://www.toyamashi-med.or.jp/emergency/)
 - [Trung tâm cấp cứu TP. Takaoka (giờ khám)](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)

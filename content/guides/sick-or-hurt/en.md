@@ -37,6 +37,7 @@ description: What to do if you get sick or injured in Toyama: calling an ambulan
 1. The national Medical Information Net lets you search hospitals and pharmacies by language and by night or holiday service.
 2. If you need an interpreter, the Toyama Foreign Resident Support Center can help by phone on weekdays (076-441-6330), including three-way calls with the hospital.
 3. Medicine: show your prescription at a pharmacy. Tell the pharmacist about allergies and other medicine you take.
+4. Pregnant or just had a baby? See [Pregnancy and birth](/en/guides/pregnancy-and-birth/).
 +++ links
 - [Toyama City Medical Association Emergency Center (hours)](https://www.toyamashi-med.or.jp/emergency/)
 - [Takaoka City Emergency Medical Center (hours)](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
