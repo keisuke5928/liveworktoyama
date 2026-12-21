@@ -1689,24 +1689,55 @@ CITY_JA = {"toyama_city": "富山市", "takaoka": "高岡市", "uozu": "魚津�
            "funahashi": "舟橋村", "kamiichi": "上市町", "tateyama": "立山町", "nyuzen": "入善町", "asahi": "朝日町"}
 POSTAL_RE = re.compile(r"\d{3}-\d{4}")
 DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
+_pf = C / "jobs_auto" / "postal_toyama.json"  # Japan Post: postal code -> Toyama municipality
+POSTAL_TOYAMA = json.loads(_pf.read_text(encoding="utf-8")) if _pf.exists() else {}
+
+
+def job_workplace_cities(place):
+    """Municipalities named in the Hello Work workplace address. More than one means no single site."""
+    s = re.sub(r"\s+", " ", place or "")
+    if "富山県" in s:
+        s = s[s.index("富山県"):]
+    return [name for name in CITY_JA.values() if name in s]
+
+
+def job_locality(j):
+    cities = job_workplace_cities(j.get("place"))
+    if len(cities) == 1:
+        return cities[0]
+    return CITY_JA.get(j.get("region"), "")
+
+
+def job_postal_code(j):
+    """Postal code only when Japan Post assigns it to the same municipality as the workplace."""
+    pc = j.get("postal_code") or ""
+    cities = job_workplace_cities(j.get("place"))
+    if not POSTAL_RE.fullmatch(pc) or len(cities) != 1:
+        return ""
+    return pc if cities[0] in (POSTAL_TOYAMA.get(pc) or []) else ""
 
 
 def job_street_address(j):
-    """Street part of the Hello Work workplace address. Empty when only the city is known."""
+    """Street part of one Hello Work workplace. Empty when the posting names no street, or more than one town."""
     place = re.sub(r"\s+", " ", (j.get("place") or "")).strip()
-    if not place:
+    cities = job_workplace_cities(place)
+    if len(cities) != 1 or not place:
         return ""
-    s = place[len("富山県"):] if place.startswith("富山県") else place
-    city = CITY_JA.get(j.get("region"), "")
-    if city and city in s:
-        s = s.split(city, 1)[1]
-    return s.strip(" 　")
+    if "富山県" in place:
+        place = place[place.index("富山県") + len("富山県"):]
+    city = cities[0]
+    if city in place:
+        place = place.split(city, 1)[1]
+    place = re.split(r"又は|または|及び", place)[0]
+    place = re.split(r"[（(＜<：:]", place)[0]
+    place = place.strip(" 　・）)「」、")
+    return place
 
 
 def job_place_text(j):
     parts = []
-    pc = j.get("postal_code") or ""
-    if POSTAL_RE.fullmatch(pc):
+    pc = job_postal_code(j)
+    if pc:
         parts.append("〒" + pc)
     if j.get("place"):
         parts.append(j["place"])
@@ -1742,7 +1773,7 @@ def job_posting_ld(j, lang):
         "datePosted": j.get("published") or j["checked"],
         "employmentType": EMP_SCHEMA.get(j["employment"], "OTHER"),
         "hiringOrganization": {"@type": "Organization", "name": j["employer_ja"]},
-        "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": CITY_JA.get(j["region"], ""),
+        "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": job_locality(j),
                                                       "addressRegion": "富山県", "addressCountry": "JP"}},
         "directApply": False,
         "url": BASE + job_path(j, lang),
@@ -1751,8 +1782,8 @@ def job_posting_ld(j, lang):
     street = job_street_address(j)
     if street:
         addr["streetAddress"] = street
-    pc = j.get("postal_code") or ""
-    if POSTAL_RE.fullmatch(pc):
+    pc = job_postal_code(j)
+    if pc:
         addr["postalCode"] = pc
     if j.get("hellowork_no"):
         ld["identifier"] = {"@type": "PropertyValue", "name": "ハローワーク求人番号", "value": j["hellowork_no"]}

@@ -17,6 +17,8 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
+_postal_file = ROOT / "content" / "jobs_auto" / "postal_toyama.json"
+POSTAL_TOYAMA = json.loads(_postal_file.read_text(encoding="utf-8")) if _postal_file.exists() else {}
 LANGS = json.loads((ROOT / "content/site.json").read_text())["langs"]
 problems = []
 SAFE_SCHEMES = {"http", "https", "mailto", "tel", "fb-messenger", "viber"}  # the last two: app share links (share_block)
@@ -77,6 +79,8 @@ for f, s in pages.items():
             pc = addr.get("postalCode")
             if pc is not None and not re.fullmatch(r"\d{3}-\d{4}", str(pc)):
                 problems.append(f"{rel}: JobPosting postalCode is not a Japanese code ({pc})")
+            elif pc and POSTAL_TOYAMA and str(pc) not in POSTAL_TOYAMA:
+                problems.append(f"{rel}: JobPosting postalCode {pc} is not a Toyama code in postal_toyama.json")
             street = addr.get("streetAddress")
             if street is not None and not str(street).strip():
                 problems.append(f"{rel}: JobPosting streetAddress is empty")
