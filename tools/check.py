@@ -460,9 +460,20 @@ if reels_dir.exists():
                 problems.append(f"reels/{f.name}: missing '{key}'")
         if cfg.get("ai") is not True:
             problems.append(f"reels/{f.name}: ai must be true for fal.ai background clips")
+        if slug and cfg.get("video") != f"_reels/fal/{slug}.mp4":
+            problems.append(f"reels/{f.name}: video must be _reels/fal/{slug}.mp4")
+        prompt = str(cfg.get("prompt") or "")
+        prompt_l = prompt.lower()
+        if slug in ("pension-lump-sum", "moving-out"):
+            if "no people" not in prompt_l:
+                problems.append(f"reels/{f.name}: AI prompt must say no people")
+            if "no readable" not in prompt_l and "no text" not in prompt_l:
+                problems.append(f"reels/{f.name}: AI prompt must say no readable writing or no text")
         hook = cfg.get("hook")
         if not isinstance(hook, list) or not (1 <= len(hook) <= 2) or not all(isinstance(x, str) and x.strip() for x in hook):
             problems.append(f"reels/{f.name}: hook must be 1 or 2 non-empty lines")
+        elif any(len(x) > 28 for x in hook):
+            problems.append(f"reels/{f.name}: each hook line must be 28 characters or fewer")
         points = cfg.get("points")
         if not isinstance(points, list) or len(points) != 3:
             problems.append(f"reels/{f.name}: points must be 3 items")
@@ -470,6 +481,12 @@ if reels_dir.exists():
             for i, p in enumerate(points, 1):
                 if not isinstance(p, dict) or not str(p.get("en") or "").strip() or not str(p.get("easy") or "").strip():
                     problems.append(f"reels/{f.name}: point {i} needs en and easy")
+                elif len(str(p.get("en"))) > 110:
+                    problems.append(f"reels/{f.name}: point {i} en is too long for the reel card")
+
+for slug in ("pension-lump-sum", "moving-out"):
+    if not (ROOT / "content" / "reels" / f"{slug}.json").exists():
+        problems.append(f"reels/{slug}.json: missing")
 
 # news and guide pages: share, follow and next-help CTAs
 for lang in LANGS:
@@ -498,6 +515,38 @@ for lang in LANGS:
                 problems.append(f"{rel}: missing {need}")
         if 'id="h-share"' in html and "Share this guide" not in html and lang == "en":
             problems.append(f"{rel}: guide share heading must say Share this guide")
+
+# first-visit paths from SNS and poster QR: language chips and this season's guides
+import datetime
+from zoneinfo import ZoneInfo
+_month = datetime.datetime.now(ZoneInfo("Asia/Tokyo")).month
+if _month in (12, 1, 2):
+    _now = ["heavy-snow-trains-buses-roads", "driving-in-snow", "tet-2027-in-toyama",
+            "passport-renewal-loss", "moving-out", "pension-lump-sum"]
+elif _month in (3, 4):
+    _now = ["moving-out", "moving-procedures", "pension-lump-sum", "tax-return",
+            "passport-renewal-loss", "garbage-sorting"]
+else:
+    _now = []
+for lang in LANGS:
+    home = SITE / lang / "index.html"
+    guides = SITE / lang / "guides" / "index.html"
+    if home.exists():
+        html = home.read_text(encoding="utf-8")
+        for need in ('data-cta="home_lang_vi"', 'data-cta="home_guides_list"', 'class="now-guides"'):
+            if need not in html:
+                problems.append(f"{lang}/index.html: missing {need}")
+        for slug in _now:
+            if f'href="/{lang}/guides/{slug}/"' not in html or f'data-cta="home_now_{slug.replace("-", "_")}"' not in html:
+                problems.append(f"{lang}/index.html: missing now-guide {slug}")
+    if guides.exists():
+        html = guides.read_text(encoding="utf-8")
+        for need in ('data-cta="guides_lang_vi"', 'class="now-guides"', 'data-cta="guides_search"'):
+            if need not in html:
+                problems.append(f"{lang}/guides/index.html: missing {need}")
+        for slug in _now:
+            if f'data-cta="guides_now_{slug.replace("-", "_")}"' not in html:
+                problems.append(f"{lang}/guides/index.html: missing now-guide {slug}")
 
 if problems:
     print("\n".join(problems))

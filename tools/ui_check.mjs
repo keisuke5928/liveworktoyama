@@ -32,7 +32,7 @@ const pages = [];
 for (const l of LANGS) {
   pages.push(`/${l}/`, `/${l}/news/`, `/${l}/guides/`, `/${l}/jobs/`, `/${l}/jobs/search/`, `/${l}/search/`, `/${l}/students/`, `/${l}/employers/`);
   const n = pick(`${l}/news`); if (n) pages.push(`/${l}/news/${n}/`);
-  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'nursery-and-school', 'pregnancy-and-birth']) pages.push(`/${l}/guides/${g}/`);
+  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'pension-lump-sum', 'moving-out', 'nursery-and-school', 'pregnancy-and-birth']) pages.push(`/${l}/guides/${g}/`);
   pages.push(`/${l}/towns/toyama-city/`);
 }
 pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/',
@@ -1133,10 +1133,19 @@ try {
     getComputedStyle(jobs).backgroundColor !== getComputedStyle(help).backgroundColor &&
     document.querySelector('.hero-map').getBoundingClientRect().top >= document.querySelector('.hfind').getBoundingClientRect().bottom);
   if (!hierarchy) problems.push('mobile homepage: jobs and help buttons need distinct styles, and the map must come after the job search');
+  if (!await keyboardPage.locator('a[data-cta="home_lang_vi"]').isVisible() ||
+      await keyboardPage.locator('.now-guides a.chip').count() < 4) {
+    problems.push('mobile homepage: first-visit language and now-guide links must be visible');
+  }
   await Promise.all([
     keyboardPage.waitForURL(url => url.pathname === '/ja/help/', { timeout: 5000 }),
     actions.last().press('Enter'),
   ]);
+  await keyboardPage.goto(BASE + '/ja/guides/');
+  if (!await keyboardPage.locator('a[data-cta="guides_lang_vi"]').isVisible() ||
+      await keyboardPage.locator('.now-guides a.chip').count() < 4) {
+    problems.push('guides list: language and now-guide links must be visible');
+  }
   await keyboardPage.goto(BASE + '/ja/');
   const menu = keyboardPage.locator('details.mobile-nav');
   await menu.locator('summary').press('Enter');
