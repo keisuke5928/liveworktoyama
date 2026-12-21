@@ -243,6 +243,27 @@ for f, text in pages.items():
         if 'class="spon-label"' not in block or 'rel="sponsored noopener"' not in block:
             problems.append(f"{f.relative_to(SITE)}: perk without a PR label or rel=sponsored")
 
+# business contact and employer B2B entry (no personal data is posted to this site)
+biz_page = SITE / "business" / "index.html"
+if biz_page.exists():
+    biz = biz_page.read_text(encoding="utf-8")
+    for need in ('id="contact-biz"', 'data-contact-form', 'data-copy-email', 'id="bizfloat"',
+                 'data-cta="biz_draft"', 'data-cta="biz_copy"', 'data-cta="biz_copy_email"',
+                 'data-cta="biz_plans_cta"', 'data-cta="biz_float"', 'data-contact-entry="hiring"'):
+        if need not in biz:
+            problems.append(f"business/index.html: missing {need}")
+    if 'action=' in biz.split('data-contact-form', 1)[-1][:800]:
+        problems.append("business/index.html: the contact form must not post personal data to this site")
+for f, text in pages.items():
+    rel = f.relative_to(SITE).as_posix()
+    if "/employers/" in rel and 'class="card bizcta"' in text:
+        if 'data-cta="employer_biz"' not in text or "contact=hiring" not in text or "#contact-biz" not in text:
+            problems.append(f"{rel}: employer CTA must open /business/?contact=hiring#contact-biz")
+        if 'data-cta="employer_mail"' not in text:
+            problems.append(f"{rel}: employer CTA must keep a direct email link")
+        if "ONE NEXUS" in text or "ワンネクサス" in text:
+            problems.append(f"{rel}: must not mention the partner before a licence number is issued")
+
 # homepage titles: site name once; /my/ has Organization + BreadcrumbList
 for lang in LANGS:
     home = SITE / lang / "index.html"

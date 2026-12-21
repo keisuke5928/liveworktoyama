@@ -118,7 +118,7 @@ crumb: 企業のみなさまへ
       </li>
     </ul>
     <p class="note">表示の料金はすべて税抜です。ご請求時に消費税を加算します。広告費は実費のため、貴社から広告媒体へ直接お支払いいただきます。</p>
-    <div class="btns"><a class="btn" href="#contact-biz" data-contact-plan="">プランについて相談する</a></div>
+    <div class="btns"><a class="btn red" href="#contact-biz" data-cta="biz_plans_cta">無料ヒアリング（30分）を申し込む</a><a class="btn ghost" href="#contact-biz" data-contact-plan="">プランについて相談する</a></div>
 </div></section>
 <div class="band"><div class="wrap">
     <div class="card" id="ads-perks" style="margin-bottom:18px"><h2>富山で暮らす外国人に、お店やサービスを届けたい事業者さまへ</h2><p>生活ガイド・ニュースの下の広告枠と、5つの言葉で読める「割引・特典」のページに掲載できます。携帯電話、送金、保険、住まい、お店など、富山で暮らす外国人の役に立つものを載せます。</p><ul><li>掲載するものには必ず「広告」または「PR」と、広告主の名前を表示します</li><li>読者はリンクから貴社のページへ直接移動します。当サイトは読者の個人情報を集めません</li><li>人材紹介・人材派遣・在留資格の手続きの広告はお受けしていません</li></ul><div class="btns"><a class="btn sm" data-cta="biz_perks_mail" href="mailto:info@liveworktoyama.com?subject=%E3%80%90Live%20%26%20Work%20Toyama%E3%80%91%E5%BA%83%E5%91%8A%E3%83%BB%E7%89%B9%E5%85%B8%E3%81%AE%E6%8E%B2%E8%BC%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">広告・特典の掲載をメールで相談する</a><a class="btn sm ghost" data-cta="biz_perks_page" href="/ja/perks/">割引・特典のページを見る</a></div></div>
@@ -158,11 +158,11 @@ crumb: 企業のみなさまへ
     <div class="card" id="contact-biz" tabindex="-1">
       <h2>お問い合わせ・無料ヒアリングのお申し込み</h2>
       <form class="sform contact-form" data-contact-form aria-describedby="contact-instructions" hidden>
-        <p class="note" id="contact-instructions">入力した内容からメールの下書きを作ります。メールアプリで開くか、件名と本文をコピーしてウェブメールで送信できます。</p>
+        <p class="note" id="contact-instructions">このボタンではまだ送信されません。入力内容からメールの下書きを作ります。<b>メールアプリが開いたら、送信を押してください。</b>メールアプリがない場合は、件名と本文をコピーするか、下のメールアドレスをコピーしてウェブメールから送ってください。</p>
         <label>お問い合わせの種類（必須）
           <select data-contact-type required>
             <option value="">選択してください</option>
-            <option data-contact-hiring>外国人材の採用・受け入れの相談</option>
+            <option data-contact-hiring data-contact-entry="hiring" selected>外国人材の採用・受け入れの相談</option>
             <option data-contact-entry="partners">学校・自治体との連携の相談</option>
             <option data-contact-entry="correction">掲載内容の修正・削除</option>
             <option data-contact-entry="feedback">サイトへのご意見・その他</option>
@@ -179,7 +179,7 @@ crumb: 企業のみなさまへ
             <option value="interp">通訳</option>
           </select>
         </label>
-        <label>企業・団体名（任意）<input type="text" autocomplete="organization" maxlength="100"></label>
+        <label>企業・団体名（任意）<input type="text" data-contact-org autocomplete="organization" maxlength="100"></label>
         <div class="contact-message">
           <label for="contact-message">お問い合わせ内容（必須）</label>
           <p class="note" id="contact-message-help">採用のご相談には、分かる範囲で職種・人数・時期をお書きください。すでに公開中の求人があれば、URLも添えられます。掲載内容の修正は対象ページのURLを添えてください。500文字まで入力できます。</p>
@@ -187,15 +187,20 @@ crumb: 企業のみなさまへ
         </div>
         <div>
           <div class="btns">
-            <button class="btn" type="submit">メールの下書きを開く</button>
-            <button class="btn ghost" type="submit" value="copy">ウェブメール用にコピー</button>
+            <button class="btn" type="submit" data-cta="biz_draft">メールアプリで下書きを開く</button>
+            <button class="btn ghost" type="submit" value="copy" data-cta="biz_copy">件名と本文をコピー</button>
           </div>
           <p class="note" role="status"></p>
         </div>
         <label data-contact-copy hidden>コピー用の件名と本文<textarea readonly rows="5"></textarea></label>
       </form>
-      <p class="note">直接メールを送る場合は <a data-cta="biz_mail" data-contact-email href="mailto:info@liveworktoyama.com?subject=%E3%80%90Live%20%26%20Work%20Toyama%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">info@liveworktoyama.com</a> までご連絡ください。無料ヒアリングの日程は返信でご案内します。</p>
+      <div class="contact-direct">
+        <p class="note">直接メールを送る場合は <a data-cta="biz_mail" data-contact-email href="mailto:info@liveworktoyama.com?subject=%E3%80%90Live%20%26%20Work%20Toyama%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">info@liveworktoyama.com</a> までご連絡ください。無料ヒアリングの日程は返信でご案内します。</p>
+        <div class="btns"><button class="btn sm ghost" type="button" data-copy-email data-cta="biz_copy_email" hidden>メールアドレスをコピー</button></div>
+        <p class="note" data-copy-email-status role="status"></p>
+      </div>
       <p class="note">求職者の方からの応募はお受けしていません。各求人の元のページからご応募ください。</p>
       <p class="note">「おいよ」は富山の東部などで使われてきた、相手の話に「そうそう、そうなんだよ」と共感する言葉です。外国人材と企業、地域が「おいよ」と頷き合える関係をつくりたいと考えています。</p>
     </div>
 </div></div>
+<a id="bizfloat" class="btn red jfloat" href="#contact-biz" data-cta="biz_float">無料ヒアリング（30分）</a>

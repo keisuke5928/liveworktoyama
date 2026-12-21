@@ -5,7 +5,7 @@
     var a = e.target.closest && e.target.closest('a[data-lang]');
     if (a) { try { localStorage.setItem(KEY, a.getAttribute('data-lang')); } catch (_) {} }
     // Count clicks to the original job pages (company recruitment page or job site). No personal data.
-    var cta = e.target.closest && e.target.closest('a[data-cta]');
+    var cta = e.target.closest && e.target.closest('[data-cta]');
     if (cta && typeof window.gtag === 'function') {
       window.gtag('event', 'cta_click', { cta: cta.getAttribute('data-cta'), transport_type: 'beacon' });
     }
@@ -106,17 +106,20 @@
     var hiringType = contactType.querySelector('[data-contact-hiring]').value;
     var planField = contact.querySelector('[data-contact-plan-field]');
     var planSelect = contact.querySelector('[data-contact-plan-select]');
-    var organization = contact.querySelector('input');
+    var organization = contact.querySelector('[data-contact-org]') || contact.querySelector('input');
     var message = contact.querySelector('#contact-message');
     var contactStatus = contact.querySelector('[role="status"]');
     var copyField = contact.querySelector('[data-contact-copy]');
     var copyText = copyField.querySelector('textarea');
     var contactEmail = document.querySelector('[data-contact-email]');
-    var entryType = new URL(location.href).searchParams.get('contact');
+    var params = new URL(location.href).searchParams;
+    var entryType = params.get('contact') || 'hiring';
     var entryOption = Array.from(contactType.options).find(function (option) {
       return option.dataset.contactEntry === entryType;
     });
-    if (entryOption && !contactType.value) contactType.value = entryOption.value;
+    if (entryOption) contactType.value = entryOption.value;
+    var company = (params.get('company') || '').replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, 100);
+    if (company && organization && !organization.value) organization.value = company;
     function clearDraftOutput() {
       contactStatus.textContent = '';
       copyField.hidden = true;
@@ -156,13 +159,13 @@
         var draft = '件名：' + subject + '\n\n' + body;
         try {
           await navigator.clipboard.writeText(draft);
-          contactStatus.textContent = '件名と本文をコピーしました。';
+          contactStatus.textContent = '件名と本文をコピーしました。ウェブメールに貼り付けて送信してください。';
         } catch (_) {
           copyText.value = draft;
           copyField.hidden = false;
           copyText.focus();
           copyText.select();
-          contactStatus.textContent = '選択した件名と本文をコピーしてください。';
+          contactStatus.textContent = '選択した件名と本文をコピーして、ウェブメールから送信してください。';
         }
         return;
       }
@@ -172,8 +175,49 @@
       url.search = query.toString().replace(/\+/g, '%20');
       mail.href = url.href;
       mail.click();
+      contactStatus.textContent = 'メールアプリが開いたら、送信を押してください。開かない場合は、件名と本文をコピーするか、メールアドレスをコピーしてウェブメールから送ってください。';
     });
     contact.hidden = false;
+    var copyEmailBtn = document.querySelector('[data-copy-email]');
+    var copyEmailStatus = document.querySelector('[data-copy-email-status]');
+    if (copyEmailBtn && contactEmail) {
+      copyEmailBtn.hidden = false;
+      copyEmailBtn.addEventListener('click', async function () {
+        var email = 'info@liveworktoyama.com';
+        if (copyEmailStatus) copyEmailStatus.textContent = '';
+        try {
+          await navigator.clipboard.writeText(email);
+          if (copyEmailStatus) copyEmailStatus.textContent = 'メールアドレスをコピーしました。ウェブメールに貼り付けて送信してください。';
+        } catch (_) {
+          var range = document.createRange();
+          range.selectNodeContents(contactEmail);
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+          if (copyEmailStatus) copyEmailStatus.textContent = 'コピーできませんでした。選択したメールアドレスをコピーして、ウェブメールから送ってください。';
+        }
+      });
+    }
+    var bizFloat = document.getElementById('bizfloat');
+    var contactCard = document.getElementById('contact-biz');
+    if (bizFloat && contactCard) {
+      function setBizFloat(inView) { bizFloat.hidden = !!inView; }
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          setBizFloat(entries[0].isIntersecting);
+        }, { threshold: 0.2 }).observe(contactCard);
+      } else {
+        function updateBizFloat() {
+          var box = contactCard.getBoundingClientRect();
+          setBizFloat(box.top < innerHeight && box.bottom > 80);
+        }
+        window.addEventListener('scroll', updateBizFloat, { passive: true });
+        updateBizFloat();
+      }
+      bizFloat.addEventListener('click', function () {
+        contactCard.focus({ preventScroll: true });
+      });
+    }
   }
   // 2026-12-18: events for shares, language changes, card downloads and job detail links (no personal data)
   var touch = window.matchMedia && matchMedia('(pointer: coarse)').matches;

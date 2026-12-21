@@ -255,7 +255,7 @@
    3. 将来：Oiyo Home（住まい）、受け入れキット、定着支援
 2. 見る数字（週次の見直しで毎週見る）
    1. /business/ の閲覧数、企業ページ（/<言語>/employers/）の閲覧数
-   2. GA4 の cta_click（data-cta：biz_hero・biz_mail・employer_mail・employer_biz・jobs_biz・employer_paid・biz_paid）の数
+   2. GA4 の cta_click（data-cta：biz_hero・biz_mail・biz_draft・biz_copy・biz_copy_email・biz_plans_cta・biz_float・employer_mail・employer_biz・employer_plans・jobs_biz・employer_paid・biz_paid）の数。会社名・入力内容は送らない
    3. apply_click（求人の応募ボタン）の数。読者の役に立っていることの実績として企業向けに示す
 3. 自動で行ってよい改善（12章3の範囲）：企業ページ・求人ページから企業向けページへの導線、企業向けページの見せ方（数字、事例、よくある質問の追加）、問い合わせボタンの文言と位置。読者（外国人）向けの使いやすさを下げない範囲で行う
 4. 以前は許可が必要としていたもの（12章4）。2026-12-06 オーナー指示で、収益化のための変更は確認なしで進めてよい（8章4）。広告・アフィリエイトの導入はオーナーのアカウント登録が要るので準備まで進めて報告する：料金・サービス内容の変更、新しい有料プラン、広告（Google AdSense など）やアフィリエイトの導入、企業への営業メールの送信

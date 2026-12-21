@@ -171,6 +171,9 @@ details.lang .short{display:none}
 .contact-message{display:grid;gap:6px}
 .contact-form textarea{padding:8px 12px;resize:vertical}
 .contact-form input,.contact-form textarea,.contact-form select{font-size:16px}
+.contact-direct .btns{margin-top:10px}
+.biz-page{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+@media(min-width:900px){.biz-page{padding-bottom:0}}
 .content-search [data-search-example]{cursor:pointer;font:inherit;font-size:14px;text-align:start}
 .content-search input[type=search]{font-size:16px}
 .sform .content-type{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:12px;cursor:pointer}

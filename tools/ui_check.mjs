@@ -720,9 +720,13 @@ try {
   });
   await contactPage.goto(BASE + '/business/#contact-biz');
   const form = contactPage.locator('#contact-biz form');
-  const openDraft = form.getByRole('button', { name: 'メールの下書きを開く' });
+  const openDraft = form.getByRole('button', { name: 'メールアプリで下書きを開く' });
   const select = form.getByLabel('お問い合わせの種類（必須）');
   const message = form.locator('#contact-message');
+  const hiringCategory = '外国人材の採用・受け入れの相談';
+  if (await select.inputValue() !== hiringCategory) {
+    problems.push('contact form: hiring must be the default category when no query is given');
+  }
   await openDraft.click();
   if (await form.evaluate(element => element.checkValidity()) ||
       await contactPage.evaluate(() => window.contactDraft)) {
@@ -741,14 +745,16 @@ try {
       new URL(contactPage.url()).search) {
     problems.push('contact form: email draft must encode the selected category and the original message');
   }
-  await form.getByRole('button', { name: 'ウェブメール用にコピー' }).click();
+  if (!await form.locator('[role="status"]').textContent().then(text => text.includes('送信を押してください'))) {
+    problems.push('contact form: opening a draft must tell the user to press send in the mail app');
+  }
+  await form.getByRole('button', { name: '件名と本文をコピー' }).click();
   const copy = form.getByLabel('コピー用の件名と本文');
   if (!await copy.isVisible() || !(await copy.inputValue()).endsWith(body) ||
       !await copy.evaluate(field => document.activeElement === field && field.selectionEnd === field.value.length)) {
     problems.push('contact form: users must be able to copy the draft manually when clipboard access fails');
   }
   const planField = form.getByLabel('相談したいプラン（任意）');
-  const hiringCategory = '外国人材の採用・受け入れの相談';
   const planLinks = [
     ['このプランについて相談する', 'trial'],
     ['お試しプランを相談する', 'trial'],
@@ -769,10 +775,21 @@ try {
       !planDraft.searchParams.get('body').includes(planLine + '\r\n\r\n')) {
     problems.push('contact form: the mail draft must carry the selected plan');
   }
-  await form.getByRole('button', { name: 'ウェブメール用にコピー' }).click();
+  await form.getByRole('button', { name: '件名と本文をコピー' }).click();
   if (!(await copy.inputValue()).includes(planLine + '\n\n')) {
     problems.push('contact form: the webmail copy must carry the selected plan');
   }
+  await contactPage.getByRole('button', { name: 'メールアドレスをコピー' }).click();
+  if (!await contactPage.locator('[data-copy-email-status]').textContent().then(text => text.includes('コピー'))) {
+    problems.push('contact form: users must be able to copy the email address when clipboard access fails');
+  }
+  await contactPage.goto(BASE + '/business/?contact=hiring&company=' + encodeURIComponent('テスト株式会社') + '#contact-biz');
+  if (await select.inputValue() !== hiringCategory ||
+      await form.getByLabel('企業・団体名（任意）').inputValue() !== 'テスト株式会社' ||
+      !await planField.isVisible()) {
+    problems.push('contact form: contact=hiring and company must preselect hiring and fill the company name');
+  }
+  await message.fill(body);
   await planField.selectOption('');
   await openDraft.click();
   const optionalDraft = new URL(await contactPage.evaluate(() => window.contactDraft));
@@ -806,6 +823,44 @@ try {
   problems.push(`contact form: ${error.message}`);
 } finally {
   await contactPage.close();
+}
+
+const employerCtaPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+try {
+  const employerRoot = path.join(ROOT, 'ja', 'employers');
+  const employerSlug = fs.readdirSync(employerRoot).find(name =>
+    fs.existsSync(path.join(employerRoot, name, 'index.html')) &&
+    fs.readFileSync(path.join(employerRoot, name, 'index.html'), 'utf8').includes('class="card bizcta"'));
+  if (!employerSlug) {
+    problems.push('employer CTA: no company page with the hiring contact box was found');
+  } else {
+    for (const lang of LANGS) {
+      await employerCtaPage.goto(BASE + `/${lang}/employers/${employerSlug}/`);
+      const box = employerCtaPage.locator('aside.bizcta');
+      const primary = box.locator('a[data-cta="employer_biz"]');
+      const mail = box.locator('a[data-cta="employer_mail"]');
+      const href = await primary.getAttribute('href');
+      const target = href ? new URL(href, BASE) : null;
+      if (!await box.isVisible() || !target || target.pathname !== '/business/' ||
+          target.searchParams.get('contact') !== 'hiring' || !target.searchParams.get('company') ||
+          target.hash !== '#contact-biz' ||
+          !(await mail.getAttribute('href') || '').startsWith('mailto:info@liveworktoyama.com')) {
+        problems.push(`employer CTA ${lang}: company pages must lead to the business contact form, with email as a secondary link`);
+      }
+    }
+    await employerCtaPage.goto(BASE + `/ja/employers/${employerSlug}/`);
+    await employerCtaPage.locator('aside.bizcta a[data-cta="employer_biz"]').click();
+    await employerCtaPage.locator('#contact-biz form').waitFor();
+    const company = new URL(employerCtaPage.url()).searchParams.get('company');
+    if (await employerCtaPage.locator('[data-contact-type]').inputValue() !== '外国人材の採用・受け入れの相談' ||
+        await employerCtaPage.locator('[data-contact-org]').inputValue() !== company) {
+      problems.push('employer CTA: the business form must keep the hiring category and the company name from the company page');
+    }
+  }
+} catch (error) {
+  problems.push(`employer CTA: ${error.message}`);
+} finally {
+  await employerCtaPage.close();
 }
 
 const keyboardPage = await b.newPage({ viewport: { width: 375, height: 800 }, javaScriptEnabled: false });
@@ -855,6 +910,15 @@ try {
       !await keyboardPage.locator('#contact-biz a[href^="mailto:info@liveworktoyama.com"]').isVisible()) {
     problems.push('contact form: the email address must remain available without JavaScript');
   }
+  if (!await keyboardPage.locator('#business-plans a[data-cta="biz_plans_cta"]').isVisible() ||
+      !await keyboardPage.locator('#bizfloat').isVisible()) {
+    problems.push('business page: the plans CTA and the mobile hearing button must remain available without JavaScript');
+  }
+  await keyboardPage.setViewportSize({ width: 1280, height: 800 });
+  if (await keyboardPage.locator('#bizfloat').isVisible()) {
+    problems.push('business page: the floating hearing button must stay hidden on a wide screen');
+  }
+  await keyboardPage.setViewportSize({ width: 375, height: 800 });
   await keyboardPage.goto(BASE + '/en/news/?topic=rules');
   if (await keyboardPage.locator('[data-news-filter]').isVisible() ||
       await keyboardPage.locator('[data-news-topic]:visible').count() !== await keyboardPage.locator('[data-news-topic]').count()) {
