@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Screenshots of the top page for reviewing design changes in a pull request (2026-12-20).
 // Run after `python3 build.py`:  node tools/screenshot_home.mjs [out-dir]
-// Saves phone (390px) and desktop (1366px) shots of /ja/ and /en/, first screen and full page, light and dark.
+// Saves phone (390px, 375px), desktop (1366px) and wide (1920px) shots of /ja/ and /en/, first screen and full page, light and dark.
 // It checks nothing; ui_check.mjs does the checks. In CI the pictures are kept as a workflow artifact on pull requests.
 // With --log, the first-screen shots are also printed to the log as base64 JPEG (for reviewers who cannot download artifacts).
 import { createRequire } from 'node:module';
@@ -27,11 +27,11 @@ const srv = http.createServer((req, res) => {
 const BASE = `http://localhost:${srv.address().port}`;
 fs.mkdirSync(OUT, { recursive: true });
 const b = await chromium.launch();
-for (const [name, width, height] of [['phone', 390, 844], ['phone-se', 375, 667], ['desktop', 1366, 860]]) {
+for (const [name, width, height] of [['phone', 390, 844], ['phone-se', 375, 667], ['desktop', 1366, 860], ['wide', 1920, 1000]]) {
   for (const scheme of ['light', 'dark']) {
     const p = await b.newPage({ viewport: { width, height }, colorScheme: scheme, deviceScaleFactor: 1 });
     for (const lang of ['ja', 'en']) {
-      if (name === 'phone-se' && (lang === 'en' || scheme === 'dark')) continue;
+      if ((name === 'phone-se' || name === 'wide') && (lang === 'en' || scheme === 'dark')) continue;
       await p.goto(`${BASE}/${lang}/`, { waitUntil: 'networkidle' });
       await p.screenshot({ path: path.join(OUT, `${lang}-${name}-${scheme}.png`) });
       if (LOG) {
