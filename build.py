@@ -565,9 +565,45 @@ def footer(lang):
     )
 
 
-def head(lang, title, desc, path, alternates, og_image=None, og_type="website", jsonld=(), xdefault=None, extra="", analytics=True):
+SHARE_TITLE_MAX = 110
+SHARE_DESC_MAX = 200
+
+
+def strip_site_suffix(title):
+    suffix = " | " + SITE["name"]
+    text = str(title or "").strip()
+    return text[: -len(suffix)].strip() if text.endswith(suffix) else text
+
+
+def share_clip(text, limit):
+    """Keep SNS titles and descriptions readable. Prefer a full sentence, then a word boundary."""
+    s = " ".join(str(text or "").split())
+    if len(s) <= limit:
+        return s
+    window = s[:limit]
+    for sep in ("。", ". ", "? ", "？", "! ", "！"):
+        i = window.rfind(sep)
+        if i >= max(24, int(limit * 0.45)):
+            piece = window[: i + len(sep)].strip()
+            if piece:
+                return piece
+    i = window.rfind(" ")
+    if i >= max(24, int(limit * 0.45)):
+        return window[:i].rstrip(" ,;:・、") + "…"
+    return window.rstrip(" ,;:・、") + "…"
+
+
+def share_copy(title, desc, og_title=None, og_desc=None):
+    return (
+        share_clip(og_title or strip_site_suffix(title), SHARE_TITLE_MAX),
+        share_clip(og_desc or desc, SHARE_DESC_MAX),
+    )
+
+
+def head(lang, title, desc, path, alternates, og_image=None, og_type="website", jsonld=(), xdefault=None, extra="", analytics=True, og_title=None, og_desc=None):
     html_lang = UI[lang]["html_lang"]
     url = BASE + path
+    share_title, share_desc = share_copy(title, desc, og_title, og_desc)
     lines = [
         "<!DOCTYPE html>",
         f'<html lang="{html_lang}"{" class=\"easy\"" if lang == "easy" else ""}>',
@@ -592,10 +628,11 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
     lines += [
         f'<meta property="og:site_name" content="{esc(SITE["name"])}">',
         f'<meta property="og:type" content="{og_type}">',
-        f'<meta property="og:title" content="{esc(title)}">',
-        f'<meta property="og:description" content="{esc(desc)}">',
+        f'<meta property="og:title" content="{esc(share_title)}">',
+        f'<meta property="og:description" content="{esc(share_desc)}">',
         f'<meta property="og:url" content="{url}">',
         f'<meta property="og:image" content="{img}">',
+        f'<meta property="og:image:alt" content="{esc(share_title)}">',
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
         f'<meta property="og:locale" content="{UI[lang]["og_locale"]}">',
@@ -605,6 +642,9 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
             lines.append(f'<meta property="og:locale:alternate" content="{UI[l]["og_locale"]}">')
     lines += [
         '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{esc(share_title)}">',
+        f'<meta name="twitter:description" content="{esc(share_desc)}">',
+        f'<meta name="twitter:image" content="{img}">',
         '<meta name="theme-color" content="#00255f">',
         '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
         '<link rel="apple-touch-icon" href="/img/logo.png">',
@@ -674,10 +714,12 @@ def write(path, content):
 
 
 def page(lang, path, title, desc, body, *, section=None, alternates=None, og_image=None, og_type="website",
-         jsonld=(), slim=True, ja_only=False, xdefault=None, lastmod=None, sitemap=True, banner=None, extra=""):
+         jsonld=(), slim=True, ja_only=False, xdefault=None, lastmod=None, sitemap=True, banner=None, extra="",
+         og_title=None, og_desc=None):
     alternates = alternates or {lang: path}
     full_title = title if title.endswith(SITE["name"]) else f"{title} | {SITE['name']}"
-    doc = head(lang, full_title, desc, path, alternates, og_image, og_type, jsonld, xdefault, extra=extra)
+    doc = head(lang, full_title, desc, path, alternates, og_image, og_type, jsonld, xdefault, extra=extra,
+               og_title=og_title or title, og_desc=og_desc)
     body_tag = '<body class="home-page">' if section == "home" else ('<body class="biz-page">' if path == "/business/" else "<body>")
     doc += body_tag + "\n" + header(lang, section, alternates, ja_only)
     doc += (banner or scene(lang if not ja_only else "ja", slim)) + "\n"
@@ -1022,7 +1064,8 @@ def build_home(lang):
          "description": t(lang, "home_desc"), "publisher": {"@id": BASE + "/#org"}},
     ]
     page(lang, path, t(lang, "tagline_short"), t(lang, "home_desc"), body, section="home",
-         alternates={**alts(lambda l: f"/{l}/"), "my": "/my/"}, jsonld=ld, slim=True, xdefault="/", banner="<!-- hero -->", og_image=og_for(lang, "home"))
+         alternates={**alts(lambda l: f"/{l}/"), "my": "/my/"}, jsonld=ld, slim=True, xdefault="/", banner="<!-- hero -->", og_image=og_for(lang, "home"),
+         og_desc=UI[lang].get("home_og_desc") or t(lang, "home_desc"))
 
 
 def build_news_list(lang):
@@ -1456,7 +1499,8 @@ def build_guide(g, lang):
         })
     page(lang, path, title, d["description"], body, section="guides",
          alternates={l: f"/{l}/guides/{g['slug']}/" for l in g["lang"]}, og_image=og_for(lang, "guide-" + g["slug"]) or "/img/og-guides.png", og_type="article",
-         jsonld=ld, lastmod=g["checked"] if len(g["checked"]) > 7 else None)
+         jsonld=ld, lastmod=g["checked"] if len(g["checked"]) > 7 else None,
+         og_title=d.get("og_title") or title, og_desc=d.get("og_description") or d["description"])
 
 
 # ---------------------------------------------------------------- help ("困ったとき", 2026-12-18 owner brief)
@@ -2790,7 +2834,7 @@ def build_ja_page(name, section):
                  f'<p class="note">{TODAY_JST.month}月{TODAY_JST.day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
         body = body.replace("<!--STATS-->", stats)
     page("ja", path, meta["title"], meta["description"], body, section=section, ja_only=True, jsonld=ld, slim=False,
-         alternates={"ja": path})
+         alternates={"ja": path}, og_image=og_for("ja", name) if name in ("partners", "business", "about") else None)
 
 
 def build_business_column():
@@ -2854,7 +2898,8 @@ def build_business_column():
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja",
                        "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq]})
         page("ja", path, meta["title"], meta["description"], body, section="business", ja_only=True, jsonld=ld,
-             slim=True, alternates={"ja": path}, lastmod=meta.get("updated", meta.get("date")))
+             slim=True, alternates={"ja": path}, lastmod=meta.get("updated", meta.get("date")), og_type="article",
+             og_image=og_for("ja", "column-" + Path(path.rstrip("/")).name) or og_for("ja", "column"))
     global BIZ_COLUMNS
     BIZ_COLUMNS = items
     if not items:
@@ -2870,7 +2915,8 @@ def build_business_column():
                 '<a class="btn ghost" data-cta="column_prep" href="/business/#plan-prep">受け入れ準備セットを見る</a>'
                 '<a class="btn ghost" data-cta="column_partners" href="/partners/">紹介キットを見る</a></div>', narrow=True)
     page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。届出、在留カードの確認、生活の立ち上げ、定着フォロー、受け入れ準備などを公的機関の情報をもとに解説します。",
-         body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs)], slim=True, alternates={"ja": "/business/column/"})
+         body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs)], slim=True, alternates={"ja": "/business/column/"},
+         og_image=og_for("ja", "column"))
 
 
 BIZ_COLUMNS = []
@@ -2913,10 +2959,12 @@ def build_myanmar():
     elif follow:
         body = body.replace('<div class="src">', follow + '\n<div class="src">', 1)
     title = "မြန်မာဘာသာ အရေးကြီးအချက်များ (Myanmar) | " + SITE["name"]
-    desc = "Toyama information in Burmese: emergency 119/110, phone help in Burmese, job-change rules, winter safety. Private site, not a public office."
+    desc = "တိုယာမတွင် နေထိုင်၊ အလုပ်လုပ်သူများအတွက် မြန်မာဘာသာ အချက်အလက်။ အရေးပေါ် 119/110၊ မြန်မာဘာသာ တိုင်ပင်ဖုန်း၊ အလုပ်ပြောင်းစည်းမျဉ်း၊ ဆောင်းရာသီ ဘေးကင်းရေး။"
     crumbs = [("Home", "/en/"), ("မြန်မာ", path)]
     jsonld = [{"@context": "https://schema.org", **org_ld()}, crumbs_ld(crumbs)]
-    doc = head("en", title, desc, path, {**alts(lambda l: f"/{l}/"), "my": path}, jsonld=jsonld, xdefault="/")
+    doc = head("en", title, desc, path, {**alts(lambda l: f"/{l}/"), "my": path}, jsonld=jsonld, xdefault="/",
+               og_image=og_for("my", "home") or og_for("ja", "home"),
+               og_title="မြန်မာဘာသာ အရေးကြီးအချက်များ (Myanmar)", og_desc=desc)
     doc = doc.replace('<html lang="en">', '<html lang="my">', 1)
     doc = doc.replace('content="en_US"', 'content="my_MM"', 1)
     doc = doc.replace("</head>", '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet">\n</head>')

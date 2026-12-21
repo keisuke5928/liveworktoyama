@@ -1,0 +1,27 @@
+{
+ "guide": "nursery-and-school",
+ "video": "_reels/fal/nursery-and-school.mp4",
+ "ai": true,
+ "emoji": "🏫",
+ "prompt": "A small closed backpack and a pair of indoor shoes by a window in a quiet Japanese apartment, winter daylight, distant snowy rooftops, no people, no readable writing, no logos",
+ "hook": [
+  "Nursery in Toyama?",
+  "April 2027 places"
+ ],
+ "hook_easy": "ほいくえんの もうしこみは？",
+ "points": [
+  {
+   "en": "First: call the childcare office of the city where you live.",
+   "easy": "まず：すんで いる まちの ほいくの まどぐちに でんわします。"
+  },
+  {
+   "en": "In Toyama City, the second-round nursery deadline is 10 February 2027, 17:15.",
+   "easy": "とやましの 2かいめの しめきりは 2027ねん 2がつ10にち 17じ15ふん です。"
+  },
+  {
+   "en": "Licensed nursery fees are free for children aged 3 to 5.",
+   "easy": "にんかの ほいくえんは、3さいから 5さいの りようりょうが ただです。"
+  }
+ ],
+ "cta": "Full guide: Toyama City, Takaoka, school entry, phones"
+}
