@@ -749,9 +749,14 @@ def hero_photo(lang):
     else:
         # 2026-12-20: tall crop of the owner's Uchikawa photo (sky, Tateyama, canal). It fills the hero on phones
         # and the right side on wider screens, with the text on top of a navy fade.
+        # 2026-12-21 (owner: "on PC the Tateyama mountains are cut off"): wider screens get a landscape crop of the same
+        # photo, from just above the mountains down to the canal, so the ridge stays in view at any width.
         src = "/img/photos/home-hero-uchikawa-tall"
+        wide = "/img/photos/home-hero-uchikawa-wide"
         sizes = "(min-width:821px) 58vw, 100vw"
-        pic = (f'<picture><source type="image/webp" srcset="{src}-720.webp 720w, {src}-1080.webp 1080w" sizes="{sizes}">'
+        pic = (f'<picture><source media="(min-width:821px)" type="image/webp" srcset="{wide}-720.webp 720w, {wide}-1080.webp 1080w" sizes="58vw" width="1080" height="680">'
+               f'<source media="(min-width:821px)" srcset="{wide}-720.jpg 720w, {wide}-1080.jpg 1080w" sizes="58vw" width="1080" height="680">'
+               f'<source type="image/webp" srcset="{src}-720.webp 720w, {src}-1080.webp 1080w" sizes="{sizes}">'
                f'<img src="{src}-1080.jpg" srcset="{src}-720.jpg 720w, {src}-1080.jpg 1080w" sizes="{sizes}" width="1080" height="1560" '
                f'alt="{esc(t(lang, "home_photo_alt"))}" fetchpriority="high" decoding="async"></picture>')
     return f'<figure class="hero-photo">{pic}<figcaption>{esc(t(lang, "photo_credit"))}: Live &amp; Work Toyama</figcaption></figure>'
