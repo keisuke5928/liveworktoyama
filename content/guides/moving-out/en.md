@@ -26,7 +26,7 @@ When you leave a room in Toyama, the city office, the utility companies and the 
 1. If you are in Toyama City National Health Insurance and you move out of the city, file the leaving procedure at the Insurance and Pension Division after the move-out notice. Bring unused insurance papers so the city can collect them.
 2. If you filed the move-out notice on My Number Portal, Toyama City says you do not need a separate window procedure for National Health Insurance.
 3. Insurance and Pension Division: 076-443-2065.
-4. If you leave a job and stay in Toyama, see [Quit or lost your job?](/en/guides/leaving-a-job/).
+4. If you leave a job and stay in Toyama, see [Quit or lost your job?](/en/guides/leaving-a-job/). How to join and pay: [National Health Insurance](/en/guides/national-health-insurance/).
 
 ## What happens to my My Number card?
 1. If you move to another city in Japan, take the card to the new city office. Toyama City says you must file the move-in notice within the set days, or the card can expire.

@@ -35,7 +35,7 @@ April is the start of the school year in Japan. Nursery places and school enroll
 2. In Japanese schools the grade follows age. Children born from 2 April to 1 April of the next year are in the same grade. The grade may differ from the home country.
 3. The school year starts in April. Most public schools in Toyama City are assigned by address.
 4. Toyama City School Guidance Division: 076-443-2134. The city living guide for foreign residents says: bring the residence cards of every family member in Japan and the child's passport.
-5. For children starting elementary school the next year, Toyama City sends a health-checkup notice in September. The city page says the enrollment postcard comes in early February. If it does not arrive, call the School Guidance Division.
+5. For children starting elementary school the next year, Toyama City sends a health-checkup notice in September. The city page says the enrollment postcard comes in early February. If it does not arrive, call the School Guidance Division. Routine vaccines: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/).
 6. Junior high enrollment notices go through the elementary school in late January.
 7. Toyama Prefecture publishes multilingual childcare and school guidebooks (Japanese, English, Chinese, Portuguese, Tagalog, Russian). Vietnamese and Indonesian are not in that set. Ask the One-Stop Center if you need help.
 

@@ -1,7 +1,7 @@
 title: Gia hạn thẻ My Number ở Nhật thế nào? Gia hạn visa, đổi địa chỉ và in giấy ở cửa hàng tiện lợi
 description: Thẻ My Number cho người nước ngoài: hạn theo thời hạn lưu trú, việc cần làm sau khi gia hạn visa, đổi địa chỉ ở TP. Toyama, chứng thư điện tử, mất thẻ, và in giấy cư trú tại cửa hàng tiện lợi.
 ---
-Thẻ My Number không bắt buộc, nhưng dùng làm giấy tờ có ảnh, thẻ bảo hiểm y tế, và in giấy tờ tại cửa hàng tiện lợi. Đăng ký địa chỉ là bước riêng: [Thủ tục chuyển nhà](/vi/guides/moving-procedures/). Gia hạn visa: [Gia hạn thời hạn lưu trú](/vi/guides/renewing-your-stay/).
+Thẻ My Number không bắt buộc, nhưng dùng làm giấy tờ có ảnh, thẻ bảo hiểm y tế, và in giấy tờ tại cửa hàng tiện lợi. Đăng ký địa chỉ là bước riêng: [Thủ tục chuyển nhà](/vi/guides/moving-procedures/). Gia hạn visa: [Gia hạn thời hạn lưu trú](/vi/guides/renewing-your-stay/). Nếu công ty không có bảo hiểm: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
 
 ## Dành cho ai, việc làm trước là gì?
 1. Dành cho: người nước ngoài ở Toyama đang có thẻ My Number, hoặc cần thẻ cho việc làm, thuế, bảo hiểm hoặc giấy tờ thành phố. Việc làm trước: xem hạn in trên thẻ.

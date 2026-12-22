@@ -45,7 +45,7 @@ Immigration’s Dependent page lists these for a COE application. Japanese paper
 
 ## What should we do after the family arrives in Toyama?
 1. Report the address at the city office within 14 days of starting to live there. In Toyama City, foreign residents report at the Citizens Section, administrative service centers, or core district centers. Bring residence cards and passports for everyone who moves in.
-2. Health insurance: people who live in Toyama City must join National Health Insurance unless they are already covered, for example as a dependent of workplace health insurance. Toyama City’s handbook says notify within 14 days. Insurance and Pension Division: 076-443-2064.
+2. Health insurance: people who live in Toyama City must join National Health Insurance unless they are already covered, for example as a dependent of workplace health insurance. Toyama City’s handbook says notify within 14 days. Insurance and Pension Division: 076-443-2064. Details: [National Health Insurance](/en/guides/national-health-insurance/). Children’s vaccines: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/).
 3. Workplace health insurance (Kyokai Kenpo is common): a dependent generally needs yearly income under 1.3 million yen, plus other conditions. Ask your company.
 4. If a child needs nursery or school, see [Nursery and school](/en/guides/nursery-and-school/). Child allowance: [Child allowance](/en/guides/child-allowance/).
 5. If a baby is born in Japan, see [Pregnancy and birth](/en/guides/pregnancy-and-birth/). A child who will stay more than 60 days needs a status of residence within 30 days of birth.

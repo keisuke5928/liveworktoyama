@@ -38,6 +38,7 @@ description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: gọi
 2. Nếu cần phiên dịch, Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (ngày thường, 076-441-6330) có thể giúp, kể cả gọi ba bên với bệnh viện. Nhân viên trung tâm nói được tiếng Việt.
 3. Thuốc: đưa đơn thuốc cho nhà thuốc và nói với dược sĩ về dị ứng.
 4. Đang mang thai hoặc vừa sinh con? Xem [Mang thai và sinh con](/vi/guides/pregnancy-and-birth/).
+5. Khám sức khỏe và tiêm chủng: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/). Nếu công ty không có bảo hiểm: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
 
 ## Đau răng hoặc cần thuốc thì đi đâu?
 1. Nha sĩ, cấp cứu răng ngày nghỉ, nhà thuốc hoặc thuốc không kê đơn: xem [Khám răng và mua thuốc ở Toyama](/vi/guides/dentist-and-pharmacy/).

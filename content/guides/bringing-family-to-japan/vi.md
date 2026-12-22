@@ -45,7 +45,7 @@ Trang Dependent liệt kê các giấy sau cho đơn COE. Giấy cấp tại Nh�
 
 ## Gia đình đến Toyama rồi thì làm gì?
 1. Báo địa chỉ ở tòa thị chính trong 14 ngày kể từ khi bắt đầu sống. Ở TP. Toyama, người nước ngoài báo tại Phòng Công dân, trung tâm hành chính, hoặc trung tâm khu vực chính. Mang thẻ lưu trú và hộ chiếu của mọi người chuyển đến.
-2. Bảo hiểm y tế: người có địa chỉ ở TP. Toyama phải vào Bảo hiểm y tế quốc dân, trừ khi đã được bảo hiểm, ví dụ là người phụ thuộc của bảo hiểm công ty. Sổ tay của thành phố ghi hạn 14 ngày. Phòng Bảo hiểm và Lương hưu: 076-443-2064.
+2. Bảo hiểm y tế: người có địa chỉ ở TP. Toyama phải vào Bảo hiểm y tế quốc dân, trừ khi đã được bảo hiểm, ví dụ là người phụ thuộc của bảo hiểm công ty. Sổ tay của thành phố ghi hạn 14 ngày. Phòng Bảo hiểm và Lương hưu: 076-443-2064. Chi tiết: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/). Tiêm chủng cho trẻ: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/).
 3. Bảo hiểm công ty (Kyokai Kenpo phổ biến): người phụ thuộc thường cần thu nhập năm dưới 1,3 triệu yên, cùng điều kiện khác. Hỏi công ty.
 4. Nếu con cần nhà trẻ hoặc trường, xem [Nhà trẻ và trường học](/vi/guides/nursery-and-school/). Trợ cấp nuôi con: [Trợ cấp nuôi con](/vi/guides/child-allowance/).
 5. Nếu sinh con ở Nhật, xem [Mang thai và sinh con](/vi/guides/pregnancy-and-birth/). Trẻ ở hơn 60 ngày cần tư cách lưu trú trong 30 ngày kể từ ngày sinh.

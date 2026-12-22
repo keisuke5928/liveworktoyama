@@ -40,6 +40,7 @@ If you are pregnant, or a baby was just born, several offices need a notice. Dea
 ## What about child allowance and nursery?
 1. Apply for child allowance within 15 days from the day after birth. See [Child allowance](/en/guides/child-allowance/).
 2. If you need a nursery place, see [Nursery and school](/en/guides/nursery-and-school/). April places have city deadlines.
+3. Children’s vaccines: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/). National Health Insurance: [National Health Insurance](/en/guides/national-health-insurance/).
 
 ## Where can I ask in Toyama?
 1. Pregnancy and handbook: Toyama City Child Health Division, 076-443-2248, or a Health and Welfare Center.

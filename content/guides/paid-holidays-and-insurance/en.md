@@ -13,6 +13,7 @@ description: Paid holidays (yukyu), health insurance, work injury insurance (ros
 ## How does health insurance work?
 1. Show your insurance card (or My Number card) at hospitals. You usually pay 30% of the cost.
 2. If medical costs in one month are very high, you may get part of the money back.
+3. If your company does not cover you, join National Health Insurance: [National Health Insurance](/en/guides/national-health-insurance/). Company and city checkups: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/).
 
 ## What if I get injured at work?
 1. If you are injured at work or on your way to work, tell your company right away.

@@ -6,7 +6,7 @@ description: What to do at the city office after you move to Toyama (address reg
 2. In Toyama City, the Citizens Section (Shimin-ka) is on the 1st floor of City Hall. Your company or school may help you with the first visit.
 3. When you move to another city, report your move-out at the old city office and your move-in at the new one. Within the same city, one moving notice is enough. Utilities, mail and Toyama City counters: [Moving out of a home in Toyama](/en/guides/moving-out/).
 4. You can apply for a My Number card. It is used for taxes, insurance, health checks and many online services. It also works as your health insurance card. If you already have a card, update it after you move. See [My Number Card](/en/guides/my-number-card/). If you bring a car, also update the vehicle papers: [Owning a car](/en/guides/owning-a-car/).
-5. If your company does not give you health insurance and pension, join National Health Insurance and the National Pension at the city office.
+5. If your company does not give you health insurance and pension, join National Health Insurance and the National Pension at the city office. See [National Health Insurance](/en/guides/national-health-insurance/).
 6. Ask for the garbage calendar and information for foreign residents.
 7. Get a copy of your resident record (juminhyo) if your company, bank or phone shop asks for it.
 8. If you have children, apply for the child allowance at the new city office within 15 days. See the [Child allowance guide](/en/guides/child-allowance/). For nursery and school, see [Nursery and school](/en/guides/nursery-and-school/).
