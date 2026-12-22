@@ -1,4 +1,4 @@
-title: Động đất và tuyết lớn
+title: Động đất, sóng thần và tuyết lớn ở Toyama: chuẩn bị gì và làm gì?
 description: Cách chuẩn bị cho động đất, sóng thần và tuyết lớn ở Toyama: ứng dụng miễn phí Safety tips, bản đồ nguy cơ, đồ dự phòng và cần làm gì khi xảy ra.
 ---
 Trận động đất bán đảo Noto vào tháng 1 năm 2024 cũng gây thiệt hại ở Toyama. Hãy chuẩn bị trước khi xảy ra.

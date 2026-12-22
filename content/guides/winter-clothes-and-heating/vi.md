@@ -1,4 +1,4 @@
-title: Quần áo mùa đông và sưởi ấm
+title: Mùa đông ở Toyama mặc gì? Sưởi ấm an toàn và chống đóng băng ống nước
 description: Nên mặc gì vào mùa đông ở Toyama và cách sưởi ấm an toàn: ủng mùa đông, mặc nhiều lớp, lò sưởi dầu, ống nước đóng băng và nấm mốc.
 ---
 Mùa đông ở Toyama không lạnh như Hokkaido, nhưng ẩm ướt, nhiều tuyết và trời tối sớm. Giày tốt và phòng ấm giúp cuộc sống dễ chịu hơn nhiều.

@@ -1,4 +1,4 @@
-title: Nơi hỗ trợ bằng tiếng mẹ đẻ
+title: Tư vấn miễn phí bằng tiếng Việt ở Toyama: gọi số nào khi gặp khó khăn?
 description: Nơi người nước ngoài ở Toyama được tư vấn miễn phí: số khẩn cấp, Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (điện thoại, giờ làm việc, 22 ngôn ngữ) và đường dây tư vấn lao động theo từng ngôn ngữ.
 og_description: Nơi người nước ngoài ở Toyama được tư vấn miễn phí: số khẩn cấp, Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, và đường dây lao động.
 ---

@@ -1,4 +1,4 @@
-title: Gửi tiền từ Nhật về nước an toàn như thế nào?
+title: Gửi tiền về Việt Nam từ Nhật an toàn: ngân hàng hay công ty chuyển tiền đã đăng ký?
 description: Cách gửi tiền từ Nhật về nước: dùng ngân hàng hoặc công ty chuyển tiền đã đăng ký với Cơ quan Dịch vụ Tài chính, kiểm tra phí, không dùng ngân hàng ngầm chưa đăng ký. Có nơi hỏi ở Toyama.
 ---
 Nhiều người ở Toyama gửi tiền về cho gia đình. Cơ quan Dịch vụ Tài chính nói chuyển tiền ra nước ngoài chỉ hợp pháp qua ngân hàng hoặc công ty chuyển tiền đã đăng ký. Mở tài khoản: [Tài khoản ngân hàng](/vi/guides/bank-account/).
