@@ -10,6 +10,7 @@ Hukum ketenagakerjaan Jepang melindungi semua pekerja, termasuk pekerja asing, p
 2. Jika bekerja lebih dari 6 jam sehari, Anda mendapat istirahat paling sedikit 45 menit. Lebih dari 8 jam: paling sedikit 60 menit.
 3. Anda mendapat paling sedikit 1 hari libur per minggu, atau paling sedikit 4 hari libur dalam 4 minggu.
 4. Lembur hanya boleh jika perusahaan punya perjanjian tertulis dengan pekerja ("perjanjian 36"). Pada prinsipnya, lembur paling banyak 45 jam per bulan dan 360 jam per tahun.
+5. [Tabel dan cara hitung uang lembur](/id/guides/overtime-pay-in-japan/)
 
 ## Berapa tambahan upah lembur?
 1. Lembur di atas 8 jam sehari atau 40 jam seminggu: paling sedikit 25% lebih.

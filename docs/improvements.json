@@ -259,5 +259,51 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-23-3",
+  "date": "2026-12-23",
+  "kind": "content",
+  "title": "残業代の早見表と計算方法のガイド（5言語）",
+  "why": "「特定技能 残業」18回表示・32位で答えのページが弱い。全国で検索されるお金の話題で、最低賃金・手取り計算とつながる",
+  "pages": [
+   "/en/guides/overtime-pay-in-japan/ /easy/guides/overtime-pay-in-japan/ /ja/guides/overtime-pay-in-japan/ /vi/guides/overtime-pay-in-japan/ /id/guides/overtime-pay-in-japan/"
+  ],
+  "metric": "search",
+  "undo": "content/guides/overtime-pay-in-japan を消し、働く人の権利・手取り計算のリンクを外す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
+ },
+ {
+  "id": "2026-12-23-4",
+  "date": "2026-12-23",
+  "kind": "search",
+  "title": "市町村の求人ページの題名（1ページ目と2ページ目以降）",
+  "why": "2ページ目以降が「求人 高岡市」などで上位に出るのに、題名に件数も給与もなかった",
+  "pages": [
+   "/ja/jobs/toyama-city/ /ja/jobs/takaoka/ /ja/jobs/imizu/ /ja/jobs/oyabe/ /en/jobs/toyama-city/ /en/jobs/imizu/"
+  ],
+  "metric": "search",
+  "undo": "build.py build_jobs_city の題名と ui.json の jobs_city_title・jobs_city_desc2 を戻す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
  }
 ]

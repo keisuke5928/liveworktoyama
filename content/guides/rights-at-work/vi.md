@@ -10,6 +10,7 @@ Luật lao động Nhật Bản bảo vệ mọi người lao động, kể cả
 2. Nếu làm hơn 6 giờ trong ngày, bạn được nghỉ ít nhất 45 phút. Hơn 8 giờ: ít nhất 60 phút.
 3. Bạn được nghỉ ít nhất 1 ngày mỗi tuần, hoặc ít nhất 4 ngày trong 4 tuần.
 4. Chỉ được làm thêm giờ khi công ty có thỏa thuận bằng văn bản với người lao động (gọi là "thỏa thuận 36"). Về nguyên tắc, làm thêm giờ tối đa 45 giờ mỗi tháng và 360 giờ mỗi năm.
+5. [Bảng tính tiền tăng ca](/vi/guides/overtime-pay-in-japan/)
 
 ## Làm thêm giờ được trả thêm bao nhiêu?
 1. Làm quá 8 giờ/ngày hoặc 40 giờ/tuần: thêm ít nhất 25%.

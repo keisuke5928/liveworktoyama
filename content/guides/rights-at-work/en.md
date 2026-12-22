@@ -10,6 +10,7 @@ Japanese labor law protects every worker, including foreign workers, part-time w
 2. If you work more than 6 hours in a day, you get a break of at least 45 minutes. More than 8 hours: at least 60 minutes.
 3. You get at least 1 day off a week, or at least 4 days off in 4 weeks.
 4. Overtime is only allowed if the company has a written agreement with the workers (called a "36 agreement"). In principle, overtime is up to 45 hours a month and 360 hours a year.
+5. [Overtime pay table and how to calculate it](/en/guides/overtime-pay-in-japan/)
 
 ## How much extra do I get for overtime?
 1. Overtime beyond 8 hours a day or 40 hours a week: at least 25% more.
