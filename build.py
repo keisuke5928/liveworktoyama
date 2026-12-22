@@ -28,6 +28,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
 import readable  # noqa: E402  article text -> easy-to-scan blocks
 import paycalc  # noqa: E402  take-home pay calculator
+import minwage  # noqa: E402  minimum wage table
 
 ROOT = Path(__file__).resolve().parent
 C = ROOT / "content"
@@ -1529,7 +1530,10 @@ def build_guide(g, lang):
     title = d["title"]
     blocks = article_blocks(d.get("body", ""), lang)
     body_html = render_blocks(blocks, h2_ids=True)
+    if minwage.MARK in body_html:
+        body_html = body_html.replace(f"<p>{minwage.MARK}</p>", minwage.table(lang, short_date))
     topics = [(f"q{i}", plain(label)) for i, (kind, label) in enumerate(blocks) if kind == "h2"]
+    blocks = [b for b in blocks if b != ("p", minwage.MARK)]
     if d.get("links"):
         topics.append(("h-links", t(lang, "official_links")))
     contents = contents_html(topics, lang, open_max=8)
@@ -2338,7 +2342,7 @@ def build_town(lang, r):
     town_parts += [{"@type": "Article", "headline": GUIDE_BY_SLUG[s]["lang"][lang]["title"], "url": f"{BASE}/{lang}/guides/{s}/"}
                    for s in TOWN_GUIDES if s in GUIDE_BY_SLUG and lang in GUIDE_BY_SLUG[s]["lang"]]
     title = t(lang, "town_title", city=city, n=len(items)) if items and "town_title" in UI[lang] else h1
-    page(lang, path, title, t(lang, "town_desc", city=city), body, section="towns", og_title=h1,
+    page(lang, path, title, t(lang, "town_desc_n" if items and "town_desc_n" in UI[lang] else "town_desc", city=city, n=len(items)), body, section="towns", og_title=h1,
          alternates=alts(lambda l: town_path(l, r)),
          jsonld=[crumbs_ld(crumbs), collection_ld(h1, path, lang, town_parts)], slim=True, lastmod=last, banner="<!-- map -->")
 

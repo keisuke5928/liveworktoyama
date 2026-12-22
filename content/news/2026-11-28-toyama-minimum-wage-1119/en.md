@@ -21,6 +21,8 @@ The minimum wage applies to almost all workers in Toyama Prefecture. Your nation
 
 ## What if my pay is lower?
 Your company must pay at least the minimum wage, even if you agreed to a lower amount. If your pay is lower, first look at your pay slip and your contract. Then you can ask the Labour Standards Inspection Office or a free phone line.
+
+Other prefectures: [Minimum wage in all 47 prefectures](/en/guides/minimum-wage-in-japan/)
 +++ meaning
 1. Look at your pay slip for October and November. If your hourly pay did not go up, check it with the steps above.
 2. Free phone help: Labour Conditions Hotline (Roudou Jouken Soudan Hotline). Japanese 0120-811-610 (every day), English 0120-531-401. Weekdays 17:00 to 22:00, weekends and holidays 9:00 to 21:00. Toyama Foreign Resident Support Center: 076-441-6330 (weekdays 9:00 to 17:00).

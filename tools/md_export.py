@@ -13,7 +13,7 @@ from pathlib import Path
 
 SKIP_TAGS = {"script", "style", "svg", "button", "form", "input", "select", "textarea", "label", "noscript", "template", "picture", "img", "iframe"}
 SKIP_CLASSES = {"share", "crumbs", "guide-contents", "bizlink", "follow", "home-follow", "share-url", "btns", "skip"}
-BLOCK = {"p", "div", "section", "article", "header", "aside", "figure", "figcaption", "details", "summary", "dl", "table", "tbody", "thead", "tr", "ul", "ol"}
+BLOCK = {"p", "div", "section", "article", "header", "aside", "figure", "figcaption", "details", "summary", "dl", "table", "tr", "ul", "ol"}
 ITEM_CLASSES = {"tel", "card", "hcat", "gtile", "jcard", "job"}
 VOID = {"br", "hr", "img", "input", "meta", "link", "source", "wbr"}
 

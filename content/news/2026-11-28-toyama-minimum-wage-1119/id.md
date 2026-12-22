@@ -24,6 +24,8 @@ Untuk hampir semua pekerja di Prefektur Toyama. Kewarganegaraan tidak berpengaru
 
 ## Bagaimana jika gaji saya lebih rendah?
 Perusahaan wajib membayar paling sedikit upah minimum, walaupun Anda sudah setuju dengan jumlah yang lebih rendah. Jika gaji Anda lebih rendah, lihat dulu slip gaji dan kontrak kerja. Lalu Anda bisa bertanya ke Kantor Pengawasan Standar Ketenagakerjaan atau layanan telepon gratis.
+
+Prefektur lain: [UMR semua prefektur di Jepang](/id/guides/minimum-wage-in-japan/)
 +++ meaning
 1. Lihat slip gaji bulan Oktober dan November. Jika gaji per jam tidak naik, cek dengan cara di atas.
 2. Konsultasi gratis dalam bahasa Indonesia: Hotline Konsultasi Kondisi Kerja 0120-613-803 (hari kerja 17:00–22:00, akhir pekan dan hari libur 9:00–21:00; cek hari layanan di situs resmi).

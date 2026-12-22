@@ -21,6 +21,8 @@ Hầu hết người lao động làm việc ở tỉnh Toyama. Quốc tịch kh
 
 ## Nếu lương thấp hơn thì sao?
 Công ty phải trả ít nhất bằng lương tối thiểu, kể cả khi bạn đã đồng ý mức thấp hơn. Nếu thấy lương thấp, hãy xem phiếu lương và hợp đồng trước. Sau đó bạn có thể hỏi Văn phòng Thanh tra Tiêu chuẩn Lao động hoặc đường dây tư vấn miễn phí.
+
+Các tỉnh khác: [Lương tối thiểu 47 tỉnh](/vi/guides/minimum-wage-in-japan/)
 +++ meaning
 1. Hãy xem phiếu lương tháng 10 và tháng 11. Nếu lương giờ không tăng, hãy kiểm tra theo cách ở trên.
 2. Tư vấn miễn phí bằng tiếng Việt: Đường dây nóng tư vấn điều kiện lao động 0120-531-406 (thứ Ba, thứ Tư, thứ Sáu đến Chủ nhật; ngày thường 17:00–22:00, cuối tuần và ngày lễ 9:00–21:00).

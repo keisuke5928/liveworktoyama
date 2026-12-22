@@ -213,5 +213,51 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-23-1",
+  "date": "2026-12-23",
+  "kind": "content",
+  "title": "最低賃金の全国一覧ガイド（47都道府県・5言語）",
+  "why": "全国向けの「毎年更新する一覧」は検索されやすい。インドネシア語で umr jepang の表示があり、手取り計算・給与明細・求人へつながる",
+  "pages": [
+   "/en/guides/minimum-wage-in-japan/ /easy/guides/minimum-wage-in-japan/ /ja/guides/minimum-wage-in-japan/ /vi/guides/minimum-wage-in-japan/ /id/guides/minimum-wage-in-japan/"
+  ],
+  "metric": "search",
+  "undo": "content/guides/minimum-wage-in-japan を消し、手取り計算・給与明細・ニュースのリンクを外す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
+ },
+ {
+  "id": "2026-12-23-2",
+  "date": "2026-12-23",
+  "kind": "search",
+  "title": "市町村ページ（日本語）の題名・説明を「求人情報○件【毎日更新】」に",
+  "why": "富山市・高岡市・魚津などの「求人」「仕事探し」で331回表示・0クリック。題名に件数・更新・給与を出す",
+  "pages": [
+   "/ja/towns/toyama-city/ /ja/towns/takaoka/ /ja/towns/imizu/ /ja/towns/uozu/ /ja/towns/himi/ /ja/towns/namerikawa/ /ja/towns/kurobe/ /ja/towns/tonami/ /ja/towns/oyabe/ /ja/towns/nanto/"
+  ],
+  "metric": "search",
+  "undo": "content/ui.json の town_title を元の文に戻し town_desc_n を消す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
  }
 ]
