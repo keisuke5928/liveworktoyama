@@ -179,6 +179,9 @@ def main():
             r["search_by_section"] = by_section(rows)
             rows = sorted(rows, key=lambda p: (-p["clicks"], -p["impressions"]))[:150]
         r["search_pages"] = rows
+        if days == 28:  # which words bring up which page (tools/improve.py uses this to choose the daily improvement)
+            rows = gsc(s, site, days, ["query", "page"], today, limit=5000)
+            r["search_query_pages"] = sorted(rows, key=lambda q: -q["impressions"])[:300] if isinstance(rows, list) else rows
         # Simple hints for the review: pages seen in Google but rarely clicked, and pages people leave fast.
         if isinstance(r["search_pages"], list):
             r["hint_low_ctr"] = [p for p in r["search_pages"] if p["impressions"] >= 50 and p["ctr"] < 0.02][:20]

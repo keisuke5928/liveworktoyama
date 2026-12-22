@@ -1,0 +1,93 @@
+[
+ {
+  "id": "2026-12-22-1",
+  "date": "2026-12-22",
+  "kind": "benchmark",
+  "title": "手取り計算と2027年の祝日ガイド",
+  "why": "読者の多い外国人向けサイトは毎年使う一覧と計算ツールを持つ",
+  "pages": [
+   "take-home-pay",
+   "guides/public-holidays-in-japan"
+  ],
+  "metric": "views",
+  "undo": "PR 273",
+  "check_from": "2027-01-07",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
+ },
+ {
+  "id": "2026-12-22-2",
+  "date": "2026-12-22",
+  "kind": "quality",
+  "title": "手取り計算の画面のずれとロゴ画像の重さ",
+  "why": "Lighthouse で CLS 0.512",
+  "pages": [],
+  "metric": "engaged",
+  "undo": "PR 278",
+  "check_from": "2027-01-07",
+  "baseline": {
+   "clicks": 32,
+   "impressions": 2863,
+   "views": 289,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
+ },
+ {
+  "id": "2026-12-22-3",
+  "date": "2026-12-22",
+  "kind": "business",
+  "title": "特定技能「物流倉庫」コラムと物流ガイドの書き直し",
+  "why": "28日で関係する検索の表示241回・クリック0",
+  "pages": [
+   "guides/working-in-logistics",
+   "/business/column/2026-12-09-tokutei-ginou-logistics-warehouse/"
+  ],
+  "metric": "search",
+  "undo": "PR 279",
+  "check_from": "2027-01-07",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 250,
+   "views": 0,
+   "position": 9.4,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
+ },
+ {
+  "id": "2026-12-22-4",
+  "date": "2026-12-22",
+  "kind": "reading",
+  "title": "記事・ガイド・コラムの読みやすさ（tools/readable.py）",
+  "why": "目次がない、要点が埋もれている、同じ情報が2回出る",
+  "pages": [],
+  "metric": "engaged",
+  "undo": "PR 280",
+  "check_from": "2027-01-07",
+  "baseline": {
+   "clicks": 32,
+   "impressions": 2863,
+   "views": 289,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
+ }
+]
