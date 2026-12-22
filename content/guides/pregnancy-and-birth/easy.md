@@ -39,6 +39,7 @@ description: とやましの にんしんとどけと ぼしけんこうてち�
 ## じどうてあてと ほいくえんは？
 1. じどうてあては、うまれた ひの つぎの ひから 15にち いないに もうしこみます。[じどうてあて](/easy/guides/child-allowance/)。
 2. ほいくえんが ひつような ときは [ほいくえんと がっこう](/easy/guides/nursery-and-school/) を みて ください。
+3. こどもの よぼうせっしゅは [けんこうしんだんと よぼうせっしゅ](/easy/guides/health-checkups-and-vaccines/)。こくみんけんこうほけんは [こくみんけんこうほけん](/easy/guides/national-health-insurance/)。
 
 ## とやまでは どこに きく？
 1. にんしんとどけと てちょう：とやまし こどもけんこうか 076-443-2248。

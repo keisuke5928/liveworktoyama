@@ -40,6 +40,7 @@ description: 富山市の妊娠届と母子健康手帳、生まれた日から1
 ## 児童手当と保育園は？
 1. 児童手当は、生まれた日の翌日から15日以内に申請します。[児童手当](/ja/guides/child-allowance/)。
 2. 保育園が必要なときは[保育園と学校](/ja/guides/nursery-and-school/)を見てください。4月入所には市の締切があります。
+3. 子どもの予防接種は[健康診断と予防接種](/ja/guides/health-checkups-and-vaccines/)。国民健康保険は[国民健康保険](/ja/guides/national-health-insurance/)。
 
 ## 富山ではどこに聞く？
 1. 妊娠届と手帳：富山市こども健康課 076-443-2248、または保健福祉センター。

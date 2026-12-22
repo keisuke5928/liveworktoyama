@@ -35,7 +35,7 @@ Năm học ở Nhật bắt đầu vào tháng 4. Nhà trẻ và trường học
 2. Ở trường Nhật, lớp theo tuổi. Trẻ sinh từ 2/4 đến 1/4 năm sau cùng một lớp. Lớp có thể khác với nước nhà.
 3. Năm học bắt đầu tháng 4. Hầu hết trường công ở TP. Toyama được chỉ định theo địa chỉ.
 4. Phòng Giáo dục trường học TP. Toyama: 076-443-2134. Sổ tay sinh hoạt cho cư dân nước ngoài nói: mang thẻ lưu trú của mọi thành viên gia đình ở Nhật và hộ chiếu của trẻ.
-5. Với trẻ vào tiểu học năm sau, TP. Toyama gửi giấy khám sức khỏe vào tháng 9. Trang thành phố nói bưu thiếp nhập học gửi đầu tháng 2. Nếu không nhận được, gọi Phòng Giáo dục.
+5. Với trẻ vào tiểu học năm sau, TP. Toyama gửi giấy khám sức khỏe vào tháng 9. Trang thành phố nói bưu thiếp nhập học gửi đầu tháng 2. Nếu không nhận được, gọi Phòng Giáo dục. Tiêm định kỳ: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/).
 6. Giấy vào trung học cơ sở gửi qua trường tiểu học vào cuối tháng 1.
 7. Tỉnh Toyama có sổ tay giữ trẻ và trường học bằng tiếng Nhật, Anh, Trung, Bồ Đào Nha, Tagalog, Nga. Không có tiếng Việt và Indonesia. Cần giúp thì hỏi Trung tâm một cửa.
 

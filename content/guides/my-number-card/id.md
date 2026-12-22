@@ -3,7 +3,7 @@ description: Kartu My Number untuk warga asing: masa berlaku mengikuti masa ting
 og_title: Bagaimana memperpanjang Kartu My Number di Jepang?
 og_description: Kartu My Number untuk warga asing: masa berlaku mengikuti masa tinggal, perpanjang visa, ganti alamat di Kota Toyama, kartu hilang, dan cetak surat di minimarket.
 ---
-Kartu My Number tidak wajib, tetapi dipakai sebagai identitas berfoto, kartu asuransi kesehatan, dan untuk mencetak surat di minimarket. Daftar alamat adalah langkah terpisah: [Prosedur pindah](/id/guides/moving-procedures/). Perpanjang visa: [Memperpanjang masa tinggal](/id/guides/renewing-your-stay/).
+Kartu My Number tidak wajib, tetapi dipakai sebagai identitas berfoto, kartu asuransi kesehatan, dan untuk mencetak surat di minimarket. Daftar alamat adalah langkah terpisah: [Prosedur pindah](/id/guides/moving-procedures/). Perpanjang visa: [Memperpanjang masa tinggal](/id/guides/renewing-your-stay/). Jika perusahaan tidak menanggung asuransi: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 
 ## Untuk siapa, dan langkah pertama?
 1. Untuk siapa: warga asing di Toyama yang punya Kartu My Number, atau yang membutuhkannya untuk kerja, pajak, asuransi, atau surat kota. Langkah pertama: lihat tanggal habis yang tercetak di kartu.

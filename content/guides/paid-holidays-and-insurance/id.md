@@ -12,6 +12,7 @@ description: Cuti berbayar (yukyu), asuransi kesehatan, asuransi kecelakaan kerj
 
 ## Bagaimana cara kerja asuransi kesehatan?
 1. Tunjukkan kartu asuransi (atau kartu My Number) di rumah sakit. Biasanya Anda membayar 30% dari biaya.
+2. Jika perusahaan tidak menanggung asuransi: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/). Pemeriksaan perusahaan dan kota: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/).
 2. Jika biaya pengobatan dalam satu bulan sangat tinggi, sebagian uang bisa dikembalikan.
 
 ## Bagaimana jika saya terluka saat bekerja?

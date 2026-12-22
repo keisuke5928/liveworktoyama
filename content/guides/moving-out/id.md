@@ -26,7 +26,7 @@ Saat meninggalkan kamar di Toyama, kantor kota, perusahaan utilitas, dan kantor 
 1. Jika Anda ikut asuransi kesehatan nasional Kota Toyama dan pindah keluar kota, lakukan prosedur keluar di Bagian Asuransi dan Pensiun setelah pemberitahuan pindah keluar. Bawa dokumen asuransi yang tidak dipakai lagi agar kota bisa mengambilnya.
 2. Jika sudah mengajukan pemberitahuan pindah keluar di My Number Portal, Kota Toyama menyatakan tidak perlu prosedur loket terpisah untuk asuransi kesehatan nasional.
 3. Bagian Asuransi dan Pensiun: 076-443-2065.
-4. Jika berhenti kerja tetapi tetap di Toyama, lihat [Berhenti kerja, apa yang dilakukan?](/id/guides/leaving-a-job/).
+4. Jika berhenti kerja tetapi tetap di Toyama, lihat [Berhenti kerja, apa yang dilakukan?](/id/guides/leaving-a-job/). Cara ikut dan membayar: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 
 ## Bagaimana dengan kartu My Number?
 1. Jika pindah ke kota lain di Jepang, bawa kartu ke kantor kota baru. Kota Toyama menyatakan jika pemberitahuan pindah masuk tidak diajukan dalam jumlah hari yang ditetapkan, kartu bisa kedaluwarsa.

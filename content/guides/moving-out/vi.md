@@ -26,7 +26,7 @@ Khi rời phòng ở Toyama, tòa thị chính, công ty điện nước và bư
 1. Nếu bạn tham gia bảo hiểm y tế quốc dân thành phố Toyama và chuyển ra khỏi thành phố, làm thủ tục rút sau khi nộp thông báo chuyển đi tại Phòng Bảo hiểm và Lương hưu. Mang giấy bảo hiểm không dùng nữa để thành phố thu lại.
 2. Nếu đã nộp thông báo chuyển đi trên My Number Portal, thành phố Toyama nói không cần làm thủ tục riêng tại quầy cho bảo hiểm y tế quốc dân.
 3. Phòng Bảo hiểm và Lương hưu: 076-443-2065.
-4. Nếu nghỉ việc nhưng vẫn ở Toyama, xem [Nghỉ việc thì làm gì?](/vi/guides/leaving-a-job/).
+4. Nếu nghỉ việc nhưng vẫn ở Toyama, xem [Nghỉ việc thì làm gì?](/vi/guides/leaving-a-job/). Cách tham gia và đóng phí: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
 
 ## Thẻ My Number thì sao?
 1. Nếu chuyển sang thành phố khác ở Nhật, mang thẻ đến tòa thị chính mới. Thành phố Toyama nói nếu không nộp thông báo chuyển đến trong số ngày quy định, thẻ có thể hết hiệu lực.

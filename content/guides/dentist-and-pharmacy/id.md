@@ -47,6 +47,7 @@ Kementerian Kesehatan menyatakan obat tanpa resep dijual di apotek dan toko obat
 2. Apotek hari libur: Asosiasi Apoteker Prefektur Toyama, 076-420-5450, dan daftar hari libur di situsnya.
 3. Saran medis malam atau hari libur untuk dewasa: #7119. Anak: #8000. Lihat [Jika sakit atau terluka](/id/guides/sick-or-hurt/).
 4. Bantuan dalam bahasa Anda: Pusat Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
+5. Pemeriksaan kesehatan dan vaksin: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/). Jika perusahaan tidak menanggung asuransi: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 +++ links
 - [Perawatan gigi hari libur dan malam (Pusat Kesehatan Gigi Prefektur Toyama, bahasa Jepang)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
 - [Dokter gigi jaga hari libur (bahasa Jepang)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5%E5%9C%A8%E5%AE%85%E5%BD%93%E7%95%AA%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)

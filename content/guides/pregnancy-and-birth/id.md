@@ -40,6 +40,7 @@ Jika Anda hamil, atau bayi baru lahir, beberapa kantor perlu pemberitahuan. Bata
 ## Bagaimana tunjangan anak dan penitipan?
 1. Ajukan tunjangan anak dalam 15 hari sejak hari setelah kelahiran. Lihat [Tunjangan anak](/id/guides/child-allowance/).
 2. Jika butuh tempat penitipan, lihat [Penitipan dan sekolah](/id/guides/nursery-and-school/). Tempat April punya batas kota.
+3. Vaksin anak: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/). Asuransi Kesehatan Nasional: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 
 ## Di mana bertanya di Toyama?
 1. Kehamilan dan buku: Bagian Kesehatan Anak Kota Toyama, 076-443-2248, atau Pusat Kesehatan dan Kesejahteraan.
