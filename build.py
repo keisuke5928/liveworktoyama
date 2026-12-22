@@ -1944,12 +1944,19 @@ def job_basis_html(j, lang):
     b = j.get("basis") or {}
     if b.get("kind") == "hw_text":
         return f'{esc(t(lang, "job_basis_hw"))} <span lang="ja">「{esc(b["field"])}」：「{esc(b["text"])}」</span>'
+    if b.get("kind") == "hw_jlpt":
+        return (f'{esc(t(lang, "job_basis_jlpt"))} <span lang="ja">「{esc(b["field"])}」：「{esc(b["text"])}」</span>')
     if b.get("kind") == "jobsgo":
         txt = t(lang, "job_basis_jg", date=fmt_date(b["date"], lang))
     else:
         txt = t(lang, "job_tag_welcome")
     d = j.get("detail") or {}
     return esc(txt + (" · " + t(lang, "job_foreign_text") if d.get("foreign_text") else ""))
+
+
+def jlpt_only(jobs):
+    """True when no posting says foreign nationals can apply; the postings only state a JLPT level."""
+    return bool(jobs) and all((j.get("basis") or {}).get("kind") == "hw_jlpt" for j in jobs)
 
 
 def auto_card(j, lang, linked=True):
@@ -2075,6 +2082,8 @@ def job_posting_ld(j, lang):
     b = j.get("basis") or {}
     if b.get("kind") == "hw_text":
         facts.append(f"{t(lang, 'job_welcome')}: 「{b['text']}」")
+    elif b.get("kind") == "hw_jlpt":
+        facts.append(f"{t(lang, 'job_welcome')}: {t(lang, 'job_basis_jlpt')} 「{b['text']}」")
     desc = (f"<p>{esc(t(lang, 'job_auto_title', cat=t(lang, 'job_cat_' + j['category']), emp=t(lang, 'emp_' + j['employment']), city=city))}</p>"
             "<ul>" + "".join(f"<li>{esc(x)}</li>" for x in facts) + "</ul>"
             f"<p>{esc(t(lang, 'job_hw_operator', op=SITE['name']))}</p>")
@@ -2123,7 +2132,7 @@ def build_auto_job_page(j, lang):
     h1 = j["title_ja"] if lang == "ja" else t(lang, "job_auto_title", cat=cat, emp=emp, city=city)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"),
               (t(lang, "jobs_city_h1", city=city), f"/{lang}/jobs/{region_slug(j['region'])}/"), (h1, path)]
-    title = t(lang, "job_page_title", job=j["title_ja"][:40], emp=j["employer_ja"][:30], city=city)
+    title = t(lang, "job_page_title_jlpt" if jlpt_only([j]) else "job_page_title", job=j["title_ja"][:40], emp=j["employer_ja"][:30], city=city)
     desc = t(lang, "job_page_desc", cat=cat, emp=emp, city=city, pay=job_pay(j, lang), employer=j["employer_ja"][:30])
     card = auto_card(j, lang, linked=False)
     more = (f'<p><a class="btn ghost sm" href="/{lang}/jobs/{region_slug(j["region"])}/">{esc(t(lang, "job_more_city", city=city))}</a> '
@@ -2664,7 +2673,7 @@ def company_glance(c, lang):
 def company_faq(c, lang, pays, housing):
     name, n = c["name"], len(c["jobs"])
     date = fmt_date(max(j["checked"] for j in c["jobs"]), lang)
-    qa = [(t(lang, "emp_q_foreign", name=name), t(lang, "emp_a_foreign", name=name, n=n, date=date))]
+    qa = [(t(lang, "emp_q_foreign", name=name), t(lang, "emp_a_foreign_jlpt" if jlpt_only(c["jobs"]) else "emp_a_foreign", name=name, n=n, date=date))]
     if pays:
         qa.append((t(lang, "emp_q_pay", name=name), t(lang, "emp_a_pay", pay=" / ".join(pays.values()))))
     if housing[1]:
@@ -2710,13 +2719,18 @@ def build_company(c, lang):
     dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in facts)
     words = [t(lang, "fw_" + w) for w in info.get("site_foreign_words", [])]
     words = list(dict.fromkeys(words))
-    hiring = f'<p>{esc(t(lang, "jobs_count", n=len(c["jobs"])))}. {esc(t(lang, "job_tag_welcome"))}.</p>'
+    hiring = f'<p>{esc(t(lang, "jobs_count", n=len(c["jobs"])))}.</p>'
+    kinds = {(j.get("basis") or {}).get("kind") for j in c["jobs"]}
+    if kinds - {"hw_text", "hw_jlpt"}:
+        hiring += f'<p>{esc(t(lang, "job_tag_welcome"))}.</p>'
+    if jlpt_only(c["jobs"]):
+        hiring += f'<p>{esc(t(lang, "job_basis_jlpt").rstrip(":： "))}</p>'
     if any((j.get("detail") or {}).get("foreign_text") for j in c["jobs"]):
         hiring += f'<p>{esc(t(lang, "job_foreign_text"))}.</p>'
     if words:
         hiring += f'<p>{esc(t(lang, "emp_site_mentions"))}: <b>{esc(", ".join(words))}</b></p>'
     srcs = f'<li>{esc(t(lang, "job_src_hw"))} <a href="https://www.hellowork.mhlw.go.jp/" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
-    if any((j.get("basis") or {}).get("kind") != "hw_text" for j in c["jobs"]):
+    if any((j.get("basis") or {}).get("kind") not in ("hw_text", "hw_jlpt") for j in c["jobs"]):
         srcs += f'<li>JobsGo <a href="https://www.jobs-go.jp/toyama/jobs/k9" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
     if info.get("site_ok") and web_url(info.get("website")):
         srcs += f'<li>{esc(t(lang, "emp_website"))} <a href="{esc(info["website"])}" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
@@ -2726,7 +2740,7 @@ def build_company(c, lang):
         jlist = (f'<nav class="joblist" aria-label="{esc(t(lang, "emp_list_h"))}"><ol>'
                  + "".join(f'<li><a href="#job-{esc(j["id"])}" lang="ja">{esc(j["title_ja"])}</a> <span class="note">{esc(job_pay(j, lang))}</span></li>' for j in c["jobs"][:60])
                  + "</ol></nav>")
-    about = t(lang, "emp_auto_about", name=name, cat=cat, city=city)
+    about = t(lang, "emp_auto_about_jlpt" if jlpt_only(c["jobs"]) else "emp_auto_about", name=name, cat=cat, city=city)
     glance, pays, housing = company_glance(c, lang)
     faq_html, faq_ld = company_faq(c, lang, pays, housing)
     parts = [
@@ -2752,7 +2766,7 @@ def build_company(c, lang):
           **({"numberOfEmployees": {"@type": "QuantitativeValue", "value": info["employees"]}} if info.get("employees") else {}),
           "address": {"@type": "PostalAddress", "addressRegion": "Toyama", "addressCountry": "JP", "addressLocality": t("en", "region_" + c["region"])}}, faq_ld]
     names = short_job_names(c["jobs"])
-    title = t(lang, "emp_page_title", name=name, city=city, jobs="・".join(names) if names else cat)
+    title = t(lang, "emp_page_title_jlpt" if jlpt_only(c["jobs"]) else "emp_page_title", name=name, city=city, jobs="・".join(names) if names else cat)
     desc = about + " " + t(lang, "emp_page_desc", n=len(c["jobs"]), jobs="、".join(short_job_names(c["jobs"], 5)) or cat)
     page(lang, path, title, desc, body, section="jobs",
          alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), xdefault=f"/ja/employers/{c['slug']}/", jsonld=ld, lastmod=max(j["checked"] for j in c["jobs"]))
@@ -2819,12 +2833,16 @@ def closed_companies():
         name = e["name"].get("ja") if isinstance(e.get("name"), dict) else e.get("name")
         curated_names.add(norm_name(name))
     out = []
+    ended_by_name = {}
+    for j in (ARCHIVE.get("jobs") or {}).values():
+        ended_by_name.setdefault(norm_name(j.get("employer_ja") or ""), []).append(j)
     for slug, rec in (ARCHIVE.get("companies") or {}).items():
         if slug in live or not rec.get("name") or norm_name(rec["name"]) in curated_names:
             continue
         if COMPANIES.get(norm_name(rec["name"])):
             continue
-        out.append({**rec, "slug": slug, "jobs": []})
+        ended = ended_by_name.get(norm_name(rec["name"]), [])
+        out.append({**rec, "slug": slug, "jobs": [], "jlpt_only": jlpt_only(ended)})
     return out
 
 
@@ -2847,7 +2865,7 @@ def build_company_closed(c, lang):
     if web_url(info.get("website")) and info.get("site_ok"):
         facts.append((t(lang, "emp_website"), f'<a href="{esc(info["website"])}" target="_blank" rel="noopener nofollow">{esc(info["website"])}</a>'))
     dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in facts)
-    about = t(lang, "emp_auto_about", name=name, cat=cat, city=city)
+    about = t(lang, "emp_auto_about_jlpt" if c.get("jlpt_only") else "emp_auto_about", name=name, cat=cat, city=city)
     last = c.get("last_seen") or SITE["updated"]
     parts = [
         crumbs_html(crumbs, lang),

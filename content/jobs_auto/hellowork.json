@@ -3,6 +3,122 @@
  "collected": "2026-12-22",
  "jobs": [
   {
+   "id": "hw-27060-37444161",
+   "status": "open",
+   "title_ja": "調理補助／なかしま産婦人科／富山市町村",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1200,
+    "max": 1200
+   },
+   "hours": "6:30–10:00 / 17:00–20:30",
+   "published": "2026-12-21",
+   "hellowork_no": "27060-37444161",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706037444161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県富山市町村２丁目７０",
+   "postal_code": "930-0952"
+  },
+  {
+   "id": "hw-27060-37334261",
+   "status": "open",
+   "title_ja": "栄養士（地域正社員）特別養護老人ホームあさひ苑アネックス",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "care",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 230000,
+    "max": 230000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-12-17",
+   "hellowork_no": "27060-37334261",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706037334261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "https://www.leoc-j.com/careers/nn/",
+   "place": "富山県高岡市鷲北新１７１番地",
+   "postal_code": "933-0071"
+  },
+  {
+   "id": "hw-27060-37333661",
+   "status": "open",
+   "title_ja": "調理スタッフ（地域正社員）／特養あさひ苑／高岡市角",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "food",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 230000,
+    "max": 230000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-12-17",
+   "hellowork_no": "27060-37333661",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706037333661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県高岡市角５６１",
+   "postal_code": "933-0007"
+  },
+  {
+   "id": "hw-27060-37104161",
+   "status": "open",
+   "title_ja": "調理スタッフ（地域正社員）／あさひ苑アネックス／高岡市",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "food",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 230000,
+    "max": 230000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-12-14",
+   "hellowork_no": "27060-37104161",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706037104161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県高岡市鷲北新１７１番地",
+   "postal_code": "933-0071"
+  },
+  {
    "id": "jg-16060-02085361",
    "status": "open",
    "title_ja": "鳶職・仮設足場工事",
@@ -2843,6 +2959,35 @@
    "valid_through": "2027-02-28",
    "place": "富山県富山市今泉西部町１１番２",
    "postal_code": "939-8281"
+  },
+  {
+   "id": "hw-27060-36780161",
+   "status": "open",
+   "title_ja": "調理スタッフ（地域正社員）／なかしま産婦人科／富山市町村",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 200000,
+    "max": 220000
+   },
+   "hours": "6:00–15:00 / 9:30–18:30",
+   "published": "2026-12-08",
+   "hellowork_no": "27060-36780161",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706036780161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県富山市町村２丁目７０",
+   "postal_code": "930-0952"
   },
   {
    "id": "jg-43010-35746861",
@@ -13559,6 +13704,412 @@
    "postal_code": "939-1344"
   },
   {
+   "id": "hw-27060-34787661",
+   "status": "open",
+   "title_ja": "調理スタッフ／富山大学附属病院／富山市杉谷",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1450,
+    "max": 1450
+   },
+   "hours": "6:45–15:45",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34787661",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034787661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県富山市杉谷２６３０番地",
+   "postal_code": "930-0194"
+  },
+  {
+   "id": "hw-27060-34785061",
+   "status": "open",
+   "title_ja": "洗浄スタッフ／富山大学附属病院／富山市杉谷",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "other",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1400,
+    "max": 1400
+   },
+   "hours": "7:45–16:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34785061",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034785061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県富山市杉谷２６３０番地",
+   "postal_code": "930-0152"
+  },
+  {
+   "id": "hw-27060-34761661",
+   "status": "open",
+   "title_ja": "調理師（地域正社員）／あさひ苑アネックス／高岡市鷲北新",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "food",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 230000,
+    "max": 230000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34761661",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034761661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "https://www.leoc-j.com/careers/nc/",
+   "place": "富山県高岡市鷲北新１７１番地",
+   "postal_code": "933-0071"
+  },
+  {
+   "id": "hw-27060-34759961",
+   "status": "open",
+   "title_ja": "調理スタッフ／あさひ苑アネックス／高岡市鷲北新",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1250,
+    "max": 1300
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34759961",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034759961&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県高岡市鷲北新１７１番地",
+   "postal_code": "933-0071"
+  },
+  {
+   "id": "hw-27060-34757761",
+   "status": "open",
+   "title_ja": "調理補助／あさひ苑アネックス／高岡市鷲北新",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1150,
+    "max": 1200
+   },
+   "hours": "5:30–14:30 / 10:00–19:00 / 15:00–19:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34757761",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034757761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県高岡市鷲北新１７１番地",
+   "postal_code": "933-0071"
+  },
+  {
+   "id": "hw-27060-34753661",
+   "status": "open",
+   "title_ja": "調理スタッフ／特養あさひ苑／高岡市角",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1300,
+    "max": 1300
+   },
+   "hours": "",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34753661",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034753661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県高岡市角５６１",
+   "postal_code": "933-0007"
+  },
+  {
+   "id": "hw-27060-34751061",
+   "status": "open",
+   "title_ja": "調理補助／特養あさひ苑／高岡市角",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1150,
+    "max": 1200
+   },
+   "hours": "6:00–15:00 / 8:30–17:30 / 15:00–19:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34751061",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034751061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県高岡市角５６１",
+   "postal_code": "933-0007"
+  },
+  {
+   "id": "hw-27060-34749461",
+   "status": "open",
+   "title_ja": "調理補助／野積園／富山市八尾町",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1200,
+    "max": 1250
+   },
+   "hours": "5:00–14:00 / 10:00–19:00 / 14:00–19:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34749461",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034749461&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県富山市八尾町水口１６２４",
+   "postal_code": "939-2404"
+  },
+  {
+   "id": "hw-27060-34732761",
+   "status": "open",
+   "title_ja": "調理師（地域正社員）／老人保健施設 しきのケアセンター",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "care",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 230000,
+    "max": 230000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34732761",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034732761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "https://www.leoc-j.com/careers/nc/",
+   "place": "富山県高岡市鷲北新４８０",
+   "postal_code": "933-0071"
+  },
+  {
+   "id": "hw-27060-34730561",
+   "status": "open",
+   "title_ja": "調理スタッフ／老人保健施設しきのケアセンター／高岡市",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "care",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1320,
+    "max": 1320
+   },
+   "hours": "5:00–14:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34730561",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034730561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県高岡市鷲北新４８０",
+   "postal_code": "933-0071"
+  },
+  {
+   "id": "hw-27060-34728061",
+   "status": "open",
+   "title_ja": "調理補助／老人保健施設しきのケアセンター／高岡市鷲北新",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "care",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1200,
+    "max": 1200
+   },
+   "hours": "5:00–10:30 / 8:00–17:00 / 14:00–19:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34728061",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034728061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県高岡市鷲北新４８０",
+   "postal_code": "933-0071"
+  },
+  {
+   "id": "hw-27060-34726961",
+   "status": "open",
+   "title_ja": "調理スタッフ（地域正社員）／障害者支援施設 渓明園",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "oyabe",
+   "category": "food",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 220000,
+    "max": 250000
+   },
+   "hours": "6:00–15:00 / 10:30–19:30",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34726961",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034726961&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県小矢部市論田８",
+   "postal_code": "932-0065"
+  },
+  {
+   "id": "hw-27060-34724761",
+   "status": "open",
+   "title_ja": "栄養士（地域正社員）／障害者支援施設 渓明園",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "oyabe",
+   "category": "other",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 220000,
+    "max": 250000
+   },
+   "hours": "6:00–15:00 / 10:30–19:30",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34724761",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034724761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "https://www.leoc-j.com/careers/nn/",
+   "place": "富山県小矢部市論田８",
+   "postal_code": "932-0065"
+  },
+  {
+   "id": "hw-27060-34722561",
+   "status": "open",
+   "title_ja": "調理スタッフ／障害者支援施設渓明園／小矢部市論田",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "oyabe",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1400,
+    "max": 1400
+   },
+   "hours": "5:30–14:30 / 10:00–19:00",
+   "published": "2026-12-01",
+   "hellowork_no": "27060-34722561",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034722561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-02-28",
+   "official_url": "",
+   "place": "富山県小矢部市論田８",
+   "postal_code": "932-0065"
+  },
+  {
    "id": "hw-26020-30934361",
    "status": "open",
    "title_ja": "京都発フードテックベンチャーの倉庫スタッフ",
@@ -13876,6 +14427,64 @@
    "valid_through": "2027-01-31",
    "place": "富山県富山市婦中町島本郷４７－４",
    "postal_code": "939-2708"
+  },
+  {
+   "id": "hw-27060-34553261",
+   "status": "open",
+   "title_ja": "栄養士（地域正社員）／野積園／富山市八尾町",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "other",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 220000,
+    "max": 240000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-11-30",
+   "hellowork_no": "27060-34553261",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034553261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "https://www.leoc-j.com/careers/nn/",
+   "place": "富山県富山市八尾町水口１６２４",
+   "postal_code": "939-2404"
+  },
+  {
+   "id": "hw-27060-34552661",
+   "status": "open",
+   "title_ja": "栄養士（地域正社員）／老人保健施設 しきのケアセンター",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "takaoka",
+   "category": "care",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 230000,
+    "max": 230000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-11-30",
+   "hellowork_no": "27060-34552661",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034552661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "https://www.leoc-j.com/careers/nn/",
+   "place": "富山県高岡市鷲北新４８０",
+   "postal_code": "933-0071"
   },
   {
    "id": "jg-16050-05493961",
@@ -14897,6 +15506,64 @@
    "postal_code": "939-8281"
   },
   {
+   "id": "hw-27060-34373961",
+   "status": "open",
+   "title_ja": "サポート調理スタッフ／富山・高岡市エリア",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1400,
+    "max": 1400
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-11-25",
+   "hellowork_no": "27060-34373961",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034373961&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "https://www.leoc-j.com/careers/people/%e7%a9%b4%e5%b1%b1%e3%80%80%e8%90%8c%e6%81%b5/",
+   "place": "富山県富山市エリア",
+   "postal_code": "000-0000"
+  },
+  {
+   "id": "hw-27060-34372861",
+   "status": "open",
+   "title_ja": "サポート栄養士（地域正社員）／富山・高岡市エリア",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "other",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 270000,
+    "max": 340000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-11-25",
+   "hellowork_no": "27060-34372861",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034372861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "https://www.leoc-j.com/careers/nn/",
+   "place": "富山県富山市・高岡市のいずれか",
+   "postal_code": "000-0000"
+  },
+  {
    "id": "jg-24010-14419761",
    "status": "open",
    "title_ja": "オープニングスタッフ(コンフォートホテル富山南口)",
@@ -15214,6 +15881,35 @@
    "valid_through": "2027-01-31",
    "place": "富山県砺波市中神１－１７４",
    "postal_code": "939-1344"
+  },
+  {
+   "id": "hw-27060-34323861",
+   "status": "open",
+   "title_ja": "サポート調理師（地域正社員）／富山・高岡市エリア",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 270000,
+    "max": 340000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-11-24",
+   "hellowork_no": "27060-34323861",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034323861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "https://www.leoc-j.com/careers/nc/",
+   "place": "富山県富山市・高岡市のいずれか",
+   "postal_code": "000-0000"
   },
   {
    "id": "jg-16050-05438061",
@@ -17360,6 +18056,64 @@
    "valid_through": "2027-01-31",
    "place": "富山市西長江２－２－７８",
    "postal_code": "930-0975"
+  },
+  {
+   "id": "hw-27060-34061361",
+   "status": "open",
+   "title_ja": "調理師（地域正社員）／カレッジコート富山大正門前／富山市",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 220000,
+    "max": 240000
+   },
+   "hours": "5:30–14:30 / 10:00–19:00",
+   "published": "2026-11-17",
+   "hellowork_no": "27060-34061361",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034061361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "https://www.leoc-j.com/careers/nc/",
+   "place": "富山県富山市五福３２２４－１",
+   "postal_code": "930-0887"
+  },
+  {
+   "id": "hw-27060-34058761",
+   "status": "open",
+   "title_ja": "栄養士（地域正社員）／カレッジコート富山大正門前／富山市",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "other",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 220000,
+    "max": 240000
+   },
+   "hours": "5:30–14:30 / 10:00–19:00",
+   "published": "2026-11-17",
+   "hellowork_no": "27060-34058761",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706034058761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "https://www.leoc-j.com/careers/nn/",
+   "place": "富山県富山市五福３２２４－１",
+   "postal_code": "930-0887"
   },
   {
    "id": "jg-23020-75677361",
@@ -22527,6 +23281,35 @@
    "postal_code": "930-0084"
   },
   {
+   "id": "hw-27060-32922861",
+   "status": "open",
+   "title_ja": "調理師（地域正社員）／障害者支援施設 渓明園／小矢部市",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "oyabe",
+   "category": "food",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 220000,
+    "max": 240000
+   },
+   "hours": "5:30–14:30 / 10:00–19:00",
+   "published": "2026-11-05",
+   "hellowork_no": "27060-32922861",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706032922861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "https://www.leoc-j.com/careers/nc/",
+   "place": "富山県小矢部市論田８",
+   "postal_code": "932-0065"
+  },
+  {
    "id": "jg-35010-10272861",
    "status": "open",
    "title_ja": "フロント事務→エステティシャン(未経験可/富山店)",
@@ -23309,6 +24092,64 @@
    "valid_through": "2027-01-31",
    "place": "富山県下新川郡朝日町月山４８－１",
    "postal_code": "939-0733"
+  },
+  {
+   "id": "hw-27060-32751661",
+   "status": "open",
+   "title_ja": "調理師（地域正社員）／野積園／富山市八尾町",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "full_time",
+   "pay": {
+    "per": "month",
+    "min": 220000,
+    "max": 240000
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-11-04",
+   "hellowork_no": "27060-32751661",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706032751661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "https://www.leoc-j.com/careers/nc/",
+   "place": "富山県富山市八尾町水口１６２４",
+   "postal_code": "939-2404"
+  },
+  {
+   "id": "hw-27060-32745561",
+   "status": "open",
+   "title_ja": "調理スタッフ／野積園／富山市八尾町",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1400,
+    "max": 1400
+   },
+   "hours": "5:00–14:00 / 10:00–19:00",
+   "published": "2026-11-04",
+   "hellowork_no": "27060-32745561",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706032745561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "",
+   "place": "富山県富山市八尾町水口１６２４",
+   "postal_code": "939-2404"
   },
   {
    "id": "jg-18010-19148561",
@@ -24094,6 +24935,35 @@
    "valid_through": "2027-01-31",
    "place": "富山県富山市上八日町２２－１ 富山工場（本社）",
    "postal_code": "939-8225"
+  },
+  {
+   "id": "hw-27060-32393861",
+   "status": "open",
+   "title_ja": "調理補助／障害者支援施設 渓明園／小矢部市／新規オープン",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "oyabe",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1300,
+    "max": 1350
+   },
+   "hours": "6:00–14:00 / 10:30–19:30 / 14:00–19:30",
+   "published": "2026-11-02",
+   "hellowork_no": "27060-32393861",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706032393861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2027-01-31",
+   "official_url": "",
+   "place": "富山県小矢部市論田８",
+   "postal_code": "932-0065"
   },
   {
    "id": "hw-16050-05158461",
@@ -29895,6 +30765,64 @@
    "valid_through": "2026-12-31",
    "place": "富山県富山市八尾町保内１丁目２",
    "postal_code": "939-2366"
+  },
+  {
+   "id": "hw-27060-31305061",
+   "status": "open",
+   "title_ja": "調理スタッフ／太陽のプリズム才覚寺／富山市才覚寺",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1200,
+    "max": 1300
+   },
+   "hours": "5:00–14:00 / 12:00–19:00 / 13:30–19:00",
+   "published": "2026-10-27",
+   "hellowork_no": "27060-31305061",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706031305061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2026-12-31",
+   "official_url": "",
+   "place": "富山県富山市才覚寺２５９",
+   "postal_code": "939-8263"
+  },
+  {
+   "id": "hw-27060-31302861",
+   "status": "open",
+   "title_ja": "調理スタッフ／太陽のプリズム西荒屋／富山市西荒屋",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1200,
+    "max": 1300
+   },
+   "hours": "5:30–14:30 / 12:00–19:00 / 14:00–19:00",
+   "published": "2026-10-27",
+   "hellowork_no": "27060-31302861",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706031302861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2026-12-31",
+   "official_url": "",
+   "place": "富山県富山市西荒屋９９０",
+   "postal_code": "939-8251"
   },
   {
    "id": "jg-16060-01799061",
@@ -39621,6 +40549,93 @@
    "valid_through": "2026-12-31",
    "place": "富山県富山市堀川町４７５",
    "postal_code": "939-8072"
+  },
+  {
+   "id": "hw-27060-29229361",
+   "status": "open",
+   "title_ja": "調理スタッフ／カレッジコート富山大正門前／富山市五福",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1200,
+    "max": 1300
+   },
+   "hours": "5:00–9:00 / 5:30–14:30 / 10:00–19:00",
+   "published": "2026-10-02",
+   "hellowork_no": "27060-29229361",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706029229361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2026-12-31",
+   "official_url": "",
+   "place": "富山県富山市五福３２２４－１",
+   "postal_code": "930-0887"
+  },
+  {
+   "id": "hw-27060-29228061",
+   "status": "open",
+   "title_ja": "調理スタッフ／カレッジコート富山大学前／富山市五福",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1200,
+    "max": 1300
+   },
+   "hours": "5:00–9:00 / 5:30–14:30 / 10:00–19:00",
+   "published": "2026-10-02",
+   "hellowork_no": "27060-29228061",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706029228061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2026-12-31",
+   "official_url": "",
+   "place": "富山県富山市五福３２２４－１０",
+   "postal_code": "930-0887"
+  },
+  {
+   "id": "hw-27060-29218961",
+   "status": "open",
+   "title_ja": "調理補助／富山大学附属病院／富山市杉谷",
+   "employer_ja": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "employment": "part_time",
+   "pay": {
+    "per": "hour",
+    "min": 1400,
+    "max": 1400
+   },
+   "hours": "7:45–12:00 / 7:45–16:00",
+   "published": "2026-10-02",
+   "hellowork_no": "27060-29218961",
+   "hellowork_office": "淀川公共職業安定所",
+   "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2706029218961&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+   "basis": {
+    "kind": "hw_jlpt",
+    "field": "求人に関する特記事項",
+    "text": "日本語能力試験Ｎ３相当以上が必要です"
+   },
+   "checked": "2026-12-22",
+   "valid_through": "2026-12-31",
+   "official_url": "",
+   "place": "富山県富山市杉谷２６３０番地",
+   "postal_code": "930-0152"
   },
   {
    "id": "hw-16020-11306261",

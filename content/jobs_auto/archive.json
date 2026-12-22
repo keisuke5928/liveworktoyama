@@ -2317,6 +2317,20 @@
    },
    "last_seen": "2026-11-29"
   },
+  "c-47ba4bc23b": {
+   "name": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
+   "region": "toyama_city",
+   "category": "food",
+   "last_seen": "2026-12-22",
+   "info": {
+    "employees": 27158,
+    "founded": "1983",
+    "website": "https://www.leoc-j.com",
+    "site_ok": true,
+    "recruit_url": "https://www.leoc-j.com/careers/",
+    "site_url": "https://www.leoc-j.com"
+   }
+  },
   "c-4814224d01": {
    "name": "株式会社 スズキアリーナ砺波",
    "region": "tonami",
@@ -3996,7 +4010,7 @@
   },
   "c-7a372ef53e": {
    "name": "株式会社 すかいらーくレストランツ",
-   "region": "toyama_city",
+   "region": "imizu",
    "category": "retail",
    "info": {
     "employees": 97949,
