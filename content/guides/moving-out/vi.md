@@ -1,7 +1,7 @@
 title: Khi trả phòng ở Toyama: làm gì với tòa thị chính, điện nước gas và bưu điện?
 description: Các bước khi rời phòng ở Toyama: báo chủ nhà, nộp thông báo chuyển đi, cắt nước điện gas, chuyển thư, bảo hiểm y tế quốc dân và thẻ My Number.
 ---
-Khi rời phòng ở Toyama, tòa thị chính, công ty điện nước và bưu điện đều cần được báo. Thời hạn báo chủ nhà nằm trong hợp đồng. Trang này không thay [Thủ tục chuyển nhà](/vi/guides/moving-procedures/) khi chuyển đến, hay [Về nước](/vi/guides/leaving-japan/) khi về hẳn.
+Khi rời phòng ở Toyama, tòa thị chính, công ty điện nước và bưu điện đều cần được báo. Thời hạn báo chủ nhà nằm trong hợp đồng. Trang này không thay [Thủ tục chuyển nhà](/vi/guides/moving-procedures/) khi chuyển đến, hay [Về nước](/vi/guides/leaving-japan/) khi về hẳn. Mở điện, gas và nước ở phòng mới: [Mở điện, gas và nước](/vi/guides/starting-utilities/).
 
 ## Dành cho ai, việc làm trước là gì?
 1. Dành cho: người trả phòng thuê ở Toyama, chuyển sang thành phố khác, hoặc rời Nhật. Việc làm trước: đọc hợp đồng thuê để biết ngày phải báo trả phòng, rồi đặt lịch cắt điện nước gas.

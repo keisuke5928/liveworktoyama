@@ -144,5 +144,28 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-22-7",
+  "date": "2026-12-22",
+  "kind": "content",
+  "title": "国民年金・電気ガス水道の開始の新ガイドと、自転車ガイドの全面補強を公開",
+  "why": "専用ページがなかった手続きと、検索語 japan bicycle insurance に答えるため（PR 269・272 を確認して取り込み）",
+  "pages": [
+   "/en/guides/national-pension/ /en/guides/starting-utilities/ /en/guides/bicycle-safety/"
+  ],
+  "metric": "search",
+  "undo": "自転車は PR 272 の前の本文に戻す。新しい2本は残す",
+  "check_from": "2027-01-07",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
  }
 ]

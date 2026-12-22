@@ -12,7 +12,7 @@ Phiếu lương (kyuyo meisaisho) cho biết bạn được trả bao nhiêu và
 
 ## Phần bị trừ (kojo) gồm những gì?
 1. Kenko hoken: bảo hiểm y tế.
-2. Kosei nenkin: lương hưu.
+2. Kosei nenkin: lương hưu. Nếu khoản này không bị trừ và bạn từ 20 đến 59 tuổi, bạn có thể phải tự tham gia Nenkin Quốc dân. Xem [Nenkin Quốc dân](/vi/guides/national-pension/).
 3. Koyo hoken: bảo hiểm việc làm.
 4. Shotokuzei: thuế thu nhập.
 5. Juminzei: thuế cư trú. Thường bắt đầu bị trừ từ tháng 6 của năm thứ hai ở Nhật, nên lương thực nhận có thể giảm.

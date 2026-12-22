@@ -1,7 +1,7 @@
 title: Bagaimana cara klaim pembayaran sekaligus pensiun (dattai ichijikin) setelah meninggalkan Jepang?
 description: Siapa yang bisa klaim Lump-sum Withdrawal Payment, batas 2 tahun, maksimal 60 bulan, dokumen, pajak 20,42% untuk pensiun karyawan, dan tempat bertanya di Toyama.
 ---
-Jika Anda membayar pensiun Jepang lalu meninggalkan Jepang, sebagian uang itu bisa kembali sebagai pembayaran sekaligus (dattai ichijikin). Langkah lain saat pulang: [Pulang ke negara asal](/id/guides/leaving-japan/).
+Jika Anda membayar pensiun Jepang lalu meninggalkan Jepang, sebagian uang itu bisa kembali sebagai pembayaran sekaligus (dattai ichijikin). Langkah lain saat pulang: [Pulang ke negara asal](/id/guides/leaving-japan/). Saat masih tinggal di Jepang: [Pensiun Nasional](/id/guides/national-pension/).
 
 ## Untuk siapa, dan langkah pertama?
 1. Untuk siapa: orang tanpa kewarganegaraan Jepang yang membayar Pensiun Nasional atau Pensiun Karyawan dan akan meninggalkan Jepang. Langkah pertama: ajukan pemberitahuan pindah keluar di kantor kota, lalu klaim dalam 2 tahun setelah tidak lagi punya alamat di Jepang.

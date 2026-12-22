@@ -12,7 +12,7 @@ Slip gaji (kyuyo meisaisho) menunjukkan berapa yang Anda dapat dan apa saja yang
 
 ## Apa saja yang dipotong (kojo)?
 1. Kenko hoken: asuransi kesehatan.
-2. Kosei nenkin: pensiun.
+2. Kosei nenkin: pensiun. Jika ini tidak dipotong dan Anda usia 20–59 tahun, Anda mungkin perlu ikut Pensiun Nasional sendiri. Lihat [Pensiun Nasional](/id/guides/national-pension/).
 3. Koyo hoken: asuransi ketenagakerjaan.
 4. Shotokuzei: pajak penghasilan.
 5. Juminzei: pajak penduduk. Biasanya mulai dipotong bulan Juni pada tahun kedua Anda di Jepang, sehingga gaji bersih bisa turun.

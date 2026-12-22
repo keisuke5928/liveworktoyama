@@ -138,7 +138,8 @@
     "easy": [
       "ほいくえん もうしこみ",
       "しょうがっこう にゅうがく",
-      "とやま ほいくえん"
+      "とやま ほいくえん",
+      "しょうがっこう てんこう"
     ],
     "ja": [
       "富山 保育園 申し込み",
@@ -150,13 +151,17 @@
       "nhà trẻ Toyama",
       "đăng ký nhà trẻ",
       "nhập học tiểu học",
-      "trường học cho con"
+      "trường học cho con",
+      "xin nhà trẻ Toyama",
+      "chuyển trường tiểu học"
     ],
     "id": [
       "penitipan anak Toyama",
       "daftar daycare",
       "masuk SD",
-      "sekolah anak"
+      "sekolah anak",
+      "daftar penitipan anak Toyama",
+      "pindah SD"
     ]
   },
   "pregnancy-and-birth": {
@@ -170,7 +175,9 @@
       "にんしん した",
       "ぼしてちょう",
       "しゅっしょうとどけ",
-      "こどもが うまれた"
+      "こどもが うまれた",
+      "にんしん とどけ",
+      "しゅっさん てあて"
     ],
     "ja": [
       "妊娠届 富山",
@@ -182,13 +189,17 @@
       "mang thai ở Nhật",
       "khai sinh",
       "sổ sức khỏe mẹ bé",
-      "tiền hỗ trợ sinh"
+      "tiền hỗ trợ sinh",
+      "khai thai Toyama",
+      "trợ cấp sinh con"
     ],
     "id": [
       "hamil di Jepang",
       "akta kelahiran",
       "buku KIA",
-      "tunjangan persalinan"
+      "tunjangan persalinan",
+      "lapor hamil Toyama",
+      "tunjangan melahirkan"
     ]
   },
   "bringing-family-to-japan": {
@@ -203,7 +214,9 @@
       "かぞくを にほんに よぶ",
       "かぞくたいざい",
       "おっとを よぶ",
-      "こどもを よぶ"
+      "こどもを よぶ",
+      "かぞく ビザ",
+      "つま こども よぶ"
     ],
     "ja": [
       "家族滞在",
@@ -216,7 +229,8 @@
       "bảo lãnh gia đình sang Nhật",
       "visa gia đình Nhật",
       "đưa vợ sang Nhật",
-      "kazoku taizai"
+      "kazoku taizai",
+      "đưa vợ con sang"
     ],
     "id": [
       "bawa keluarga ke Jepang",
@@ -237,7 +251,9 @@
       "はいしゃ とやま",
       "はが いたい",
       "くすりを かう",
-      "やっきょく にちようび"
+      "やっきょく にちようび",
+      "にちよう はいしゃ",
+      "くすり かう"
     ],
     "ja": [
       "富山 歯医者",
@@ -250,7 +266,9 @@
       "nha sĩ Toyama",
       "đau răng chủ nhật",
       "nhà thuốc Toyama",
-      "mua thuốc Nhật"
+      "mua thuốc Nhật",
+      "nha sĩ Chủ nhật Toyama",
+      "mua thuốc"
     ],
     "id": [
       "dokter gigi Toyama",
@@ -269,7 +287,9 @@
       "びざを のばす",
       "びざの きげんが きれる",
       "ざいりゅう こうしん とやま",
-      "にゅうかん くうこう"
+      "にゅうかん くうこう",
+      "ビザ こうしん とやま",
+      "ざいりゅう きげん"
     ],
     "ja": [
       "ビザを更新したい",
@@ -341,7 +361,9 @@
       "えいじゅう きょか",
       "えいじゅうしゃ なりたい",
       "えいじゅう ビザ",
-      "えいじゅう カード こうしん"
+      "えいじゅう カード こうしん",
+      "えいじゅう てすうりょう",
+      "えいじゅう 10ねん"
     ],
     "ja": [
       "永住許可",
@@ -354,13 +376,17 @@
       "xin vĩnh trú Nhật",
       "visa vĩnh trú",
       "eiju",
-      "thẻ vĩnh trú gia hạn"
+      "thẻ vĩnh trú gia hạn",
+      "phí vĩnh trú",
+      "vĩnh trú 10 năm"
     ],
     "id": [
       "izin tinggal tetap Jepang",
       "visa eiju",
       "permanent resident Jepang",
-      "perpanjang kartu penduduk tetap"
+      "perpanjang kartu penduduk tetap",
+      "biaya tinggal tetap",
+      "tinggal tetap 10 tahun"
     ]
   },
   "sending-money-abroad": {
@@ -374,7 +400,9 @@
       "くにに おかねを おくる",
       "かいがい そうきん",
       "ちかぎんこう",
-      "そうきん あんぜん"
+      "そうきん あんぜん",
+      "そうきん ぎんこう",
+      "ちかぎんこう だめ"
     ],
     "ja": [
       "海外送金",
@@ -387,7 +415,9 @@
       "gui tien ve Viet Nam",
       "chuyen tien tu Nhat",
       "ngan hang ngam",
-      "gui tien ve nuoc"
+      "gui tien ve nuoc",
+      "chuyển tiền về Việt Nam",
+      "ngân hàng ngầm"
     ],
     "id": [
       "kirim uang ke Indonesia",
@@ -408,7 +438,9 @@
       "マイナンバーカード こうしん",
       "ビザが のびた カード",
       "コンビニ じゅうみんひょう",
-      "マイナンバーカード なくした"
+      "マイナンバーカード なくした",
+      "マイナンバー コンビニ",
+      "カード なくした"
     ],
     "ja": [
       "マイナンバーカード 更新 外国人",
@@ -420,13 +452,15 @@
       "gia hạn thẻ My Number",
       "thẻ My Number hết hạn visa",
       "in giấy cư trú konbini",
-      "mất thẻ My Number"
+      "mất thẻ My Number",
+      "thẻ My Number cửa hàng tiện lợi"
     ],
     "id": [
       "perpanjang kartu My Number",
       "kartu My Number habis visa",
       "cetak surat penduduk minimarket",
-      "kartu My Number hilang"
+      "kartu My Number hilang",
+      "kartu My Number minimarket"
     ]
   },
   "national-health-insurance": {
@@ -512,7 +546,9 @@
     "easy": [
       "ぎんこう こうざ つくる",
       "ゆうちょ こうざ",
-      "がいこくじん こうざ"
+      "がいこくじん こうざ",
+      "ぎんこう こうざ がいこくじん",
+      "こうざ つくれない"
     ],
     "ja": [
       "銀行口座 外国人",
@@ -522,12 +558,16 @@
     "vi": [
       "mở tài khoản ngân hàng Nhật",
       "tài khoản ngân hàng Toyama",
-      "ngân hàng bưu điện"
+      "ngân hàng bưu điện",
+      "không mở được tài khoản",
+      "ngân hàng cho người nước ngoài"
     ],
     "id": [
       "buka rekening bank Jepang",
       "rekening bank Toyama",
-      "rekening Japan Post"
+      "rekening Japan Post",
+      "tidak bisa buka rekening",
+      "bank untuk orang asing"
     ]
   },
   "bicycle-safety": {
@@ -539,7 +579,9 @@
     "easy": [
       "じてんしゃ ほけん とやま",
       "あおきっぷ じてんしゃ",
-      "じてんしゃ ルール"
+      "じてんしゃ ルール",
+      "じてんしゃ ほけん はいらない",
+      "じてんしゃ じこ"
     ],
     "ja": [
       "自転車保険 富山",
@@ -549,12 +591,16 @@
     "vi": [
       "bảo hiểm xe đạp Toyama",
       "phạt xe đạp Nhật",
-      "luật xe đạp"
+      "luật xe đạp",
+      "bảo hiểm xe đạp bắt buộc",
+      "tai nạn xe đạp Toyama"
     ],
     "id": [
       "asuransi sepeda Toyama",
       "tilang sepeda Jepang",
-      "aturan sepeda"
+      "aturan sepeda",
+      "asuransi sepeda wajib",
+      "kecelakaan sepeda Toyama"
     ]
   },
   "changing-jobs": {
@@ -566,7 +612,8 @@
     "easy": [
       "てんしょく できる",
       "しごとを かえる ビザ",
-      "にゅうかん とどけ てんしょく"
+      "にゅうかん とどけ てんしょく",
+      "しごと かえる ビザ"
     ],
     "ja": [
       "転職 在留資格",
@@ -576,12 +623,14 @@
     "vi": [
       "đổi việc ở Nhật",
       "chuyển việc visa",
-      "báo nhập cảnh khi đổi việc"
+      "báo nhập cảnh khi đổi việc",
+      "visa khi đổi việc"
     ],
     "id": [
       "ganti kerja di Jepang",
       "pindah kerja visa",
-      "lapor imigrasi ganti kerja"
+      "lapor imigrasi ganti kerja",
+      "visa saat ganti kerja"
     ]
   },
   "child-allowance": {
@@ -593,7 +642,9 @@
     "easy": [
       "じどうてあて",
       "こどもの てあて",
-      "じどうてあて もうしこみ"
+      "じどうてあて もうしこみ",
+      "じどうてあて いくら",
+      "こども てあて しんせい"
     ],
     "ja": [
       "児童手当 外国人",
@@ -603,12 +654,15 @@
     "vi": [
       "trợ cấp nuôi con Nhật",
       "jido teate",
-      "xin trợ cấp con Toyama"
+      "xin trợ cấp con Toyama",
+      "trợ cấp trẻ em Nhật",
+      "xin trợ cấp trẻ em"
     ],
     "id": [
       "tunjangan anak Jepang",
       "jido teate",
-      "daftar tunjangan anak Toyama"
+      "daftar tunjangan anak Toyama",
+      "ajukan tunjangan anak"
     ]
   },
   "driving-in-snow": {
@@ -620,7 +674,8 @@
     "easy": [
       "ゆきみち うんてん",
       "ふゆの タイヤ",
-      "チェーン くるま"
+      "チェーン くるま",
+      "スタッドレス とやま"
     ],
     "ja": [
       "雪道 運転 富山",
@@ -630,12 +685,16 @@
     "vi": [
       "lái xe đường tuyết Toyama",
       "lốp mùa đông Nhật",
-      "xích xe tuyết"
+      "xích xe tuyết",
+      "lái xe đường tuyết",
+      "lốp mùa đông Toyama"
     ],
     "id": [
       "mengemudi salju Toyama",
       "ban musim dingin Jepang",
-      "rantai ban salju"
+      "rantai ban salju",
+      "mengemudi jalan salju",
+      "ban musim dingin Toyama"
     ]
   },
   "driving-license": {
@@ -647,7 +706,8 @@
     "easy": [
       "がいこくの めんきょ きりかえ",
       "うんてんめんきょ とやま",
-      "めんきょ きりかえ"
+      "めんきょ きりかえ",
+      "がいこく めんきょ きりかえ"
     ],
     "ja": [
       "外国免許 切替 富山",
@@ -657,12 +717,16 @@
     "vi": [
       "đổi bằng lái xe Nhật",
       "đổi bằng nước ngoài Toyama",
-      "bằng lái Nhật"
+      "bằng lái Nhật",
+      "đổi bằng lái nước ngoài",
+      "bằng lái Toyama"
     ],
     "id": [
       "tukar SIM asing Jepang",
       "ganti SIM di Toyama",
-      "SIM Jepang"
+      "SIM Jepang",
+      "tukar SIM luar negeri",
+      "SIM Toyama"
     ]
   },
   "earthquakes-and-heavy-snow": {
@@ -684,12 +748,14 @@
     "vi": [
       "động đất Toyama",
       "sóng thần sơ tán",
-      "bản đồ nguy cơ Toyama"
+      "bản đồ nguy cơ Toyama",
+      "sóng thần chạy đi đâu"
     ],
     "id": [
       "gempa Toyama",
       "tsunami evakuasi",
-      "peta bahaya Toyama"
+      "peta bahaya Toyama",
+      "tsunami lari ke mana"
     ]
   },
   "garbage-sorting": {
@@ -701,7 +767,9 @@
     "easy": [
       "ごみの わけかた とやま",
       "ごみを だす ひ",
-      "もえるごみ"
+      "もえるごみ",
+      "ごみ わけかた とやま",
+      "なんごみ カレンダー"
     ],
     "ja": [
       "ごみ 分け方 富山",
@@ -711,12 +779,14 @@
     "vi": [
       "phân loại rác Toyama",
       "ngày đổ rác",
-      "rác cháy được"
+      "rác cháy được",
+      "lịch đổ rác"
     ],
     "id": [
       "pilah sampah Toyama",
       "hari buang sampah",
-      "sampah bakar"
+      "sampah bakar",
+      "jadwal buang sampah"
     ]
   },
   "heavy-snow-trains-buses-roads": {
@@ -738,12 +808,14 @@
     "vi": [
       "tuyết lớn tàu Toyama",
       "xe buýt khi tuyết",
-      "ống nước đóng băng"
+      "ống nước đóng băng",
+      "tàu khi tuyết dày"
     ],
     "id": [
       "salju lebat kereta Toyama",
       "bus saat salju",
-      "pipa air beku"
+      "pipa air beku",
+      "kereta saat salju lebat"
     ]
   },
   "learning-japanese": {
@@ -755,7 +827,8 @@
     "easy": [
       "にほんご きょうしつ とやま",
       "むりょう にほんご",
-      "TIC にほんご"
+      "TIC にほんご",
+      "にほんご べんきょう"
     ],
     "ja": [
       "日本語教室 富山",
@@ -770,7 +843,8 @@
     "id": [
       "kelas bahasa Jepang Toyama",
       "belajar bahasa Jepang gratis",
-      "kursus Jepang TIC"
+      "kursus Jepang TIC",
+      "belajar bahasa Jepang"
     ]
   },
   "leaving-a-job": {
@@ -782,7 +856,8 @@
     "easy": [
       "しごとを やめたら",
       "しつぎょうきゅうふ",
-      "やめた あと ほけん"
+      "やめた あと ほけん",
+      "しごと やめた あと"
     ],
     "ja": [
       "仕事を辞めたら 手続き",
@@ -792,12 +867,16 @@
     "vi": [
       "nghỉ việc ở Nhật làm gì",
       "trợ cấp thất nghiệp Nhật",
-      "bảo hiểm sau khi nghỉ việc"
+      "bảo hiểm sau khi nghỉ việc",
+      "sau khi nghỉ việc Nhật",
+      "trợ cấp thất nghiệp"
     ],
     "id": [
       "berhenti kerja di Jepang",
       "tunjangan pengangguran Jepang",
-      "asuransi setelah berhenti kerja"
+      "asuransi setelah berhenti kerja",
+      "setelah berhenti kerja Jepang",
+      "tunjangan pengangguran"
     ]
   },
   "leaving-japan": {
@@ -809,7 +888,8 @@
     "easy": [
       "にほんを でる とき",
       "ざいりゅうカード かえす",
-      "くにに かえる てつづき"
+      "くにに かえる てつづき",
+      "だったい いちじきん"
     ],
     "ja": [
       "帰国 手続き 外国人",
@@ -819,12 +899,16 @@
     "vi": [
       "thủ tục về nước từ Nhật",
       "trả thẻ lưu trú sân bay",
-      "rời Nhật Bản"
+      "rời Nhật Bản",
+      "thủ tục về nước",
+      "tiền nenkin một lần"
     ],
     "id": [
       "prosedur pulang dari Jepang",
       "kembalikan kartu izin tinggal",
-      "meninggalkan Jepang"
+      "meninggalkan Jepang",
+      "prosedur pulang ke negara",
+      "pembayaran sekaligus pensiun"
     ]
   },
   "moving-out": {
@@ -836,7 +920,9 @@
     "easy": [
       "へやを でる とき",
       "でんき ガス とめる",
-      "ゆうびん てんそう"
+      "ゆうびん てんそう",
+      "へや でる てつづき",
+      "すいどう とめる"
     ],
     "ja": [
       "部屋を出る 富山",
@@ -846,12 +932,15 @@
     "vi": [
       "trả phòng Toyama",
       "cắt điện gas nước",
-      "chuyển thư Nhật"
+      "chuyển thư Nhật",
+      "khóa nước khi chuyển đi"
     ],
     "id": [
       "keluar apartemen Toyama",
       "hentikan listrik gas air",
-      "pengalihan surat Jepang"
+      "pengalihan surat Jepang",
+      "keluar kamar Toyama",
+      "tutup air saat pindah"
     ]
   },
   "moving-procedures": {
@@ -863,7 +952,9 @@
     "easy": [
       "ひっこし てつづき",
       "じゅうしょ 14にち",
-      "てんにゅうとどけ"
+      "てんにゅうとどけ",
+      "てんにゅうとどけ 14にち",
+      "じゅうしょ とどけ"
     ],
     "ja": [
       "引っ越し 手続き 富山",
@@ -873,12 +964,14 @@
     "vi": [
       "thủ tục chuyển nhà Toyama",
       "đăng ký địa chỉ 14 ngày",
-      "báo chuyển đến"
+      "báo chuyển đến",
+      "chuyển đến Toyama"
     ],
     "id": [
       "prosedur pindah Toyama",
       "daftar alamat 14 hari",
-      "lapor pindah masuk"
+      "lapor pindah masuk",
+      "pindah masuk Toyama"
     ]
   },
   "paid-holidays-and-insurance": {
@@ -890,7 +983,9 @@
     "easy": [
       "ゆうきゅう",
       "ゆうきゅうきゅうか",
-      "ろうさい"
+      "ろうさい",
+      "ゆうきゅう なんにち",
+      "ろうさい ほけん"
     ],
     "ja": [
       "有給休暇 外国人",
@@ -900,12 +995,15 @@
     "vi": [
       "nghỉ phép năm Nhật",
       "yukyu",
-      "tai nạn lao động rosai"
+      "tai nạn lao động rosai",
+      "nghỉ phép có lương",
+      "bảo hiểm tai nạn lao động"
     ],
     "id": [
       "cuti berbayar Jepang",
       "yukyu",
-      "kecelakaan kerja rosai"
+      "kecelakaan kerja rosai",
+      "asuransi kecelakaan kerja"
     ]
   },
   "passport-renewal-loss": {
@@ -917,7 +1015,8 @@
     "easy": [
       "パスポート こうしん とうきょう",
       "パスポート なくした",
-      "たいしかん とうきょう"
+      "たいしかん とうきょう",
+      "パスポート こうしん"
     ],
     "ja": [
       "パスポート 更新 東京",
@@ -927,12 +1026,14 @@
     "vi": [
       "gia hạn hộ chiếu Việt Nam Tokyo",
       "mất hộ chiếu Toyama",
-      "đại sứ quán Tokyo"
+      "đại sứ quán Tokyo",
+      "gia hạn hộ chiếu Việt Nam Nhật"
     ],
     "id": [
       "perpanjang paspor Indonesia Tokyo",
       "paspor hilang Toyama",
-      "KBRI Tokyo"
+      "KBRI Tokyo",
+      "perpanjang paspor Indonesia Jepang"
     ]
   },
   "pay-slip": {
@@ -944,7 +1045,9 @@
     "easy": [
       "きゅうりょう めいさい",
       "めいさいの みかた",
-      "こうじょ なに"
+      "こうじょ なに",
+      "きゅうよめいさい みかた",
+      "こうせいねんきん ひかれる"
     ],
     "ja": [
       "給与明細 見方",
@@ -954,12 +1057,15 @@
     "vi": [
       "phiếu lương Nhật",
       "xem phiếu lương",
-      "khấu trừ lương"
+      "khấu trừ lương",
+      "cách đọc phiếu lương",
+      "nenkin công ty bị trừ"
     ],
     "id": [
       "slip gaji Jepang",
       "cara baca slip gaji",
-      "potongan gaji"
+      "potongan gaji",
+      "pensiun karyawan dipotong"
     ]
   },
   "pension-lump-sum": {
@@ -971,7 +1077,8 @@
     "easy": [
       "だたいいちじきん",
       "ねんきん もどる",
-      "くにに かえる ねんきん"
+      "くにに かえる ねんきん",
+      "だったい いちじきん いくら"
     ],
     "ja": [
       "脱退一時金",
@@ -981,12 +1088,16 @@
     "vi": [
       "tiền nenkin khi về nước",
       "dattai ichijikin",
-      "rút lương hưu Nhật"
+      "rút lương hưu Nhật",
+      "tiền nenkin một lần bao nhiêu",
+      "lấy lại nenkin khi về nước"
     ],
     "id": [
       "uang pensiun saat pulang",
       "dattai ichijikin",
-      "klaim nenkin"
+      "klaim nenkin",
+      "pembayaran sekaligus berapa",
+      "ambil pensiun saat pulang"
     ]
   },
   "phone-and-sim": {
@@ -998,7 +1109,8 @@
     "easy": [
       "けいたい けいやく",
       "SIMカード にほん",
-      "スマホ かう"
+      "スマホ かう",
+      "SIM かう"
     ],
     "ja": [
       "携帯 契約 外国人",
@@ -1025,7 +1137,8 @@
     "easy": [
       "へやを かりる とやま",
       "ほしょうにん",
-      "しききん れいきん"
+      "しききん れいきん",
+      "へや かりる とやま"
     ],
     "ja": [
       "部屋を借りる 富山 外国人",
@@ -1035,12 +1148,14 @@
     "vi": [
       "thuê nhà Toyama",
       "người bảo lãnh thuê nhà",
-      "tiền cọc shikikin"
+      "tiền cọc shikikin",
+      "tiền cọc tiền lễ"
     ],
     "id": [
       "sewa rumah Toyama",
       "penjamin sewa",
-      "deposit shikikin"
+      "deposit shikikin",
+      "deposit uang kunci"
     ]
   },
   "resident-tax": {
@@ -1052,7 +1167,9 @@
     "easy": [
       "じゅうみんぜい",
       "2ねんめ きゅうりょう へる",
-      "じゅうみんぜい はらう"
+      "じゅうみんぜい はらう",
+      "じゅうみんぜい 2ねんめ",
+      "じゅうみんぜい はらい"
     ],
     "ja": [
       "住民税 外国人",
@@ -1062,12 +1179,16 @@
     "vi": [
       "thuế cư trú Nhật",
       "năm thứ 2 lương giảm",
-      "juminzei"
+      "juminzei",
+      "thuế cư trú năm thứ hai",
+      "cách đóng thuế cư trú"
     ],
     "id": [
       "pajak penduduk Jepang",
       "tahun kedua gaji turun",
-      "juminzei"
+      "juminzei",
+      "pajak penduduk tahun kedua",
+      "cara bayar pajak penduduk"
     ]
   },
   "rights-at-work": {
@@ -1079,7 +1200,8 @@
     "easy": [
       "ざんぎょうだい",
       "しごとの けんり",
-      "かいこ 30にち"
+      "かいこ 30にち",
+      "かいしゃ やめさせられた"
     ],
     "ja": [
       "残業代 外国人",
@@ -1089,12 +1211,16 @@
     "vi": [
       "tiền làm thêm giờ Nhật",
       "quyền lợi người lao động",
-      "sa thải báo trước 30 ngày"
+      "sa thải báo trước 30 ngày",
+      "tiền làm thêm giờ",
+      "bị sa thải ở Nhật"
     ],
     "id": [
       "upah lembur Jepang",
       "hak pekerja asing",
-      "PHK pemberitahuan 30 hari"
+      "PHK pemberitahuan 30 hari",
+      "upah lembur",
+      "dipecat di Jepang"
     ]
   },
   "sick-or-hurt": {
@@ -1106,7 +1232,8 @@
     "easy": [
       "びょうき よる とやま",
       "きゅうきゅうしゃ 119",
-      "きゅうかん センター"
+      "きゅうかん センター",
+      "よる びょういん とやま"
     ],
     "ja": [
       "夜間 病院 富山",
@@ -1133,7 +1260,8 @@
     "easy": [
       "かくていしんこく",
       "ぜいきん しんこく",
-      "ぜいきん もどる"
+      "ぜいきん もどる",
+      "かくていしんこく ひつよう"
     ],
     "ja": [
       "確定申告 外国人",
@@ -1143,12 +1271,15 @@
     "vi": [
       "khai thuế Nhật 2027",
       "kakutei shinkoku",
-      "hoàn thuế Nhật"
+      "hoàn thuế Nhật",
+      "có cần khai thuế không"
     ],
     "id": [
       "lapor pajak Jepang 2027",
       "kakutei shinkoku",
-      "pengembalian pajak"
+      "pengembalian pajak",
+      "perlu lapor pajak atau tidak",
+      "pengembalian pajak Jepang"
     ]
   },
   "tet-2027-in-toyama": {
@@ -1160,7 +1291,8 @@
     "easy": [
       "テト 2027 とやま",
       "ベトナムの しょうがつ",
-      "テト やすみ"
+      "テト やすみ",
+      "きゅうしょうがつ やすみ"
     ],
     "ja": [
       "テト 2027 富山",
@@ -1170,12 +1302,14 @@
     "vi": [
       "Tết 2027 Toyama",
       "ăn Tết ở Toyama",
-      "Tết Nguyên đán Nhật"
+      "Tết Nguyên đán Nhật",
+      "nghỉ Tết ở Nhật"
     ],
     "id": [
       "Tet 2027 Toyama",
       "Tahun Baru Vietnam",
-      "Imlek di Toyama"
+      "Imlek di Toyama",
+      "libur Tahun Baru Vietnam"
     ]
   },
   "visiting-home": {
@@ -1214,7 +1348,9 @@
     "easy": [
       "ふゆの ふく とやま",
       "だんぼう",
-      "さむい へや"
+      "さむい へや",
+      "ふゆ ふく とやま",
+      "だんぼう でんきだい"
     ],
     "ja": [
       "冬の服装 富山",
@@ -1224,12 +1360,14 @@
     "vi": [
       "quần áo mùa đông Toyama",
       "sưởi ấm Nhật",
-      "tiền điện mùa đông"
+      "tiền điện mùa đông",
+      "tiền sưởi đắt"
     ],
     "id": [
       "pakaian musim dingin Toyama",
       "pemanas Jepang",
-      "tagihan listrik musim dingin"
+      "tagihan listrik musim dingin",
+      "biaya pemanas mahal"
     ]
   },
   "working-in-care": {
@@ -1241,7 +1379,8 @@
     "easy": [
       "かいごの しごと",
       "かいご とくていぎのう",
-      "かいご にほんご"
+      "かいご にほんご",
+      "かいご しごと"
     ],
     "ja": [
       "介護 仕事 外国人",
@@ -1251,12 +1390,16 @@
     "vi": [
       "việc điều dưỡng Nhật",
       "kaigo visa",
-      "làm kaigo"
+      "làm kaigo",
+      "việc chăm sóc Toyama",
+      "kaigo tiếng Nhật"
     ],
     "id": [
       "kerja kaigo Jepang",
       "visa kaigo",
-      "perawatan lansia"
+      "perawatan lansia",
+      "kerja kaigo Toyama",
+      "bahasa Jepang kaigo"
     ]
   },
   "working-in-construction": {
@@ -1268,7 +1411,9 @@
     "easy": [
       "けんせつの しごと",
       "けんせつ とくていぎのう",
-      "げんば にほんご"
+      "げんば にほんご",
+      "けんせつ しごと",
+      "とび しごと"
     ],
     "ja": [
       "建設 仕事 外国人",
@@ -1278,12 +1423,14 @@
     "vi": [
       "việc xây dựng Nhật",
       "visa xây dựng",
-      "làm công trường"
+      "làm công trường",
+      "việc công trường"
     ],
     "id": [
       "kerja konstruksi Jepang",
       "visa konstruksi",
-      "kerja bangunan"
+      "kerja bangunan",
+      "kerja proyek"
     ]
   },
   "working-in-factories": {
@@ -1295,7 +1442,9 @@
     "easy": [
       "こうじょうの しごと",
       "こうじょう とやま",
-      "こうたいきんむ"
+      "こうたいきんむ",
+      "こうじょう しごと",
+      "せいぞう しごと"
     ],
     "ja": [
       "工場 仕事 富山 外国人",
@@ -1305,12 +1454,14 @@
     "vi": [
       "việc nhà máy Toyama",
       "làm nhà máy Nhật",
-      "ca nhà máy"
+      "ca nhà máy",
+      "việc sản xuất"
     ],
     "id": [
       "kerja pabrik Toyama",
       "kerja manufaktur Jepang",
-      "shift pabrik"
+      "shift pabrik",
+      "kerja manufaktur"
     ]
   },
   "working-in-hotels": {
@@ -1322,7 +1473,9 @@
     "easy": [
       "ホテルの しごと",
       "りょかん はたらく",
-      "しゅくはく とくていぎのう"
+      "しゅくはく とくていぎのう",
+      "ホテル しごと",
+      "りょかん しごと"
     ],
     "ja": [
       "ホテル 仕事 外国人",
@@ -1332,12 +1485,15 @@
     "vi": [
       "việc khách sạn Nhật",
       "làm ryokan",
-      "visa khách sạn"
+      "visa khách sạn",
+      "việc khách sạn Toyama",
+      "việc ryokan"
     ],
     "id": [
       "kerja hotel Jepang",
       "kerja ryokan",
-      "visa hotel"
+      "visa hotel",
+      "kerja hotel Toyama"
     ]
   },
   "working-in-logistics": {
@@ -1349,7 +1505,9 @@
     "easy": [
       "そうこの しごと",
       "フォークリフト",
-      "トラック うんてんしゅ"
+      "トラック うんてんしゅ",
+      "そうこ しごと",
+      "うんぱん しごと"
     ],
     "ja": [
       "倉庫 仕事 外国人",
@@ -1359,12 +1517,16 @@
     "vi": [
       "việc kho Nhật",
       "xe nâng Nhật",
-      "lái xe tải visa"
+      "lái xe tải visa",
+      "việc kho Toyama",
+      "việc vận chuyển"
     ],
     "id": [
       "kerja gudang Jepang",
       "forklift Jepang",
-      "sopir truk visa"
+      "sopir truk visa",
+      "kerja gudang Toyama",
+      "kerja logistik"
     ]
   },
   "working-in-restaurants": {
@@ -1376,7 +1538,9 @@
     "easy": [
       "レストランの しごと",
       "いんしょく アルバイト",
-      "がいしょく とくていぎのう"
+      "がいしょく とくていぎのう",
+      "レストラン しごと",
+      "いんしょく しごと"
     ],
     "ja": [
       "飲食店 仕事 外国人",
@@ -1386,12 +1550,14 @@
     "vi": [
       "việc nhà hàng Nhật",
       "làm thêm nhà hàng",
-      "visa ẩm thực"
+      "visa ẩm thực",
+      "việc quán ăn"
     ],
     "id": [
       "kerja restoran Jepang",
       "paruh waktu restoran",
-      "visa makanan"
+      "visa makanan",
+      "kerja dapur"
     ]
   },
   "working-in-retail": {
@@ -1403,7 +1569,9 @@
     "easy": [
       "みせの しごと",
       "コンビニ はたらく",
-      "スーパー しごと"
+      "スーパー しごと",
+      "みせの しごと がいこくじん",
+      "コンビニ しかくがいかつどう"
     ],
     "ja": [
       "小売 仕事 外国人",
@@ -1413,12 +1581,90 @@
     "vi": [
       "việc cửa hàng Nhật",
       "làm konbini",
-      "làm siêu thị"
+      "làm siêu thị",
+      "việc cửa hàng cho người nước ngoài",
+      "làm thêm konbini"
     ],
     "id": [
       "kerja toko Jepang",
       "kerja minimarket",
-      "kerja supermarket"
+      "kerja supermarket",
+      "kerja toko untuk orang asing",
+      "kerja paruh minimarket"
+    ]
+  },
+  "national-pension": {
+    "en": [
+      "National Pension Japan",
+      "kokumin nenkin foreigner",
+      "pension premium 17920",
+      "pension exemption Japan",
+      "student pension postponement"
+    ],
+    "easy": [
+      "こくみんねんきん",
+      "ねんきん はいりかた",
+      "ほけんりょう 17920えん",
+      "ねんきん めんじょ",
+      "がくせい ねんきん"
+    ],
+    "ja": [
+      "国民年金 外国人",
+      "国民年金 加入 富山",
+      "国民年金保険料 令和8年度",
+      "国民年金 免除",
+      "学生納付特例"
+    ],
+    "vi": [
+      "nenkin quốc dân Nhật",
+      "tham gia nenkin Toyama",
+      "phí nenkin 17920",
+      "miễn đóng nenkin",
+      "sinh viên hoãn nenkin"
+    ],
+    "id": [
+      "pensiun nasional Jepang",
+      "daftar pensiun Toyama",
+      "iuran pensiun 17920",
+      "pembebasan pensiun",
+      "penundaan pensiun pelajar"
+    ]
+  },
+  "starting-utilities": {
+    "en": [
+      "start electricity Toyama",
+      "start water Toyama City",
+      "Nihonkai Gas start",
+      "LP gas Toyama",
+      "frozen water pipes Toyama"
+    ],
+    "easy": [
+      "でんき はじめる とやま",
+      "すいどう はじめる",
+      "ガス かいせん",
+      "LPガス とやま",
+      "すいどうかん こおった"
+    ],
+    "ja": [
+      "富山 電気 開始",
+      "富山市 水道 開始",
+      "日本海ガス 開栓",
+      "LPガス 富山",
+      "水道管 凍結 富山"
+    ],
+    "vi": [
+      "mở điện Toyama",
+      "mở nước Toyama",
+      "mở gas Nihonkai",
+      "gas LP Toyama",
+      "ống nước đóng băng Toyama"
+    ],
+    "id": [
+      "nyalakan listrik Toyama",
+      "nyalakan air Toyama",
+      "buka gas Nihonkai",
+      "gas LP Toyama",
+      "pipa air beku Toyama"
     ]
   },
   "public-holidays-in-japan": {

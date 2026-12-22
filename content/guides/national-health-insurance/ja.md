@@ -43,6 +43,7 @@ description: 日本の国民健康保険。在留が3か月を超える人の加
 2. ほかの市町村に住んでいる人は、その市町村の国民健康保険の窓口へ。
 3. ことばの相談：富山県外国人ワンストップ相談センター 076-441-6330（平日 9:00〜17:00）。
 4. 健診と予防接種：[健康診断と予防接種](/ja/guides/health-checkups-and-vaccines/)。
+5. 20歳から59歳で厚生年金に入っていない人の年金：[国民年金](/ja/guides/national-pension/)。
 +++ links
 - [外国人が国民健康保険に加入するとき（富山市FAQ）](https://www.city.toyama.lg.jp/faq/1008439/1009884/1008670.html)
 - [国民健康保険に入るとき・やめるとき（富山市）](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1003835.html)

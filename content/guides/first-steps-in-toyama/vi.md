@@ -16,6 +16,8 @@ Hãy bắt đầu bằng việc đăng ký địa chỉ mới. Sau đó, tìm hi
 - **Thẻ My Number.** Nếu đã có thẻ, cập nhật địa chỉ sau khi đăng ký. In giấy ở cửa hàng tiện lợi và cập nhật sau khi gia hạn visa: [Thẻ My Number](/vi/guides/my-number-card/).
 - **Ô tô.** Nếu mang theo hoặc mua ô tô, còn cần đăng kiểm, bảo hiểm, thuế và giấy chỗ đậu. [Sở hữu ô tô ở Toyama](/vi/guides/owning-a-car/)
 - **Không có ô tô.** Tàu điện, tàu hỏa, xe buýt và nên mua thẻ IC nào: [sống ở Toyama không có ô tô](/vi/guides/getting-around-without-a-car/)
+- **Nenkin.** Nếu từ 20 đến 59 tuổi và không vào Nenkin công ty, hãy tham gia Nenkin Quốc dân. [Nenkin Quốc dân](/vi/guides/national-pension/)
+- **Điện, gas, nước.** Nếu không nằm trong tiền nhà, bạn tự mở. [Mở điện, gas và nước](/vi/guides/starting-utilities/)
 
 ## Tôi có thể học tiếng Nhật hoặc xin hỗ trợ ở đâu?
 - **Lớp tiếng Nhật.** Tìm một lớp bạn có thể đến học, rồi hỏi đơn vị tổ chức về lịch học và chi phí. Bạn cũng có thể học trực tuyến. [Lớp tiếng Nhật và tài liệu học](/vi/guides/learning-japanese/)

@@ -8,7 +8,7 @@ Setelah berhenti kerja, ada beberapa prosedur dengan batas waktu. Sudah punya pe
 ## Apa yang dilakukan dalam 14 hari setelah berhenti?
 1. Kirim "pemberitahuan tentang lembaga tempat Anda bernaung (lembaga kontrak)" ke imigrasi. Ini untuk Pekerja Berketerampilan Spesifik, Insinyur/Spesialis Humaniora/Layanan Internasional, dan status sejenis. Bisa secara online. Saat menandatangani kontrak dengan perusahaan baru, beri tahu lagi dalam 14 hari.
 2. Jika tidak langsung masuk perusahaan baru, ganti asuransi kesehatan. Ikut Asuransi Kesehatan Nasional di kantor kota (dalam 14 hari), atau lanjutkan asuransi perusahaan lama dengan "kelanjutan sukarela" (daftar dalam 20 hari sejak hari setelah berhenti).
-3. Ganti juga pensiun. Usia 20 sampai 59 tahun mengurus Pensiun Nasional di kantor kota atau kantor pensiun (dalam 14 hari).
+3. Ganti juga pensiun. Usia 20 sampai 59 tahun mengurus Pensiun Nasional di kantor kota atau kantor pensiun (dalam 14 hari). Detail: [Pensiun Nasional](/id/guides/national-pension/).
 4. Di Kota Toyama, datang ke Bagian Asuransi dan Pensiun di balai kota. Bawa surat keterangan kehilangan asuransi kesehatan dan kartu identitas berfoto. Detail: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 
 ## Dokumen apa yang diterima dari perusahaan?
@@ -44,7 +44,7 @@ Setelah berhenti kerja, ada beberapa prosedur dengan batas waktu. Sudah punya pe
 1. Hello Work Toyama: 45 Okudashinmachi, Kota Toyama. Telepon 076-431-8609.
 2. Hello Work Takaoka (0766-21-1515): konsultasi kerja dengan penerjemah bahasa Portugis (Senin, Rabu, Kamis, 13.00–17.00; libur hari libur nasional dan Tahun Baru).
 3. Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9.00–17.00). Bisa bertanya dalam banyak bahasa.
-4. Bagian Asuransi dan Pensiun Kota Toyama: 076-443-2064.
+4. Bagian Asuransi dan Pensiun Kota Toyama: Asuransi Kesehatan Nasional 076-443-2064, Pensiun Nasional 076-443-2067.
 +++ links
 - [Pemberitahuan tentang lembaga tempat bernaung (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html)
 - [Pembatalan status tinggal (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/torikeshi_00002.html)
