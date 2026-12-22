@@ -29,6 +29,8 @@ description: 富山県内の大人向け日本語教室：地域ごとの教室�
 1. まず曜日と場所で選びましょう。毎週通える教室がいちばんです。
 2. シフト勤務の人は、オンラインのクラスや無料サイトが便利です。
 3. 勤務先や学校にも聞いてみましょう。日本語の勉強を支援しているところもあります。
+
+日本語能力試験を受ける人：[JLPTの結果発表と申し込み方法](/ja/guides/jlpt-in-japan/)
 +++ links
 - [富山県内の日本語学校・教室（とやま国際センター）](https://www.tic-toyama.or.jp/life/school.html)
 - [TIC にほんご教室 2026（秋・冬）（とやま国際センター）](https://www.tic-toyama.or.jp/topics/Japanese%20Language%20Class%20Toyama.html)

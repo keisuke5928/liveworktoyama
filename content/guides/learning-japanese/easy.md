@@ -27,6 +27,8 @@ description: とやまけんの にほんご きょうしつと、むりょう�
 1. まず、ようびと ばしょで えらびます。まいしゅう いける きょうしつが いちばんです。
 2. こうたいきんむの ひとは、オンラインや むりょうの サイトが べんりです。
 3. かいしゃや がっこうにも きいて ください。
+
+JLPT（しけん）：[けっかと もうしこみかた](/easy/guides/jlpt-in-japan/)
 +++ links
 - [とやまけんの にほんご きょうしつ（TIC）](https://www.tic-toyama.or.jp/life/school.html)
 - [TIC にほんご きょうしつ 2026](https://www.tic-toyama.or.jp/topics/Japanese%20Language%20Class%20Toyama.html)

@@ -29,6 +29,8 @@ Tahun ini TIC juga mengadakan kelas di Kurobe (sampai 15 November) dan Nanto (sa
 1. Pilih dulu berdasarkan hari dan tempat. Kelas yang bisa Anda datangi setiap minggu adalah kelas terbaik.
 2. Jika kerja shift, kelas online atau situs gratis mungkin lebih mudah.
 3. Tanyakan ke perusahaan atau sekolah. Beberapa membantu belajar bahasa Jepang.
+
+Ikut JLPT: [hasil dan cara daftar](/id/guides/jlpt-in-japan/).
 +++ links
 - [Kelas bahasa Jepang di Prefektur Toyama (Pusat Internasional Toyama, bahasa Jepang)](https://www.tic-toyama.or.jp/life/school.html)
 - [Kelas Bahasa Jepang TIC musim gugur dan dingin 2026 (Pusat Internasional Toyama)](https://www.tic-toyama.or.jp/topics/Japanese%20Language%20Class%20Toyama.html)
