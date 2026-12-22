@@ -7,7 +7,7 @@ og_description: Yang harus dilakukan di kantor kota setelah pindah ke Toyama (la
 2. Di Kota Toyama, loketnya adalah Bagian Warga (Shimin-ka) di lantai 1 balai kota. Perusahaan atau sekolah bisa membantu pada kunjungan pertama.
 3. Saat pindah ke kota lain, laporkan pindah keluar di kantor kota lama dan pindah masuk di kantor kota baru. Di dalam kota yang sama cukup satu laporan. Listrik, gas, air, pos, dan loket di Toyama: [Keluar dari rumah di Toyama](/id/guides/moving-out/).
 4. Anda bisa mengajukan kartu My Number. Kartu ini dipakai untuk pajak, asuransi, pemeriksaan kesehatan, banyak layanan online, dan juga sebagai kartu asuransi kesehatan. Jika sudah punya kartu, perbarui setelah pindah. Lihat [Kartu My Number](/id/guides/my-number-card/). Jika punya mobil, ubah juga dokumen kendaraan: [Memiliki mobil](/id/guides/owning-a-car/).
-5. Jika perusahaan tidak mendaftarkan Anda ke asuransi kesehatan dan pensiun, ikuti Asuransi Kesehatan Nasional dan Pensiun Nasional di kantor kota.
+5. Jika perusahaan tidak mendaftarkan Anda ke asuransi kesehatan dan pensiun, ikuti Asuransi Kesehatan Nasional dan Pensiun Nasional di kantor kota. Lihat [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 6. Minta kalender sampah dan informasi untuk warga asing.
 7. Ambil salinan catatan penduduk (juminhyo) jika perusahaan, bank, atau toko ponsel memintanya.
 8. Jika punya anak, daftarkan tunjangan anak di kantor kota yang baru dalam 15 hari. Lihat [panduan tunjangan anak](/id/guides/child-allowance/). Penitipan dan sekolah: [Penitipan dan sekolah](/id/guides/nursery-and-school/).

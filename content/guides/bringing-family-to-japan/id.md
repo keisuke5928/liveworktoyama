@@ -46,7 +46,7 @@ Halaman Dependent mencantumkan dokumen berikut untuk pengajuan COE. Surat yang d
 
 ## Apa yang dilakukan setelah keluarga tiba di Toyama?
 1. Laporkan alamat di kantor kota dalam 14 hari sejak mulai tinggal. Di Kota Toyama, warga asing lapor di Bagian Warga, pusat layanan administrasi, atau pusat distrik inti. Bawa kartu izin tinggal dan paspor semua orang yang pindah.
-2. Asuransi kesehatan: orang yang beralamat di Kota Toyama wajib masuk Asuransi Kesehatan Nasional kecuali sudah tertanggung, misalnya sebagai tanggungan asuransi kantor. Buku panduan kota menulis batas 14 hari. Bagian Asuransi dan Pensiun: 076-443-2064.
+2. Asuransi kesehatan: orang yang beralamat di Kota Toyama wajib masuk Asuransi Kesehatan Nasional kecuali sudah tertanggung, misalnya sebagai tanggungan asuransi kantor. Buku panduan kota menulis batas 14 hari. Bagian Asuransi dan Pensiun: 076-443-2064. Detail: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/). Vaksin anak: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/).
 3. Asuransi kantor (Kyokai Kenpo umum): tanggungan umumnya perlu penghasilan tahunan di bawah 1,3 juta yen, plus syarat lain. Tanyakan ke perusahaan.
 4. Jika anak butuh penitipan atau sekolah, lihat [Penitipan dan sekolah](/id/guides/nursery-and-school/). Tunjangan anak: [Tunjangan anak](/id/guides/child-allowance/).
 5. Jika bayi lahir di Jepang, lihat [Kehamilan dan kelahiran](/id/guides/pregnancy-and-birth/). Anak yang tinggal lebih dari 60 hari perlu status tinggal dalam 30 hari sejak lahir.

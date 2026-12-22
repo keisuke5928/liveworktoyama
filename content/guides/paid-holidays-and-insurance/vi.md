@@ -12,6 +12,7 @@ description: Nghỉ phép có lương (yukyu), bảo hiểm y tế, bảo hiểm
 
 ## Bảo hiểm y tế hoạt động thế nào?
 1. Xuất trình thẻ bảo hiểm (hoặc thẻ My Number) ở bệnh viện. Bạn thường trả 30% chi phí.
+2. Nếu công ty không có bảo hiểm: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/). Khám của công ty và thành phố: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/).
 2. Nếu chi phí y tế trong một tháng quá cao, bạn có thể được hoàn lại một phần.
 
 ## Nếu bị thương khi làm việc thì sao?
