@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "category": "life",
+  "region": "toyama",
+  "image": "/img/news/2026-12-22-toyama-new-year-clinics-trams-post.png",
+  "scene": "town",
+  "og_title": [
+    "Toyama at New Year:",
+    "clinics, trams, post"
+  ],
+  "og_sub": "ねんまつねんしの とやま",
+  "easy_summary": "とやまの きゅうかんセンターは 12がつ 30にちから 1がつ 3かも あいて います。しないでんしゃは 12がつ 31にちと 1がつ 1にちも はしります。とやま ちゅうおう ゆうびんきょくの ゆうびんの まどぐちは まいにち あいて います。",
+  "sources": [
+    {
+      "name": {
+        "en": "Toyama City",
+        "ja": "富山市",
+        "easy": "とやまし",
+        "vi": "Thành phố Toyama",
+        "id": "Kota Toyama"
+      },
+      "date": "2026-12-22",
+      "note": {
+        "en": "Emergency center hours, including December 30 to January 3 (checked 22 Dec 2026)",
+        "ja": "富山市・医師会急患センターの診療時間（12月30日〜1月3日を含む。2026年12月22日確認）",
+        "easy": "きゅうかんセンターの じかん",
+        "vi": "Giờ khám của trung tâm cấp cứu, gồm 30/12–3/1 (kiểm tra 22/12/2026)",
+        "id": "Jam klinik darurat, termasuk 30 Des–3 Jan (dicek 22 Des 2026)"
+      },
+      "url": "https://www.city.toyama.lg.jp/bosai/shobo/1010677/1003523.html"
+    },
+    {
+      "name": {
+        "en": "Takaoka City",
+        "ja": "高岡市",
+        "easy": "たかおかし",
+        "vi": "Thành phố Takaoka",
+        "id": "Kota Takaoka"
+      },
+      "date": "2026-12-22",
+      "note": {
+        "en": "Takaoka emergency medical center hours (checked 22 Dec 2026)",
+        "ja": "高岡市急患医療センターの診療時間（2026年12月22日確認）",
+        "easy": "たかおかの きゅうかんセンターの じかん",
+        "vi": "Giờ khám của trung tâm cấp cứu Takaoka (kiểm tra 22/12/2026)",
+        "id": "Jam klinik darurat Takaoka (dicek 22 Des 2026)"
+      },
+      "url": "https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html"
+    },
+    {
+      "name": {
+        "en": "Toyama Dental Health Center",
+        "ja": "富山県歯科保健医療総合センター",
+        "easy": "とやまけんの はいしゃの センター",
+        "vi": "Trung tâm nha khoa tỉnh Toyama",
+        "id": "Pusat Kesehatan Gigi Toyama"
+      },
+      "date": "2026-12-22",
+      "note": {
+        "en": "Holiday and night dental care (checked 22 Dec 2026)",
+        "ja": "休日等歯科診療・休日夜間歯科診療（2026年12月22日確認）",
+        "easy": "やすみの ひの はいしゃ",
+        "vi": "Khám răng ngày nghỉ và buổi tối (kiểm tra 22/12/2026)",
+        "id": "Perawatan gigi hari libur dan malam (dicek 22 Des 2026)"
+      },
+      "url": "https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/"
+    },
+    {
+      "name": {
+        "en": "Toyama Chiho Railway",
+        "ja": "富山地方鉄道",
+        "easy": "ちてつ（とやま ちほう てつどう）",
+        "vi": "Đường sắt Toyama Chiho",
+        "id": "Toyama Chiho Railway"
+      },
+      "date": "2026-12-22",
+      "note": {
+        "en": "City trams on December 31 and January 1 (22 Dec 2026)",
+        "ja": "大晦日と元旦の市内電車の運行について（2026年12月22日）",
+        "easy": "12がつ 31にちと 1がつ 1にちの しないでんしゃ",
+        "vi": "Tàu điện thành phố ngày 31/12 và 1/1 (22/12/2026)",
+        "id": "Trem kota tanggal 31 Des dan 1 Jan (22 Des 2026)"
+      },
+      "url": "https://www.chitetsu.co.jp/?p=85978"
+    },
+    {
+      "name": {
+        "en": "Toyama Chiho Railway",
+        "ja": "富山地方鉄道",
+        "easy": "ちてつ（とやま ちほう てつどう）",
+        "vi": "Đường sắt Toyama Chiho",
+        "id": "Toyama Chiho Railway"
+      },
+      "date": "2026-12-22",
+      "note": {
+        "en": "Special New Year shrine trains (22 Dec 2026)",
+        "ja": "初詣臨時列車の運転について（2026年12月22日）",
+        "easy": "はつもうでの でんしゃ",
+        "vi": "Tàu đặc biệt đi lễ đền đầu năm (22/12/2026)",
+        "id": "Kereta khusus ke kuil Tahun Baru (22 Des 2026)"
+      },
+      "url": "https://www.chitetsu.co.jp/?p=85992"
+    },
+    {
+      "name": {
+        "en": "Japan Post",
+        "ja": "日本郵便",
+        "easy": "にほん ゆうびん",
+        "vi": "Bưu điện Nhật Bản",
+        "id": "Japan Post"
+      },
+      "date": "2026-12-15",
+      "note": {
+        "en": "Delivery and counter hours at year-end and New Year, with the list of post offices in Toyama (15 Dec 2026)",
+        "ja": "年末年始の配達および営業時間のお知らせ（富山県の郵便局の一覧つき。2026年12月15日）",
+        "easy": "ゆうびんきょくの ねんまつねんしの じかん",
+        "vi": "Giờ phát thư và quầy dịp năm mới, có danh sách bưu điện ở Toyama (15/12/2026)",
+        "id": "Jadwal pengantaran dan loket saat Tahun Baru, dengan daftar kantor pos di Toyama (15 Des 2026)"
+      },
+      "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/31700310498.html"
+    }
+  ],
+  "related": [
+    "sick-or-hurt",
+    "dentist-and-pharmacy",
+    "heavy-snow-trains-buses-roads"
+  ]
+}

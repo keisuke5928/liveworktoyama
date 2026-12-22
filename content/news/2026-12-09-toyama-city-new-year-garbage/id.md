@@ -28,6 +28,8 @@ Tergantung wilayah. Di kalender yang kami cek:
 2. Barang besar (sofa, kasur, dll.) perlu permohonan terpisah. Tanyakan ke kantor kota.
 3. Jika Anda tinggal di kota lain (Takaoka, Imizu, Namerikawa, dll.), jadwalnya berbeda. Cek situs kota Anda.
 
+Klinik, dokter gigi dan trem yang buka 30 Desember–3 Januari: lihat [Tahun Baru 2027 di Toyama](/id/news/2026-12-22-toyama-new-year-clinics-trams-post/).
+
 ## 3 kata bahasa Jepang dari artikel ini
 1. 可燃ごみ（かねんごみ, kanen gomi）— sampah bakar. 例：月曜日は可燃ごみの日です。(Senin adalah hari sampah bakar.)
 2. 収集（しゅうしゅう, shūshū）— pengumpulan. 例：年末年始は収集がありません。(Saat akhir dan awal tahun tidak ada pengumpulan.)

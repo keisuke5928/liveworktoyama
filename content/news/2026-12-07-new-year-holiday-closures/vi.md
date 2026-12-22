@@ -20,6 +20,12 @@ Quầy của tòa thị chính Toyama mở ngày thường từ 8:30 đến 17:1
 2. Nghỉ: thứ Năm 31/12 đến Chủ nhật 3/1.
 3. Giờ ATM khác nhau tùy ngân hàng. Khoảng 18.000 ATM của Yucho, gồm ATM ở FamilyMart, dùng được từ 1/1 đến 3/1. Một số ATM ngừng từ 21:00 ngày 31/12 đến 7:00 ngày 1/1.
 
+## Chuyển tiền và thư có bị dừng không?
+1. Chuyển tiền từ Yucho sang ngân hàng khác dừng từ 23:55 ngày 31/12 đến 7:00 ngày 1/1, và từ 23:55 ngày 2/1 đến 7:00 ngày 3/1.
+2. Quầy tiền gửi ở bưu điện: mở đến 30/12, mở lại 4/1.
+3. Thư thường: không phát ngày 26/12, 27/12 và 2/1.
+4. Bưu kiện (Yu-Pack), thư bảo đảm, thư nhanh: phát mỗi ngày, cả ngày 1/1.
+
 ## Nên làm xong gì trước 28/12?
 1. Thủ tục ở tòa thị chính: báo chuyển nhà, giấy chứng nhận cư trú (住民票), thẻ My Number.
 2. Thủ tục xuất nhập cảnh. Nếu thời hạn lưu trú sắp hết, đừng chờ. Nếu thời hạn lưu trú từ 6 tháng trở lên, bạn có thể xin gia hạn từ 3 tháng trước khi hết hạn.
@@ -27,6 +33,8 @@ Quầy của tòa thị chính Toyama mở ngày thường từ 8:30 đến 17:1
 
 ## Nếu bị ốm trong dịp nghỉ?
 Nhiều phòng khám nghỉ. Khi khẩn cấp, gọi 119. Xem hướng dẫn "Khi bị ốm hoặc bị thương" để biết phòng khám ngày nghỉ, ban đêm ở Toyama.
+
+Nếu bạn ở Toyama: [phòng khám, tàu điện, bưu điện mở dịp năm mới](/vi/news/2026-12-22-toyama-new-year-clinics-trams-post/).
 
 Ngày lễ và Tuần lễ Vàng: [Lịch nghỉ lễ Nhật Bản 2027](/vi/guides/public-holidays-in-japan/).
 

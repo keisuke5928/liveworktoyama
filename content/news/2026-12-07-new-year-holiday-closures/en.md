@@ -21,6 +21,12 @@ Toyama City Office counters are open on weekdays from 8:30 to 17:15.
 2. Closed: Thursday, December 31 to Sunday, January 3.
 3. ATM hours are different for each bank. About 18,000 Yucho ATMs, including ATMs in FamilyMart, work from January 1 to 3. Some stop from 21:00 on December 31 to 7:00 on January 1.
 
+## Do money transfers and mail stop?
+1. Transfers from Yucho to other banks stop from 23:55 on December 31 to 7:00 on January 1, and from 23:55 on January 2 to 7:00 on January 3.
+2. Money counters at post offices: open until December 30, then from January 4.
+3. Normal letters: no delivery on December 26, 27 and January 2.
+4. Parcels (Yu-Pack), registered mail and express mail: delivered every day, including January 1.
+
 ## What should I finish by December 28?
 1. City office procedures: moving notice, residence certificate (住民票), My Number card.
 2. Immigration procedures. If your period of stay ends soon, do not wait. If your period of stay is 6 months or longer, you can apply to renew from 3 months before it ends.
@@ -28,6 +34,8 @@ Toyama City Office counters are open on weekdays from 8:30 to 17:15.
 
 ## What if I get sick during the holidays?
 Many clinics are closed. In an emergency, call 119. For night and holiday clinics in Toyama, see our guide "If you get sick or hurt".
+
+In Toyama: [clinics, trams and post offices open over New Year](/en/news/2026-12-22-toyama-new-year-clinics-trams-post/).
 
 Dates of public holidays and Golden Week: [Japan public holidays 2027](/en/guides/public-holidays-in-japan/).
 

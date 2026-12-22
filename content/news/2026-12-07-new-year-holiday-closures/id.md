@@ -20,6 +20,12 @@ Loket Kantor Kota Toyama buka pada hari kerja pukul 8.30 sampai 17.15.
 2. Tutup: Kamis, 31 Desember sampai Minggu, 3 Januari.
 3. Jam ATM berbeda di setiap bank. Sekitar 18.000 ATM Yucho, termasuk ATM di FamilyMart, bisa dipakai 1 sampai 3 Januari. Sebagian berhenti pukul 21.00 tanggal 31 Desember sampai 7.00 tanggal 1 Januari.
 
+## Apakah transfer uang dan pos berhenti?
+1. Transfer dari Yucho ke bank lain berhenti 31 Desember 23.55 sampai 1 Januari 7.00, dan 2 Januari 23.55 sampai 3 Januari 7.00.
+2. Loket uang di kantor pos: buka sampai 30 Desember, lalu mulai 4 Januari.
+3. Surat biasa: tidak diantar tanggal 26 dan 27 Desember serta 2 Januari.
+4. Paket (Yu-Pack), surat tercatat dan kilat: diantar setiap hari, termasuk 1 Januari.
+
 ## Apa yang harus selesai sebelum 28 Desember?
 1. Urusan kantor kota: lapor pindah alamat, surat keterangan domisili (住民票), kartu My Number.
 2. Urusan imigrasi. Jika masa tinggal Anda akan segera berakhir, jangan menunggu. Jika masa tinggal Anda 6 bulan atau lebih, Anda bisa mengajukan perpanjangan mulai 3 bulan sebelum berakhir.
@@ -27,6 +33,8 @@ Loket Kantor Kota Toyama buka pada hari kerja pukul 8.30 sampai 17.15.
 
 ## Bagaimana jika sakit saat libur?
 Banyak klinik tutup. Dalam keadaan darurat, telepon 119. Lihat panduan "Jika sakit atau terluka" untuk klinik malam dan hari libur di Toyama.
+
+Di Toyama: [klinik, trem dan kantor pos yang buka saat Tahun Baru](/id/news/2026-12-22-toyama-new-year-clinics-trams-post/).
 
 Tanggal merah dan Golden Week: [Hari libur Jepang 2027](/id/guides/public-holidays-in-japan/).
 
