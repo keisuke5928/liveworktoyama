@@ -1,5 +1,6 @@
 title: Tempat bertanya dalam bahasa Anda
 description: Bantuan gratis untuk warga asing di Toyama: nomor darurat, Pusat Dukungan Warga Asing Prefektur Toyama (telepon, jam layanan, 22 bahasa), dan layanan telepon masalah kerja dengan nomor tiap bahasa.
+og_description: Bantuan gratis untuk warga asing di Toyama: nomor darurat, Pusat Dukungan Warga Asing Prefektur Toyama (telepon, jam layanan, 22 bahasa).
 ---
 Jika Anda menerima surat dari kantor pemerintah atau mengalami masalah perumahan, sekolah, atau pekerjaan di Toyama, pilih layanan di bawah. Kalimat bahasa Jepang di halaman ini bisa dibacakan atau ditunjukkan.
 

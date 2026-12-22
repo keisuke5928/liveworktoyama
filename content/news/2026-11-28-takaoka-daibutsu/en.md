@@ -1,5 +1,6 @@
 title: What is the Takaoka Daibutsu, and how do I get there without a car?
 description: The Takaoka Daibutsu is a 16-meter bronze Buddha, about 10 minutes on foot from Takaoka Station. Visiting is by donation, the gallery under it is open 9:00 to 17:00, and it looks beautiful lit up at night.
+og_description: The Takaoka Daibutsu is a 16-meter bronze Buddha, about 10 minutes on foot from Takaoka Station.
 image_alt: Illustration of a town in front of the Tateyama mountains
 photo_alt: The Takaoka Daibutsu lit up at night, seen from the temple path
 ---

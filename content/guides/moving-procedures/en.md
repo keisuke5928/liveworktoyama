@@ -1,5 +1,6 @@
 title: City office and immigration notices after moving
 description: What to do at the city office after you move to Toyama (address registration within 14 days, My Number, health insurance and pension), which changes you must report to immigration, and what to know about your residence card.
+og_description: What to do at the city office after you move to Toyama (address registration within 14 days, My Number, health insurance and pension).
 ---
 ## What do I need to do at the city office after I move?
 1. Register your address at the city office within 14 days after you move in. Bring your residence card. Your new address is written on the back.

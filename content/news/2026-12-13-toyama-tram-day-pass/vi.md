@@ -1,5 +1,6 @@
 title: Vé 1 ngày tàu điện nội thành Toyama: đi không giới hạn với 650 yên
 description: Từ tháng 10/2026, Toyama Chiho Railway bán “Vé tự do 1 ngày tàu điện nội thành” giá 650 yên (trẻ em 330 yên). Một lượt đi là 240 yên, nên từ lượt thứ 3 là có lợi. Nơi mua và cách dùng.
+og_description: Từ tháng 10/2026, Toyama Chiho Railway bán “Vé tự do 1 ngày tàu điện nội thành” giá 650 yên (trẻ em 330 yên). Một lượt đi là 240 yên, nên từ lượt thứ 3 là có lợi.
 image_alt: Tàu điện nội thành Toyama trên đường phố có tuyết
 photo_alt: Tàu điện nội thành Toyama chạy qua ngã tư có tuyết vào mùa đông
 ---

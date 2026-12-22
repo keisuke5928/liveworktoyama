@@ -41,8 +41,12 @@ pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/busine
   '/business/column/2026-12-21-job-posting-for-foreign-workers/',
   '/business/column/2026-12-21-easy-japanese-safety-instructions/',
   '/business/column/2026-12-22-residence-renewal-change-company-docs/',
-  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/');
-for (const l of LANGS) pages.push(`/${l}/perks/`);
+  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
+  '/business/column/2026-12-22-company-housing-rental-management-toyama/',
+  '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/');
+for (const l of LANGS) {
+  pages.push(`/${l}/perks/`, `/${l}/help/`, `/${l}/help/sick/`);
+}
 
 const problems = [];
 const seen = new Set();
@@ -690,7 +694,7 @@ try {
       } },
     });
   });
-  await guideSharePage.goto(BASE + '/en/guides/owning-a-car/');
+  await guideSharePage.goto(BASE + '/en/guides/bringing-family-to-japan/');
   const heading = await guideSharePage.locator('#h-share').textContent();
   const copy = guideSharePage.locator('[data-copy]');
   const field = guideSharePage.locator('#article-url');
@@ -716,6 +720,55 @@ try {
   problems.push(`guide sharing: ${error.message}`);
 } finally {
   await guideSharePage.close();
+}
+
+const pageShareChecks = [
+  ['/en/help/', 'Share this page'],
+  ['/en/help/sick/', 'Share this page'],
+  ['/en/perks/', 'Share this page'],
+  ['/en/news/', 'Share this page'],
+  ['/ja/help/', 'このページをシェア'],
+];
+for (const [url, headingWanted] of pageShareChecks) {
+  const pageShare = await b.newPage();
+  try {
+    await pageShare.addInitScript(() => {
+      Object.defineProperty(navigator, 'clipboard', {
+        value: { writeText: async value => {
+          if (!window.allowCopy) throw new Error('Clipboard denied');
+          window.copiedLink = value;
+        } },
+      });
+    });
+    await pageShare.goto(BASE + url);
+    const heading = await pageShare.locator('#h-share').textContent();
+    const copy = pageShare.locator('[data-copy]');
+    const field = pageShare.locator('#article-url');
+    const status = pageShare.locator('[data-copy-status]');
+    const canonical = await pageShare.locator('link[rel="canonical"]').getAttribute('href');
+    if (heading !== headingWanted ||
+        !await pageShare.locator('a[data-cta="share_facebook"]').count() ||
+        !await pageShare.locator('a[data-cta="share_line"]').count() ||
+        !await pageShare.locator('[data-cta="share_copy"]').count() ||
+        !await pageShare.locator('[data-cta="share_native"]').count() ||
+        !await pageShare.locator('a[data-cta="follow_facebook"]').count()) {
+      problems.push(`${url}: share, copy, native share and follow CTAs must be present`);
+    }
+    await pageShare.evaluate(() => { window.allowCopy = true; });
+    await copy.click();
+    await pageShare.waitForFunction(() => window.copiedLink);
+    if (await pageShare.evaluate(() => window.copiedLink) !== canonical ||
+        await field.isVisible()) {
+      problems.push(`${url}: copy must use the canonical URL`);
+    }
+    if (url.startsWith('/en/') && await status.textContent() !== 'Link copied') {
+      problems.push(`${url}: copy must announce success`);
+    }
+  } catch (error) {
+    problems.push(`${url} sharing: ${error.message}`);
+  } finally {
+    await pageShare.close();
+  }
 }
 
 const partnersKitPage = await b.newPage();
@@ -1026,6 +1079,8 @@ try {
       !await keyboardPage.locator('a[href="/business/column/2026-12-21-job-posting-for-foreign-workers/"]').first().isVisible() ||
       !await keyboardPage.locator('a[href="/business/column/2026-12-21-easy-japanese-safety-instructions/"]').first().isVisible() ||
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-22-residence-renewal-change-company-docs/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-onboard a[href="/business/column/2026-12-22-company-housing-rental-management-toyama/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/column/2026-12-22-multilingual-menu-pop-google-maps/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/#ads-perks"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/ja/perks/"]').isVisible() ||
@@ -1042,6 +1097,8 @@ try {
   if (!await keyboardPage.locator('#biz-columns').isVisible() ||
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-21-job-posting-for-foreign-workers/"]').isVisible() ||
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-22-residence-renewal-change-company-docs/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-onboard a[href="/business/column/2026-12-22-company-housing-rental-management-toyama/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/column/2026-12-22-multilingual-menu-pop-google-maps/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/#ads-perks"]').isVisible() ||
       !await keyboardPage.locator('a[data-cta="biz_columns_hearing"]').isVisible()) {

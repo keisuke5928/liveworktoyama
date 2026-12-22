@@ -1,5 +1,6 @@
 title: Are trains, buses and roads running in heavy snow in Toyama? What if water pipes freeze?
 description: Who this is for: people living in Toyama. First: before you leave home on a heavy-snow day, check official train, bus and road pages. How to check JR West, Ainokaze, Chitetsu and frozen pipes.
+og_description: Who this is for: people living in Toyama. First: on a heavy-snow day, check official train, bus and road pages before you leave home.
 ---
 Toyama can have heavy snow in winter. Trains and buses may run late or stop, and roads can be dangerous. On very cold nights, water pipes can freeze. Check official pages before you go out.
 

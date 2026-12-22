@@ -1,5 +1,6 @@
 title: Xem đèn trang trí mùa đông miễn phí gần ga Toyama ở đâu?
 description: Công viên Kansui, đi bộ 9 phút từ ga Toyama, có đèn trang trí miễn phí mỗi tối từ 17:00 đến 22:00 đến ngày 28/2/2027. Không cần ô tô. Từ ngày 4/12 có thiết kế đặc biệt về vịnh Toyama.
+og_description: Công viên Kansui, đi bộ 9 phút từ ga Toyama, có đèn trang trí miễn phí mỗi tối từ 17:00 đến 22:00 đến ngày 28/2/2027. Không cần ô tô.
 image_alt: Hình minh họa thị trấn mùa đông trước dãy núi Tateyama
 photo_alt: Cầu Tenmon lên đèn lúc hoàng hôn, phản chiếu trên mặt nước ở công viên Kansui
 ---

@@ -1,5 +1,6 @@
 title: How do I rent an apartment in Toyama?
 description: How renting works in Japan for foreign residents: the money you pay first (deposit, key money, fees), guarantors, the documents landlords ask for, house rules, and what to do when you move out. Based on the Japanese government's guide for foreign renters.
+og_description: How renting works in Japan for foreign residents: the money you pay first (deposit, key money, fees), guarantors, the documents landlords ask for, house rules.
 ---
 ## What do I pay when I start renting?
 1. In Japan you usually pay several costs at the start, not only the first month's rent. These can include a deposit (shikikin), key money (reikin) and fees for the agent.

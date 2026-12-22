@@ -1,5 +1,7 @@
 title: Hari libur bersalju, apa yang bisa dilakukan di pusat kota Toyama? Kartu pos lama di Kastel Toyama
 description: Kastel Toyama (Museum Sejarah Lokal Kota Toyama) memamerkan kartu pos bergambar Toyama zaman dulu dari 19 Desember sampai 18 April. Dewasa 210 yen, siswa SMA ke bawah gratis. 10 menit jalan kaki dari Stasiun Toyama.
+og_title: Hari libur bersalju, apa yang bisa dilakukan di pusat kota Toyama?
+og_description: Kastel Toyama (Museum Sejarah Lokal Kota Toyama) memamerkan kartu pos bergambar Toyama zaman dulu dari 19 Desember sampai 18 April. Dewasa 210 yen, siswa SMA ke bawah gratis.
 image_alt: Ilustrasi kota dengan Pegunungan Tateyama di belakangnya
 photo_alt: Kastel Toyama berwarna putih dengan dinding batu di taman kastel
 ---

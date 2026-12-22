@@ -1,5 +1,6 @@
 title: Thủ tục ở tòa thị chính và Cục Xuất nhập cảnh sau khi chuyển nhà
 description: Những việc cần làm ở tòa thị chính sau khi chuyển đến Toyama (đăng ký địa chỉ trong 14 ngày, My Number, bảo hiểm và lương hưu), những thay đổi phải báo cho Cục Xuất nhập cảnh, và những điều cần biết về thẻ lưu trú.
+og_description: Những việc cần làm ở tòa thị chính sau khi chuyển đến Toyama (đăng ký địa chỉ trong 14 ngày, My Number, bảo hiểm và lương hưu), những thay đổi phải báo cho Cục Xuất nhập cảnh.
 ---
 ## Sau khi chuyển nhà cần làm gì ở tòa thị chính?
 1. Đăng ký địa chỉ ở tòa thị chính trong vòng 14 ngày sau khi chuyển đến. Mang theo thẻ lưu trú. Địa chỉ mới sẽ được ghi ở mặt sau thẻ.

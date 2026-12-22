@@ -1,5 +1,6 @@
 title: When does ECO LINK skating in Toyama end? Prices and hours to 11 January
 description: ECO LINK at Grand Plaza in Toyama runs until 11 January 2027. Adults pay 1,000 yen, including skate rental. Weekdays 13:00-19:00, weekends and holidays 10:00-19:00. About 10 minutes by tram from Toyama Station.
+og_description: ECO LINK at Grand Plaza in Toyama runs until 11 January 2027. Adults pay 1,000 yen, including skate rental. Weekdays 13:00-19:00, weekends and holidays 10:00-19:00.
 image_alt: Illustration of a winter town in front of the Tateyama mountains
 photo_alt: Grand Plaza, a glass-roofed square in central Toyama
 ---

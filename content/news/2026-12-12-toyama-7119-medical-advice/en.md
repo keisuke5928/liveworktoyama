@@ -1,5 +1,6 @@
 title: Sick at night or on a holiday in Toyama? Call #7119 for advice from a nurse
 description: In Toyama Prefecture, #7119 gives medical advice by phone at night, on Saturday afternoons, and all day on Sundays, holidays and the New Year holidays. A nurse helps you decide: ambulance, hospital now, or wait.
+og_description: In Toyama Prefecture, #7119 gives medical advice by phone at night, on Saturday afternoons, and all day on Sundays, holidays and the New Year holidays.
 image_alt: Illustration of a town in Toyama with the Tateyama mountains
 ---
 +++ short

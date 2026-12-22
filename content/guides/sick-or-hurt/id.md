@@ -1,5 +1,6 @@
 title: Jika Anda sakit atau terluka
 description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: memanggil ambulans, memilih klinik, apa yang dibawa, klinik malam dan hari libur di Kota Toyama dan Takaoka (jam buka), dan layanan telepon anak #8000.
+og_description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: memanggil ambulans, memilih klinik, apa yang dibawa, klinik malam dan hari libur di Kota Toyama dan Takaoka (jam buka).
 ---
 ## Apa yang harus saya lakukan saat darurat?
 1. Hubungi 119 untuk ambulans. Katakan "kyukyu desu" (ini darurat), lalu sebutkan alamat pelan-pelan.

@@ -1,5 +1,7 @@
 title: Students starting work in April 2027: apply to change your visa from 1 December to the end of January
 description: The Immigration Services Agency asks international students who will start work in April to apply to change from "Student" to a work status between 1 December and the end of January. Here is who should apply, what to prepare and where to go in Toyama.
+og_title: Students starting work in April 2027: change your visa by the end of January
+og_description: Immigration asks international students who will start work in April to apply to change from Student to a work status between 1 December and the end of January.
 image_alt: Illustration of application papers and a pen in front of the Tateyama mountains
 ---
 +++ short

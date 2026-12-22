@@ -1,5 +1,6 @@
 title: Điều chỉnh thuế cuối năm: cần giấy tờ gì để khai người thân ở quê nhà?
 description: Tháng 12, công ty quyết toán thuế thu nhập cả năm cho bạn (nenmatsu chosei). Nếu khai người thân sống ở nước ngoài là người phụ thuộc, bạn phải nộp giấy tờ quan hệ gia đình và giấy tờ chuyển tiền. Cái gì được tính, cái gì không.
+og_description: Tháng 12, công ty quyết toán thuế thu nhập cả năm cho bạn (nenmatsu chosei).
 image_alt: Hình minh họa giấy tờ trước dãy núi Tateyama
 ---
 +++ short

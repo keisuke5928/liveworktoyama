@@ -1,5 +1,7 @@
 title: Will my electricity bill go down this winter? Japan's discount for December to February use
 description: Electricity and city gas used in Japan from December 2026 to February 2027 get a discount on your bill. You do not need to apply. Here are the amounts, a simple example, and how to spot scam emails and calls.
+og_title: Will my electricity bill go down this winter?
+og_description: Electricity and city gas used in Japan from December 2026 to February 2027 get a discount on your bill. You do not need to apply.
 image_alt: Illustration of a snowy town in Toyama in winter
 photo_alt: Electricity meters on the wall of a building in Japan
 ---

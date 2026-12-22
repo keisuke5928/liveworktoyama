@@ -1,5 +1,7 @@
 title: Kerja "gampang, gaji besar" di media sosial adalah kejahatan: tanda-tandanya dan yang harus dilakukan
 description: Badan Kepolisian Nasional memperingatkan tentang "yami baito": unggahan di media sosial yang menjanjikan gaji sangat tinggi untuk kerja mudah, lalu memakai orang untuk perampokan dan penipuan. Menjual rekening bank atau nomor ponsel juga kejahatan. Cara mengenalinya dan tempat minta bantuan.
+og_title: Kerja "gampang, gaji besar" di media sosial adalah kejahatan
+og_description: Badan Kepolisian Nasional memperingatkan tentang yami baito: kerja mudah bergaji tinggi di media sosial yang dipakai untuk kejahatan.
 image_alt: Ilustrasi dokumen dengan latar Pegunungan Tateyama
 ---
 +++ short

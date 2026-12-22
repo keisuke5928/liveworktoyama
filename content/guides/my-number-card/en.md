@@ -1,5 +1,6 @@
 title: How do I renew a My Number Card in Japan? Visa extension, address change and convenience-store certificates
 description: My Number Card for foreign residents: expiry tied to period of stay, what to do after a visa extension, address change in Toyama City, electronic certificates, lost cards, and printing a residence certificate at a convenience store.
+og_title: How do I renew a My Number Card in Japan?
 og_description: My Number Card for foreign residents: expiry follows period of stay, visa extension, Toyama City address change, lost cards, and convenience-store certificates.
 ---
 A My Number Card is optional, but it is used as photo ID, as a health insurance card, and to print certificates at a convenience store. Address registration is a separate step: [Moving procedures](/en/guides/moving-procedures/). Visa renewal: [Renewing your stay](/en/guides/renewing-your-stay/). Health insurance if your company does not cover you: [National Health Insurance](/en/guides/national-health-insurance/).

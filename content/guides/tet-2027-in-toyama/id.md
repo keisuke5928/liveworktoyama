@@ -1,5 +1,6 @@
 title: Tet 2027 di Toyama: kapan, bisakah cuti, dan bagaimana jika tetap tinggal?
 description: Tet (Tahun Baru Imlek Vietnam) 2027 jatuh pada Sabtu 6 Februari. Di Jepang itu bukan hari libur nasional. Cara minta cuti berbayar, yang perlu dicek sebelum pulang, dan tempat bertanya di Toyama. Hanya tanggal resmi.
+og_description: Tet (Tahun Baru Imlek Vietnam) 2027 jatuh pada Sabtu 6 Februari.
 ---
 Tet adalah Tahun Baru Imlek Vietnam. Pada 2027, banyak orang di Toyama ingin cuti atau pulang. Panduan ini tentang tanggal, kerja, dan tinggal di Toyama. Untuk dokumen bandara saat keluar dan masuk kembali, lihat "[Pulang kampung saat Tahun Baru](/id/guides/visiting-home/)".
 

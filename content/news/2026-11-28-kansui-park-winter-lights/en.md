@@ -1,5 +1,6 @@
 title: Where can I see free winter lights near Toyama Station?
 description: Kansui Park, 9 minutes on foot from Toyama Station, has free illuminations every evening from 17:00 to 22:00 until February 28, 2027. No car needed. A special Toyama Bay design starts December 4.
+og_description: Kansui Park, 9 minutes on foot from Toyama Station, has free illuminations every evening from 17:00 to 22:00 until February 28, 2027. No car needed.
 image_alt: Illustration of a town in winter in front of the Tateyama mountains
 photo_alt: Tenmon Bridge lit up at dusk, reflected in the water at Kansui Park
 ---

@@ -1,5 +1,6 @@
 title: Child allowance (jidō teate) in Japan for foreigners: who can get it, how much, how to apply
 description: Foreign residents raising children in Japan can get the child allowance. 15,000 yen a month under age 3, 10,000 yen up to high school age, 30,000 yen from the third child. Apply at your city office within 15 days of a birth or a move.
+og_description: Foreign residents raising children in Japan can get the child allowance.
 ---
 The child allowance (jidō teate) is money from Japan for people who raise children. It depends on where you live, not on your nationality. If you live in Japan with your child, you can usually get it.
 

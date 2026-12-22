@@ -275,6 +275,8 @@ if biz_page.exists():
                  '/business/column/2026-12-21-easy-japanese-safety-instructions/',
                  '/business/column/2026-12-22-residence-renewal-change-company-docs/',
                  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
+                 '/business/column/2026-12-22-company-housing-rental-management-toyama/',
+                 '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/',
                  '"@type":"FAQPage"', '"@type":"WebPage"', '"@type":"Service"'):
         if need not in biz:
             problems.append(f"business/index.html: missing {need}")
@@ -365,6 +367,15 @@ if partners.exists():
         'data-cta="partners_copy_url"',
         'data-cta="partners_card_ja"',
         'data-cta="partners_card_business"',
+        'data-cta="partners_jump_kit"',
+        'data-cta="partners_jump_print"',
+        'data-cta="partners_mail"',
+        'data-cta="partners_poster_page"',
+        'data-cta="partners_poster_intro"',
+        'data-cta="partners_contact"',
+        '"@type":"WebPage"',
+        '"@type":"BreadcrumbList"',
+        '"@type":"Organization"',
         "https://liveworktoyama.com/en/",
         "https://liveworktoyama.com/easy/",
         "https://liveworktoyama.com/ja/",
@@ -381,6 +392,20 @@ if partners.exists():
             problems.append(f"partners/index.html: must not mention {banned}")
     if "/business/#ads-perks" not in partners_html:
         problems.append("partners/index.html: missing ads-perks link for shops")
+    partners_webpage = next((b for b in jsonld_blocks(partners_html) if b.get("@type") == "WebPage"), None)
+    partners_crumbs = next((b for b in jsonld_blocks(partners_html) if b.get("@type") == "BreadcrumbList"), None)
+    partners_org = next((b for b in jsonld_blocks(partners_html) if b.get("@type") == "Organization"), None)
+    if not partners_webpage or partners_webpage.get("url") != "https://liveworktoyama.com/partners/":
+        problems.append("partners/index.html: WebPage JSON-LD is missing or has the wrong URL")
+    if not partners_crumbs:
+        problems.append("partners/index.html: BreadcrumbList JSON-LD is missing")
+    if not partners_org:
+        problems.append("partners/index.html: Organization JSON-LD is missing")
+    else:
+        blob = json.dumps(partners_org, ensure_ascii=False) + json.dumps(partners_webpage or {}, ensure_ascii=False)
+        for banned in ("人材紹介", "人材派遣", "特定技能支援", "ONE NEXUS", "ワンネクサス", "許可番号"):
+            if banned in blob:
+                problems.append(f"partners/index.html: JSON-LD must not mention {banned}")
 
 # perks listing path for shops (5 languages) and business columns
 for lang in LANGS:
@@ -398,6 +423,12 @@ for lang in LANGS:
         'data-cta="perks_intro_poster"',
         'data-cta="perks_intro_card"',
         'data-cta="perks_intro_partners"',
+        'class="sect share"',
+        'data-cta="share_facebook"',
+        'data-cta="share_line"',
+        'data-cta="share_copy"',
+        'data-cta="share_native"',
+        'data-cta="follow_facebook"',
         "/business/?contact=ads#contact-biz",
         "/poster/",
         f"/cards/lwt-card-{lang}.pdf",
@@ -427,14 +458,16 @@ if col_root.exists():
                  '/business/column/2026-12-21-easy-japanese-safety-instructions/',
                  '/business/column/2026-12-22-residence-renewal-change-company-docs/',
                  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
+                 '/business/column/2026-12-22-company-housing-rental-management-toyama/',
+                 '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/',
                  '/business/#ads-perks', '/ja/perks/', '/business/?contact=ads#contact-biz',
                  '"@type":"CollectionPage"', '"@type":"ItemList"',
                  '採用前・求人準備', '受け入れ準備', '定着・現場の多言語化', '店舗・サービスのPR'):
         if need not in index_html:
             problems.append(f"business/column/index.html: missing {need}")
     col_pages = list(col_root.glob("*/index.html"))
-    if len(col_pages) < 10:
-        problems.append(f"business/column: expected at least 10 articles, found {len(col_pages)}")
+    if len(col_pages) < 12:
+        problems.append(f"business/column: expected at least 12 articles, found {len(col_pages)}")
     if index_html:
         blocks = jsonld_blocks(index_html)
         collection = next((b for b in blocks if b.get("@type") == "CollectionPage"), None)
@@ -502,6 +535,36 @@ if col_root.exists():
                          "/business/?contact=hiring#contact-biz",
                          "/partners/",
                          "/cards/lwt-card-business-ja.pdf",
+                         '"@type":"FAQPage"'):
+                if need not in text:
+                    problems.append(f"{rel}: missing {need}")
+        if "2026-12-22-company-housing-rental-management-toyama" in rel:
+            for need in ("2026年12月22日確認",
+                         "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html",
+                         "https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html",
+                         "https://www.city.toyama.lg.jp/kurashi/road/1010280/1006938.html",
+                         "https://www.city.toyama.lg.jp/kurashi/suido/1018440/1018458/1007713.html",
+                         "/ja/guides/renting-an-apartment/",
+                         "/ja/guides/winter-clothes-and-heating/",
+                         "/ja/guides/garbage-sorting/",
+                         "/business/column/2026-12-21-onboarding-life-checklist-toyama/",
+                         "/business/?contact=hiring#contact-biz",
+                         "/partners/",
+                         '"@type":"FAQPage"'):
+                if need not in text:
+                    problems.append(f"{rel}: missing {need}")
+        if "2026-12-22-foreign-staff-exit-checklist-toyama" in rel:
+            for need in ("2026年12月22日確認",
+                         "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/gaikokujin/todokede/index.html",
+                         "https://www.nenkin.go.jp/service/kounen/tekiyo/hihokensha1/20150407-02.html",
+                         "https://www.city.toyama.lg.jp/faq/1008447/1009953/1009407.html",
+                         "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html",
+                         "行政書士",
+                         "/ja/guides/pension-lump-sum/",
+                         "/ja/guides/moving-out/",
+                         "/business/column/2026-12-06-hiring-foreign-workers-procedures/",
+                         "/business/?contact=hiring#contact-biz",
+                         "/partners/",
                          '"@type":"FAQPage"'):
                 if need not in text:
                     problems.append(f"{rel}: missing {need}")
@@ -589,7 +652,7 @@ if reels_dir.exists():
         prompt = str(cfg.get("prompt") or "")
         prompt_l = prompt.lower()
         if slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
-                    "owning-a-car", "my-number-card"):
+                    "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy"):
             if "no people" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no people")
             if "no readable" not in prompt_l and "no text" not in prompt_l:
@@ -612,7 +675,7 @@ if reels_dir.exists():
                     problems.append(f"reels/{f.name}: point {i} en is too long for the reel card")
 
 for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
-             "owning-a-car", "my-number-card"):
+             "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy"):
     if not (ROOT / "content" / "reels" / f"{slug}.json").exists():
         problems.append(f"reels/{slug}.json: missing")
 
@@ -620,12 +683,31 @@ for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-
 for lang in LANGS:
     news_root = SITE / lang / "news"
     if news_root.exists():
-        sample = next((p for p in sorted(news_root.glob("*/index.html"))), None)
-        if sample:
+        news_list = news_root / "index.html"
+        if news_list.exists():
+            html = news_list.read_text(encoding="utf-8")
+            for need in ('class="sect share"', 'data-cta="share_facebook"', 'data-cta="share_copy"',
+                         'data-cta="share_native"', 'data-cta="follow_facebook"'):
+                if need not in html:
+                    problems.append(f"{lang}/news/index.html: missing {need}")
+        for sample in sorted(news_root.glob("*/index.html")):
             html = sample.read_text(encoding="utf-8")
             rel = sample.relative_to(SITE).as_posix()
             for need in ('class="sect share"', 'data-share-net="facebook"', 'data-cta="share_facebook"',
-                         'data-cta="share_copy"', 'data-cta="news_help"'):
+                         'data-cta="share_copy"', 'data-cta="share_native"', 'data-cta="share_line"',
+                         'data-cta="follow_facebook"', 'data-cta="news_help"'):
+                if need not in html:
+                    problems.append(f"{rel}: missing {need}")
+    help_root = SITE / lang / "help"
+    if help_root.exists():
+        for sample in [help_root / "index.html", *sorted(help_root.glob("*/index.html"))]:
+            if not sample.exists():
+                problems.append(f"{sample.relative_to(SITE).as_posix()}: missing")
+                continue
+            html = sample.read_text(encoding="utf-8")
+            rel = sample.relative_to(SITE).as_posix()
+            for need in ('class="sect share"', 'data-cta="share_facebook"', 'data-cta="share_line"',
+                         'data-cta="share_copy"', 'data-cta="share_native"', 'data-cta="follow_facebook"'):
                 if need not in html:
                     problems.append(f"{rel}: missing {need}")
     for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads",
@@ -697,17 +779,23 @@ for lang in LANGS:
     og_targets.append(SITE / lang / "students" / "index.html")
     og_targets.append(SITE / lang / "guides" / "index.html")
     og_targets.append(SITE / lang / "news" / "index.html")
-    for slug in ("owning-a-car", "my-number-card"):
+    for slug in ("owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy"):
         og_targets.append(SITE / lang / "guides" / slug / "index.html")
     guides_root = SITE / lang / "guides"
     if guides_root.exists():
         og_targets.extend(sorted(p for p in guides_root.glob("*/index.html")))
-og_targets += [SITE / "my" / "index.html", SITE / "partners" / "index.html", SITE / "business" / "column" / "index.html"]
+    og_targets.append(SITE / lang / "help" / "index.html")
+    help_root = SITE / lang / "help"
+    if help_root.exists():
+        og_targets.extend(sorted(p for p in help_root.glob("*/index.html")))
+    news_root = SITE / lang / "news"
+    if news_root.exists():
+        og_targets.extend(sorted(p for p in news_root.glob("*/index.html")))
+og_targets += [SITE / "my" / "index.html", SITE / "partners" / "index.html", SITE / "business" / "column" / "index.html",
+               SITE / "about" / "index.html", SITE / "business" / "index.html"]
 col_root = SITE / "business" / "column"
 if col_root.exists():
     og_targets.extend(sorted(p for p in col_root.glob("*/index.html")))
-for lang in LANGS:
-    og_targets.append(SITE / lang / "news" / "2026-12-21-applying-from-abroad" / "index.html")
 
 for page in og_targets:
     rel = page.relative_to(SITE).as_posix() if page.exists() else str(page)

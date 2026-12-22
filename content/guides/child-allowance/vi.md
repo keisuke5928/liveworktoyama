@@ -1,5 +1,6 @@
 title: Trợ cấp nuôi con (jidō teate) ở Nhật cho người nước ngoài: ai được nhận, bao nhiêu tiền, cách đăng ký
 description: Người nước ngoài sống ở Nhật và nuôi con được nhận trợ cấp nuôi con. Dưới 3 tuổi 15.000 yên/tháng, đến hết tuổi cấp 3 là 10.000 yên/tháng, từ con thứ 3 là 30.000 yên/tháng. Đăng ký ở tòa thị chính trong 15 ngày sau khi sinh hoặc chuyển nhà.
+og_description: Người nước ngoài sống ở Nhật và nuôi con được nhận trợ cấp nuôi con.
 ---
 Trợ cấp nuôi con (jidō teate) là tiền Nhật Bản trả cho người đang nuôi con. Việc được nhận dựa vào nơi bạn sống, không dựa vào quốc tịch. Nếu bạn sống ở Nhật cùng con, thường bạn sẽ được nhận.
 

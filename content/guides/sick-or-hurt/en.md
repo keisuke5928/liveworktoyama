@@ -1,5 +1,6 @@
 title: If you get sick or hurt
 description: What to do if you get sick or injured in Toyama: calling an ambulance, choosing a clinic, what to bring, night and holiday clinics in Toyama City and Takaoka with hours, and the children's medical phone line #8000.
+og_description: What to do if you get sick or injured in Toyama: calling an ambulance, choosing a clinic, what to bring, and night and holiday clinics.
 ---
 ## What do I do in an emergency?
 1. Call 119 for an ambulance. Say "kyukyu desu" (it is an emergency), then your address slowly.

@@ -1,5 +1,6 @@
 title: Làm việc ở nhà máy tại Nhật như thế nào? Công việc, visa và tiếng Nhật
 description: Thông tin cho người nước ngoài muốn làm việc ở nhà máy tại Nhật: loại công việc, kỹ năng đặc định ngành sản xuất (kỳ thi, tiếng Nhật), làm ca, từ ngữ an toàn và tin tuyển dụng nhà máy mới nhất ở Toyama.
+og_description: Thông tin cho người nước ngoài muốn làm việc ở nhà máy tại Nhật: loại công việc, kỹ năng đặc định ngành sản xuất (kỳ thi, tiếng Nhật), làm ca.
 ---
 ## Nhà máy có những công việc gì?
 1. Gia công cơ khí, kim loại: cắt, dập, hàn, sơn.

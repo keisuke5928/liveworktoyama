@@ -1,5 +1,6 @@
 title: Naik sepeda di Toyama? Mulai April 2026 ada denda (tilang biru)
 description: Sejak 1 April 2026, pesepeda berusia 16 tahun ke atas bisa mendapat "tilang biru" dan membayar denda karena pelanggaran lalu lintas, misalnya menerobos lampu merah (6.000 yen) atau bersepeda malam tanpa lampu (5.000 yen).
+og_description: Sejak 1 April 2026, pesepeda berusia 16 tahun ke atas bisa mendapat tilang biru dan membayar denda karena pelanggaran lalu lintas.
 image_alt: Ilustrasi jalan kota dengan latar Pegunungan Tateyama
 ---
 +++ short

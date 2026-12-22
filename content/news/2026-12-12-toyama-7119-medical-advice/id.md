@@ -1,5 +1,6 @@
 title: Sakit malam hari atau saat libur di Toyama? Hubungi #7119 untuk saran perawat
 description: Di Prefektur Toyama, #7119 memberi saran medis lewat telepon pada malam hari, Sabtu sore, dan sepanjang hari pada Minggu, hari libur nasional, dan libur Tahun Baru. Perawat membantu Anda memutuskan: ambulans, ke rumah sakit sekarang, atau menunggu.
+og_description: Di Prefektur Toyama, #7119 memberi saran medis lewat telepon pada malam hari, Sabtu sore, dan sepanjang hari pada Minggu, hari libur nasional, dan libur Tahun Baru.
 image_alt: Ilustrasi kota di Toyama dengan pegunungan Tateyama
 ---
 +++ short

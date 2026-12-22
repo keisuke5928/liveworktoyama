@@ -1,5 +1,6 @@
 title: Where can I see a dentist or buy medicine in Toyama?
 description: How to find a dentist and a pharmacy in Toyama, holiday and night emergency dental care (Toyama Prefectural Dental Health Center, 076-433-2039), Sunday duty pharmacies, and how over-the-counter medicine is sold.
+og_description: Find a dentist and pharmacy in Toyama, holiday dental care (076-433-2039), Sunday duty pharmacies, and how to buy medicine without a prescription.
 ---
 A toothache or a need for medicine is common after work or on a Sunday. This page is for dental clinics, pharmacies and drugstore medicine. For fever, injury or an ambulance, see [If you get sick or hurt](/en/guides/sick-or-hurt/).
 

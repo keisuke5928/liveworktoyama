@@ -1,5 +1,7 @@
 title: Will Specified Skilled Workers in construction be allowed to clear snow? Japan's plan for this winter
 description: Japan plans to let foreign workers in construction (Specified Skilled Worker and Employment for Skill Development) do snow removal in heavy-snow areas, possibly from this winter, with conditions. It is not decided yet. Here is what was reported and what to do now.
+og_title: Will Specified Skilled Workers in construction be allowed to clear snow?
+og_description: Japan plans to let foreign construction workers do snow removal in heavy-snow areas, possibly from this winter. It is not decided yet.
 image_alt: Illustration of a snowy town and road in Toyama
 ---
 +++ short

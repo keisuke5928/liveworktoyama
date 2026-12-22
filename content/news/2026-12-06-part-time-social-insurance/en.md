@@ -1,5 +1,7 @@
 title: Part-time worker: can you join company social insurance? The 88,000-yen rule ended in October 2026
 description: For part-time workers in Japan, the rule that you must earn at least 88,000 yen a month to join company health insurance and pension ended in October 2026. Here are the current conditions, why nationality does not matter, and the lump-sum payment when you leave Japan.
+og_title: Part-time worker: can you join company social insurance?
+og_description: For part-time workers in Japan, the rule that you must earn at least 88,000 yen a month to join company health insurance and pension ended in October 2026.
 image_alt: Illustration of a factory and a pay slip in front of the Tateyama mountains
 ---
 +++ short

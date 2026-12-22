@@ -1,5 +1,6 @@
 title: Năm nay còn đi được tàu Torokko hẻm núi Kurobe không?
 description: Đường sắt hẻm núi Kurobe chạy toàn tuyến Unazuki–Keyakidaira đến ngày 30/11/2026, và chạy khứ hồi ngắn Unazuki–Sasadaira từ ngày 1 đến 6/12 (đặt chỗ qua điện thoại). Sau đó nghỉ mùa đông. Từ Toyama có thể đi tàu đến Unazuki Onsen.
+og_description: Đường sắt hẻm núi Kurobe chạy toàn tuyến Unazuki–Keyakidaira đến ngày 30/11/2026, và chạy khứ hồi ngắn Unazuki–Sasadaira từ ngày 1 đến 6/12 (đặt chỗ qua điện thoại).
 image_alt: Hình minh họa núi tuyết ở Toyama
 photo_alt: Cầu đỏ Shin-Yamabiko bắc qua sông Kurobe mùa thu, gần Unazuki Onsen
 ---

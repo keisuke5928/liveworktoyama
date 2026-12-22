@@ -1,5 +1,6 @@
 title: Lapor ke kantor kota dan imigrasi setelah pindah
 description: Yang harus dilakukan di kantor kota setelah pindah ke Toyama (lapor alamat dalam 14 hari, My Number, asuransi dan pensiun), perubahan yang harus dilaporkan ke imigrasi, dan hal penting tentang kartu izin tinggal.
+og_description: Yang harus dilakukan di kantor kota setelah pindah ke Toyama (lapor alamat dalam 14 hari, My Number, asuransi dan pensiun), perubahan yang harus dilaporkan ke imigrasi.
 ---
 ## Apa yang harus saya lakukan di kantor kota setelah pindah?
 1. Daftarkan alamat di kantor kota dalam 14 hari setelah pindah. Bawa kartu izin tinggal. Alamat baru ditulis di bagian belakang kartu.

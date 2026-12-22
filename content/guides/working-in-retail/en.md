@@ -1,5 +1,6 @@
 title: How can I work at a shop or supermarket in Japan? Jobs, visa and Japanese
 description: Shop, supermarket and convenience store jobs for foreign workers in Japan: what the work is, which visas allow it (part-time for students, no Specified Skilled Worker field for retail), useful Japanese, and the newest shop job listings in Toyama.
+og_description: Shop, supermarket and convenience store jobs for foreign workers in Japan: the work, which visas allow it, useful Japanese, and Toyama listings.
 ---
 ## What kind of shop jobs are there?
 1. Supermarket: putting products on shelves, checking prices, the cash register, cutting fish or vegetables in the back room.
