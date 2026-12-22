@@ -1,5 +1,6 @@
 title: Bagaimana memiliki mobil di Toyama? Uji KIR, asuransi, pajak, dan surat parkir
 description: Membeli dan menjaga mobil di Toyama: uji KIR (shaken), asuransi wajib dan sukarela, pajak mobil di bulan Mei, pajak kei car, dan surat parkir (shako shomei). Kantor dan batas resmi.
+og_description: Membeli dan menjaga mobil di Toyama: uji KIR (shaken), asuransi wajib dan sukarela, pajak mobil di bulan Mei, pajak kei car, dan surat parkir (shako shomei).
 ---
 Di Toyama banyak orang butuh mobil untuk kerja dan belanja. SIM saja tidak cukup. Perlu juga uji KIR, asuransi, pajak, dan tempat parkir yang sah. Aturan SIM: [SIM](/id/guides/driving-license/). Mengemudi musim dingin: [Mengemudi di jalan bersalju](/id/guides/driving-in-snow/).
 

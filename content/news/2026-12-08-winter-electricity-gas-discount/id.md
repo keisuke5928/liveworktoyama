@@ -1,5 +1,7 @@
 title: Apakah tagihan listrik musim dingin ini turun? Potongan listrik dan gas di Jepang untuk pemakaian Desember sampai Februari
 description: Listrik dan gas kota yang dipakai di Jepang dari Desember 2026 sampai Februari 2027 mendapat potongan langsung di tagihan. Tidak perlu mendaftar. Besar potongan, contoh hitungan, dan cara mengenali email serta telepon penipuan.
+og_title: Apakah tagihan listrik musim dingin ini turun?
+og_description: Listrik dan gas kota yang dipakai di Jepang dari Desember 2026 sampai Februari 2027 mendapat potongan langsung di tagihan. Tidak perlu mendaftar.
 image_alt: Ilustrasi kota bersalju di Toyama
 photo_alt: Meteran listrik di dinding gedung di Jepang
 ---

@@ -1,5 +1,6 @@
 title: Kapan hari sampah terakhir tahun ini di Kota Toyama? Jadwal Tahun Baru 2026–2027
 description: Di Kota Toyama, tidak ada pengumpulan sampah dari 31 Desember sampai 3 Januari. Di banyak wilayah hari terakhir adalah 28 atau 29 Desember, dan pengumpulan dimulai lagi 4 Januari 2027. Cek kalender wilayah Anda.
+og_description: Di Kota Toyama, tidak ada pengumpulan sampah dari 31 Desember sampai 3 Januari.
 image_alt: Ilustrasi kota di Toyama dengan pegunungan Tateyama
 ---
 +++ short

@@ -1,5 +1,6 @@
 title: Di mana bisa melihat kapal layar besar yang bercahaya di malam hari di Toyama?
 description: Taman Kaiwomaru di Kota Imizu punya kapal layar bersejarah Kaiwo Maru, bekas kapal latih. Taman gratis, masuk ke kapal 500 yen untuk dewasa. Pada malam hari kapal diterangi lampu. Bisa naik trem Manyo dari Stasiun Takaoka.
+og_description: Taman Kaiwomaru di Kota Imizu punya kapal layar bersejarah Kaiwo Maru, bekas kapal latih. Taman gratis, masuk ke kapal 500 yen untuk dewasa. Pada malam hari kapal diterangi lampu.
 image_alt: Ilustrasi kota di depan Pegunungan Tateyama
 photo_alt: Kapal layar Kaiwo Maru diterangi lampu di malam hari, terpantul di air
 ---

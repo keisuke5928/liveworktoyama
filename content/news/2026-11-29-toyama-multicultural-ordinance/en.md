@@ -1,5 +1,6 @@
 title: Toyama's plan for a multicultural ordinance: where does it stand?
 description: Toyama Prefecture is preparing an ordinance on living together with foreign residents. What the draft says, what the prefectural assembly is discussing, and what it means for you now.
+og_description: Toyama Prefecture is preparing an ordinance on living together with foreign residents.
 image_alt: Illustration of documents in front of the Tateyama mountains
 ---
 +++ short

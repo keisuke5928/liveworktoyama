@@ -1,5 +1,6 @@
 title: How can I work in construction in Japan? Jobs, visa and Japanese
 description: Construction jobs for foreign workers in Japan: types of work, the Specified Skilled Worker (construction) test and Japanese level, safety and winter work, useful Japanese on site, and the newest construction job listings in Toyama.
+og_description: Construction jobs for foreign workers in Japan: types of work, the Specified Skilled Worker (construction) test and Japanese level, safety and winter work.
 ---
 ## What kind of construction jobs are there?
 1. Civil engineering (土木): roads, bridges, rivers.

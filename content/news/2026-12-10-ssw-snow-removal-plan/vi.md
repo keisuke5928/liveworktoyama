@@ -1,5 +1,7 @@
 title: Lao động Kỹ năng đặc định ngành xây dựng sẽ được dọn tuyết? Kế hoạch của Nhật cho mùa đông này
 description: Nhật có kế hoạch cho phép lao động nước ngoài ngành xây dựng (Kỹ năng đặc định và Đào tạo việc làm) dọn tuyết ở vùng tuyết dày, có thể từ mùa đông này, kèm điều kiện. Chưa được quyết định. Nội dung báo chí đưa tin và việc cần chú ý bây giờ.
+og_title: Lao động Kỹ năng đặc định ngành xây dựng sẽ được dọn tuyết?
+og_description: Nhật có kế hoạch cho phép lao động nước ngoài ngành xây dựng (Kỹ năng đặc định và Đào tạo việc làm) dọn tuyết ở vùng tuyết dày, có thể từ mùa đông này, kèm điều kiện.
 image_alt: Hình minh họa thị trấn và con đường phủ tuyết ở Toyama
 ---
 +++ short

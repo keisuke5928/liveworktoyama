@@ -1,5 +1,6 @@
 title: Year-end tax adjustment: what papers do I need for family in my home country?
 description: In December, your company settles your income tax for the year (nenmatsu chosei). If you claim family members living abroad as dependents, you must show family and money transfer documents. What counts and what does not.
+og_description: In December, your company settles your income tax for the year (nenmatsu chosei).
 image_alt: Illustration of documents in front of the Tateyama mountains
 ---
 +++ short

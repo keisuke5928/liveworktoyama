@@ -1,5 +1,6 @@
 title: What can I do in central Toyama on a snowy day off? Old postcards at Toyama Castle
 description: Toyama Castle (Toyama Municipal Folk Museum) shows old picture postcards of Toyama from 19 December to 18 April. Adults 210 yen, high school students and younger free. 10 minutes on foot from Toyama Station.
+og_description: Toyama Castle (Toyama Municipal Folk Museum) shows old picture postcards of Toyama from 19 December to 18 April. Adults 210 yen, high school students and younger free.
 image_alt: Illustration of a town with the Tateyama mountains behind it
 photo_alt: Toyama Castle, a white castle building with stone walls, in the castle park
 ---

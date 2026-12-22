@@ -1,5 +1,6 @@
 title: Việc "nhẹ lương cao" trên mạng xã hội là phạm tội: dấu hiệu nhận biết và cần làm gì
 description: Cơ quan Cảnh sát Quốc gia cảnh báo về "yami baito": bài đăng trên mạng xã hội hứa trả lương rất cao cho việc dễ, rồi lợi dụng người ứng tuyển để cướp và lừa đảo. Bán tài khoản ngân hàng hay số điện thoại cũng là phạm tội. Cách nhận biết và nơi xin giúp đỡ.
+og_description: Cơ quan Cảnh sát Quốc gia cảnh báo về "yami baito": bài đăng trên mạng xã hội hứa trả lương rất cao cho việc dễ, rồi lợi dụng người ứng tuyển để cướp và lừa đảo.
 image_alt: Hình minh họa giấy tờ trước dãy núi Tateyama
 ---
 +++ short

@@ -1,5 +1,6 @@
 title: Where can I see a big sailing ship lit up at night in Toyama?
 description: Kaiwomaru Park in Imizu City is home to the Kaiwo Maru, a historic training sailing ship. The park is free, and going inside the ship costs 500 yen for adults. At night the ship is lit up. You can go by the Manyo Line tram from Takaoka Station.
+og_description: Kaiwomaru Park in Imizu City is home to the Kaiwo Maru, a historic training sailing ship. The park is free, and going inside the ship costs 500 yen for adults.
 image_alt: Illustration of a town in front of the Tateyama mountains
 photo_alt: The sailing ship Kaiwo Maru lit up at night, reflected in the water
 ---

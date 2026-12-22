@@ -63,6 +63,10 @@ function jaDoc(file) {
 }
 
 jobs.push({ lang: 'ja', key: 'partners', label: '学校・自治体のみなさまへ', title: '紹介・リンク設置キット', sub: 'ポスター、連絡先カード、紹介文を無料で使えます', icon: 'book' });
+jobs.push({ lang: 'ja', key: 'about', label: 'About / 掲載方針', title: '運営者情報と求人掲載方針', sub: '職業紹介や応募の取り次ぎはしません', icon: 'book' });
+jobs.push({ lang: 'ja', key: 'business', label: '企業のみなさまへ', title: '富山の外国人採用支援', sub: '多言語の求人・SNS広告・面接通訳', icon: 'work' });
+jobs.push({ lang: 'ja', key: 'poster', label: '掲示用ポスター', title: '外国人の方向け A4ポスター', sub: '寮・休憩室・窓口に貼れます', icon: 'book' });
+jobs.push({ lang: 'ja', key: 'yado-app', label: '宿のはじめて帳', title: '外国人スタッフ向けアプリ', sub: '開発中。試験導入する宿を募集しています', icon: 'home' });
 jobs.push({ lang: 'ja', key: 'column', label: '企業向けコラム', title: '富山の外国人採用', sub: '届出、在留カード、受け入れ準備、定着フォロー', icon: 'work' });
 const colDir = path.join(ROOT, 'content/business-column');
 if (fs.existsSync(colDir)) {

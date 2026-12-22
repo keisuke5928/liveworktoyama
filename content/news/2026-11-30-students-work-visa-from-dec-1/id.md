@@ -1,5 +1,7 @@
 title: Pelajar yang mulai bekerja April 2027: ajukan perubahan status izin tinggal dari 1 Desember sampai akhir Januari
 description: Badan Imigrasi Jepang meminta pelajar asing yang akan mulai bekerja pada bulan April mengajukan perubahan dari "Pelajar" ke status kerja antara 1 Desember dan akhir Januari. Berikut siapa yang perlu mengajukan, dokumen yang perlu disiapkan, dan tempat pengajuan di Toyama.
+og_title: Pelajar mulai kerja April 2027: ubah status visa sampai akhir Januari
+og_description: Badan Imigrasi Jepang meminta pelajar asing yang akan mulai bekerja pada bulan April mengajukan perubahan dari "Pelajar" ke status kerja antara 1 Desember dan akhir Januari.
 image_alt: Ilustrasi berkas pengajuan dan pena dengan latar Pegunungan Tateyama
 ---
 +++ short

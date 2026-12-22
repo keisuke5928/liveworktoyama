@@ -1,5 +1,6 @@
 title: Ngày nghỉ có tuyết, làm gì ở trung tâm Toyama? Bưu thiếp xưa ở lâu đài Toyama
 description: Lâu đài Toyama (Bảo tàng Lịch sử Địa phương Toyama) trưng bày bưu thiếp xưa về Toyama từ 19/12 đến 18/4. Người lớn 210 yên, từ học sinh THPT trở xuống miễn phí. Đi bộ 10 phút từ ga Toyama.
+og_description: Lâu đài Toyama (Bảo tàng Lịch sử Địa phương Toyama) trưng bày bưu thiếp xưa về Toyama từ 19/12 đến 18/4. Người lớn 210 yên, từ học sinh THPT trở xuống miễn phí.
 image_alt: Hình minh họa thị trấn với dãy núi Tateyama phía sau
 photo_alt: Lâu đài Toyama màu trắng với tường đá trong công viên lâu đài
 ---

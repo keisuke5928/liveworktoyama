@@ -1,5 +1,6 @@
 title: Heavy snow or an earthquake: how do I get alerts in my own language?
 description: Free official tools for Toyama residents: the Safety tips app (15 languages, push alerts), the Japan Meteorological Agency's weather warnings in 14 languages including Vietnamese and Indonesian, and Toyama's disaster information.
+og_description: Free official tools for Toyama residents: the Safety tips app (15 languages) and weather warnings in 14 languages, including Vietnamese and Indonesian.
 image_alt: Illustration of snowy houses in front of the Tateyama mountains
 ---
 +++ short

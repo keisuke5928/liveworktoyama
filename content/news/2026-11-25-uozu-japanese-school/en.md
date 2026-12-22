@@ -1,5 +1,6 @@
 title: When does the Uozu Japanese language school open? April 2027, 100 students
 description: Who this is for: people who want to study Japanese in Toyama. First: the Uozu school is planned to open in April 2027. ICA International Conversation Academy Uozu is certified, with a capacity of 100.
+og_description: Who this is for: people who want to study Japanese in Toyama. First: the Uozu school is planned to open in April 2027.
 image_alt: Illustration of a school building with cherry trees and students in front of the Tateyama mountains
 photo_alt: Toyama Bay seen from Uozu
 ---

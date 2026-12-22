@@ -1,5 +1,6 @@
 title: Tuyết lớn ở Toyama: tàu, xe buýt, đường có chạy không? Ống nước đóng băng thì làm gì?
 description: Dành cho: người sống ở Toyama. Việc làm trước: ngày tuyết lớn, xem trang chính thức về tàu, xe buýt và đường trước khi ra khỏi nhà. Cách kiểm tra JR West, Ainokaze, Chitetsu và ống nước đóng băng.
+og_description: Dành cho: người sống ở Toyama. Việc làm trước: ngày tuyết lớn, xem trang chính thức về tàu, xe buýt và đường trước khi ra khỏi nhà.
 ---
 Mùa đông ở Toyama có thể có tuyết lớn. Tàu và xe buýt có thể chậm hoặc dừng, đường cũng nguy hiểm. Đêm quá lạnh, ống nước có thể đóng băng. Hãy xem trang chính thức trước khi ra ngoài.
 

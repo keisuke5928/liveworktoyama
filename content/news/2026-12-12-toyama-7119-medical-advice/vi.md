@@ -1,5 +1,6 @@
 title: Bị ốm vào ban đêm hoặc ngày nghỉ ở Toyama? Gọi #7119 để y tá tư vấn
 description: Ở tỉnh Toyama, số #7119 tư vấn y tế qua điện thoại vào ban đêm, chiều thứ Bảy, và cả ngày Chủ nhật, ngày lễ, dịp Tết dương lịch. Y tá giúp bạn quyết định: gọi xe cấp cứu, đi bệnh viện ngay hay chờ.
+og_description: Ở tỉnh Toyama, số #7119 tư vấn y tế qua điện thoại vào ban đêm, chiều thứ Bảy, và cả ngày Chủ nhật, ngày lễ, dịp Tết dương lịch.
 image_alt: Hình minh họa thị trấn Toyama và dãy núi Tateyama
 ---
 +++ short

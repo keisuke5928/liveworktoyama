@@ -1,5 +1,6 @@
 title: Nghỉ việc ở Nhật thì làm gì trước? Bảo hiểm, nenkin, trợ cấp thất nghiệp, tư cách lưu trú
 description: Các thủ tục cần làm trong 14 ngày sau khi nghỉ việc ở Nhật, giấy tờ cần nhận từ công ty, trợ cấp thất nghiệp, thuế cư trú và lưu ý về tư cách lưu trú khi chưa có việc mới. Kèm nơi hỏi ở Toyama.
+og_description: Các thủ tục cần làm trong 14 ngày sau khi nghỉ việc ở Nhật, giấy tờ cần nhận từ công ty, trợ cấp thất nghiệp, thuế cư trú và lưu ý về tư cách lưu trú khi chưa có việc mới.
 ---
 Sau khi nghỉ việc, có nhiều thủ tục có hạn chót. Dù đã có việc mới hay chưa, hãy kiểm tra theo thứ tự dưới đây. Chúng tôi không phán đoán trường hợp visa của từng người. Hãy hỏi cục xuất nhập cảnh hoặc hành chính thư sĩ (gyōseishoshi).
 

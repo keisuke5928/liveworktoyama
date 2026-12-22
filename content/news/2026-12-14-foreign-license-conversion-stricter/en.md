@@ -1,5 +1,6 @@
 title: Changing a foreign driver's license in Japan: the stricter test and how to apply in Toyama
 description: Since October 2025, converting a foreign driver's license (gaimen kirikae) in Japan means a 50-question test (45 correct to pass), a harder driving check and a residence certificate. Here is how to apply in Toyama.
+og_description: Since October 2025, converting a foreign driver's license in Japan means a 50-question test, a harder driving check and a residence certificate.
 image_alt: Illustration of documents and a driver's license
 ---
 +++ short

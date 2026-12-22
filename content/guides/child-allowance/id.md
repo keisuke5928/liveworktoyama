@@ -1,5 +1,6 @@
 title: Tunjangan anak (jidō teate) di Jepang untuk orang asing: siapa yang dapat, berapa, cara daftar
 description: Orang asing yang tinggal di Jepang dan membesarkan anak bisa mendapat tunjangan anak. Di bawah 3 tahun 15.000 yen/bulan, sampai usia SMA 10.000 yen/bulan, anak ketiga dan seterusnya 30.000 yen/bulan. Daftar di kantor kota dalam 15 hari setelah lahir atau pindah.
+og_description: Orang asing yang tinggal di Jepang dan membesarkan anak bisa mendapat tunjangan anak.
 ---
 Tunjangan anak (jidō teate) adalah uang dari Jepang untuk orang yang membesarkan anak. Syaratnya tempat tinggal, bukan kewarganegaraan. Jika Anda tinggal di Jepang bersama anak, biasanya Anda bisa mendapatkannya.
 

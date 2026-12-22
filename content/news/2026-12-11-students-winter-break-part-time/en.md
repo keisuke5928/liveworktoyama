@@ -1,5 +1,7 @@
 title: How many hours can international students work during winter break in Japan? Up to 8 hours a day
 description: International students with permission to work part-time can work up to 8 hours a day during long school holidays such as winter break. How the break is counted, the 28-hour weekly limit after the break, how to count two jobs, and the jobs you cannot do.
+og_title: How many hours can international students work during winter break in Japan?
+og_description: International students with permission to work part-time can work up to 8 hours a day during long school holidays such as winter break.
 image_alt: Illustration of papers and a calendar in front of the Tateyama mountains
 ---
 +++ short

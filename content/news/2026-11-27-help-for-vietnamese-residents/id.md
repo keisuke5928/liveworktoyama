@@ -1,5 +1,6 @@
 title: Bantuan untuk warga Vietnam yang mengalami kesulitan di Jepang
 description: Badan Imigrasi, Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, dan OTIT bekerja sama dengan Kedutaan Vietnam untuk membantu warga Vietnam yang kesulitan. Info ini juga berguna bagi peserta magang dari negara lain.
+og_description: Badan Imigrasi, Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, dan OTIT bekerja sama dengan Kedutaan Vietnam untuk membantu warga Vietnam yang kesulitan.
 image_alt: Ilustrasi kartu izin tinggal dan dokumen di depan pegunungan Tateyama
 ---
 +++ short

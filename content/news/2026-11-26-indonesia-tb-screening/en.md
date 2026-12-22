@@ -1,5 +1,6 @@
 title: Coming from Indonesia? A TB certificate will be needed from January 4, 2027
 description: Japan is starting pre-entry tuberculosis screening for people from Indonesia. From January 4, 2027 (planned), a certificate showing you do not have TB is needed when applying for a COE or visa.
+og_description: Japan is starting pre-entry tuberculosis screening for people from Indonesia.
 image_alt: Illustration of an application form and a residence card in front of the Tateyama mountains
 ---
 +++ short

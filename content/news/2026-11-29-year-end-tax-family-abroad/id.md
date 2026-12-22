@@ -1,5 +1,6 @@
 title: Penyesuaian pajak akhir tahun: dokumen apa yang perlu untuk keluarga di negara asal?
 description: Pada bulan Desember, perusahaan menghitung ulang pajak penghasilan Anda selama setahun (nenmatsu chosei). Jika Anda mengajukan keluarga di luar negeri sebagai tanggungan, Anda harus menunjukkan dokumen keluarga dan bukti kirim uang. Apa yang dihitung dan apa yang tidak.
+og_description: Pada bulan Desember, perusahaan menghitung ulang pajak penghasilan Anda selama setahun (nenmatsu chosei).
 image_alt: Ilustrasi dokumen dengan latar Pegunungan Tateyama
 ---
 +++ short

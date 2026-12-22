@@ -1,5 +1,6 @@
 title: Help for Vietnamese people in trouble in Japan
 description: Japan's immigration agency, the labor ministry and OTIT work with the Embassy of Vietnam to help Vietnamese people in trouble. Free phone help in Vietnamese for technical intern trainees, and what to know about overstay.
+og_description: Japan's immigration agency, the labor ministry and OTIT work with the Embassy of Vietnam to help Vietnamese people in trouble.
 image_alt: Illustration of a residence card and documents in front of the Tateyama mountains
 ---
 +++ short

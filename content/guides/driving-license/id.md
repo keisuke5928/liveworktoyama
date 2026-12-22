@@ -1,5 +1,6 @@
 title: Bagaimana mendapat SIM Jepang? Mengganti SIM luar negeri dan aturan lalu lintas
 description: Cara mengemudi secara legal di Jepang bagi orang asing: SIM internasional, mengganti SIM luar negeri ke SIM Jepang (gaimen kirikae), aturan lalu lintas utama, poin pelanggaran, dan tempat mengurusnya di Toyama.
+og_description: Cara mengemudi secara legal di Jepang bagi orang asing: SIM internasional, mengganti SIM luar negeri ke SIM Jepang (gaimen kirikae), aturan lalu lintas utama, poin pelanggaran.
 ---
 Di Toyama, banyak pekerjaan dan keperluan sehari-hari membutuhkan mobil. Mengemudi tanpa SIM yang sah adalah kejahatan, jadi periksa SIM Anda lebih dulu.
 

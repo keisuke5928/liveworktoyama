@@ -1,5 +1,6 @@
 title: Winter bonus in Japan: does my company have to pay it? What to check if you get none
 description: In Japan, no law says a company must pay a winter bonus. It depends on your contract and the company's work rules. Check 2 papers, see how much tax and insurance come out of a bonus, and where to ask for free.
+og_description: In Japan, no law says a company must pay a winter bonus. It depends on your contract and the company's work rules.
 image_alt: Illustration of a factory and a pay slip in front of the Tateyama mountains
 ---
 +++ short

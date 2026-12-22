@@ -1,5 +1,6 @@
 title: New fees for visa extensions and changes since October 1
 description: From October 1, 2026, the fees for extending your period of stay, changing your status of residence and permanent residence are different. The fee now depends on the period of stay you get.
+og_description: From October 1, 2026, the fees for extending your period of stay, changing your status of residence and permanent residence are different.
 image_alt: Illustration of a residence card and an application form in front of the Tateyama mountains
 ---
 +++ short

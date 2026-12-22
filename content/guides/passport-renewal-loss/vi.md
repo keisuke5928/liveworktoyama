@@ -1,5 +1,6 @@
 title: Gia hạn hoặc mất hộ chiếu ở Nhật thì làm gì? Người Việt ở Toyama
 description: Người Việt sống ở Toyama làm hộ chiếu tại Đại sứ quán ở Tokyo, không phải Lãnh sự quán Osaka. Việc cần làm khi hộ chiếu sắp hết hạn hoặc bị mất, trình báo cảnh sát, thẻ cư trú và đường link chính thức.
+og_description: Người Việt sống ở Toyama làm hộ chiếu tại Đại sứ quán ở Tokyo, không phải Lãnh sự quán Osaka.
 ---
 Hộ chiếu do nước bạn cấp. Tòa thị chính và cục xuất nhập cảnh Nhật Bản không cấp hộ chiếu mới. Nếu bạn sống ở Toyama, hãy xem cơ quan nào phụ trách trước khi đi.
 

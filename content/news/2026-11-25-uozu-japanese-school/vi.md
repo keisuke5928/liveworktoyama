@@ -1,5 +1,6 @@
 title: Trường tiếng Nhật ở Uozu khai giảng khi nào? Dự kiến tháng 4/2027, 100 học viên
 description: Dành cho: người muốn học tiếng Nhật ở Toyama. Việc làm trước: trường ở Uozu dự kiến khai giảng tháng 4/2027. ICA International Conversation Academy Uozu đã được công nhận, sĩ số 100.
+og_description: Dành cho: người muốn học tiếng Nhật ở Toyama. Việc làm trước: trường ở Uozu dự kiến khai giảng tháng 4/2027.
 image_alt: Hình minh họa trường học, cây hoa anh đào và học sinh trước dãy núi Tateyama
 photo_alt: Vịnh Toyama nhìn từ Uozu
 ---

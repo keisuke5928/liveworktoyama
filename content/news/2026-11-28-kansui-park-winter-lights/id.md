@@ -1,5 +1,6 @@
 title: Di mana bisa melihat lampu musim dingin gratis dekat Stasiun Toyama?
 description: Taman Kansui, 9 menit jalan kaki dari Stasiun Toyama, punya iluminasi gratis setiap malam pukul 17:00–22:00 sampai 28 Februari 2027. Tidak perlu mobil. Mulai 4 Desember ada desain khusus bertema Teluk Toyama.
+og_description: Taman Kansui, 9 menit jalan kaki dari Stasiun Toyama, punya iluminasi gratis setiap malam pukul 17:00–22:00 sampai 28 Februari 2027. Tidak perlu mobil.
 image_alt: Ilustrasi kota di musim dingin di depan Pegunungan Tateyama
 photo_alt: Jembatan Tenmon menyala saat senja, terpantul di air Taman Kansui
 ---

@@ -1,0 +1,27 @@
+{
+ "guide": "bringing-family-to-japan",
+ "video": "_reels/fal/bringing-family-to-japan.mp4",
+ "ai": true,
+ "emoji": "🏠",
+ "prompt": "Two closed suitcases and a pair of unused house keys on a wooden table by a window in a small Japanese apartment, winter daylight, distant snowy rooftops, no people, no hands, no readable writing, no logos, no signs",
+ "hook": [
+  "Bring family",
+  "to Japan?"
+ ],
+ "hook_easy": "かぞくを にほんに よべますか？",
+ "points": [
+  {
+   "en": "First: check your status of residence on the front of your residence card.",
+   "easy": "まず：ざいりゅうカードの おもてで、じぶんの ざいりゅうしかくを みます。"
+  },
+  {
+   "en": "Specified Skilled Worker (i): family accompaniment is not allowed in principle.",
+   "easy": "とくていぎのう 1ごう：だいたい かぞくを つれて くる ことは できません。"
+  },
+  {
+   "en": "After arrival, report the address at the city office within 14 days.",
+   "easy": "ついたら、14にち いないに やくしょで じゅうしょを とどけます。"
+  }
+ ],
+ "cta": "Full guide: who can invite, papers, 28-hour work, Toyama offices"
+}

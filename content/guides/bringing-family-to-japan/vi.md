@@ -1,5 +1,6 @@
 title: Có thể đưa vợ/chồng hoặc con sang Nhật không? Tư cách lưu trú gia đình (kazoku taizai)
 description: Ai được mời vợ/chồng hoặc con theo tư cách Dependent, ai thường không được (Kỹ năng đặc định số 1, thực tập sinh, trường tiếng Nhật), giấy tờ, làm thêm tối đa 28 giờ/tuần, và việc cần làm khi đến Toyama.
+og_description: Ai được mời vợ/chồng hoặc con theo tư cách Dependent, ai thường không được, giấy tờ, làm thêm tối đa 28 giờ/tuần, và việc cần làm khi đến Toyama.
 ---
 Trang này giải thích quy định chung của tư cách lưu trú gia đình (kazoku taizai). Chúng tôi không đánh giá từng trường hợp. Hãy hỏi Cục Xuất nhập cảnh hoặc gyoseishoshi.
 

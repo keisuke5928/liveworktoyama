@@ -1,5 +1,6 @@
 title: Làm việc ở nhà hàng tại Nhật như thế nào? Công việc, visa và tiếng Nhật
 description: Thông tin cho người nước ngoài muốn làm ở nhà hàng tại Nhật: việc bếp và phục vụ, làm thêm cho du học sinh, kỹ năng đặc định ngành dịch vụ ăn uống, tiếng Nhật ở nhà hàng và tin tuyển dụng mới nhất ở Toyama.
+og_description: Thông tin cho người nước ngoài muốn làm ở nhà hàng tại Nhật: việc bếp và phục vụ, làm thêm cho du học sinh, kỹ năng đặc định ngành dịch vụ ăn uống.
 ---
 ## Nhà hàng có những công việc gì?
 1. Bếp: sơ chế (仕込み), nấu ăn, rửa bát.

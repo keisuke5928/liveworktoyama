@@ -1,5 +1,6 @@
 title: Thông tin hỗ trợ dành cho người Việt Nam đang gặp khó khăn
 description: Cục Xuất nhập cảnh, Bộ Y tế, Lao động và Phúc lợi và OTIT phối hợp với Đại sứ quán Việt Nam hỗ trợ người Việt gặp khó khăn. Tư vấn miễn phí bằng tiếng Việt cho thực tập sinh và chế độ lệnh xuất cảnh.
+og_description: Cục Xuất nhập cảnh, Bộ Y tế, Lao động và Phúc lợi và OTIT phối hợp với Đại sứ quán Việt Nam hỗ trợ người Việt gặp khó khăn.
 image_alt: Hình minh họa thẻ lưu trú và giấy tờ trước dãy núi Tateyama
 ---
 +++ short

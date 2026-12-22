@@ -1,5 +1,6 @@
 title: Can I change jobs? Rules by status of residence
 description: Whether you can change jobs in Japan depends on your status of residence. Rules for Specified Skilled Workers, technical intern trainees, students and other visas, the 14-day notice, and free phone help.
+og_description: Whether you can change jobs in Japan depends on your status of residence.
 ---
 Whether you can change jobs depends on your status of residence (visa). This page explains the general rules. For your own case, ask immigration or a gyoseishoshi (licensed administrative scrivener).
 

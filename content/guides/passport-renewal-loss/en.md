@@ -1,5 +1,6 @@
 title: How do I renew or replace a lost passport in Japan? (Vietnam and Indonesia, Toyama)
 description: If you live in Toyama, Vietnamese and Indonesian passports are handled in Tokyo, not Osaka. What to do if your passport expires or is lost, police report, residence card, and official office links.
+og_description: If you live in Toyama, Vietnamese and Indonesian passports are handled in Tokyo, not Osaka.
 ---
 Your passport is issued by your own country. The city office and immigration in Japan cannot make a new one. If you live in Toyama, check which embassy covers you before you travel.
 
