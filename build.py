@@ -785,7 +785,9 @@ def page(lang, path, title, desc, body, *, section=None, alternates=None, og_ima
                og_title=og_title or title, og_desc=og_desc)
     body_tag = '<body class="home-page">' if section == "home" else ('<body class="biz-page">' if path == "/business/" else "<body>")
     doc += body_tag + "\n" + header(lang, section, alternates, ja_only)
-    doc += (banner or scene(lang if not ja_only else "ja", slim)) + "\n"
+    if not slim:  # section top pages: the same navy head as the home page instead of a tall drawing (2026-12-22)
+        body = body.replace('<div class="band', '<div class="phead band', 1)
+    doc += (banner or "") + "\n"
     doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer(lang)
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
@@ -1036,6 +1038,26 @@ def lang_chips(lang, href_for, cta_prefix):
     return f'<nav class="hlangs hlangs-top" aria-label="{esc(t(lang, "language"))}">{"".join(items)}</nav>'
 
 
+def job_find_form(lang, total_link=True):
+    """The job search box of the home page and the jobs page; opens /jobs/search/ with the chosen conditions."""
+    n = len(JOBS) + len(AUTO_JOBS)
+    city_opts = "".join(f'<option value="{r}">{esc(t(lang, "region_" + r))}</option>' for r in REGION_ORDER if all_jobs_in(r))
+    cat_opts = "".join(f'<option value="{c}">{esc(t(lang, "job_cat_" + c))}</option>' for c in JOB_CATS)
+    more = (f'<a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=f"{n:,}"))}</a>' if total_link
+            else f'<a href="/{lang}/jobs/search/?housing=1">{esc(t(lang, "opt_housing"))}</a><a href="/{lang}/jobs/search/?saved=1">{esc(t(lang, "saved_jobs_link"))}</a>')
+    return (f'<form class="hfind" action="/{lang}/jobs/search/" method="get" role="search" aria-labelledby="home-search-title">'
+            f'<h2 id="home-search-title" tabindex="-1">{esc(t(lang, "home_find_h"))}</h2><div class="hrow">'
+            f'<label class="hwide">{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}" enterkeyhint="search"></label>'
+            f'<label>{esc(t(lang, "f_cat"))}<select name="cat"><option value="">{esc(t(lang, "any"))}</option>{cat_opts}</select></label>'
+            f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "f_any_city"))}</option>{city_opts}</select></label>'
+            f'<button class="btn hwide" type="submit">{esc(t(lang, "home_find_btn"))}</button></div>'
+            f'<div class="hfind-links"><a href="/{lang}/jobs/search/?new=1">{esc(t(lang, "opt_new"))}</a>'
+            f'<a href="/{lang}/jobs/search/?emp=part_time">{esc(t(lang, "home_parttime"))}</a>{more}</div></form>')
+
+
+JOB_CATS = ("care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other")
+
+
 def build_home(lang):
     """Top page (2026-12-18 owner brief): two pillars first (jobs, help), then one thing per section."""
     path = f"/{lang}/"
@@ -1057,18 +1079,7 @@ def build_home(lang):
     # 2. Help by problem
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "home_help_h"))}</h2><a href="/{lang}/help/">{esc(t(lang, "help_all"))} →</a></div>{help_nav(lang)}')
     # 3. Job search + 3 featured jobs
-    city_opts = "".join(f'<option value="{r}">{esc(t(lang, "region_" + r))}</option>' for r in REGION_ORDER if all_jobs_in(r))
-    cats = ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]
-    cat_opts = "".join(f'<option value="{c}">{esc(t(lang, "job_cat_" + c))}</option>' for c in cats)
-    find = (f'<form class="hfind" action="/{lang}/jobs/search/" method="get" role="search" aria-labelledby="home-search-title">'
-            f'<h2 id="home-search-title" tabindex="-1">{esc(t(lang, "home_find_h"))}</h2><div class="hrow">'
-            f'<label class="hwide">{esc(t(lang, "f_keyword"))}<input type="search" name="kw" placeholder="{esc(t(lang, "f_keyword_ph"))}" enterkeyhint="search"></label>'
-            f'<label>{esc(t(lang, "f_cat"))}<select name="cat"><option value="">{esc(t(lang, "any"))}</option>{cat_opts}</select></label>'
-            f'<label>{esc(t(lang, "f_city"))}<select name="city"><option value="">{esc(t(lang, "f_any_city"))}</option>{city_opts}</select></label>'
-            f'<button class="btn hwide" type="submit">{esc(t(lang, "home_find_btn"))}</button></div>'
-            f'<div class="hfind-links"><a href="/{lang}/jobs/search/?new=1">{esc(t(lang, "opt_new"))}</a>'
-            f'<a href="/{lang}/jobs/search/?emp=part_time">{esc(t(lang, "home_parttime"))}</a>'
-            f'<a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=f"{len(allj):,}"))}</a></div></form>')
+    find = job_find_form(lang)
     feat = ""
     for x in JOBS[:3]:
         pay = pick(x["pay_text"], lang) if x.get("pay_text") else ""
@@ -1342,34 +1353,40 @@ def build_news_article(n, lang):
          og_title=d.get("og_title") or title, og_desc=d.get("og_description") or d["description"])
 
 
+GUIDE_TOPICS = json.loads((C / "guide-topics.json").read_text(encoding="utf-8"))
+
+
+def guide_topic(g):
+    """The group a guide is listed under; a guide not in content/guide-topics.json yet goes to a general group."""
+    default = "work" if g["pillar"] == "work" else "daily"
+    return next((x for x in GUIDE_TOPICS if g["slug"] in x["guides"]), None) or next(x for x in GUIDE_TOPICS if x["id"] == default)
+
+
 def build_guides_list(lang):
     path = f"/{lang}/guides/"
-    topics = {}
+    # 48 cards in one column was 20 phone screens: grouped by what people need, one line each (2026-12-22)
+    groups = GUIDE_TOPICS
+    items = {x["id"]: [] for x in groups}
     for g in GUIDES:
-        d = g["lang"].get(lang)
-        if not d:
-            continue
-        topics.setdefault(g["pillar"], []).append(
-            f'<article class="card"><h3><a href="/{lang}/guides/{g["slug"]}/" data-cta="guides_list">{esc(d["title"])}</a></h3>'
-            f'<p>{esc(d["description"])}</p><p class="note guide-date">{esc(t(lang, "last_checked"))}: {fmt_date(g["checked"], lang)}</p></article>'
-        )
-    labels = {key: esc(t(lang, "pillar_" + key)) for key in topics}
-    topic_links = "".join(
-        f'<a class="btn ghost sm" href="#topic-{key}">{labels[key]}</a>' for key in topics
-    )
-    navigation = f'<nav class="btns guide-topics" aria-label="{esc(t(lang, "guide_topics"))}">{topic_links}</nav>' if topics else ""
+        if lang in g["lang"]:
+            items[guide_topic(g)["id"]].append(g)
+    for x in groups:  # the order written in the file; guides not in the file come last
+        items[x["id"]].sort(key=lambda g: x["guides"].index(g["slug"]) if g["slug"] in x["guides"] else 99)
+    groups = [x for x in groups if items[x["id"]]]
+    nav = "".join(f'<a class="chip" href="#topic-{x["id"]}">{icon(x["icon"])}{esc(x["title"][lang])}</a>' for x in groups)
     body = band(f'<h1>{esc(t(lang, "guides_h1"))}</h1><p class="lead">{esc(t(lang, "guides_lead"))}</p>'
-                f'{lang_chips(lang, lambda l: f"/{l}/guides/", "guides_lang_")}'
-                f'{now_guide_chips(lang, "guides_now_")}{navigation}'
-                f'<div class="btns"><a class="btn sm" href="/{lang}/take-home-pay/" data-cta="guides_paycalc">{esc(paycalc.D["text"][lang]["h1"])}</a>'
-                f'<a class="btn sm ghost" href="/{lang}/search/?type=guides" data-cta="guides_search">{esc(t(lang, "content_search_guides"))}</a></div>')
-    for key, cards in topics.items():
-        body += "\n" + band(
-            f'<section class="guide-topic" aria-labelledby="topic-{key}">'
-            f'<h2 id="topic-{key}" tabindex="-1">{labels[key]}</h2>'
-            f'<div class="grid">{"".join(cards)}</div></section>',
-            top0=True,
-        )
+                f'<form class="gfind" data-guide-filter role="search" hidden>'
+                f'<label><span class="vh">{esc(t(lang, "content_search_guides"))}</span><input type="search" name="name" placeholder="{esc(t(lang, "content_search_guides"))}" autocomplete="off" enterkeyhint="search"></label></form>'
+                f'<nav class="chips guide-topics" aria-label="{esc(t(lang, "guide_topics"))}">{nav}</nav>')
+    body += "\n" + band(now_guide_chips(lang, "guides_now_")
+                        + f'<div class="btns"><a class="btn sm" href="/{lang}/take-home-pay/" data-cta="guides_paycalc">{esc(paycalc.D["text"][lang]["h1"])}</a>'
+                          f'<a class="btn sm ghost" href="/{lang}/search/?type=guides" data-cta="guides_search">{esc(t(lang, "content_search_guides"))}</a></div>', cls="first-visit")
+    secs = "".join(
+        f'<section class="guide-topic" aria-labelledby="topic-{x["id"]}"><h2 id="topic-{x["id"]}" tabindex="-1">{icon(x["icon"])}{esc(x["title"][lang])}</h2><ul class="glist">'
+        + "".join(f'<li><a href="/{lang}/guides/{g["slug"]}/" data-cta="guides_list"><b>{esc(g["lang"][lang]["title"])}</b>'
+                  f'<span class="note">{esc(g["lang"][lang]["description"])}</span></a></li>' for g in items[x["id"]]) + "</ul></section>" for x in groups)
+    body += "\n" + band(f'<p class="note" data-guide-none role="status" hidden>{esc(t(lang, "no_results"))} <a href="/{lang}/search/">{esc(t(lang, "content_search_guides"))}</a></p><div class="gtopics">{secs}</div>', cls="tint")
+    body += "\n" + band(lang_chips(lang, lambda l: f"/{l}/guides/", "guides_lang_"))
     body += "\n" + band(share_block(lang, path, t(lang, "guides_h1"), kind="page"), narrow=True)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_guides"), path)]
     ld = [crumbs_ld(crumbs), {
@@ -1521,7 +1538,7 @@ def build_guide(g, lang):
     checked = fmt_date(g["checked"], lang)
     parts = [
         crumbs_html(crumbs, lang),
-        f'<div><a class="tag" href="/{lang}/guides/#topic-{g["pillar"]}">{esc(t(lang, "pillar_" + g["pillar"]))}</a></div>',
+        f'<div><a class="tag" href="/{lang}/guides/#topic-{guide_topic(g)["id"]}">{esc(guide_topic(g)["title"][lang])}</a></div>',
         f"<h1>{esc(title)}</h1>",
         f'<p class="meta">{esc(t(lang, "last_checked"))}: {checked} · {esc(t(lang, "read_time", n=minutes))}</p>',
         help_first_steps(lang, topics[0]) if g["slug"] == "help-in-your-language" else "",
@@ -1591,6 +1608,9 @@ HELP_CHECKED = "2026-12-22"
 EMERGENCY_KEYS = ["119", "110", "7119", "8000", "tic"]
 MEDICAL_NET = "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16"
 ICONS = {
+    "flag": '<path d="M5 21V4h12l-2 4 2 4H5"/>',
+    "family": '<circle cx="8" cy="7" r="3"/><circle cx="17" cy="10" r="2"/><path d="M2 21v-3a6 6 0 0 1 12 0v3M14 21v-2a3.5 3.5 0 0 1 7 0v2"/>',
+    "calendar": '<path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/>',
     "health": '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>',
     "car": '<path d="M5 16V11l2-5h10l2 5v5M5 16h14M5 16v3h3v-3M16 16v3h3v-3M4 11h16"/><circle cx="8" cy="13.5" r=".6"/><circle cx="16" cy="13.5" r=".6"/>',
     "snow": '<path d="M12 2v20M4 7l16 10M20 7L4 17M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/>',
@@ -1869,20 +1889,20 @@ def job_pay(j, lang):
     return t(lang, "pay_" + p.get("per", "month"), x=x)
 
 
-def job_card(j, lang):
+def job_card(j, lang, short=True):
+    """Hand-written listing. Closed by default: what decides "is this for me?" first, the rest under one tap (2026-12-22)."""
     title = pick(j["title"], lang)
-    tags = [t(lang, "job_cat_" + j.get("category", "other")), t(lang, "region_" + j["region"])]
-    tags.append(t(lang, "emp_" + j.get("employment", "full_time")))
-    if j.get("housing") == "dorm":
-        tags.append(t(lang, "housing_dorm"))
+    meta = [t(lang, "job_cat_" + j.get("category", "other")), t(lang, "region_" + j["region"]), t(lang, "emp_" + j.get("employment", "full_time"))]
+    chips = [t(lang, "opt_housing")] if j.get("housing") in ("dorm", "support") else []
     if j.get("students_ok"):
-        tags.append(t(lang, "job_students"))
-    tag_html = "".join(f'<span class="tag">{esc(x)}</span>' for x in tags)
+        chips.append(t(lang, "job_students"))
     paid = f'<span class="sample">{esc(t(lang, "job_paid"))}</span>' if j.get("paid") else ""
-    rows = [
-        (t(lang, "job_employer"), (f'<a href="/{lang}/employers/{j["employer_id"]}/">{esc(pick(j["employer"], lang))}</a>' if j.get("employer_id") in EMP_BY_SLUG else esc(pick(j["employer"], lang)))),
-        (t(lang, "job_pay"), esc(pick(j["pay_text"], lang) if j.get("pay_text") else job_pay(j, lang)) + paycalc.job_link(j, lang, esc)),
-    ]
+    has_pay = (j.get("pay") or {}).get("min") or (j.get("pay") or {}).get("max")
+    pay = job_pay(j, lang) if has_pay else pick(j["pay_text"], lang) if j.get("pay_text") else job_pay(j, lang)
+    emp = (f'<a href="/{lang}/employers/{j["employer_id"]}/">{esc(pick(j["employer"], lang))}</a>' if j.get("employer_id") in EMP_BY_SLUG else esc(pick(j["employer"], lang)))
+    rows = []
+    if j.get("pay_text") and pick(j["pay_text"], lang) != pay:
+        rows.append((t(lang, "job_pay"), esc(pick(j["pay_text"], lang))))
     if j.get("hours"):
         rows.append((t(lang, "job_hours"), esc(pick(j["hours"], lang))))
     rows.append((t(lang, "job_japanese"), esc(t(lang, "jp_" + j.get("japanese", "unknown")))))
@@ -1890,24 +1910,39 @@ def job_card(j, lang):
     if j.get("visa"):
         rows.append((t(lang, "job_visa"), esc(pick(j["visa"], lang))))
     rows.append((t(lang, "job_welcome"), esc(pick(j["foreign_welcome"], lang))))
-    src = esc(pick(j["source_name"], lang))
-    rows.append((t(lang, "job_checked"), f'{fmt_date(j["checked"], lang)} · {esc(t(lang, "job_source"))}: {src}'))
-    dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in rows)
-    summary = (f'<p class="why"><b>{esc(t(lang, "job_why"))}</b> {esc(pick(j["why"], lang))}</p>' if j.get("why") else "")
-    summary += f'<p>{esc(pick(j["summary"], lang))}</p>' if j.get("summary") else ""
+    more = f'<p>{esc(pick(j["summary"], lang))}</p>' if j.get("summary") else ""
+    more += job_dl(rows)
     if j.get("points"):
-        summary += f'<details class="pts"><summary>{esc(t(lang, "job_points"))}</summary><div>{md(pick(j["points"], lang))}</div></details>'
+        more += f'<h3>{esc(t(lang, "job_points"))}</h3>{md(pick(j["points"], lang))}'
+    why = f'<p class="why"><b>{esc(t(lang, "job_why"))}</b> {esc(pick(j["why"], lang))}</p>' if j.get("why") else ""
     return (
-        f'<article class="card job" id="{esc(j["id"])}">{tag_html}<h2>{esc(title)}</h2>{paid}{summary}<dl>{dl}</dl>'
-        f'<div class="btns">{job_buttons(j.get("official_url"), j["source_url"], lang)}</div></article>'
+        f'<article class="card job jc" id="{esc(j["id"])}">{paid}<p class="jc-meta">{esc(" · ".join(meta))}</p><h2>{esc(title)}</h2>'
+        f'{job_key(pay, paycalc.job_link(j, lang, esc), emp, chips)}{why}'
+        f'<details class="jdet"><summary>{esc(t(lang, "more_details"))}</summary><div>{more}</div></details>'
+        f'<div class="btns">{job_buttons(j.get("official_url"), j["source_url"], lang)}</div>'
+        f'{job_checked(j, pick(j["source_name"], lang), lang)}</article>'
     )
+
+
+def job_dl(rows):
+    return "<dl>" + "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in rows) + "</dl>" if rows else ""
+
+
+def job_key(pay, pay_link, emp, chips):
+    """The facts every listing shows without a tap: pay, employer, and what is good to know."""
+    tags = "".join(f'<li>{esc(c)}</li>' for c in chips)
+    return (f'<p class="jc-pay">{esc(pay)}{pay_link}</p><p class="jc-emp">{emp}</p>' + (f'<ul class="jc-chips">{tags}</ul>' if tags else ""))
+
+
+def job_checked(j, source, lang):
+    return f'<p class="jc-src">{esc(t(lang, "job_checked"))}: {fmt_date(j["checked"], lang)} · {esc(t(lang, "job_source"))}: {esc(source)}</p>'
 
 
 def visa_note(lang):
     return f'<p class="vnote">{esc(t(lang, "visa_check"))} <a href="/{lang}/guides/changing-jobs/">{esc(t(lang, "visa_check_link"))}</a></p>'
 
 
-def job_buttons(official, source, lang):
+def job_buttons(official, source, lang, note=True):
     official, source = web_url(official), web_url(source)
     buttons = []
     if official:
@@ -1916,7 +1951,17 @@ def job_buttons(official, source, lang):
         style = "btn sm ghost" if official else "btn sm"
         label = "job_apply_source" if official else "job_apply"
         buttons.append(f'<a class="{style}" data-apply="source" href="{esc(source)}" target="_blank" rel="noopener nofollow">{esc(t(lang, label))}</a>')
-    return "".join(buttons) + visa_note(lang)
+    return "".join(buttons) + (visa_note(lang) if note else "")
+
+
+def job_age_text(age, lang):
+    """Hello Work writes "〜44歳": say "Up to 44" instead of "–44"."""
+    n = age.replace("歳", "").strip()
+    if n.startswith("〜"):
+        return t(lang, "age_max", n=n[1:])
+    if n.endswith("〜"):
+        return t(lang, "age_min", n=n[:-1])
+    return age if lang in ("ja", "easy") else n.replace("〜", "–")
 
 
 def detail_rows(d, lang):
@@ -1926,7 +1971,7 @@ def detail_rows(d, lang):
     if d.get("jlpt"):
         rows.append((t(lang, "job_japanese"), esc(t(lang, "jlpt_fmt", lv=d["jlpt"]))))
     if d.get("age"):
-        rows.append((t(lang, "job_age"), esc(d["age"].replace("歳", "").replace("〜", "–") if lang not in ("ja", "easy") else d["age"])))
+        rows.append((t(lang, "job_age"), esc(job_age_text(d["age"], lang))))
     hol = []
     if d.get("holidays"):
         hol.append(t(lang, "holidays_fmt", n=d["holidays"]))
@@ -1980,31 +2025,39 @@ def jlpt_only(jobs):
     return bool(jobs) and all((j.get("basis") or {}).get("kind") == "hw_jlpt" for j in jobs)
 
 
-def auto_card(j, lang, linked=True):
+def auto_card(j, lang, linked=True, opened=False):
+    """A Hello Work listing. linked=True: short card for lists. linked=False: the listing's own page, everything open."""
     city = t(lang, "region_" + j["region"])
     cat = t(lang, "job_cat_" + j["category"])
     emp = t(lang, "emp_" + j["employment"])
     d = j.get("detail") or {}
-    tags = [cat, city, emp] + ([t(lang, "job_foreign_text")] if d.get("foreign_text") else [])
-    tag_html = "".join(f'<span class="tag">{esc(x)}</span>' for x in tags)
     comp = COMPANIES.get(norm_name(j["employer_ja"]))
     slug = (comp.get("curated") or comp["slug"]) if comp else None
     emp_link = f'<a href="/{lang}/employers/{slug}/" lang="ja">{esc(j["employer_ja"])}</a>' if slug else esc(j["employer_ja"])
-    if lang in ("ja", "easy"):
-        head_txt = esc(j["title_ja"])
-        sub = ""
-    else:
-        head_txt = esc(t(lang, "job_auto_title", cat=cat, emp=emp, city=city))
-        sub = f'<p class="note" lang="ja" style="margin:0">{esc(j["title_ja"])}</p>'
-    if linked and lang in JOB_PAGE_LANGS:
-        head_txt = f'<a href="{job_path(j, lang)}">{head_txt}</a>'
-    head = f'<h3>{head_txt}</h3>{sub}'
-    rows = [(t(lang, "job_employer"), emp_link), (t(lang, "job_pay"), esc(job_pay(j, lang)))]
+    chips = []
+    if d.get("foreign_text"):
+        chips.append(t(lang, "job_foreign_text"))
+    if d.get("jlpt"):
+        chips.append(t(lang, "jlpt_short", lv=d["jlpt"]))
+    if "単身用あり" in d.get("housing", "") or "世帯用あり" in d.get("housing", ""):
+        chips.append(t(lang, "opt_housing"))
+    if isinstance(d.get("holidays"), int) and d["holidays"] >= 120:
+        chips.append(t(lang, "opt_hol120"))
+    if d.get("bonus"):
+        chips.append(t(lang, "opt_bonus"))
+    head = ""
+    if linked:  # the listing's own page already has the title as its heading
+        own = lang in ("ja", "easy")
+        head_txt = esc(j["title_ja"]) if own else esc(t(lang, "job_auto_title", cat=cat, emp=emp, city=city))
+        if lang in JOB_PAGE_LANGS:
+            head_txt = f'<a href="{job_path(j, lang)}">{head_txt}</a>'
+        head = f'<h3>{head_txt}</h3>' + ("" if own else f'<p class="jc-ja" lang="ja">{esc(j["title_ja"])}</p>')
+    rows = []
     place = job_place_text(j)
-    if place:
-        rows.append((t(lang, "job_place"), f'<span lang="ja">{esc(place)}</span>'))
     if j.get("hours"):
         rows.append((t(lang, "job_hours"), esc(j["hours"])))
+    if place:
+        rows.append((t(lang, "job_place"), f'<span lang="ja">{esc(place)}</span>'))
     if DATE_RE.fullmatch(j.get("valid_through") or ""):
         rows.append((t(lang, "job_deadline"), fmt_date(j["valid_through"], lang)))
     rows += detail_rows(d, lang)
@@ -2013,11 +2066,18 @@ def auto_card(j, lang, linked=True):
         rows.append((t(lang, "emp_recruit"), f'<a href="{esc(rec)}" target="_blank" rel="noopener nofollow">{esc(rec[:60])}</a>'))
     if j.get("published"):
         rows.append((t(lang, "job_posted"), fmt_date(j["published"], lang)))
-    rows.append((t(lang, "job_checked"), f'{fmt_date(j["checked"], lang)} · {esc(t(lang, "job_source"))}: {esc(job_source_name(j, lang))}'))
-    rows.append((t(lang, "job_welcome"), job_basis_html(j, lang)))
-    dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in rows)
-    return (f'<article class="card job" id="job-{esc(j["id"])}">{tag_html}{head}<dl>{dl}</dl>'
-            f'<div class="btns">{job_buttons(j.get("official_url"), j["source_url"], lang)}</div></article>')
+    basis = job_basis_html(j, lang)
+    only_jlpt = jlpt_only([j])  # the posting does not say foreign nationals are welcome: always said openly, never folded
+    if not only_jlpt:
+        rows.append((t(lang, "job_welcome"), basis))
+    more = job_dl(rows)
+    if linked:
+        more = f'<details class="jdet"{" open" if opened else ""}><summary>{esc(t(lang, "more_details"))}</summary><div>{more}</div></details>'
+    return (f'<article class="card job jc{"" if linked else " jfull"}" id="job-{esc(j["id"])}"><p class="jc-meta">{esc(" · ".join((cat, city, emp)))}</p>{head}'
+            f'{job_key(job_pay(j, lang), "" if linked and not opened else paycalc.job_link(j, lang, esc), emp_link, chips)}'
+            + (f'<p class="jc-cond">{basis}</p>' if only_jlpt else "") + more
+            + f'<div class="btns">{job_buttons(j.get("official_url"), j["source_url"], lang, note=linked)}</div>' + ("" if linked else visa_note(lang)) +
+            f'{job_checked(j, job_source_name(j, lang), lang)}</article>')
 
 
 JOB_PAGE_LANGS = ("ja", "en")  # one page per listing (Google job search); other languages show the card only
@@ -2159,7 +2219,7 @@ def build_auto_job_page(j, lang):
     more = (f'<p><a class="btn ghost sm" href="/{lang}/jobs/{region_slug(j["region"])}/">{esc(t(lang, "job_more_city", city=city))}</a> '
             f'<a class="btn ghost sm" href="/{lang}/jobs/search/">{esc(t(lang, "nav_jobs"))}</a></p>')
     body = band(crumbs_html(crumbs, lang) + f'<h1 lang="ja">{esc(h1)}</h1>' if lang == "ja" else crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="note" lang="ja">{esc(j["title_ja"])}</p>', narrow=True)
-    body += "\n" + band(f'<div class="newslist">{card}</div>{more}<p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}', cls="tint", narrow=True)
+    body += "\n" + band(f'<div class="newslist">{card}</div>{more}{jobs_about(lang)}', cls="tint", narrow=True)
     body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>', narrow=True)
     body += "\n" + band(share_block(lang, path, h1, kind="page"), narrow=True)
     page(lang, path, title, desc, body, section="jobs", alternates={l: job_path(j, l) for l in JOB_PAGE_LANGS},
@@ -2283,21 +2343,30 @@ def build_town(lang, r):
          jsonld=[crumbs_ld(crumbs), collection_ld(h1, path, lang, town_parts)], slim=True, lastmod=last, banner="<!-- map -->")
 
 
+def jobs_about(lang, lead=""):
+    """How listings are chosen and checked: one tap away. The source and operator line stays in view (Hello Work policy)."""
+    return (f'<details class="jobs-about"><summary>{esc(t(lang, "jobs_about_h"))}</summary><div>' + (f'<p>{esc(lead)}</p>' if lead else "")
+            + f'<p>{esc(t(lang, "job_auto_note"))}</p></div></details>{hw_operator_note(lang)}')
+
+
 def build_jobs(lang):
     path = f"/{lang}/jobs/"
     total = len(JOBS) + len(AUTO_JOBS)
-    body = band(f'<h1>{esc(t(lang, "jobs_h1"))}</h1>\n<p class="lead">{esc(t(lang, "jobs_lead"))}</p>'
-                + f'<div class="btns"><a class="btn" href="/{lang}/jobs/search/">{esc(t(lang, "search_link"))}</a>'
-                + f'<a class="btn ghost" href="/{lang}/jobs/search/?saved=1">{esc(t(lang, "saved_jobs_link"))}</a>'
-                + (f'<a class="btn ghost" href="/{lang}/employers/">{esc(t(lang, "employers_link"))}</a>' if EMPLOYERS or COMPANIES else "") + "</div>")
+    lead = re.split(r"(?<=[.。])\s*", t(lang, "jobs_lead"), maxsplit=1)[0]
+    body = band(f'<div class="phead2"><div><h1>{esc(t(lang, "jobs_h1"))}</h1>\n<p class="lead">{esc(lead)}</p>'
+                f'<p class="phead-n"><b>{total:,}</b> {esc(t(lang, "jobs_n_label"))}</p></div>{job_find_form(lang, total_link=False)}</div>')
     inner = ""
     if total:
-        # Town buttons (a 15-line list was long on phones; 2026-12-17)
         links = "".join(
             f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))} <span>{len(all_jobs_in(r))}</span></a>'
             for r in REGION_ORDER if all_jobs_in(r))
-        inner += (f'<div><h2>{esc(t(lang, "jobs_by_city"))}</h2><p class="note">{esc(t(lang, "jobs_total", n=total))}</p>'
-                  f'<div class="chips">{links}</div><p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}</div>')
+        per_cat = {c: sum(1 for j in JOBS + AUTO_JOBS if j.get("category") == c) for c in JOB_CATS}
+        types = "".join(f'<a class="chip" href="/{lang}/jobs/search/?cat={c}">{esc(t(lang, "job_cat_" + c))} <span>{n}</span></a>'
+                        for c, n in sorted(per_cat.items(), key=lambda x: -x[1]) if n)
+        inner += (f'<div class="two-lists"><div><h2>{esc(t(lang, "jobs_by_city"))}</h2><div class="chips">{links}</div></div>'
+                  f'<div><h2>{esc(t(lang, "f_cat"))}</h2><div class="chips">{types}</div></div></div>'
+                  + (f'<p><a class="btn ghost sm" href="/{lang}/employers/">{esc(t(lang, "employers_link"))}</a></p>' if EMPLOYERS or COMPANIES else "")
+                  + jobs_about(lang, t(lang, "jobs_lead")))
         if JOBS:
             inner += f'<div class="sect"><h2>{esc(t(lang, "jobs_featured"))}</h2><div class="newslist">' + "".join(job_card(j, lang) for j in JOBS) + "</div></div>"
     else:
@@ -2357,7 +2426,7 @@ def job_index():
                      "r": j["region"], "c": j["category"], "m": j["employment"], "p": j.get("pay") or {},
                      "q": [], **job_qualification_flags(j), "hol": None, "b": None, "hs": 1 if j.get("housing") in ("dorm", "support") else 0,
                      "ft": 1 if j.get("japanese") == "n2" or "本文" in pick(j["foreign_welcome"], "ja") or "記載" in pick(j["foreign_welcome"], "ja") else 0,
-                     "jl": "", "pub": j.get("first_listed"), "u": web_url(j["source_url"]), "o": web_url(j.get("official_url"))})
+                     "jl": "", "pub": j.get("first_listed"), "ck": j["checked"], "u": web_url(j["source_url"]), "o": web_url(j.get("official_url"))})
     for j in AUTO_JOBS:
         d = j.get("detail") or {}
         comp = COMPANIES.get(norm_name(j["employer_ja"]))
@@ -2367,7 +2436,7 @@ def job_index():
                      "q": d.get("quals", []), **job_qualification_flags(d), "hol": d.get("holidays"), "b": d.get("bonus"),
                      "hs": 1 if ("単身用あり" in d.get("housing", "") or "世帯用あり" in d.get("housing", "")) else 0,
                      "ft": 1 if d.get("foreign_text") else 0, "jl": d.get("jlpt", ""), "pub": j.get("published"),
-                     "u": web_url(j["source_url"]), "o": web_url(j.get("official_url")), "hw": j.get("hellowork_no", "")})
+                     "u": web_url(j["source_url"]), "o": web_url(j.get("official_url")), "hw": j.get("hellowork_no", ""), "ck": j["checked"], **({"oj": 1} if jlpt_only([j]) else {})})
     return rows
 
 
@@ -2378,7 +2447,7 @@ def build_job_search(lang):
             "job_holidays", "job_bonus", "job_housing", "job_posted", "job_employer",
             "job_apply", "job_apply_official", "job_apply_source", "job_foreign_text", "holidays_fmt", "bonus_fmt", "jlpt_fmt",
             "pay_month", "pay_hour", "pay_year", "pay_day", "pay_from", "pay_range", "pay_unknown", "results_n", "show_more",
-            "save", "saved", "saved_temporary", "show_jobs_n", "active_h", "remove_cond", "more_details", "opt_housing", "opt_hol120", "opt_bonus", "opt_foreign", "opt_official", "opt_new", "opt_saved", "f_cat", "f_emp", "f_city", "f_pay", "f_keyword", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "housing_single", "visa_check", "visa_check_link"]
+            "save", "saved", "saved_temporary", "show_jobs_n", "active_h", "remove_cond", "more_details", "opt_housing", "opt_hol120", "opt_bonus", "opt_foreign", "opt_official", "opt_new", "opt_saved", "f_cat", "f_emp", "f_city", "f_pay", "f_keyword", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "jlpt_short", "job_basis_jlpt", "job_checked", "job_source", "job_src_hw", "housing_single", "visa_check", "visa_check_link"]
     L = {k: t(lang, k) for k in keys}
     for pre, vals in (("job_cat_", ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]),
                       ("emp_", EMPLOYMENT_TYPES), ("region_", REGION_ORDER),
@@ -2410,11 +2479,9 @@ def build_job_search(lang):
     sort_sel = (f'<label class="jsort">{esc(t(lang, "f_sort"))}<select name="sort" form="jobsearch"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hourly">{esc(t(lang, "sort_hourly"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label>')
     cities = "".join(f'<li><a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))}</a></li>' for r in REGION_ORDER if all_jobs_in(r))
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (t(lang, "search_h1"), path)]
-    body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(t(lang, "search_h1"))}</h1><p class="lead">{esc(t(lang, "search_desc"))}</p>'
-                + form
-                + f'<p class="note">{esc(t(lang, "search_saved_note"))}</p>'
+    body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(t(lang, "search_h1"))}</h1><p class="lead jlead">{esc(t(lang, "search_desc"))}</p>'
                 + f'<noscript><div class="rule"><p>{esc(t(lang, "search_noscript"))}</p></div><ul class="cols">{cities}</ul></noscript>')
-    body += "\n" + band(f'<div class="rhead"><h2 id="jres-h">{esc(t(lang, "search_results_heading"))}</h2>{sort_sel}</div>'
+    results = (f'<div class="rhead"><h2 id="jres-h">{esc(t(lang, "search_results_heading"))}</h2>{sort_sel}</div>'
                          f'<p id="jcount" class="jcount" role="status" tabindex="-1"></p>'
                          f'<div id="jactive" class="jactive" hidden><span class="note">{esc(t(lang, "active_h"))}</span> <span id="jactive-list"></span>'
                          f'<button id="jclear-all" class="btn sm ghost" type="reset" form="jobsearch">{esc(t(lang, "reset"))}</button></div>'
@@ -2422,8 +2489,9 @@ def build_job_search(lang):
                          f'<div class="btns"><button id="jmore" class="btn sm" type="button" hidden>{esc(t(lang, "show_more"))}</button>'
                          f'<button id="jclear" class="btn sm ghost" type="reset" form="jobsearch" hidden>{esc(t(lang, "reset"))}</button></div>'
                          f'<div id="jerror" hidden><div class="btns"><button id="jretry" class="btn sm" type="button">{esc(t(lang, "jobs_retry"))}</button>'
-                         f'<a class="btn sm ghost" href="/{lang}/jobs/">{esc(t(lang, "nav_jobs"))}</a></div><ul class="cols">{cities}</ul></div>', cls="tint")
-    body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
+                         f'<a class="btn sm ghost" href="/{lang}/jobs/">{esc(t(lang, "nav_jobs"))}</a></div><ul class="cols">{cities}</ul></div>')
+    body += "\n" + band(f'<div class="jsplit"><div class="jside">{form}</div><div class="jmain">{results}</div></div>', cls="tint jsearch")
+    body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div><p class="note">{esc(t(lang, "search_saved_note"))}</p>{hw_operator_note(lang)}')
     cfg = json.dumps({"lang": lang, "L": L, "data": f"/data/jobs.json?v={JOBS_V}"}, ensure_ascii=False).replace("</", "<\\/")
     body += f'<script>window.JOBSEARCH={cfg};</script><script src="/assets/jobsearch.js?v={JS_V}" defer></script>'
     body += f'<a id="jfloat" class="btn jfloat" href="#jres-h" hidden></a>'
@@ -2487,7 +2555,6 @@ def build_jobs_city(lang, r, items):
         h1 = t(lang, "jobs_city_h1", city=city) + ("" if n == 1 else f" · {t(lang, 'page_n', n=n)}")
         crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (h1, path)]
         body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="lead">{esc(t(lang, "jobs_count", n=len(items)))}</p>'
-                    f'<p class="note">{esc(t(lang, "job_auto_note"))}</p>{hw_operator_note(lang)}'
                     f'<div class="btns"><a class="btn sm" href="/{lang}/jobs/search/?city={r}">{esc(t(lang, "search_city_link"))}</a></div>'
                     + (f'<h2 class="sh">{esc(t(lang, "jobs_by_cat_in_city"))}</h2><div class="chips">' + "".join(
                         f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/{c}/">{esc(t(lang, "job_cat_" + c))} <span>{len(v)}</span></a>'
@@ -2499,7 +2566,7 @@ def build_jobs_city(lang, r, items):
                 body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "jobs_life_h"))}</h2></div>'
                                      f'<p class="note">{esc(t(lang, "jobs_life_lead"))}</p><div class="ggrid">{life}</div>'
                                      f'<p><a href="{town_path(lang, r)}">{esc(t(lang, "town_h1", city=city))}</a></p>')
-        body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>')
+        body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>{jobs_about(lang)}')
         last = max([j["checked"] for _, j in items], default=None)
         title = t(lang, "jobs_city_title", city=city, n=f"{len(items):,}") if n == 1 else h1
         desc = t(lang, "jobs_city_desc2", city=city, n=f"{len(items):,}") if n == 1 else t(lang, "jobs_city_desc", city=city)
@@ -2548,24 +2615,28 @@ def employer_auto_jobs(e):
 
 def build_employers_list(lang):
     path = f"/{lang}/employers/"
-    cards = []
-    for e in sorted(EMPLOYERS, key=lambda e: (-len(employer_jobs(e)), e["slug"])):
-        n = len(employer_jobs(e))
-        tags = f'<span class="tag">{esc(t(lang, "job_cat_" + e["industry"]))}</span><span class="tag">{esc(t(lang, "region_" + e["region"]))}</span>'
-        cnt = f'<p class="note" style="margin:0">{esc(t(lang, "jobs_count", n=n) if n else t(lang, "emp_nojobs"))}</p>'
-        cards.append(f'<article class="card">{tags}<h2><a href="/{lang}/employers/{e["slug"]}/">{esc(pick(e["name"], lang))}</a></h2>'
-                     f'<p>{esc(pick(e["tagline"], lang))}</p>{cnt}</article>')
-    body = band(f'<h1>{esc(t(lang, "employers_h1"))}</h1>\n<p class="lead">{esc(t(lang, "employers_lead"))}</p>')
-    body += "\n" + band("\n".join(cards) or f'<p>{esc(t(lang, "emp_nojobs"))}</p>', top0=True).replace('class="wrap"', 'class="wrap grid"', 1)
+    cards = "".join(
+        f'<a class="card gtile" href="/{lang}/employers/{e["slug"]}/"><b>{esc(pick(e["name"], lang))}</b>'
+        f'<span class="jc-meta">{esc(t(lang, "job_cat_" + e["industry"]))} · {esc(t(lang, "region_" + e["region"]))}</span>'
+        f'<span class="note">{esc(pick(e["tagline"], lang))}</span></a>'
+        for e in sorted(EMPLOYERS, key=lambda e: (-len(employer_jobs(e)), e["slug"])))
+    # 571 names in one column was 30 phone screens long: a name box, a job type filter, and one closed group per town (2026-12-22)
+    cats = [c for c in JOB_CATS if any(x["category"] == c for x in COMPANIES.values())]
+    body = band(f'<h1>{esc(t(lang, "employers_h1"))}</h1>\n<p class="lead">{esc(t(lang, "employers_lead"))}</p>'
+                + (f'<form class="empfind" data-emp-filter hidden><label>{esc(t(lang, "emp_find_name"))}<input type="search" name="name" autocomplete="off"></label>'
+                   f'<label>{esc(t(lang, "f_cat"))}<select name="cat"><option value="">{esc(t(lang, "any"))}</option>'
+                   + "".join(f'<option value="{c}">{esc(t(lang, "job_cat_" + c))}</option>' for c in cats) + "</select></label></form>" if COMPANIES else ""))
     if COMPANIES:
         secs = []
         for r in REGION_ORDER:
             cs = sorted([c for c in COMPANIES.values() if c["region"] == r and not c.get("curated")], key=lambda c: (-len(c["jobs"]), c["name"]))
             if not cs:
                 continue
-            lis = "".join(f'<li><a href="/{lang}/employers/{c["slug"]}/" lang="ja">{esc(c["name"])}</a> <span class="note">({esc(t(lang, "job_cat_" + c["category"]))}, {esc(t(lang, "emp_jobs_n", n=len(c["jobs"])))})</span></li>' for c in cs)
-            secs.append(f'<h3>{esc(t(lang, "region_" + r))}</h3><ul class="cols">{lis}</ul>')
-        body += "\n" + band(f'<h2>{esc(t(lang, "emp_all"))} ({len(COMPANIES)})</h2>' + "".join(secs), cls="tint")
+            lis = "".join(f'<li data-cat="{c["category"]}"><a href="/{lang}/employers/{c["slug"]}/"><b lang="ja">{esc(c["name"])}</b><span class="note">{esc(t(lang, "job_cat_" + c["category"]))} · {esc(t(lang, "emp_jobs_n", n=len(c["jobs"])))}</span></a></li>' for c in cs)
+            secs.append(f'<details class="empgroup"><summary>{esc(t(lang, "region_" + r))} <span class="note" data-emp-n>{len(cs)}</span></summary><ul>{lis}</ul></details>')
+        body += "\n" + band(f'<h2>{esc(t(lang, "emp_all"))} (<span data-emp-total role="status">{len(COMPANIES)}</span>)</h2><div class="empgroups">' + "".join(secs) + "</div>", cls="tint")
+    if cards:
+        body += "\n" + band(f'<h2>{esc(t(lang, "emp_written_h"))}</h2><div class="ggrid">{cards}</div>')
     body += "\n" + band(f'<div class="rule"><p>{esc(t(lang, "jobs_note"))}</p></div>')
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_jobs"), f"/{lang}/jobs/"), (t(lang, "employers_h1"), path)]
     page(lang, path, t(lang, "employers_h1"), t(lang, "employers_desc"), body, section="jobs",
@@ -2679,9 +2750,11 @@ def company_glance(c, lang):
     known = [d for d in det if d]
     housing = sum(1 for d in known if d.get("housing") and d["housing"] != "なし")
     if known:
-        rows.append((t(lang, "emp_g_housing"), t(lang, "emp_g_has", m=housing, n=len(known))))
+        if housing:  # "0 of 1" says nothing useful; each listing still shows its own details
+            rows.append((t(lang, "emp_g_housing"), t(lang, "emp_g_has", m=housing, n=len(known)) if len(known) > 1 else t(lang, "opt_housing")))
         bonus = sum(1 for d in known if d.get("bonus"))
-        rows.append((t(lang, "emp_g_bonus"), t(lang, "emp_g_has", m=bonus, n=len(known))))
+        if bonus:
+            rows.append((t(lang, "emp_g_bonus"), t(lang, "emp_g_has", m=bonus, n=len(known)) if len(known) > 1 else t(lang, "opt_bonus")))
     jl = Counter(d["jlpt"] for d in known if d.get("jlpt"))
     if jl:
         rows.append((t(lang, "emp_g_japanese"), " · ".join(f"{k} ({v})" for k, v in sorted(jl.items()))))
@@ -2755,7 +2828,7 @@ def build_company(c, lang):
         srcs += f'<li>JobsGo <a href="https://www.jobs-go.jp/toyama/jobs/k9" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
     if info.get("site_ok") and web_url(info.get("website")):
         srcs += f'<li>{esc(t(lang, "emp_website"))} <a href="{esc(info["website"])}" target="_blank" rel="noopener nofollow">{esc(t(lang, "source_link"))}</a></li>'
-    jobs_html = "".join(auto_card(j, lang) for j in c["jobs"][:60])
+    jobs_html = "".join(auto_card(j, lang, opened=len(c["jobs"]) == 1) for j in c["jobs"][:60])
     jlist = ""
     if len(c["jobs"]) >= 3:  # a short list of titles first, so people do not scroll through every card
         jlist = (f'<nav class="joblist" aria-label="{esc(t(lang, "emp_list_h"))}"><ol>'
@@ -2770,9 +2843,9 @@ def build_company(c, lang):
         f'<h1 lang="ja">{esc(name)}</h1>',
         f'<p class="meta">{esc(t(lang, "last_checked"))}: {fmt_date(max(j["checked"] for j in c["jobs"]), lang)}</p>',
         f'<section class="box short"><h2>{esc(t(lang, "emp_about"))}</h2><p>{esc(about)}</p><div class="job"><dl>{dl}</dl></div></section>',
-        glance,
-        f'<section class="box meaning"><h2>{esc(t(lang, "emp_hiring"))}</h2>{hiring}</section>',
         f'<section class="sect"><h2>{esc(t(lang, "emp_jobs"))}</h2>{jlist}<div class="newslist">{jobs_html}</div></section>',
+        glance if len(c["jobs"]) > 1 else "",
+        f'<section class="box meaning"><h2>{esc(t(lang, "emp_hiring"))}</h2>{hiring}</section>',
         faq_html,
         company_nearby(c, lang),
         f'<section class="src"><h2>{esc(t(lang, "emp_sources"))}</h2><ul>{srcs}</ul></section>',
@@ -2958,7 +3031,7 @@ def build_ja_page(name, section):
     if "<!--STATS-->" in body:  # numbers that update every day
         n_jobs, n_comp = len(JOBS) + len(AUTO_JOBS), len(COMPANIES)
         stats = (f'<div class="stats"><div><b>{n_jobs:,}</b><span>掲載中の求人</span></div><div><b>{n_comp:,}</b><span>掲載企業</span></div>'
-                 f'<div><b>6</b><span>言語（英語・やさしい日本語・日本語・ベトナム語・インドネシア語、ミャンマー語は入口ページ）</span></div><div><b>{len(GUIDES)}</b><span>生活・仕事のガイド</span></div></div>'
+                 f'<div><b>6</b><span>言語（ミャンマー語は入口ページ）</span></div><div><b>{len(GUIDES)}</b><span>生活・仕事のガイド</span></div></div>'
                  f'<p class="note">{TODAY_JST.month}月{TODAY_JST.day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
         body = body.replace("<!--STATS-->", stats)
     if name in ("about", "partners"):
@@ -3121,7 +3194,7 @@ def biz_column_groups_html(compact=False):
     cta = (
         ""
         if compact else
-        '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
+        '<div class="btns"><a class="btn warm" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
         '<a class="btn ghost" data-cta="column_job" href="/business/?contact=job#contact-biz">求人掲載を相談する</a>'
         '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a>'
         '<a class="btn ghost" data-cta="column_prep" href="/business/#plan-prep">受け入れ準備セットを見る</a>'
@@ -3130,7 +3203,7 @@ def biz_column_groups_html(compact=False):
     nav = f'<nav class="chips col-topic-nav" aria-label="課題から探す">{chips}</nav>'
     wrap = f'<div class="col-topics">{"".join(blocks)}</div>'
     extra = (
-        '<div class="btns"><a class="btn red" data-cta="biz_columns_hearing" href="#contact-biz">無料ヒアリングを申し込む</a>'
+        '<div class="btns"><a class="btn warm" data-cta="biz_columns_hearing" href="#contact-biz">無料ヒアリングを申し込む</a>'
         '<a class="btn ghost" data-cta="biz_columns_job" href="/business/?contact=job#contact-biz">求人掲載を相談する</a></div>'
         if compact else ""
     )
@@ -3174,7 +3247,7 @@ def build_business_column():
         )
         cta = ('<aside class="card" style="margin-top:28px"><h2>外国人採用の最初の一歩を、富山でお手伝いします</h2>'
                '<p>多言語の求人ページ制作、外国人に届くSNS広告、面接通訳、受け入れ資料づくり。応募は貴社に直接届きます。まずは無料ヒアリング（30分）でご状況をお聞かせください。</p>'
-               '<div class="btns"><a class="btn red" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
+               '<div class="btns"><a class="btn warm" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
                '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a>'
                '<a class="btn ghost" data-cta="column_prep" href="/business/#plan-prep">受け入れ準備セットを見る</a>'
                '<a class="btn ghost" data-cta="column_partners" href="/partners/">紹介キットと配布用カードを見る</a>'

@@ -202,24 +202,53 @@
     var bizFloat = document.getElementById('bizfloat');
     var contactCard = document.getElementById('contact-biz');
     if (bizFloat && contactCard) {
-      function setBizFloat(inView) { bizFloat.hidden = !!inView; }
+      // Shown only between the first screen's own button and the contact form, so there are never two at once
+      var heroBtn = document.querySelector('[data-cta="biz_hero"]'), near = new Set();
       if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (entries) {
-          setBizFloat(entries[0].isIntersecting);
-        }, { threshold: 0.2 }).observe(contactCard);
-      } else {
-        function updateBizFloat() {
-          var box = contactCard.getBoundingClientRect();
-          setBizFloat(box.top < innerHeight && box.bottom > 80);
-        }
-        window.addEventListener('scroll', updateBizFloat, { passive: true });
-        updateBizFloat();
+        var bizIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) { near[e.isIntersecting ? 'add' : 'delete'](e.target); });
+          bizFloat.hidden = near.size > 0;
+        }, { threshold: 0.05 });
+        bizIO.observe(contactCard);
+        if (heroBtn) bizIO.observe(heroBtn);
       }
       bizFloat.addEventListener('click', function () {
         contactCard.focus({ preventScroll: true });
       });
     }
   }
+  // Lists with a filter box: life guides and employers. Everything is in the page already; this only hides rows.
+  function listFilter(form, rows, groups, done) {
+    if (!form) return;
+    form.hidden = false;
+    function norm(x) { return x.normalize('NFKC').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim(); }
+    var all = Array.from(document.querySelectorAll(rows)).map(function (li) { return { li: li, text: norm(li.textContent), cat: li.dataset.cat }; });
+    function run() {
+      var words = norm(form.elements.name.value).split(' ').filter(Boolean), cat = form.elements.cat ? form.elements.cat.value : '', n = 0;
+      all.forEach(function (r) {
+        r.li.hidden = !(words.every(function (w) { return r.text.includes(w) || r.text.replace(/ /g, '').includes(w); }) && (!cat || r.cat === cat));
+        if (!r.li.hidden) n++;
+      });
+      document.querySelectorAll(groups).forEach(function (g) {
+        var left = g.querySelectorAll('li:not([hidden])').length;
+        g.hidden = !left;
+        done(g, left, !!(words.length || cat), n);
+      });
+    }
+    form.addEventListener('input', run);
+    form.addEventListener('change', run);
+    form.addEventListener('submit', function (e) { e.preventDefault(); });
+    if (form.elements.name.value || (form.elements.cat && form.elements.cat.value)) run();  // kept by the browser after "back"
+  }
+  var empTotal = document.querySelector('[data-emp-total]'), empAll = empTotal && empTotal.textContent;
+  listFilter(document.querySelector('[data-emp-filter]'), '.empgroup li', '.empgroup', function (g, left, active, n) {
+    g.open = active;
+    g.querySelector('[data-emp-n]').textContent = left;
+    empTotal.textContent = active ? n : empAll;
+  });
+  listFilter(document.querySelector('[data-guide-filter]'), '.glist li', '.guide-topic', function (g, left, active, n) {
+    document.querySelector('[data-guide-none]').hidden = n > 0;
+  });
   // Top page: cards below the first screen come in softly, once (2026-12-22). Only cards that are still off screen are touched.
   if (document.body.classList.contains('home-page') && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var rvIO = new IntersectionObserver(function (es) {
