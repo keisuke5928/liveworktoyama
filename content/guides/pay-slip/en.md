@@ -10,7 +10,7 @@ Your pay slip (kyuyo meisaisho) shows what you earned and what was taken out. Ke
 
 ## What was taken out (kojo)?
 1. Kenko hoken: health insurance.
-2. Kosei nenkin: pension.
+2. Kosei nenkin: pension. If this is not taken out and you are 20 to 59, you may need to join the National Pension yourself. See [National Pension](/en/guides/national-pension/).
 3. Koyo hoken: employment insurance.
 4. Shotokuzei: income tax.
 5. Juminzei: resident tax. It usually starts from June of your second year in Japan, so take-home pay can go down.

@@ -43,6 +43,7 @@ Nếu công ty không cho bạn tham gia bảo hiểm y tế, bạn tham gia B�
 2. Nếu sống ở thành phố khác, hỏi quầy NHI của thành phố đó.
 3. Tư vấn bằng tiếng của bạn: Trung tâm tư vấn một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 4. Khám sức khỏe và tiêm chủng: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/).
+5. Nenkin nếu từ 20 đến 59 tuổi và không vào Nenkin công ty: [Nenkin Quốc dân](/vi/guides/national-pension/).
 +++ links
 - [Người nước ngoài tham gia Bảo hiểm Y tế Quốc dân (FAQ TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008439/1009884/1008670.html)
 - [Khi tham gia hoặc thôi Bảo hiểm Y tế Quốc dân (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1003835.html)

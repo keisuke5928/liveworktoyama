@@ -43,6 +43,7 @@ If your company does not cover you, you join National Health Insurance (NHI) in 
 2. If you live in another city, ask that city’s NHI counter.
 3. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
 4. Checkups and vaccines: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/).
+5. Pension if you are 20 to 59 and not in Employees' Pension: [National Pension](/en/guides/national-pension/).
 +++ links
 - [Joining National Health Insurance as a foreign resident (Toyama City FAQ, Japanese)](https://www.city.toyama.lg.jp/faq/1008439/1009884/1008670.html)
 - [Joining and leaving National Health Insurance (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1003835.html)

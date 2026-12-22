@@ -5,7 +5,7 @@ og_description: How renting works in Japan for foreign residents: the money you 
 ## What do I pay when I start renting?
 1. In Japan you usually pay several costs at the start, not only the first month's rent. These can include a deposit (shikikin), key money (reikin) and fees for the agent.
 2. Ask the real estate agent for the total amount before you sign. Write down how much you can pay in total.
-3. Electricity, gas and water are usually separate. You make these contracts yourself.
+3. Electricity, gas and water are usually separate. You make these contracts yourself. See [Starting utilities](/en/guides/starting-utilities/).
 
 ## Do I need a guarantor?
 1. Most rentals need a guarantor company (hosho kaisha) or a person who guarantees your rent (rentai hoshonin).

@@ -16,6 +16,8 @@ Datanglah ke kantor pemerintah kota, kota kecil, atau desa yang melayani alamat 
 - **Sekolah untuk anak.** Jika anak akan masuk SD atau SMP, tanyakan ke dewan pendidikan di wilayah alamat baru tentang sekolah yang akan dituju, dokumen yang diperlukan, dan bantuan bahasa Jepang atau penerjemah. Untuk mencari tempat penitipan anak atau taman kanak-kanak, tanyakan ke kantor pemerintah setempat. Lihat [Penitipan dan sekolah](/id/guides/nursery-and-school/). [Prefektur Toyama: panduan pengasuhan dan pendidikan anak bagi warga asing](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
 - **Kartu My Number.** Jika sudah punya kartu, perbarui alamat setelah daftar. Cetak surat di minimarket dan pembaruan setelah visa: [Kartu My Number](/id/guides/my-number-card/).
 - **Mobil.** Jika membawa atau membeli mobil, perlu juga uji KIR, asuransi, pajak, dan surat parkir. [Memiliki mobil di Toyama](/id/guides/owning-a-car/)
+- **Pensiun.** Jika usia 20–59 tahun dan tidak ikut Pensiun Karyawan, ikut Pensiun Nasional. [Pensiun Nasional](/id/guides/national-pension/)
+- **Listrik, gas, air.** Jika tidak termasuk sewa, nyalakan sendiri. [Menyalakan listrik, gas, dan air](/id/guides/starting-utilities/)
 
 ## Di mana saya bisa belajar bahasa Jepang atau meminta bantuan?
 - **Kelas bahasa Jepang.** Cari kelas yang mudah Anda jangkau. Tanyakan jadwal dan biaya kepada penyelenggara. Anda juga bisa belajar secara daring. [Kelas bahasa Jepang dan bahan belajar](/id/guides/learning-japanese/)

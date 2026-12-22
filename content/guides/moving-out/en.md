@@ -2,7 +2,7 @@ title: Moving out of a home in Toyama: what do I do with the city office, utilit
 description: Steps when you leave a room in Toyama: tell the landlord, file a move-out notice, stop water, electricity and gas, forward mail, and what happens to National Health Insurance and your My Number card.
 og_description: Steps when you leave a room in Toyama: tell the landlord, file a move-out notice, stop water, electricity and gas, forward mail.
 ---
-When you leave a room in Toyama, the city office, the utility companies and the post office each need a notice. The landlord notice period is in your contract. This page does not replace [Moving procedures](/en/guides/moving-procedures/) for moving in, or [Leaving Japan](/en/guides/leaving-japan/) for going home for good.
+When you leave a room in Toyama, the city office, the utility companies and the post office each need a notice. The landlord notice period is in your contract. This page does not replace [Moving procedures](/en/guides/moving-procedures/) for moving in, or [Leaving Japan](/en/guides/leaving-japan/) for going home for good. To start utilities in a new room, see [Starting utilities](/en/guides/starting-utilities/).
 
 ## Who is this for, and what should I do first?
 1. Who this is for: people leaving a rented room in Toyama, moving to another city, or leaving Japan. First: read your rental contract for the move-out notice date, then book utility stops.

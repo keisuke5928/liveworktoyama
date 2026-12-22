@@ -8,7 +8,7 @@ Setelah berhenti kerja, ada beberapa prosedur dengan batas waktu. Sudah punya pe
 ## Apa yang dilakukan dalam 14 hari setelah berhenti?
 1. Kirim "pemberitahuan tentang lembaga tempat Anda bernaung (lembaga kontrak)" ke imigrasi. Ini untuk Pekerja Berketerampilan Spesifik, Insinyur/Spesialis Humaniora/Layanan Internasional, dan status sejenis. Bisa secara online. Saat menandatangani kontrak dengan perusahaan baru, beri tahu lagi dalam 14 hari.
 2. Jika tidak langsung masuk perusahaan baru, ganti asuransi kesehatan. Ikut Asuransi Kesehatan Nasional di kantor kota (dalam 14 hari), atau lanjutkan asuransi perusahaan lama dengan "kelanjutan sukarela" (daftar dalam 20 hari sejak hari setelah berhenti).
-3. Ganti juga pensiun. Usia 20 sampai 59 tahun mengurus Pensiun Nasional di kantor kota atau kantor pensiun (dalam 14 hari).
+3. Ganti juga pensiun. Usia 20 sampai 59 tahun mengurus Pensiun Nasional di kantor kota atau kantor pensiun (dalam 14 hari). Detail: [Pensiun Nasional](/id/guides/national-pension/).
 4. Di Kota Toyama, datang ke Bagian Asuransi dan Pensiun di balai kota. Bawa surat keterangan kehilangan asuransi kesehatan dan kartu identitas berfoto. Detail: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 
 ## Dokumen apa yang diterima dari perusahaan?

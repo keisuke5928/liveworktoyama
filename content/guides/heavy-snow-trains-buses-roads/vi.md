@@ -33,7 +33,7 @@ Mùa đông ở Toyama có thể có tuyết lớn. Tàu và xe buýt có thể 
 ## Nước không chảy, hoặc ống vỡ thì làm gì?
 1. Nếu nước không chảy vì đóng băng, mở vòi, phủ khăn, rồi đổ nước ấm từ từ. Không dùng nước nóng. Nước nóng có thể làm nứt ống hoặc vòi.
 2. Nếu ống vỡ, khóa van trong hộp đồng hồ nước và nhờ đơn vị sửa ống nước được thành phố chỉ định. Việc sửa có tính phí.
-3. Thành phố Toyama: Trung tâm quản lý cơ sở cấp thoát nước, 076-432-8570.
+3. Thành phố Toyama: Trung tâm quản lý cơ sở cấp thoát nước, 076-432-8570. Mở nước, điện và gas: [Mở điện, gas và nước](/vi/guides/starting-utilities/).
 4. Số điện thoại các thành phố, thị trấn khác có trên trang của tỉnh về ống nước đóng băng.
 5. Nếu khó nói tiếng Nhật, gọi Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00).
 

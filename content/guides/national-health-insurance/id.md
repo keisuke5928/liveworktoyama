@@ -43,6 +43,7 @@ Jika perusahaan tidak menanggung asuransi kesehatan, Anda ikut Asuransi Kesehata
 2. Jika tinggal di kota lain, tanyakan ke loket NHI kota itu.
 3. Bantuan dalam bahasa Anda: Pusat Konsultasi Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 4. Pemeriksaan kesehatan dan vaksin: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/).
+5. Pensiun jika usia 20–59 tahun dan tidak ikut Pensiun Karyawan: [Pensiun Nasional](/id/guides/national-pension/).
 +++ links
 - [Warga asing ikut Asuransi Kesehatan Nasional (FAQ Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/faq/1008439/1009884/1008670.html)
 - [Masuk dan keluar Asuransi Kesehatan Nasional (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1003835.html)

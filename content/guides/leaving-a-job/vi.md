@@ -7,7 +7,7 @@ Sau khi nghỉ việc, có nhiều thủ tục có hạn chót. Dù đã có vi�
 ## Trong 14 ngày sau khi nghỉ việc cần làm gì?
 1. Nộp "thông báo về cơ quan trực thuộc (cơ quan ký hợp đồng)" cho cục xuất nhập cảnh. Áp dụng cho người có tư cách Kỹ năng đặc định, Kỹ sư/Chuyên gia nhân văn/Nghiệp vụ quốc tế, v.v. Có thể nộp trực tuyến. Khi ký hợp đồng với công ty mới, cũng phải thông báo trong 14 ngày.
 2. Nếu chưa vào công ty mới ngay, hãy đổi bảo hiểm y tế. Tham gia Bảo hiểm y tế quốc dân ở tòa thị chính (trong 14 ngày), hoặc tiếp tục bảo hiểm của công ty cũ theo chế độ "tiếp tục tự nguyện" (đăng ký trong 20 ngày kể từ ngày hôm sau ngày nghỉ việc).
-3. Đổi cả lương hưu. Người từ 20 đến 59 tuổi làm thủ tục Lương hưu quốc dân ở tòa thị chính hoặc văn phòng nenkin (trong 14 ngày).
+3. Đổi cả lương hưu. Người từ 20 đến 59 tuổi làm thủ tục Lương hưu quốc dân ở tòa thị chính hoặc văn phòng nenkin (trong 14 ngày). Chi tiết: [Nenkin Quốc dân](/vi/guides/national-pension/).
 4. Ở thành phố Toyama, đến Phòng Bảo hiểm - Lương hưu của tòa thị chính. Mang giấy chứng nhận mất tư cách bảo hiểm y tế và giấy tờ tùy thân có ảnh. Chi tiết: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
 
 ## Cần nhận giấy tờ gì từ công ty?
