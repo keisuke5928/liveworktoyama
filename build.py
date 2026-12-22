@@ -29,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
 import readable  # noqa: E402  article text -> easy-to-scan blocks
 import paycalc  # noqa: E402  take-home pay calculator
 import minwage  # noqa: E402  minimum wage table
+import overtime  # noqa: E402  overtime pay table
 
 ROOT = Path(__file__).resolve().parent
 C = ROOT / "content"
@@ -1530,10 +1531,11 @@ def build_guide(g, lang):
     title = d["title"]
     blocks = article_blocks(d.get("body", ""), lang)
     body_html = render_blocks(blocks, h2_ids=True)
-    if minwage.MARK in body_html:
-        body_html = body_html.replace(f"<p>{minwage.MARK}</p>", minwage.table(lang, short_date))
+    for mark, table in ((minwage.MARK, lambda: minwage.table(lang, short_date)), (overtime.MARK, lambda: overtime.table(lang))):
+        if mark in body_html:
+            body_html = body_html.replace(f"<p>{mark}</p>", table())
     topics = [(f"q{i}", plain(label)) for i, (kind, label) in enumerate(blocks) if kind == "h2"]
-    blocks = [b for b in blocks if b != ("p", minwage.MARK)]
+    blocks = [b for b in blocks if b not in (("p", minwage.MARK), ("p", overtime.MARK))]
     if d.get("links"):
         topics.append(("h-links", t(lang, "official_links")))
     contents = contents_html(topics, lang, open_max=8)
@@ -2572,8 +2574,9 @@ def build_jobs_city(lang, r, items):
                                      f'<p><a href="{town_path(lang, r)}">{esc(t(lang, "town_h1", city=city))}</a></p>')
         body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>{jobs_about(lang)}')
         last = max([j["checked"] for _, j in items], default=None)
-        title = t(lang, "jobs_city_title", city=city, n=f"{len(items):,}") if n == 1 else h1
-        desc = t(lang, "jobs_city_desc2", city=city, n=f"{len(items):,}") if n == 1 else t(lang, "jobs_city_desc", city=city)
+        tail = "" if n == 1 else f" · {t(lang, 'page_n', n=n)}"  # later pages also show in search, so they carry the count too
+        title = t(lang, "jobs_city_title", city=city, n=f"{len(items):,}") + tail
+        desc = t(lang, "jobs_city_desc2", city=city, n=f"{len(items):,}") + tail
         city_ld = [crumbs_ld(crumbs)]
         if n == 1:
             city_parts = [{"@type": "WebPage", "name": t(lang, "town_h1", city=city), "url": BASE + town_path(lang, r)}]

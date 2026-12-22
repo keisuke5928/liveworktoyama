@@ -1,4 +1,5 @@
 {
+  "overtime-pay-in-japan": {"en": ["overtime pay", "overtime rate Japan", "zangyo", "night work pay", "fixed overtime"], "easy": ["ざんぎょう", "ざんぎょうだい", "よるの しごと"], "ja": ["残業代", "割増賃金", "深夜手当", "固定残業代", "特定技能 残業"], "vi": ["tăng ca", "tiền tăng ca", "lương làm thêm giờ", "làm đêm"], "id": ["lembur", "uang lembur", "zangyo", "kerja malam"]},
   "minimum-wage-in-japan": {"en": ["minimum wage Japan", "minimum wage Tokyo", "minimum wage by prefecture", "hourly wage"], "easy": ["さいていちんぎん", "じきゅう", "ひくい きゅうりょう"], "ja": ["最低賃金", "最賃", "時給 全国", "都道府県 最低賃金"], "vi": ["lương tối thiểu", "lương tối thiểu vùng Nhật", "lương giờ"], "id": ["UMR Jepang", "upah minimum Jepang", "UMR Tokyo", "gaji per jam"]},
   "first-steps-in-toyama": {
     "en": [
