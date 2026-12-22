@@ -71,7 +71,7 @@ def status_rows(m, snaps, news, posts):
     reason = ("入口ごとの読まれた訪問（前の週の記録と比べて）：" + "、".join(parts) + "。") if parts and prev else ""
     sns_d = ch_now.get("Organic Social", {}).get("engagedSessions", 0) - ch_prev.get("Organic Social", {}).get("engagedSessions", 0)
     if prev and sns_d <= -5:
-        reason += "SNS からが減ったのは、12/13 からニュースの投稿を週3回に減らした影響が大きいと考えられます。"
+        reason += "SNS からが減ったのは、12/14〜12/23 に Facebook の投稿を写真から動画に変えたこと（再生は1本0〜4回）と、投稿を週3回に減らしたことの影響と考えられます。12/23 に写真とリンクの投稿へ戻しました。"
     srch_d = ch_now.get("Organic Search", {}).get("engagedSessions", 0) - ch_prev.get("Organic Search", {}).get("engagedSessions", 0)
     if prev and srch_d >= 3:
         reason += "検索からは増えていて、SNS の減りを検索がうめている形です。"
