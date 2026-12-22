@@ -1,5 +1,6 @@
 title: Can I still ride the Kurobe Gorge trolley train this year?
 description: The Kurobe Gorge Railway runs the whole line from Unazuki to Keyakidaira until November 30, 2026, and a short Unazuki–Sasadaira round trip from December 1 to 6 (phone booking). Then it stops for winter. Unazuki Onsen is reachable by train from Toyama.
+og_description: The Kurobe Gorge Railway runs the whole line from Unazuki to Keyakidaira until November 30, 2026, and a short Unazuki–Sasadaira round trip from December 1 to 6 (phone booking).
 image_alt: Illustration of snowy mountains in Toyama
 photo_alt: The red Shin-Yamabiko Bridge over the Kurobe River in autumn, near Unazuki Onsen
 ---

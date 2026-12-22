@@ -1,5 +1,6 @@
 title: Mengganti SIM asing ke SIM Jepang: ujian lebih ketat dan cara mengurus di Toyama
 description: Sejak Oktober 2025, mengganti SIM asing (gaimen kirikae) di Jepang perlu ujian teori 50 soal (minimal 45 benar), ujian praktik lebih sulit, dan surat keterangan domisili. Cara mengurus di Toyama.
+og_description: Sejak Oktober 2025, mengganti SIM asing (gaimen kirikae) di Jepang perlu ujian teori 50 soal (minimal 45 benar), ujian praktik lebih sulit, dan surat keterangan domisili.
 image_alt: Ilustrasi dokumen dan SIM
 ---
 +++ short

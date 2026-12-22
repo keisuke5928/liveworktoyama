@@ -1,5 +1,6 @@
 title: Khi bị ốm hoặc bị thương
 description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: gọi xe cấp cứu, chọn phòng khám, cần mang gì, phòng khám ban đêm và ngày nghỉ ở TP. Toyama và Takaoka (giờ khám), đường dây tư vấn trẻ em #8000.
+og_description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: gọi xe cấp cứu, chọn phòng khám, cần mang gì, phòng khám đêm và ngày nghỉ, #8000.
 ---
 ## Khi khẩn cấp cần làm gì?
 1. Gọi 119 để gọi xe cấp cứu. Nói "kyukyu desu" (đây là cấp cứu), rồi nói địa chỉ thật chậm.

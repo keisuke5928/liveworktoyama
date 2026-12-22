@@ -1,5 +1,6 @@
 title: Hurt at work or on the way to work? Workers' accident insurance (rosai) covers you
 description: In Japan, workers' accident insurance (rosai hoken) covers foreign workers, part-timers, trainees and students with part-time jobs. Treatment can be free, and you get 80% of your pay while you cannot work. You can claim even if your company does not help.
+og_description: In Japan, workers' accident insurance (rosai hoken) covers foreign workers, part-timers, trainees and students with part-time jobs.
 image_alt: Illustration of a factory and workers in front of the Tateyama mountains
 ---
 +++ short

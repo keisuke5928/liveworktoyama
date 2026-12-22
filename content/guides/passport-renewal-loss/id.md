@@ -1,5 +1,7 @@
 title: Bagaimana memperpanjang atau mengganti paspor hilang di Jepang? (Vietnam dan Indonesia, Toyama)
 description: Warga Vietnam dan Indonesia yang tinggal di Toyama mengurus paspor di Tokyo, bukan Osaka. Apa yang dilakukan jika paspor hampir habis atau hilang, lapor polisi, kartu izin tinggal, dan tautan resmi.
+og_title: Bagaimana memperpanjang atau mengganti paspor hilang di Jepang?
+og_description: Warga Vietnam dan Indonesia yang tinggal di Toyama mengurus paspor di Tokyo, bukan Osaka.
 ---
 Paspor diterbitkan oleh negara Anda. Kantor kota dan imigrasi Jepang tidak bisa membuat paspor baru. Jika Anda tinggal di Toyama, cek kantor mana yang menangani wilayah Anda sebelum berangkat.
 

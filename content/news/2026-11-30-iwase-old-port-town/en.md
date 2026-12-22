@@ -1,5 +1,6 @@
 title: Where can I walk through an old port town near Toyama Station?
 description: Iwase, in the north of Toyama City, was a busy port for Kitamae trading ships. Old merchant houses and sake brewery buildings line the main street. Walking is free, and the tram from Toyama Station takes about 25 minutes.
+og_description: Iwase, in the north of Toyama City, was a busy port for Kitamae trading ships. Old merchant houses and sake brewery buildings line the main street.
 image_alt: Illustration of a town in front of the Tateyama mountains
 photo_alt: Old wooden sake brewery buildings and a big blue dragon picture on a storehouse door in Iwase
 ---

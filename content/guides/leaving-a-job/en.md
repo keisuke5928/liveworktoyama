@@ -1,5 +1,7 @@
 title: Quit or lost your job in Japan? What to do first (insurance, pension, unemployment benefits, visa)
 description: The steps to take within 14 days after you leave a job in Japan, the papers to get from your company, unemployment benefits, resident tax, and what happens to your visa if you have no new job yet. With places to ask in Toyama.
+og_title: Quit or lost your job in Japan?
+og_description: The steps to take within 14 days after you leave a job in Japan, the papers to get from your company, unemployment benefits, resident tax.
 ---
 After you leave a job, several steps have deadlines. Check them in this order, whether or not you already have a new job. We cannot judge your own visa case. Ask immigration or a licensed immigration lawyer (gyōseishoshi).
 

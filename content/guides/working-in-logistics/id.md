@@ -1,5 +1,7 @@
 title: Bagaimana cara bekerja di gudang atau sebagai sopir di Jepang? Pekerjaan logistik, visa dan bahasa Jepang
 description: Untuk orang asing yang ingin bekerja di gudang (picking, pengemasan, forklift) atau sebagai sopir truk di Jepang: bidang Pekerja Berketerampilan Spesifik baru "gudang logistik" (物流倉庫), syarat sopir truk (SIM, JLPT N4), dan lowongan logistik terbaru di Toyama.
+og_title: Bagaimana cara bekerja di gudang atau sebagai sopir di Jepang?
+og_description: Kerja gudang atau sopir truk di Jepang untuk orang asing: jenis pekerjaan, visa, syarat bahasa Jepang, dan lowongan di Toyama.
 ---
 ## Ada pekerjaan apa saja?
 1. Gudang: mengambil barang dari rak (ピッキング), memilah, memeriksa, mengemas, memindahkan barang dengan forklift.

@@ -1,5 +1,6 @@
 title: First steps after moving to Toyama
 description: New to Toyama? Use this checklist to report your address, find out when to put out your rubbish, find a clinic, ask about school for your child, find a Japanese class, and get help in your language.
+og_description: New to Toyama? Use this checklist to report your address, find out when to put out your rubbish, find a clinic, ask about school for your child, find a Japanese class.
 ---
 Start by reporting your new address. Then find out when to put out your rubbish and look up a nearby clinic, so you know what to do when you need one.
 

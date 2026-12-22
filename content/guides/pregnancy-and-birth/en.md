@@ -1,5 +1,6 @@
 title: What should I do when I am pregnant or have a baby in Japan? (Toyama)
 description: Pregnancy notification and the Maternal and Child Health Handbook in Toyama City, birth registration within 14 days, a child's residence status within 30 days, and the 500,000 yen childbirth lump-sum.
+og_description: Pregnancy notification and the Maternal and Child Health Handbook in Toyama City, birth registration within 14 days, a child's residence status within 30 days.
 ---
 If you are pregnant, or a baby was just born, several offices need a notice. Deadlines are short. Child allowance is a separate guide: [Child allowance](/en/guides/child-allowance/). Nursery and school: [Nursery and school](/en/guides/nursery-and-school/).
 

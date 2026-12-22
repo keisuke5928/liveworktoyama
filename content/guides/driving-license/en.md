@@ -1,5 +1,6 @@
 title: How do I get a Japanese driver's license? Converting a foreign license and road rules
 description: How to drive legally in Japan as a foreigner: international driving permit, changing a foreign license to a Japanese driver's license (gaimen kirikae), the main road rules and penalties, and where to apply in Toyama.
+og_description: How to drive legally in Japan as a foreigner: international driving permit, changing a foreign license to a Japanese driver's license (gaimen kirikae).
 ---
 In Toyama, many jobs and daily errands need a car. Driving without a valid license is a crime, so check your license first.
 

@@ -1,5 +1,6 @@
 title: Tiket 1 hari trem kota Toyama: naik sepuasnya dengan 650 yen
 description: Sejak Oktober 2026, Toyama Chiho Railway menjual “Tiket Bebas 1 Hari Trem Kota” seharga 650 yen (anak 330 yen). Sekali naik 240 yen, jadi mulai naik ke-3 sudah untung. Tempat beli dan cara pakai.
+og_description: Sejak Oktober 2026, Toyama Chiho Railway menjual “Tiket Bebas 1 Hari Trem Kota” seharga 650 yen (anak 330 yen). Sekali naik 240 yen, jadi mulai naik ke-3 sudah untung.
 image_alt: Trem kota Toyama di jalan bersalju
 photo_alt: Trem kota Toyama melintasi perempatan bersalju pada musim dingin
 ---

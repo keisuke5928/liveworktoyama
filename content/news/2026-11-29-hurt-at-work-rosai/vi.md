@@ -1,5 +1,7 @@
 title: Bị thương khi làm việc hoặc trên đường đi làm? Bảo hiểm tai nạn lao động (rosai) bảo vệ bạn
 description: Ở Nhật, bảo hiểm tai nạn lao động (rosai hoken) áp dụng cho người lao động nước ngoài, người làm bán thời gian, thực tập sinh và du học sinh làm thêm. Chữa trị có thể miễn phí, và bạn nhận 80% lương khi không làm việc được. Bạn có thể tự yêu cầu dù công ty không giúp.
+og_title: Bị thương khi làm việc hoặc trên đường đi làm?
+og_description: Ở Nhật, bảo hiểm tai nạn lao động (rosai hoken) áp dụng cho người lao động nước ngoài, người làm bán thời gian, thực tập sinh và du học sinh làm thêm.
 image_alt: Hình minh họa nhà máy và người lao động trước dãy núi Tateyama
 ---
 +++ short

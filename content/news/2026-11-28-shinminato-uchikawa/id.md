@@ -1,5 +1,6 @@
 title: Di mana bisa berjalan-jalan di kota kanal yang tenang di Toyama?
 description: Uchikawa di Shinminato, Kota Imizu, adalah kota nelayan di tepi kanal dengan perahu, rumah tua, dan banyak jembatan. Jalan-jalan gratis. Naik trem Manyo dari Stasiun Takaoka. Saat cerah, Pegunungan Tateyama terlihat.
+og_description: Uchikawa di Shinminato, Kota Imizu, adalah kota nelayan di tepi kanal dengan perahu, rumah tua, dan banyak jembatan. Jalan-jalan gratis. Naik trem Manyo dari Stasiun Takaoka.
 image_alt: Ilustrasi kota di depan Pegunungan Tateyama
 photo_alt: Kanal Uchikawa dan jembatan, dengan Pegunungan Tateyama bersalju di belakang
 ---

@@ -1,5 +1,6 @@
 title: Salju lebat atau gempa: bagaimana menerima peringatan dalam bahasa saya?
 description: Alat resmi gratis untuk penduduk Toyama: aplikasi Safety tips (15 bahasa, notifikasi), peringatan cuaca Badan Meteorologi Jepang dalam 14 bahasa termasuk bahasa Indonesia dan Vietnam, serta informasi bencana Toyama.
+og_description: Alat resmi gratis untuk penduduk Toyama: aplikasi Safety tips (15 bahasa) dan peringatan cuaca dalam 14 bahasa, termasuk bahasa Indonesia.
 image_alt: Ilustrasi rumah bersalju dengan latar Pegunungan Tateyama
 ---
 +++ short

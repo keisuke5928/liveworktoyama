@@ -1,5 +1,6 @@
 title: Kỳ nghỉ đông du học sinh được làm thêm bao nhiêu giờ? Tối đa 8 giờ một ngày
 description: Du học sinh có giấy phép hoạt động ngoài tư cách được làm thêm tối đa 8 giờ/ngày trong kỳ nghỉ dài của trường như nghỉ đông. Cách tính kỳ nghỉ, giới hạn 28 giờ/tuần sau kỳ nghỉ, cách tính khi làm nhiều nơi và công việc không được làm.
+og_description: Du học sinh có giấy phép hoạt động ngoài tư cách được làm thêm tối đa 8 giờ/ngày trong kỳ nghỉ dài của trường như nghỉ đông.
 image_alt: Hình minh họa giấy tờ và lịch trước dãy núi Tateyama
 ---
 +++ short

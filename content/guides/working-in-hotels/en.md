@@ -1,5 +1,6 @@
 title: How can I work at a hotel or ryokan in Japan? Jobs, visa and Japanese
 description: Hotel and ryokan jobs for foreign workers in Japan: what the work is, the Specified Skilled Worker (accommodation) test and Japanese level, part-time work for students, useful Japanese at the front desk, and the newest hotel job listings in Toyama.
+og_description: Hotel and ryokan jobs for foreign workers in Japan: what the work is, the Specified Skilled Worker (accommodation) test and Japanese level, part-time work for students.
 ---
 ## What kind of hotel jobs are there?
 1. Front desk: check-in, check-out, phone and email.

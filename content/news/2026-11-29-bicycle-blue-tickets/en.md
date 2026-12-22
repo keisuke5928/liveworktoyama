@@ -1,5 +1,6 @@
 title: Riding a bicycle in Toyama? Fines (blue tickets) apply since April 2026
 description: Since April 1, 2026, cyclists aged 16 and over can get a blue ticket and pay a fine for traffic violations, such as ignoring a red light (6,000 yen) or riding at night without a light (5,000 yen).
+og_description: Since April 1, 2026, cyclists aged 16 and over can get a blue ticket and pay a fine for traffic violations in Japan.
 image_alt: Illustration of a town street in front of the Tateyama mountains
 ---
 +++ short

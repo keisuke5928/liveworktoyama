@@ -1,5 +1,6 @@
 title: Bagaimana bekerja di hotel atau ryokan di Jepang? Pekerjaan, visa dan bahasa Jepang
 description: Informasi untuk orang asing yang ingin bekerja di hotel atau ryokan di Jepang: jenis pekerjaan, Tokutei Ginou bidang akomodasi (ujian dan bahasa Jepang), kerja paruh waktu pelajar, bahasa Jepang di resepsionis, dan lowongan hotel terbaru di Toyama.
+og_description: Informasi untuk orang asing yang ingin bekerja di hotel atau ryokan di Jepang: jenis pekerjaan, Tokutei Ginou bidang akomodasi (ujian dan bahasa Jepang).
 ---
 ## Pekerjaan apa saja di hotel?
 1. Resepsionis: check-in, check-out, telepon dan email.

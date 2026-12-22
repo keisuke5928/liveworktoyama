@@ -1,5 +1,6 @@
 title: Tôi có thể đổi việc không? Quy định theo tư cách lưu trú
 description: Việc đổi chỗ làm ở Nhật tùy theo tư cách lưu trú. Quy định cho Kỹ năng đặc định, thực tập sinh kỹ năng, du học sinh, thông báo trong 14 ngày và số điện thoại tư vấn miễn phí bằng tiếng Việt.
+og_description: Việc đổi chỗ làm ở Nhật tùy theo tư cách lưu trú.
 ---
 Bạn có thể đổi việc hay không tùy theo tư cách lưu trú (visa). Trang này giải thích quy định chung. Với trường hợp của bạn, hãy hỏi Cục Xuất nhập cảnh hoặc gyoseishoshi (chuyên viên thủ tục hành chính).
 

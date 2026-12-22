@@ -1,5 +1,6 @@
 title: Thuê căn hộ ở Toyama như thế nào?
 description: Cách thuê nhà ở Nhật cho người nước ngoài: các khoản trả ban đầu (tiền đặt cọc, tiền lễ, phí), người bảo lãnh, giấy tờ chủ nhà yêu cầu, quy định khi ở, và việc cần làm khi chuyển đi. Dựa trên hướng dẫn của chính phủ Nhật cho người thuê nhà nước ngoài.
+og_description: Cách thuê nhà ở Nhật cho người nước ngoài: các khoản trả ban đầu (tiền đặt cọc, tiền lễ, phí), người bảo lãnh, giấy tờ chủ nhà yêu cầu, quy định khi ở.
 ---
 ## Khi bắt đầu thuê phải trả những gì?
 1. Ở Nhật, lúc đầu thường phải trả nhiều khoản, không chỉ tiền nhà tháng đầu. Có thể gồm tiền đặt cọc (shikikin), tiền lễ (reikin) và phí môi giới.

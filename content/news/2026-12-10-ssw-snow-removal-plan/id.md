@@ -1,5 +1,7 @@
 title: Akankah Pekerja Berketerampilan Spesifik di konstruksi boleh membersihkan salju? Rencana Jepang untuk musim dingin ini
 description: Jepang berencana mengizinkan pekerja asing di bidang konstruksi (Pekerja Berketerampilan Spesifik dan Pelatihan Kerja) membersihkan salju di daerah bersalju tebal, mungkin mulai musim dingin ini, dengan syarat. Belum diputuskan. Ini isi beritanya dan apa yang perlu dilakukan sekarang.
+og_title: Akankah Pekerja Berketerampilan Spesifik di konstruksi boleh membersihkan salju?
+og_description: Jepang berencana mengizinkan pekerja asing di bidang konstruksi membersihkan salju di daerah bersalju tebal. Belum diputuskan.
 image_alt: Ilustrasi kota dan jalan bersalju di Toyama
 ---
 +++ short

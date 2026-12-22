@@ -1,5 +1,6 @@
 title: Bagaimana mengemudi aman di jalan bersalju di Toyama?
 description: Cara mengemudi dengan aman saat musim dingin di Toyama: kapan mengganti ban musim dingin, apa yang disimpan di mobil, cara mengemudi saat bersalju, dan tempat memeriksa kondisi jalan.
+og_description: Cara mengemudi dengan aman saat musim dingin di Toyama: kapan mengganti ban musim dingin, apa yang disimpan di mobil, cara mengemudi saat bersalju.
 ---
 Toyama mendapat salju lebat, terutama dari Desember sampai Februari. Salju bisa turun tiba-tiba dan jalan bisa ditutup. Jika Anda mengemudi, bersiaplah di bulan November.
 

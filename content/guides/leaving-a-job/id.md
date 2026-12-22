@@ -1,5 +1,7 @@
 title: Berhenti kerja di Jepang? Yang harus dilakukan dulu (asuransi, pensiun, tunjangan pengangguran, visa)
 description: Langkah dalam 14 hari setelah berhenti kerja di Jepang, dokumen dari perusahaan, tunjangan pengangguran, pajak penduduk, dan apa yang terjadi pada status tinggal jika belum ada pekerjaan baru. Dengan tempat bertanya di Toyama.
+og_title: Berhenti kerja di Jepang?
+og_description: Langkah dalam 14 hari setelah berhenti kerja di Jepang, dokumen dari perusahaan, tunjangan pengangguran, pajak penduduk.
 ---
 Setelah berhenti kerja, ada beberapa prosedur dengan batas waktu. Sudah punya pekerjaan baru atau belum, periksa sesuai urutan di bawah. Kami tidak menilai kasus visa pribadi Anda. Tanyakan ke imigrasi atau gyōseishoshi (juru tulis administrasi).
 

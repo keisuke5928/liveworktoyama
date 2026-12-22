@@ -1,5 +1,6 @@
 title: Kapan sekolah bahasa Jepang di Uozu dibuka? Rencana April 2027, 100 siswa
 description: Untuk siapa: orang yang ingin belajar bahasa Jepang di Toyama. Langkah pertama: sekolah di Uozu direncanakan dibuka April 2027. ICA International Conversation Academy Uozu sudah diakui, kapasitas 100 siswa.
+og_description: Untuk siapa: orang yang ingin belajar bahasa Jepang di Toyama. Langkah pertama: sekolah di Uozu direncanakan dibuka April 2027.
 image_alt: Ilustrasi gedung sekolah, pohon sakura, dan siswa dengan latar Pegunungan Tateyama
 photo_alt: Teluk Toyama dilihat dari Uozu
 ---

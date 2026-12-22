@@ -1,5 +1,6 @@
 title: Langkah pertama setelah pindah ke Toyama
 description: Baru pindah ke Toyama? Cari tahu cara melaporkan alamat, membuang sampah, mencari klinik, mengurus sekolah anak, mengikuti kelas bahasa Jepang, dan mendapat bantuan dalam bahasa Anda.
+og_description: Baru pindah ke Toyama? Cari tahu cara melaporkan alamat, membuang sampah, mencari klinik, mengurus sekolah anak, mengikuti kelas bahasa Jepang.
 ---
 Mulailah dengan melaporkan alamat baru. Setelah itu, cari tahu jadwal pengumpulan sampah dan lokasi klinik terdekat agar Anda tahu harus ke mana saat membutuhkannya.
 

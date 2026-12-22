@@ -1,5 +1,6 @@
 title: Trượt băng ở trung tâm Toyama vào mùa đông, không cần ô tô ở đâu?
 description: Sân trượt ECO LINK ở Grand Plaza, trung tâm thành phố Toyama, mở từ 12/12/2026 đến 11/1/2027. Người lớn 1.000 yên, đã gồm thuê giày trượt. Đi tàu điện khoảng 10 phút từ ga Toyama. Có thể xem thêm đèn trang trí miễn phí trước ga.
+og_description: Sân trượt ECO LINK ở Grand Plaza, trung tâm thành phố Toyama, mở từ 12/12/2026 đến 11/1/2027. Người lớn 1.000 yên, đã gồm thuê giày trượt. Đi tàu điện khoảng 10 phút từ ga Toyama.
 image_alt: Hình minh họa thị trấn mùa đông trước dãy núi Tateyama
 photo_alt: Grand Plaza, quảng trường có mái kính ở trung tâm Toyama
 ---

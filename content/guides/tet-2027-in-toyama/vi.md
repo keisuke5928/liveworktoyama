@@ -1,5 +1,6 @@
 title: Tết 2027 ở Toyama: ngày nào, xin nghỉ được không, ở lại thì sao?
 description: Tết Nguyên đán 2027 là thứ Bảy ngày 6/2. Ở Nhật đây không phải ngày lễ. Cách xin nghỉ phép có lương, việc cần kiểm tra trước khi về nước, và nơi hỏi ở Toyama. Chỉ dùng ngày chính thức.
+og_description: Tết Nguyên đán 2027 là thứ Bảy ngày 6/2.
 ---
 Tết là năm mới âm lịch của Việt Nam. Năm 2027, nhiều người ở Toyama muốn nghỉ hoặc về nước. Bài này nói về ngày, việc làm và ở lại Toyama. Thủ tục sân bay khi xuất cảnh và tái nhập cảnh, xem "[Về nước dịp năm mới](/vi/guides/visiting-home/)".
 

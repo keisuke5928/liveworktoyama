@@ -1,5 +1,6 @@
 title: Làm việc ở cửa hàng, siêu thị tại Nhật thế nào? Công việc, tư cách lưu trú và tiếng Nhật
 description: Dành cho người nước ngoài muốn làm ở siêu thị, cửa hàng tiện lợi, nhà thuốc tại Nhật: nội dung công việc, tư cách lưu trú được làm (làm thêm cho du học sinh, bán lẻ không có trong các ngành Kỹ năng đặc định), tiếng Nhật dùng ở cửa hàng và tin tuyển dụng mới nhất ở Toyama.
+og_description: Việc siêu thị, cửa hàng tiện lợi, nhà thuốc tại Nhật: nội dung công việc, tư cách lưu trú được làm, tiếng Nhật ở cửa hàng, và tin tuyển dụng ở Toyama.
 ---
 ## Có những công việc nào?
 1. Siêu thị: xếp hàng lên kệ, kiểm tra giá, thu ngân, sơ chế cá, rau ở phía sau.

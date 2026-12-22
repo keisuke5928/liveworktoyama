@@ -1,0 +1,27 @@
+{
+ "guide": "dentist-and-pharmacy",
+ "video": "_reels/fal/dentist-and-pharmacy.mp4",
+ "ai": true,
+ "emoji": "🦷",
+ "prompt": "A closed unused toothbrush cup and a folded clean towel on a wooden bathroom shelf by a window in a small Japanese apartment, winter daylight, no people, no hands, no readable writing, no logos, no signs, no medicine packets",
+ "hook": [
+  "Toothache in",
+  "Toyama?"
+ ],
+ "hook_easy": "とやまで はが いたい とき",
+ "points": [
+  {
+   "en": "First: find a nearby dental clinic and check the hours. Call before you go.",
+   "easy": "まず：ちかくの はいしゃを さがして、あいている じかんを みます。いく まえに でんわします。"
+  },
+  {
+   "en": "Sunday or holiday dental first aid: 076-433-2039. Reception 10:00-16:00 and 18:00-21:30.",
+   "easy": "にちようび・しゅくじつ：076-433-2039。うけつけは 10:00〜16:00 と 18:00〜21:30 です。"
+  },
+  {
+   "en": "Bring your residence card, insurance card or My Number card, and cash.",
+   "easy": "ざいりゅうカード、ほけんしょう または マイナほけんしょう、げんきんを もって いきます。"
+  }
+ ],
+ "cta": "Full guide: holiday dentist, Sunday pharmacies, prescriptions"
+}

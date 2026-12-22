@@ -750,7 +750,7 @@ def page(lang, path, title, desc, body, *, section=None, alternates=None, og_ima
          og_title=None, og_desc=None):
     alternates = alternates or {lang: path}
     full_title = title if title.endswith(SITE["name"]) else f"{title} | {SITE['name']}"
-    doc = head(lang, full_title, desc, path, alternates, og_image, og_type, jsonld, xdefault, extra=extra,
+    doc = head(lang, full_title, desc, path, alternates, og_image or default_og_image(lang, path), og_type, jsonld, xdefault, extra=extra,
                og_title=og_title or title, og_desc=og_desc)
     body_tag = '<body class="home-page">' if section == "home" else ('<body class="biz-page">' if path == "/business/" else "<body>")
     doc += body_tag + "\n" + header(lang, section, alternates, ja_only)
@@ -883,6 +883,7 @@ def build_perks(lang):
         f'<a class="btn sm ghost" data-cta="perks_intro_partners" href="/partners/">{esc(t(lang, "perks_intro_partners"))}</a></div>'
         f'<h3>{esc(t(lang, "perks_guides_h"))}</h3><ul class="links">{guide_links}</ul></section>'
     )
+    parts.append(share_block(lang, path, t(lang, "perks_h1"), kind="page"))
     body = band("\n".join(parts), narrow=True)
     # While there are no offers the page stays out of search results and the sitemap (a thin page).
     page(lang, path, t(lang, "perks_h1"), t(lang, "perks_desc"), body, section="perks",
@@ -1129,9 +1130,8 @@ def build_news_list(lang):
             f'{"".join(buttons)}</div><p class="note" role="status" data-count="{esc(t(lang, "news_topic_count"))}"></p></div>'
         )
     body += "\n" + band(f'{filters}<div class="newslist">{"".join(items)}</div>', top0=True)
-    fl = follow_links(lang)
-    if fl:
-        body += "\n" + band(f'<div class="card">{fl}<p class="note"><a href="/{lang}/feed.xml">RSS</a></p></div>', narrow=True)
+    body += "\n" + band(share_block(lang, path, t(lang, "news_h1"), kind="page")
+                        + f'<p class="note"><a href="/{lang}/feed.xml">RSS</a></p>', narrow=True)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_news"), path)]
     ld = [crumbs_ld(crumbs), {
         "@context": "https://schema.org", "@type": "CollectionPage", "name": t(lang, "news_h1"), "url": BASE + path,
@@ -1599,7 +1599,8 @@ def build_help_hub(lang):
           "inLanguage": UI[lang]["hreflang"], "url": BASE + path,
           "hasPart": [{"@type": "WebPage", "name": pick(h["title"], lang), "url": f"{BASE}/{lang}/help/{h['slug']}/"} for h in HELP]}]
     page(lang, path, t(lang, "help_title"), t(lang, "help_desc"), body, section="help",
-         alternates=alts(lambda l: f"/{l}/help/"), jsonld=ld, og_image=og_for(lang, "help"))
+         alternates=alts(lambda l: f"/{l}/help/"), jsonld=ld, og_image=og_for(lang, "help"),
+         og_title=t(lang, "help_h1"), og_desc=t(lang, "help_desc"))
 
 
 def help_local_frame(h, lang):
@@ -1666,13 +1667,35 @@ def build_help_topic(h, lang):
            "author": {"@type": "Organization", "name": "Oiyo", "url": BASE + "/about/"}, "publisher": org_ld()}]
     page(lang, path, pick(h["seo_title"], lang), pick(h["desc"], lang), body, section="help",
          alternates=alts(lambda l: f"/{l}/help/{h['slug']}/"), jsonld=ld, og_type="article",
-         og_image=og_for(lang, "help-" + h["slug"]), lastmod=HELP_CHECKED, extra=f'<meta name="lwt-help" content="{esc(h["slug"])}">')
+         og_image=og_for(lang, "help-" + h["slug"]), lastmod=HELP_CHECKED, extra=f'<meta name="lwt-help" content="{esc(h["slug"])}">',
+         og_title=pick(h.get("og_title") or h["title"], lang), og_desc=pick(h.get("og_description") or h["desc"], lang))
 
 
 def og_for(lang, key):
     """Per-language OG image with the page title (made by tools/make_og.mjs); falls back to the default image."""
     p = f"/img/og/{lang}/{key}.jpg"
     return p if (ROOT / "static" / p.lstrip("/")).exists() else None
+
+
+def default_og_image(lang, path):
+    """Dedicated share image when a page did not pass og_image (jobs, employers, About, root)."""
+    if path in ("/", "/404.html"):
+        return og_for("en", "home")
+    if path.startswith("/about"):
+        return og_for("ja", "about")
+    if path.startswith("/business") or path.startswith("/yado-app"):
+        return og_for("ja", "business")
+    if path.startswith("/poster"):
+        return og_for("ja", "poster") or og_for("ja", "about")
+    if path.startswith("/partners"):
+        return og_for("ja", "partners")
+    m = re.match(r"^/(en|easy|ja|vi|id)/(jobs|employers|search|towns)(/|$)", path)
+    if m:
+        page_lang, section = m.group(1), m.group(2)
+        if section == "towns":
+            return og_for(page_lang, "home")
+        return og_for(page_lang, "jobs")
+    return None
 
 
 JOB_MAX_AGE_DAYS = 14  # a listing not re-checked for this many days is hidden automatically
@@ -2873,7 +2896,7 @@ def build_ja_page(name, section):
                  f'<p class="note">{TODAY_JST.month}月{TODAY_JST.day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
         body = body.replace("<!--STATS-->", stats)
     page("ja", path, meta["title"], meta["description"], body, section=section, ja_only=True, jsonld=ld, slim=False,
-         alternates={"ja": path}, og_image=og_for("ja", name) if name in ("partners", "business", "about") else None)
+         alternates={"ja": path}, og_image=og_for("ja", name) if name in ("partners", "business", "about", "poster", "yado-app") else None)
 
 
 BIZ_TOPICS = (
@@ -3154,7 +3177,7 @@ def build_root():
     )
     alternates = {**alts(lambda l: f"/{l}/"), "my": "/my/"}
     doc = head("en", f'{SITE["name"]} | Jobs and daily life in Toyama', t("en", "home_desc"), "/", alternates,
-               jsonld=[{"@context": "https://schema.org", **org_ld()}], xdefault="/", extra=redirect,
+               og_image=og_for("en", "home"), jsonld=[{"@context": "https://schema.org", **org_ld()}], xdefault="/", extra=redirect,
                analytics=False)  # "/" only redirects; counting it too made every visit two page views
     doc += "<body>\n" + header("en", "home", alternates) + scene("en") + "\n"
     doc += '<main id="main" tabindex="-1">' + band(
@@ -3213,7 +3236,8 @@ def build_404():
         '</div></section>'
         for lang in LANGS
     )
-    doc = head("en", f"404 | {SITE['name']}", "Page not found.", "/404.html", {"en": "/404.html"})
+    doc = head("en", f"404 | {SITE['name']}", "Page not found.", "/404.html", {"en": "/404.html"},
+               og_image=og_for("en", "home"))
     doc = doc.replace("</head>", '<meta name="robots" content="noindex">\n</head>')
     doc += "<body>\n" + header("en", None, {}) + scene("en", slim=True)
     recovery = f'<h1>404</h1><div class="grid" data-error-languages>{routes}</div>'

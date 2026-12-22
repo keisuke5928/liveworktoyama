@@ -1,5 +1,6 @@
 title: Đi xe đạp ở Toyama? Từ tháng 4/2026 có phạt tiền (vé xanh)
 description: Từ ngày 1/4/2026, người đi xe đạp từ 16 tuổi trở lên có thể bị lập "vé xanh" và nộp tiền phạt khi vi phạm giao thông, ví dụ vượt đèn đỏ (6.000 yên) hoặc đi ban đêm không bật đèn (5.000 yên).
+og_description: Từ ngày 1/4/2026, người đi xe đạp từ 16 tuổi trở lên có thể bị lập vé xanh và nộp tiền phạt khi vi phạm giao thông.
 image_alt: Hình minh họa con phố trước dãy núi Tateyama
 ---
 +++ short

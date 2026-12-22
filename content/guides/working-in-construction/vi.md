@@ -1,5 +1,6 @@
 title: Làm việc xây dựng ở Nhật như thế nào? Công việc, visa và tiếng Nhật
 description: Thông tin cho người nước ngoài muốn làm xây dựng ở Nhật: loại công việc, kỹ năng đặc định ngành xây dựng (kỳ thi, tiếng Nhật), an toàn và công việc mùa đông, tiếng Nhật ở công trường và tin tuyển dụng mới nhất ở Toyama.
+og_description: Thông tin cho người nước ngoài muốn làm xây dựng ở Nhật: loại công việc, kỹ năng đặc định ngành xây dựng (kỳ thi, tiếng Nhật), an toàn và công việc mùa đông.
 ---
 ## Xây dựng có những công việc gì?
 1. Xây dựng dân dụng (土木): đường, cầu, sông.

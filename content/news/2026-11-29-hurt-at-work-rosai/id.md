@@ -1,5 +1,7 @@
 title: Cedera saat kerja atau di jalan ke tempat kerja? Asuransi kecelakaan kerja (rosai) melindungi Anda
 description: Di Jepang, asuransi kecelakaan kerja (rosai hoken) berlaku untuk pekerja asing, pekerja paruh waktu, peserta magang, dan pelajar yang kerja paruh waktu. Pengobatan bisa gratis, dan Anda mendapat 80% gaji saat tidak bisa bekerja. Anda bisa mengajukan klaim meskipun perusahaan tidak membantu.
+og_title: Cedera saat kerja atau di jalan ke tempat kerja?
+og_description: Di Jepang, asuransi kecelakaan kerja (rosai hoken) berlaku untuk pekerja asing, pekerja paruh waktu, peserta magang, dan pelajar yang kerja paruh waktu.
 image_alt: Ilustrasi pabrik dan pekerja dengan latar Pegunungan Tateyama
 ---
 +++ short
