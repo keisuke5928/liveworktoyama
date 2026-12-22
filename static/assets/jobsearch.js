@@ -54,19 +54,25 @@
   function fmtDate(s) { return s ? s.replace(/-/g, '/') : ''; }
   function card(j) {
     var sv = saved().indexOf(j.id) >= 0;
-    var tags = [L['job_cat_' + j.c], L['region_' + j.r], L['emp_' + j.m]];
-    if (j.ft) tags.push(L.job_foreign_text);
-    if (j.hs) tags.push(L.opt_housing);
-    if (j.hol >= 120) tags.push(L.opt_hol120);
-    if (j.b) tags.push(L.opt_bonus);
-    var h = '<article class="card job">' + tags.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('');
+    var meta = [L['job_cat_' + j.c], L['region_' + j.r], L['emp_' + j.m]].filter(Boolean).join(' · ');
+    var chips = [];
+    if (j.ft) chips.push(L.job_foreign_text);
+    if (j.jl) chips.push(f('jlpt_short', {lv: j.jl}));
+    if (j.hs) chips.push(L.opt_housing);
+    if (j.hol >= 120) chips.push(L.opt_hol120);
+    if (j.b) chips.push(L.opt_bonus);
+    if (j.nq === true) chips.push(L.opt_noqual);
+    else if (j.nd === true) chips.push(L.opt_nolicense);
     var tt = esc(title(j));
     if (j.k === 'a' && (lang === 'ja' || lang === 'en') && /^[A-Za-z0-9_-]+$/.test(j.id)) tt = '<a href="/' + lang + '/jobs/' + j.id + '/">' + tt + '</a>';
-    h += '<h3>' + tt + '</h3>';
-    if (typeof j.t !== 'object' && lang !== 'ja' && lang !== 'easy') h += '<p class="note" lang="ja" style="margin:0">' + esc(j.t) + '</p>';
-    var rows = [];
-    rows.push([L.job_employer, typeof j.es === 'string' && /^[a-z0-9-]+$/.test(j.es) ? '<a href="/' + lang + '/employers/' + esc(j.es) + '/" lang="ja">' + esc(j.e) + '</a>' : esc(j.e)]);
-    rows.push([L.job_pay, esc(pay(j))]);
+    if (j.k === 'c' && /^[A-Za-z0-9_-]+$/.test(j.id)) tt = '<a href="/' + lang + '/jobs/#' + j.id + '">' + tt + '</a>';
+    var h = '<article class="card job jc"><button type="button" class="save" data-id="' + esc(j.id) + '" aria-pressed="' + sv + '">' + esc(saveLabel(sv)) + '</button>' +
+      '<p class="jc-meta">' + esc(meta) + '</p><h3>' + tt + '</h3>';
+    if (typeof j.t !== 'object' && lang !== 'ja' && lang !== 'easy') h += '<p class="jc-ja" lang="ja">' + esc(j.t) + '</p>';
+    h += '<p class="jc-pay">' + esc(pay(j)) + '</p><p class="jc-emp">' +
+      (typeof j.es === 'string' && /^[a-z0-9-]+$/.test(j.es) ? '<a href="/' + lang + '/employers/' + esc(j.es) + '/" lang="ja">' + esc(j.e) + '</a>' : esc(j.e)) + '</p>';
+    if (chips.length) h += '<ul class="jc-chips">' + chips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
+    if (j.oj) h += '<p class="jc-cond">' + esc(L.job_basis_jlpt.replace(/[（(][^（()）]*[)）]\s*[:：]\s*$/, '').replace(/[:：]\s*$/, '')) + '</p>';
     var known = j.q || [];
     var qualifications = known.map(function (q) { return L['q_' + q]; });
     if (j.nq === true) qualifications.unshift(L.opt_noqual);
@@ -78,23 +84,22 @@
       qualificationDetails += ' · <a href="' + esc(qualificationSource) + '" target="_blank" rel="noopener noreferrer">' +
         esc(L.job_qualification_source) + '</a>';
     }
+    var rows = [];
+    if (j.h) rows.push([L.job_hours, esc(j.h)]);
     rows.push([L.job_qualifications, qualificationDetails]);
-    var extra = [];
-    if (j.h) extra.push([L.job_hours, esc(j.h)]);
-    if (j.jl) extra.push([L.job_japanese, esc(f('jlpt_fmt', {lv: j.jl}))]);
-    if (j.hol) extra.push([L.job_holidays, esc(f('holidays_fmt', {n: j.hol}))]);
-    if (j.b) extra.push([L.job_bonus, esc(f('bonus_fmt', {n: j.b}))]);
-    if (j.hs) extra.push([L.job_housing, esc(L.housing_single)]);
-    if (j.pub) extra.push([L.job_posted, esc(fmtDate(j.pub)) + (j.hw ? ' · ' + esc(f('job_hw_no', {no: j.hw})) : '')]);
-    var dl = function (rs) { return '<dl>' + rs.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl>'; };
-    h += dl(rows);
-    if (extra.length) h += '<details class="jdet"><summary>' + esc(L.more_details) + '</summary>' + dl(extra) + '</details>';
+    if (j.jl) rows.push([L.job_japanese, esc(f('jlpt_fmt', {lv: j.jl}))]);
+    if (j.hol) rows.push([L.job_holidays, esc(f('holidays_fmt', {n: j.hol}))]);
+    if (j.b) rows.push([L.job_bonus, esc(f('bonus_fmt', {n: j.b}))]);
+    if (j.hs) rows.push([L.job_housing, esc(L.housing_single)]);
+    if (j.pub) rows.push([L.job_posted, esc(fmtDate(j.pub)) + (j.hw ? ' · ' + esc(f('job_hw_no', {no: j.hw})) : '')]);
+    h += '<details class="jdet"><summary>' + esc(L.more_details) + '</summary><div><dl>' +
+      rows.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl></div></details>';
     h += '<div class="btns">';
     if (j.o) h += '<a class="btn sm" data-apply="official" href="' + esc(j.o) + '" target="_blank" rel="noopener nofollow">' + esc(L.job_apply_official) + '</a>';
     if (j.u) h += '<a class="btn sm' + (j.o ? ' ghost' : '') + '" data-apply="source" href="' + esc(j.u) + '" target="_blank" rel="noopener nofollow">' + esc(j.o ? L.job_apply_source : L.job_apply) + '</a>';
-    h += '<p class="vnote">' + esc(L.visa_check) + ' <a href="/' + C.lang + '/guides/changing-jobs/">' + esc(L.visa_check_link) + '</a></p>';
-    h += '<button type="button" class="btn sm ghost save" data-id="' + esc(j.id) + '" aria-pressed="' + sv + '">' + esc(saveLabel(sv)) + '</button></div></article>';
-    return h;
+    h += '<p class="vnote">' + esc(L.visa_check) + ' <a href="/' + C.lang + '/guides/changing-jobs/">' + esc(L.visa_check_link) + '</a></p></div>';
+    if (j.ck) h += '<p class="jc-src">' + esc(L.job_checked) + ': ' + esc(fmtDate(j.ck)) + (j.hw ? ' · ' + esc(L.job_source) + ': ' + esc(L.job_src_hw) : '') + '</p>';
+    return h + '</article>';
   }
   function monthlyMinimum(j) {
     var pay = j.p || {};

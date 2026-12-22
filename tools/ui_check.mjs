@@ -217,6 +217,7 @@ try {
   await results.first().waitFor();
   const titles = () => results.locator('h3').allTextContents();
   const unknownLabel = await qualificationPage.evaluate(() => window.JOBSEARCH.L.job_qualifications_unknown);
+  await results.filter({ hasText: 'Unknown requirements' }).locator('details.jdet summary').click();  // conditions fold under one tap since 2026-12-22
   if (!await results.filter({ hasText: 'Unknown requirements' }).getByText(unknownLabel, { exact: true }).isVisible()) {
     problems.push('job search: a legacy listing with no recorded qualifications must say they are unconfirmed');
   }
@@ -425,6 +426,8 @@ try {
       !await resultHeading.evaluate(heading => (heading.closest('.rhead') || heading).nextElementSibling?.id === 'jcount')) {
     problems.push('job search: a level-two heading must introduce the results before job titles');
   }
+  // On a tall phone the results already start on the first screen, so the shortcut only shows on a short one
+  await entryPage.setViewportSize({ width: 375, height: 520 });
   await entryPage.evaluate(() => window.scrollTo(0, 0));
   const jump = entryPage.locator('#jfloat');
   await jump.waitFor();
@@ -1162,7 +1165,7 @@ try {
     const expected = await keyboardPage.locator('script[type="application/ld+json"]').evaluateAll(items =>
       items.map(item => JSON.parse(item.textContent)).find(item => item['@type'] === 'CollectionPage')
         .hasPart.map(guide => new URL(guide.url).pathname).sort());
-    const listed = await keyboardPage.locator('.guide-topic article h3 a').evaluateAll(items =>
+    const listed = await keyboardPage.locator('.guide-topic .glist a').evaluateAll(items =>
       items.map(a => new URL(a.href).pathname).sort());
     if (links.length < 2 || JSON.stringify(links) !== JSON.stringify(targets) ||
         JSON.stringify(listed) !== JSON.stringify(expected)) {

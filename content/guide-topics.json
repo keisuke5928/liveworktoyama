@@ -1,0 +1,180 @@
+[
+ {
+  "id": "start",
+  "icon": "flag",
+  "title": {
+   "en": "Just arrived",
+   "easy": "はじめて の ひと",
+   "ja": "はじめての方へ",
+   "vi": "Mới đến",
+   "id": "Baru datang"
+  },
+  "guides": [
+   "first-steps-in-toyama",
+   "moving-procedures",
+   "help-in-your-language",
+   "my-number-card",
+   "learning-japanese"
+  ]
+ },
+ {
+  "id": "health",
+  "icon": "health",
+  "title": {
+   "en": "Health and clinics",
+   "easy": "びょうき・びょういん",
+   "ja": "病気・病院",
+   "vi": "Sức khỏe",
+   "id": "Kesehatan"
+  },
+  "guides": [
+   "sick-or-hurt",
+   "dentist-and-pharmacy",
+   "national-health-insurance",
+   "health-checkups-and-vaccines"
+  ]
+ },
+ {
+  "id": "home",
+  "icon": "home",
+  "title": {
+   "en": "Home and daily life",
+   "easy": "いえ・くらし",
+   "ja": "住まい・暮らし",
+   "vi": "Nhà ở và sinh hoạt",
+   "id": "Rumah dan sehari-hari"
+  },
+  "guides": [
+   "garbage-sorting",
+   "renting-an-apartment",
+   "moving-out",
+   "phone-and-sim",
+   "winter-clothes-and-heating"
+  ]
+ },
+ {
+  "id": "snow",
+  "icon": "snow",
+  "title": {
+   "en": "Snow, cars and getting around",
+   "easy": "ゆき・くるま・でんしゃ",
+   "ja": "雪・車・交通",
+   "vi": "Tuyết, xe và đi lại",
+   "id": "Salju, mobil, dan transportasi"
+  },
+  "guides": [
+   "driving-in-snow",
+   "heavy-snow-trains-buses-roads",
+   "earthquakes-and-heavy-snow",
+   "driving-license",
+   "owning-a-car",
+   "bicycle-safety"
+  ]
+ },
+ {
+  "id": "money",
+  "icon": "yen",
+  "title": {
+   "en": "Money and tax",
+   "easy": "おかね・ぜいきん",
+   "ja": "お金・税金",
+   "vi": "Tiền và thuế",
+   "id": "Uang dan pajak"
+  },
+  "guides": [
+   "pay-slip",
+   "resident-tax",
+   "tax-return",
+   "bank-account",
+   "sending-money-abroad",
+   "pension-lump-sum"
+  ]
+ },
+ {
+  "id": "work",
+  "icon": "work",
+  "title": {
+   "en": "Rules at work",
+   "easy": "はたらく ルール",
+   "ja": "働くルール",
+   "vi": "Quy định khi làm việc",
+   "id": "Aturan kerja"
+  },
+  "guides": [
+   "changing-jobs",
+   "leaving-a-job",
+   "paid-holidays-and-insurance",
+   "rights-at-work"
+  ]
+ },
+ {
+  "id": "industry",
+  "icon": "work",
+  "title": {
+   "en": "Jobs by industry",
+   "easy": "しごとの しゅるい",
+   "ja": "業種ごとの仕事",
+   "vi": "Công việc theo ngành",
+   "id": "Pekerjaan per bidang"
+  },
+  "guides": [
+   "working-in-factories",
+   "working-in-care",
+   "working-in-hotels",
+   "working-in-restaurants",
+   "working-in-retail",
+   "working-in-construction",
+   "working-in-logistics"
+  ]
+ },
+ {
+  "id": "visa",
+  "icon": "card",
+  "title": {
+   "en": "Visa and passport",
+   "easy": "ビザ・パスポート",
+   "ja": "在留資格・パスポート",
+   "vi": "Tư cách lưu trú, hộ chiếu",
+   "id": "Status tinggal dan paspor"
+  },
+  "guides": [
+   "renewing-your-stay",
+   "passport-renewal-loss",
+   "permanent-residence",
+   "visiting-home",
+   "leaving-japan"
+  ]
+ },
+ {
+  "id": "family",
+  "icon": "family",
+  "title": {
+   "en": "Family and children",
+   "easy": "かぞく・こども",
+   "ja": "家族・子ども",
+   "vi": "Gia đình và con",
+   "id": "Keluarga dan anak"
+  },
+  "guides": [
+   "bringing-family-to-japan",
+   "pregnancy-and-birth",
+   "nursery-and-school",
+   "child-allowance"
+  ]
+ },
+ {
+  "id": "daily",
+  "icon": "calendar",
+  "title": {
+   "en": "Holidays and other guides",
+   "easy": "やすみの ひ・そのほか",
+   "ja": "祝日・そのほか",
+   "vi": "Ngày lễ và hướng dẫn khác",
+   "id": "Hari libur dan panduan lain"
+  },
+  "guides": [
+   "public-holidays-in-japan",
+   "tet-2027-in-toyama"
+  ]
+ }
+]
