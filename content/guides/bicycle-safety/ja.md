@@ -29,7 +29,7 @@ description: 富山で自転車を買うときの場所と防犯登録（700円�
 3. 信号を守ります。「止まれ」の標識では止まって左右を確認します。
 4. 夜はライトをつけます。
 5. 傘を差す、スマホを手に持つ・画面を見る、周りの音が聞こえないイヤホンをつけて乗ることはできません。
-6. 標識がないところで並んで走らない。二人乗りをしない。16歳以上の人が、6歳未満の子どもを1人、幼児用座席に乗せるのはよいです。
+6. 標識がないところで並んで走らない。二人乗りをしない。16歳以上の人が、小学校に入る前の子どもを1人、幼児用座席に乗せるのはよいです。
 7. ヘルメットをかぶりましょう。すべての人にかぶる努力が求められています。
 8. お酒を飲んだら絶対に乗りません。重い罰がある犯罪です。乗る人にお酒を出した人、酔った人に自転車を貸した人も罰せられることがあります。
 
@@ -75,7 +75,7 @@ description: 富山で自転車を買うときの場所と防犯登録（700円�
 - [自転車ルールブック（反則金の一覧。警察庁、2025年9月、PDF）](https://www.npa.go.jp/bureau/traffic/bicycle/pdf/rulebook.pdf)
 - [自転車の交通ルール（警察庁）](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)
 - [自転車への青切符（交通反則通告制度）（警察庁）](https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html)
-- [富山県道路交通法施行細則（傘差し・イヤホン・二人乗り。富山県警察、PDF）](https://police.pref.toyama.jp/documents/2477/doukouhousekousaisoku.pdf)
+- [富山県道路交通法施行細則（傘差し・イヤホン・二人乗り。富山県警察、PDF）](https://police.pref.toyama.jp/documents/2477/docoho.pdf)
 - [交通安全のお知らせ（歩道を走れる場合、反則金の詐欺への注意。富山県警察、2026年5月、PDF）](https://police.pref.toyama.jp/documents/489/202605.pdf)
 - [自転車保険の加入義務（富山県）](https://www.pref.toyama.jp/810211/jitensya/20220106.html)
 - [防犯登録の料金・有効期間・抹消（富山県自転車防犯登録協会）](https://t-jitensyakumiai.main.jp/bouhan.html)

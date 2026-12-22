@@ -34,7 +34,7 @@ Di Toyama, musim dingin bisa membawa salju lebat. Kereta dan bus bisa terlambat 
 ## Bagaimana jika air tidak keluar, atau pipa pecah?
 1. Jika air tidak keluar karena beku, buka keran, tutup dengan handuk, lalu tuang air hangat pelan-pelan. Jangan pakai air panas. Air panas bisa membuat pipa atau keran retak.
 2. Jika pipa pecah, tutup katup di kotak meteran dan minta tukang yang ditunjuk kota. Perbaikan berbayar.
-3. Kota Toyama: Pusat Pengelolaan Fasilitas Air, 076-432-8570.
+3. Kota Toyama: Pusat Pengelolaan Fasilitas Air, 076-432-8570. Menyalakan air, listrik, dan gas: [Menyalakan listrik, gas, dan air](/id/guides/starting-utilities/).
 4. Nomor kota dan kota kecil lain ada di halaman prefektur tentang pipa beku.
 5. Jika bahasa Jepang sulit, telepon Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9.00–17.00).
 

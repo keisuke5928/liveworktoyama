@@ -29,7 +29,7 @@ Có. Mọi xe đạp đều phải đăng ký chống trộm (bōhan tōroku). K
 3. Tuân thủ đèn giao thông. Tại biển "止まれ" (dừng lại), hãy dừng và nhìn hai bên.
 4. Bật đèn khi đi ban đêm.
 5. Không cầm ô, không cầm điện thoại hoặc nhìn màn hình, không đeo tai nghe đến mức không nghe được tiếng xe khi đang đi.
-6. Không đi hàng ngang, trừ khi có biển cho phép. Không chở người. Người từ 16 tuổi trở lên được chở một trẻ dưới 6 tuổi ngồi ghế trẻ em.
+6. Không đi hàng ngang, trừ khi có biển cho phép. Không chở người. Người từ 16 tuổi trở lên được chở một trẻ chưa vào tiểu học ngồi ghế trẻ em.
 7. Hãy đội mũ bảo hiểm. Mọi người đi xe đều được yêu cầu cố gắng đội.
 8. Tuyệt đối không đi xe sau khi uống rượu, bia. Đây là tội phạm với hình phạt nặng. Người mời rượu cho người sẽ đi xe, hoặc cho người say mượn xe, cũng có thể bị phạt.
 
@@ -75,7 +75,7 @@ Dừng lại, giúp người bị thương và gọi 110. Tai nạn nhỏ cũng 
 - [Sổ tay luật xe đạp, có bảng tiền phạt (Cơ quan Cảnh sát Quốc gia, 9/2025, PDF tiếng Nhật)](https://www.npa.go.jp/bureau/traffic/bicycle/pdf/rulebook.pdf)
 - [Luật giao thông cho xe đạp (Cơ quan Cảnh sát Quốc gia, tiếng Nhật)](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)
 - [Vé xanh cho xe đạp (Cơ quan Cảnh sát Quốc gia, tiếng Nhật)](https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html)
-- [Quy định giao thông của tỉnh Toyama: ô, tai nghe, chở người (Cảnh sát tỉnh Toyama, PDF tiếng Nhật)](https://police.pref.toyama.jp/documents/2477/doukouhousekousaisoku.pdf)
+- [Quy định giao thông của tỉnh Toyama: ô, tai nghe, chở người (Cảnh sát tỉnh Toyama, PDF tiếng Nhật)](https://police.pref.toyama.jp/documents/2477/docoho.pdf)
 - [Thông báo an toàn giao thông: đi trên vỉa hè, lừa đảo tiền phạt (Cảnh sát tỉnh Toyama, 5/2026, PDF tiếng Nhật)](https://police.pref.toyama.jp/documents/489/202605.pdf)
 - [Bảo hiểm xe đạp bắt buộc (tỉnh Toyama, tiếng Nhật)](https://www.pref.toyama.jp/810211/jitensya/20220106.html)
 - [Đăng ký chống trộm: phí, hiệu lực, hủy đăng ký (Hiệp hội đăng ký chống trộm xe đạp tỉnh Toyama, tiếng Nhật)](https://t-jitensyakumiai.main.jp/bouhan.html)

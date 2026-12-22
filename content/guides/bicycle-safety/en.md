@@ -29,7 +29,7 @@ Yes. Every bicycle must have crime-prevention registration (bōhan tōroku). It 
 3. Obey traffic lights. At a "止まれ" (stop) sign, stop and look both ways.
 4. Turn on your light at night.
 5. Do not hold an umbrella, hold a phone or look at a screen, or wear earphones so that you cannot hear traffic.
-6. Do not ride side by side, unless a sign allows it. Do not carry another person. A rider aged 16 or older may carry one child under 6 in a child seat.
+6. Do not ride side by side, unless a sign allows it. Do not carry another person. A rider aged 16 or older may carry one child who has not started elementary school in a child seat.
 7. Wear a helmet. All riders are asked to wear one.
 8. Never ride after drinking alcohol. This is a crime with heavy penalties. A person who gives alcohol to a rider, or lends a bicycle to a drunk person, can also be punished.
 
@@ -75,7 +75,7 @@ Stop, help anyone who is hurt, and call 110. Even a small accident must be repor
 - [Bicycle rule book with blue-ticket fines (National Police Agency, September 2025, Japanese PDF)](https://www.npa.go.jp/bureau/traffic/bicycle/pdf/rulebook.pdf)
 - [Bicycle traffic rules (National Police Agency, Japanese)](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)
 - [Blue tickets for bicycles (National Police Agency, Japanese)](https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html)
-- [Toyama road traffic rules: umbrella, earphones, passengers (Toyama Prefectural Police, Japanese PDF)](https://police.pref.toyama.jp/documents/2477/doukouhousekousaisoku.pdf)
+- [Toyama road traffic rules: umbrella, earphones, passengers (Toyama Prefectural Police, Japanese PDF)](https://police.pref.toyama.jp/documents/2477/docoho.pdf)
 - [Traffic safety notice: sidewalk riding and fine scams (Toyama Prefectural Police, May 2026, Japanese PDF)](https://police.pref.toyama.jp/documents/489/202605.pdf)
 - [Bicycle insurance requirement (Toyama Prefecture, Japanese)](https://www.pref.toyama.jp/810211/jitensya/20220106.html)
 - [Crime-prevention registration: fee, validity, cancellation (Toyama Prefecture Bicycle Crime Prevention Registration Association, Japanese)](https://t-jitensyakumiai.main.jp/bouhan.html)

@@ -29,7 +29,7 @@ Ya. Semua sepeda wajib memiliki registrasi anti-pencurian (bōhan tōroku). Regi
 3. Patuhi lampu lalu lintas. Di rambu "止まれ" (berhenti), berhentilah dan lihat ke kiri dan kanan.
 4. Nyalakan lampu pada malam hari.
 5. Jangan memegang payung, memegang ponsel atau melihat layar, atau memakai earphone sampai tidak bisa mendengar suara lalu lintas.
-6. Jangan bersepeda berdampingan, kecuali ada rambu yang mengizinkan. Jangan membonceng orang. Pesepeda berusia 16 tahun ke atas boleh membonceng satu anak di bawah 6 tahun di kursi anak.
+6. Jangan bersepeda berdampingan, kecuali ada rambu yang mengizinkan. Jangan membonceng orang. Pesepeda berusia 16 tahun ke atas boleh membonceng satu anak yang belum masuk SD di kursi anak.
 7. Pakailah helm. Semua pesepeda diminta berusaha memakainya.
 8. Jangan pernah bersepeda setelah minum alkohol. Ini kejahatan dengan hukuman berat. Orang yang memberi alkohol kepada pesepeda, atau meminjamkan sepeda kepada orang mabuk, juga bisa dihukum.
 
@@ -75,7 +75,7 @@ Berhenti, tolong orang yang terluka, dan telepon 110. Kecelakaan kecil pun harus
 - [Buku aturan sepeda dengan daftar denda (Badan Kepolisian Nasional, September 2025, PDF bahasa Jepang)](https://www.npa.go.jp/bureau/traffic/bicycle/pdf/rulebook.pdf)
 - [Aturan lalu lintas sepeda (Badan Kepolisian Nasional, bahasa Jepang)](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)
 - [Tilang biru untuk sepeda (Badan Kepolisian Nasional, bahasa Jepang)](https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html)
-- [Aturan lalu lintas Prefektur Toyama: payung, earphone, berboncengan (Kepolisian Prefektur Toyama, PDF bahasa Jepang)](https://police.pref.toyama.jp/documents/2477/doukouhousekousaisoku.pdf)
+- [Aturan lalu lintas Prefektur Toyama: payung, earphone, berboncengan (Kepolisian Prefektur Toyama, PDF bahasa Jepang)](https://police.pref.toyama.jp/documents/2477/docoho.pdf)
 - [Pemberitahuan keselamatan lalu lintas: trotoar dan penipuan denda (Kepolisian Prefektur Toyama, Mei 2026, PDF bahasa Jepang)](https://police.pref.toyama.jp/documents/489/202605.pdf)
 - [Kewajiban asuransi sepeda (Prefektur Toyama, bahasa Jepang)](https://www.pref.toyama.jp/810211/jitensya/20220106.html)
 - [Registrasi anti-pencurian: biaya, masa berlaku, pembatalan (Asosiasi Registrasi Anti-Pencurian Sepeda Prefektur Toyama, bahasa Jepang)](https://t-jitensyakumiai.main.jp/bouhan.html)

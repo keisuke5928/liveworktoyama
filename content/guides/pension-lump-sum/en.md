@@ -2,7 +2,7 @@ title: How do I claim the pension lump-sum withdrawal payment after leaving Japa
 description: Who can claim the Lump-sum Withdrawal Payment (dattai ichijikin), the 2-year deadline, the 60-month cap, documents, tax of 20.42% on Employees' Pension payments, and where to ask in Toyama.
 og_description: Who can claim the Lump-sum Withdrawal Payment (dattai ichijikin), the 2-year deadline, the 60-month cap, documents, tax of 20.42% on Employees' Pension payments.
 ---
-If you paid into the Japanese pension and then leave Japan, you may get some of that money back as a Lump-sum Withdrawal Payment (dattai ichijikin). This page is the full steps. For other leaving steps, see [Leaving Japan](/en/guides/leaving-japan/).
+If you paid into the Japanese pension and then leave Japan, you may get some of that money back as a Lump-sum Withdrawal Payment (dattai ichijikin). This page is the full steps. For other leaving steps, see [Leaving Japan](/en/guides/leaving-japan/). While you still live in Japan, see [National Pension](/en/guides/national-pension/).
 
 ## Who is this for, and what should I do first?
 1. Who this is for: people without Japanese nationality who paid into the National Pension or Employees' Pension and will leave Japan. First: file a move-out notice at your city office, then claim within 2 years after you no longer have an address in Japan.

@@ -1,7 +1,7 @@
 title: Keluar dari rumah di Toyama: apa yang dilakukan di kantor kota, listrik, gas, air, dan pos?
 description: Langkah saat meninggalkan kamar di Toyama: beri tahu pemilik, ajukan pindah keluar, hentikan air listrik gas, teruskan surat, asuransi kesehatan nasional, dan kartu My Number.
 ---
-Saat meninggalkan kamar di Toyama, kantor kota, perusahaan utilitas, dan kantor pos masing-masing perlu diberi tahu. Jangka waktu pemberitahuan ke pemilik ada di kontrak. Halaman ini tidak menggantikan [Prosedur pindah](/id/guides/moving-procedures/) saat masuk, atau [Pulang ke negara asal](/id/guides/leaving-japan/) jika pulang untuk selamanya.
+Saat meninggalkan kamar di Toyama, kantor kota, perusahaan utilitas, dan kantor pos masing-masing perlu diberi tahu. Jangka waktu pemberitahuan ke pemilik ada di kontrak. Halaman ini tidak menggantikan [Prosedur pindah](/id/guides/moving-procedures/) saat masuk, atau [Pulang ke negara asal](/id/guides/leaving-japan/) jika pulang untuk selamanya. Menyalakan listrik, gas, dan air di kamar baru: [Menyalakan listrik, gas, dan air](/id/guides/starting-utilities/).
 
 ## Untuk siapa, dan langkah pertama?
 1. Untuk siapa: orang yang meninggalkan kamar sewa di Toyama, pindah ke kota lain, atau meninggalkan Jepang. Langkah pertama: baca kontrak sewa untuk tanggal pemberitahuan keluar, lalu pesan penghentian utilitas.

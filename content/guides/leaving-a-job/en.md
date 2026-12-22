@@ -8,7 +8,7 @@ After you leave a job, several steps have deadlines. Check them in this order, w
 ## What do I do within 14 days after I leave?
 1. Send a "notification of the organization you belong to (contracting organization)" to immigration. This is for Specified Skilled Workers, Engineer/Specialist in Humanities/International Services, and similar statuses. You can do it online. When you sign with a new company, notify again within 14 days.
 2. If you do not start a new job right away, change your health insurance. Join National Health Insurance at your city office (within 14 days), or keep your old company's health insurance by "voluntary continuation" (apply within 20 days from the day after you leave).
-3. Change your pension too. If you are 20 to 59, do the National Pension procedure at your city office or the pension office (within 14 days).
+3. Change your pension too. If you are 20 to 59, do the National Pension procedure at your city office or the pension office (within 14 days). Details: [National Pension](/en/guides/national-pension/).
 4. In Toyama City, go to the Insurance and Pension Division at City Hall. Bring the paper that shows you lost your health insurance and an ID with your photo. Details: [National Health Insurance](/en/guides/national-health-insurance/).
 
 ## What papers do I get from my company?
@@ -44,7 +44,7 @@ After you leave a job, several steps have deadlines. Check them in this order, w
 1. Hello Work Toyama: 45 Okudashinmachi, Toyama City. Phone 076-431-8609. Find other Hello Work offices in the Toyama Labour Bureau list.
 2. Hello Work Takaoka (0766-21-1515): job consultation with a Portuguese interpreter (Monday, Wednesday and Thursday, 1 pm to 5 pm; closed on holidays and at New Year).
 3. Toyama Foreign Resident Support Center (one-stop center): 076-441-6330 (weekdays 9:00 to 17:00). You can ask in many languages.
-4. Toyama City Insurance and Pension Division (National Health Insurance, National Pension): 076-443-2064.
+4. Toyama City Insurance and Pension Division: National Health Insurance 076-443-2064, National Pension 076-443-2067.
 +++ links
 - [Notification of the organization you belong to (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html)
 - [Cancellation of status of residence (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/procedures/torikeshi_00002.html)

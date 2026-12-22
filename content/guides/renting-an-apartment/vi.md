@@ -5,7 +5,7 @@ og_description: Cách thuê nhà ở Nhật cho người nước ngoài: các kh
 ## Khi bắt đầu thuê phải trả những gì?
 1. Ở Nhật, lúc đầu thường phải trả nhiều khoản, không chỉ tiền nhà tháng đầu. Có thể gồm tiền đặt cọc (shikikin), tiền lễ (reikin) và phí môi giới.
 2. Hãy hỏi công ty bất động sản tổng số tiền trước khi ký. Nói rõ bạn có thể trả bao nhiêu.
-3. Điện, gas, nước thường tính riêng. Bạn tự ký hợp đồng các dịch vụ này.
+3. Điện, gas, nước thường tính riêng. Bạn tự ký hợp đồng các dịch vụ này. Xem [Mở điện, gas và nước](/vi/guides/starting-utilities/).
 4. Thu nhập không cao? Nhà của tỉnh và thành phố có giá thuê rẻ: xem [nhà ở công tại Toyama](/vi/guides/public-housing/).
 
 ## Có cần người bảo lãnh không?

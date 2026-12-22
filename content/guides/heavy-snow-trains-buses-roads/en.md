@@ -34,7 +34,7 @@ Toyama can have heavy snow in winter. Trains and buses may run late or stop, and
 ## What if the water stops, or a pipe bursts?
 1. If water stops because of ice, open the tap, cover it with a towel, and pour lukewarm water slowly. Do not use hot water. It can crack the pipe or tap.
 2. If a pipe bursts, close the stopcock in the meter box and ask a plumber approved by your city. The repair is paid.
-3. Toyama City: Water Facilities Management Center, 076-432-8570.
+3. Toyama City: Water Facilities Management Center, 076-432-8570. Starting water, electricity and gas: [Starting utilities](/en/guides/starting-utilities/).
 4. Phone numbers for other cities and towns are on the prefecture frozen-pipe page.
 5. If Japanese is hard, call the Toyama Foreign Resident Support Center on 076-441-6330 (weekdays 9:00 to 17:00).
 

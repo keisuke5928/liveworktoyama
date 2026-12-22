@@ -1,7 +1,7 @@
 title: Làm sao nhận tiền rút lương hưu một lần (dattai ichijikin) sau khi rời Nhật?
 description: Ai được nhận khoản hoàn trả lương hưu một lần, hạn 2 năm, tối đa 60 tháng, giấy tờ cần thiết, thuế 20,42% với lương hưu nhân viên, và nơi hỏi ở Toyama.
 ---
-Nếu bạn đã đóng lương hưu Nhật rồi rời Nhật, bạn có thể nhận lại một phần dưới dạng tiền rút một lần (dattai ichijikin). Các bước khác khi về nước: [Về nước](/vi/guides/leaving-japan/).
+Nếu bạn đã đóng lương hưu Nhật rồi rời Nhật, bạn có thể nhận lại một phần dưới dạng tiền rút một lần (dattai ichijikin). Các bước khác khi về nước: [Về nước](/vi/guides/leaving-japan/). Khi còn sống ở Nhật: [Nenkin Quốc dân](/vi/guides/national-pension/).
 
 ## Dành cho ai, việc làm trước là gì?
 1. Dành cho: người không có quốc tịch Nhật, đã đóng Nenkin quốc dân hoặc Nenkin nhân viên, và sẽ rời Nhật. Việc làm trước: nộp thông báo chuyển đi ở tòa thị chính, rồi xin trong vòng 2 năm sau khi không còn địa chỉ ở Nhật.
