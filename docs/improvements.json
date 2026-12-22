@@ -305,5 +305,28 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-23-5",
+  "date": "2026-12-23",
+  "kind": "content",
+  "title": "富山の仕事の給料（職種別の月給・時給）ガイド",
+  "why": "これから富山に来たい人が最初に知りたい数字で、ほかのサイトにない自前の集計。AI検索にも引用されやすく、求人検索へつながる",
+  "pages": [
+   "/en/guides/pay-in-toyama/ /easy/guides/pay-in-toyama/ /ja/guides/pay-in-toyama/ /vi/guides/pay-in-toyama/ /id/guides/pay-in-toyama/"
+  ],
+  "metric": "views",
+  "undo": "content/guides/pay-in-toyama を消し、JOB_LIFE_GUIDES・手取り計算・最低賃金のリンクを外す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
  }
 ]

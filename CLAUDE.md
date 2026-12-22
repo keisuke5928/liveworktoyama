@@ -222,6 +222,7 @@
    1. 手取り計算（/<言語>/take-home-pay/）：原稿と料率は content/paycalc.json、ページは tools/paycalc.py、画面の計算は static/assets/paycalc.js。両方の計算が同じことと国税庁の例を `node tools/paycalc_test.mjs` で確かめる。入力した数字は集めない（GA4 には「使った」ことだけ cta_click の paycalc_use で送る）。求人の「手取りはいくら？」からも開く
    2. 料率の更新：健康保険と子ども・子育て支援金は毎年3月分から（協会けんぽ、2月ごろ発表）、雇用保険は4月から（厚労省）、所得税は1月から（国税庁の電算機計算の特例）、住民税の控除は6月から（市の公式）。更新したら checked と題名の年も直す
    2-2. 最低賃金の一覧（ガイド minimum-wage-in-japan、2026-12-22）：金額は content/minwage.json、表は tools/minwage.py（本文の [[minwage]] に入る）。毎年10月、厚生労働省の一覧（saiteichingin.mhlw.go.jp）で47都道府県の金額と発効日を直し、5言語の題名・説明・本文の年と金額、給与明細ガイドも合わせる
+   2-3. 富山の給料（ガイド pay-in-toyama、2026-12-23）：掲載中の求人から tools/paystats.py が毎回集計する（本文の {month_mid} などと [[pay-month]]・[[pay-hour]]）。数字を手で書かない。残業代の早見表は tools/overtime.py（ガイド overtime-pay-in-japan）
    3. 祝日ガイド（public-holidays-in-japan）：URL は毎年同じ。2月ごろ内閣府が次の年の祝日を発表したら、tools/make_calendar.py の HOLIDAYS に足して .ics を作り、5言語の本文を直す
 19. 画面の作りの決まり（2026-12-22 オーナー指示「収益化するためにも、利用者が使いやすいサービスにするためにもUI、UXの改善」「サイトデザインもその観点から」）
    1. ボタンの色：オレンジ（btn warm）はその画面でいちばんしてほしい操作だけ、紺は次へ進む操作、枠線だけのボタンはその他。赤のボタンは使わない（赤は緊急・注意だけ）

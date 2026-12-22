@@ -30,6 +30,7 @@ import readable  # noqa: E402  article text -> easy-to-scan blocks
 import paycalc  # noqa: E402  take-home pay calculator
 import minwage  # noqa: E402  minimum wage table
 import overtime  # noqa: E402  overtime pay table
+import paystats  # noqa: E402  pay counted from the job listings
 
 ROOT = Path(__file__).resolve().parent
 C = ROOT / "content"
@@ -1531,11 +1532,12 @@ def build_guide(g, lang):
     title = d["title"]
     blocks = article_blocks(d.get("body", ""), lang)
     body_html = render_blocks(blocks, h2_ids=True)
-    for mark, table in ((minwage.MARK, lambda: minwage.table(lang, short_date)), (overtime.MARK, lambda: overtime.table(lang))):
+    for mark, table in ((minwage.MARK, lambda: minwage.table(lang, short_date)), (overtime.MARK, lambda: overtime.table(lang)),
+                        *((f"[[pay-{per}]]", lambda per=per: paystats.table(AUTO_JOBS, per, lang, lambda c: esc(t(lang, "job_cat_" + c)))) for per in ("month", "hour"))):
         if mark in body_html:
             body_html = body_html.replace(f"<p>{mark}</p>", table())
     topics = [(f"q{i}", plain(label)) for i, (kind, label) in enumerate(blocks) if kind == "h2"]
-    blocks = [b for b in blocks if b not in (("p", minwage.MARK), ("p", overtime.MARK))]
+    blocks = [b for b in blocks if not (b[0] == "p" and str(b[1]).startswith("[["))]
     if d.get("links"):
         topics.append(("h-links", t(lang, "official_links")))
     contents = contents_html(topics, lang, open_max=8)
@@ -1824,6 +1826,12 @@ def load_auto_jobs():
 
 
 AUTO_JOBS = load_auto_jobs()
+for _g in GUIDES:  # guides with numbers counted from the open listings ("live": "jobs")
+    if _g.get("live") == "jobs" and AUTO_JOBS:
+        _fill = paystats.fill(AUTO_JOBS, json.loads((C / "jobs_auto" / "details.json").read_text(encoding="utf-8")))
+        _g["checked"] = max([j["checked"] for j in AUTO_JOBS] + [_g["checked"]])
+        for _d in _g["lang"].values():
+            _d.update({k: _fill(v) for k, v in _d.items()})
 _cf = C / "jobs_auto" / "companies.json"
 COMPANY_INFO = json.loads(_cf.read_text(encoding="utf-8")) if _cf.exists() else {}
 for _ci in COMPANY_INFO.values():  # show the address that actually opened (https when available)
@@ -2288,7 +2296,7 @@ TOWN_GUIDES = [
     "garbage-sorting", "sick-or-hurt", "nursery-and-school", "pregnancy-and-birth",
     "moving-procedures", "child-allowance",
 ]
-JOB_LIFE_GUIDES = ["changing-jobs", "rights-at-work", "pay-slip", "first-steps-in-toyama", "nursery-and-school", "help-in-your-language"]
+JOB_LIFE_GUIDES = ["pay-in-toyama", "changing-jobs", "rights-at-work", "pay-slip", "first-steps-in-toyama", "nursery-and-school", "help-in-your-language"]
 INDUSTRY_GUIDE = {
     "care": "working-in-care",
     "manufacturing": "working-in-factories",
