@@ -277,6 +277,8 @@ if biz_page.exists():
                  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
                  '/business/column/2026-12-22-company-housing-rental-management-toyama/',
                  '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/',
+                 '/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/',
+                 '/business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/',
                  '"@type":"FAQPage"', '"@type":"WebPage"', '"@type":"Service"'):
         if need not in biz:
             problems.append(f"business/index.html: missing {need}")
@@ -373,6 +375,9 @@ if partners.exists():
         'data-cta="partners_poster_page"',
         'data-cta="partners_poster_intro"',
         'data-cta="partners_contact"',
+        'data-cta="partners_columns"',
+        'data-cta="partners_biz"',
+        '/business/column/',
         '"@type":"WebPage"',
         '"@type":"BreadcrumbList"',
         '"@type":"Organization"',
@@ -460,14 +465,16 @@ if col_root.exists():
                  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
                  '/business/column/2026-12-22-company-housing-rental-management-toyama/',
                  '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/',
+                 '/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/',
+                 '/business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/',
                  '/business/#ads-perks', '/ja/perks/', '/business/?contact=ads#contact-biz',
                  '"@type":"CollectionPage"', '"@type":"ItemList"',
                  '採用前・求人準備', '受け入れ準備', '定着・現場の多言語化', '店舗・サービスのPR'):
         if need not in index_html:
             problems.append(f"business/column/index.html: missing {need}")
     col_pages = list(col_root.glob("*/index.html"))
-    if len(col_pages) < 12:
-        problems.append(f"business/column: expected at least 12 articles, found {len(col_pages)}")
+    if len(col_pages) < 14:
+        problems.append(f"business/column: expected at least 14 articles, found {len(col_pages)}")
     if index_html:
         blocks = jsonld_blocks(index_html)
         collection = next((b for b in blocks if b.get("@type") == "CollectionPage"), None)
@@ -503,9 +510,21 @@ if col_root.exists():
             "/ja/guides/bank-account/",
             "/ja/help/",
             '"@type":"FAQPage"',
+            'data-cta="column_jump_sources"',
+            'data-cta="column_jump_related"',
+            'id="col-sources"',
+            'data-cta="column_related_article"',
+            'aria-label="この記事の中"',
+            'aria-label="課題から探す"',
         ):
             if need not in text:
                 problems.append(f"{rel}: missing {need}")
+        if "よくある質問" in text:
+            for need in ('data-cta="column_jump_faq"', 'id="col-faq"'):
+                if need not in text:
+                    problems.append(f"{rel}: missing {need}")
+        elif 'href="#col-faq"' in text:
+            problems.append(f"{rel}: FAQ jump must not appear without a FAQ heading")
         for banned in ("ONE NEXUS", "ワンネク", "特定技能支援"):
             if banned in text:
                 problems.append(f"{rel}: must not mention {banned}")
@@ -563,6 +582,42 @@ if col_root.exists():
                          "/ja/guides/pension-lump-sum/",
                          "/ja/guides/moving-out/",
                          "/business/column/2026-12-06-hiring-foreign-workers-procedures/",
+                         "/business/?contact=hiring#contact-biz",
+                         "/partners/",
+                         '"@type":"FAQPage"'):
+                if need not in text:
+                    problems.append(f"{rel}: missing {need}")
+        if "2026-12-22-year-end-tax-dependents-social-insurance-toyama" in rel:
+            for need in ("2026年12月22日確認",
+                         "https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/gensen/kokugai/",
+                         "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180_qa.htm",
+                         "https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2875.htm",
+                         "https://www.nenkin.go.jp/service/kounen/tekiyo/hihokensha1/kyojuyoken.html",
+                         "https://www.city.toyama.lg.jp/kurashi/zei/1010208/1003358.html",
+                         "税理士",
+                         "社会保険労務士",
+                         "/ja/guides/sending-money-abroad/",
+                         "/ja/guides/bringing-family-to-japan/",
+                         "/ja/guides/resident-tax/",
+                         "/business/column/2026-12-21-first-month-retention-multilingual-rules/",
+                         "/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/",
+                         "/business/?contact=hiring#contact-biz",
+                         "/partners/",
+                         '"@type":"FAQPage"'):
+                if need not in text:
+                    problems.append(f"{rel}: missing {need}")
+        if "2026-12-22-workers-comp-disaster-preparedness-toyama" in rel:
+            for need in ("2026年12月22日確認",
+                         "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/rousai/gaikoku-pamphlet.html",
+                         "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/rousai/index.html",
+                         "https://jsite.mhlw.go.jp/toyama-roudoukyoku/kantoku/kijun.html",
+                         "https://www.pref.toyama.jp/bousaianzen/index.html",
+                         "https://www.city.toyama.lg.jp/bosai/bosai/1010655/1010656/1007904.html",
+                         "/ja/guides/sick-or-hurt/",
+                         "/ja/help/sick/",
+                         "/ja/guides/earthquakes-and-heavy-snow/",
+                         "/ja/help/snow-disaster/",
+                         "/business/column/2026-12-21-easy-japanese-safety-instructions/",
                          "/business/?contact=hiring#contact-biz",
                          "/partners/",
                          '"@type":"FAQPage"'):

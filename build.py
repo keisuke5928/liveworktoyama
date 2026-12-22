@@ -2902,7 +2902,7 @@ def build_ja_page(name, section):
 BIZ_TOPICS = (
     ("hire", "採用前・求人準備", "求人票、届出、在留カード、在留期間の更新、留学生の時間など", "column_topic_hire"),
     ("onboard", "受け入れ準備", "住まい、社宅・賃貸の手配、市役所、銀行、生活の立ち上げ", "column_topic_onboard"),
-    ("retain", "定着・現場の多言語化", "入社初月、残業、やさしい日本語、安全の伝え方、退職・帰国の手続き", "column_topic_retain"),
+    ("retain", "定着・現場の多言語化", "入社初月、残業、やさしい日本語、安全の伝え方、年末調整・社会保険、労災・防災、退職・帰国の手続き", "column_topic_retain"),
     ("pr", "店舗・サービスのPR", "多言語メニュー、店頭案内、広告・特典の掲載、紹介キット、配布用カード", "column_topic_pr"),
 )
 
@@ -3077,10 +3077,50 @@ def build_business_column():
     items = [(meta, path) for meta, _sec, path in docs]
     for meta, sec, path in docs:
         crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/"), (meta["title"], path)]
-        others = "".join(
-            f'<li><a href="{p}">{esc(m["title"])}</a></li>'
-            for m, p in items if p != path
+        article_html = sec["body"]
+        article_html = article_html.replace("<h2>よくある質問</h2>", '<h2 id="col-faq">よくある質問</h2>', 1)
+        article_html = re.sub(r"<h2>(出典（[^<]+）)</h2>", r'<h2 id="col-sources">\1</h2>', article_html, count=1)
+        topic_nav = (
+            '<nav class="chips col-topic-nav" aria-label="課題から探す">'
+            + "".join(
+                f'<a class="chip" href="/business/column/#topic-{key}" data-cta="{cta}">{esc(label)}</a>'
+                for key, label, _lead, cta in BIZ_TOPICS
+            )
+            + "</nav>"
         )
+        jump_links = []
+        if 'id="col-faq"' in article_html:
+            jump_links.append('<a class="chip" href="#col-faq" data-cta="column_jump_faq">よくある質問</a>')
+        jump_links.append('<a class="chip" href="#col-sources" data-cta="column_jump_sources">出典</a>')
+        jump_links.append('<a class="chip" href="#h-col-related" data-cta="column_jump_related">関連ページ</a>')
+        jump = (
+            '<nav class="chips col-article-jump" aria-label="この記事の中">'
+            + "".join(jump_links)
+            + "</nav>"
+        )
+        same_topic = [(m, p) for m, p in items if p != path and m.get("topic") == meta.get("topic")]
+        other_groups = []
+        if same_topic:
+            other_groups.append(
+                '<h3>同じ課題のコラム</h3><ul class="links">'
+                + "".join(
+                    f'<li><a href="{p}" data-cta="column_related_article">{esc(m["title"])}</a></li>'
+                    for m, p in same_topic
+                )
+                + "</ul>"
+            )
+        for key, label, _lead, _cta in BIZ_TOPICS:
+            grouped = [(m, p) for m, p in items if p != path and m.get("topic") == key and key != meta.get("topic")]
+            if grouped:
+                other_groups.append(
+                    f'<h3>{esc(label)}</h3><ul class="links">'
+                    + "".join(
+                        f'<li><a href="{p}" data-cta="column_related_article">{esc(m["title"])}</a></li>'
+                        for m, p in grouped
+                    )
+                    + "</ul>"
+                )
+        others_html = "".join(other_groups)
         related = (
             '<nav class="card" aria-labelledby="h-col-related" style="margin-top:28px">'
             '<h2 id="h-col-related">関連ページ</h2>'
@@ -3098,7 +3138,7 @@ def build_business_column():
             '<li><a href="/ja/help/housing/">住まいで困ったとき</a></li>'
             '<li><a href="/ja/students/">留学生のアルバイトのルール</a></li>'
             '</ul>'
-            + (f'<h3>ほかの企業向けコラム</h3><ul class="links">{others}</ul>' if others else "")
+            + (f'<div class="col-related-group">{others_html}</div>' if others_html else "")
             + '</nav>'
         )
         cta = ('<aside class="card" style="margin-top:28px"><h2>外国人採用の最初の一歩を、富山でお手伝いします</h2>'
@@ -3112,7 +3152,8 @@ def build_business_column():
         date_label = "更新" if meta.get("updated") else "公開"
         body = band(crumbs_html(crumbs, "ja") + f'<p class="meta">{esc(shown)} {date_label} ・ 企業向けコラム</p>'
                     + f'<h1>{esc(meta["title"])}</h1>\n<p class="lead">{esc(meta["description"])}</p>\n'
-                    + sec["body"] + related + cta, narrow=True)
+                    + topic_nav + jump
+                    + article_html + related + cta, narrow=True)
         ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Article", "inLanguage": "ja",
               "headline": meta["title"], "description": meta["description"], "datePublished": meta.get("date"),
               "dateModified": meta.get("updated", meta.get("date")), "mainEntityOfPage": BASE + path,
@@ -3144,7 +3185,7 @@ def build_business_column():
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "企業向けコラム：富山の外国人採用",
-        "description": "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+        "description": "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、年末調整・社会保険、労災・防災、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
         "url": BASE + "/business/column/",
         "inLanguage": "ja",
         "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"},
@@ -3154,7 +3195,7 @@ def build_business_column():
             for meta, path in items
         ],
     }
-    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、年末調整・社会保険、労災・防災、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
          body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs), collection, item_list], slim=True, alternates={"ja": "/business/column/"},
          og_image=og_for("ja", "column"))
 
