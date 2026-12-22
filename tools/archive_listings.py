@@ -93,6 +93,8 @@ def slim_job(j, closed=None):
     }
     if j.get("hellowork_no"):
         out["hellowork_no"] = j["hellowork_no"]
+    if (j.get("basis") or {}).get("kind") == "hw_jlpt":
+        out["basis"] = {"kind": "hw_jlpt"}  # its text must not say "open to foreign applicants"
     return out
 
 

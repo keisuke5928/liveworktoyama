@@ -44,11 +44,13 @@ DETAIL_URL = (BASE + "?screenId=GECA110010&action=dispDetailBtn&kJNo={no}&kJKbn=
 # A listing is still kept only when its own text says foreign nationals can apply (foreign_basis).
 KEYWORDS = ["外国人", "外国籍", "国籍不問", "国籍問わず", "国籍を問わず", "留学生",
             "外国人材", "外国人スタッフ", "多国籍", "特定技能", "技能実習", "在留資格", "日本語能力",
-            "ベトナム", "インドネシア", "フィリピン", "ミャンマー", "ネパール"]
+            "ベトナム", "インドネシア", "フィリピン", "ミャンマー", "ネパール",
+            "日本語能力試験", "ＪＬＰＴ", "JLPT"]  # 2026-12-22 owner: also list postings that only state a JLPT level
 TOYAMA = "16"
 MABA = ("infTkRiyoDantaiBtn,searchShosaiBtn,searchBtn,searchNoBtn,searchClearBtn,searchNoClearBtn,"
         "searchNoClearBtn_mobile,dispDetailBtn,kyujinhyoBtn,checkedKyujinViewBtn,checkedKyujinhyoIppanBtn,"
         "checkedKyujinhyoDsBtn,changeSearchCond")
+OWN_TEXT = ("hw_text", "hw_jlpt")  # listings kept because of the posting's own words
 RECHECK_DAYS = 3  # Hello Work asks for listings to be kept current; check each one at least every 3 days
 
 # Fields of the job form whose text may state that foreign nationals can apply. The company's business
@@ -62,6 +64,7 @@ TEXT_FIELDS = {
 FOREIGN = r"外国|国籍|留学生"
 POSITIVE = (r"歓迎|応募可|応募も可|応募可能|応募ＯＫ|応募OK|ＯＫ|OK|可能です|も可|不問|問わず|問いません|活躍|在籍|働いて|就労中|"
             r"採用実績|雇用実績|受入実績|受け入れ実績|ビザ取得|ビザ申請|ビザサポート|ビザのサポート|日本語能力|日本語でのコミュニケーション|N[1-5]|Ｎ[１-５]")
+JLPT_CONDITION = r"(?:日本語能力試験|JLPT|ＪＬＰＴ)[^NＮ]{0,12}[NＮ][1-5１-５].{0,8}(?:以上|相当|必要|必須|程度)"
 NEGATIVE = r"不可|できません|お断り|日本国籍|対象外|ご遠慮"
 
 
@@ -177,6 +180,19 @@ def foreign_basis(page):
     return None
 
 
+def jlpt_basis(page):
+    """A JLPT level set as a condition of the job ("日本語能力試験N3相当以上が必要"). It is not a statement that foreign
+    nationals are welcome, so it has its own kind and the site shows only the condition (owner, 2026-12-22)."""
+    for fid, label in TEXT_FIELDS.items():
+        if fid == "shigotoNy":  # duties may mention other people's test levels
+            continue
+        for sent in re.split(r"[。\n！!]", field(page, fid)):
+            if re.search(JLPT_CONDITION, sent) and not re.search(NEGATIVE, sent):
+                s = re.sub(r"\s+", " ", sent).strip(" ・※◎〇○●■□【】")
+                return {"kind": "hw_jlpt", "field": label, "text": s[:70]}
+    return None
+
+
 def parse_detail(page):
     if "該当する情報は見つかりませんでした" in page or 'id="ID_kjNo"' not in page:
         return None
@@ -224,7 +240,7 @@ def parse_detail(page):
             "founded": y,
             "website": cj.norm_url(field(page, "hp")),
         },
-        "basis": fb,
+        "basis": fb or jlpt_basis(page),
         "employer": re.sub(r"\s+", " ", re.sub(r"画像あり|画像有", "", field(page, "jgshMei"))).strip(),
         "place": field(page, "shgBsJusho"),
         "postal": field(page, "shgBsYubinNo"),
@@ -455,8 +471,8 @@ def main():
     due = sorted((j for j in jobs.values() if j["hellowork_no"] not in seen_in_search
                   and (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(j.get("checked", "2000-01-01"))).days >= recheck_days),
                  key=lambda j: j.get("checked", ""))[:recheck_max]
-    if any(j.get("basis", {}).get("kind") == "hw_text" for j in jobs.values()):
-        due += [j for j in jobs.values() if j.get("basis", {}).get("kind") == "hw_text" and j["hellowork_no"] in seen_in_search
+    if any(j.get("basis", {}).get("kind") in OWN_TEXT for j in jobs.values()):
+        due += [j for j in jobs.values() if j.get("basis", {}).get("kind") in OWN_TEXT and j["hellowork_no"] in seen_in_search
                 and j.get("checked") != today][:200]
     print(f"listings to re-check: {len(due)}", file=sys.stderr)
     for i, j in enumerate(due):
@@ -471,14 +487,14 @@ def main():
             details.pop(j["id"], None)
             closed += 1
             continue
-        if j.get("basis", {}).get("kind") == "hw_text":
+        if j.get("basis", {}).get("kind") in OWN_TEXT:
             if not d["basis"]:
                 del jobs[no]  # the statement about foreign applicants was removed
                 details.pop(j["id"], None)
                 closed += 1
                 continue
             j["basis"] = {"kind": "hw_text", **d["basis"]}
-        elif d["basis"]:
+        elif d["basis"] and d["basis"].get("kind") != "hw_jlpt":
             j["basis"] = {"kind": "hw_text", **d["basis"], "jobsgo_date": j.get("basis", {}).get("date", "")}
         j["checked"] = today
         apply_workplace(j, d)
