@@ -69,6 +69,19 @@ def gsc(s, site, days, dims, today, limit=100):
              "ctr": round(row["ctr"], 4), "position": round(row["position"], 1)} for row in r.json().get("rows", [])]
 
 
+def by_section(rows):
+    """Clicks and impressions added up by language and section, e.g. /ja/employers."""
+    out = {}
+    for p in rows:
+        seg = [x for x in p["page"].split("//", 1)[-1].split("/")[1:] if x]
+        key = "/" + "/".join(seg[:2] if seg and seg[0] in LANGS else seg[:1])
+        o = out.setdefault(key, {"section": key, "pages": 0, "clicks": 0, "impressions": 0})
+        o["pages"] += 1
+        o["clicks"] += p["clicks"]
+        o["impressions"] += p["impressions"]
+    return sorted(out.values(), key=lambda o: -o["impressions"])
+
+
 def lang_of(path):
     seg = (path or "/").strip("/").split("/")[0]
     return seg if seg in LANGS else ("ja-only" if seg in ("business", "partners", "about") else "other")
@@ -158,8 +171,14 @@ def main():
         r["utm_campaigns"] = ga_or_note(
             s, prop, days, ["sessionManualCampaignName", "sessionManualSource"], ["sessions", "engagedSessions"],
             "UTM campaign report unavailable", limit=30)
-        r["search_queries"] = gsc(s, site, days, ["query"], today, limit=150)
-        r["search_pages"] = gsc(s, site, days, ["page"], today, limit=150)
+        rows = gsc(s, site, days, ["query"], today, limit=5000)
+        r["search_queries"] = sorted(rows, key=lambda q: (-q["clicks"], -q["impressions"]))[:150] if isinstance(rows, list) else rows
+        # Google returns rows by clicks, then by name, so a short limit hides pages that are shown but not clicked.
+        rows = gsc(s, site, days, ["page"], today, limit=5000)
+        if isinstance(rows, list):
+            r["search_by_section"] = by_section(rows)
+            rows = sorted(rows, key=lambda p: (-p["clicks"], -p["impressions"]))[:150]
+        r["search_pages"] = rows
         # Simple hints for the review: pages seen in Google but rarely clicked, and pages people leave fast.
         if isinstance(r["search_pages"], list):
             r["hint_low_ctr"] = [p for p in r["search_pages"] if p["impressions"] >= 50 and p["ctr"] < 0.02][:20]

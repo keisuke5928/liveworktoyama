@@ -1,6 +1,8 @@
 title: Cuti berbayar, asuransi kesehatan dan kecelakaan kerja di Jepang: apa hak saya?
 description: Cuti berbayar (yukyu), asuransi kesehatan, asuransi kecelakaan kerja (rosai), dan tunjangan pengangguran di Jepang, dijelaskan sederhana untuk pekerja asing di Toyama.
 ---
+Tanggal merah dan Golden Week: [Hari libur Jepang 2027](/id/guides/public-holidays-in-japan/).
+
 ## Berapa hari cuti berbayar yang saya dapat?
 1. Setelah 6 bulan bekerja dengan kehadiran baik (80% atau lebih dari hari kerja), pekerja penuh waktu mendapat paling sedikit 10 hari cuti berbayar per tahun. Jumlahnya bertambah setiap tahun.
 2. Pekerja paruh waktu juga mendapat cuti berbayar, sesuai jumlah hari kerjanya.

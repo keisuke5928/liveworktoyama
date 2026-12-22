@@ -198,7 +198,7 @@ PATTERNS = [
     re.compile(r"^/(en|easy|ja|vi|id)/guides/[^/]+/$"),
     re.compile(r"^/(en|easy|ja|vi|id)/help/([^/]+/)?$"),
     re.compile(r"^/(en|easy|ja|vi|id)/news/[^/]+/$"),
-    re.compile(r"^/(en|easy|ja|vi|id)/students/$"),
+    re.compile(r"^/(en|easy|ja|vi|id)/(students|take-home-pay)/$"),
     re.compile(r"^/my/$"),
 ]
 

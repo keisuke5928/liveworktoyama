@@ -127,6 +127,8 @@ for rel, links in link_checks.items():
         anchor = unquote(destination.fragment.split(":~:", 1)[0])
         if destination.scheme or destination.netloc or not anchor or anchor.lower() == "top":
             continue
+        if re.fullmatch(r"per=(month|hour)&pay=\d+", anchor) and destination.path.endswith("/take-home-pay/"):
+            continue  # values for the calculator (static/assets/paycalc.js), not an element id
         path = Path(unquote(destination.path).lstrip("/"))
         target = link_checks.get(path) or link_checks.get(path / "index.html")
         if target and anchor not in target.ids and anchor not in target.anchors:

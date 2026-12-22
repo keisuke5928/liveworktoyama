@@ -3,6 +3,8 @@ description: Visiting your home country for a short time? How special re-entry p
 ---
 Many people go home for the New Year holidays. If you live in Japan with a residence card, you can usually come back without a new permit. But one small mistake at the airport can end your status of residence. Check these points before you go.
 
+Dates of public holidays and Golden Week: [Japan public holidays 2027](/en/guides/public-holidays-in-japan/).
+
 ## Do I need a permit to visit my home country?
 1. If you come back within 1 year of leaving, you usually do not need a permit. This is called special re-entry permission (minashi sainyūkoku).
 2. If your period of stay ends sooner than 1 year from the day you leave, you must come back before your period of stay ends.

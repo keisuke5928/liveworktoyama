@@ -4,6 +4,8 @@ og_description: Most company workers in Japan do not need a tax return.
 ---
 Most people who work for one company do not need to file a tax return (kakutei shinkoku). The company finishes your income tax in the year-end adjustment (nenmatsu chōsei). But some people must file, and some people can get tax back by filing.
 
+[Calculate your take-home pay for 2027](/en/take-home-pay/) (free, 5 languages).
+
 ## When is the tax return period for 2026 income?
 1. 16 February (Tuesday) to 15 March (Monday), 2027.
 2. If you only want tax back (a refund return), you can file from 1 January 2027. You can file it for 5 years.

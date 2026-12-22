@@ -46,6 +46,7 @@ for (const lang of LANGS) {
   jobs.push({ lang, key: 'help', label: L.nav_help, title: L.help_h1, icon: 'alert' });
   jobs.push({ lang, key: 'jobs', label: L.nav_jobs, title: L.jobs_h1, sub: L.jobs_desc, icon: 'work' });
   jobs.push({ lang, key: 'perks', label: L.nav_perks, title: L.perks_h1, sub: L.perks_desc, icon: 'yen' });
+  { const x = JSON.parse(read('content/paycalc.json')).text[lang]; jobs.push({ lang, key: 'take-home-pay', label: x.crumb, title: x.h1, sub: x.lead, icon: 'yen' }); }
   jobs.push({ lang, key: 'students', label: L.nav_students, title: L.students_h1, sub: L.students_desc, icon: 'book' });
   jobs.push({ lang, key: 'guides', label: L.nav_guides, title: L.guides_h1, sub: L.guides_lead, icon: 'book' });
   jobs.push({ lang, key: 'news', label: L.nav_news, title: L.news_h1, sub: L.news_lead, icon: 'book' });

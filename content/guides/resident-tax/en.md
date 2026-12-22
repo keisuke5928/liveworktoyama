@@ -4,6 +4,8 @@ og_description: Resident tax in Japan is based on last year's pay and starts in 
 ---
 Resident tax (jūminzei) is a tax you pay to your city or town. Foreigners pay it too. Unpaid resident tax can be a problem when you renew your period of stay. Immigration also looks at tax payment when you apply for [permanent residence](/en/guides/permanent-residence/).
 
+[Calculate your take-home pay for 2027](/en/take-home-pay/) (free, 5 languages).
+
 ## Who pays resident tax?
 1. People who live in Japan on 1 January and had pay or other income in the year before.
 2. You pay to the city or town where you lived on 1 January.

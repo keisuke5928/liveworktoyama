@@ -3,6 +3,8 @@ description: Pulang ke negara asal sebentar? Cara kerja "izin masuk kembali khus
 ---
 Banyak orang pulang kampung saat libur Tahun Baru. Jika Anda tinggal di Jepang dengan kartu izin tinggal, biasanya Anda bisa kembali tanpa izin baru. Tetapi satu kesalahan kecil di bandara bisa membuat status izin tinggal Anda berakhir. Cek hal-hal ini sebelum berangkat.
 
+Tanggal merah dan Golden Week: [Hari libur Jepang 2027](/id/guides/public-holidays-in-japan/).
+
 ## Apakah perlu izin untuk pulang kampung?
 1. Jika Anda kembali dalam 1 tahun sejak berangkat, biasanya tidak perlu izin. Ini disebut "izin masuk kembali khusus" (minashi sainyūkoku).
 2. Jika masa tinggal Anda berakhir sebelum 1 tahun sejak berangkat, Anda harus kembali sebelum masa tinggal berakhir.

@@ -3,6 +3,8 @@ description: How to read a Japanese pay slip (kyuyo meisaisho): basic pay, overt
 ---
 Your pay slip (kyuyo meisaisho) shows what you earned and what was taken out. Keep every pay slip.
 
+[Calculate your take-home pay for 2027](/en/take-home-pay/) (free, 5 languages).
+
 ## What did I earn (shikyu)?
 1. Kihonkyu: basic pay.
 2. Zangyo teate: overtime pay. Overtime is paid at least 25% more than normal pay.

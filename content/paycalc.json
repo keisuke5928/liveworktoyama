@@ -1,0 +1,1082 @@
+{
+ "checked": "2026-12-22",
+ "rates": {
+  "_note": "health = Kyokai Kenpo FY2026 total rate (%), child = child support contribution, care = age 40-64; pension total 18.3%; employment = employee share per 1,000; tax tables = NTA formula for pay from January 2027",
+  "health": {
+   "hokkaido": 10.28,
+   "aomori": 9.85,
+   "iwate": 9.51,
+   "miyagi": 10.1,
+   "akita": 10.01,
+   "yamagata": 9.75,
+   "fukushima": 9.5,
+   "ibaraki": 9.52,
+   "tochigi": 9.82,
+   "gunma": 9.68,
+   "saitama": 9.67,
+   "chiba": 9.73,
+   "tokyo": 9.85,
+   "kanagawa": 9.92,
+   "niigata": 9.21,
+   "toyama": 9.59,
+   "ishikawa": 9.7,
+   "fukui": 9.71,
+   "yamanashi": 9.55,
+   "nagano": 9.63,
+   "gifu": 9.8,
+   "shizuoka": 9.61,
+   "aichi": 9.93,
+   "mie": 9.77,
+   "shiga": 9.88,
+   "kyoto": 9.89,
+   "osaka": 10.13,
+   "hyogo": 10.12,
+   "nara": 9.91,
+   "wakayama": 10.06,
+   "tottori": 9.86,
+   "shimane": 9.94,
+   "okayama": 10.05,
+   "hiroshima": 9.78,
+   "yamaguchi": 10.15,
+   "tokushima": 10.24,
+   "kagawa": 10.02,
+   "ehime": 9.98,
+   "kochi": 10.05,
+   "fukuoka": 10.11,
+   "saga": 10.55,
+   "nagasaki": 10.06,
+   "kumamoto": 10.08,
+   "oita": 10.08,
+   "miyazaki": 9.77,
+   "kagoshima": 10.13,
+   "okinawa": 9.44
+  },
+  "child": 0.23,
+  "care": 1.62,
+  "pension": 18.3,
+  "employment": {
+   "general": 5,
+   "special": 6
+  },
+  "grades": [
+   [
+    58000,
+    0
+   ],
+   [
+    68000,
+    63000
+   ],
+   [
+    78000,
+    73000
+   ],
+   [
+    88000,
+    83000
+   ],
+   [
+    98000,
+    93000
+   ],
+   [
+    104000,
+    101000
+   ],
+   [
+    110000,
+    107000
+   ],
+   [
+    118000,
+    114000
+   ],
+   [
+    126000,
+    122000
+   ],
+   [
+    134000,
+    130000
+   ],
+   [
+    142000,
+    138000
+   ],
+   [
+    150000,
+    146000
+   ],
+   [
+    160000,
+    155000
+   ],
+   [
+    170000,
+    165000
+   ],
+   [
+    180000,
+    175000
+   ],
+   [
+    190000,
+    185000
+   ],
+   [
+    200000,
+    195000
+   ],
+   [
+    220000,
+    210000
+   ],
+   [
+    240000,
+    230000
+   ],
+   [
+    260000,
+    250000
+   ],
+   [
+    280000,
+    270000
+   ],
+   [
+    300000,
+    290000
+   ],
+   [
+    320000,
+    310000
+   ],
+   [
+    340000,
+    330000
+   ],
+   [
+    360000,
+    350000
+   ],
+   [
+    380000,
+    370000
+   ],
+   [
+    410000,
+    395000
+   ],
+   [
+    440000,
+    425000
+   ],
+   [
+    470000,
+    455000
+   ],
+   [
+    500000,
+    485000
+   ],
+   [
+    530000,
+    515000
+   ],
+   [
+    560000,
+    545000
+   ],
+   [
+    590000,
+    575000
+   ],
+   [
+    620000,
+    605000
+   ],
+   [
+    650000,
+    635000
+   ],
+   [
+    680000,
+    665000
+   ],
+   [
+    710000,
+    695000
+   ],
+   [
+    750000,
+    730000
+   ],
+   [
+    790000,
+    770000
+   ],
+   [
+    830000,
+    810000
+   ],
+   [
+    880000,
+    855000
+   ],
+   [
+    930000,
+    905000
+   ],
+   [
+    980000,
+    955000
+   ],
+   [
+    1030000,
+    1005000
+   ],
+   [
+    1090000,
+    1055000
+   ],
+   [
+    1150000,
+    1115000
+   ],
+   [
+    1210000,
+    1175000
+   ],
+   [
+    1270000,
+    1235000
+   ],
+   [
+    1330000,
+    1295000
+   ],
+   [
+    1390000,
+    1355000
+   ]
+  ],
+  "pay_deduction": [
+   [
+    169444,
+    0,
+    57500
+   ],
+   [
+    299999,
+    0.3,
+    6667
+   ],
+   [
+    549999,
+    0.2,
+    36667
+   ],
+   [
+    708330,
+    0.1,
+    91667
+   ],
+   [
+    null,
+    0,
+    162500
+   ]
+  ],
+  "basic_deduction": [
+   [
+    2120833,
+    51667
+   ],
+   [
+    2162499,
+    40000
+   ],
+   [
+    2204166,
+    26667
+   ],
+   [
+    2245833,
+    13334
+   ],
+   [
+    null,
+    0
+   ]
+  ],
+  "dep_deduction": 31667,
+  "tax": [
+   [
+    162500,
+    0.05105,
+    0
+   ],
+   [
+    275000,
+    0.1021,
+    8296
+   ],
+   [
+    579166,
+    0.2042,
+    36374
+   ],
+   [
+    750000,
+    0.23483,
+    54113
+   ],
+   [
+    1500000,
+    0.33693,
+    130688
+   ],
+   [
+    3333333,
+    0.4084,
+    237893
+   ],
+   [
+    null,
+    0.45945,
+    408061
+   ]
+  ],
+  "resident_deduction": [
+   [
+    2200000,
+    0,
+    740000
+   ],
+   [
+    3600000,
+    0.3,
+    80000
+   ],
+   [
+    6600000,
+    0.2,
+    440000
+   ],
+   [
+    8500000,
+    0.1,
+    1100000
+   ],
+   [
+    null,
+    0,
+    1950000
+   ]
+  ]
+ },
+ "pref_names": {
+  "hokkaido": [
+   "Hokkaido",
+   "北海道"
+  ],
+  "aomori": [
+   "Aomori",
+   "青森県"
+  ],
+  "iwate": [
+   "Iwate",
+   "岩手県"
+  ],
+  "miyagi": [
+   "Miyagi",
+   "宮城県"
+  ],
+  "akita": [
+   "Akita",
+   "秋田県"
+  ],
+  "yamagata": [
+   "Yamagata",
+   "山形県"
+  ],
+  "fukushima": [
+   "Fukushima",
+   "福島県"
+  ],
+  "ibaraki": [
+   "Ibaraki",
+   "茨城県"
+  ],
+  "tochigi": [
+   "Tochigi",
+   "栃木県"
+  ],
+  "gunma": [
+   "Gunma",
+   "群馬県"
+  ],
+  "saitama": [
+   "Saitama",
+   "埼玉県"
+  ],
+  "chiba": [
+   "Chiba",
+   "千葉県"
+  ],
+  "tokyo": [
+   "Tokyo",
+   "東京都"
+  ],
+  "kanagawa": [
+   "Kanagawa",
+   "神奈川県"
+  ],
+  "niigata": [
+   "Niigata",
+   "新潟県"
+  ],
+  "toyama": [
+   "Toyama",
+   "富山県"
+  ],
+  "ishikawa": [
+   "Ishikawa",
+   "石川県"
+  ],
+  "fukui": [
+   "Fukui",
+   "福井県"
+  ],
+  "yamanashi": [
+   "Yamanashi",
+   "山梨県"
+  ],
+  "nagano": [
+   "Nagano",
+   "長野県"
+  ],
+  "gifu": [
+   "Gifu",
+   "岐阜県"
+  ],
+  "shizuoka": [
+   "Shizuoka",
+   "静岡県"
+  ],
+  "aichi": [
+   "Aichi",
+   "愛知県"
+  ],
+  "mie": [
+   "Mie",
+   "三重県"
+  ],
+  "shiga": [
+   "Shiga",
+   "滋賀県"
+  ],
+  "kyoto": [
+   "Kyoto",
+   "京都府"
+  ],
+  "osaka": [
+   "Osaka",
+   "大阪府"
+  ],
+  "hyogo": [
+   "Hyogo",
+   "兵庫県"
+  ],
+  "nara": [
+   "Nara",
+   "奈良県"
+  ],
+  "wakayama": [
+   "Wakayama",
+   "和歌山県"
+  ],
+  "tottori": [
+   "Tottori",
+   "鳥取県"
+  ],
+  "shimane": [
+   "Shimane",
+   "島根県"
+  ],
+  "okayama": [
+   "Okayama",
+   "岡山県"
+  ],
+  "hiroshima": [
+   "Hiroshima",
+   "広島県"
+  ],
+  "yamaguchi": [
+   "Yamaguchi",
+   "山口県"
+  ],
+  "tokushima": [
+   "Tokushima",
+   "徳島県"
+  ],
+  "kagawa": [
+   "Kagawa",
+   "香川県"
+  ],
+  "ehime": [
+   "Ehime",
+   "愛媛県"
+  ],
+  "kochi": [
+   "Kochi",
+   "高知県"
+  ],
+  "fukuoka": [
+   "Fukuoka",
+   "福岡県"
+  ],
+  "saga": [
+   "Saga",
+   "佐賀県"
+  ],
+  "nagasaki": [
+   "Nagasaki",
+   "長崎県"
+  ],
+  "kumamoto": [
+   "Kumamoto",
+   "熊本県"
+  ],
+  "oita": [
+   "Oita",
+   "大分県"
+  ],
+  "miyazaki": [
+   "Miyazaki",
+   "宮崎県"
+  ],
+  "kagoshima": [
+   "Kagoshima",
+   "鹿児島県"
+  ],
+  "okinawa": [
+   "Okinawa",
+   "沖縄県"
+  ]
+ },
+ "text": {
+  "en": {
+   "crumb": "Take-home pay calculator",
+   "title": "Japan take-home pay calculator 2027: monthly salary after tax and insurance",
+   "desc": "Type your monthly or hourly pay and see your take-home pay in Japan in 2027: health insurance, pension, employment insurance, income tax and resident tax. For all 47 prefectures, in 5 languages.",
+   "h1": "Japan take-home pay calculator (2027)",
+   "lead": "How much money do you really get? Type your pay before deductions. The result changes right away.",
+   "mode": "How are you paid?",
+   "mode_month": "Monthly pay",
+   "mode_hour": "Hourly pay",
+   "pay": "Pay before deductions (yen)",
+   "hours": "Working hours in a month",
+   "pref": "Where is your company's insurance?",
+   "dep": "Family you support (tax form)",
+   "work": "Type of company",
+   "work_general": "Most companies",
+   "work_special": "Farming, fishing, construction",
+   "rent_in": "Rent or dormitory fee taken from pay (yen)",
+   "insured": "My company pays into health insurance and pension",
+   "care": "I am 40 to 64 years old",
+   "resident_in": "I pay resident tax (usually from June of the 2nd year)",
+   "net": "Take-home pay (about)",
+   "health": "Health insurance",
+   "pension": "Pension",
+   "employment": "Employment insurance",
+   "income": "Income tax",
+   "resident": "Resident tax (rough)",
+   "rent": "Rent or dormitory",
+   "total": "Pay before deductions",
+   "year": "Take-home pay for 12 months",
+   "noscript": "The calculator needs JavaScript. You can still use the examples below.",
+   "privacy": "Your numbers stay on your phone. We do not collect them.",
+   "ex_h": "How much is the take-home pay in Japan? Examples",
+   "ex_lead": "Toyama, under 40, no family to support, company health insurance and pension, no bonus. Pay from January 2027.",
+   "ex_cols": [
+    "Monthly pay",
+    "Insurance and pension",
+    "Income tax",
+    "Take-home, 1st year",
+    "Take-home with resident tax (rough)"
+   ],
+   "faq": [
+    [
+     "What is the take-home pay for ¥220,000 a month?",
+     "In Toyama, about {net} a month in 2027 for a person under 40 with no family to support. About {social} goes to insurance and pension, and {tax} to income tax. When resident tax starts, it is about {net2}."
+    ],
+    [
+     "Why does my pay go down in my second year?",
+     "Resident tax is based on your pay from the year before, so it usually starts in June of your second year. For ¥220,000 a month it is about {res} a month."
+    ],
+    [
+     "Can I get the pension money back?",
+     "Some people who leave Japan can get a lump-sum payment. You must apply within 2 years after you leave. See our pension guide below."
+    ],
+    [
+     "My pay slip is different. Is it wrong?",
+     "Not always. Overtime, commuting money, your health insurance group, rent and union fees change the result. If you do not understand a deduction, ask your company. If it is not solved, call a labor consultation corner."
+    ]
+   ],
+   "note_h": "What does this calculator not include?",
+   "notes": [
+    "This is an estimate, not an official result. Your pay slip is the correct amount.",
+    "Bonuses are not included. Insurance and tax are also taken from bonuses.",
+    "Commuting money is not included. It can make your insurance a little higher.",
+    "Health insurance uses the 2026 rates of Kyokai Kenpo (Japan Health Insurance Association). Rates change in March every year. Other insurance groups have different rates.",
+    "If your company does not pay into insurance and pension, you usually pay National Health Insurance and National Pension yourself."
+   ],
+   "next_h": "What should I read next?",
+   "links": [
+    [
+     "/guides/pay-slip/",
+     "How to read a Japanese pay slip"
+    ],
+    [
+     "/guides/resident-tax/",
+     "Resident tax: why it starts in your 2nd year"
+    ],
+    [
+     "/guides/pension-lump-sum/",
+     "Pension lump-sum when you leave Japan"
+    ],
+    [
+     "/guides/tax-return/",
+     "Tax return: can I get money back?"
+    ],
+    [
+     "/jobs/search/",
+     "Search jobs in Toyama by pay"
+    ]
+   ],
+   "job_link": "How much is the take-home pay?",
+   "hol_chip": "Public holidays 2027"
+  },
+  "ja": {
+   "crumb": "手取り計算",
+   "title": "手取り計算 2027年：外国人のための給料シミュレーション（月給・時給）",
+   "desc": "月給か時給を入れると、2027年の手取りの目安が分かります。健康保険、年金、雇用保険、所得税、住民税を自動で計算。47都道府県・5言語に対応。",
+   "h1": "手取り計算（2027年）",
+   "lead": "実際にもらえるお金はいくら？引かれる前の給料を入れると、すぐに結果が出ます。",
+   "mode": "給料の種類",
+   "mode_month": "月給",
+   "mode_hour": "時給",
+   "pay": "引かれる前の給料（円）",
+   "hours": "1か月に働く時間",
+   "pref": "会社の健康保険の都道府県",
+   "dep": "扶養している家族の数（税の書類）",
+   "work": "会社の種類",
+   "work_general": "一般の会社",
+   "work_special": "農林水産・建設など",
+   "rent_in": "給料から引かれる家賃・寮費（円）",
+   "insured": "会社の健康保険と厚生年金に入っている",
+   "care": "40歳から64歳",
+   "resident_in": "住民税を払っている（ふつう来日2年目の6月から）",
+   "net": "手取り（目安）",
+   "health": "健康保険",
+   "pension": "厚生年金",
+   "employment": "雇用保険",
+   "income": "所得税",
+   "resident": "住民税（おおよそ）",
+   "rent": "家賃・寮費",
+   "total": "引かれる前の給料",
+   "year": "12か月分の手取り",
+   "noscript": "計算にはJavaScriptが必要です。下の例は、そのまま見られます。",
+   "privacy": "入れた数字は、お使いの端末の中だけで計算します。集めることはありません。",
+   "ex_h": "日本の手取りはいくら？計算の例",
+   "ex_lead": "富山県、40歳未満、扶養家族なし、会社の健康保険と厚生年金に加入、賞与なし。2027年1月からの給料の場合です。",
+   "ex_cols": [
+    "月給",
+    "保険と年金",
+    "所得税",
+    "手取り（1年目）",
+    "住民税も引いた手取り（おおよそ）"
+   ],
+   "faq": [
+    [
+     "月給22万円の手取りはいくら？",
+     "富山県で40歳未満・扶養家族なしの場合、2027年は月に約{net}です。保険と年金で約{social}、所得税で{tax}が引かれます。住民税が始まると、約{net2}になります。"
+    ],
+    [
+     "2年目に手取りが減るのはなぜ？",
+     "住民税は前の年の給料で決まるため、ふつう来日2年目の6月から始まります。月給22万円なら、月に約{res}です。"
+    ],
+    [
+     "年金は戻ってくる？",
+     "日本を出たあとに、脱退一時金を受け取れる人がいます。日本を出てから2年以内に申請します。下の年金のガイドを見てください。"
+    ],
+    [
+     "給与明細と金額が違うのはなぜ？",
+     "残業代、通勤手当、加入している健康保険、家賃、組合費などで変わります。分からない項目は会社に聞きましょう。解決しないときは、労働相談コーナーに相談できます。"
+    ]
+   ],
+   "note_h": "この計算に入っていないものは？",
+   "notes": [
+    "結果は目安です。正しい金額は給与明細で確認してください。",
+    "賞与は入っていません。賞与からも保険料と税が引かれます。",
+    "通勤手当は入っていません。通勤手当があると、保険料が少し高くなることがあります。",
+    "健康保険は、協会けんぽの2026年度の料率で計算しています。料率は毎年3月に変わります。ほかの健康保険組合では料率が違います。",
+    "会社の健康保険と厚生年金に入っていない人は、ふつう国民健康保険と国民年金を自分で払います。"
+   ],
+   "next_h": "次に読むガイドは？",
+   "links": [
+    [
+     "/guides/pay-slip/",
+     "給与明細の見方"
+    ],
+    [
+     "/guides/resident-tax/",
+     "住民税：2年目から始まる理由"
+    ],
+    [
+     "/guides/pension-lump-sum/",
+     "年金の脱退一時金"
+    ],
+    [
+     "/guides/tax-return/",
+     "確定申告：税金は戻る？"
+    ],
+    [
+     "/jobs/search/",
+     "富山の求人を給料で探す"
+    ]
+   ],
+   "job_link": "手取りはいくら？",
+   "hol_chip": "2027年の祝日・連休"
+  },
+  "easy": {
+   "crumb": "てどりの けいさん",
+   "title": "てどりの けいさん 2027ねん：きゅうりょうから いくら ひかれる？",
+   "desc": "きゅうりょうを いれると、ほんとうに もらえる おかね（てどり）が わかります。けんこうほけん、ねんきん、ぜいきんを けいさん します。",
+   "h1": "てどりの けいさん（2027ねん）",
+   "lead": "てどりは、ほんとうに もらえる おかねです。ひかれる まえの きゅうりょうを いれて ください。",
+   "mode": "きゅうりょうの しゅるい",
+   "mode_month": "1かげつの きゅうりょう",
+   "mode_hour": "1じかんの きゅうりょう",
+   "pay": "ひかれる まえの きゅうりょう（えん）",
+   "hours": "1かげつに はたらく じかん",
+   "pref": "かいしゃの ほけんの けん",
+   "dep": "やしなって いる かぞくの かず",
+   "work": "かいしゃの しゅるい",
+   "work_general": "ふつうの かいしゃ",
+   "work_special": "のうぎょう・ぎょぎょう・けんせつ",
+   "rent_in": "きゅうりょうから ひかれる やちん（えん）",
+   "insured": "かいしゃの けんこうほけんと ねんきんに はいって いる",
+   "care": "40さいから 64さい",
+   "resident_in": "じゅうみんぜいを はらって いる（2ねんめの 6がつから）",
+   "net": "てどり（だいたい）",
+   "health": "けんこうほけん",
+   "pension": "ねんきん",
+   "employment": "こようほけん",
+   "income": "しょとくぜい",
+   "resident": "じゅうみんぜい（だいたい）",
+   "rent": "やちん",
+   "total": "ひかれる まえの きゅうりょう",
+   "year": "12かげつの てどり",
+   "noscript": "けいさんには JavaScriptが いります。したの れいは みる ことが できます。",
+   "privacy": "いれた すうじは、あなたの スマホの なかだけで つかいます。わたしたちは あつめません。",
+   "ex_h": "てどりは いくら？ れい",
+   "ex_lead": "とやまけん、40さいより わかい ひと、ひとりの ばあいです。ボーナスは はいって いません。",
+   "ex_cols": [
+    "1かげつの きゅうりょう",
+    "ほけんと ねんきん",
+    "しょとくぜい",
+    "てどり（1ねんめ）",
+    "じゅうみんぜいも ひいた てどり（だいたい）"
+   ],
+   "faq": [
+    [
+     "1かげつ 22まんえんの てどりは いくら？",
+     "とやまけんで ひとりの ばあい、だいたい {net}です。ほけんと ねんきんで {social}、しょとくぜいで {tax} ひかれます。じゅうみんぜいが はじまると、だいたい {net2}です。"
+    ],
+    [
+     "2ねんめに てどりが へるのは なぜ？",
+     "じゅうみんぜいが はじまる からです。ふつう 2ねんめの 6がつから です。22まんえんの ひとは、1かげつに だいたい {res}です。"
+    ],
+    [
+     "ねんきんは もどって くる？",
+     "にほんを でた あとに、おかねを もらえる ひとが います。にほんを でてから 2ねん いないに もうしこみます。したの ねんきんの ガイドを みて ください。"
+    ],
+    [
+     "きゅうよめいさいと ちがうのは なぜ？",
+     "ざんぎょう、かよう おかね、やちんなどで かわります。わからない ときは、かいしゃに きいて ください。"
+    ]
+   ],
+   "note_h": "この けいさんに はいって いない ものは？",
+   "notes": [
+    "だいたいの おかねです。ただしい おかねは、きゅうよめいさいを みて ください。",
+    "ボーナスは はいって いません。",
+    "かよう おかねは はいって いません。",
+    "けんこうほけんは「きょうかいけんぽ」の 2026ねんどの けいさんです。ほかの ほけんは ちがいます。",
+    "かいしゃの ほけんに はいって いない ひとは、ふつう じぶんで こくみん けんこうほけんと こくみん ねんきんを はらいます。"
+   ],
+   "next_h": "つぎに よむ ガイドは？",
+   "links": [
+    [
+     "/guides/pay-slip/",
+     "きゅうよめいさいの みかた"
+    ],
+    [
+     "/guides/resident-tax/",
+     "じゅうみんぜい"
+    ],
+    [
+     "/guides/pension-lump-sum/",
+     "にほんを でる ときの ねんきん"
+    ],
+    [
+     "/guides/tax-return/",
+     "かくていしんこく"
+    ],
+    [
+     "/jobs/search/",
+     "とやまの しごとを さがす"
+    ]
+   ],
+   "job_link": "てどりは いくら？",
+   "hol_chip": "2027ねんの しゅくじつ"
+  },
+  "vi": {
+   "crumb": "Tính lương về tay",
+   "title": "Tính lương về tay ở Nhật 2027: nhập lương, biết ngay tiền thực nhận",
+   "desc": "Nhập lương tháng hoặc lương giờ để biết tiền thực nhận ở Nhật năm 2027: bảo hiểm y tế, nenkin, bảo hiểm việc làm, thuế thu nhập và thuế cư trú. Đủ 47 tỉnh, có tiếng Việt.",
+   "h1": "Tính lương về tay ở Nhật (2027)",
+   "lead": "Mỗi tháng bạn thực nhận bao nhiêu? Nhập lương trước khi trừ, kết quả hiện ra ngay.",
+   "mode": "Cách trả lương",
+   "mode_month": "Lương tháng",
+   "mode_hour": "Lương giờ",
+   "pay": "Lương trước khi trừ (yên)",
+   "hours": "Số giờ làm trong tháng",
+   "pref": "Tỉnh của bảo hiểm công ty",
+   "dep": "Số người phụ thuộc (giấy thuế)",
+   "work": "Loại công ty",
+   "work_general": "Đa số công ty",
+   "work_special": "Nông nghiệp, thủy sản, xây dựng",
+   "rent_in": "Tiền nhà, ký túc xá trừ vào lương (yên)",
+   "insured": "Tôi tham gia bảo hiểm y tế và nenkin của công ty",
+   "care": "Tôi từ 40 đến 64 tuổi",
+   "resident_in": "Tôi đóng thuế cư trú (thường từ tháng 6 năm thứ 2)",
+   "net": "Lương về tay (khoảng)",
+   "health": "Bảo hiểm y tế",
+   "pension": "Nenkin (hưu trí)",
+   "employment": "Bảo hiểm việc làm",
+   "income": "Thuế thu nhập",
+   "resident": "Thuế cư trú (ước tính)",
+   "rent": "Tiền nhà, ký túc xá",
+   "total": "Lương trước khi trừ",
+   "year": "Tiền về tay trong 12 tháng",
+   "noscript": "Công cụ cần JavaScript. Bạn vẫn xem được các ví dụ bên dưới.",
+   "privacy": "Số bạn nhập chỉ được tính trên máy của bạn. Chúng tôi không thu thập.",
+   "ex_h": "Lương về tay ở Nhật là bao nhiêu? Ví dụ",
+   "ex_lead": "Tỉnh Toyama, dưới 40 tuổi, không có người phụ thuộc, có bảo hiểm y tế và nenkin của công ty, không tính thưởng. Lương từ tháng 1/2027.",
+   "ex_cols": [
+    "Lương tháng",
+    "Bảo hiểm và nenkin",
+    "Thuế thu nhập",
+    "Về tay, năm đầu",
+    "Về tay khi có thuế cư trú (ước tính)"
+   ],
+   "faq": [
+    [
+     "Lương 22 man thì về tay bao nhiêu?",
+     "Ở Toyama, người dưới 40 tuổi và không có người phụ thuộc nhận khoảng {net} mỗi tháng trong năm 2027. Bảo hiểm và nenkin khoảng {social}, thuế thu nhập {tax}. Khi bắt đầu đóng thuế cư trú thì còn khoảng {net2}."
+    ],
+    [
+     "Vì sao năm thứ hai lương về tay giảm?",
+     "Thuế cư trú tính theo lương của năm trước, nên thường bắt đầu từ tháng 6 của năm thứ hai. Với lương 220.000 yên, thuế khoảng {res} mỗi tháng."
+    ],
+    [
+     "Tiền nenkin có lấy lại được không?",
+     "Một số người có thể nhận tiền nenkin một lần sau khi rời Nhật. Phải nộp đơn trong vòng 2 năm sau khi rời Nhật. Xem bài về nenkin bên dưới."
+    ],
+    [
+     "Bảng lương của tôi khác kết quả này, có sai không?",
+     "Không hẳn. Làm thêm giờ, tiền đi lại, loại bảo hiểm y tế, tiền nhà và phí công đoàn làm số tiền thay đổi. Nếu không hiểu khoản nào, hãy hỏi công ty. Nếu không giải quyết được, hãy hỏi quầy tư vấn lao động."
+    ]
+   ],
+   "note_h": "Công cụ này không tính những gì?",
+   "notes": [
+    "Đây là số ước tính, không phải kết quả chính thức. Số đúng là số trên bảng lương của bạn.",
+    "Chưa tính tiền thưởng. Tiền thưởng cũng bị trừ bảo hiểm và thuế.",
+    "Chưa tính tiền đi lại. Có tiền đi lại thì bảo hiểm có thể cao hơn một chút.",
+    "Bảo hiểm y tế tính theo mức năm 2026 của Kyokai Kenpo. Mức này thay đổi vào tháng 3 hằng năm. Các loại bảo hiểm khác có mức khác.",
+    "Nếu không tham gia bảo hiểm của công ty, bạn thường tự đóng bảo hiểm y tế quốc dân và nenkin quốc dân."
+   ],
+   "next_h": "Nên đọc gì tiếp theo?",
+   "links": [
+    [
+     "/guides/pay-slip/",
+     "Cách đọc bảng lương Nhật"
+    ],
+    [
+     "/guides/resident-tax/",
+     "Thuế cư trú: vì sao bắt đầu từ năm thứ 2"
+    ],
+    [
+     "/guides/pension-lump-sum/",
+     "Nhận lại tiền nenkin khi rời Nhật"
+    ],
+    [
+     "/guides/tax-return/",
+     "Khai thuế: có được hoàn tiền không?"
+    ],
+    [
+     "/jobs/search/",
+     "Tìm việc ở Toyama theo mức lương"
+    ]
+   ],
+   "job_link": "Về tay bao nhiêu?",
+   "hol_chip": "Lịch nghỉ lễ 2027"
+  },
+  "id": {
+   "crumb": "Kalkulator gaji bersih",
+   "title": "Kalkulator gaji bersih di Jepang 2027: potongan pajak, nenkin, asuransi",
+   "desc": "Masukkan gaji bulanan atau per jam, lalu lihat gaji bersih di Jepang tahun 2027: asuransi kesehatan, nenkin, asuransi kerja, pajak penghasilan, dan pajak penduduk. Untuk 47 prefektur.",
+   "h1": "Kalkulator gaji bersih di Jepang (2027)",
+   "lead": "Berapa uang yang benar-benar Anda terima? Masukkan gaji sebelum potongan. Hasilnya langsung muncul.",
+   "mode": "Jenis gaji",
+   "mode_month": "Gaji bulanan",
+   "mode_hour": "Gaji per jam",
+   "pay": "Gaji sebelum potongan (yen)",
+   "hours": "Jam kerja dalam sebulan",
+   "pref": "Prefektur asuransi perusahaan",
+   "dep": "Jumlah tanggungan (formulir pajak)",
+   "work": "Jenis perusahaan",
+   "work_general": "Kebanyakan perusahaan",
+   "work_special": "Pertanian, perikanan, konstruksi",
+   "rent_in": "Sewa atau asrama yang dipotong dari gaji (yen)",
+   "insured": "Saya ikut asuransi kesehatan dan nenkin perusahaan",
+   "care": "Saya berusia 40 sampai 64 tahun",
+   "resident_in": "Saya membayar pajak penduduk (biasanya mulai Juni tahun ke-2)",
+   "net": "Gaji bersih (sekitar)",
+   "health": "Asuransi kesehatan",
+   "pension": "Nenkin (pensiun)",
+   "employment": "Asuransi kerja",
+   "income": "Pajak penghasilan",
+   "resident": "Pajak penduduk (perkiraan)",
+   "rent": "Sewa atau asrama",
+   "total": "Gaji sebelum potongan",
+   "year": "Gaji bersih 12 bulan",
+   "noscript": "Kalkulator ini perlu JavaScript. Contoh di bawah tetap bisa dilihat.",
+   "privacy": "Angka Anda hanya dihitung di HP Anda. Kami tidak mengumpulkannya.",
+   "ex_h": "Berapa gaji bersih di Jepang? Contoh",
+   "ex_lead": "Toyama, di bawah 40 tahun, tanpa tanggungan, ikut asuransi kesehatan dan nenkin perusahaan, tanpa bonus. Gaji mulai Januari 2027.",
+   "ex_cols": [
+    "Gaji bulanan",
+    "Asuransi dan nenkin",
+    "Pajak penghasilan",
+    "Bersih, tahun ke-1",
+    "Bersih dengan pajak penduduk (perkiraan)"
+   ],
+   "faq": [
+    [
+     "Gaji 220.000 yen, bersihnya berapa?",
+     "Di Toyama, sekitar {net} per bulan pada 2027 untuk orang di bawah 40 tahun tanpa tanggungan. Sekitar {social} untuk asuransi dan nenkin, dan {tax} untuk pajak penghasilan. Setelah pajak penduduk mulai, sekitar {net2}."
+    ],
+    [
+     "Kenapa gaji bersih turun di tahun kedua?",
+     "Pajak penduduk dihitung dari gaji tahun sebelumnya, jadi biasanya mulai Juni tahun kedua. Untuk gaji 220.000 yen, sekitar {res} per bulan."
+    ],
+    [
+     "Apakah uang nenkin bisa kembali?",
+     "Sebagian orang bisa menerima pembayaran sekaligus setelah keluar dari Jepang. Pengajuan harus dalam 2 tahun setelah keluar dari Jepang. Lihat panduan nenkin di bawah."
+    ],
+    [
+     "Slip gaji saya berbeda. Apakah salah?",
+     "Belum tentu. Lembur, uang transportasi, jenis asuransi kesehatan, sewa, dan iuran serikat mengubah hasilnya. Jika ada potongan yang tidak jelas, tanyakan ke perusahaan. Jika tidak selesai, hubungi konter konsultasi ketenagakerjaan."
+    ]
+   ],
+   "note_h": "Apa yang tidak dihitung di sini?",
+   "notes": [
+    "Ini perkiraan, bukan hasil resmi. Jumlah yang benar ada di slip gaji Anda.",
+    "Bonus tidak dihitung. Bonus juga dipotong asuransi dan pajak.",
+    "Uang transportasi tidak dihitung. Uang itu bisa membuat asuransi sedikit lebih tinggi.",
+    "Asuransi kesehatan memakai tarif 2026 dari Kyokai Kenpo. Tarif berubah setiap Maret. Asuransi lain punya tarif berbeda.",
+    "Jika tidak ikut asuransi perusahaan, Anda biasanya membayar sendiri asuransi kesehatan nasional dan nenkin nasional."
+   ],
+   "next_h": "Baca apa selanjutnya?",
+   "links": [
+    [
+     "/guides/pay-slip/",
+     "Cara membaca slip gaji Jepang"
+    ],
+    [
+     "/guides/resident-tax/",
+     "Pajak penduduk: kenapa mulai tahun ke-2"
+    ],
+    [
+     "/guides/pension-lump-sum/",
+     "Uang nenkin saat keluar dari Jepang"
+    ],
+    [
+     "/guides/tax-return/",
+     "Lapor pajak: bisakah uang kembali?"
+    ],
+    [
+     "/jobs/search/",
+     "Cari kerja di Toyama menurut gaji"
+    ]
+   ],
+   "job_link": "Gaji bersihnya berapa?",
+   "hol_chip": "Tanggal merah 2027"
+  }
+ },
+ "sources": [
+  [
+   {
+    "en": "Health insurance rates by prefecture, FY2026 (Japan Health Insurance Association, Japanese)",
+    "ja": "令和8年度の都道府県別の保険料率（協会けんぽ）",
+    "easy": "けんこうほけんの りつ（きょうかいけんぽ）",
+    "vi": "Mức bảo hiểm y tế theo tỉnh, năm 2026 (Kyokai Kenpo, tiếng Nhật)",
+    "id": "Tarif asuransi kesehatan per prefektur 2026 (Kyokai Kenpo, bahasa Jepang)"
+   },
+   "https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html"
+  ],
+  [
+   {
+    "en": "Employees' pension premium table, FY2026 (Japan Pension Service, Japanese)",
+    "ja": "厚生年金保険料額表 令和8年度版（日本年金機構）",
+    "easy": "ねんきんの ひょう（にほん ねんきん きこう）",
+    "vi": "Bảng phí nenkin năm 2026 (Cơ quan Hưu trí Nhật Bản, tiếng Nhật)",
+    "id": "Tabel iuran nenkin 2026 (Japan Pension Service, bahasa Jepang)"
+   },
+   "https://www.nenkin.go.jp/service/kounen/hokenryo/ryogaku/ryogakuhyo/20200825.html"
+  ],
+  [
+   {
+    "en": "Employment insurance rates, FY2026 (Ministry of Health, Labour and Welfare, Japanese PDF)",
+    "ja": "令和8年度 雇用保険料率のご案内（厚生労働省、PDF）",
+    "easy": "こようほけんの りつ（こうせいろうどうしょう）",
+    "vi": "Mức bảo hiểm việc làm năm 2026 (Bộ Y tế, Lao động và Phúc lợi, PDF tiếng Nhật)",
+    "id": "Tarif asuransi kerja 2026 (Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, PDF bahasa Jepang)"
+   },
+   "https://www.mhlw.go.jp/content/001692566.pdf"
+  ],
+  [
+   {
+    "en": "Monthly income tax formula for pay from 2027 (National Tax Agency, Japanese PDF)",
+    "ja": "月額表の甲欄の税額の計算方法 令和9年分以降（国税庁、PDF）",
+    "easy": "しょとくぜいの けいさん（こくぜいちょう）",
+    "vi": "Cách tính thuế thu nhập hằng tháng từ năm 2027 (Cơ quan Thuế Quốc gia, PDF tiếng Nhật)",
+    "id": "Rumus pajak penghasilan bulanan mulai 2027 (National Tax Agency, PDF bahasa Jepang)"
+   },
+   "https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2027/data/denshi_01.pdf"
+  ],
+  [
+   {
+    "en": "Resident tax rates and calculation (Toyama City, Japanese)",
+    "ja": "個人住民税の計算方法と税率（富山市）",
+    "easy": "じゅうみんぜいの けいさん（とやまし）",
+    "vi": "Cách tính và mức thuế cư trú (thành phố Toyama, tiếng Nhật)",
+    "id": "Perhitungan dan tarif pajak penduduk (Kota Toyama, bahasa Jepang)"
+   },
+   "https://www.city.toyama.lg.jp/kurashi/zei/1010208/1003324.html"
+  ]
+ ]
+}

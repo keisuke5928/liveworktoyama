@@ -28,6 +28,8 @@ Loket Kantor Kota Toyama buka pada hari kerja pukul 8.30 sampai 17.15.
 ## Bagaimana jika sakit saat libur?
 Banyak klinik tutup. Dalam keadaan darurat, telepon 119. Lihat panduan "Jika sakit atau terluka" untuk klinik malam dan hari libur di Toyama.
 
+Tanggal merah dan Golden Week: [Hari libur Jepang 2027](/id/guides/public-holidays-in-japan/).
+
 ## 3 kata bahasa Jepang dari artikel ini
 1. 年末年始（ねんまつねんし, nenmatsu nenshi）— libur akhir tahun dan Tahun Baru. 例：年末年始は市役所が休みです。(Kantor kota tutup saat libur akhir tahun.)
 2. 窓口（まどぐち, madoguchi）— loket. 例：窓口は12月28日までです。(Loket buka sampai 28 Desember.)

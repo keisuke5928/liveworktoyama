@@ -28,6 +28,8 @@ Quầy của tòa thị chính Toyama mở ngày thường từ 8:30 đến 17:1
 ## Nếu bị ốm trong dịp nghỉ?
 Nhiều phòng khám nghỉ. Khi khẩn cấp, gọi 119. Xem hướng dẫn "Khi bị ốm hoặc bị thương" để biết phòng khám ngày nghỉ, ban đêm ở Toyama.
 
+Ngày lễ và Tuần lễ Vàng: [Lịch nghỉ lễ Nhật Bản 2027](/vi/guides/public-holidays-in-japan/).
+
 ## 3 từ tiếng Nhật trong bài
 1. 年末年始（ねんまつねんし, nenmatsu nenshi）— kỳ nghỉ cuối năm và năm mới. 例：年末年始は市役所が休みです。(Tòa thị chính nghỉ dịp cuối năm.)
 2. 窓口（まどぐち, madoguchi）— quầy tiếp nhận. 例：窓口は12月28日までです。(Quầy mở đến ngày 28/12.)

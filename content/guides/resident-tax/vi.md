@@ -4,6 +4,8 @@ og_description: Thuế cư trú ở Nhật tính theo lương năm trước và 
 ---
 Thuế cư trú (jūminzei) là thuế nộp cho thành phố hoặc thị trấn nơi bạn sống. Người nước ngoài cũng phải nộp. Nếu còn nợ thuế cư trú, việc gia hạn thời gian lưu trú có thể không được chấp nhận. Khi xét vĩnh trú, cục xuất nhập cảnh cũng xem việc nộp thuế. [Vĩnh trú](/vi/guides/permanent-residence/).
 
+[Tính lương về tay năm 2027](/vi/take-home-pay/) (miễn phí, 5 ngôn ngữ).
+
 ## Ai phải nộp thuế cư trú?
 1. Người sống ở Nhật vào ngày 1 tháng 1 và có lương hoặc thu nhập trong năm trước.
 2. Nộp cho thành phố hoặc thị trấn nơi bạn sống vào ngày 1 tháng 1.
