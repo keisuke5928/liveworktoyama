@@ -2247,7 +2247,8 @@ def build_town(lang, r):
     town_parts = [{"@type": "WebPage", "name": t(lang, "jobs_city_h1", city=city), "url": BASE + f"/{lang}/jobs/{region_slug(r)}/"}]
     town_parts += [{"@type": "Article", "headline": GUIDE_BY_SLUG[s]["lang"][lang]["title"], "url": f"{BASE}/{lang}/guides/{s}/"}
                    for s in TOWN_GUIDES if s in GUIDE_BY_SLUG and lang in GUIDE_BY_SLUG[s]["lang"]]
-    page(lang, path, h1, t(lang, "town_desc", city=city), body, section="towns",
+    title = t(lang, "town_title", city=city, n=len(items)) if items and "town_title" in UI[lang] else h1
+    page(lang, path, title, t(lang, "town_desc", city=city), body, section="towns", og_title=h1,
          alternates=alts(lambda l: town_path(l, r)),
          jsonld=[crumbs_ld(crumbs), collection_ld(h1, path, lang, town_parts)], slim=True, lastmod=last, banner="<!-- map -->")
 
@@ -2754,7 +2755,7 @@ def build_company(c, lang):
     title = t(lang, "emp_page_title", name=name, city=city, jobs="・".join(names) if names else cat)
     desc = about + " " + t(lang, "emp_page_desc", n=len(c["jobs"]), jobs="、".join(short_job_names(c["jobs"], 5)) or cat)
     page(lang, path, title, desc, body, section="jobs",
-         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), jsonld=ld, lastmod=max(j["checked"] for j in c["jobs"]))
+         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), xdefault=f"/ja/employers/{c['slug']}/", jsonld=ld, lastmod=max(j["checked"] for j in c["jobs"]))
 
 
 def city_jobs_href(lang, region):
@@ -2867,7 +2868,7 @@ def build_company_closed(c, lang):
                       "addressLocality": t("en", "region_" + region)}}]
     page(lang, path, t(lang, "emp_page_title_closed", name=name, city=city),
          t(lang, "emp_page_desc_closed", name=name, city=city), body, section="jobs",
-         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), jsonld=ld, lastmod=last)
+         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), xdefault=f"/ja/employers/{c['slug']}/", jsonld=ld, lastmod=last)
 
 
 def build_students(lang):
