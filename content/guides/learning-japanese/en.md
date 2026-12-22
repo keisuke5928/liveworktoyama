@@ -29,6 +29,8 @@ TIC also ran classes in Kurobe (until November 15) and Nanto (until September 27
 1. Choose by day and place first. A class you can go to every week is the best class.
 2. If you work shifts, an online class or the free website may be easier.
 3. Ask your company or school. Some help with Japanese study.
+
+Taking the JLPT: [results and how to apply](/en/guides/jlpt-in-japan/).
 +++ links
 - [Japanese classes in Toyama Prefecture (Toyama International Center, Japanese)](https://www.tic-toyama.or.jp/life/school.html)
 - [TIC Japanese Class 2026 autumn and winter (Toyama International Center)](https://www.tic-toyama.or.jp/topics/Japanese%20Language%20Class%20Toyama.html)

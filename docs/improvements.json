@@ -328,5 +328,28 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-23-6",
+  "date": "2026-12-23",
+  "kind": "content",
+  "title": "JLPTの結果発表と申し込み方法のガイド（5言語）",
+  "why": "12月の試験の結果発表（1月下旬）の前に検索が増える。公式の案内は日本語中心で、2027年の日程はまだ出ていない",
+  "pages": [
+   "/en/guides/jlpt-in-japan/ /easy/guides/jlpt-in-japan/ /ja/guides/jlpt-in-japan/ /vi/guides/jlpt-in-japan/ /id/guides/jlpt-in-japan/"
+  ],
+  "metric": "search",
+  "undo": "content/guides/jlpt-in-japan を消し、日本語教室ガイドのリンクを外す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
  }
 ]

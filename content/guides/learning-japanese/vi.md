@@ -29,6 +29,8 @@ Năm nay TIC cũng có lớp ở Kurobe (đến 15/11) và Nanto (đến 27/9). 
 1. Trước tiên hãy chọn theo ngày và địa điểm. Lớp bạn đi được mỗi tuần là lớp tốt nhất.
 2. Nếu làm theo ca, lớp trực tuyến hoặc trang web miễn phí có thể tiện hơn.
 3. Hãy hỏi công ty hoặc trường. Một số nơi hỗ trợ học tiếng Nhật.
+
+Thi JLPT: [kết quả và cách đăng ký](/vi/guides/jlpt-in-japan/).
 +++ links
 - [Lớp tiếng Nhật trong tỉnh Toyama (Trung tâm Quốc tế Toyama, tiếng Nhật)](https://www.tic-toyama.or.jp/life/school.html)
 - [Lớp tiếng Nhật TIC mùa thu, đông 2026 (Trung tâm Quốc tế Toyama)](https://www.tic-toyama.or.jp/topics/Japanese%20Language%20Class%20Toyama.html)
