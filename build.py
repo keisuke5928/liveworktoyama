@@ -2879,11 +2879,13 @@ def build_ja_page(name, section):
     qa = faq_pairs_from_html(body)
     if qa:
         ld.append(faq_ld(qa))
-    if name in ("about", "business"):
+    if name in ("about", "business", "partners"):
         ld.append({"@context": "https://schema.org", **org_ld()})
     if name == "business":
         ld.append(business_webpage_ld(meta))
         ld.append(business_service_ld())
+    if name == "partners":
+        ld.append(partners_webpage_ld(meta))
     body = body.replace("<!--CRUMBS-->", crumbs_html(crumbs, "ja"))
     if "<!--COLUMNS-->" in body:
         body = body.replace("<!--COLUMNS-->", biz_column_groups_html(compact=True) if BIZ_COLUMNS else "")
@@ -2899,8 +2901,8 @@ def build_ja_page(name, section):
 
 BIZ_TOPICS = (
     ("hire", "採用前・求人準備", "求人票、届出、在留カード、在留期間の更新、留学生の時間など", "column_topic_hire"),
-    ("onboard", "受け入れ準備", "住まい、市役所、銀行、生活の立ち上げ", "column_topic_onboard"),
-    ("retain", "定着・現場の多言語化", "入社初月、残業、やさしい日本語、安全の伝え方", "column_topic_retain"),
+    ("onboard", "受け入れ準備", "住まい、社宅・賃貸の手配、市役所、銀行、生活の立ち上げ", "column_topic_onboard"),
+    ("retain", "定着・現場の多言語化", "入社初月、残業、やさしい日本語、安全の伝え方、退職・帰国の手続き", "column_topic_retain"),
     ("pr", "店舗・サービスのPR", "多言語メニュー、店頭案内、広告・特典の掲載、紹介キット、配布用カード", "column_topic_pr"),
 )
 
@@ -2940,6 +2942,20 @@ def business_webpage_ld(meta):
         "name": meta["title"],
         "description": meta["description"],
         "url": BASE + "/business/",
+        "inLanguage": "ja",
+        "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"},
+        "about": {"@id": BASE + "/#org"},
+        "publisher": {"@id": BASE + "/#org"},
+    }
+
+
+def partners_webpage_ld(meta):
+    return {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": meta["title"],
+        "description": meta["description"],
+        "url": BASE + "/partners/",
         "inLanguage": "ja",
         "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"},
         "about": {"@id": BASE + "/#org"},
@@ -3128,7 +3144,7 @@ def build_business_column():
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "企業向けコラム：富山の外国人採用",
-        "description": "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、定着フォロー、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+        "description": "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
         "url": BASE + "/business/column/",
         "inLanguage": "ja",
         "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"},
@@ -3138,7 +3154,7 @@ def build_business_column():
             for meta, path in items
         ],
     }
-    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、定着フォロー、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
          body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs), collection, item_list], slim=True, alternates={"ja": "/business/column/"},
          og_image=og_for("ja", "column"))
 

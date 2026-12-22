@@ -41,7 +41,9 @@ pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/busine
   '/business/column/2026-12-21-job-posting-for-foreign-workers/',
   '/business/column/2026-12-21-easy-japanese-safety-instructions/',
   '/business/column/2026-12-22-residence-renewal-change-company-docs/',
-  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/');
+  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
+  '/business/column/2026-12-22-company-housing-rental-management-toyama/',
+  '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/');
 for (const l of LANGS) {
   pages.push(`/${l}/perks/`, `/${l}/help/`, `/${l}/help/sick/`);
 }
@@ -1077,6 +1079,8 @@ try {
       !await keyboardPage.locator('a[href="/business/column/2026-12-21-job-posting-for-foreign-workers/"]').first().isVisible() ||
       !await keyboardPage.locator('a[href="/business/column/2026-12-21-easy-japanese-safety-instructions/"]').first().isVisible() ||
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-22-residence-renewal-change-company-docs/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-onboard a[href="/business/column/2026-12-22-company-housing-rental-management-toyama/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/column/2026-12-22-multilingual-menu-pop-google-maps/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/#ads-perks"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/ja/perks/"]').isVisible() ||
@@ -1093,6 +1097,8 @@ try {
   if (!await keyboardPage.locator('#biz-columns').isVisible() ||
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-21-job-posting-for-foreign-workers/"]').isVisible() ||
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-22-residence-renewal-change-company-docs/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-onboard a[href="/business/column/2026-12-22-company-housing-rental-management-toyama/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/column/2026-12-22-multilingual-menu-pop-google-maps/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/#ads-perks"]').isVisible() ||
       !await keyboardPage.locator('a[data-cta="biz_columns_hearing"]').isVisible()) {
