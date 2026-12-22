@@ -1,7 +1,7 @@
 title: How do I apply for nursery school and enroll my child in elementary school in Toyama?
 description: Nursery (hoikuen) applications for April 2027 in Toyama City and Takaoka, free childcare for ages 3 to 5, and how foreign children enter public elementary or junior high school. Official counters and phones.
 ---
-April is the start of the school year in Japan. Nursery places and school enrollment both need a city-office step. Child allowance is a separate guide: [Child allowance](/en/guides/child-allowance/). Pregnancy and birth papers: [Pregnancy and birth](/en/guides/pregnancy-and-birth/).
+April is the start of the school year in Japan. Nursery places and school enrollment both need a city-office step. Child allowance is a separate guide: [Child allowance](/en/guides/child-allowance/). Pregnancy and birth papers: [Pregnancy and birth](/en/guides/pregnancy-and-birth/). If a child is coming from overseas to live with you, see [Bringing family to Japan](/en/guides/bringing-family-to-japan/).
 
 ## Who is this for, and what should I do first?
 1. Who this is for: parents of a child who needs a nursery place, or who will start elementary or junior high school, in Toyama. First: call the childcare or school office of the city where you live. Dates are different in each city.

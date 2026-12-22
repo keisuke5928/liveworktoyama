@@ -38,6 +38,10 @@ description: What to do if you get sick or injured in Toyama: calling an ambulan
 2. If you need an interpreter, the Toyama Foreign Resident Support Center can help by phone on weekdays (076-441-6330), including three-way calls with the hospital.
 3. Medicine: show your prescription at a pharmacy. Tell the pharmacist about allergies and other medicine you take.
 4. Pregnant or just had a baby? See [Pregnancy and birth](/en/guides/pregnancy-and-birth/).
+
+## Where do I go for a toothache or medicine?
+1. For a dentist, holiday dental care, a pharmacy, or drugstore medicine, see [Dentist and pharmacy in Toyama](/en/guides/dentist-and-pharmacy/).
+2. Toyama City night clinics do not list dentistry. On Sundays and holidays, use the prefectural dental center or an on-duty dentist.
 +++ links
 - [Toyama City Medical Association Emergency Center (hours)](https://www.toyamashi-med.or.jp/emergency/)
 - [Takaoka City Emergency Medical Center (hours)](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/3/1/2875.html)
@@ -45,3 +49,4 @@ description: What to do if you get sick or injured in Toyama: calling an ambulan
 - [Emergency medical phone advice #7119 (Imizu City, about the Toyama Prefecture service)](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=49563)
 - [Medical Information Net, Toyama (search by language, night and holiday clinics)](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
 - [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Holiday dental care (Toyama Prefectural Dental Health Center, Japanese)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)

@@ -1,7 +1,7 @@
 title: Bagaimana cara daftar penitipan anak dan masuk SD di Toyama?
 description: Pendaftaran penitipan anak April 2027 di Kota Toyama dan Takaoka, biaya penitipan gratis untuk usia 3–5 tahun, dan cara anak asing masuk SD atau SMP negeri.
 ---
-Tahun ajaran di Jepang dimulai April. Penitipan anak dan sekolah sama-sama perlu urusan di kantor kota. Tunjangan anak ada di panduan terpisah: [Tunjangan anak](/id/guides/child-allowance/). Surat saat hamil dan melahirkan: [Kehamilan dan kelahiran](/id/guides/pregnancy-and-birth/).
+Tahun ajaran di Jepang dimulai April. Penitipan anak dan sekolah sama-sama perlu urusan di kantor kota. Tunjangan anak ada di panduan terpisah: [Tunjangan anak](/id/guides/child-allowance/). Surat saat hamil dan melahirkan: [Kehamilan dan kelahiran](/id/guides/pregnancy-and-birth/). Jika anak datang dari luar negeri untuk tinggal bersama, lihat [Membawa keluarga ke Jepang](/id/guides/bringing-family-to-japan/).
 
 ## Untuk siapa, dan langkah pertama?
 1. Untuk siapa: orang tua yang butuh tempat penitipan, atau anak yang akan masuk SD atau SMP di Toyama. Langkah pertama: telepon bagian penitipan atau dewan pendidikan kota tempat Anda tinggal. Batas waktu berbeda tiap kota.

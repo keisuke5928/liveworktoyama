@@ -28,6 +28,7 @@ If you are pregnant, or a baby was just born, several offices need a notice. Dea
 3. Apply at the regional immigration office for your address. In Toyama that is the Nagoya Regional Immigration Bureau Toyama Branch. Information Center: 0570-013904.
 4. If both parents are foreign nationals, also register the birth with your embassy or consulate and get the child's passport. Ask the embassy which papers it needs.
 5. For your own case, ask immigration or a gyoseishoshi. This site does not decide visa cases.
+6. If a spouse or child will come from overseas later, see [Bringing family to Japan](/en/guides/bringing-family-to-japan/).
 
 ## How much is the childbirth lump-sum?
 1. If you are in Japan's public health insurance at the time of birth, the insurer pays a lump-sum, in principle 500,000 yen per child. If the birth is not covered by the obstetric compensation system, it is 488,000 yen.
