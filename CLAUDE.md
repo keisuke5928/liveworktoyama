@@ -217,6 +217,11 @@
 16. GA4 のイベント：help_view（困ったときページの閲覧）、share（シェアボタン。method）、lang_switch、card_download、job_detail_click、cta_click、apply_click。Cookie と計測の説明は About の「個人情報・Cookie・アクセス解析」
 17. AI検索への対策（AIO、2026-12-19 オーナー指示「aioさらに力をいれて」）：build.py の最後に tools/md_export.py が、ガイド・困ったとき・ニュース・留学生・/my/ の各ページの横に Markdown 版（index.md）を作り、HTML に `<link rel="alternate" type="text/markdown">` を入れる。llms.txt には困ったときの7ページ、主な電話番号（content/help/phones.json）、富山県の外国人住民の数字（県の公式、出典つき）、他の言語の入口、市町村の求人、llms-full.txt（英語の全文）を載せる。県の数字は新しい年の発表（毎年2月ごろ）が出たら build.py の build_llms とあわせて /business/ の数字も直す。AI からの訪問は metrics の ai_assistant_sources（chatgpt・perplexity など）で週次に見る
 
+18. 毎年使える検索向けのページ（2026-12-22 オーナー指示「アクセス数が多い他のサイトを参考にして、アクセス数を増やすための取り組みを行なって」）。読者の多い外国人向けサイトに多い「毎年更新する一覧」と「計算ツール」を取り入れた
+   1. 手取り計算（/<言語>/take-home-pay/）：原稿と料率は content/paycalc.json、ページは tools/paycalc.py、画面の計算は static/assets/paycalc.js。両方の計算が同じことと国税庁の例を `node tools/paycalc_test.mjs` で確かめる。入力した数字は集めない（GA4 には「使った」ことだけ cta_click の paycalc_use で送る）。求人の「手取りはいくら？」からも開く
+   2. 料率の更新：健康保険と子ども・子育て支援金は毎年3月分から（協会けんぽ、2月ごろ発表）、雇用保険は4月から（厚労省）、所得税は1月から（国税庁の電算機計算の特例）、住民税の控除は6月から（市の公式）。更新したら checked と題名の年も直す
+   3. 祝日ガイド（public-holidays-in-japan）：URL は毎年同じ。2月ごろ内閣府が次の年の祝日を発表したら、tools/make_calendar.py の HOLIDAYS に足して .ics を作り、5言語の本文を直す
+
 ## 12. データにもとづく自動改善（2026-11-26 オーナー指示：運営をなるべく自動化する）
 
 1. データの集め方

@@ -3,6 +3,8 @@ description: Cách đọc phiếu lương ở Nhật (kyuyo meisaisho): lương 
 ---
 Phiếu lương (kyuyo meisaisho) cho biết bạn được trả bao nhiêu và bị trừ những khoản gì. Hãy giữ lại tất cả phiếu lương.
 
+[Tính lương về tay năm 2027](/vi/take-home-pay/) (miễn phí, 5 ngôn ngữ).
+
 ## Phần tiền được nhận (shikyu) gồm những gì?
 1. Kihonkyu: lương cơ bản.
 2. Zangyo teate: tiền làm thêm giờ. Làm thêm giờ được trả cao hơn lương thường ít nhất 25%.

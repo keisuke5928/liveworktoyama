@@ -1420,5 +1420,32 @@
       "kerja minimarket",
       "kerja supermarket"
     ]
+  },
+  "public-holidays-in-japan": {
+    "en": [
+      "Japan holidays 2027",
+      "Golden Week 2027",
+      "long weekends Japan"
+    ],
+    "easy": [
+      "しゅくじつ",
+      "ゴールデンウィーク",
+      "れんきゅう"
+    ],
+    "ja": [
+      "祝日 2027",
+      "ゴールデンウィーク 2027",
+      "3連休"
+    ],
+    "vi": [
+      "lịch nghỉ Nhật 2027",
+      "Tuần lễ Vàng",
+      "ngày lễ Nhật"
+    ],
+    "id": [
+      "libur Jepang 2027",
+      "tanggal merah Jepang",
+      "Golden Week"
+    ]
   }
 }

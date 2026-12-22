@@ -25,6 +25,9 @@ from pathlib import Path
 from urllib.parse import quote, urlsplit
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
+import paycalc  # noqa: E402  take-home pay calculator
+
 ROOT = Path(__file__).resolve().parent
 C = ROOT / "content"
 OUT = ROOT / "_site"
@@ -329,6 +332,7 @@ def news_card_image(n, home=False):
 GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>'
 CSS_V = hashlib.md5((ROOT / "static/assets/style.css").read_bytes()).hexdigest()[:8]
 JS_V = hashlib.md5((ROOT / "static/assets/site.js").read_bytes() + (ROOT / "static/assets/jobsearch.js").read_bytes()).hexdigest()[:8]
+PAY_V = hashlib.md5((ROOT / "static/assets/paycalc.js").read_bytes()).hexdigest()[:8]
 CONTENT_SEARCH_V = hashlib.md5((ROOT / "static/assets/contentsearch.js").read_bytes()).hexdigest()[:8]
 SEARCH_ALIASES = json.loads((C / "search-aliases.json").read_text(encoding="utf-8"))
 HELP_FIRST_STEPS = json.loads((C / "help-first-steps.json").read_text(encoding="utf-8"))
@@ -996,6 +1000,10 @@ def now_guide_chips(lang, cta_prefix):
         chips.append(
             f'<a class="chip" href="/{lang}/guides/{slug}/" data-cta="{cta_prefix}{slug.replace("-", "_")}">{esc(label)}</a>'
         )
+    x = paycalc.D["text"][lang]
+    chips.append(f'<a class="chip" href="/{lang}/take-home-pay/" data-cta="{cta_prefix}take_home_pay">{esc(x["crumb"])}</a>')
+    if "public-holidays-in-japan" in GUIDE_BY_SLUG:
+        chips.append(f'<a class="chip" href="/{lang}/guides/public-holidays-in-japan/" data-cta="{cta_prefix}public_holidays">{esc(x["hol_chip"])}</a>')
     if not chips:
         return ""
     return (f'<div class="now-guides"><p class="now-lead"><b>{esc(t(lang, "now_h"))}</b> {esc(t(lang, "now_lead"))}</p>'
@@ -1091,7 +1099,8 @@ def build_home(lang):
         d = g["lang"].get(lang) or g["lang"]["en"]
         tiles += f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/" data-cta="home_guide"><b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><div class="ggrid">{tiles}</div>'
-                        f'<div class="btns home-actions"><a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
+                        f'<div class="btns home-actions"><a class="btn sm" href="/{lang}/take-home-pay/" data-cta="home_paycalc">{esc(paycalc.D["text"][lang]["h1"])}</a>'
+                        f'<a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
     # 7. Contact card (PDF) for people and for companies; 8. follow and updates
     pdf, biz_pdf = card_pdf(lang), card_pdf("business-ja")
     card_html = ""
@@ -1328,7 +1337,8 @@ def build_guides_list(lang):
     body = band(f'<h1>{esc(t(lang, "guides_h1"))}</h1><p class="lead">{esc(t(lang, "guides_lead"))}</p>'
                 f'{lang_chips(lang, lambda l: f"/{l}/guides/", "guides_lang_")}'
                 f'{now_guide_chips(lang, "guides_now_")}{navigation}'
-                f'<div class="btns"><a class="btn sm ghost" href="/{lang}/search/?type=guides" data-cta="guides_search">{esc(t(lang, "content_search_guides"))}</a></div>')
+                f'<div class="btns"><a class="btn sm" href="/{lang}/take-home-pay/" data-cta="guides_paycalc">{esc(paycalc.D["text"][lang]["h1"])}</a>'
+                f'<a class="btn sm ghost" href="/{lang}/search/?type=guides" data-cta="guides_search">{esc(t(lang, "content_search_guides"))}</a></div>')
     for key, cards in topics.items():
         body += "\n" + band(
             f'<section class="guide-topic" aria-labelledby="topic-{key}">'
@@ -1850,7 +1860,7 @@ def job_card(j, lang):
     paid = f'<span class="sample">{esc(t(lang, "job_paid"))}</span>' if j.get("paid") else ""
     rows = [
         (t(lang, "job_employer"), (f'<a href="/{lang}/employers/{j["employer_id"]}/">{esc(pick(j["employer"], lang))}</a>' if j.get("employer_id") in EMP_BY_SLUG else esc(pick(j["employer"], lang)))),
-        (t(lang, "job_pay"), esc(pick(j["pay_text"], lang) if j.get("pay_text") else job_pay(j, lang))),
+        (t(lang, "job_pay"), esc(pick(j["pay_text"], lang) if j.get("pay_text") else job_pay(j, lang)) + paycalc.job_link(j, lang, esc)),
     ]
     if j.get("hours"):
         rows.append((t(lang, "job_hours"), esc(pick(j["hours"], lang))))
@@ -3360,6 +3370,7 @@ def build_llms():
         f"- [Life guides]({BASE}/en/guides/): daily life and work in Toyama",
         f"- [Burmese / မြန်မာ]({BASE}/my/): one page in Burmese: emergency numbers, phone help in Burmese, job-change rules, winter safety",
         f"- [Job listings]({BASE}/en/jobs/): how job listings work",
+        f"- [Japan take-home pay calculator 2027]({BASE}/en/take-home-pay/): monthly or hourly pay after health insurance, pension, employment insurance, income tax and resident tax, for all 47 prefectures; also in Easy Japanese, Japanese, Vietnamese and Indonesian",
         f"- [International students]({BASE}/en/students/): part-time work rules (28 hours a week, 8 hours a day in long holidays)",
         "",
         "## Life guides (English)",
@@ -3472,6 +3483,7 @@ def main():
                 build_company_closed(c, lang)
         build_students(lang)
         build_perks(lang)
+        paycalc.build(globals(), lang)
         if HELP:
             build_help_hub(lang)
             for h in HELP:

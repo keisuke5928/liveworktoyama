@@ -3,6 +3,8 @@ description: Về nước một thời gian ngắn? Cách dùng "giấy phép t�
 ---
 Nhiều người về nước dịp năm mới. Nếu bạn sống ở Nhật và có thẻ cư trú, thường bạn có thể quay lại mà không cần xin giấy phép mới. Nhưng một sai sót nhỏ ở sân bay có thể làm bạn mất tư cách lưu trú. Hãy kiểm tra trước khi đi.
 
+Ngày lễ và Tuần lễ Vàng: [Lịch nghỉ lễ Nhật Bản 2027](/vi/guides/public-holidays-in-japan/).
+
 ## Về nước có cần xin giấy phép không?
 1. Nếu bạn quay lại trong vòng 1 năm kể từ ngày xuất cảnh, thường không cần xin giấy phép. Đây là "giấy phép tái nhập cảnh đặc biệt" (minashi sainyūkoku).
 2. Nếu thời hạn lưu trú của bạn hết trước 1 năm kể từ ngày xuất cảnh, bạn phải quay lại trước khi thời hạn lưu trú hết.

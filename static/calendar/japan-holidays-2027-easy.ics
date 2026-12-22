@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Live & Work Toyama//Japan holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:にほんの しゅくじつ 2027
+BEGIN:VEVENT
+UID:20270101-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:がんじつ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:せいじんの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:けんこく きねんの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270223-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:てんのう たんじょうび
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:しゅんぶんの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:ふりかえ きゅうじつ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270429-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:しょうわの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270503-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:けんぽう きねんび
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270504-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:みどりの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270505-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:こどもの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270719-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:うみの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270811-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:やまの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270920-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:けいろうの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270923-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:しゅうぶんの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:スポーツの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271103-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:ぶんかの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-jp-holiday@liveworktoyama.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:きんろう かんしゃの ひ
+TRANSP:TRANSPARENT
+URL:https://liveworktoyama.com/easy/guides/public-holidays-in-japan/
+END:VEVENT
+END:VCALENDAR

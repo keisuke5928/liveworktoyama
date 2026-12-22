@@ -555,3 +555,23 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 #topic-hire,#topic-onboard,#topic-retain,#topic-pr,#biz-columns{scroll-margin-top:96px}
 #biz-columns{margin-top:28px}
 @media(min-width:821px){.col-topics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* take-home pay calculator */
+.paycalc[hidden],.paycalc .hours[hidden]{display:none}
+.paycalc{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));align-items:end}
+.paycalc input[type=number],.paycalc select{font:inherit;font-size:16px;font-weight:400;width:100%;min-width:0;min-height:48px;padding:0 12px;border:1px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink)}
+.paycalc .chks{grid-column:1/-1;display:grid;gap:2px}
+.paycalc .chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:400}
+.paycalc .chk input{width:22px;height:22px;flex:none}
+.payout{margin-top:14px}
+.prow{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-top:1px solid var(--line)}
+.prow span+span{white-space:nowrap}
+.prow.net{border-top:0;align-items:baseline;font-weight:700;font-size:18px}
+.prow>span:first-child{min-width:0}
+.prow.net strong{font-size:clamp(26px,7.5vw,32px);line-height:1.2;white-space:nowrap;flex:none;letter-spacing:0}
+.tscroll{overflow-x:auto}
+.paytable{border-collapse:collapse;width:100%;font-size:15px}
+.paytable th,.paytable td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+.paytable th:first-child{text-align:left}
+.paytable thead th{font-size:13px;vertical-align:bottom}
+.thp{display:flex;align-items:center;min-height:44px;font-size:14px}

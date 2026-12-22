@@ -4,6 +4,8 @@ og_description: Tết Nguyên đán 2027 là thứ Bảy ngày 6/2.
 ---
 Tết là năm mới âm lịch của Việt Nam. Năm 2027, nhiều người ở Toyama muốn nghỉ hoặc về nước. Bài này nói về ngày, việc làm và ở lại Toyama. Thủ tục sân bay khi xuất cảnh và tái nhập cảnh, xem "[Về nước dịp năm mới](/vi/guides/visiting-home/)".
 
+Ngày lễ và Tuần lễ Vàng: [Lịch nghỉ lễ Nhật Bản 2027](/vi/guides/public-holidays-in-japan/).
+
 ## Dành cho ai, việc làm trước là gì?
 1. Dành cho: người Việt sống ở Toyama, và người làm cùng, cần lên kế hoạch Tết 2027. Việc làm trước: xem hạn hộ chiếu và số ngày phép còn lại, rồi nói với công ty sớm.
 2. Ở Việt Nam, Tết là ngày nghỉ. Ở Nhật, ngày 6/2/2027 là thứ Bảy bình thường. Công ty không bắt buộc phải đóng cửa.

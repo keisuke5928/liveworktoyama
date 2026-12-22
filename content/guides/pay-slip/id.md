@@ -3,6 +3,8 @@ description: UMR Toyama 2026 adalah 1.119 yen per jam sejak 1 Oktober 2026. Cara
 ---
 Slip gaji (kyuyo meisaisho) menunjukkan berapa yang Anda dapat dan apa saja yang dipotong. Simpan semua slip gaji.
 
+[Hitung gaji bersih Anda tahun 2027](/id/take-home-pay/) (gratis, 5 bahasa).
+
 ## Apa saja yang saya terima (shikyu)?
 1. Kihonkyu: gaji pokok.
 2. Zangyo teate: upah lembur. Lembur dibayar setidaknya 25% lebih tinggi dari upah biasa.

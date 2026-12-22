@@ -4,6 +4,8 @@ og_description: Sebagian besar karyawan di Jepang tidak perlu lapor pajak sendir
 ---
 Sebagian besar orang yang bekerja di satu perusahaan tidak perlu lapor pajak sendiri (kakutei shinkoku). Perusahaan sudah menyelesaikan pajak penghasilan lewat penyesuaian akhir tahun (nenmatsu chōsei). Tetapi ada orang yang wajib lapor, dan ada yang bisa mendapat pengembalian pajak kalau lapor.
 
+[Hitung gaji bersih Anda tahun 2027](/id/take-home-pay/) (gratis, 5 bahasa).
+
 ## Kapan lapor pajak untuk penghasilan tahun 2026?
 1. 16 Februari (Selasa) sampai 15 Maret (Senin) 2027.
 2. Kalau hanya ingin pengembalian pajak, bisa lapor mulai 1 Januari 2027. Bisa dilakukan selama 5 tahun.

@@ -29,6 +29,8 @@ Toyama City Office counters are open on weekdays from 8:30 to 17:15.
 ## What if I get sick during the holidays?
 Many clinics are closed. In an emergency, call 119. For night and holiday clinics in Toyama, see our guide "If you get sick or hurt".
 
+Dates of public holidays and Golden Week: [Japan public holidays 2027](/en/guides/public-holidays-in-japan/).
+
 ## 3 Japanese words from this article
 1. 年末年始（ねんまつねんし, nenmatsu nenshi）— the year-end and New Year holidays. 例：年末年始は市役所が休みです。(The city office is closed during the New Year holidays.)
 2. 窓口（まどぐち, madoguchi）— counter (at an office or bank). 例：窓口は12月28日までです。(The counter is open until December 28.)

@@ -3,6 +3,8 @@ description: Phần lớn người đi làm ở Nhật không cần tự khai th
 ---
 Phần lớn người làm cho một công ty không cần tự khai thuế (kakutei shinkoku). Công ty đã tính xong thuế thu nhập qua điều chỉnh cuối năm (nenmatsu chōsei). Nhưng có người bắt buộc phải khai, và có người khai thì được hoàn thuế.
 
+[Tính lương về tay năm 2027](/vi/take-home-pay/) (miễn phí, 5 ngôn ngữ).
+
 ## Khai thuế cho thu nhập năm 2026 vào khi nào?
 1. Từ 16/2 (thứ Ba) đến 15/3 (thứ Hai) năm 2027.
 2. Nếu chỉ muốn được hoàn thuế, có thể nộp từ 1/1/2027. Có thể nộp trong 5 năm.

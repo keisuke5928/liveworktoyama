@@ -3,6 +3,8 @@ description: Basic Japanese work rules for foreign workers: working hours, break
 ---
 Japanese labor law protects every worker, including foreign workers, part-time workers and dispatched workers. These are the basic rules.
 
+[Calculate your take-home pay for 2027](/en/take-home-pay/) (free, 5 languages).
+
 ## How long can I be asked to work?
 1. The legal limit is 8 hours a day and 40 hours a week.
 2. If you work more than 6 hours in a day, you get a break of at least 45 minutes. More than 8 hours: at least 60 minutes.

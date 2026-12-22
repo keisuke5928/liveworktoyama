@@ -45,7 +45,7 @@ pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/busine
   '/business/column/2026-12-22-company-housing-rental-management-toyama/',
   '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/');
 for (const l of LANGS) {
-  pages.push(`/${l}/perks/`, `/${l}/help/`, `/${l}/help/sick/`);
+  pages.push(`/${l}/perks/`, `/${l}/help/`, `/${l}/help/sick/`, `/${l}/take-home-pay/`);
 }
 
 const problems = [];
