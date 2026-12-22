@@ -39,6 +39,7 @@ og_description: What to do if you get sick or injured in Toyama: calling an ambu
 2. If you need an interpreter, the Toyama Foreign Resident Support Center can help by phone on weekdays (076-441-6330), including three-way calls with the hospital.
 3. Medicine: show your prescription at a pharmacy. Tell the pharmacist about allergies and other medicine you take.
 4. Pregnant or just had a baby? See [Pregnancy and birth](/en/guides/pregnancy-and-birth/).
+5. Checkups and vaccines: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/). Insurance if your company does not cover you: [National Health Insurance](/en/guides/national-health-insurance/).
 
 ## Where do I go for a toothache or medicine?
 1. For a dentist, holiday dental care, a pharmacy, or drugstore medicine, see [Dentist and pharmacy in Toyama](/en/guides/dentist-and-pharmacy/).

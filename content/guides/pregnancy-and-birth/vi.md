@@ -40,6 +40,7 @@ Khi mang thai hoặc vừa sinh, cần báo cho vài cơ quan. Hạn rất ngắ
 ## Trợ cấp nuôi con và nhà trẻ?
 1. Xin trợ cấp nuôi con trong 15 ngày kể từ ngày sau ngày sinh. Xem [Trợ cấp nuôi con](/vi/guides/child-allowance/).
 2. Nếu cần chỗ nhà trẻ, xem [Nhà trẻ và trường học](/vi/guides/nursery-and-school/). Chỗ tháng 4 có hạn của thành phố.
+3. Tiêm chủng cho trẻ: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/). Bảo hiểm Y tế Quốc dân: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
 
 ## Hỏi ở đâu tại Toyama?
 1. Khai thai và sổ: Phòng Sức khỏe trẻ em TP. Toyama, 076-443-2248, hoặc Trung tâm Y tế và Phúc lợi.

@@ -9,7 +9,7 @@ After you leave a job, several steps have deadlines. Check them in this order, w
 1. Send a "notification of the organization you belong to (contracting organization)" to immigration. This is for Specified Skilled Workers, Engineer/Specialist in Humanities/International Services, and similar statuses. You can do it online. When you sign with a new company, notify again within 14 days.
 2. If you do not start a new job right away, change your health insurance. Join National Health Insurance at your city office (within 14 days), or keep your old company's health insurance by "voluntary continuation" (apply within 20 days from the day after you leave).
 3. Change your pension too. If you are 20 to 59, do the National Pension procedure at your city office or the pension office (within 14 days).
-4. In Toyama City, go to the Insurance and Pension Division at City Hall. Bring the paper that shows you lost your health insurance and an ID with your photo.
+4. In Toyama City, go to the Insurance and Pension Division at City Hall. Bring the paper that shows you lost your health insurance and an ID with your photo. Details: [National Health Insurance](/en/guides/national-health-insurance/).
 
 ## What papers do I get from my company?
 1. Separation notice (rishokuhyō): you need it to apply for unemployment benefits.

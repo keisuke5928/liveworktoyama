@@ -35,7 +35,7 @@ Tahun ajaran di Jepang dimulai April. Penitipan anak dan sekolah sama-sama perlu
 2. Di sekolah Jepang, kelas mengikuti usia. Anak yang lahir 2 April sampai 1 April tahun berikutnya berada di kelas yang sama. Kelas bisa berbeda dari negara asal.
 3. Tahun ajaran mulai April. Sebagian besar sekolah negeri di Kota Toyama ditentukan menurut alamat.
 4. Bagian Bimbingan Sekolah Kota Toyama: 076-443-2134. Buku panduan hidup untuk warga asing mengatakan: bawa kartu izin tinggal semua anggota keluarga di Jepang dan paspor anak.
-5. Untuk anak yang masuk SD tahun depan, Kota Toyama mengirim pemberitahuan pemeriksaan kesehatan pada September. Halaman kota menyebut kartu pos masuk sekolah dikirim awal Februari. Jika tidak sampai, telepon Bagian Bimbingan Sekolah.
+5. Untuk anak yang masuk SD tahun depan, Kota Toyama mengirim pemberitahuan pemeriksaan kesehatan pada September. Halaman kota menyebut kartu pos masuk sekolah dikirim awal Februari. Jika tidak sampai, telepon Bagian Bimbingan Sekolah. Vaksin rutin: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/).
 6. Pemberitahuan masuk SMP dikirim lewat SD pada akhir Januari.
 7. Prefektur Toyama menerbitkan buku penitipan dan sekolah dalam bahasa Jepang, Inggris, Tionghoa, Portugis, Tagalog, dan Rusia. Tidak ada bahasa Vietnam dan Indonesia. Jika perlu bantuan, hubungi Pusat Satu Atap.
 
