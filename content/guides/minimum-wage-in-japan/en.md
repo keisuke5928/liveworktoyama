@@ -11,6 +11,7 @@ The highest is Tokyo (1,280 yen an hour). The lowest is Miyazaki (1,085 yen).
 1. Month: the hourly wage x 168 hours (8 hours a day, 21 days), before deductions.
 2. Take-home: after health insurance, pension, employment insurance and income tax. It is an estimate for a person under 40 with no dependents and no resident tax. Rent for a company room is not taken off.
 3. Your own amount: use the [take-home pay calculator](/en/take-home-pay/).
+4. [How much do jobs in Toyama pay? By job type](/en/guides/pay-in-toyama/)
 
 ## Who gets the minimum wage?
 1. Almost everyone who works in Japan: full-time, part-time, students, technical interns and Specified Skilled Workers.

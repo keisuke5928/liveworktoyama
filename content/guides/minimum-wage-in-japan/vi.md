@@ -11,6 +11,7 @@ Cao nhất là Tokyo (1.280 yên một giờ). Thấp nhất là Miyazaki (1.085
 1. Tháng: lương giờ x 168 giờ (8 giờ một ngày, 21 ngày), trước khi trừ thuế và bảo hiểm.
 2. Thực nhận: sau khi trừ bảo hiểm y tế, nenkin, bảo hiểm việc làm và thuế thu nhập. Ước tính cho người dưới 40 tuổi, không có người phụ thuộc, chưa đóng thuế cư trú. Chưa trừ tiền ký túc xá.
 3. Tính cho lương của bạn: [máy tính lương thực nhận](/vi/take-home-pay/).
+4. [Lương ở Toyama theo ngành](/vi/guides/pay-in-toyama/)
 
 ## Ai được hưởng lương tối thiểu?
 1. Hầu hết người làm việc ở Nhật: nhân viên chính thức, làm thêm, du học sinh, thực tập sinh, Tokutei Ginou.

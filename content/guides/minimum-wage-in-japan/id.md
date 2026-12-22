@@ -11,6 +11,7 @@ Di Jepang, "UMR" disebut 最低賃金 (saitei chingin) dan dihitung per jam. Ter
 1. Sebulan: gaji per jam x 168 jam (8 jam sehari, 21 hari), sebelum potongan.
 2. Gaji bersih: setelah asuransi kesehatan, pensiun (nenkin), asuransi kerja dan pajak penghasilan. Perkiraan untuk orang di bawah 40 tahun, tanpa tanggungan, tanpa pajak penduduk. Biaya asrama belum dipotong.
 3. Hitung gaji Anda: [kalkulator gaji bersih](/id/take-home-pay/).
+4. [Gaji di Toyama menurut pekerjaan](/id/guides/pay-in-toyama/)
 
 ## Siapa yang mendapat gaji minimum?
 1. Hampir semua orang yang bekerja di Jepang: karyawan tetap, paruh waktu, pelajar, magang (jisshusei) dan Tokutei Ginou.
