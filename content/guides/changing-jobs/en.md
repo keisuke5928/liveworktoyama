@@ -29,7 +29,7 @@ Whether you can change jobs depends on your status of residence (visa). This pag
 1. From April 1, 2027, technical intern training will change to a new system, "Employment for Skill Development" (Ikusei Shuro).
 2. In the new system, a worker can change companies by their own choice after 1 to 2 years. The period depends on the field.
 3. There are conditions, such as a skill test and a Japanese test. The new job must be the same type of work.
-4. Some details are still being decided. Check the official Q&A.
+4. The years for each field, the fee limit and what happens to current interns: [Ikusei Shuro from April 2027](/en/guides/ikusei-shuro/).
 
 ## Can I work full-time after school as a student?
 1. While you study, you can only work part-time with permission. The limit is 28 hours a week, or 8 hours a day in long school holidays.

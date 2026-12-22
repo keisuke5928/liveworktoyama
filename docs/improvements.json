@@ -117,5 +117,32 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-22-6",
+  "date": "2026-12-22",
+  "kind": "content",
+  "title": "生活ガイドを5本追加（高額療養費・車なしの移動・犯罪になる誘い・育成就労・公営住宅）",
+  "why": "オーナー指示。検索されやすい全国向けの制度と、富山の暮らしで抜けていたテーマ",
+  "pages": [
+   "/guides/high-medical-costs/",
+   "/guides/getting-around-without-a-car/",
+   "/guides/scams-and-illegal-jobs/",
+   "/guides/ikusei-shuro/",
+   "/guides/public-housing/"
+  ],
+  "metric": "search",
+  "undo": "新しいガイドは残し、題名と説明を直す",
+  "check_from": "2027-01-07",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
  }
 ]

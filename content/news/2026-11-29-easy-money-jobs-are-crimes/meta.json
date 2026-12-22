@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-22",
   "category": "rules",
   "region": "japan",
   "image": "/img/news/2026-11-29-easy-money-jobs-are-crimes.png",
@@ -49,21 +49,27 @@
     },
     {
       "name": {
-        "en": "Immigration Services Agency",
-        "ja": "出入国在留管理庁",
-        "easy": "にゅうかん",
-        "vi": "Cục Quản lý Xuất nhập cảnh",
-        "id": "Badan Layanan Imigrasi"
+        "en": "National Police Agency",
+        "ja": "警察庁",
+        "easy": "けいさつちょう",
+        "vi": "Cơ quan Cảnh sát Quốc gia",
+        "id": "Badan Kepolisian Nasional"
       },
+      "date": "2026-07-10",
       "note": {
-        "en": "Guidebook on Living and Working, Chapter 12, 3-5 Bank accounts",
-        "ja": "生活・就労ガイドブック 第12章 3-5 銀行口座",
-        "easy": "せいかつ・しゅうろう ガイドブック",
-        "vi": "Sổ tay sinh hoạt và làm việc, Chương 12, 3-5 Tài khoản ngân hàng",
-        "id": "Buku panduan hidup dan bekerja, Bab 12, 3-5 Rekening bank"
+        "en": "Heavier penalties for selling accounts and new penalties for money transfer crimes (Japanese)",
+        "ja": "預貯金通帳の不正譲渡等の罰則引上げ、「送金犯罪」の罰則",
+        "easy": "ばつが おもく なりました",
+        "vi": "Tăng mức phạt bán tài khoản và tội chuyển tiền thuê (tiếng Nhật)",
+        "id": "Hukuman lebih berat untuk jual beli rekening dan kejahatan kirim uang (bahasa Jepang)"
       },
-      "url": "https://www.moj.go.jp/isa/support/portal/guidebook_all.html"
+      "url": "https://www.npa.go.jp/bureau/sosikihanzai/hansyu/houritukaisei.html"
     }
   ],
-  "related": ["bank-account", "phone-and-sim", "changing-jobs"]
+  "related": [
+    "scams-and-illegal-jobs",
+    "bank-account",
+    "phone-and-sim",
+    "changing-jobs"
+  ]
 }

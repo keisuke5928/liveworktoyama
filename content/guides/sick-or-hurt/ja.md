@@ -39,6 +39,7 @@ description: 富山で病気やけがをしたときの対応。救急車の呼�
 3. 薬：処方せんを薬局に出します。アレルギーや飲んでいる薬は薬剤師に伝えましょう。
 4. 妊娠した、または子どもが生まれたときは[妊娠したら・子どもが生まれたら](/ja/guides/pregnancy-and-birth/)を見てください。
 5. 健診と予防接種は[健康診断と予防接種](/ja/guides/health-checkups-and-vaccines/)。会社の保険がない人は[国民健康保険](/ja/guides/national-health-insurance/)。
+6. 入院や手術でお金が心配なときは、1か月の上限があります。「[入院や手術でお金が高いとき](/ja/guides/high-medical-costs/)」を見てください。
 
 ## 歯が痛いとき、薬がほしいときはどこへ行きますか？
 1. 歯医者、休日の救急歯科、薬局、市販薬は[富山で歯医者に行く・薬を買う](/ja/guides/dentist-and-pharmacy/)を見てください。

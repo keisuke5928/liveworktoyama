@@ -29,7 +29,7 @@
         "vi": ["Trung tâm tư vấn một cửa có thể phiên dịch, kể cả cuộc gọi ba bên với bệnh viện (ngày thường).", "Tìm bệnh viện, nhà thuốc theo ngôn ngữ trên \"[Medical Information Net](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)\" của chính phủ."],
         "id": ["Pusat Konsultasi Satu Atap bisa membantu menerjemahkan, termasuk telepon tiga arah dengan rumah sakit (hari kerja).", "Cari rumah sakit dan apotek berdasarkan bahasa di \"[Medical Information Net](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)\" milik pemerintah."]
       },
-      "guides": ["sick-or-hurt", "dentist-and-pharmacy", "health-checkups-and-vaccines", "national-health-insurance", "help-in-your-language", "pregnancy-and-birth"],
+      "guides": ["sick-or-hurt", "high-medical-costs", "dentist-and-pharmacy", "health-checkups-and-vaccines", "national-health-insurance", "help-in-your-language", "pregnancy-and-birth"],
       "faq": {
         "ja": [["救急車はお金がかかりますか？", "日本では救急車は無料です。息が苦しい、大けがなど重いときに使いましょう。"], ["富山市で夜や日曜に診てもらえる所は？", "富山市・医師会急患センター（076-425-9999）です。内科・小児科・外科は月〜金19時〜24時、日祝9時〜17時30分と18時30分〜24時など。薬は原則1日分です。"], ["外国語が通じる病院はどう探しますか？", "医療情報ネットで対応言語から探せます。通訳が必要なら、平日は富山県外国人ワンストップ相談センター（076-441-6330）に相談できます。"], ["歯が痛いとき、日曜はどこへ行きますか？", "富山市の急患センターに歯科はありません。日曜・祝日は富山県歯科保健医療総合センター（076-433-2039）か当番の歯科へ。詳しくは歯医者と薬局のガイドへ。"], ["富山市の健診はいつまでですか？", "令和8年度の特定健診とがん検診は2026年12月28日までです。会社の健診、インフルエンザ、子どもの予防接種は「健康診断と予防接種」ガイドへ。"]],
         "easy": [["きゅうきゅうしゃは おかねが かかりますか？", "かかりません。むりょうです。おもい ときに つかいます。"], ["とやましで よる・にちようびに みて もらえる ところは？", "とやまし・いしかい きゅうかん センター（076-425-9999）です。くすりは 1にちぶんです。"], ["がいこくごが つかえる びょういんは？", "いりょう じょうほう ネットで さがせます。へいじつは がいこくじんの そうだん センター（076-441-6330）が てつだいます。"], ["はが いたい とき、にちようびは どこへ いきますか？", "とやましの きゅうかん センターに しかは ありません。にちようび・しゅくじつは けんの しか センター（076-433-2039）か とうばんの はいしゃへ。くわしくは はいしゃと やっきょくの ガイドへ。"], ["とやましの けんしんは いつまでですか？", "れいわ 8ねんどの とくていけんしんと がんけんしんは 2026ねん 12がつ 28にちまでです。かいしゃの けんしん、インフルエンザ、こどもの よぼうせっしゅは「けんこうしんだんと よぼうせっしゅ」ガイドへ。"]],
@@ -144,7 +144,7 @@
         "vi": ["Đường dây lao động miễn phí có tiếng Anh, tiếng Việt, tiếng Indonesia và nhiều ngôn ngữ khác. Mỗi ngôn ngữ có ngày tiếp nhận riêng.", "Số cho ngôn ngữ khác có trên [trang của Bộ Y tế, Lao động và Phúc lợi](https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html). Thực tập sinh kỹ năng có thể dùng đường dây tiếng mẹ đẻ của OTIT."],
         "id": ["Hotline ketenagakerjaan gratis tersedia dalam bahasa Inggris, Vietnam, Indonesia, dll. Setiap bahasa punya hari layanan sendiri.", "Nomor bahasa lain ada di [halaman Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan](https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html). Peserta magang juga bisa memakai saluran OTIT dalam bahasa ibu."]
       },
-      "guides": ["rights-at-work", "help-in-your-language", "pay-slip", "leaving-a-job", "changing-jobs"],
+      "guides": ["rights-at-work", "scams-and-illegal-jobs", "help-in-your-language", "pay-slip", "leaving-a-job", "changing-jobs"],
       "faq": {
         "ja": [["会社は自由に解雇できますか？", "できません。客観的で合理的な理由が必要です。解雇するときは少なくとも30日前に予告するか、30日分以上の平均賃金を払う必要があります。"], ["残業代はどれくらい増えますか？", "1日8時間・週40時間を超える残業は25%以上、深夜（22時〜5時）も25%以上増えます。パートや派遣にも適用されます。"], ["会社をやめたら入管に届けますか？", "多くの在留資格で、やめてから14日以内に入管への届出が必要です。自分の場合は入管に確認してください。"]],
         "easy": [["かいしゃは じゆうに やめさせられますか？", "できません。りゆうが ひつようです。30にち まえに いうか、30にちぶんの おかねを はらいます。"], ["ざんぎょうだいは？", "8じかんを こえると 25% いじょう ふえます。パートも おなじです。"], ["かいしゃを やめたら？", "おおくの ばあい、14にち いないに にゅうかんに とどけます。"]],
@@ -182,7 +182,7 @@
         "vi": ["[Sổ tay tìm nhà bằng 14 ngôn ngữ](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html) của chính phủ giải thích hợp đồng và quy tắc khi ở bằng tiếng mẹ đẻ."],
         "id": ["[Buku panduan mencari tempat tinggal dalam 14 bahasa](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html) dari pemerintah menjelaskan kontrak dan aturan tinggal dalam bahasa Anda."]
       },
-      "guides": ["renting-an-apartment", "moving-procedures", "garbage-sorting", "owning-a-car"],
+      "guides": ["renting-an-apartment", "public-housing", "moving-procedures", "garbage-sorting", "owning-a-car"],
       "faq": {
         "ja": [["最初にどんなお金を払いますか？", "家賃だけでなく、敷金・礼金・手数料などを払うことが多いです。契約の前に、全部でいくらか不動産会社に確認しましょう。"], ["保証人がいないと借りられませんか？", "多くの物件で保証会社か連帯保証人が必要です。勤務先や学校が手伝ってくれることもあるので、まず相談してください。"], ["退去のとき敷金は戻りますか？", "部屋を汚したり傷つけたりした場合、修理の費用が敷金から引かれることがあります。"]],
         "easy": [["さいしょに どんな おかねを はらう？", "やちんの ほかに、しききん・れいきん・てすうりょうなどを はらう ことが おおいです。"], ["ほしょうにんが いないと かりられない？", "ほしょう がいしゃを つかう ことが おおいです。かいしゃや がっこうに そうだん しましょう。"], ["しききんは もどる？", "へやを よごしたり こわしたり すると、しききんから ひかれる ことが あります。"]],
@@ -220,7 +220,7 @@
         "vi": ["[Sổ tay sinh hoạt và làm việc (nhiều ngôn ngữ)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html) của Cục Quản lý Xuất nhập cảnh giải thích thủ tục cơ bản.", "Vấn đề ở nơi làm việc (lương, sa thải) có thể hỏi Cục Thanh tra tiêu chuẩn lao động hoặc quầy tư vấn lao động."],
         "id": ["[Buku Panduan Hidup dan Bekerja (banyak bahasa)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html) dari Badan Imigrasi menjelaskan prosedur dasar.", "Masalah di tempat kerja (gaji, PHK) bisa dikonsultasikan ke Kantor Pengawas Standar Ketenagakerjaan atau konter konsultasi ketenagakerjaan."]
       },
-      "guides": ["renewing-your-stay", "permanent-residence", "changing-jobs", "bringing-family-to-japan", "leaving-japan", "passport-renewal-loss", "my-number-card"],
+      "guides": ["renewing-your-stay", "ikusei-shuro", "permanent-residence", "changing-jobs", "bringing-family-to-japan", "leaving-japan", "passport-renewal-loss", "my-number-card"],
       "faq": {
         "ja": [["富山ではどこで在留の手続きをしますか？", "名古屋出入国在留管理局 富山出張所（富山市秋ヶ島30番地 富山空港国内線ターミナルビル1階、076-495-1580）です。"], ["書類の書き方はどこに聞けますか？", "外国人在留総合インフォメーションセンター（0570-013904、平日）に聞けます。"], ["自分が転職できるか教えてもらえますか？", "このサイトでは個別の判断はしません。入管か行政書士に確認してください。一般的なルールは「転職できる？」ガイドにあります。"], ["配偶者や子どもを日本に呼べますか？", "在留資格によって違います。家族滞在の一般的なルールは「家族を日本に呼ぶ」ガイドにあります。個別の判断はしません。"], ["永住許可はどう申請しますか？", "今の在留期間が終わる前に、住んでいる場所の入管へ出します。原則10年の在留、手数料、在留カードの更新は「永住許可」ガイドにあります。個別の判断はしません。"]],
         "easy": [["とやまでは どこで てつづき しますか？", "にゅうかん とやま しゅっちょうじょ（とやま くうこう、076-495-1580）です。"], ["しょるいの かきかたは どこに きく？", "インフォメーション センター（0570-013904、へいじつ）です。"], ["わたしは しごとを かえられますか？", "このサイトでは こたえられません。にゅうかんか ぎょうせいしょしに きいて ください。"], ["かぞくを にほんに よべますか？", "ざいりゅうしかくで ちがいます。だいたいの きまりは「かぞくを にほんに よぶ」ガイドに あります。ひとりひとりの ことは きめません。"], ["えいじゅう きょかは どう もうしこみますか？", "いまの ざいりゅうが おわる まえに、すんで いる ところの にゅうかんへ だします。だいたいの きまりは「えいじゅう きょか」ガイドに あります。ひとりひとりの ことは きめません。"]],
@@ -258,7 +258,7 @@
         "vi": ["Trung tâm tư vấn một cửa cũng giúp về tiền bạc, thư của tòa thị chính bằng tiếng mẹ đẻ (ngày thường).", "Trước khi về nước, hãy đóng tài khoản ngân hàng và hủy hợp đồng điện thoại. Đừng bán hoặc cho người khác."],
         "id": ["Pusat Konsultasi Satu Atap juga membantu soal uang dan surat dari balai kota dalam bahasa Anda (hari kerja).", "Sebelum pulang ke negara asal, tutup rekening bank dan kontrak ponsel. Jangan dijual atau diberikan kepada orang lain."]
       },
-      "guides": ["pay-slip", "resident-tax", "national-health-insurance", "child-allowance", "pregnancy-and-birth", "nursery-and-school", "tax-return", "bank-account", "sending-money-abroad", "phone-and-sim", "leaving-japan", "my-number-card"],
+      "guides": ["pay-slip", "high-medical-costs", "resident-tax", "national-health-insurance", "child-allowance", "pregnancy-and-birth", "nursery-and-school", "tax-return", "bank-account", "sending-money-abroad", "phone-and-sim", "leaving-japan", "my-number-card"],
       "faq": {
         "ja": [["もう怪しいバイトに応募してしまいました。", "すぐ警察に相談してください（#9110 か近くの警察署）。警察は相談した人と家族を保護するとしています。"], ["帰国するので口座を友だちにあげてもいいですか？", "いけません。口座の売買や譲渡は、お金をもらわなくても犯罪です。銀行で解約してください。"], ["確定申告はいつですか？", "2026年分は2027年2月16日〜3月15日です。必要かどうかは確定申告のガイドで確認できます。"], ["母国へ安全に送金するには？", "銀行か、金融庁に登録された資金移動業者を使います。登録のない地下銀行は違法です。詳しくは「海外への送金」ガイドへ。"], ["会社の健康保険がないときは？", "住所のある市町村の国民健康保険に入ります。富山市では14日以内に保険年金課へ。詳しくは「国民健康保険」ガイドへ。"]],
         "easy": [["あやしい バイトに もう もうしこみました。", "すぐ けいさつに そうだん して ください（#9110）。"], ["くにに かえるので こうざを ともだちに あげても いい？", "だめです。はんざいです。ぎんこうで やめて ください。"], ["かくていしんこくは いつ？", "2027ねん 2がつ16にち〜3がつ15にちです。"], ["くにに あんぜんに おかねを おくるには？", "ぎんこうか、きんゆうちょうに とうろくした かいしゃを つかいます。とうろくの ない ちかぎんこうは だめです。くわしくは「かいがいへの そうきん」ガイドへ。"], ["かいしゃの けんこうほけんが ない ときは？", "すんで いる まちの こくみんけんこうほけんに はいります。とやましは 14にち いないに ほけんねんきんかへ。くわしくは「こくみんけんこうほけん」ガイドへ。"]],

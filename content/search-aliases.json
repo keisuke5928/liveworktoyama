@@ -1447,5 +1447,180 @@
       "tanggal merah Jepang",
       "Golden Week"
     ]
+  },
+  "high-medical-costs": {
+    "en": [
+      "hospital bill too high",
+      "high-cost medical care",
+      "surgery cost Japan",
+      "sick leave pay"
+    ],
+    "easy": [
+      "びょういん おかね たかい",
+      "にゅういん おかね",
+      "しゅじゅつ おかね"
+    ],
+    "ja": [
+      "高額療養費",
+      "限度額適用認定証",
+      "入院費用",
+      "傷病手当金",
+      "手術 費用"
+    ],
+    "vi": [
+      "viện phí cao",
+      "chi phí phẫu thuật",
+      "nằm viện",
+      "trợ cấp ốm đau"
+    ],
+    "id": [
+      "biaya rumah sakit",
+      "biaya operasi",
+      "rawat inap",
+      "tunjangan sakit"
+    ]
+  },
+  "getting-around-without-a-car": {
+    "en": [
+      "tram Toyama",
+      "bus Toyama",
+      "ICOCA Suica Toyama",
+      "ecomyca",
+      "commuter pass",
+      "no car"
+    ],
+    "easy": [
+      "しでん",
+      "バス のりかた",
+      "でんしゃ",
+      "えこまいか",
+      "ていきけん"
+    ],
+    "ja": [
+      "市電",
+      "路面電車",
+      "バスの乗り方",
+      "えこまいか",
+      "ICOCA 富山",
+      "定期券",
+      "車なし"
+    ],
+    "vi": [
+      "tàu điện Toyama",
+      "xe buýt Toyama",
+      "thẻ ICOCA Suica",
+      "vé tháng",
+      "không có ô tô"
+    ],
+    "id": [
+      "trem Toyama",
+      "bus Toyama",
+      "kartu ICOCA Suica",
+      "tiket langganan",
+      "tanpa mobil"
+    ]
+  },
+  "scams-and-illegal-jobs": {
+    "en": [
+      "scam",
+      "sell bank account",
+      "yami baito",
+      "money transfer job",
+      "fraud",
+      "lend residence card"
+    ],
+    "easy": [
+      "さぎ",
+      "やみバイト",
+      "こうざを うる",
+      "だまされた"
+    ],
+    "ja": [
+      "詐欺",
+      "闇バイト",
+      "口座売買",
+      "送金バイト",
+      "在留カード 貸す",
+      "だまされた"
+    ],
+    "vi": [
+      "lừa đảo",
+      "bán tài khoản ngân hàng",
+      "việc nhẹ lương cao",
+      "cho mượn thẻ lưu trú"
+    ],
+    "id": [
+      "penipuan",
+      "jual rekening",
+      "kerja ilegal",
+      "meminjamkan kartu izin tinggal"
+    ]
+  },
+  "ikusei-shuro": {
+    "en": [
+      "ikusei shuro",
+      "employment for skill development",
+      "ESD",
+      "technical intern training 2027",
+      "change company intern"
+    ],
+    "easy": [
+      "いくせいしゅうろう",
+      "ぎのうじっしゅう 2027",
+      "じっしゅうせい かいしゃ かえる"
+    ],
+    "ja": [
+      "育成就労",
+      "技能実習 廃止",
+      "技能実習 転職",
+      "育成就労 転籍",
+      "2027年4月"
+    ],
+    "vi": [
+      "ikusei shuro",
+      "thực tập sinh 2027",
+      "thực tập sinh đổi công ty",
+      "lao động phát triển kỹ năng"
+    ],
+    "id": [
+      "ikusei shuro",
+      "magang Jepang 2027",
+      "jisshusei pindah perusahaan",
+      "kerja pengembangan keterampilan"
+    ]
+  },
+  "public-housing": {
+    "en": [
+      "cheap rent",
+      "public housing",
+      "kenei jutaku",
+      "shiei jutaku",
+      "low income apartment"
+    ],
+    "easy": [
+      "やすい いえ",
+      "やすい やちん",
+      "けんえいじゅうたく",
+      "しえいじゅうたく"
+    ],
+    "ja": [
+      "県営住宅",
+      "市営住宅",
+      "公営住宅",
+      "家賃 安い",
+      "団地"
+    ],
+    "vi": [
+      "nhà giá rẻ",
+      "thuê nhà rẻ",
+      "nhà của tỉnh",
+      "nhà của thành phố"
+    ],
+    "id": [
+      "rumah sewa murah",
+      "perumahan publik",
+      "kenei jutaku",
+      "apartemen murah"
+    ]
   }
 }

@@ -19,7 +19,7 @@ There is no easy job with very high pay. If you are not sure, do not decide alon
 ## Why are bank accounts and phones a problem?
 1. Buying or selling bank accounts, and making a phone contract to give the phone to someone else, are crimes.
 2. The police say some foreign residents gave away their bank accounts when they left Japan, for money or for free, without knowing it is a crime. These accounts were then used for fraud.
-3. The Immigration Services Agency's guidebook says buying, selling or giving a bank account (cash card, bank book, login ID or password) can be punished with up to 1 year in prison or a fine of up to 1 million yen.
+3. Selling or giving away a bank account can be punished with up to 3 years in prison or a fine of up to 5 million yen (heavier since July 10, 2026). Being paid to send on money that arrives in your account is also a crime.
 
 ## What if I already applied?
 The police say: even if you are threatened, robbery is a serious crime. Get out now and talk to the police right away. The police will protect you and your family.

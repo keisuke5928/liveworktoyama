@@ -6,6 +6,7 @@ og_description: Cara menyewa rumah di Jepang untuk penduduk asing: biaya awal (d
 1. Di Jepang biasanya ada beberapa biaya di awal, bukan hanya sewa bulan pertama. Bisa termasuk deposit (shikikin), uang kunci (reikin), dan biaya agen.
 2. Tanyakan total biayanya ke agen properti sebelum tanda tangan. Sampaikan juga berapa yang bisa Anda bayar.
 3. Listrik, gas, dan air biasanya terpisah. Anda membuat kontraknya sendiri.
+4. Penghasilan terbatas? Rumah milik prefektur dan kota sewanya murah: lihat [perumahan publik di Toyama](/id/guides/public-housing/).
 
 ## Apakah perlu penjamin?
 1. Kebanyakan sewa memerlukan perusahaan penjamin (hosho kaisha) atau orang penjamin sewa (rentai hoshonin).
