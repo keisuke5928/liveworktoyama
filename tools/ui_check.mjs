@@ -32,7 +32,7 @@ const pages = [];
 for (const l of LANGS) {
   pages.push(`/${l}/`, `/${l}/news/`, `/${l}/guides/`, `/${l}/jobs/`, `/${l}/jobs/search/`, `/${l}/search/`, `/${l}/students/`, `/${l}/employers/`);
   const n = pick(`${l}/news`); if (n) pages.push(`/${l}/news/${n}/`);
-  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'pension-lump-sum', 'moving-out', 'nursery-and-school', 'pregnancy-and-birth', 'owning-a-car', 'my-number-card', 'bringing-family-to-japan', 'dentist-and-pharmacy']) pages.push(`/${l}/guides/${g}/`);
+  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'pension-lump-sum', 'moving-out', 'nursery-and-school', 'pregnancy-and-birth', 'owning-a-car', 'my-number-card', 'bringing-family-to-japan', 'dentist-and-pharmacy', 'permanent-residence', 'sending-money-abroad']) pages.push(`/${l}/guides/${g}/`);
   pages.push(`/${l}/towns/toyama-city/`);
 }
 pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/',
@@ -692,7 +692,7 @@ try {
       } },
     });
   });
-  await guideSharePage.goto(BASE + '/en/guides/bringing-family-to-japan/');
+  await guideSharePage.goto(BASE + '/en/guides/permanent-residence/');
   const heading = await guideSharePage.locator('#h-share').textContent();
   const copy = guideSharePage.locator('[data-copy]');
   const field = guideSharePage.locator('#article-url');
@@ -725,7 +725,17 @@ const pageShareChecks = [
   ['/en/help/sick/', 'Share this page'],
   ['/en/perks/', 'Share this page'],
   ['/en/news/', 'Share this page'],
+  ['/en/students/', 'Share this page'],
+  ['/en/guides/', 'Share this page'],
+  ['/en/jobs/', 'Share this page'],
   ['/ja/help/', 'このページをシェア'],
+  ['/ja/students/', 'このページをシェア'],
+  ['/ja/guides/', 'このページをシェア'],
+  ['/about/', 'このページをシェア'],
+  ['/partners/', 'このページをシェア'],
+  ['/business/', 'このページを共有する'],
+  ['/business/column/', 'このページを共有する'],
+  ['/business/column/2026-12-22-residence-renewal-change-company-docs/', 'このページを共有する'],
 ];
 for (const [url, headingWanted] of pageShareChecks) {
   const pageShare = await b.newPage();

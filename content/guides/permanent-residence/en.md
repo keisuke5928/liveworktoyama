@@ -1,5 +1,6 @@
 title: How do I apply for permanent residence in Japan?
 description: Permanent residence (eiju) in Japan: who can apply, the usual 10-year stay rule, taxes and pension, the fee from October 2026 (200,000 yen), processing time of 4 to 6 months, and where to apply in Toyama. We do not judge individual cases.
+og_description: Permanent residence in Japan: who can apply, the usual 10-year stay, taxes and pension, the fee from October 2026 (200,000 yen), 4 to 6 months, and Toyama offices.
 ---
 Permanent residence is a change of status of residence. Immigration checks each case. This page explains the general rules only. Ask immigration or a gyoseishoshi (licensed administrative scrivener) about your own case.
 
