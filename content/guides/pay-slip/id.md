@@ -29,6 +29,7 @@ Slip gaji (kyuyo meisaisho) menunjukkan berapa yang Anda dapat dan apa saja yang
 3. Contoh: 8 jam × 21 hari = 168 jam, jadi minimal sekitar 188.000 yen per bulan sebelum potongan.
 4. Jika upah per jam Anda lebih rendah, tanyakan ke perusahaan atau pojok konsultasi tenaga kerja.
 5. Penjelasan lebih lengkap: [UMR Toyama 2026](/id/news/2026-11-28-toyama-minimum-wage-1119/).
+6. [UMR semua prefektur di Jepang](/id/guides/minimum-wage-in-japan/)
 
 ## Bagaimana pajak penduduk jika saya berhenti kerja?
 1. Selama bekerja, perusahaan memotong pajak penduduk dari gaji setiap bulan dari Juni sampai Mei tahun berikutnya (tokubetsu choshu).
