@@ -44,6 +44,11 @@ for (const lang of LANGS) {
   const L = UI[lang];
   jobs.push({ lang, key: 'home', label: 'Live & Work Toyama', title: L.home_h1, icon: 'alert' });
   jobs.push({ lang, key: 'help', label: L.nav_help, title: L.help_h1, icon: 'alert' });
+  jobs.push({ lang, key: 'jobs', label: L.nav_jobs, title: L.jobs_h1, sub: L.jobs_desc, icon: 'work' });
+  jobs.push({ lang, key: 'perks', label: L.nav_perks, title: L.perks_h1, sub: L.perks_desc, icon: 'yen' });
+  jobs.push({ lang, key: 'students', label: L.nav_students, title: L.students_h1, sub: L.students_desc, icon: 'book' });
+  jobs.push({ lang, key: 'guides', label: L.nav_guides, title: L.guides_h1, sub: L.guides_lead, icon: 'book' });
+  jobs.push({ lang, key: 'news', label: L.nav_news, title: L.news_h1, sub: L.news_lead, icon: 'book' });
   for (const h of HELP) jobs.push({ lang, key: 'help-' + h.slug, label: L.nav_help, title: pick(h.title, lang), sub: pick(h.seo_title, lang), icon: h.icon });
   for (const slug of fs.readdirSync(path.join(ROOT, 'content/guides'))) {
     const title = guideTitle(slug, lang);

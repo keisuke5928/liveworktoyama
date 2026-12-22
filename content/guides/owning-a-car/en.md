@@ -1,5 +1,6 @@
 title: How do I own a car in Toyama? Shaken, insurance, tax and parking certificate
 description: Buying and keeping a car in Toyama: vehicle inspection (shaken), compulsory and voluntary insurance, automobile tax in May, kei-car tax, and the parking certificate (shako shomei). Official offices and deadlines.
+og_description: Buying and keeping a car in Toyama: shaken, insurance, May automobile tax, kei-car tax, and the parking certificate. Official offices and deadlines.
 ---
 In Toyama many people need a car for work and shopping. A license is only the first step. You also need inspection, insurance, tax and a legal parking place. License rules: [Driver's license](/en/guides/driving-license/). Winter driving: [Driving in snow](/en/guides/driving-in-snow/).
 

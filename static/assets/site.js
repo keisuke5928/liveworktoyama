@@ -242,24 +242,34 @@
     });
   }
   var btn = document.querySelector('button[data-copy]');
-  if (btn && navigator.clipboard && navigator.clipboard.writeText) {
+  if (btn) {
     var field = document.querySelector('[data-copy-field]');
-    var input = field.querySelector('input');
+    var input = field && field.querySelector('input');
     var status = document.querySelector('[data-copy-status]');
-    field.hidden = true;
-    btn.hidden = false;
-    btn.addEventListener('click', function () {
-      status.textContent = '';
-      navigator.clipboard.writeText(input.value).then(function () {
-        status.textContent = btn.getAttribute('data-done');
-        if (window.gtag) gtag('event', 'share', { method: 'copy', item_id: location.pathname, transport_type: 'beacon' });
-      }).catch(function () {
-        field.hidden = false;
+    var copyLabel = btn.textContent;
+    function showManualCopy() {
+      if (field) field.hidden = false;
+      if (input) {
         input.focus();
         input.select();
-        status.textContent = btn.getAttribute('data-manual');
+      }
+      if (status) status.textContent = btn.getAttribute('data-manual');
+    }
+    btn.hidden = false;
+    if (navigator.clipboard && navigator.clipboard.writeText && input) {
+      if (field) field.hidden = true;
+      btn.addEventListener('click', function () {
+        if (status) status.textContent = '';
+        navigator.clipboard.writeText(input.value).then(function () {
+          if (status) status.textContent = btn.getAttribute('data-done');
+          btn.textContent = btn.getAttribute('data-done');
+          setTimeout(function () { btn.textContent = copyLabel; }, 2200);
+          if (window.gtag) gtag('event', 'share', { method: 'copy', item_id: location.pathname, transport_type: 'beacon' });
+        }).catch(showManualCopy);
       });
-    });
+    } else {
+      btn.addEventListener('click', showManualCopy);
+    }
   }
   document.querySelectorAll('button[data-kit-copy]').forEach(function (kitBtn) {
     var kitField = document.getElementById(kitBtn.getAttribute('data-kit-copy'));
