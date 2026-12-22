@@ -466,5 +466,29 @@
    "site_clicks": 27,
    "site_impressions": 2766
   }
+ },
+ {
+  "id": "2026-12-23-12",
+  "date": "2026-12-23",
+  "kind": "search",
+  "title": "高岡大仏の記事に駐車場の答えを足す",
+  "why": "「高岡大仏 駐車場」で表示7回・40位・クリック0。記事に駐車場の記載がなかった",
+  "pages": [
+   "/ja/news/2026-11-28-takaoka-daibutsu/",
+   "/en/news/2026-11-28-takaoka-daibutsu/"
+  ],
+  "metric": "search",
+  "undo": "駐車場の見出しと題名・説明を元に戻す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766
+  }
  }
 ]
