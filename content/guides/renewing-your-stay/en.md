@@ -1,5 +1,6 @@
 title: Toyama immigration: how do I renew my period of stay?
 description: Toyama immigration office at the airport: when to apply to extend your period of stay, fees since October 2026 (10,000 to 75,000 yen), how long it takes, and what if your card expires while you wait.
+og_description: Toyama immigration office at the airport: when to apply to extend your period of stay, fees since October 2026 (10,000 to 75,000 yen), how long it takes.
 ---
 ## When can I apply?
 1. If your period of stay is 6 months or longer, you can apply from 3 months before it ends.

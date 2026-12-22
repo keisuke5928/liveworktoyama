@@ -1,5 +1,7 @@
 title: Can foreigners work as truck, taxi or bus drivers in Japan? Tests, license and Japanese level
 description: Under the Specified Skilled Worker (automobile transport) visa, foreigners can work as truck, taxi and bus drivers in Japan. You need to pass a skills test, get a Japanese driver's license and show your Japanese level (N4 for trucks, N3 for taxis and buses).
+og_title: Can foreigners work as truck, taxi or bus drivers in Japan?
+og_description: Under the Specified Skilled Worker (automobile transport) visa, foreigners can work as truck, taxi and bus drivers in Japan.
 image_alt: Illustration of a workplace in Toyama with the Tateyama mountains
 photo_alt: Toyama Station
 ---

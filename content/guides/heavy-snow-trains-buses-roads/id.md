@@ -1,5 +1,7 @@
 title: Salju lebat di Toyama: apakah kereta, bus, dan jalan masih beroperasi? Bagaimana jika pipa air membeku?
 description: Untuk siapa: orang yang tinggal di Toyama. Langkah pertama: pada hari salju lebat, cek halaman resmi kereta, bus, dan jalan sebelum keluar rumah. Cara cek JR West, Ainokaze, Chitetsu, dan pipa beku.
+og_title: Salju lebat di Toyama: apakah kereta, bus, dan jalan masih beroperasi?
+og_description: Untuk siapa: orang yang tinggal di Toyama. Langkah pertama: pada hari salju lebat, cek halaman resmi kereta, bus, dan jalan sebelum keluar rumah.
 ---
 Di Toyama, musim dingin bisa membawa salju lebat. Kereta dan bus bisa terlambat atau berhenti, dan jalan bisa berbahaya. Pada malam yang sangat dingin, pipa air bisa membeku. Cek halaman resmi sebelum keluar.
 

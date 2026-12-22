@@ -398,6 +398,12 @@ for lang in LANGS:
         'data-cta="perks_intro_poster"',
         'data-cta="perks_intro_card"',
         'data-cta="perks_intro_partners"',
+        'class="sect share"',
+        'data-cta="share_facebook"',
+        'data-cta="share_line"',
+        'data-cta="share_copy"',
+        'data-cta="share_native"',
+        'data-cta="follow_facebook"',
         "/business/?contact=ads#contact-biz",
         "/poster/",
         f"/cards/lwt-card-{lang}.pdf",
@@ -589,7 +595,7 @@ if reels_dir.exists():
         prompt = str(cfg.get("prompt") or "")
         prompt_l = prompt.lower()
         if slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
-                    "owning-a-car", "my-number-card"):
+                    "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy"):
             if "no people" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no people")
             if "no readable" not in prompt_l and "no text" not in prompt_l:
@@ -612,7 +618,7 @@ if reels_dir.exists():
                     problems.append(f"reels/{f.name}: point {i} en is too long for the reel card")
 
 for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
-             "owning-a-car", "my-number-card"):
+             "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy"):
     if not (ROOT / "content" / "reels" / f"{slug}.json").exists():
         problems.append(f"reels/{slug}.json: missing")
 
@@ -620,12 +626,31 @@ for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-
 for lang in LANGS:
     news_root = SITE / lang / "news"
     if news_root.exists():
-        sample = next((p for p in sorted(news_root.glob("*/index.html"))), None)
-        if sample:
+        news_list = news_root / "index.html"
+        if news_list.exists():
+            html = news_list.read_text(encoding="utf-8")
+            for need in ('class="sect share"', 'data-cta="share_facebook"', 'data-cta="share_copy"',
+                         'data-cta="share_native"', 'data-cta="follow_facebook"'):
+                if need not in html:
+                    problems.append(f"{lang}/news/index.html: missing {need}")
+        for sample in sorted(news_root.glob("*/index.html")):
             html = sample.read_text(encoding="utf-8")
             rel = sample.relative_to(SITE).as_posix()
             for need in ('class="sect share"', 'data-share-net="facebook"', 'data-cta="share_facebook"',
-                         'data-cta="share_copy"', 'data-cta="news_help"'):
+                         'data-cta="share_copy"', 'data-cta="share_native"', 'data-cta="share_line"',
+                         'data-cta="follow_facebook"', 'data-cta="news_help"'):
+                if need not in html:
+                    problems.append(f"{rel}: missing {need}")
+    help_root = SITE / lang / "help"
+    if help_root.exists():
+        for sample in [help_root / "index.html", *sorted(help_root.glob("*/index.html"))]:
+            if not sample.exists():
+                problems.append(f"{sample.relative_to(SITE).as_posix()}: missing")
+                continue
+            html = sample.read_text(encoding="utf-8")
+            rel = sample.relative_to(SITE).as_posix()
+            for need in ('class="sect share"', 'data-cta="share_facebook"', 'data-cta="share_line"',
+                         'data-cta="share_copy"', 'data-cta="share_native"', 'data-cta="follow_facebook"'):
                 if need not in html:
                     problems.append(f"{rel}: missing {need}")
     for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads",
@@ -697,17 +722,23 @@ for lang in LANGS:
     og_targets.append(SITE / lang / "students" / "index.html")
     og_targets.append(SITE / lang / "guides" / "index.html")
     og_targets.append(SITE / lang / "news" / "index.html")
-    for slug in ("owning-a-car", "my-number-card"):
+    for slug in ("owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy"):
         og_targets.append(SITE / lang / "guides" / slug / "index.html")
     guides_root = SITE / lang / "guides"
     if guides_root.exists():
         og_targets.extend(sorted(p for p in guides_root.glob("*/index.html")))
-og_targets += [SITE / "my" / "index.html", SITE / "partners" / "index.html", SITE / "business" / "column" / "index.html"]
+    og_targets.append(SITE / lang / "help" / "index.html")
+    help_root = SITE / lang / "help"
+    if help_root.exists():
+        og_targets.extend(sorted(p for p in help_root.glob("*/index.html")))
+    news_root = SITE / lang / "news"
+    if news_root.exists():
+        og_targets.extend(sorted(p for p in news_root.glob("*/index.html")))
+og_targets += [SITE / "my" / "index.html", SITE / "partners" / "index.html", SITE / "business" / "column" / "index.html",
+               SITE / "about" / "index.html", SITE / "business" / "index.html"]
 col_root = SITE / "business" / "column"
 if col_root.exists():
     og_targets.extend(sorted(p for p in col_root.glob("*/index.html")))
-for lang in LANGS:
-    og_targets.append(SITE / lang / "news" / "2026-12-21-applying-from-abroad" / "index.html")
 
 for page in og_targets:
     rel = page.relative_to(SITE).as_posix() if page.exists() else str(page)

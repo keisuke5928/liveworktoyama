@@ -1,5 +1,6 @@
 title: How can I work at a factory in Japan? Jobs, visa and Japanese
 description: Factory jobs for foreign workers in Japan: types of work, the Specified Skilled Worker (manufacturing) test and Japanese level, shifts and safety words, and the newest factory job listings in Toyama.
+og_description: Factory jobs for foreign workers in Japan: types of work, the Specified Skilled Worker (manufacturing) test and Japanese level, shifts and safety words.
 ---
 ## What kind of factory jobs are there?
 1. Machine and metal work: cutting, pressing, welding, painting.

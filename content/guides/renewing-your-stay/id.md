@@ -1,5 +1,6 @@
 title: Bagaimana cara memperpanjang masa tinggal?
 description: Kapan dan di mana mengajukan perpanjangan masa tinggal di Toyama, biaya baru sejak Oktober 2026 (10.000 sampai 75.000 yen), berapa lama prosesnya, dan apa yang terjadi jika kartu habis masa berlakunya saat menunggu.
+og_description: Kapan dan di mana mengajukan perpanjangan masa tinggal di Toyama, biaya baru sejak Oktober 2026 (10.000 sampai 75.000 yen), berapa lama prosesnya.
 ---
 ## Kapan bisa mengajukan?
 1. Jika masa tinggal Anda 6 bulan atau lebih, Anda bisa mengajukan mulai 3 bulan sebelum berakhir.

@@ -1,5 +1,6 @@
 title: Bagaimana ke dokter gigi dan membeli obat di Toyama?
 description: Cara mencari dokter gigi dan apotek di Toyama, perawatan gigi darurat hari libur dan malam (Pusat Kesehatan Gigi Prefektur Toyama, 076-433-2039), apotek jaga hari Minggu, dan cara membeli obat tanpa resep.
+og_description: Cara mencari dokter gigi dan apotek di Toyama, gigi darurat hari libur (076-433-2039), apotek jaga hari Minggu, dan obat tanpa resep.
 ---
 Sakit gigi atau butuh obat sering terjadi setelah kerja atau pada hari Minggu. Halaman ini tentang klinik gigi, apotek, dan obat tanpa resep. Demam, cedera, atau ambulans: lihat [Jika sakit atau terluka](/id/guides/sick-or-hurt/).
 

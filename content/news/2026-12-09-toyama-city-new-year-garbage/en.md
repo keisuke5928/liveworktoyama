@@ -1,5 +1,6 @@
 title: When is the last garbage day of the year in Toyama City? New Year 2026–2027 collection
 description: In Toyama City, there is no garbage collection from 31 December to 3 January. The last day is 28 or 29 December in many districts, and collection starts again on 4 January 2027. Check your district's calendar.
+og_description: In Toyama City, there is no garbage collection from 31 December to 3 January. The last day is 28 or 29 December in many districts, and collection starts again on 4 January 2027.
 image_alt: Illustration of a town in Toyama with the Tateyama mountains
 ---
 +++ short

@@ -1,5 +1,6 @@
 title: Apakah tahun ini masih bisa naik kereta troli Ngarai Kurobe?
 description: Kurobe Gorge Railway beroperasi di seluruh jalur Unazuki–Keyakidaira sampai 30 November 2026, dan perjalanan pulang-pergi pendek Unazuki–Sasadaira pada 1–6 Desember (pesan lewat telepon). Setelah itu libur musim dingin. Unazuki Onsen bisa dicapai dengan kereta dari Toyama.
+og_description: Kurobe Gorge Railway beroperasi di seluruh jalur Unazuki–Keyakidaira sampai 30 November 2026. Setelah itu libur musim dingin.
 image_alt: Ilustrasi pegunungan bersalju di Toyama
 photo_alt: Jembatan merah Shin-Yamabiko di atas Sungai Kurobe saat musim gugur, dekat Unazuki Onsen
 ---

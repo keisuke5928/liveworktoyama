@@ -1,5 +1,6 @@
 title: Bisakah saya pindah kerja? Aturan menurut status tinggal
 description: Pindah kerja di Jepang tergantung status tinggal Anda. Aturan untuk Pekerja Berketerampilan Spesifik, peserta magang teknis, pelajar, laporan dalam 14 hari, dan telepon konsultasi gratis dalam bahasa Indonesia.
+og_description: Pindah kerja di Jepang tergantung status tinggal Anda.
 ---
 Bisa atau tidaknya pindah kerja tergantung status tinggal (visa) Anda. Halaman ini menjelaskan aturan umum. Untuk kasus Anda sendiri, tanyakan ke imigrasi atau gyoseishoshi (ahli administrasi berlisensi).
 

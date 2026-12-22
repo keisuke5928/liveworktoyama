@@ -1,5 +1,6 @@
 title: Bunga Natal dan lampu musim dingin di Toyama yang bisa dicapai tanpa mobil (Tonami)
 description: Tulip Shikisaikan di Tonami punya pameran bunga Natal sampai 26 Desember (dewasa 310 yen). Taman Tulip di sebelahnya punya iluminasi sampai 25 Desember. Sekitar 15 menit jalan kaki dari Stasiun Tonami.
+og_description: Tulip Shikisaikan di Tonami punya pameran bunga Natal sampai 26 Desember (dewasa 310 yen). Taman Tulip di sebelahnya punya iluminasi sampai 25 Desember.
 image_alt: Ilustrasi kota dengan Pegunungan Tateyama di belakangnya
 ---
 +++ short

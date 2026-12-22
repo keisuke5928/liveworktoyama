@@ -1,5 +1,7 @@
 title: Berapa jam pelajar asing boleh kerja paruh waktu saat libur musim dingin? Maksimal 8 jam sehari
 description: Pelajar asing dengan izin kegiatan di luar status boleh kerja paruh waktu maksimal 8 jam sehari selama libur panjang sekolah seperti libur musim dingin. Cara menghitung libur, batas 28 jam seminggu setelah libur, cara menghitung dua pekerjaan, dan pekerjaan yang dilarang.
+og_title: Berapa jam pelajar asing boleh kerja paruh waktu saat libur musim dingin?
+og_description: Pelajar asing dengan izin kegiatan di luar status boleh kerja paruh waktu maksimal 8 jam sehari selama libur panjang sekolah seperti libur musim dingin.
 image_alt: Ilustrasi dokumen dan kalender di depan Pegunungan Tateyama
 ---
 +++ short

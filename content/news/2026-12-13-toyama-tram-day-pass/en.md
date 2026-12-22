@@ -1,5 +1,6 @@
 title: Toyama tram day pass: ride the city tram all day for 650 yen
 description: Since October 2026, Toyama Chiho Railway sells a City Tram 1-Day Free Ticket for 650 yen (children 330 yen). One tram ride is 240 yen, so the pass pays off from the third ride. Where to buy it and how to use it.
+og_description: Since October 2026, Toyama Chiho Railway sells a City Tram 1-Day Free Ticket for 650 yen (children 330 yen). One tram ride is 240 yen, so the pass pays off from the third ride.
 image_alt: A Toyama city tram on a snowy street
 photo_alt: A Toyama city tram crossing a snowy street in winter
 ---

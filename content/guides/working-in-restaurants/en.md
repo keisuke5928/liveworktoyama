@@ -1,5 +1,6 @@
 title: How can I work at a restaurant in Japan? Jobs, visa and Japanese
 description: Restaurant jobs for foreign workers in Japan: kitchen and hall work, part-time work for students, the Specified Skilled Worker (food service) field, useful Japanese at a restaurant, and the newest restaurant and food job listings in Toyama.
+og_description: Restaurant jobs for foreign workers in Japan: kitchen and hall work, part-time work for students, the Specified Skilled Worker (food service) field.
 ---
 ## What kind of restaurant jobs are there?
 1. Kitchen: preparing food (仕込み), cooking, washing dishes.

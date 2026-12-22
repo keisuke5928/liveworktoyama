@@ -1,5 +1,7 @@
 title: Làm việc ở kho hàng hoặc lái xe tại Nhật thế nào? Ngành logistics, tư cách lưu trú và tiếng Nhật
 description: Dành cho người nước ngoài muốn làm kho (lấy hàng, đóng gói, xe nâng) hoặc lái xe tải ở Nhật: ngành Kỹ năng đặc định mới "kho vận" (物流倉庫), điều kiện tài xế xe tải (bằng lái, JLPT N4) và tin tuyển dụng logistics mới nhất ở Toyama.
+og_title: Làm việc ở kho hàng hoặc lái xe tại Nhật thế nào?
+og_description: Việc kho hoặc lái xe tải ở Nhật cho người nước ngoài: ngành kho vận, điều kiện tài xế, và tin tuyển dụng logistics ở Toyama.
 ---
 ## Có những công việc nào?
 1. Kho hàng: lấy hàng từ kệ (ピッキング), phân loại, kiểm hàng, đóng gói, chở hàng bằng xe nâng.

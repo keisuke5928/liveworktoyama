@@ -1,5 +1,6 @@
 title: Resident tax (jūminzei) in Japan for foreigners: why it starts in your 2nd year, how to pay, leaving Japan
 description: Resident tax in Japan is based on last year's pay and starts in June. Why your take-home pay drops in your second year, how it is paid, what to do when you quit a job or leave Japan, and the rates in Toyama City.
+og_description: Resident tax in Japan is based on last year's pay and starts in June.
 ---
 Resident tax (jūminzei) is a tax you pay to your city or town. Foreigners pay it too. Unpaid resident tax can be a problem when you renew your period of stay.
 

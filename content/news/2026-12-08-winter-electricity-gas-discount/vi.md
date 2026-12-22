@@ -1,5 +1,6 @@
 title: Tiền điện mùa đông này có giảm không? Giảm giá điện, gas ở Nhật cho lượng dùng tháng 12 đến tháng 2
 description: Điện và gas thành phố dùng ở Nhật từ tháng 12/2026 đến tháng 2/2027 được giảm thẳng trên hóa đơn. Không cần đăng ký. Mức giảm, ví dụ tính và cách nhận biết email, cuộc gọi lừa đảo.
+og_title: Tiền điện mùa đông này có giảm không?
 image_alt: Hình minh họa thị trấn phủ tuyết ở Toyama
 photo_alt: Đồng hồ điện trên tường một tòa nhà ở Nhật
 ---

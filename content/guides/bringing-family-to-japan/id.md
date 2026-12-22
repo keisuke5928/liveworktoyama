@@ -1,5 +1,6 @@
 title: Bisakah saya membawa suami/istri atau anak ke Jepang? Visa keluarga (kazoku taizai)
 description: Siapa yang bisa mengundang suami/istri atau anak dengan status Dependent, siapa yang umumnya tidak bisa (Tokutei Gino 1, pemagang, sekolah bahasa Jepang), dokumen, kerja paruh waktu hingga 28 jam, dan langkah pertama setelah tiba di Toyama.
+og_description: Siapa yang bisa mengundang suami/istri atau anak dengan status Dependent, siapa yang umumnya tidak bisa, dokumen, kerja hingga 28 jam, dan langkah pertama di Toyama.
 ---
 Halaman ini menjelaskan aturan umum status tinggal Dependent (kazoku taizai). Kami tidak menilai kasus Anda. Tanyakan imigrasi atau gyoseishoshi.
 

@@ -1,5 +1,7 @@
 title: Pajak penduduk (jūminzei) di Jepang untuk orang asing: kenapa gaji turun di tahun ke-2, cara bayar, saat pulang
 description: Pajak penduduk di Jepang dihitung dari gaji tahun lalu dan mulai dibayar bulan Juni. Kenapa gaji bersih turun di tahun kedua, cara membayar, saat berhenti kerja atau pulang ke negara asal, dan tarif di Kota Toyama.
+og_title: Pajak penduduk (jūminzei) di Jepang untuk orang asing: kenapa gaji turun di tahun ke-2
+og_description: Pajak penduduk di Jepang dihitung dari gaji tahun lalu dan mulai dibayar bulan Juni.
 ---
 Pajak penduduk (jūminzei) adalah pajak yang dibayar ke kota atau desa tempat Anda tinggal. Orang asing juga membayarnya. Jika ada pajak penduduk yang belum dibayar, perpanjangan masa tinggal bisa tidak disetujui.
 

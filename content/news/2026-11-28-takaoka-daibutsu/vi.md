@@ -1,5 +1,6 @@
 title: Tượng Phật lớn Takaoka là gì, đi thế nào khi không có ô tô?
 description: Takaoka Daibutsu là tượng Phật bằng đồng cao khoảng 16 m, đi bộ khoảng 10 phút từ ga Takaoka. Tham quan bằng tiền cúng tùy tâm, hành lang dưới tượng mở 9:00–17:00, buổi tối tượng được chiếu sáng rất đẹp.
+og_description: Takaoka Daibutsu là tượng Phật bằng đồng cao khoảng 16 m, đi bộ khoảng 10 phút từ ga Takaoka.
 image_alt: Hình minh họa thị trấn trước dãy núi Tateyama
 photo_alt: Tượng Phật lớn Takaoka được chiếu sáng vào ban đêm, nhìn từ lối vào chùa
 ---

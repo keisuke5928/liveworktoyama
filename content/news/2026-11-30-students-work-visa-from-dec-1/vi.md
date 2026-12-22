@@ -1,5 +1,7 @@
 title: Du học sinh bắt đầu làm việc từ tháng 4/2027: nộp hồ sơ đổi tư cách lưu trú từ 1/12 đến cuối tháng 1
 description: Cục Quản lý Xuất nhập cảnh và Lưu trú đề nghị du học sinh sẽ đi làm từ tháng 4 nộp hồ sơ chuyển từ "Du học" sang tư cách lao động trong khoảng từ 1/12 đến cuối tháng 1. Bài viết tóm tắt ai cần nộp, giấy tờ cần chuẩn bị và nơi nộp ở Toyama.
+og_title: Du học sinh đi làm từ tháng 4/2027: đổi tư cách lưu trú đến cuối tháng 1
+og_description: Cục Quản lý Xuất nhập cảnh và Lưu trú đề nghị du học sinh sẽ đi làm từ tháng 4 nộp hồ sơ chuyển từ "Du học" sang tư cách lao động trong khoảng từ 1/12 đến cuối tháng 1.
 image_alt: Hình minh họa giấy tờ hồ sơ và cây bút trước dãy núi Tateyama
 ---
 +++ short

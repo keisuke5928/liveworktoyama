@@ -1,5 +1,6 @@
 title: Không có thưởng mùa đông? Luật nói gì và cần kiểm tra gì trước
 description: Nhiều công ty ở Nhật trả thưởng vào tháng 12, nhưng không có luật bắt buộc phải trả. Có được thưởng hay không tùy vào hợp đồng và nội quy lao động của công ty. Tiền thưởng cũng bị trừ bảo hiểm và thuế. Cách kiểm tra và nơi tư vấn miễn phí.
+og_description: Nhiều công ty ở Nhật trả thưởng vào tháng 12, nhưng không có luật bắt buộc phải trả. Có được thưởng hay không tùy vào hợp đồng và nội quy lao động của công ty.
 image_alt: Hình minh họa nhà máy và phiếu lương trước dãy núi Tateyama
 ---
 +++ short

@@ -1,5 +1,6 @@
 title: Kerja restoran di Jepang: pekerjaan dapur, pelayanan, visa dan bahasa Jepang
 description: Kerja restoran di Jepang untuk orang asing: dapur dan hall, arubaito pelajar hingga 28 jam seminggu, Tokutei Ginou jasa makanan (penerimaan baru sedang dihentikan), bahasa Jepang di restoran, dan lowongan di Toyama.
+og_description: Kerja restoran di Jepang untuk orang asing: dapur dan hall, arubaito pelajar hingga 28 jam seminggu, Tokutei Ginou jasa makanan (penerimaan baru sedang dihentikan).
 ---
 ## Pekerjaan apa saja di restoran?
 1. Dapur: persiapan bahan (仕込み), memasak, mencuci piring.

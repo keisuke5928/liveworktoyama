@@ -1,5 +1,6 @@
 title: Where can I spend a cold day indoors in central Toyama?
 description: The Toyama Glass Art Museum in the TOYAMA Kirari building is 12 minutes by tram from Toyama Station. The permanent collection costs 200 yen, and there is a cafe and the city library in the same building.
+og_description: The Toyama Glass Art Museum in the TOYAMA Kirari building is 12 minutes by tram from Toyama Station.
 image_alt: Illustration of a town in front of the Tateyama mountains
 photo_alt: The outside of TOYAMA Kirari, a building covered in silver and glass panels
 ---

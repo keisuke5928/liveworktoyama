@@ -1,5 +1,6 @@
 title: Can I bring my spouse or child to Japan? Dependent visa (family stay)
 description: Who can invite a spouse or child on the Dependent (kazoku taizai) status, who generally cannot (Specified Skilled Worker i, technical intern, Japanese language school), papers, part-time work up to 28 hours, and first steps after arrival in Toyama.
+og_description: Who can invite a spouse or child on Dependent status, who generally cannot, papers, part-time work up to 28 hours, and first steps in Toyama.
 ---
 This page explains the general rules for the Dependent status of residence (kazoku taizai). We cannot judge your own case. Ask immigration or a gyoseishoshi (licensed administrative scrivener).
 

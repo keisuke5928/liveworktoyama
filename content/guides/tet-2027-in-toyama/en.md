@@ -1,5 +1,6 @@
 title: Tet 2027 in Toyama: when is it, can I take days off, and what if I stay?
 description: Tet (Lunar New Year) 2027 is Saturday 6 February. In Japan it is not a public holiday. How to ask for paid holidays, what to check before going home, and where to ask in Toyama. Official dates only.
+og_description: Tet (Lunar New Year) 2027 is Saturday 6 February.
 ---
 Tet is the Vietnamese Lunar New Year. In 2027 many people in Toyama will want days off, or will go home. This guide is about dates, work, and staying in Toyama. For airport papers when you leave and come back, see [Going home for New Year](/en/guides/visiting-home/).
 

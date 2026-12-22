@@ -1,5 +1,6 @@
 title: Bagaimana cara menyewa apartemen di Toyama?
 description: Cara menyewa rumah di Jepang untuk penduduk asing: biaya awal (deposit, uang kunci, biaya agen), penjamin, dokumen yang diminta pemilik, aturan tinggal, dan yang dilakukan saat pindah. Berdasarkan panduan pemerintah Jepang untuk penyewa asing.
+og_description: Cara menyewa rumah di Jepang untuk penduduk asing: biaya awal (deposit, uang kunci, biaya agen), penjamin, dokumen yang diminta pemilik, aturan tinggal.
 ---
 ## Apa yang dibayar saat mulai menyewa?
 1. Di Jepang biasanya ada beberapa biaya di awal, bukan hanya sewa bulan pertama. Bisa termasuk deposit (shikikin), uang kunci (reikin), dan biaya agen.

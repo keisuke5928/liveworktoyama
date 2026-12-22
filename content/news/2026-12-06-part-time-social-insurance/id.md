@@ -1,5 +1,7 @@
 title: Pekerja paruh waktu bisa ikut asuransi sosial perusahaan? Syarat "88.000 yen per bulan" dihapus Oktober 2026
 description: Bagi pekerja paruh waktu di Jepang, syarat gaji "minimal 88.000 yen per bulan" untuk ikut asuransi kesehatan dan pensiun perusahaan dihapus sejak Oktober 2026. Ringkasan syarat sekarang, bahwa kewarganegaraan tidak berpengaruh, dan pembayaran sekaligus saat pulang ke negara asal.
+og_title: Pekerja paruh waktu bisa ikut asuransi sosial perusahaan?
+og_description: Bagi pekerja paruh waktu di Jepang, syarat gaji "minimal 88.000 yen per bulan" untuk ikut asuransi kesehatan dan pensiun perusahaan dihapus sejak Oktober 2026.
 image_alt: Ilustrasi pabrik dan slip gaji di depan Pegunungan Tateyama
 ---
 +++ short

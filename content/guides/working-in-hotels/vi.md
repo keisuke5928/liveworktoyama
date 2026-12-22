@@ -1,5 +1,6 @@
 title: Làm việc ở khách sạn, ryokan tại Nhật như thế nào? Công việc, visa và tiếng Nhật
 description: Thông tin cho người nước ngoài muốn làm việc ở khách sạn, ryokan tại Nhật: nội dung công việc, kỹ năng đặc định ngành lưu trú (kỳ thi, tiếng Nhật), làm thêm cho du học sinh, tiếng Nhật ở quầy lễ tân và tin tuyển dụng khách sạn mới nhất ở Toyama.
+og_description: Thông tin cho người nước ngoài muốn làm việc ở khách sạn, ryokan tại Nhật: nội dung công việc, kỹ năng đặc định ngành lưu trú (kỳ thi, tiếng Nhật), làm thêm cho du học sinh.
 ---
 ## Khách sạn có những công việc gì?
 1. Lễ tân: check-in, check-out, điện thoại, email.

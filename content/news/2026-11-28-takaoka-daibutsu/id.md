@@ -1,5 +1,6 @@
 title: Apa itu Takaoka Daibutsu, dan bagaimana ke sana tanpa mobil?
 description: Takaoka Daibutsu adalah patung Buddha perunggu setinggi sekitar 16 m, sekitar 10 menit jalan kaki dari Stasiun Takaoka. Kunjungan dengan sumbangan sukarela, lorong di bawah patung buka 9:00–17:00, dan patung terlihat indah saat diterangi lampu di malam hari.
+og_description: Takaoka Daibutsu adalah patung Buddha perunggu setinggi sekitar 16 m, sekitar 10 menit jalan kaki dari Stasiun Takaoka.
 image_alt: Ilustrasi kota di depan Pegunungan Tateyama
 photo_alt: Takaoka Daibutsu diterangi lampu di malam hari, dilihat dari jalan kuil
 ---

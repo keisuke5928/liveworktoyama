@@ -1,5 +1,6 @@
 title: Malam dingin di Toyama: bagaimana agar pipa air tidak membeku?
 description: Menurut Kota Toyama, pipa air mudah membeku dan pecah pada suhu minus 3 derajat atau lebih dingin. Apa yang dilakukan sebelum malam dingin, saat air tidak keluar, dan cara mengetahui kebocoran.
+og_description: Menurut Kota Toyama, pipa air mudah membeku dan pecah pada suhu minus 3 derajat atau lebih dingin.
 image_alt: Ilustrasi salju di atas rumah dengan latar Pegunungan Tateyama
 ---
 +++ short

@@ -1,5 +1,6 @@
 title: Ngày lạnh, ở trung tâm Toyama có chỗ nào trong nhà để đi chơi?
 description: Bảo tàng Nghệ thuật Thủy tinh Toyama nằm trong tòa nhà TOYAMA Kirari, cách ga Toyama 12 phút đi tàu điện. Triển lãm thường trực giá 200 yên, trong tòa nhà có quán cà phê và thư viện thành phố.
+og_description: Bảo tàng Nghệ thuật Thủy tinh Toyama nằm trong tòa nhà TOYAMA Kirari, cách ga Toyama 12 phút đi tàu điện.
 image_alt: Hình minh họa thị trấn trước dãy núi Tateyama
 photo_alt: Bên ngoài TOYAMA Kirari, tòa nhà phủ các tấm bạc và kính
 ---

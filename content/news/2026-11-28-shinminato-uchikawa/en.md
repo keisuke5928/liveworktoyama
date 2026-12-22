@@ -1,5 +1,6 @@
 title: Where can I walk along a quiet canal town in Toyama?
 description: Uchikawa in Shinminato, Imizu City, is a fishing town along a canal, with boats, old houses and bridges. Walking is free. Take the Manyo Line tram from Takaoka Station. On clear days you can see the Tateyama mountains.
+og_description: Uchikawa in Shinminato, Imizu City, is a fishing town along a canal, with boats, old houses and bridges. Walking is free. Take the Manyo Line tram from Takaoka Station.
 image_alt: Illustration of a town in front of the Tateyama mountains
 photo_alt: Uchikawa canal and a bridge, with the snowy Tateyama mountains behind
 ---

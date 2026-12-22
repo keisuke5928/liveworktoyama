@@ -1,5 +1,6 @@
 title: Where to get help in your language
 description: Free help for foreign residents in Toyama: emergency numbers, the Toyama Foreign Resident Support Center (phone, hours, 22 languages) and phone lines for problems at work with numbers for each language.
+og_description: Free help for foreign residents in Toyama: emergency numbers, the Toyama Foreign Resident Support Center, and work phone lines.
 ---
 Do you need help with a letter from city hall, school or housing, or trouble at work in Toyama? Start with the numbers below. You can also show or read out the Japanese phrases.
 

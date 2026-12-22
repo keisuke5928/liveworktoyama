@@ -1,5 +1,7 @@
 title: Làm bán thời gian có được vào bảo hiểm xã hội của công ty không? Điều kiện "88.000 yên/tháng" đã bỏ từ tháng 10/2026
 description: Với người làm bán thời gian ở Nhật, điều kiện thu nhập "từ 88.000 yên/tháng" để vào bảo hiểm y tế và lương hưu của công ty đã bị bỏ từ tháng 10/2026. Bài viết tóm tắt điều kiện hiện nay, việc quốc tịch không ảnh hưởng, và tiền trợ cấp rút một lần khi về nước.
+og_title: Làm bán thời gian có được vào bảo hiểm xã hội của công ty không?
+og_description: Với người làm bán thời gian ở Nhật, điều kiện thu nhập "từ 88.000 yên/tháng" để vào bảo hiểm y tế và lương hưu của công ty đã bị bỏ từ tháng 10/2026.
 image_alt: Hình minh họa nhà máy và phiếu lương trước dãy núi Tateyama
 ---
 +++ short

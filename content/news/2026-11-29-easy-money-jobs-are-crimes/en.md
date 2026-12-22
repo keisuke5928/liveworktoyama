@@ -1,5 +1,6 @@
 title: "Easy money" jobs on social media are crimes: what to watch for and what to do
 description: The National Police Agency warns about "yami baito": posts on social media that promise very high pay for easy work, then use people for robbery and fraud. Selling your bank account or phone line is also a crime. How to spot it and where to get help.
+og_description: The National Police Agency warns about "yami baito": posts on social media that promise very high pay for easy work, then use people for robbery and fraud.
 image_alt: Illustration of documents in front of the Tateyama mountains
 ---
 +++ short

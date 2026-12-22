@@ -1,5 +1,6 @@
 title: How can I work at a warehouse or as a driver in Japan? Logistics jobs, visa and Japanese
 description: Logistics jobs for foreign workers in Japan: warehouse work (picking, packing, forklift) and truck driving, the new Specified Skilled Worker "logistics warehouse" field, the truck driver rules (license, JLPT N4), and the newest logistics job listings in Toyama.
+og_description: Logistics jobs for foreign workers in Japan: warehouse work (picking, packing, forklift) and truck driving, the new Specified Skilled Worker "logistics warehouse" field.
 ---
 ## What kind of logistics jobs are there?
 1. Warehouse: picking products from shelves (ピッキング), sorting, checking, packing, moving goods with a forklift.

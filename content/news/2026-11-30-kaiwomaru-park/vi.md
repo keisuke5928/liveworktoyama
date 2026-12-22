@@ -1,5 +1,6 @@
 title: Ở Toyama, đâu có con tàu buồm lớn được chiếu sáng vào ban đêm?
 description: Công viên Kaiwomaru ở thành phố Imizu có tàu buồm Kaiwo Maru, từng là tàu huấn luyện. Vào công viên miễn phí, lên tàu tham quan người lớn 500 yên. Ban đêm con tàu được chiếu sáng. Có thể đi tàu điện Manyo từ ga Takaoka.
+og_description: Công viên Kaiwomaru ở thành phố Imizu có tàu buồm Kaiwo Maru, từng là tàu huấn luyện. Vào công viên miễn phí, lên tàu tham quan người lớn 500 yên. Ban đêm con tàu được chiếu sáng.
 image_alt: Hình minh họa thị trấn trước dãy núi Tateyama
 photo_alt: Tàu buồm Kaiwo Maru được chiếu sáng ban đêm, phản chiếu trên mặt nước
 ---

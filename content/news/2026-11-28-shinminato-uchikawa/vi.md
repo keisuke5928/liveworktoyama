@@ -1,5 +1,6 @@
 title: Ở Toyama, có thể đi dạo phố bên kênh yên tĩnh ở đâu?
 description: Uchikawa ở Shinminato, thành phố Imizu, là làng chài bên kênh với thuyền đánh cá, nhà cổ và nhiều cây cầu. Đi dạo miễn phí. Đi tàu điện Manyo từ ga Takaoka. Ngày trời quang có thể thấy dãy núi Tateyama.
+og_description: Uchikawa ở Shinminato, thành phố Imizu, là làng chài bên kênh với thuyền đánh cá, nhà cổ và nhiều cây cầu. Đi dạo miễn phí. Đi tàu điện Manyo từ ga Takaoka.
 image_alt: Hình minh họa thị trấn trước dãy núi Tateyama
 photo_alt: Kênh Uchikawa và cây cầu, phía sau là dãy núi Tateyama phủ tuyết
 ---

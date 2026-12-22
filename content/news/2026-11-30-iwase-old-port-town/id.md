@@ -1,5 +1,6 @@
 title: Di mana bisa berjalan di kota pelabuhan tua dekat Stasiun Toyama?
 description: Iwase di utara Kota Toyama dulu adalah pelabuhan ramai untuk kapal dagang Kitamae. Rumah pedagang tua dan bangunan pembuatan sake berjajar di jalan utama. Berjalan-jalan gratis, dan trem dari Stasiun Toyama sekitar 25 menit.
+og_description: Iwase di utara Kota Toyama dulu adalah pelabuhan ramai untuk kapal dagang Kitamae. Rumah pedagang tua dan bangunan pembuatan sake berjajar di jalan utama.
 image_alt: Ilustrasi kota di depan Pegunungan Tateyama
 photo_alt: Bangunan kayu pabrik sake dan gambar naga biru besar di pintu gudang di Iwase
 ---

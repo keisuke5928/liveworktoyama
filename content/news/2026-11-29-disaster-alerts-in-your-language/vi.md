@@ -1,5 +1,6 @@
 title: Tuyết lớn hoặc động đất: làm sao nhận cảnh báo bằng tiếng của mình?
 description: Các công cụ chính thức miễn phí cho người sống ở Toyama: ứng dụng Safety tips (15 ngôn ngữ, thông báo đẩy), cảnh báo thời tiết của Cơ quan Khí tượng Nhật Bản bằng 14 ngôn ngữ có tiếng Việt, và thông tin thiên tai của Toyama.
+og_description: Công cụ chính thức miễn phí cho người sống ở Toyama: ứng dụng Safety tips (15 ngôn ngữ) và cảnh báo thời tiết bằng 14 ngôn ngữ, có tiếng Việt.
 image_alt: Hình minh họa nhà phủ tuyết trước dãy núi Tateyama
 ---
 +++ short

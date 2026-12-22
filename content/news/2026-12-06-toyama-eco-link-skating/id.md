@@ -1,5 +1,6 @@
 title: Di mana bisa bermain seluncur es di pusat kota Toyama saat musim dingin, tanpa mobil?
 description: Arena seluncur ECO LINK di Grand Plaza, pusat kota Toyama, buka 12 Desember 2026 sampai 11 Januari 2027. Dewasa 1.000 yen, sudah termasuk sewa sepatu seluncur. Sekitar 10 menit naik trem dari Stasiun Toyama. Bisa juga melihat lampu hias gratis di depan stasiun.
+og_description: Arena seluncur ECO LINK di Grand Plaza, pusat kota Toyama, buka 12 Desember 2026 sampai 11 Januari 2027. Dewasa 1.000 yen, sudah termasuk sewa sepatu seluncur.
 image_alt: Ilustrasi kota musim dingin di depan Pegunungan Tateyama
 photo_alt: Grand Plaza, alun-alun beratap kaca di pusat kota Toyama
 ---

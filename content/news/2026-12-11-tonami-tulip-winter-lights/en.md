@@ -1,5 +1,6 @@
 title: Christmas flowers and winter lights in Toyama you can reach without a car (Tonami)
 description: Tulip Shikisaikan in Tonami has a Christmas flower exhibit until 26 December (adults 310 yen). Tulip Park next door has winter lights until 25 December. About 15 minutes on foot from Tonami Station.
+og_description: Tulip Shikisaikan in Tonami has a Christmas flower exhibit until 26 December (adults 310 yen). Tulip Park next door has winter lights until 25 December.
 image_alt: Illustration of a town with the Tateyama mountains behind it
 ---
 +++ short

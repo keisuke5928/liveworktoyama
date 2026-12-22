@@ -1,5 +1,7 @@
 title: Người nước ngoài có thể làm tài xế xe tải, taxi, xe buýt ở Nhật không? Kỳ thi, bằng lái và tiếng Nhật
 description: Với tư cách Kỹ năng đặc định ngành vận tải ô tô, người nước ngoài có thể làm tài xế xe tải, taxi và xe buýt ở Nhật. Cần đỗ kỳ thi kỹ năng, có bằng lái Nhật và tiếng Nhật (xe tải N4, taxi và xe buýt N3).
+og_title: Người nước ngoài có thể làm tài xế xe tải, taxi, xe buýt ở Nhật không?
+og_description: Với tư cách Kỹ năng đặc định ngành vận tải ô tô, người nước ngoài có thể làm tài xế xe tải, taxi và xe buýt ở Nhật.
 image_alt: Hình minh họa nơi làm việc ở Toyama với dãy núi Tateyama
 photo_alt: Ga Toyama
 ---
