@@ -59,7 +59,9 @@ def message(news_id):
     d = NEWS / news_id
     en = read_doc(d / "en.md")
     other = {l: read_doc(d / f"{l}.md") for l in ("vi", "id", "easy") if (d / f"{l}.md").exists()}
-    lines = [en["title"], ""] + [f"✅ {p}" for p in en["points"][:3]] + [""]
+    # 2026-12-23: the English link comes right after the title. Facebook hides everything after a few lines
+    # behind "See more", and the link used to be at the very end.
+    lines = [en["title"], f"👉 {SITE}/en/news/{news_id}/{UTM}", ""] + [f"✅ {p}" for p in en["points"][:3]] + [""]
     flags = {"vi": "🇻🇳", "id": "🇮🇩", "easy": "🇯🇵"}
     # Each language gets its own link, so readers land on the page in their language.
     for l, doc in other.items():
@@ -68,9 +70,7 @@ def message(news_id):
     g = guide_line(news_id, "en")
     if g:
         lines += g + [""]
-    lines += ["🇬🇧 English / 5 languages:",
-              f"{SITE}/en/news/{news_id}/{UTM}", "",
-              "👍 Follow this Page for tips about life and work in Toyama, a few times a week.", "",
+    lines += ["👍 Follow this Page for tips about life and work in Toyama, a few times a week.", "",
               "Private information site, not a public office. For your own visa, ask immigration or a gyoseishoshi.", "",
               "#Toyama #富山 #LiveInJapan #WorkInJapan #NguoiVietTaiNhat #OrangIndonesiaDiJepang"]
     return "\n".join(lines)
@@ -84,20 +84,19 @@ def post(news_id, dry):
         return None
     # A photo post (photo and headline, made with the reel) gets far more attention than a plain link preview.
     # The links stay in the text. Without a live image, fall back to a link post.
-    # 2026-12-13: post the vertical video (the same one as the Instagram reel) when it is staged.
-    # Facebook shows short vertical videos as reels to people who do not follow the Page yet,
-    # while photo and link posts reach almost only followers (the Page had 0 followers).
+    # 2026-12-23: photo first again. As videos (12/14-12/23) each post got 0-4 views and engaged visits from
+    # Facebook fell from 41 to 8 a week. The video is used only when there is no photo card.
     card = STAGE / f"{news_id}-fb.jpg"
     card_url = f"{SITE}/reels/{card.name}"
     video = STAGE / f"{news_id}.mp4"
     video_url = f"{SITE}/reels/{video.name}"
-    if video.exists() and live(video_url):
+    if card.exists() and live(card_url):
+        data = urllib.parse.urlencode({"url": card_url, "caption": msg}).encode()
+        endpoint = f"{API}/me/photos"
+    elif video.exists() and live(video_url):
         title = message(news_id).split("\n", 1)[0]
         data = urllib.parse.urlencode({"file_url": video_url, "description": msg, "title": title[:250]}).encode()
         endpoint = f"{API}/me/videos"
-    elif card.exists() and live(card_url):
-        data = urllib.parse.urlencode({"url": card_url, "caption": msg}).encode()
-        endpoint = f"{API}/me/photos"
     else:
         data = urllib.parse.urlencode({"message": msg, "link": link}).encode()
         endpoint = f"{API}/me/feed"
