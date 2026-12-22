@@ -1,0 +1,27 @@
+{
+ "guide": "my-number-card",
+ "video": "_reels/fal/my-number-card.mp4",
+ "ai": true,
+ "emoji": "🪪",
+ "prompt": "A closed light-blue envelope and a small unused notebook on a wooden table by a window in a small Japanese apartment, winter daylight, no people, no hands, no readable writing, no logos, no signs",
+ "hook": [
+  "My Number Card",
+  "expiry date?"
+ ],
+ "hook_easy": "マイナンバーカードの きげんは？",
+ "points": [
+  {
+   "en": "First: look at the expiry date printed on the card.",
+   "easy": "まず：カードに かいて ある きげんを みます。"
+  },
+  {
+   "en": "After a visa extension, update the card at the city office before that date.",
+   "easy": "ざいりゅうが のびたら、きげんより まえに しやくしょで カードを こうしん します。"
+  },
+  {
+   "en": "If you lose the card, call 0120-95-0178 at once to suspend it.",
+   "easy": "カードを なくしたら、すぐ 0120-95-0178 に でんわして とめます。"
+  }
+ ],
+ "cta": "Full guide: visa extension, address change, convenience store"
+}

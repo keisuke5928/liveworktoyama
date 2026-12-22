@@ -1,5 +1,7 @@
 title: Bagaimana memperpanjang Kartu My Number di Jepang? Perpanjangan visa, ganti alamat, dan cetak surat di minimarket
 description: Kartu My Number untuk warga asing: masa berlaku mengikuti masa tinggal, yang harus dilakukan setelah visa diperpanjang, ganti alamat di Kota Toyama, sertifikat elektronik, kartu hilang, dan cetak surat penduduk di minimarket.
+og_title: Bagaimana memperpanjang Kartu My Number di Jepang?
+og_description: Kartu My Number untuk warga asing: masa berlaku mengikuti masa tinggal, perpanjang visa, ganti alamat di Kota Toyama, kartu hilang, dan cetak surat di minimarket.
 ---
 Kartu My Number tidak wajib, tetapi dipakai sebagai identitas berfoto, kartu asuransi kesehatan, dan untuk mencetak surat di minimarket. Daftar alamat adalah langkah terpisah: [Prosedur pindah](/id/guides/moving-procedures/). Perpanjang visa: [Memperpanjang masa tinggal](/id/guides/renewing-your-stay/).
 

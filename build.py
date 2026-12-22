@@ -479,14 +479,15 @@ def share_block(lang, path, title, kind="article"):
     return (
         f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(t(lang, heading))}</h2>'
         f'<p class="share-lead">{esc(t(lang, lead))}</p><div class="btns">'
+        + f'<button class="btn sm" type="button" data-share data-cta="share_native" data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
+        f'<button class="btn sm" type="button" data-copy data-cta="share_copy" data-done="{esc(t(lang, "copied"))}" '
+        f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button>'
         + a("facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}", "Facebook")
         + a("messenger", f"fb-messenger://share/?link={u}", "Messenger", True)
         + a("whatsapp", f"https://wa.me/?text={share_text}", "WhatsApp")
         + a("line", f"https://social-plugins.line.me/lineit/share?url={u}", "LINE")
         + a("viber", f"viber://forward?text={share_text}", "Viber", True)
-        + f'<button class="btn sm" type="button" data-share data-cta="share_native" data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
-        f'<button class="btn sm ghost" type="button" data-copy data-cta="share_copy" data-done="{esc(t(lang, "copied"))}" '
-        f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button></div>'
+        + "</div>"
         f'<p class="note" data-copy-status role="status"></p>'
         f'<div class="share-url" data-copy-field><label for="article-url">{esc(t(lang, url_label))}</label>'
         f'<input id="article-url" type="url" value="{esc(url)}" readonly></div>'
@@ -540,6 +541,37 @@ def follow_links_my():
         '<p class="note" lang="en">New life and work updates on Monday, Wednesday and Friday. Follow us. '
         "No sign-up. We do not collect your personal information.</p>"
         "</div>"
+    )
+
+
+def share_block_my():
+    """Share buttons for /my/, with Burmese labels. Same tracking as the other languages."""
+    path = "/my/"
+    title = "မြန်မာဘာသာ အရေးကြီးအချက်များ"
+    url = BASE + path
+    u = quote(url, safe="")
+    share_text = quote(f"{title} {url}")
+    a = lambda net, href, label, mobile=False: (
+        f'<a class="btn sm" href="{href}" target="_blank" rel="noopener" data-share-net="{net}" data-cta="share_{net}"'
+        f'{" data-mobile hidden" if mobile else ""}>{label}</a>'
+    )
+    return (
+        '<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">ဤစာမျက်နှာကို မျှဝေရန်</h2>'
+        '<p class="share-lead">အသုံးဝင်ပါက တိုယာမရှိ သူငယ်ချင်းထံ ပို့ပါ။ မှတ်ပုံတင်ရန် မလိုပါ။</p><div class="btns">'
+        f'<button class="btn sm" type="button" data-share data-cta="share_native" data-title="{esc(title)}" data-url="{esc(url)}" hidden>မျှဝေရန်</button>'
+        f'<button class="btn sm" type="button" data-copy data-cta="share_copy" data-done="ကူးယူပြီးပါပြီ" '
+        f'data-manual="အလိုအလျောက် ကူးယူ၍ မရပါ။ ရွေးထားသော လင့်ခ်ကို ကိုယ်တိုင် ကူးယူပါ။" hidden>လင့်ခ်ကို ကူးယူရန်</button>'
+        + a("facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}", "Facebook")
+        + a("messenger", f"fb-messenger://share/?link={u}", "Messenger", True)
+        + a("whatsapp", f"https://wa.me/?text={share_text}", "WhatsApp")
+        + a("line", f"https://social-plugins.line.me/lineit/share?url={u}", "LINE")
+        + a("viber", f"viber://forward?text={share_text}", "Viber", True)
+        + "</div>"
+        '<p class="note" data-copy-status role="status"></p>'
+        '<div class="share-url" data-copy-field><label for="article-url">စာမျက်နှာ လင့်ခ်</label>'
+        f'<input id="article-url" type="url" value="{esc(url)}" readonly></div>'
+        '<p class="note" lang="en">Share this page with a friend in Toyama. No sign-up. We do not collect your personal information.</p>'
+        "</section>"
     )
 
 
@@ -855,7 +887,8 @@ def build_perks(lang):
     # While there are no offers the page stays out of search results and the sitemap (a thin page).
     page(lang, path, t(lang, "perks_h1"), t(lang, "perks_desc"), body, section="perks",
          alternates=alts(lambda l: f"/{l}/perks/"), jsonld=[crumbs_ld(crumbs)], sitemap=bool(perks),
-         extra="" if perks else '<meta name="robots" content="noindex">')
+         extra="" if perks else '<meta name="robots" content="noindex">',
+         og_image=og_for(lang, "perks"))
 
 
 # ---------------------------------------------------------------- pages
@@ -1106,7 +1139,8 @@ def build_news_list(lang):
         "hasPart": [{"@type": "NewsArticle", "headline": news_title(n, lang), "url": f"{BASE}/{lang}/news/{n['slug']}/", "datePublished": n["date"]} for n in ordered],
     }]
     page(lang, path, t(lang, "news_h1"), t(lang, "news_lead"), body, section="news",
-         alternates=alts(lambda l: f"/{l}/news/"), jsonld=ld, slim=False, lastmod=NEWS[0]["date"] if NEWS else None)
+         alternates=alts(lambda l: f"/{l}/news/"), jsonld=ld, slim=False, lastmod=NEWS[0]["date"] if NEWS else None,
+         og_image=og_for(lang, "news"))
 
 
 def photo_credit(ph, lang):
@@ -1296,7 +1330,7 @@ def build_guides_list(lang):
         "hasPart": [{"@type": "Article", "headline": g["lang"][lang]["title"], "url": f"{BASE}/{lang}/guides/{g['slug']}/"} for g in GUIDES if lang in g["lang"]],
     }]
     page(lang, path, t(lang, "guides_h1"), t(lang, "guides_lead"), body, section="guides",
-         alternates=alts(lambda l: f"/{l}/guides/"), jsonld=ld, slim=False)
+         alternates=alts(lambda l: f"/{l}/guides/"), jsonld=ld, slim=False, og_image=og_for(lang, "guides"))
 
 
 def build_content_search(lang):
@@ -2214,7 +2248,8 @@ def build_jobs(lang):
                   for s in JOB_LIFE_GUIDES if s in GUIDE_BY_SLUG and lang in GUIDE_BY_SLUG[s]["lang"]]
     page(lang, path, t(lang, "jobs_title", n=f"{n_all:,}"), t(lang, "jobs_desc2", n=f"{n_all:,}"), body, section="jobs",
          alternates=alts(lambda l: f"/{l}/jobs/"), jsonld=[crumbs_ld(crumbs), collection_ld(t(lang, "jobs_h1"), path, lang, job_parts)],
-         slim=False, lastmod=last)
+         slim=False, lastmod=last, og_image=og_for(lang, "jobs"),
+         og_title=t(lang, "jobs_h1"), og_desc=t(lang, "jobs_desc"))
     for r in REGION_ORDER:
         items = all_jobs_in(r)
         if items:
@@ -2809,7 +2844,7 @@ def build_students(lang):
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_students"), path)]
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": UI[lang]["hreflang"], "mainEntity": faq}]
     page(lang, path, t(lang, "students_h1"), t(lang, "students_desc"), body, section="students",
-         alternates=alts(lambda l: f"/{l}/students/"), jsonld=ld, slim=False)
+         alternates=alts(lambda l: f"/{l}/students/"), jsonld=ld, slim=False, og_image=og_for(lang, "students"))
 
 
 def build_ja_page(name, section):
@@ -2818,12 +2853,14 @@ def build_ja_page(name, section):
     body = sec["body"]
     crumbs = [("ホーム", "/ja/"), (meta["crumb"], path)]
     ld = [crumbs_ld(crumbs)]
-    qa = re.findall(r"<details><summary>(.+?)</summary><div>(.+?)</div></details>", body, re.S)
+    qa = faq_pairs_from_html(body)
     if qa:
-        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja",
-                   "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a).strip()}} for q, a in qa]})
+        ld.append(faq_ld(qa))
     if name in ("about", "business"):
         ld.append({"@context": "https://schema.org", **org_ld()})
+    if name == "business":
+        ld.append(business_webpage_ld(meta))
+        ld.append(business_service_ld())
     body = body.replace("<!--CRUMBS-->", crumbs_html(crumbs, "ja"))
     if "<!--COLUMNS-->" in body:
         body = body.replace("<!--COLUMNS-->", biz_column_groups_html(compact=True) if BIZ_COLUMNS else "")
@@ -2838,11 +2875,85 @@ def build_ja_page(name, section):
 
 
 BIZ_TOPICS = (
-    ("hire", "採用前・求人準備", "求人票、届出、在留カード、留学生の時間など", "column_topic_hire"),
+    ("hire", "採用前・求人準備", "求人票、届出、在留カード、在留期間の更新、留学生の時間など", "column_topic_hire"),
     ("onboard", "受け入れ準備", "住まい、市役所、銀行、生活の立ち上げ", "column_topic_onboard"),
     ("retain", "定着・現場の多言語化", "入社初月、残業、やさしい日本語、安全の伝え方", "column_topic_retain"),
-    ("pr", "店舗・サービスのPR", "広告・特典の掲載、紹介キット、配布用カード", "column_topic_pr"),
+    ("pr", "店舗・サービスのPR", "多言語メニュー、店頭案内、広告・特典の掲載、紹介キット、配布用カード", "column_topic_pr"),
 )
+
+
+def html_visible(s):
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def faq_pairs_from_html(body):
+    """Visible Q&A from details/summary or question headings, for FAQPage JSON-LD."""
+    pairs = []
+    for q, a in re.findall(r"<details><summary>(.+?)</summary><div>(.+?)</div></details>", body, re.S):
+        q, a = html_visible(q), html_visible(a)
+        if q and a:
+            pairs.append((q, a))
+    if pairs:
+        return pairs
+    for q, a in re.findall(r"<h2>(.+?)</h2>(.*?)(?=<h2>|$)", body, re.S):
+        q = html_visible(q)
+        text = html_visible(a)
+        if q.endswith(("?", "？")) and text:
+            pairs.append((q, text))
+    return pairs
+
+
+def faq_ld(pairs, lang="ja"):
+    return {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs]}
+
+
+def business_webpage_ld(meta):
+    return {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": meta["title"],
+        "description": meta["description"],
+        "url": BASE + "/business/",
+        "inLanguage": "ja",
+        "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"},
+        "about": {"@id": BASE + "/#org"},
+        "publisher": {"@id": BASE + "/#org"},
+    }
+
+
+def business_service_ld():
+    """Employer services already shown on /business/. Prices stay tax-exclusive; no placement or dispatch."""
+    offers = [
+        ("お試しプラン", "30000", "今の求人を、英語とやさしい日本語の求人ページに作り直し、Live & Work Toyamaに掲載します。税抜。"),
+        ("求人の有料掲載（PR）", "10000", "1求人あたり月額。5言語でまとめ、PRと表示して掲載します。税抜。"),
+        ("採用スタートパック", None, "初期100,000円（税抜）、月30,000円（税抜）。多言語の求人ページ、SNS広告の設定と運用、月1回の報告。"),
+        ("留学生アルバイト採用プラン", None, "初期30,000円（税抜）、月15,000円（税抜）。魚津・黒部・滑川周辺向け。"),
+        ("受け入れ準備セット", None, "50,000円〜（税抜）。多言語の生活ガイド、就業規則等の多言語版、職場の掲示物。"),
+        ("通訳（対面）", "10000", "1時間あたり。2時間から。税抜。応募者の推薦や合否の判断はしません。"),
+        ("通訳（オンライン）", "5000", "30分あたり。税抜。"),
+    ]
+    offer_ld = []
+    for name, price, desc in offers:
+        item = {"@type": "Offer", "name": name, "description": desc, "priceCurrency": "JPY",
+                "availability": "https://schema.org/InStock", "url": BASE + "/business/#business-plans"}
+        if price:
+            item["price"] = price
+        offer_ld.append(item)
+    return {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "富山の外国人採用支援",
+        "serviceType": "多言語の求人ページ制作、SNS広告、求人掲載、面接通訳、受け入れ資料づくり",
+        "description": "英語・やさしい日本語・ベトナム語・インドネシア語の求人ページ制作、SNS広告、面接通訳、受け入れ準備。応募は企業に直接届きます。料金は税抜です。",
+        "url": BASE + "/business/",
+        "provider": {"@id": BASE + "/#org"},
+        "areaServed": {"@type": "AdministrativeArea", "name": "富山県"},
+        "availableLanguage": ["ja", "en", "vi", "id"],
+        "offers": offer_ld,
+    }
 
 
 def biz_column_groups_html(compact=False):
@@ -2854,8 +2965,21 @@ def biz_column_groups_html(compact=False):
     blocks = []
     for key, label, lead, cta in BIZ_TOPICS:
         grouped = [(m, p) for m, p in BIZ_COLUMNS if m.get("topic") == key]
+        article_links = ""
+        if grouped:
+            if compact:
+                article_links = '<ul class="links">' + "".join(
+                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a></li>' for m, p in grouped
+                ) + "</ul>"
+            else:
+                article_links = '<ul class="links">' + "".join(
+                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a>'
+                    f'<br><span class="note">{esc(m.get("date", ""))}　{esc(m["description"])}</span></li>'
+                    for m, p in grouped
+                ) + "</ul>"
+        pr_links = ""
         if key == "pr":
-            links = (
+            pr_links = (
                 '<ul class="links">'
                 '<li><a href="/business/#ads-perks" data-cta="column_topic_pr_ads">広告・特典の掲載案内</a></li>'
                 '<li><a href="/ja/perks/" data-cta="column_topic_pr_perks">割引・特典のページ</a></li>'
@@ -2863,18 +2987,8 @@ def biz_column_groups_html(compact=False):
                 '<li><a href="/business/?contact=ads#contact-biz" data-cta="column_topic_pr_contact">広告・特典の掲載フォームを開く</a></li>'
                 "</ul>"
             )
-        elif grouped:
-            if compact:
-                links = '<ul class="links">' + "".join(
-                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a></li>' for m, p in grouped
-                ) + "</ul>"
-            else:
-                links = '<ul class="links">' + "".join(
-                    f'<li><a href="{p}" data-cta="column_topic_article">{esc(m["title"])}</a>'
-                    f'<br><span class="note">{esc(m.get("date", ""))}　{esc(m["description"])}</span></li>'
-                    for m, p in grouped
-                ) + "</ul>"
-        else:
+        links = article_links + pr_links
+        if not links:
             links = '<p class="note">この課題のコラムは準備中です。</p>'
         heading = "h3" if compact else "h2"
         blocks.append(
@@ -2964,16 +3078,9 @@ def build_business_column():
               "headline": meta["title"], "description": meta["description"], "datePublished": meta.get("date"),
               "dateModified": meta.get("updated", meta.get("date")), "mainEntityOfPage": BASE + path,
               "author": {"@type": "Organization", "name": SITE["name"]}, "publisher": {"@type": "Organization", "name": SITE["name"]}}]
-        faq = []
-        for q, a in re.findall(r"<h2>(.+?)</h2>(.*?)(?=<h2>|$)", sec["body"], re.S):
-            q = re.sub(r"<[^>]+>", "", q).strip()
-            text = re.sub(r"<[^>]+>", " ", a)
-            text = re.sub(r"\s+", " ", text).strip()
-            if q.endswith(("?", "？")) and text:
-                faq.append({"q": q, "a": text})
+        faq = faq_pairs_from_html(sec["body"])
         if faq:
-            ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja",
-                       "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq]})
+            ld.append(faq_ld(faq))
         page("ja", path, meta["title"], meta["description"], body, section="business", ja_only=True, jsonld=ld,
              slim=True, alternates={"ja": path}, lastmod=meta.get("updated", meta.get("date")), og_type="article",
              og_image=og_for("ja", "column-" + Path(path.rstrip("/")).name) or og_for("ja", "column"))
@@ -2983,8 +3090,33 @@ def build_business_column():
         return
     crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/")]
     body = band(crumbs_html(crumbs, "ja") + biz_column_groups_html(compact=False), narrow=True)
-    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、生活の立ち上げ、定着フォロー、現場のやさしい日本語などを課題別に案内します。",
-         body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs)], slim=True, alternates={"ja": "/business/column/"},
+    item_list = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "@id": BASE + "/business/column/#list",
+        "name": "企業向けコラム一覧",
+        "numberOfItems": len(items),
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "url": BASE + path, "name": meta["title"]}
+            for i, (meta, path) in enumerate(items)
+        ],
+    }
+    collection = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "企業向けコラム：富山の外国人採用",
+        "description": "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、定着フォロー、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+        "url": BASE + "/business/column/",
+        "inLanguage": "ja",
+        "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"},
+        "mainEntity": {"@id": BASE + "/business/column/#list"},
+        "hasPart": [
+            {"@type": "Article", "headline": meta["title"], "url": BASE + path, "datePublished": meta.get("date")}
+            for meta, path in items
+        ],
+    }
+    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、定着フォロー、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+         body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs), collection, item_list], slim=True, alternates={"ja": "/business/column/"},
          og_image=og_for("ja", "column"))
 
 
@@ -3023,10 +3155,15 @@ def build_myanmar():
     path = "/my/"
     body = (C / "pages-my" / "index.html").read_text(encoding="utf-8")
     follow = follow_links_my()
+    share = share_block_my()
     if "<!--FOLLOW-->" in body:
         body = body.replace("<!--FOLLOW-->", follow)
     elif follow:
         body = body.replace('<div class="src">', follow + '\n<div class="src">', 1)
+    if "<!--SHARE-->" in body:
+        body = body.replace("<!--SHARE-->", share)
+    elif share:
+        body = body.replace('<div class="src">', share + '\n<div class="src">', 1)
     title = "မြန်မာဘာသာ အရေးကြီးအချက်များ (Myanmar) | " + SITE["name"]
     desc = "တိုယာမတွင် နေထိုင်၊ အလုပ်လုပ်သူများအတွက် မြန်မာဘာသာ အချက်အလက်။ အရေးပေါ် 119/110၊ မြန်မာဘာသာ တိုင်ပင်ဖုန်း၊ အလုပ်ပြောင်းစည်းမျဉ်း၊ ဆောင်းရာသီ ဘေးကင်းရေး။"
     crumbs = [("Home", "/en/"), ("မြန်မာ", path)]

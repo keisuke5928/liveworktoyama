@@ -8,6 +8,7 @@ news articles missing a language file or a required section,
 links with a scheme other than http/https/mailto/tel (javascript:, data: ...),
 and target="_blank" links without rel="noopener" or "noreferrer".
 """
+import html
 import json
 import re
 import sys
@@ -23,6 +24,20 @@ SITE_CFG = json.loads((ROOT / "content/site.json").read_text())
 LANGS = SITE_CFG["langs"]
 problems = []
 SAFE_SCHEMES = {"http", "https", "mailto", "tel", "fb-messenger", "viber"}  # the last two: app share links (share_block)
+
+
+def html_visible(s):
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def jsonld_blocks(text):
+    blocks = []
+    for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S):
+        ld = json.loads(m)
+        blocks.extend(ld if isinstance(ld, list) else [ld])
+    return blocks
 LEADING_URL_CHARS = "".join(map(chr, range(33)))
 URL_ATTRS = {"href", "src", "action", "formaction", "xlink:href"}
 
@@ -257,11 +272,40 @@ if biz_page.exists():
                  'id="topic-pr"', 'data-cta="column_topic_hire"', 'data-cta="biz_columns_hearing"',
                  'data-cta="biz_columns_job"', '/business/?contact=job#contact-biz',
                  '/business/column/2026-12-21-job-posting-for-foreign-workers/',
-                 '/business/column/2026-12-21-easy-japanese-safety-instructions/'):
+                 '/business/column/2026-12-21-easy-japanese-safety-instructions/',
+                 '/business/column/2026-12-22-residence-renewal-change-company-docs/',
+                 '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
+                 '"@type":"FAQPage"', '"@type":"WebPage"', '"@type":"Service"'):
         if need not in biz:
             problems.append(f"business/index.html: missing {need}")
     if 'action=' in biz.split('data-contact-form', 1)[-1][:800]:
         problems.append("business/index.html: the contact form must not post personal data to this site")
+    shown = [(html_visible(q), html_visible(a))
+             for q, a in re.findall(r"<details><summary>(.+?)</summary><div>(.+?)</div></details>", biz, re.S)]
+    faq = next((b for b in jsonld_blocks(biz) if b.get("@type") == "FAQPage"), None)
+    service = next((b for b in jsonld_blocks(biz) if b.get("@type") == "Service"), None)
+    webpage = next((b for b in jsonld_blocks(biz) if b.get("@type") == "WebPage"), None)
+    if not shown:
+        problems.append("business/index.html: displayed FAQ is missing")
+    elif not faq:
+        problems.append("business/index.html: FAQPage JSON-LD is missing")
+    else:
+        got = [(q.get("name"), ((q.get("acceptedAnswer") or {}).get("text"))) for q in faq.get("mainEntity") or []]
+        if got != shown:
+            problems.append("business/index.html: FAQPage JSON-LD must match the displayed FAQ")
+        if any(not q or not a for q, a in got):
+            problems.append("business/index.html: FAQPage JSON-LD has an empty question or answer")
+    if not webpage or webpage.get("url") != "https://liveworktoyama.com/business/":
+        problems.append("business/index.html: WebPage JSON-LD is missing or has the wrong URL")
+    if not service:
+        problems.append("business/index.html: Service JSON-LD is missing")
+    else:
+        blob = json.dumps(service, ensure_ascii=False)
+        for banned in ("人材紹介", "人材派遣", "特定技能支援", "ONE NEXUS", "ワンネク"):
+            if banned in blob:
+                problems.append(f"business/index.html: Service JSON-LD must not mention {banned}")
+        if "税抜" not in blob:
+            problems.append("business/index.html: Service JSON-LD must keep tax-exclusive prices")
 for f, text in pages.items():
     rel = f.relative_to(SITE).as_posix()
     if "/employers/" in rel and 'class="card bizcta"' in text:
@@ -288,6 +332,11 @@ if my.exists():
         if key in ("facebook", "instagram", "line", "whatsapp") and isinstance(url, str) and url.startswith("http"):
             if f'data-cta="follow_{key}"' not in my_html:
                 problems.append(f"my/index.html: missing follow_{key} button")
+    for need in ('class="sect share"', 'data-share-net="facebook"', 'data-cta="share_facebook"',
+                 'data-share-net="line"', 'data-cta="share_line"', 'data-cta="share_copy"',
+                 'data-cta="share_native"', 'ဤစာမျက်နှာကို မျှဝေရန်'):
+        if need not in my_html:
+            problems.append(f"my/index.html: missing {need}")
 
 partners = SITE / "partners" / "index.html"
 if partners.exists():
@@ -376,12 +425,30 @@ if col_root.exists():
                  'data-cta="column_job"', '/business/?contact=job#contact-biz',
                  '/business/column/2026-12-21-job-posting-for-foreign-workers/',
                  '/business/column/2026-12-21-easy-japanese-safety-instructions/',
+                 '/business/column/2026-12-22-residence-renewal-change-company-docs/',
+                 '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
+                 '/business/#ads-perks', '/ja/perks/', '/business/?contact=ads#contact-biz',
+                 '"@type":"CollectionPage"', '"@type":"ItemList"',
                  '採用前・求人準備', '受け入れ準備', '定着・現場の多言語化', '店舗・サービスのPR'):
         if need not in index_html:
             problems.append(f"business/column/index.html: missing {need}")
     col_pages = list(col_root.glob("*/index.html"))
-    if len(col_pages) < 8:
-        problems.append(f"business/column: expected at least 8 articles, found {len(col_pages)}")
+    if len(col_pages) < 10:
+        problems.append(f"business/column: expected at least 10 articles, found {len(col_pages)}")
+    if index_html:
+        blocks = jsonld_blocks(index_html)
+        collection = next((b for b in blocks if b.get("@type") == "CollectionPage"), None)
+        item_list = next((b for b in blocks if b.get("@type") == "ItemList"), None)
+        if not collection:
+            problems.append("business/column/index.html: CollectionPage JSON-LD is missing")
+        if not item_list:
+            problems.append("business/column/index.html: ItemList JSON-LD is missing")
+        else:
+            listed = [((x.get("url") or "").rstrip("/") + "/") for x in item_list.get("itemListElement") or []]
+            expected = sorted("/" + p.relative_to(SITE).as_posix().replace("index.html", "") for p in col_pages)
+            got = sorted(u.replace("https://liveworktoyama.com", "") for u in listed)
+            if item_list.get("numberOfItems") != len(col_pages) or got != expected:
+                problems.append("business/column/index.html: ItemList must include every column article once")
     for page_html in sorted(col_root.glob("*/index.html")):
         text = page_html.read_text(encoding="utf-8")
         rel = page_html.relative_to(SITE).as_posix()
@@ -423,6 +490,32 @@ if col_root.exists():
                          "/ja/guides/working-in-restaurants/",
                          "/cards/lwt-card-easy.pdf",
                          "/business/column/2026-12-21-first-month-retention-multilingual-rules/"):
+                if need not in text:
+                    problems.append(f"{rel}: missing {need}")
+        if "2026-12-22-residence-renewal-change-company-docs" in rel:
+            for need in ("2026年12月22日確認",
+                         "https://www.moj.go.jp/isa/applications/procedures/16-3.html",
+                         "https://www.moj.go.jp/isa/applications/procedures/16-2.html",
+                         "https://www.moj.go.jp/isa/about/region/nagoya/index.html",
+                         "行政書士",
+                         "/ja/guides/renewing-your-stay/",
+                         "/business/?contact=hiring#contact-biz",
+                         "/partners/",
+                         "/cards/lwt-card-business-ja.pdf",
+                         '"@type":"FAQPage"'):
+                if need not in text:
+                    problems.append(f"{rel}: missing {need}")
+        if "2026-12-22-multilingual-menu-pop-google-maps" in rel:
+            for need in ("2026年12月22日確認",
+                         "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/inbound_kaifuku/ukeire/kankochi/annaihyoji.html",
+                         "https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/",
+                         "https://www.pref.toyama.jp/102211/sushitoyamasns.html",
+                         "/ja/perks/",
+                         "/business/?contact=ads#contact-biz",
+                         "/business/#ads-perks",
+                         "/partners/",
+                         "/cards/lwt-card-ja.pdf",
+                         '"@type":"FAQPage"'):
                 if need not in text:
                     problems.append(f"{rel}: missing {need}")
 
@@ -495,11 +588,14 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: video must be _reels/fal/{slug}.mp4")
         prompt = str(cfg.get("prompt") or "")
         prompt_l = prompt.lower()
-        if slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth"):
+        if slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
+                    "owning-a-car", "my-number-card"):
             if "no people" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no people")
             if "no readable" not in prompt_l and "no text" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no readable writing or no text")
+            if "no logo" not in prompt_l:
+                problems.append(f"reels/{f.name}: AI prompt must say no logos")
         hook = cfg.get("hook")
         if not isinstance(hook, list) or not (1 <= len(hook) <= 2) or not all(isinstance(x, str) and x.strip() for x in hook):
             problems.append(f"reels/{f.name}: hook must be 1 or 2 non-empty lines")
@@ -515,7 +611,8 @@ if reels_dir.exists():
                 elif len(str(p.get("en"))) > 110:
                     problems.append(f"reels/{f.name}: point {i} en is too long for the reel card")
 
-for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth"):
+for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
+             "owning-a-car", "my-number-card"):
     if not (ROOT / "content" / "reels" / f"{slug}.json").exists():
         problems.append(f"reels/{slug}.json: missing")
 
@@ -532,7 +629,8 @@ for lang in LANGS:
                 if need not in html:
                     problems.append(f"{rel}: missing {need}")
     for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads",
-                 "nursery-and-school", "pregnancy-and-birth", "bringing-family-to-japan", "dentist-and-pharmacy"):
+                 "nursery-and-school", "pregnancy-and-birth", "owning-a-car", "my-number-card",
+                 "bringing-family-to-japan", "dentist-and-pharmacy"):
         page = SITE / lang / "guides" / slug / "index.html"
         if not page.exists():
             problems.append(f"/{lang}/guides/{slug}/: missing")
@@ -579,7 +677,7 @@ for lang in LANGS:
             if f'data-cta="guides_now_{slug.replace("-", "_")}"' not in html:
                 problems.append(f"{lang}/guides/index.html: missing now-guide {slug}")
 
-# SNS share cards: required OGP on home, life guides, /my/, /partners/ and business columns
+# SNS share cards: required OGP on home, life guides, /jobs/, /perks/, /my/, /partners/ and business columns
 OG_TITLE_MAX = 110
 OG_DESC_MAX = 220
 OG_GENERIC = ("/img/og-default.png", "/img/og-guides.png")
@@ -594,6 +692,13 @@ def _meta(html, *, prop=None, name=None):
 og_targets = []
 for lang in LANGS:
     og_targets.append(SITE / lang / "index.html")
+    og_targets.append(SITE / lang / "jobs" / "index.html")
+    og_targets.append(SITE / lang / "perks" / "index.html")
+    og_targets.append(SITE / lang / "students" / "index.html")
+    og_targets.append(SITE / lang / "guides" / "index.html")
+    og_targets.append(SITE / lang / "news" / "index.html")
+    for slug in ("owning-a-car", "my-number-card"):
+        og_targets.append(SITE / lang / "guides" / slug / "index.html")
     guides_root = SITE / lang / "guides"
     if guides_root.exists():
         og_targets.extend(sorted(p for p in guides_root.glob("*/index.html")))
@@ -617,6 +722,9 @@ for page in og_targets:
         "og:url": _meta(html, prop="og:url"),
         "og:type": _meta(html, prop="og:type"),
         "twitter:card": _meta(html, name="twitter:card"),
+        "twitter:title": _meta(html, name="twitter:title"),
+        "twitter:description": _meta(html, name="twitter:description"),
+        "twitter:image": _meta(html, name="twitter:image"),
     }
     for key, value in vals.items():
         if not value:
@@ -625,6 +733,16 @@ for page in og_targets:
         problems.append(f"{rel}: og:title is too long ({len(vals['og:title'])} > {OG_TITLE_MAX})")
     if vals["og:description"] and len(vals["og:description"]) > OG_DESC_MAX:
         problems.append(f"{rel}: og:description is too long ({len(vals['og:description'])} > {OG_DESC_MAX})")
+    if vals["twitter:title"] and len(vals["twitter:title"]) > OG_TITLE_MAX:
+        problems.append(f"{rel}: twitter:title is too long ({len(vals['twitter:title'])} > {OG_TITLE_MAX})")
+    if vals["twitter:description"] and len(vals["twitter:description"]) > OG_DESC_MAX:
+        problems.append(f"{rel}: twitter:description is too long ({len(vals['twitter:description'])} > {OG_DESC_MAX})")
+    if vals["twitter:title"] and vals["og:title"] and vals["twitter:title"] != vals["og:title"]:
+        problems.append(f"{rel}: twitter:title must match og:title")
+    if vals["twitter:description"] and vals["og:description"] and vals["twitter:description"] != vals["og:description"]:
+        problems.append(f"{rel}: twitter:description must match og:description")
+    if vals["twitter:image"] and vals["og:image"] and vals["twitter:image"] != vals["og:image"]:
+        problems.append(f"{rel}: twitter:image must match og:image")
     if vals["og:title"].endswith(" | Live & Work Toyama"):
         problems.append(f"{rel}: og:title should not repeat the site name")
     img = vals["og:image"]

@@ -32,14 +32,16 @@ const pages = [];
 for (const l of LANGS) {
   pages.push(`/${l}/`, `/${l}/news/`, `/${l}/guides/`, `/${l}/jobs/`, `/${l}/jobs/search/`, `/${l}/search/`, `/${l}/students/`, `/${l}/employers/`);
   const n = pick(`${l}/news`); if (n) pages.push(`/${l}/news/${n}/`);
-  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'pension-lump-sum', 'moving-out', 'nursery-and-school', 'pregnancy-and-birth', 'bringing-family-to-japan', 'dentist-and-pharmacy']) pages.push(`/${l}/guides/${g}/`);
+  for (const g of ['changing-jobs', 'driving-in-snow', 'help-in-your-language', 'tet-2027-in-toyama', 'passport-renewal-loss', 'heavy-snow-trains-buses-roads', 'pension-lump-sum', 'moving-out', 'nursery-and-school', 'pregnancy-and-birth', 'owning-a-car', 'my-number-card', 'bringing-family-to-japan', 'dentist-and-pharmacy']) pages.push(`/${l}/guides/${g}/`);
   pages.push(`/${l}/towns/toyama-city/`);
 }
 pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/',
   '/business/column/2026-12-21-onboarding-life-checklist-toyama/',
   '/business/column/2026-12-21-first-month-retention-multilingual-rules/',
   '/business/column/2026-12-21-job-posting-for-foreign-workers/',
-  '/business/column/2026-12-21-easy-japanese-safety-instructions/');
+  '/business/column/2026-12-21-easy-japanese-safety-instructions/',
+  '/business/column/2026-12-22-residence-renewal-change-company-docs/',
+  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/');
 for (const l of LANGS) pages.push(`/${l}/perks/`);
 
 const problems = [];
@@ -688,7 +690,7 @@ try {
       } },
     });
   });
-  await guideSharePage.goto(BASE + '/en/guides/tet-2027-in-toyama/');
+  await guideSharePage.goto(BASE + '/en/guides/owning-a-car/');
   const heading = await guideSharePage.locator('#h-share').textContent();
   const copy = guideSharePage.locator('[data-copy]');
   const field = guideSharePage.locator('#article-url');
@@ -1022,8 +1024,14 @@ try {
       !await keyboardPage.locator('#topic-pr').isVisible() ||
       await keyboardPage.locator('.col-topic-nav a.chip').count() !== 4 ||
       !await keyboardPage.locator('a[href="/business/column/2026-12-21-job-posting-for-foreign-workers/"]').first().isVisible() ||
-      !await keyboardPage.locator('a[href="/business/column/2026-12-21-easy-japanese-safety-instructions/"]').first().isVisible()) {
-    problems.push('business column index: topic groups and the two new articles must be visible without JavaScript');
+      !await keyboardPage.locator('a[href="/business/column/2026-12-21-easy-japanese-safety-instructions/"]').first().isVisible() ||
+      !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-22-residence-renewal-change-company-docs/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-pr a[href="/business/column/2026-12-22-multilingual-menu-pop-google-maps/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-pr a[href="/business/#ads-perks"]').isVisible() ||
+      !await keyboardPage.locator('#topic-pr a[href="/ja/perks/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-pr a[href="/partners/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-pr a[href="/business/?contact=ads#contact-biz"]').isVisible()) {
+    problems.push('business column index: topic groups, the new articles and the PR paths must be visible without JavaScript');
   }
   await keyboardPage.locator('.col-topic-nav a[href="#topic-retain"]').press('Enter');
   if (new URL(keyboardPage.url()).hash !== '#topic-retain' ||
@@ -1033,8 +1041,11 @@ try {
   await keyboardPage.goto(BASE + '/business/');
   if (!await keyboardPage.locator('#biz-columns').isVisible() ||
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-21-job-posting-for-foreign-workers/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-22-residence-renewal-change-company-docs/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-pr a[href="/business/column/2026-12-22-multilingual-menu-pop-google-maps/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-pr a[href="/business/#ads-perks"]').isVisible() ||
       !await keyboardPage.locator('a[data-cta="biz_columns_hearing"]').isVisible()) {
-    problems.push('business page: grouped columns and the hearing CTA must be visible without JavaScript');
+    problems.push('business page: grouped columns, the new articles, the PR paths and the hearing CTA must be visible without JavaScript');
   }
   await keyboardPage.goto(BASE + '/en/news/?topic=rules');
   if (await keyboardPage.locator('[data-news-filter]').isVisible() ||
@@ -1180,6 +1191,12 @@ try {
     problems.push('mobile header: the menu must show student and business links without JavaScript');
   }
   await keyboardPage.goto(BASE + '/my/');
+  if (await keyboardPage.locator('#h-share').textContent() !== 'ဤစာမျက်နှာကို မျှဝေရန်' ||
+      !await keyboardPage.locator('a[data-cta="share_facebook"]').count() ||
+      !await keyboardPage.locator('a[data-cta="share_line"]').count() ||
+      !await keyboardPage.locator('[data-cta="share_copy"]').count()) {
+    problems.push('myanmar page: share, LINE and copy-link buttons must be present');
+  }
   const burmeseHelp = keyboardPage.locator('footer a[href="#phone"]');
   await Promise.all([
     keyboardPage.waitForURL(url => url.hash === '#phone', { timeout: 5000 }),
