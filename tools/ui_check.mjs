@@ -1206,7 +1206,7 @@ try {
     }
     await keyboardPage.goto(BASE + `/${lang}/guides/changing-jobs/`);
     const contents = keyboardPage.locator('.guide-contents');
-    await contents.locator('summary').click();
+    if (!await contents.evaluate(d => d.open)) await contents.locator('summary').click();
     const contentsLinks = await contents.locator('li a').evaluateAll(items => items.map(a => a.getAttribute('href')));
     const headings = await keyboardPage.locator('.prose h2[id], #h-links').evaluateAll(items => items.map(h => '#' + h.id));
     if (JSON.stringify(contentsLinks) !== JSON.stringify(headings)) {

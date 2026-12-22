@@ -612,3 +612,34 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 }
 @media print{.rv{opacity:1}}
 .lead+h2{margin-top:30px}
+/* Reading (2026-12-22): news, guides and employer columns share this. Bold labels, clear sections, short paragraphs (tools/readable.py) */
+.narrow>h1{font-size:clamp(26px,3.6vw,38px);line-height:1.32;letter-spacing:-.01em;margin:8px 0 12px;text-wrap:pretty}
+.prose{line-height:1.8}
+.prose h2{font-size:clamp(21px,2.4vw,25px);line-height:1.4;margin:44px 0 12px;padding:2px 0 2px 14px;border-left:5px solid var(--grn);text-wrap:pretty}
+.prose>h2:first-child{margin-top:28px}
+.prose p{margin:12px 0}
+.prose ol,.prose ul,.box ol,.box ul{padding-left:1.5em}
+.prose li{margin:10px 0;padding-left:2px}
+.box li{margin:8px 0}
+.prose li::marker,.box li::marker{color:var(--grn);font-weight:700}
+.who{margin:0 0 14px;display:grid;gap:10px}
+.who>div{display:grid;gap:2px;padding:12px 14px;border-radius:10px;background:var(--card)}
+.who dt{font-size:14px;font-weight:900;color:var(--grn);line-height:1.5}
+.who dd{margin:0;font-weight:500}
+.who:last-child{margin-bottom:0}
+.next{margin:0 0 28px}
+.next ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.next a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:10px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-weight:700;line-height:1.5;text-decoration:none}
+.next a::after{content:"→";flex:none}
+.next a:hover{border-color:var(--bay)}
+.words3{border:1px solid var(--line)}
+.words3 b{color:var(--bay)}
+.guide-contents{margin:0 0 20px}
+.guide-contents a{line-height:1.5;text-decoration:none;padding:4px 0}
+.guide-contents a:hover{text-decoration:underline}
+.guide-contents li+li{border-top:1px solid var(--line)}
+.prose details.faq{margin:0 0 10px}
+.prose details.faq>ul,.prose details.faq>ol{margin:0 18px 14px}
+.narrow>.lead{font-size:16px;line-height:1.75;margin-bottom:18px}
+.prose+.box,.prose+.src{margin-top:36px}
+@media(max-width:600px){.outing-facts dl{display:block}.outing-facts dt{font-size:14px;font-weight:900;color:var(--grn);margin-top:12px}.outing-facts dl>dt:first-child{margin-top:0}.who dt{font-size:14px}}
