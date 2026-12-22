@@ -397,5 +397,51 @@
    "site_clicks": 27,
    "site_impressions": 2766
   }
+ },
+ {
+  "id": "2026-12-23-9",
+  "date": "2026-12-23",
+  "kind": "reading",
+  "title": "PCのヘッダーを5言語とも1段に",
+  "why": "ベトナム語はどの画面幅でも2段、ほかの言語も1100px前後で2段になり、本文が50px下がっていた",
+  "pages": [
+   "/vi/ /en/ /ja/ /id/ /easy/"
+  ],
+  "metric": "engaged",
+  "undo": "style.css の最後の2行（Header on one line）を消す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766
+  }
+ },
+ {
+  "id": "2026-12-23-10",
+  "date": "2026-12-23",
+  "kind": "reading",
+  "title": "パートの社会保険の記事：条件を先頭に、引かれる金額の例を追加",
+  "why": "英語で開いた10回のうち7回、インドネシア語で5回のうち4回がすぐ閉じられた。最初の画面に『自分は入れるか』の答えがなかった",
+  "pages": [
+   "/en/news/2026-12-06-part-time-social-insurance/ /id/news/2026-12-06-part-time-social-insurance/ /vi/news/2026-12-06-part-time-social-insurance/ /ja/news/2026-12-06-part-time-social-insurance/ /easy/news/2026-12-06-part-time-social-insurance/"
+  ],
+  "metric": "engaged",
+  "undo": "PRを戻す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766
+  }
  }
 ]
