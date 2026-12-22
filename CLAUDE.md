@@ -76,7 +76,7 @@
    5. SNS：ニュースは週3回のまま、投稿文から生活ガイド・困ったときページへ案内する。2026-12-20 オーナー指示（ガイドの動画を毎日）：記事のない日（火・木・土・日）は、生活ガイドを1つ紹介する縦長動画を Facebook と Instagram に1本投稿する
       1. 設定は content/reels/<ガイド>.json（prompt、hook、要点3つ（en・easy）、cta）。要点はガイドに書いてある事実だけ。"posted" がないものから、季節に合うものを選ぶ。なければ新しく作る（季節・検索語・よく読まれるガイドから）
       2. `python3 tools/fal_clip.py content/reels/<ガイド>.json` で fal.ai（MiniMax、9:16、6秒、約0.48ドル）の背景動画を作る（鍵は mcp.fal.ai 向けに環境に保存済み）→ 必ずコマを目で見て、文字・看板・ロゴ・顔が目立つもの、ガイドの内容と食い違う場面は作り直す → `node tools/make_guide_reel.mjs content/reels/<ガイド>.json` → `python3 tools/post_guide_reel.py --stage <ガイド>` → 公開 → `python3 tools/post_guide_reel.py <ガイド>` → json に "posted": 日付 → 記録と動画の削除を公開
-      2-2. 図で動く動画（2026-12-22 オーナー指示「投稿して取り入れる」）：日付・お金・手順など数字が主役のガイドは、fal.ai を使わず HyperFrames（無料、Apache-2.0）で作る。content/reels/<ガイド>.json に "scenes" を書くと、同じ `node tools/make_guide_reel.mjs` が tools/motion_reel.mjs で作る（fal_clip.py は実行しない。video・ai・prompt は書かない）。場面の型は flip（日めくり）、grid（カレンダー）、amount（お金の引き算。paycalc を書くと手取り計算と同じ数字か確かめる）、rows（一覧）。書き方は tools/motion_reel.mjs の先頭、見本は public-holidays-in-japan と pay-slip。季節・暮らしのガイドは今までどおり fal.ai の映像にし、2種類を混ぜて同じ見た目を続けない
+      2-2. 図で動く動画（2026-12-22 オーナー指示「投稿して取り入れる」）：日付・お金・手順など数字が主役のガイドは、fal.ai を使わず HyperFrames（無料、Apache-2.0）で作る。content/reels/<ガイド>.json に "scenes" を書くと、同じ `node tools/make_guide_reel.mjs` が tools/motion_reel.mjs で作る（fal_clip.py は実行しない。video・ai・prompt は書かない）。場面の型は flip（日めくり）、grid（カレンダー）、amount（お金の引き算。paycalc を書くと手取り計算と同じ数字か確かめる）、rows（一覧）。書き方は tools/motion_reel.mjs の先頭、見本は public-holidays-in-japan と pay-slip。2026-12-22 に HyperFrames の公式スキル4つを .claude/skills に入れた（オーナー指示）。型や動きを直すときは先に hyperframes スキルを読む。利用状況の送信はしない（決まりは .claude/skills/README.md）。文字は Instagram の表示に隠れない範囲（上14%・下35%を空ける）に置き、はみ出すと作成が止まる。季節・暮らしのガイドは今までどおり fal.ai の映像にし、2種類を混ぜて同じ見た目を続けない
       3. AI で作った動画であることを、動画の中と投稿文に必ず書く。fal.ai の料金は1本約0.48ドル。1日1本まで
 
 1. 生活（約4割）：雪道、ゴミ、病院、銀行、スーパー、季節の注意など
@@ -233,6 +233,7 @@
 2. 毎週月曜の自動見直し（スケジュールタスク「週次のサイト改善」）
    1. 先週と比べて、よく見られているページ、すぐ離脱されるページ（hint_low_engagement）、検索で表示されるのにクリックされないページ（hint_low_ctr）、応募ボタンのクリック（apply_click）、言語別・端末別の閲覧を見る
    2. 改善を1週間に最大3つ選ぶ。それぞれ「データで見えたこと → 仮説 → 変更 → 2週間後に見る数字」を決める
+   2-2. 見直しには .claude/skills のスキルを使う（2026-12-22 オーナー指示「サイトの運営改善のためにあるとよいスキルやプラグインはどんどん採用して」）：題名・検索は seo-audit、AI検索は ai-seo、企業ページは cro、速度と読みやすさは web-quality-audit。月1回、最初の月曜に `node tools/lighthouse.mjs` で主なページを測る。新しいスキルは中身とライセンスを読んでから入れ、.claude/skills/README.md に出典・版・決まりを書く（同じ役目のものは増やさない。お金や外部アカウントが要るものはオーナーに提案するだけ）
    3. 変更して公開し、`docs/運用ノート.md` に記録する。2週間後の見直しで数字が悪くなっていたら元に戻す
 3. 自動で変えてよいもの
    1. ページの title・description、見出し、本文の言い回し、ボタンの文言と位置、セクションの順番、トップで目立たせる内容、サイト内リンク

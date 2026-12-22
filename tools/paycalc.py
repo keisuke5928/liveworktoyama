@@ -84,9 +84,14 @@ def build(b, lang):
     prefs = "".join(f'<option value="{k}"{" selected" if k == "toyama" else ""}>{esc(D["pref_names"][k][1 if lang in ("ja", "easy") else 0])}</option>' for k in R["health"])
     deps = "".join(f'<option value="{n}">{n}</option>' for n in range(0, 8))
     chk = lambda n, label, on=False: f'<label class="chk"><input type="checkbox" name="{n}" value="1"{" checked" if on else ""}> {esc(label)}</label>'
+    # the first answer is already in the HTML, so the page does not jump when the script starts (same rows as paycalc.js)
+    d0 = compute(pay=220000)
+    row = lambda tag, label, v, cls="": f'<div class="prow{cls}"><span>{esc(label)}</span><{tag}>{"−" if v < 0 else ""}¥{abs(v):,}</{tag}></div>'
+    first = (row("strong", x["net"], d0["net"], " net") + row("span", x["total"], 220000)
+             + "".join(row("span", x[k], -d0[k]) for k in ("health", "pension", "employment", "income")) + row("span", x["year"], d0["net"] * 12))
     labels = json.dumps({k: x[k] for k in ("net", "health", "pension", "employment", "income", "resident", "rent", "total", "year")}, ensure_ascii=False).replace("<", "\\u003c")
     form = (
-        f'<form class="sform card paycalc" id="paycalc" hidden aria-label="{esc(x["h1"])}">'
+        f'<form class="sform card paycalc" id="paycalc" aria-label="{esc(x["h1"])}">'
         f'<label>{esc(x["mode"])}<select name="mode"><option value="month">{esc(x["mode_month"])}</option><option value="hour">{esc(x["mode_hour"])}</option></select></label>'
         f'<label>{esc(x["pay"])}<input name="pay" type="number" inputmode="numeric" min="0" max="2000000" step="1" value="220000"></label>'
         f'<label class="hours" hidden>{esc(x["hours"])}<input name="hours" type="number" inputmode="numeric" min="0" max="300" step="1" value="168"></label>'
@@ -95,9 +100,9 @@ def build(b, lang):
         f'<label>{esc(x["work"])}<select name="work"><option value="general">{esc(x["work_general"])}</option><option value="special">{esc(x["work_special"])}</option></select></label>'
         f'<label>{esc(x["rent_in"])}<input name="rent" type="number" inputmode="numeric" min="0" max="500000" step="1" value="0"></label>'
         f'<div class="chks">{chk("insured", x["insured"], True)}{chk("care", x["care"])}{chk("resident", x["resident_in"])}</div></form>'
-        f'<div class="card payout" id="payout" role="status" aria-live="polite" hidden></div>'
+        f'<div class="card payout" id="payout" role="status" aria-live="polite">{first}</div>'
         f'<script type="application/json" id="paycalc-rates">{json.dumps(R)}</script><script type="application/json" id="paycalc-labels">{labels}</script>'
-        f'<noscript><p class="note">{esc(x["noscript"])}</p></noscript>')
+        f'<noscript><style>#paycalc,#payout{{display:none}}</style><p class="note">{esc(x["noscript"])}</p></noscript>')
     rows = ""
     for pay in (180000, 200000, 220000, 250000, 300000, 350000):
         a, c = compute(pay), compute(pay, resident=True)
