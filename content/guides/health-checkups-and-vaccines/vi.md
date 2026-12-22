@@ -1,5 +1,6 @@
 title: Khám sức khỏe và tiêm chủng ở Toyama ở đâu?
 description: Khám sức khỏe và tiêm chủng ở Toyama: khám của công ty, khám sức khỏe đặc định của TP. Toyama (đến 28/12/2026, miễn phí), tầm soát ung thư, tiêm cúm đến 31/1/2027, và tiêm định kỳ cho trẻ. Trang chính thức kiểm tra ngày 2026-12-22.
+og_description: Khám sức khỏe và tiêm chủng ở Toyama: khám của công ty, khám đặc định của TP. Toyama đến 28/12/2026, tầm soát ung thư, tiêm cúm đến 31/1/2027.
 ---
 Nếu sốt hoặc đau, xem [Khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/). Cách tham gia bảo hiểm: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
 

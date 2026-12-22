@@ -1,5 +1,6 @@
 title: How do I send money abroad from Japan safely?
 description: How to send money from Japan to your home country: use a bank or a funds transfer service provider registered with the Financial Services Agency, check fees, and never use an unregistered underground bank. Toyama contacts included.
+og_description: Send money from Japan safely: use a bank or a registered funds transfer provider, check fees, and never use an unregistered underground bank. Toyama contacts included.
 ---
 Many people in Toyama send money home for family living costs. The Financial Services Agency says overseas remittance is legal only through a bank or a registered funds transfer service provider. Opening an account: [Bank account](/en/guides/bank-account/).
 

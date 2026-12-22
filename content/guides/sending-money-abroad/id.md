@@ -1,5 +1,6 @@
 title: Bagaimana mengirim uang dari Jepang ke luar negeri dengan aman?
 description: Cara mengirim uang dari Jepang ke negara asal: pakai bank atau perusahaan transfer dana yang terdaftar di Badan Layanan Keuangan, cek biaya, dan jangan pakai bank bawah tanah yang tidak terdaftar. Ada kontak di Toyama.
+og_description: Kirim uang dari Jepang dengan aman: pakai bank atau perusahaan transfer yang terdaftar, cek biaya, dan jangan pakai bank bawah tanah. Ada kontak di Toyama.
 ---
 Banyak orang di Toyama mengirim uang untuk biaya hidup keluarga. Badan Layanan Keuangan menyatakan pengiriman uang ke luar negeri hanya sah melalui bank atau perusahaan transfer dana yang terdaftar. Membuka rekening: [Rekening bank](/id/guides/bank-account/).
 

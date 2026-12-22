@@ -1,5 +1,6 @@
 title: Xin vĩnh trú ở Nhật như thế nào?
 description: Vĩnh trú (eiju) ở Nhật: ai có thể nộp đơn, quy định thường trú 10 năm, thuế và nenkin, lệ phí từ tháng 10/2026 (200.000 yên), thời gian xét 4–6 tháng, nộp đơn ở Toyama. Chúng tôi không đánh giá từng trường hợp.
+og_description: Vĩnh trú ở Nhật: ai nộp đơn được, quy định thường trú 10 năm, thuế và nenkin, lệ phí từ tháng 10/2026 (200.000 yên), xét 4–6 tháng, nộp đơn ở Toyama.
 ---
 Vĩnh trú là một loại đổi tư cách lưu trú. Cục xuất nhập cảnh xét từng người. Trang này chỉ nêu quy định chung. Trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi.
 

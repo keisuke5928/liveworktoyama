@@ -1,5 +1,6 @@
 title: Bagaimana mengajukan izin tinggal tetap di Jepang?
 description: Izin tinggal tetap (eiju) di Jepang: siapa yang bisa mengajukan, aturan tinggal 10 tahun, pajak dan nenkin, biaya sejak Oktober 2026 (200.000 yen), waktu proses 4–6 bulan, dan tempat mengajukan di Toyama. Kami tidak menilai kasus pribadi.
+og_description: Izin tinggal tetap di Jepang: siapa yang bisa mengajukan, aturan tinggal 10 tahun, pajak dan nenkin, biaya sejak Oktober 2026 (200.000 yen), proses 4–6 bulan, dan tempat di Toyama.
 ---
 Izin tinggal tetap adalah salah satu perubahan status tinggal. Imigrasi memeriksa setiap orang. Halaman ini hanya menjelaskan aturan umum. Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
 

@@ -652,13 +652,23 @@ if reels_dir.exists():
         prompt = str(cfg.get("prompt") or "")
         prompt_l = prompt.lower()
         if slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
-                    "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy"):
+                    "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy",
+                    "permanent-residence", "sending-money-abroad"):
             if "no people" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no people")
             if "no readable" not in prompt_l and "no text" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no readable writing or no text")
             if "no logo" not in prompt_l:
                 problems.append(f"reels/{f.name}: AI prompt must say no logos")
+        if slug in ("permanent-residence", "sending-money-abroad"):
+            if "no hands" not in prompt_l:
+                problems.append(f"reels/{f.name}: AI prompt must say no hands")
+            if "no sign" not in prompt_l:
+                problems.append(f"reels/{f.name}: AI prompt must say no signs")
+            if "no document" not in prompt_l:
+                problems.append(f"reels/{f.name}: AI prompt must say no documents")
+            if slug == "sending-money-abroad" and "no banknote" not in prompt_l:
+                problems.append(f"reels/{f.name}: AI prompt must say no banknotes")
         hook = cfg.get("hook")
         if not isinstance(hook, list) or not (1 <= len(hook) <= 2) or not all(isinstance(x, str) and x.strip() for x in hook):
             problems.append(f"reels/{f.name}: hook must be 1 or 2 non-empty lines")
@@ -675,7 +685,8 @@ if reels_dir.exists():
                     problems.append(f"reels/{f.name}: point {i} en is too long for the reel card")
 
 for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
-             "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy"):
+             "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy",
+             "permanent-residence", "sending-money-abroad"):
     if not (ROOT / "content" / "reels" / f"{slug}.json").exists():
         problems.append(f"reels/{slug}.json: missing")
 
@@ -712,7 +723,7 @@ for lang in LANGS:
                     problems.append(f"{rel}: missing {need}")
     for slug in ("driving-in-snow", "tet-2027-in-toyama", "passport-renewal-loss", "heavy-snow-trains-buses-roads",
                  "nursery-and-school", "pregnancy-and-birth", "owning-a-car", "my-number-card",
-                 "bringing-family-to-japan", "dentist-and-pharmacy"):
+                 "bringing-family-to-japan", "dentist-and-pharmacy", "permanent-residence", "sending-money-abroad"):
         page = SITE / lang / "guides" / slug / "index.html"
         if not page.exists():
             problems.append(f"/{lang}/guides/{slug}/: missing")
@@ -726,6 +737,52 @@ for lang in LANGS:
                 problems.append(f"{rel}: missing {need}")
         if 'id="h-share"' in html and "Share this guide" not in html and lang == "en":
             problems.append(f"{rel}: guide share heading must say Share this guide")
+
+# list and Japanese pages that Wave 7 adds share and follow to
+for lang in LANGS:
+    for rel, heading in (
+        (f"{lang}/students/index.html", None),
+        (f"{lang}/guides/index.html", None),
+        (f"{lang}/jobs/index.html", None),
+    ):
+        page = SITE / rel
+        if not page.exists():
+            problems.append(f"{rel}: missing")
+            continue
+        html = page.read_text(encoding="utf-8")
+        for need in ('class="sect share"', 'data-share-net="facebook"', 'data-cta="share_facebook"',
+                     'data-share-net="line"', 'data-cta="share_line"', 'data-cta="share_copy"',
+                     'data-cta="share_native"', 'data-cta="follow_facebook"'):
+            if need not in html:
+                problems.append(f"{rel}: missing {need}")
+        if lang == "en" and "Share this page" not in html:
+            problems.append(f"{rel}: page share heading must say Share this page")
+
+for rel, heading in (
+    ("about/index.html", "このページをシェア"),
+    ("partners/index.html", "このページをシェア"),
+    ("business/index.html", "このページを共有する"),
+    ("business/column/index.html", "このページを共有する"),
+):
+    page = SITE / rel
+    if not page.exists():
+        problems.append(f"{rel}: missing")
+        continue
+    html = page.read_text(encoding="utf-8")
+    for need in ('class="sect share"', 'data-cta="share_facebook"', 'data-cta="share_line"',
+                 'data-cta="share_copy"', 'data-cta="share_native"', 'data-cta="follow_facebook"', heading):
+        if need not in html:
+            problems.append(f"{rel}: missing {need}")
+col_share_root = SITE / "business" / "column"
+if col_share_root.exists():
+    for sample in sorted(col_share_root.glob("*/index.html")):
+        html = sample.read_text(encoding="utf-8")
+        rel = sample.relative_to(SITE).as_posix()
+        for need in ('class="sect share"', 'data-cta="share_facebook"', 'data-cta="share_line"',
+                     'data-cta="share_copy"', 'data-cta="share_native"', 'data-cta="follow_facebook"',
+                     "このページを共有する"):
+            if need not in html:
+                problems.append(f"{rel}: missing {need}")
 
 # first-visit paths from SNS and poster QR: language chips and this season's guides
 import datetime
@@ -779,7 +836,8 @@ for lang in LANGS:
     og_targets.append(SITE / lang / "students" / "index.html")
     og_targets.append(SITE / lang / "guides" / "index.html")
     og_targets.append(SITE / lang / "news" / "index.html")
-    for slug in ("owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy"):
+    for slug in ("owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy",
+                 "permanent-residence", "sending-money-abroad"):
         og_targets.append(SITE / lang / "guides" / slug / "index.html")
     guides_root = SITE / lang / "guides"
     if guides_root.exists():
@@ -792,7 +850,8 @@ for lang in LANGS:
     if news_root.exists():
         og_targets.extend(sorted(p for p in news_root.glob("*/index.html")))
 og_targets += [SITE / "my" / "index.html", SITE / "partners" / "index.html", SITE / "business" / "column" / "index.html",
-               SITE / "about" / "index.html", SITE / "business" / "index.html"]
+               SITE / "about" / "index.html", SITE / "business" / "index.html", SITE / "poster" / "index.html",
+               SITE / "yado-app" / "index.html"]
 col_root = SITE / "business" / "column"
 if col_root.exists():
     og_targets.extend(sorted(p for p in col_root.glob("*/index.html")))

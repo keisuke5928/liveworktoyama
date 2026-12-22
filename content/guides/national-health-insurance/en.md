@@ -1,5 +1,6 @@
 title: Do foreign residents join National Health Insurance in Japan?
 description: National Health Insurance in Japan: who must join if their stay is over 3 months, the 14-day notice, Toyama City counters and FY2026 premiums, clinic copay, and what to do if you cannot pay. Official pages checked on 2026-12-22.
+og_description: National Health Insurance in Japan: who must join if their stay is over 3 months, the 14-day notice, Toyama City counters and FY2026 premiums, and clinic copay.
 ---
 If your company does not cover you, you join National Health Insurance (NHI) in the city where you live. For a clinic visit, see [If you get sick or hurt](/en/guides/sick-or-hurt/). For checkups and vaccines, see [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/).
 

@@ -1,5 +1,6 @@
 title: Apakah warga asing wajib ikut Asuransi Kesehatan Nasional di Jepang?
 description: Asuransi Kesehatan Nasional di Jepang: siapa yang wajib ikut jika tinggal lebih dari 3 bulan, laporan dalam 14 hari, loket dan iuran tahun 2026 di Kota Toyama, biaya saat berobat, dan apa yang dilakukan jika tidak bisa membayar. Halaman resmi dicek pada 2026-12-22.
+og_description: Asuransi Kesehatan Nasional di Jepang: siapa yang wajib ikut jika tinggal lebih dari 3 bulan, laporan 14 hari, loket dan iuran 2026 di Kota Toyama, biaya berobat.
 ---
 Jika perusahaan tidak menanggung asuransi kesehatan, Anda ikut Asuransi Kesehatan Nasional (NHI) di kota tempat tinggal. Saat berobat: [Jika sakit atau terluka](/id/guides/sick-or-hurt/). Pemeriksaan kesehatan dan vaksin: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/).
 

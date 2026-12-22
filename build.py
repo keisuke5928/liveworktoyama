@@ -472,16 +472,20 @@ def share_block(lang, path, title, kind="article"):
     heading = {"guide": "share_guide", "page": "share_page"}.get(kind, "share")
     lead = {"guide": "share_guide_lead", "page": "share_lead"}.get(kind, "share_lead")
     url_label = {"guide": "guide_url", "page": "page_url"}.get(kind, "article_url")
+    heading_text = "このページを共有する" if kind == "biz" else t(lang, heading)
+    lead_text = "社内の採用担当や現場の方にも送ってください。登録は不要です。" if kind == "biz" else t(lang, lead)
+    url_label_text = "ページのリンク" if kind == "biz" else t(lang, url_label)
+    copy_lang = "ja" if kind == "biz" else lang
     a = lambda net, href, label, mobile=False: (
         f'<a class="btn sm" href="{href}" target="_blank" rel="noopener" data-share-net="{net}" data-cta="share_{net}"'
         f'{" data-mobile hidden" if mobile else ""}>{label}</a>'
     )
     return (
-        f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(t(lang, heading))}</h2>'
-        f'<p class="share-lead">{esc(t(lang, lead))}</p><div class="btns">'
-        + f'<button class="btn sm" type="button" data-share data-cta="share_native" data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(lang, "share_native"))}</button>'
-        f'<button class="btn sm" type="button" data-copy data-cta="share_copy" data-done="{esc(t(lang, "copied"))}" '
-        f'data-manual="{esc(t(lang, "copy_manual"))}" hidden>{esc(t(lang, "copy_link"))}</button>'
+        f'<section class="sect share" aria-labelledby="h-share"><h2 id="h-share">{esc(heading_text)}</h2>'
+        f'<p class="share-lead">{esc(lead_text)}</p><div class="btns">'
+        + f'<button class="btn sm" type="button" data-share data-cta="share_native" data-title="{esc(title)}" data-url="{esc(url)}" hidden>{esc(t(copy_lang, "share_native"))}</button>'
+        f'<button class="btn sm" type="button" data-copy data-cta="share_copy" data-done="{esc(t(copy_lang, "copied"))}" '
+        f'data-manual="{esc(t(copy_lang, "copy_manual"))}" hidden>{esc(t(copy_lang, "copy_link"))}</button>'
         + a("facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}", "Facebook")
         + a("messenger", f"fb-messenger://share/?link={u}", "Messenger", True)
         + a("whatsapp", f"https://wa.me/?text={share_text}", "WhatsApp")
@@ -489,9 +493,9 @@ def share_block(lang, path, title, kind="article"):
         + a("viber", f"viber://forward?text={share_text}", "Viber", True)
         + "</div>"
         f'<p class="note" data-copy-status role="status"></p>'
-        f'<div class="share-url" data-copy-field><label for="article-url">{esc(t(lang, url_label))}</label>'
+        f'<div class="share-url" data-copy-field><label for="article-url">{esc(url_label_text)}</label>'
         f'<input id="article-url" type="url" value="{esc(url)}" readonly></div>'
-        + follow_links(lang) + '</section>'
+        + (follow_links_biz() if kind == "biz" else follow_links(lang)) + '</section>'
     )
 
 
@@ -521,6 +525,15 @@ def follow_links(lang):
         return ""
     btns = "".join(f'<a class="btn sm ghost" href="{esc(u)}" target="_blank" rel="noopener" data-cta="follow_{k}">{esc(social_label(k))}</a>' for k, u in social)
     return f'<p class="follow-lead">{esc(t(lang, "follow_lead"))}</p><div class="btns">{btns}</div>'
+
+
+def follow_links_biz():
+    """Follow buttons for Japanese employer pages, with copy that fits company readers."""
+    social = [(k, u) for k, u in SITE.get("social", {}).items() if web_url(u) and k in FOLLOW_KEYS]
+    if not social:
+        return ""
+    btns = "".join(f'<a class="btn sm ghost" href="{esc(u)}" target="_blank" rel="noopener" data-cta="follow_{k}">{esc(social_label(k))}</a>' for k, u in social)
+    return '<p class="follow-lead">企業向けのコラムやお知らせも Facebook などで案内します。フォローはこちら：</p><div class="btns">' + btns + "</div>"
 
 
 def follow_links_my():
@@ -1323,6 +1336,7 @@ def build_guides_list(lang):
             f'<div class="grid">{"".join(cards)}</div></section>',
             top0=True,
         )
+    body += "\n" + band(share_block(lang, path, t(lang, "guides_h1"), kind="page"), narrow=True)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_guides"), path)]
     ld = [crumbs_ld(crumbs), {
         "@context": "https://schema.org", "@type": "CollectionPage", "name": t(lang, "guides_h1"), "url": BASE + path,
@@ -2264,6 +2278,7 @@ def build_jobs(lang):
         body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "jobs_life_h"))}</h2></div>'
                              f'<p class="note">{esc(t(lang, "jobs_life_lead"))}</p><div class="ggrid">{life}</div>')
     body += "\n" + band('<p class="note" lang="ja">求人の掲載・修正のご依頼、外国人スタッフの採用のご相談は <a data-cta="jobs_biz" href="/business/">企業のみなさまへ</a>（無料ヒアリングあり）</p>', top0=True)
+    body += "\n" + band(share_block(lang, path, t(lang, "jobs_h1"), kind="page"), narrow=True)
     n_all = len(JOBS) + len(AUTO_JOBS)
     job_parts = [{"@type": "WebPage", "name": t(lang, "jobs_city_h1", city=t(lang, "region_" + r)),
                   "url": BASE + f"/{lang}/jobs/{region_slug(r)}/"} for r in REGION_ORDER if all_jobs_in(r)]
@@ -2864,6 +2879,7 @@ def build_students(lang):
     body += "\n" + band(f'<div class="rule"><p>{esc(t(lang, "students_rule"))}</p></div>'
                          f'<div class="btns"><a class="btn" href="/{lang}/jobs/search/?emp=part_time">{esc(t(lang, "students_jobs_btn"))}</a>'
                          f'<a class="btn ghost" href="/{lang}/guides/changing-jobs/">{esc(t(lang, "visa_check_link"))}</a></div>')
+    body += "\n" + band(share_block(lang, path, t(lang, "students_h1"), kind="page"), narrow=True)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_students"), path)]
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": UI[lang]["hreflang"], "mainEntity": faq}]
     page(lang, path, t(lang, "students_h1"), t(lang, "students_desc"), body, section="students",
@@ -2895,6 +2911,10 @@ def build_ja_page(name, section):
                  f'<div><b>6</b><span>言語（英語・やさしい日本語・日本語・ベトナム語・インドネシア語、ミャンマー語は入口ページ）</span></div><div><b>{len(GUIDES)}</b><span>生活・仕事のガイド</span></div></div>'
                  f'<p class="note">{TODAY_JST.month}月{TODAY_JST.day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
         body = body.replace("<!--STATS-->", stats)
+    if name in ("about", "partners"):
+        body += "\n" + band(share_block("ja", path, meta["title"], kind="page"), narrow=True)
+    elif name == "business":
+        body += "\n" + band(share_block("ja", path, meta["title"], kind="biz"), narrow=True)
     page("ja", path, meta["title"], meta["description"], body, section=section, ja_only=True, jsonld=ld, slim=False,
          alternates={"ja": path}, og_image=og_for("ja", name) if name in ("partners", "business", "about", "poster", "yado-app") else None)
 
@@ -3112,7 +3132,8 @@ def build_business_column():
         date_label = "更新" if meta.get("updated") else "公開"
         body = band(crumbs_html(crumbs, "ja") + f'<p class="meta">{esc(shown)} {date_label} ・ 企業向けコラム</p>'
                     + f'<h1>{esc(meta["title"])}</h1>\n<p class="lead">{esc(meta["description"])}</p>\n'
-                    + sec["body"] + related + cta, narrow=True)
+                    + sec["body"] + related + cta
+                    + share_block("ja", path, meta["title"], kind="biz"), narrow=True)
         ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Article", "inLanguage": "ja",
               "headline": meta["title"], "description": meta["description"], "datePublished": meta.get("date"),
               "dateModified": meta.get("updated", meta.get("date")), "mainEntityOfPage": BASE + path,
@@ -3128,7 +3149,8 @@ def build_business_column():
     if not items:
         return
     crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/")]
-    body = band(crumbs_html(crumbs, "ja") + biz_column_groups_html(compact=False), narrow=True)
+    body = band(crumbs_html(crumbs, "ja") + biz_column_groups_html(compact=False)
+                + share_block("ja", "/business/column/", "企業向けコラム", kind="biz"), narrow=True)
     item_list = {
         "@context": "https://schema.org",
         "@type": "ItemList",

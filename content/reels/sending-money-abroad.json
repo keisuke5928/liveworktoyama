@@ -1,0 +1,27 @@
+{
+ "guide": "sending-money-abroad",
+ "video": "_reels/fal/sending-money-abroad.mp4",
+ "ai": true,
+ "emoji": "💴",
+ "prompt": "A closed unused cloth pouch and a ceramic cup on a wooden table by a window in a small Japanese apartment, winter daylight, distant snowy rooftops, no people, no hands, no readable writing, no logos, no signs, no banknotes, no documents, no screens",
+ "hook": [
+  "Send money home",
+  "safely?"
+ ],
+ "hook_easy": "くにに あんぜんに おかねを おくるには？",
+ "points": [
+  {
+   "en": "First: check the bank or company is on the Financial Services Agency list before you pay.",
+   "easy": "まず：はらう まえに、ぎんこうや かいしゃが きんゆうちょうの リストに あるか みます。"
+  },
+  {
+   "en": "Use a bank or a funds transfer service provider registered with the Financial Services Agency.",
+   "easy": "ぎんこうか、きんゆうちょうに とうろくした かいしゃを つかいます。"
+  },
+  {
+   "en": "Never sell, lend or give your bank account, cash card or PIN to anyone.",
+   "easy": "こうざ、カード、あんしょうばんごうを うったり、かしたり、あげたり しないで ください。"
+  }
+ ],
+ "cta": "Full guide: registered providers, underground banks, Toyama help"
+}

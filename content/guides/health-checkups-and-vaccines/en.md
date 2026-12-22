@@ -1,5 +1,6 @@
 title: Where can I get a health checkup or a vaccine in Toyama?
 description: Health checkups and vaccines in Toyama: company checkups, Toyama City specific health checks (until 28 December 2026, free), cancer screening, flu shots until 31 January 2027, and children’s routine vaccines. Official pages checked on 2026-12-22.
+og_description: Health checkups and vaccines in Toyama: company checkups, Toyama City specific health checks until 28 December 2026, cancer screening, and flu shots.
 ---
 If you have a fever or pain, see [If you get sick or hurt](/en/guides/sick-or-hurt/). To join insurance, see [National Health Insurance](/en/guides/national-health-insurance/).
 

@@ -1,0 +1,27 @@
+{
+ "guide": "permanent-residence",
+ "video": "_reels/fal/permanent-residence.mp4",
+ "ai": true,
+ "emoji": "🪪",
+ "prompt": "A closed blank pale card sleeve and a small unused notebook on a wooden table by a window in a small Japanese apartment, winter daylight, distant snowy mountains, no people, no hands, no readable writing, no logos, no signs, no documents, no screens",
+ "hook": [
+  "Permanent stay",
+  "in Japan?"
+ ],
+ "hook_easy": "えいじゅう きょかは どう もうしこむ？",
+ "points": [
+  {
+   "en": "First: check the expiry date of your current period of stay.",
+   "easy": "まず：いまの ざいりゅうの きげんを みます。"
+  },
+  {
+   "en": "In principle, live in Japan 10 years in a row, with at least 5 years on a work or residence status.",
+   "easy": "だいたい つづけて 10ねん いじょう すみ、そのうち しごとなどの しかくで 5ねん いじょう すみます。"
+  },
+  {
+   "en": "From 1 October 2026, the fee when permission is granted is 200,000 yen.",
+   "easy": "2026ねん 10がつ 1にちから、きょかが でた ときの てすうりょうは 200,000えんです。"
+  }
+ ],
+ "cta": "Full guide: who can apply, fee, 4 to 6 months, Toyama office"
+}

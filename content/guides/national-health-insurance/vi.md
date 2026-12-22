@@ -1,5 +1,6 @@
 title: Người nước ngoài có phải tham gia Bảo hiểm Y tế Quốc dân ở Nhật không?
 description: Bảo hiểm Y tế Quốc dân ở Nhật: ai phải tham gia nếu ở hơn 3 tháng, báo trong 14 ngày, quầy và phí năm 2026 ở TP. Toyama, phần tự trả khi khám, và việc cần làm nếu không đóng được phí. Trang chính thức kiểm tra ngày 2026-12-22.
+og_description: Bảo hiểm Y tế Quốc dân ở Nhật: ai phải tham gia nếu ở hơn 3 tháng, báo trong 14 ngày, quầy và phí năm 2026 ở TP. Toyama, phần tự trả khi khám.
 ---
 Nếu công ty không cho bạn tham gia bảo hiểm y tế, bạn tham gia Bảo hiểm Y tế Quốc dân (NHI) ở thành phố nơi bạn sống. Khi đi khám: [Khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/). Khám sức khỏe và tiêm chủng: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/).
 

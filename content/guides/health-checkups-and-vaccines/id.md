@@ -1,5 +1,6 @@
 title: Di mana pemeriksaan kesehatan dan vaksin di Toyama?
 description: Pemeriksaan kesehatan dan vaksin di Toyama: pemeriksaan perusahaan, pemeriksaan kesehatan khusus Kota Toyama (sampai 28 Desember 2026, gratis), skrining kanker, vaksin flu sampai 31 Januari 2027, dan vaksin rutin anak. Halaman resmi dicek pada 2026-12-22.
+og_description: Pemeriksaan kesehatan dan vaksin di Toyama: pemeriksaan perusahaan, pemeriksaan khusus Kota Toyama sampai 28 Desember 2026, skrining kanker, vaksin flu.
 ---
 Jika demam atau nyeri, lihat [Jika sakit atau terluka](/id/guides/sick-or-hurt/). Cara ikut asuransi: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 
