@@ -4,6 +4,8 @@
 // The JSON gives: guide (slug), video (path to the clip), ai (true when the clip is AI-made),
 // hook (1-2 lines), hook_easy, points [{en, easy}] x3 (facts from the guide only), cta.
 // Output (not committed): _reels/guide-<slug>.mp4 and _reels/guide-<slug>.txt (caption).
+// When the JSON has "scenes" (dates, money, steps), the reel is motion graphics made by tools/motion_reel.mjs:
+// no fal.ai clip, no cost, no AI footage.
 // The text says "AI-generated video" on every card when ai is true.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
 import { writeMusic } from './reel_music.mjs';
+import { renderMotion } from './motion_reel.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -60,7 +63,13 @@ const prog = (n) => `<div class="prog">${Array.from({ length: total }, (_, i) =>
 const ai = cfg.ai ? '<p class="ai">AI-generated video · AIで つくった えいぞう</p>' : '';
 const layer = (n, body) => doc(`<div class="shade"></div><div class="layer">${prog(n)}<div class="top"><img src="${logoDark}"><span class="tag">GUIDE</span></div><div class="fill"></div>${body}${ai}<div class="fill" style="flex:.12"></div></div>`);
 const ptSize = (t) => t.length > 110 ? 56 : 68;
-const url = `${SITE}/en/guides/${slug}/`;
+const url = `${SITE}/en${cfg.link || `/guides/${slug}/`}`;
+let totalDur;
+const mp4 = path.join(OUT, `${id}.mp4`);
+if (cfg.scenes) {
+  fs.mkdirSync(OUT, { recursive: true });
+  totalDur = await renderMotion(cfg, mp4);
+} else {
 const slides = [
   { txt: layer(1, `<div><p class="hook">${esc(cfg.hook[0])}${cfg.hook[1] ? `<span class="b">${esc(cfg.hook[1])}</span>` : ''}</p><p class="hk-ez">${esc(cfg.hook_easy || '')}</p></div>`), dur: 3.0 },
   ...pts.map((p, i) => ({ txt: layer(i + 2, `<div class="panel"><span class="num">${i + 1}</span><p class="pt" style="font-size:${ptSize(p.en)}px">${esc(p.en)}</p><div class="bar"></div><p class="ez">${esc(p.easy)}</p></div>`), dur: 3.3 })),
@@ -81,7 +90,7 @@ await b.close();
 // Background: the clip fills the whole reel. It is slowed a little and played again from the start at a
 // slide change (where the text changes too), so the jump is not noticed.
 const FPS = 30, XF = 0.4;
-const totalDur = slides.reduce((a, s) => a + s.dur, 0) - XF * (slides.length - 1);
+totalDur = slides.reduce((a, s) => a + s.dur, 0) - XF * (slides.length - 1);
 const clip = path.resolve(ROOT, cfg.video);
 const clipDur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', clip]).toString());
 const cut = slides[0].dur + slides[1].dur + slides[2].dur - 2 * XF;  // second pass starts at slide 4
@@ -105,11 +114,11 @@ slides.forEach((s, i) => {
 last = 'bg';
 slides.forEach((s, i) => { fc += `[${last}][t${i}]overlay=0:0:eof_action=pass[o${i}];`; last = `o${i}`; });
 fc = fc.replace(/;$/, '');
-const mp4 = path.join(OUT, `${id}.mp4`);
 args.push('-filter_complex', fc, '-map', `[${last}]`, '-map', `${slides.length + 2}:a`, '-t', totalDur.toFixed(2),
   '-c:v', 'libx264', '-preset', 'slow', '-crf', '28', '-pix_fmt', 'yuv420p', '-r', String(FPS), '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', mp4);
 execFileSync('ffmpeg', args, { stdio: 'ignore' });
 fs.rmSync(tmp, { recursive: true, force: true });
+}
 
 const link = `https://${url}`;
 const caption = [

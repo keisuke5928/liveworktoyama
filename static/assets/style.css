@@ -7,7 +7,10 @@
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:120px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+/* Latin letters shown before the web font arrives, set to the same width so lines do not jump (2026-12-22) */
+@font-face{font-family:"LWT Latin";src:local("Arial"),local("Liberation Sans");font-weight:400 500;size-adjust:98.8%;unicode-range:U+20-7E,U+A0-FF,U+2010-2027}
+@font-face{font-family:"LWT Latin";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold");font-weight:600 900;size-adjust:92.7%;unicode-range:U+20-7E,U+A0-FF,U+2010-2027}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New","LWT Latin","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
 a{color:var(--bay)}
 .band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .tint{background:var(--bayf)}
@@ -575,3 +578,34 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 .paytable th:first-child{text-align:left}
 .paytable thead th{font-size:13px;vertical-align:bottom}
 .thp{display:flex;align-items:center;min-height:44px;font-size:14px}
+
+/* Top page polish (2026-12-22): full rows on wide screens, search stays in view next to the jobs, and small motion.
+   Everything is readable without JavaScript; people who turn motion off see the final state at once. */
+@media(min-width:821px){
+  .home-page .ngrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .home-page .ggrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .home-page .jobs2 .hfind{position:sticky;top:96px}
+}
+.home-page .ncard>a{overflow:hidden}
+.hero-photo picture{overflow:hidden}
+.home-page .ncard img{transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.home-page .jmini,.home-page .gtile,.home-page .ncard{transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s,border-color .2s}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .home-page .jmini:hover,.home-page .gtile:hover,.home-page .ncard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgb(0 37 95 / .13)}
+  .home-page .ncard:hover img{transform:scale(1.05)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .home-page .btn:active,.home-page .hcat:active,.home-page .chip:active,.home-page .jmini:active,.home-page .gtile:active{transform:scale(.98)}
+  @keyframes rise{from{transform:translateY(16px)}}
+  @keyframes risein{from{opacity:0;transform:translateY(16px)}}
+  @keyframes settle{from{transform:scale(1.07)}}
+  .hero-text h1{animation:rise .6s cubic-bezier(.22,1,.36,1)}  /* the main text is never hidden, so the page does not feel slower */
+  .hero-text .lead{animation:rise .6s .04s cubic-bezier(.22,1,.36,1) backwards}
+  .hero-btns .btn{animation:rise .55s .08s cubic-bezier(.22,1,.36,1) backwards}
+  .hero-btns .btn+.btn{animation-delay:.15s}
+  .hero-facts{animation:risein .5s .28s cubic-bezier(.22,1,.36,1) backwards}
+  .hero-photo img{animation:settle 7s cubic-bezier(.16,.8,.3,1);transform-origin:60% 40%}
+  .rv{opacity:0}
+  .rv.on{opacity:1;animation:risein .45s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * 60ms)}
+}
+@media print{.rv{opacity:1}}

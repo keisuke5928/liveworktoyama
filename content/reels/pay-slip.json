@@ -1,0 +1,83 @@
+{
+ "guide": "pay-slip",
+ "link": "/take-home-pay/",
+ "emoji": "💴",
+ "hook": [
+  "¥200,000 a month:",
+  "how much do you get?"
+ ],
+ "hook_easy": "てどりは いくら？",
+ "points": [
+  {
+   "en": "Insurance, pension and income tax are taken from your pay every month.",
+   "easy": "ほけん、ねんきん、ぜいきんが ひかれます。"
+  },
+  {
+   "en": "In your 2nd year, resident tax usually starts in June. Your pay can go down.",
+   "easy": "2ねんめの 6がつから じゅうみんぜいも ひかれます。"
+  },
+  {
+   "en": "Type your own pay in our free calculator. We do not collect your numbers.",
+   "easy": "じぶんの きゅうりょうで けいさん できます。"
+  }
+ ],
+ "cta": "Free take-home pay calculator",
+ "cta_lines": [
+  "*Calculate*",
+  "your own pay",
+  "for free"
+ ],
+ "scenes": [
+  {
+   "type": "amount",
+   "title": [
+    "*¥200,000* a month:",
+    "what do you get?"
+   ],
+   "easy": "てどりは 16まん7750えん ぐらいです",
+   "from": 200000,
+   "to": 167750,
+   "sec": 5.6,
+   "paycalc": {
+    "pay": 200000
+   },
+   "note": "Estimate for 2027: Toyama, under 40, no family to support, first year",
+   "rows": [
+    {
+     "label": "Pension",
+     "minus": 18300
+    },
+    {
+     "label": "Health insurance",
+     "minus": 9820
+    },
+    {
+     "label": "Income tax",
+     "minus": 3130
+    },
+    {
+     "label": "Employment insurance",
+     "minus": 1000
+    }
+   ]
+  },
+  {
+   "type": "amount",
+   "title": [
+    "Second year:",
+    "*resident tax*"
+   ],
+   "easy": "2ねんめの 6がつから じゅうみんぜいも",
+   "from": 167750,
+   "to": 160650,
+   "sec": 4.4,
+   "note": "Rough estimate. It usually starts in June and is based on last year's pay.",
+   "rows": [
+    {
+     "label": "Resident tax",
+     "minus": 7100
+    }
+   ]
+  }
+ ]
+}
