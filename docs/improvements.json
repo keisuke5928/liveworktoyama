@@ -167,5 +167,28 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-22-8",
+  "date": "2026-12-22",
+  "kind": "business",
+  "title": "企業向けコラム2本（年末調整・社会保険、労災・防災）を公開",
+  "why": "年末に会社が調べる話題から /business/ への問い合わせにつなげる（PR 268 を確認して取り込み）",
+  "pages": [
+   "/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/ /business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/ /business/"
+  ],
+  "metric": "cta",
+  "undo": "コラム2本を外す",
+  "check_from": "2027-01-07",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
  }
 ]
