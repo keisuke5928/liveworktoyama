@@ -1,7 +1,7 @@
 title: Thuế cư trú (jūminzei) ở Nhật cho người nước ngoài: vì sao năm thứ 2 lương giảm, cách nộp, khi về nước
 description: Thuế cư trú ở Nhật tính theo lương năm trước và bắt đầu nộp từ tháng 6. Vì sao lương thực nhận giảm vào năm thứ 2, cách nộp, khi nghỉ việc hoặc về nước, và mức thuế ở thành phố Toyama.
 ---
-Thuế cư trú (jūminzei) là thuế nộp cho thành phố hoặc thị trấn nơi bạn sống. Người nước ngoài cũng phải nộp. Nếu còn nợ thuế cư trú, việc gia hạn thời gian lưu trú có thể không được chấp nhận.
+Thuế cư trú (jūminzei) là thuế nộp cho thành phố hoặc thị trấn nơi bạn sống. Người nước ngoài cũng phải nộp. Nếu còn nợ thuế cư trú, việc gia hạn thời gian lưu trú có thể không được chấp nhận. Khi xét vĩnh trú, cục xuất nhập cảnh cũng xem việc nộp thuế. [Vĩnh trú](/vi/guides/permanent-residence/).
 
 ## Ai phải nộp thuế cư trú?
 1. Người sống ở Nhật vào ngày 1 tháng 1 và có lương hoặc thu nhập trong năm trước.

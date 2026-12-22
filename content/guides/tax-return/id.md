@@ -45,7 +45,7 @@ Jika slip potongan pajak menulis pajak penghasilan 0 yen, tidak ada uang yang ke
 ## Di mana bertanya di Toyama?
 1. Kantor pajak sesuai alamat: bisa bertanya tentang laporan pajak Anda.
 2. Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9.00–17.00). Bisa bertanya dalam banyak bahasa.
-3. Jika Anda menanggung keluarga di luar negeri, lihat "[Penyesuaian pajak akhir tahun dan keluarga di luar negeri](/id/news/2026-11-29-year-end-tax-family-abroad/)".
+3. Jika Anda menanggung keluarga di luar negeri, lihat "[Penyesuaian pajak akhir tahun dan keluarga di luar negeri](/id/news/2026-11-29-year-end-tax-family-abroad/)". Simpan tanda terima transfer: [Mengirim uang ke luar negeri](/id/guides/sending-money-abroad/).
 
 Lapor daring bisa memakai sertifikat elektronik tanda tangan di Kartu My Number. Jika sertifikat habis setelah pindah atau visa diperpanjang, perbarui dulu. Lihat [Kartu My Number](/id/guides/my-number-card/).
 +++ links

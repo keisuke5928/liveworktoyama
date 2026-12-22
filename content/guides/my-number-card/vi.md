@@ -9,7 +9,7 @@ Thẻ My Number không bắt buộc, nhưng dùng làm giấy tờ có ảnh, th
 3. Sau khi nhập cảnh gia hạn thời hạn lưu trú, hãy cập nhật thẻ tại tòa thị chính trước ngày in trên thẻ. Nếu chậm, thẻ hết hiệu lực. Cấp lại ở TP. Toyama tốn 1.000 yên, hoặc 800 yên nếu không cần chứng thư điện tử.
 
 ## Thẻ My Number của người nước ngoài có hạn đến khi nào?
-1. Bộ Nội vụ nói người vĩnh trú, chuyên gia cao cấp loại 2 và vĩnh trú đặc biệt có hạn giống người Nhật: đến sinh nhật lần thứ 10 sau khi phát nếu lúc phát từ 18 tuổi, hoặc sinh nhật lần thứ 5 nếu dưới 18 tuổi.
+1. Bộ Nội vụ nói người vĩnh trú, chuyên gia cao cấp loại 2 và vĩnh trú đặc biệt có hạn giống người Nhật: đến sinh nhật lần thứ 10 sau khi phát nếu lúc phát từ 18 tuổi, hoặc sinh nhật lần thứ 5 nếu dưới 18 tuổi. Cách xin vĩnh trú: [Vĩnh trú](/vi/guides/permanent-residence/).
 2. Người lưu trú trung và dài hạn khác có thời hạn lưu trú, nên hạn thẻ theo tư cách đó. TP. Toyama nói thẻ có hạn đến ngày hết thời hạn lưu trú lúc phát thẻ.
 3. Chứng thư điện tử trên thẻ dùng cho Myna Portal, in giấy ở cửa hàng tiện lợi và khai thuế trực tuyến. Với người Nhật, chứng thư đến sinh nhật lần thứ 5 sau khi phát. Với người nước ngoài có thời hạn lưu trú, chứng thư cũng theo thời hạn đó. Xem ngày trên thẻ và giấy báo trong phong bì xanh nhạt.
 4. Trang này không quyết định hồ sơ visa. Về thời hạn lưu trú, hỏi nhập cảnh hoặc gyoseishoshi.

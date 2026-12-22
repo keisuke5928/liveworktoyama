@@ -36,7 +36,7 @@ Bạn có thể đổi việc hay không tùy theo tư cách lưu trú (visa). T
 3. Xem thêm trang [Dành cho du học sinh](/vi/students/).
 
 ## Có visa nào không giới hạn loại công việc không?
-1. Vĩnh trú, Vợ/chồng hoặc con của người Nhật, Vợ/chồng hoặc con của người vĩnh trú, và Định cư không bị giới hạn loại công việc.
+1. Vĩnh trú, Vợ/chồng hoặc con của người Nhật, Vợ/chồng hoặc con của người vĩnh trú, và Định cư không bị giới hạn loại công việc. Cách xin vĩnh trú: [Vĩnh trú](/vi/guides/permanent-residence/).
 2. Tư cách gia đình thì khác: làm việc có lương cần giấy phép, thường tối đa 28 giờ/tuần. Xem [Đưa gia đình sang Nhật](/vi/guides/bringing-family-to-japan/).
 
 ## Cần kiểm tra gì trước khi ứng tuyển việc làm trên trang này?

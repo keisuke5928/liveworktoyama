@@ -9,7 +9,7 @@ Kartu My Number tidak wajib, tetapi dipakai sebagai identitas berfoto, kartu asu
 3. Setelah imigrasi memperpanjang masa tinggal, perbarui kartu di balai kota sebelum tanggal yang tercetak. Jika terlambat, kartu tidak berlaku. Penerbitan ulang di Kota Toyama 1.000 yen, atau 800 yen jika tidak ingin sertifikat elektronik.
 
 ## Kartu My Number warga asing berlaku sampai kapan?
-1. Kementerian Dalam Negeri menyatakan penduduk tetap, Highly Skilled Professional (ii), dan penduduk tetap khusus punya masa kartu sama dengan warga Jepang: sampai ulang tahun ke-10 setelah diterbitkan jika saat terbit berusia 18 tahun atau lebih, atau ulang tahun ke-5 jika di bawah 18 tahun.
+1. Kementerian Dalam Negeri menyatakan penduduk tetap, Highly Skilled Professional (ii), dan penduduk tetap khusus punya masa kartu sama dengan warga Jepang: sampai ulang tahun ke-10 setelah diterbitkan jika saat terbit berusia 18 tahun atau lebih, atau ulang tahun ke-5 jika di bawah 18 tahun. Cara mengajukan tinggal tetap: [Izin tinggal tetap](/id/guides/permanent-residence/).
 2. Penduduk jangka menengah dan panjang lainnya punya masa tinggal, jadi masa kartu mengikuti status itu. Kota Toyama menyatakan kartu berlaku sampai tanggal akhir masa tinggal saat diterbitkan.
 3. Sertifikat elektronik di kartu dipakai untuk Myna Portal, cetak surat di minimarket, dan lapor pajak daring. Untuk warga Jepang, sertifikat berlaku sampai ulang tahun ke-5 setelah diterbitkan. Untuk warga asing dengan masa tinggal terbatas, sertifikat juga mengikuti masa itu. Cek tanggal di kartu dan pemberitahuan dalam amplop biru muda.
 4. Situs ini tidak memutuskan kasus visa. Untuk masa tinggal, tanyakan imigrasi atau gyoseishoshi.

@@ -24,7 +24,7 @@ Banyak pekerjaan pabrik hanya butuh bahasa Jepang dasar. Tetapi Anda harus memah
 ## Bagaimana dengan shift dan lembur?
 Banyak pabrik punya shift siang dan malam (交代勤務). Kerja malam dan lembur dibayar lebih. Cek slip gaji setiap bulan.
 
-## Bahasa Jepang yang dipakai di pabrik
+## Bahasa Jepang apa yang dipakai di pabrik?
 1. 安全第一（あんぜんだいいち, anzen daiichi）— keselamatan nomor satu.
 2. 危ない（あぶない, abunai）— bahaya! hati-hati!
 3. 不良品（ふりょうひん, furyōhin）— produk cacat.

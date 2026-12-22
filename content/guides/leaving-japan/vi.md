@@ -10,7 +10,7 @@ Khi rời Nhật Bản hẳn, có những việc phải làm trước khi đi v�
 ## Trước khi về nước hẳn cần làm gì?
 1. Nộp thông báo chuyển đi (tenshutsu todoke) ở tòa thị chính.
 2. Trả thẻ lưu trú cho nhân viên xuất nhập cảnh ở sân bay hoặc cảng.
-3. Hủy hợp đồng điện thoại và đóng tài khoản ngân hàng. Không bao giờ bán hay cho người khác.
+3. Hủy hợp đồng điện thoại và đóng tài khoản ngân hàng. Không bao giờ bán hay cho người khác. Nếu vẫn cần gửi tiền về nước, hãy dùng công ty đã đăng ký: [Gửi tiền ra nước ngoài](/vi/guides/sending-money-abroad/).
 4. Đừng để lại rác hay đồ đạc trong phòng.
 
 ## Tôi vẫn phải nộp thuế cư trú không?

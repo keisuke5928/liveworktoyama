@@ -24,7 +24,7 @@ Bisa, jika punya izin kegiatan di luar status (資格外活動許可). Maksimal 
 ## Seberapa banyak bahasa Jepang yang dibutuhkan?
 Tergantung pekerjaan. Resepsionis butuh banyak bahasa Jepang. Membersihkan kamar dan dapur sering butuh lebih sedikit. Cek bagian "bahasa Jepang" di setiap lowongan.
 
-## Bahasa Jepang yang dipakai di hotel
+## Bahasa Jepang apa yang dipakai di hotel?
 1. いらっしゃいませ (irasshaimase) — selamat datang.
 2. チェックイン／チェックアウト — check-in / check-out.
 3. 少々お待ちください (shōshō omachi kudasai) — mohon tunggu sebentar.

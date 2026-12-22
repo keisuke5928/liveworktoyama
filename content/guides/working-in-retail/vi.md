@@ -24,7 +24,7 @@ Trường hợp của bạn, hãy hỏi Cục Xuất nhập cảnh hoặc gyosei
 2. Tốt nghiệp xong thì giấy phép làm thêm hết hiệu lực.
 3. Không được làm ở quán bar, câu lạc bộ có tiếp khách, kể cả dọn dẹp.
 
-## Tiếng Nhật dùng ở cửa hàng
+## Tiếng Nhật dùng ở cửa hàng là gì?
 1. いらっしゃいませ（irasshaimase）— xin chào quý khách.
 2. レジ（reji）— quầy thu ngân.
 3. 品出し（しなだし, shinadashi）— xếp hàng lên kệ.

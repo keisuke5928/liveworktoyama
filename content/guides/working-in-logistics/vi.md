@@ -23,7 +23,7 @@ Trường hợp của bạn, hãy hỏi Cục Xuất nhập cảnh hoặc gyosei
 ## Có cần chứng chỉ xe nâng không?
 Để lái xe nâng khi làm việc, cần hoàn thành khóa học (技能講習 cho xe lớn, 特別教育 cho xe nhỏ). Một số công ty trả phí khóa học. Hãy xem từng tin.
 
-## Tiếng Nhật dùng ở kho
+## Tiếng Nhật dùng ở kho là gì?
 1. 出荷（しゅっか, shukka）— xuất hàng.
 2. 入荷（にゅうか, nyūka）— nhập hàng.
 3. 検品（けんぴん, kenpin）— kiểm hàng.

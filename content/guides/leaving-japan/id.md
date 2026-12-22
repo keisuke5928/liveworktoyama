@@ -10,7 +10,7 @@ Saat meninggalkan Jepang untuk selamanya, ada langkah yang harus dilakukan sebel
 ## Apa yang harus saya lakukan sebelum pulang untuk selamanya?
 1. Serahkan laporan pindah keluar (tenshutsu todoke) di kantor kota.
 2. Kembalikan kartu izin tinggal kepada petugas imigrasi di bandara atau pelabuhan.
-3. Batalkan kontrak ponsel dan tutup rekening bank. Jangan pernah menjual atau memberikannya kepada orang lain.
+3. Batalkan kontrak ponsel dan tutup rekening bank. Jangan pernah menjual atau memberikannya kepada orang lain. Jika masih perlu mengirim uang ke negara asal, pakai penyedia terdaftar: [Mengirim uang ke luar negeri](/id/guides/sending-money-abroad/).
 4. Jangan tinggalkan sampah atau perabot di kamar.
 
 ## Apakah saya tetap membayar pajak penduduk?

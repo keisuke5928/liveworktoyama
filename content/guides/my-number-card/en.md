@@ -9,7 +9,7 @@ A My Number Card is optional, but it is used as photo ID, as a health insurance 
 3. After immigration extends your period of stay, update the card at the city office before that printed date. If you miss it, the card expires. Reissue in Toyama City costs 1,000 yen, or 800 yen if you do not want the electronic certificates.
 
 ## How long is a My Number Card valid for foreign residents?
-1. The Ministry of Internal Affairs says permanent residents, Highly Skilled Professional (ii) and special permanent residents have the same card period as Japanese nationals: until the 10th birthday after issue if you were 18 or older at issue, or the 5th birthday if you were under 18.
+1. The Ministry of Internal Affairs says permanent residents, Highly Skilled Professional (ii) and special permanent residents have the same card period as Japanese nationals: until the 10th birthday after issue if you were 18 or older at issue, or the 5th birthday if you were under 18. Permanent residence itself: [Permanent residence](/en/guides/permanent-residence/).
 2. Other mid- to long-term residents have a period of stay, so the card period follows that status. Toyama City says the card is valid until the period-of-stay end date at the time of issue.
 3. Electronic certificates on the card are used for Myna Portal, convenience-store printing and online tax filing. For Japanese nationals the certificates last until the 5th birthday after issue. For foreign residents with a limited period of stay, the certificates also follow that period. Check the dates on the card and any notice in a light-blue envelope.
 4. This site does not decide visa cases. For your period of stay, ask immigration or a gyoseishoshi.
