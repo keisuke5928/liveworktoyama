@@ -11,7 +11,13 @@ og_description: Việc kho hoặc lái xe tải ở Nhật cho người nước 
 Tin tuyển dụng logistics mới nhất ở Toyama ở cuối trang này.
 
 ## Có thể làm kho bằng visa Kỹ năng đặc định không?
-Theo quyết định của Nội các tháng 1/2026, ngành "kho vận" (物流倉庫) được thêm vào Kỹ năng đặc định số 1. Công việc là nhập, xuất, bảo quản hàng và các việc khác trong kho. Thời gian bắt đầu thi và tiếp nhận, hãy xem trang của Cục Xuất nhập cảnh.
+Theo quyết định của Nội các tháng 1/2026, ngành "kho vận" (物流倉庫) được thêm vào Kỹ năng đặc định số 1. Công việc là nhập, xuất, bảo quản hàng và các việc khác trong kho.
+
+1. Kỳ thi kỹ năng: bắt đầu nhận đăng ký từ 26/10/2026. Gồm 30 câu lý thuyết và 20 câu thực hành, bằng tiếng Nhật có furigana.
+2. Tiếng Nhật: JLPT N4 trở lên hoặc JFT-Basic.
+3. Ai được thi: người từ 17 tuổi trở lên. Nếu thi ở Nhật, bạn cần có tư cách lưu trú.
+4. Đăng ký: [trang thi của ClassNK](https://sswt-portal.classnk.or.jp/area?tab=6-2). Tại Việt Nam thi trên máy tính (CBT), lệ phí 50 đô la Mỹ. Công ty cũng phải tham gia một hội đồng; tháng 10/2026 hội đồng này còn đang chuẩn bị. Hãy hỏi công ty khi nào có thể nhận người.
+5. Ôn thi: có giáo trình miễn phí trên trang của [Hiệp hội kho lạnh Nhật Bản (日本冷蔵倉庫協会)](https://www.jarw.or.jp/) (tiếng Nhật).
 
 ## Có thể làm tài xế xe tải không?
 Có. Ngành là "vận tải ô tô" (自動車運送業). Với tài xế xe tải:
@@ -35,5 +41,6 @@ Trường hợp của bạn, hãy hỏi Cục Xuất nhập cảnh hoặc gyosei
 ## Việc kho ở Toyama tìm ở đâu?
 Tin logistics mới nhất ở Toyama ở cuối trang này. Nộp hồ sơ từ trang tin gốc.
 +++ links
+- [Ngành kho vận: tiếp nhận và kỳ thi (Bộ Đất đai, Hạ tầng, Giao thông và Du lịch)](https://www.mlit.go.jp/seisakutokatsu/freight/warehousing_ssw.html)
 - [Nội dung công việc các ngành Kỹ năng đặc định số 1 (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/ssw/10_00179.html)
 - [Ngành vận tải ô tô (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/policies/ssw/automobiletransportation.html)

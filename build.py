@@ -1541,7 +1541,7 @@ def build_guide(g, lang):
             "inLanguage": UI[lang]["hreflang"],
             "url": url,
             "mainEntityOfPage": url,
-            "dateModified": g["checked"] if len(g["checked"]) > 7 else g["checked"] + "-01",
+            "dateModified": g.get("updated") or (g["checked"] if len(g["checked"]) > 7 else g["checked"] + "-01"),
             "image": [BASE + "/img/og-guides.png"],
             "author": {"@type": "Organization", "name": "Oiyo", "url": BASE + "/about/"},
             "publisher": org_ld(),
@@ -1558,7 +1558,7 @@ def build_guide(g, lang):
         })
     page(lang, path, title, d["description"], body, section="guides",
          alternates={l: f"/{l}/guides/{g['slug']}/" for l in g["lang"]}, og_image=og_for(lang, "guide-" + g["slug"]) or "/img/og-guides.png", og_type="article",
-         jsonld=ld, lastmod=g["checked"] if len(g["checked"]) > 7 else None,
+         jsonld=ld, lastmod=g.get("updated") or (g["checked"] if len(g["checked"]) > 7 else None),
          og_title=d.get("og_title") or title, og_desc=d.get("og_description") or d["description"])
 
 

@@ -1,5 +1,5 @@
-title: Bagaimana cara bekerja di gudang atau sebagai sopir di Jepang? Pekerjaan logistik, visa dan bahasa Jepang
-description: Untuk orang asing yang ingin bekerja di gudang (picking, pengemasan, forklift) atau sebagai sopir truk di Jepang: bidang Pekerja Berketerampilan Spesifik baru "gudang logistik" (物流倉庫), syarat sopir truk (SIM, JLPT N4), dan lowongan logistik terbaru di Toyama.
+title: Bagaimana cara kerja di gudang atau jadi sopir truk di Jepang? Syarat dan ujian SSW
+description: Untuk orang asing yang ingin bekerja di gudang (picking, pengemasan, forklift) atau sebagai sopir truk di Jepang: ujian SSW (tokutei ginou) gudang logistik yang dibuka Oktober 2026, syarat sopir truk (SIM, JLPT N4), dan lowongan logistik terbaru di Toyama.
 og_title: Bagaimana cara bekerja di gudang atau sebagai sopir di Jepang?
 og_description: Kerja gudang atau sopir truk di Jepang untuk orang asing: jenis pekerjaan, visa, syarat bahasa Jepang, dan lowongan di Toyama.
 ---
@@ -11,7 +11,13 @@ og_description: Kerja gudang atau sopir truk di Jepang untuk orang asing: jenis 
 Lowongan logistik terbaru di Toyama ada di bagian bawah halaman ini.
 
 ## Bisakah bekerja di gudang sebagai Pekerja Berketerampilan Spesifik?
-Dengan keputusan Kabinet bulan Januari 2026, bidang "gudang logistik" (物流倉庫) ditambahkan ke Pekerja Berketerampilan Spesifik (i). Pekerjaannya adalah keluar-masuk barang, penyimpanan, dan pekerjaan lain di dalam gudang. Cek halaman Badan Imigrasi untuk kapan ujian dan penerimaan dimulai.
+Dengan keputusan Kabinet bulan Januari 2026, bidang "gudang logistik" (物流倉庫) ditambahkan ke Pekerja Berketerampilan Spesifik (i). Pekerjaannya adalah keluar-masuk barang, penyimpanan, dan pekerjaan lain di dalam gudang.
+
+1. Ujian keterampilan: pendaftaran dibuka sejak 26 Oktober 2026. Ada 30 soal teori dan 20 soal praktik, dalam bahasa Jepang dengan furigana.
+2. Bahasa Jepang: JLPT N4 atau lebih, atau JFT-Basic.
+3. Siapa yang boleh ikut: usia 17 tahun ke atas, dan 18 tahun ke atas untuk ujian di Indonesia. Jika ujian di Jepang, perlu izin tinggal.
+4. Daftar: [situs ujian ClassNK](https://sswt-portal.classnk.or.jp/area?tab=6-2). Di Indonesia, ujian komputer (CBT) masih disiapkan (per 22 Desember 2026). Perusahaan juga harus bergabung dengan sebuah dewan yang pada Oktober 2026 masih dibentuk. Tanyakan ke perusahaan kapan bisa menerima pekerja.
+5. Belajar: ada buku gratis di situs [Asosiasi Gudang Berpendingin Jepang (日本冷蔵倉庫協会)](https://www.jarw.or.jp/) (bahasa Jepang).
 
 ## Bisakah bekerja sebagai sopir truk?
 Bisa. Bidangnya "transportasi mobil" (自動車運送業). Untuk sopir truk:
@@ -35,5 +41,6 @@ Untuk mengemudikan forklift di tempat kerja, perlu menyelesaikan kursus (技能�
 ## Di mana mencari lowongan gudang di Toyama?
 Lowongan logistik terbaru di Toyama ada di bagian bawah halaman ini. Lamar dari halaman lowongan asli.
 +++ links
+- [Bidang gudang logistik: penerimaan dan ujian (Kementerian Pertanahan, Infrastruktur, Transportasi dan Pariwisata)](https://www.mlit.go.jp/seisakutokatsu/freight/warehousing_ssw.html)
 - [Isi pekerjaan tiap bidang Pekerja Berketerampilan Spesifik (i) (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/ssw/10_00179.html)
 - [Bidang transportasi mobil (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/policies/ssw/automobiletransportation.html)

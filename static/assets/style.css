@@ -576,6 +576,8 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 .paytable{border-collapse:collapse;width:100%;font-size:15px}
 .paytable th,.paytable td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
 .paytable th:first-child{text-align:left}
+.paytable.words th,.paytable.words td{text-align:left;vertical-align:top}
+.paytable.words th[scope=row]{white-space:nowrap}
 .paytable thead th{font-size:13px;vertical-align:bottom}
 .thp{display:flex;align-items:center;min-height:44px;font-size:14px}
 
@@ -609,3 +611,4 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
   .rv.on{opacity:1;animation:risein .45s cubic-bezier(.22,1,.36,1) backwards;animation-delay:calc(var(--i,0) * 60ms)}
 }
 @media print{.rv{opacity:1}}
+.lead+h2{margin-top:30px}
