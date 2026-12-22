@@ -10,7 +10,13 @@ og_description: Logistics jobs for foreign workers in Japan: warehouse work (pic
 The newest logistics listings in Toyama are at the bottom of this page.
 
 ## Can I work at a warehouse as a Specified Skilled Worker?
-"Logistics warehouse" (物流倉庫) was added as a Specified Skilled Worker (i) field by a Cabinet decision in January 2026. The work is moving goods in and out of a warehouse, storing them and other warehouse work. Check the Immigration Services Agency for when tests and hiring start.
+"Logistics warehouse" (物流倉庫) was added as a Specified Skilled Worker (i) field by a Cabinet decision in January 2026. The work is moving goods in and out of a warehouse, storing them and other warehouse work.
+
+1. Skills test: applications opened on October 26, 2026. It has 30 knowledge questions and 20 practical questions, in Japanese with furigana.
+2. Japanese: JLPT N4 or higher, or the JFT-Basic test.
+3. Who can take it: people aged 17 or over (18 or over in Indonesia). In Japan, you need a residence status.
+4. Apply: [ClassNK test site](https://sswt-portal.classnk.or.jp/area?tab=6-2). Companies must also join a council, which was still being set up in October 2026. Ask the company when it can hire.
+5. Study: the free textbook is on the [Japan Association of Refrigerated Warehouses](https://www.jarw.or.jp/) site (in Japanese).
 
 ## Can I work as a truck driver?
 Yes. The field is "automobile transportation" (自動車運送業). For truck drivers:
@@ -31,5 +37,6 @@ To drive a forklift at work, you need a course certificate (技能講習 for big
 4. フォークリフト（fōkurifuto）— forklift.
 5. 足元注意（あしもとちゅうい, ashimoto chūi）— watch your step.
 +++ links
+- [Logistics warehouse field: hiring and tests (Ministry of Land, Infrastructure, Transport and Tourism)](https://www.mlit.go.jp/seisakutokatsu/freight/warehousing_ssw.html)
 - [Specified Skilled Worker (i): job descriptions of each field (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/ssw/10_00179.html)
 - [Specified Skilled Worker: automobile transportation (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/policies/ssw/automobiletransportation.html)
