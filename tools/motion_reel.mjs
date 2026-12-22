@@ -148,7 +148,7 @@ function compose(cfg) {
       const D = beats(s.sec || DEF.rows);
       clip(id, t, D, `${T}<div class="rows" id="${id}l" style="top:${top}px">${s.rows.map((r, i) => `<div class="row ${r.tag ? 'nx' : ''}" id="${id}r${i}"><b>${esc(r.label)}</b>${r.tag ? `<em>${esc(r.tag)}</em>` : ''}<span class="dd">${(r.chips || []).map((c) => `<u>${esc(c)}</u>`).join('')}</span></div>`).join('')}</div><p class="ez" id="${id}e" style="position:absolute;left:70px;top:${top + s.rows.length * 112 + 8}px;width:890px">${esc(s.easy)}</p>${note(top + s.rows.length * 112 + 76)}`);
       if (!first) say(`#${id}t`, t);
-      s.rows.forEach((_, i) => { js += `tl.fromTo("#${id}r${i}",{x:-1000},{x:0,duration:.45,ease:"power3.out"},${r3(t + 0.15 + i * 0.13)});`; });
+      s.rows.forEach((_, i) => { js += `tl.fromTo("#${id}r${i}",{y:60,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},${r3(t + 0.15 + i * 0.13)});`; });
       up(`#${id}e`, t + 0.25);
       off(`#${id}t`, t + D);
       js += `tl.to("#${id}l,#${id}e",{x:-200,opacity:0,duration:.2,ease:"power2.in"},${r3(t + D - 0.2)});`;

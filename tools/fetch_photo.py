@@ -106,6 +106,8 @@ def api(**params):
                 raise SystemExit(f'Wikimedia API error: {d["error"].get("code")}')
             return d
         except urllib.error.HTTPError as e:
+            if "robot policy" in str(e.reason):  # a refusal, not a busy signal: do not keep asking
+                raise SystemExit("Wikimedia refused automated access (robot policy). Use an owner photo or the landscape pool.")
             if e.code != 429 or not wait:
                 raise
             time.sleep(int(e.headers.get("Retry-After") or wait))
@@ -170,6 +172,8 @@ def _get(title, slug, tall, width):
                 im = Image.open(io.BytesIO(r.read()))
             break
         except urllib.error.HTTPError as e:
+            if "robot policy" in str(e.reason):  # a refusal, not a busy signal: do not keep asking
+                raise SystemExit("Wikimedia refused automated access (robot policy). Use an owner photo or the landscape pool.")
             if e.code != 429 or not wait:
                 raise
             time.sleep(wait)

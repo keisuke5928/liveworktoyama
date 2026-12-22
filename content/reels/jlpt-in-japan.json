@@ -1,0 +1,92 @@
+{
+ "guide": "jlpt-in-japan",
+ "emoji": "📝",
+ "hook": [
+  "JLPT results:",
+  "when?"
+ ],
+ "hook_easy": "JLPTの けっかは いつ？",
+ "points": [
+  {
+   "en": "Results of the December 2026 test: online (MyJLPT) in late January 2027. Letters are sent in late February.",
+   "easy": "けっかは 1がつの おわりに MyJLPTで みられます。"
+  },
+  {
+   "en": "Moving house? Change your address in MyJLPT by December 25.",
+   "easy": "ひっこす ひとは 12がつ 25にちまでに じゅうしょを かえます。"
+  },
+  {
+   "en": "The 2027 test dates are not out yet. In 2026, applications for the July test opened on March 17.",
+   "easy": "2027ねんの ひは まだ きまって いません。"
+  }
+ ],
+ "cta": "Results + how to apply",
+ "cta_lines": [
+  "*Results* and",
+  "how to apply,",
+  "in 5 languages"
+ ],
+ "scenes": [
+  {
+   "type": "rows",
+   "title": [
+    "JLPT results:",
+    "*when?*"
+   ],
+   "easy": "けっかは 1がつの おわりです",
+   "note": "For people who took the test in Japan",
+   "sec": 5,
+   "rows": [
+    {
+     "label": "Online",
+     "chips": [
+      "late January"
+     ],
+     "tag": "FIRST"
+    },
+    {
+     "label": "Letter",
+     "chips": [
+      "late February"
+     ]
+    },
+    {
+     "label": "Moving?",
+     "chips": [
+      "by Dec 25"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "title": [
+    "Next test:",
+    "*get ready*"
+   ],
+   "easy": "MyJLPTは いつでも つくれます",
+   "note": "2026 fee. The 2027 dates are not out yet.",
+   "sec": 5.625,
+   "rows": [
+    {
+     "label": "Account",
+     "chips": [
+      "MyJLPT"
+     ]
+    },
+    {
+     "label": "Card",
+     "chips": [
+      "+ photo"
+     ]
+    },
+    {
+     "label": "Fee",
+     "chips": [
+      "¥7,500"
+     ]
+    }
+   ]
+  }
+ ]
+}
