@@ -4,7 +4,7 @@
 
 | スキル | 出典 | 版 | ライセンス |
 |---|---|---|---|
-| ui-ux-pro-max | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill （.claude/skills/ui-ux-pro-max） | 968fb31（v2.15.0） | MIT |
+| ui-ux-pro-max | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill （.claude/skills/ui-ux-pro-max） | 9e49c6c（v2.15.0、2026-12-23 更新） | MIT |
 | motion-dev-animations | https://github.com/199-biotechnologies/motion-dev-animations-skill | 3feedfb（v3.0.0） | MIT |
 | motionsites-web-builder | https://github.com/Motionsites-AI/claude-skill （plugins/motionsites-web-builder） | a57e6d2 | MIT（説明・参考・スクリプト部分のみ） |
 | hyperframes, hyperframes-cli, hyperframes-registry, media-use | https://github.com/heygen-com/hyperframes （skills/） | v0.10.60 | Apache-2.0（hyperframes/LICENSE） |

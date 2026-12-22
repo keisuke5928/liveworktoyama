@@ -6,23 +6,32 @@ image_alt: Hình minh họa nhà máy và phiếu lương trước dãy núi Tat
 ---
 +++ short
 1. Dành cho: người làm bán thời gian, arubaito hoặc phái cử, làm từ 20 giờ/tuần trở lên. Việc làm trước: xem phiếu lương có trừ "健康保険" (bảo hiểm y tế) và "厚生年金" (lương hưu) không.
-2. Theo Bộ Y tế, Lao động và Phúc lợi, điều kiện "từ 88.000 yên/tháng" để người làm bán thời gian vào bảo hiểm xã hội của công ty đã bị bỏ từ tháng 10/2026.
-3. Quốc tịch không ảnh hưởng. Người nước ngoài tham gia theo cùng điều kiện như người Nhật.
+2. Bạn được tham gia nếu đủ cả 4 điều kiện: từ 20 giờ/tuần, làm hơn 2 tháng, không phải học sinh sinh viên, công ty từ 51 nhân viên.
+3. Mức lương và quốc tịch không ảnh hưởng. Điều kiện "từ 88.000 yên/tháng" đã bị bỏ từ tháng 10/2026.
 +++ body
-## Bảo hiểm xã hội là gì?
-Là bảo hiểm y tế (健康保険) và lương hưu phúc lợi (厚生年金) tham gia qua công ty. Dùng cho chi phí khám bệnh và lương hưu sau này. Công ty và người lao động mỗi bên trả một nửa, phần của bạn bị trừ vào lương. Cơ quan Hưu trí Nhật Bản cho biết người đáp ứng điều kiện sẽ được tham gia "không phân biệt quốc tịch, giới tính hay mức lương".
-
-## Người làm toàn thời gian thì sao?
-Nếu giờ làm và số ngày làm từ 3/4 trở lên so với nhân viên toàn thời gian của công ty, bạn đã thuộc đối tượng.
-
 ## Người làm bán thời gian cần điều kiện gì?
-Theo giải thích của Bộ (kiểm tra ngày 6/12/2026), bạn thuộc đối tượng nếu đáp ứng tất cả:
+Bạn thuộc đối tượng nếu đáp ứng tất cả (kiểm tra ngày 6/12/2026):
 1. Giờ làm theo hợp đồng từ 20 giờ/tuần trở lên (thường không tính giờ làm thêm).
 2. Dự kiến làm việc hơn 2 tháng.
 3. Không phải là học sinh, sinh viên (học buổi tối, học từ xa, đang bảo lưu có thể thuộc đối tượng).
 4. Công ty có từ 51 nhân viên trở lên.
 
 Điều kiện "từ 88.000 yên/tháng" đã bị bỏ từ tháng 10/2026.
+
+## Lương bị trừ bao nhiêu?
+Ví dụ: lương 100.000 yên/tháng ở Toyama, dưới 40 tuổi.
+1. Bảo hiểm y tế: khoảng 4.812 yên
+2. Lương hưu: khoảng 8.967 yên
+3. Tổng cộng: khoảng 13.779 yên/tháng. Công ty cũng trả thêm số tiền bằng như vậy cho bạn.
+4. Nếu không tham gia qua công ty, thường bạn phải tự đóng bảo hiểm y tế quốc dân và lương hưu quốc dân.
+
+Tính với lương của bạn: [máy tính lương thực nhận](/vi/take-home-pay/).
+
+## Bảo hiểm xã hội là gì?
+Là bảo hiểm y tế (健康保険) và lương hưu phúc lợi (厚生年金) tham gia qua công ty. Dùng cho chi phí khám bệnh và lương hưu sau này. Công ty và người lao động mỗi bên trả một nửa, phần của bạn bị trừ vào lương. Cơ quan Hưu trí Nhật Bản cho biết người đáp ứng điều kiện sẽ được tham gia "không phân biệt quốc tịch, giới tính hay mức lương".
+
+## Người làm toàn thời gian thì sao?
+Nếu giờ làm và số ngày làm từ 3/4 trở lên so với nhân viên toàn thời gian của công ty, bạn đã thuộc đối tượng.
 
 ## Điều kiện về quy mô công ty có thay đổi không?
 Có. Theo lộ trình của Bộ: từ tháng 10/2027 là công ty từ 36 người, từ tháng 10/2029 từ 21 người, từ tháng 10/2032 từ 11 người, và từ tháng 10/2035 cả công ty từ 10 người trở xuống.

@@ -6,23 +6,32 @@ image_alt: Illustration of a factory and a pay slip in front of the Tateyama mou
 ---
 +++ short
 1. Who this is for: part-time, arubaito or dispatch workers who work 20 hours or more a week. First: check your pay slip for "健康保険" (health insurance) and "厚生年金" (pension).
-2. The Ministry of Health, Labour and Welfare says the rule "at least 88,000 yen a month" for part-time workers to join company social insurance ended in October 2026.
-3. Nationality does not matter. Foreign workers join under the same rules as Japanese workers.
+2. You can join if all 4 are true: 20 hours or more a week, more than 2 months of work, not a student, and a company with 51 or more employees.
+3. Your monthly pay and nationality do not matter. The old "88,000 yen a month" rule ended in October 2026.
 +++ body
-## What is social insurance?
-It means company health insurance (健康保険) and the employees' pension (厚生年金). It pays for hospital costs and your future pension. The company and the worker each pay half. Your half is taken from your pay. The Japan Pension Service says people who meet the conditions are insured "regardless of nationality, gender or wage amount".
-
-## What about full-time workers?
-If your working hours and days are at least 3/4 of a full-time worker at your company, you are already covered.
-
 ## What are the conditions for part-time workers?
-The Ministry's explanation (checked 6 December 2026) says you are covered if all of these are true:
+You are covered if all of these are true (checked 6 December 2026):
 1. Your contract is 20 hours or more a week (overtime usually does not count).
 2. You are expected to work for more than 2 months.
 3. You are not a student (night-school, distance-learning and students on leave can be covered).
 4. Your company has 51 or more employees (full-time staff plus people who work 3/4 or more).
 
 The wage rule, "at least 88,000 yen a month", ended in October 2026.
+
+## How much is taken from my pay?
+Example: 100,000 yen a month in Toyama, age under 40.
+1. Health insurance: about 4,812 yen
+2. Pension: about 8,967 yen
+3. Together: about 13,779 yen a month. The company pays the same amount again for you.
+4. If you are not in company insurance, you usually pay city health insurance and the national pension yourself.
+
+Try your own pay: [take-home pay calculator](/en/take-home-pay/).
+
+## What is social insurance?
+It means company health insurance (健康保険) and the employees' pension (厚生年金). It pays for hospital costs and your future pension. The company and the worker each pay half. Your half is taken from your pay. The Japan Pension Service says people who meet the conditions are insured "regardless of nationality, gender or wage amount".
+
+## What about full-time workers?
+If your working hours and days are at least 3/4 of a full-time worker at your company, you are already covered.
 
 ## Will the company-size rule change?
 Yes. The Ministry's schedule makes more companies covered step by step: 36 or more employees from October 2027, 21 or more from October 2029, 11 or more from October 2032, and 10 or fewer from October 2035.

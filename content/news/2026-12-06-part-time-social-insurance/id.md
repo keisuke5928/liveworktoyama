@@ -6,23 +6,32 @@ image_alt: Ilustrasi pabrik dan slip gaji di depan Pegunungan Tateyama
 ---
 +++ short
 1. Untuk siapa: pekerja paruh waktu, arubaito, atau pekerja kiriman yang bekerja 20 jam atau lebih per minggu. Langkah pertama: cek apakah slip gaji Anda dipotong "健康保険" (asuransi kesehatan) dan "厚生年金" (pensiun).
-2. Menurut Kementerian Kesehatan, Ketenagakerjaan dan Kesejahteraan, syarat "minimal 88.000 yen per bulan" bagi pekerja paruh waktu untuk ikut asuransi sosial perusahaan dihapus sejak Oktober 2026.
-3. Kewarganegaraan tidak berpengaruh. Pekerja asing ikut dengan syarat yang sama seperti orang Jepang.
+2. Anda bisa ikut jika memenuhi 4 syarat ini: 20 jam atau lebih per minggu, bekerja lebih dari 2 bulan, bukan pelajar, dan perusahaan punya 51 karyawan atau lebih.
+3. Besar gaji dan kewarganegaraan tidak berpengaruh. Syarat "88.000 yen per bulan" dihapus sejak Oktober 2026.
 +++ body
-## Apa itu asuransi sosial?
-Yaitu asuransi kesehatan (健康保険) dan pensiun karyawan (厚生年金) yang diikuti lewat perusahaan. Dipakai untuk biaya berobat dan pensiun di masa depan. Perusahaan dan pekerja masing-masing membayar setengah, bagian Anda dipotong dari gaji. Badan Pensiun Jepang menyatakan orang yang memenuhi syarat menjadi peserta "tanpa memandang kewarganegaraan, jenis kelamin, atau besar gaji".
-
-## Bagaimana dengan pekerja penuh waktu?
-Jika jam dan hari kerja Anda minimal 3/4 dari pekerja penuh waktu di perusahaan itu, Anda sudah termasuk.
-
 ## Apa syarat untuk pekerja paruh waktu?
-Menurut penjelasan Kementerian (dicek 6 Desember 2026), Anda termasuk jika memenuhi semua ini:
+Anda termasuk jika memenuhi semua ini (dicek 6 Desember 2026):
 1. Jam kerja di kontrak 20 jam atau lebih per minggu (lembur biasanya tidak dihitung).
 2. Diperkirakan bekerja lebih dari 2 bulan.
 3. Bukan pelajar (sekolah malam, belajar jarak jauh, atau sedang cuti kuliah bisa termasuk).
 4. Perusahaan memiliki 51 karyawan atau lebih.
 
 Syarat gaji "minimal 88.000 yen per bulan" dihapus sejak Oktober 2026.
+
+## Berapa yang dipotong dari gaji?
+Contoh: gaji 100.000 yen per bulan di Toyama, umur di bawah 40 tahun.
+1. Asuransi kesehatan: sekitar 4.812 yen
+2. Pensiun: sekitar 8.967 yen
+3. Total: sekitar 13.779 yen per bulan. Perusahaan juga membayar jumlah yang sama untuk Anda.
+4. Kalau tidak ikut lewat perusahaan, biasanya Anda membayar sendiri asuransi kesehatan nasional dan pensiun nasional.
+
+Hitung dengan gaji Anda: [kalkulator gaji bersih](/id/take-home-pay/).
+
+## Apa itu asuransi sosial?
+Yaitu asuransi kesehatan (健康保険) dan pensiun karyawan (厚生年金) yang diikuti lewat perusahaan. Dipakai untuk biaya berobat dan pensiun di masa depan. Perusahaan dan pekerja masing-masing membayar setengah, bagian Anda dipotong dari gaji. Badan Pensiun Jepang menyatakan orang yang memenuhi syarat menjadi peserta "tanpa memandang kewarganegaraan, jenis kelamin, atau besar gaji".
+
+## Bagaimana dengan pekerja penuh waktu?
+Jika jam dan hari kerja Anda minimal 3/4 dari pekerja penuh waktu di perusahaan itu, Anda sudah termasuk.
 
 ## Apakah syarat ukuran perusahaan akan berubah?
 Ya. Menurut jadwal Kementerian: mulai Oktober 2027 perusahaan dengan 36 karyawan atau lebih, Oktober 2029 21 atau lebih, Oktober 2032 11 atau lebih, dan Oktober 2035 juga perusahaan dengan 10 karyawan atau kurang.
