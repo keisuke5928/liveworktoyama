@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "category": "outings",
+  "region": "toyama",
+  "image": "/img/news/2026-12-25-takaoka-new-year-visit.png",
+  "scene": "town",
+  "og_title": [
+    "Hatsumode in Takaoka:",
+    "free national treasure temple"
+  ],
+  "og_sub": "たかおかの はつもうで",
+  "easy_summary": "たかおかの ずいりゅうじは、12がつ 31にち 22じ〜よる 2じと、1がつ 1にち 8じ〜16じは むりょうです。たかおかえきから あるいて 10ぷん。いみず じんじゃの ちかくは くるまが はいれない みちが あります。",
+  "sources": [
+    {
+      "name": {
+        "en": "Zuiryu-ji (official)",
+        "ja": "瑞龍寺（公式）",
+        "easy": "ずいりゅうじ",
+        "vi": "Chùa Zuiryu-ji (chính thức)",
+        "id": "Zuiryu-ji (resmi)"
+      },
+      "date": "2026-12-23",
+      "note": {
+        "en": "Hours, fees, free entry on New Year's Eve and New Year's Day (checked 2026-12-23)",
+        "ja": "拝観時間・料金、大晦日と元日の無料参拝（2026年12月23日確認）",
+        "easy": "じかん、おかね、むりょうの ひ",
+        "vi": "Giờ mở, giá vé, miễn phí đêm 31/12 và 1/1 (kiểm tra 23/12/2026)",
+        "id": "Jam, biaya, gratis malam 31 Des dan 1 Jan (dicek 23/12/2026)"
+      },
+      "url": "https://www.zuiryuji.jp/"
+    },
+    {
+      "name": {
+        "en": "Imizu Shrine: New Year traffic rules and parking",
+        "ja": "射水神社：初詣交通規制・臨時駐車場",
+        "easy": "いみず じんじゃ：くるまの きまり",
+        "vi": "Đền Imizu: quy định giao thông và bãi đỗ xe",
+        "id": "Kuil Imizu: aturan lalu lintas dan parkir"
+      },
+      "date": "2026-12-23",
+      "note": {
+        "en": "Road closures, free parking, access (checked 2026-12-23)",
+        "ja": "交通規制の時間、臨時駐車場の地図、行き方（2026年12月23日確認）",
+        "easy": "じかん、ちゅうしゃじょう、いきかた",
+        "vi": "Giờ cấm xe, bãi đỗ xe, đường đi (kiểm tra 23/12/2026)",
+        "id": "Penutupan jalan, parkir, akses (dicek 23/12/2026)"
+      },
+      "url": "https://www.imizujinjya.or.jp/access"
+    },
+    {
+      "name": {
+        "en": "Takaoka Tourism Navi: Takaoka Daibutsu",
+        "ja": "高岡観光ナビ：高岡大仏",
+        "easy": "たかおか かんこう ナビ",
+        "vi": "Takaoka Tourism Navi: Takaoka Daibutsu",
+        "id": "Takaoka Tourism Navi: Takaoka Daibutsu"
+      },
+      "date": "2026-12-23",
+      "note": {
+        "en": "Access and donation (checked 2026-12-23)",
+        "ja": "行き方・志納（2026年12月23日確認）",
+        "easy": "いきかた",
+        "vi": "Đường đi (kiểm tra 23/12/2026)",
+        "id": "Akses (dicek 23/12/2026)"
+      },
+      "url": "https://www.takaoka.or.jp/viewpoint/detail_3204.html"
+    }
+  ],
+  "related": [
+    "getting-around-without-a-car",
+    "winter-clothes-and-heating"
+  ]
+}
