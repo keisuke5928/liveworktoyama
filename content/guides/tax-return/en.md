@@ -45,7 +45,7 @@ If your withholding slip shows 0 yen of income tax taken, there is nothing to ge
 ## Where can I ask in Toyama?
 1. Your tax office: you can ask about your own tax return.
 2. Toyama Foreign Resident Support Center: 076-441-6330 (weekdays 9:00 to 17:00). You can ask in many languages.
-3. If you supported family abroad, see "[Year-end tax adjustment and family abroad](/en/news/2026-11-29-year-end-tax-family-abroad/)".
+3. If you supported family abroad, see "[Year-end tax adjustment and family abroad](/en/news/2026-11-29-year-end-tax-family-abroad/)". Keep remittance receipts: [Sending money abroad](/en/guides/sending-money-abroad/).
 
 Online filing can use the signature electronic certificate on a My Number Card. If the certificate expired after a move or a visa extension, update it first. See [My Number Card](/en/guides/my-number-card/).
 +++ links

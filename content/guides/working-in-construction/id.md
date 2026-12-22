@@ -27,7 +27,7 @@ Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
 ## Bagaimana dengan musim dingin?
 Di Toyama banyak salju saat musim dingin. Sebagian pekerjaan luar ruangan bisa berhenti atau berubah. Tanyakan ke perusahaan bagaimana pekerjaan dan gaji berubah di musim dingin.
 
-## Bahasa Jepang yang dipakai di lokasi kerja
+## Bahasa Jepang apa yang dipakai di lokasi kerja?
 1. 朝礼（ちょうれい, chōrei）— rapat pagi.
 2. 足場（あしば, ashiba）— perancah.
 3. 安全帯（あんぜんたい, anzentai）— sabuk pengaman.

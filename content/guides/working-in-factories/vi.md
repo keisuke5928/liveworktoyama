@@ -24,7 +24,7 @@ Nhiều việc ở nhà máy chỉ cần tiếng Nhật cơ bản. Nhưng bạn 
 ## Làm ca và làm thêm giờ thì sao?
 Nhiều nhà máy có ca ngày và ca đêm (交代勤務). Làm đêm và làm thêm giờ được trả thêm tiền. Hãy xem phiếu lương mỗi tháng.
 
-## Tiếng Nhật dùng ở nhà máy
+## Tiếng Nhật dùng ở nhà máy là gì?
 1. 安全第一（あんぜんだいいち, anzen daiichi）— an toàn là trên hết.
 2. 危ない（あぶない, abunai）— nguy hiểm! cẩn thận!
 3. 不良品（ふりょうひん, furyōhin）— hàng lỗi.

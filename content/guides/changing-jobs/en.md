@@ -36,7 +36,7 @@ Whether you can change jobs depends on your status of residence (visa). This pag
 3. See our page [For international students](/en/students/).
 
 ## Are there visas with no job limits?
-1. Permanent Resident, Spouse or Child of Japanese National, Spouse or Child of Permanent Resident, and Long-Term Resident have no limit on the type of work.
+1. Permanent Resident, Spouse or Child of Japanese National, Spouse or Child of Permanent Resident, and Long-Term Resident have no limit on the type of work. How to apply for permanent residence: [Permanent residence](/en/guides/permanent-residence/).
 2. Dependent (family stay) is different: paid work needs extra permission, usually up to 28 hours a week. See [Bringing family to Japan](/en/guides/bringing-family-to-japan/).
 
 ## What should I check before I apply for a job on this site?

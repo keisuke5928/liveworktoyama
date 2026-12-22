@@ -10,7 +10,7 @@ When you leave Japan for good, some steps must be done before you go, and some a
 ## What do I do before I leave for good?
 1. Submit a move-out notice (tenshutsu todoke) at your city office.
 2. Return your residence card to the immigration officer at the airport or port.
-3. Cancel your phone contract and close your bank accounts. Never sell or give them to anyone.
+3. Cancel your phone contract and close your bank accounts. Never sell or give them to anyone. If you still need to send money home, use a registered provider: [Sending money abroad](/en/guides/sending-money-abroad/).
 4. Do not leave garbage or furniture in your room.
 
 ## Do I still pay resident tax?

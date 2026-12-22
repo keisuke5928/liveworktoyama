@@ -1542,7 +1542,7 @@ def build_guide(g, lang):
 HELP = json.loads((C / "help" / "topics.json").read_text(encoding="utf-8"))["topics"] if (C / "help" / "topics.json").exists() else []
 PHONES = json.loads((C / "help" / "phones.json").read_text(encoding="utf-8")) if (C / "help" / "phones.json").exists() else {}
 HELP_LOCAL = json.loads((C / "help" / "local.json").read_text(encoding="utf-8")) if (C / "help" / "local.json").exists() else {}
-HELP_CHECKED = "2026-12-18"
+HELP_CHECKED = "2026-12-22"
 EMERGENCY_KEYS = ["119", "110", "7119", "8000", "tic"]
 MEDICAL_NET = "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16"
 ICONS = {

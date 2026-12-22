@@ -30,7 +30,7 @@ Cơ sở điều dưỡng mở 24 giờ. Có ca sớm, ca ngày, ca muộn và c
 ## Giờ làm kaigo ở Nhật là bao nhiêu?
 Không có một khung giờ chung cho mọi cơ sở. Ca làm tùy nơi làm việc. Theo Bộ Y tế, Lao động và Phúc lợi, giờ làm theo luật về nguyên tắc là tối đa 8 giờ một ngày và 40 giờ một tuần. Một số nơi có dưới 10 lao động, gồm ngành vệ sinh y tế, được áp dụng ngoại lệ 44 giờ một tuần. Làm thêm giờ cần trả thêm ít nhất 25%. Làm đêm từ 22:00 đến 5:00 cũng được trả thêm ít nhất 25%. Hãy xem hợp đồng và phiếu lương của bạn.
 
-## Tiếng Nhật dùng trong điều dưỡng
+## Tiếng Nhật dùng trong điều dưỡng là gì?
 1. 利用者（りようしゃ, riyōsha）— người sử dụng dịch vụ.
 2. 介助（かいじょ, kaijo）— hỗ trợ (ăn uống, tắm…).
 3. 申し送り（もうしおくり, mōshiokuri）— bàn giao cho ca sau.

@@ -35,6 +35,7 @@ You pay with revenue stamps (shunyu inshi). Online applications have their own f
 3. We do not judge individual cases. If you are not sure, ask immigration or a gyoseishoshi (licensed administrative scrivener).
 4. If you want a spouse or child to live with you, see [Bringing family to Japan](/en/guides/bringing-family-to-japan/).
 5. After immigration extends your period of stay, also update your My Number Card before the date printed on the card. See [My Number Card](/en/guides/my-number-card/).
+6. If you want to change to Permanent Resident status, see [Permanent residence](/en/guides/permanent-residence/).
 +++ links
 - [Extension of period of stay (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [New fees from October 1, 2026 (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/01_00644.html)

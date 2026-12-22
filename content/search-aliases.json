@@ -69,6 +69,20 @@
     "vi": ["đăng kiểm xe Toyama", "bảo hiểm bắt buộc ô tô Nhật", "giấy đậu xe Toyama", "thuế ô tô tháng 5", "shaken"],
     "id": ["uji KIR Toyama", "asuransi wajib mobil Jepang", "surat parkir Toyama", "pajak mobil Mei", "shaken"]
   },
+  "permanent-residence": {
+    "en": ["permanent residence Japan", "eiju visa", "apply for permanent residency", "PR Japan foreigner", "permanent resident card renewal"],
+    "easy": ["えいじゅう きょか", "えいじゅうしゃ なりたい", "えいじゅう ビザ", "えいじゅう カード こうしん"],
+    "ja": ["永住許可", "永住権 申請", "永住ビザ", "永住者 在留カード 更新", "永住 手数料"],
+    "vi": ["xin vĩnh trú Nhật", "visa vĩnh trú", "eiju", "thẻ vĩnh trú gia hạn"],
+    "id": ["izin tinggal tetap Jepang", "visa eiju", "permanent resident Jepang", "perpanjang kartu penduduk tetap"]
+  },
+  "sending-money-abroad": {
+    "en": ["send money home from Japan", "overseas remittance Japan", "underground bank Japan", "registered money transfer Japan"],
+    "easy": ["くにに おかねを おくる", "かいがい そうきん", "ちかぎんこう", "そうきん あんぜん"],
+    "ja": ["海外送金", "母国 送金", "地下銀行", "資金移動業者", "海外 仕送り"],
+    "vi": ["gui tien ve Viet Nam", "chuyen tien tu Nhat", "ngan hang ngam", "gui tien ve nuoc"],
+    "id": ["kirim uang ke Indonesia", "transfer uang dari Jepang", "bank bawah tanah", "kirim uang ke kampung"]
+  },
   "my-number-card": {
     "en": ["My Number Card renewal Japan", "My Number Card visa extension", "convenience store juminhyo", "My Number Card expiry foreigner", "lost My Number Card"],
     "easy": ["マイナンバーカード こうしん", "ビザが のびた カード", "コンビニ じゅうみんひょう", "マイナンバーカード なくした"],

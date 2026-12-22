@@ -23,7 +23,7 @@ Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
 ## Apakah perlu lisensi forklift?
 Untuk mengemudikan forklift di tempat kerja, perlu menyelesaikan kursus (技能講習 untuk forklift besar, 特別教育 untuk yang kecil). Beberapa perusahaan membayar biaya kursus. Cek setiap lowongan.
 
-## Bahasa Jepang yang dipakai di gudang
+## Bahasa Jepang apa yang dipakai di gudang?
 1. 出荷（しゅっか, shukka）— pengiriman keluar.
 2. 入荷（にゅうか, nyūka）— barang masuk.
 3. 検品（けんぴん, kenpin）— pemeriksaan barang.

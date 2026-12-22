@@ -29,6 +29,7 @@ Bạn cần tài khoản ngân hàng để nhận lương và trả tiền nhà,
 2. Khi chuyển tiền ra nước ngoài, có thể phải xuất trình thẻ lưu trú và số My Number.
 3. Tuyệt đối không dùng "ngân hàng ngầm" (chika ginko) không đăng ký. Đó là phạm pháp, cả người gửi và người điều hành đều có thể bị bắt.
 4. Cẩn thận với người nhờ bạn nhận hoặc chuyển tiền giúp họ. Tài khoản của bạn có thể bị dùng để phạm tội.
+Các bước đầy đủ, danh sách công ty đã đăng ký và nơi hỏi ở Toyama: [Gửi tiền ra nước ngoài](/vi/guides/sending-money-abroad/).
 Ở ngân hàng, thẻ My Number có thể dùng làm giấy tờ có ảnh. Xem [Thẻ My Number](/vi/guides/my-number-card/).
 +++ links
 - [Sổ tay sinh hoạt và làm việc, Chương 12, 3-5 Tài khoản ngân hàng (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

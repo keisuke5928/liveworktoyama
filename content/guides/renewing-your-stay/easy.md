@@ -31,6 +31,7 @@ description: とやまで ざいりゅうきかんを こうしん する とき
 2. このサイトは ひとりひとりの ことは きめません。にゅうかんか ぎょうせいしょしに きいて ください。
 3. おっと・つまや こどもと くらしたい ときは [かぞくを にほんに よぶ](/easy/guides/bringing-family-to-japan/)を みて ください。
 4. にゅうかんで ざいりゅうが のびたら、カードの きげんより まえに マイナンバーカードも こうしん します。[マイナンバーカード](/easy/guides/my-number-card/)。
+5. えいじゅうしゃに なりたい ときは [えいじゅう きょか](/easy/guides/permanent-residence/)を みて ください。
 +++ links
 - [ざいりゅうきかんの こうしん（にゅうかん）](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [あたらしい てすうりょう（にゅうかん）](https://www.moj.go.jp/isa/01_00644.html)
