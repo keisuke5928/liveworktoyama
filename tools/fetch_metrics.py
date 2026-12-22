@@ -107,8 +107,8 @@ def main():
     except (FileNotFoundError, ValueError):
         latest = {}
     last7 = latest.get("last7d") if isinstance(latest, dict) else None
-    if (isinstance(latest, dict) and latest.get("generated") == generated and "news_views_28d" in latest and "search_daily" in latest
-            and isinstance(last7, dict) and "cta_clicks_by_cta" in last7 and "utm_sources" in last7):
+    if os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch" and ((isinstance(latest, dict) and latest.get("generated") == generated and "news_views_28d" in latest and "search_daily" in latest
+            and isinstance(last7, dict) and "cta_clicks_by_cta" in last7 and "utm_sources" in last7)):
         print(f"docs/metrics/latest.json is current for {generated} JST; skipping.")
         return 0
     if not os.environ.get("GA_SA_KEY") or not os.environ.get("GA4_PROPERTY_ID"):
