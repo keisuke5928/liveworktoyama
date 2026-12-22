@@ -27,6 +27,8 @@ Tùy khu vực. Trong các lịch chúng tôi đã xem:
 2. Đồ lớn (sofa, giường…) cần đăng ký riêng. Hãy hỏi tòa thị chính.
 3. Nếu bạn sống ở thành phố khác (Takaoka, Imizu, Namerikawa…), ngày sẽ khác. Hãy xem trang web của thành phố.
 
+Phòng khám, nha sĩ, tàu điện mở từ 30/12 đến 3/1: xem [Tết Dương lịch 2027 ở Toyama](/vi/news/2026-12-22-toyama-new-year-clinics-trams-post/).
+
 ## 3 từ tiếng Nhật trong bài
 1. 可燃ごみ（かねんごみ, kanen gomi）— rác cháy được. 例：月曜日は可燃ごみの日です。(Thứ Hai là ngày rác cháy được.)
 2. 収集（しゅうしゅう, shūshū）— thu gom. 例：年末年始は収集がありません。(Dịp cuối năm, đầu năm không thu gom.)

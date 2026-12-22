@@ -28,6 +28,8 @@ It depends on your district. In the calendars we checked:
 2. Big items (sofa, bed, etc.) need a separate request. Ask your city office.
 3. If you live in another city (Takaoka, Imizu, Namerikawa, etc.), the days are different. Check your city's website.
 
+Clinics, dentists and trams open December 30 to January 3: see [Toyama at New Year 2026–2027](/en/news/2026-12-22-toyama-new-year-clinics-trams-post/).
+
 ## 3 Japanese words from this article
 1. 可燃ごみ（かねんごみ, kanen gomi）— burnable garbage. 例：月曜日は可燃ごみの日です。(Monday is burnable garbage day.)
 2. 収集（しゅうしゅう, shūshū）— collection. 例：年末年始は収集がありません。(There is no collection at New Year.)

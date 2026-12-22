@@ -190,5 +190,28 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-22-9",
+  "date": "2026-12-22",
+  "kind": "search",
+  "title": "富山の年末年始（病院・市内電車・郵便局）の記事を追加し、年末年始の休みの記事を補強",
+  "why": "検索表示がいちばん多い話題（4言語371回・クリック5）で、12/28までに検索が増える",
+  "pages": [
+   "/ja/news/2026-12-22-toyama-new-year-clinics-trams-post/ /en/news/2026-12-22-toyama-new-year-clinics-trams-post/ /vi/news/2026-12-22-toyama-new-year-clinics-trams-post/ /id/news/2026-12-22-toyama-new-year-clinics-trams-post/ /id/news/2026-12-07-new-year-holiday-closures/ /vi/news/2026-12-07-new-year-holiday-closures/"
+  ],
+  "metric": "views",
+  "undo": "記事を外し、追記した節を消す",
+  "check_from": "2027-01-07",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
  }
 ]
