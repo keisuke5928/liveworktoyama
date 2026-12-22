@@ -40,6 +40,7 @@ og_description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: g�
 3. Thuốc: đưa đơn thuốc cho nhà thuốc và nói với dược sĩ về dị ứng.
 4. Đang mang thai hoặc vừa sinh con? Xem [Mang thai và sinh con](/vi/guides/pregnancy-and-birth/).
 5. Khám sức khỏe và tiêm chủng: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/). Nếu công ty không có bảo hiểm: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
+6. Nằm viện hoặc phẫu thuật? Có mức trần mỗi tháng: xem [viện phí cao và trợ cấp ốm đau](/vi/guides/high-medical-costs/).
 
 ## Đau răng hoặc cần thuốc thì đi đâu?
 1. Nha sĩ, cấp cứu răng ngày nghỉ, nhà thuốc hoặc thuốc không kê đơn: xem [Khám răng và mua thuốc ở Toyama](/vi/guides/dentist-and-pharmacy/).

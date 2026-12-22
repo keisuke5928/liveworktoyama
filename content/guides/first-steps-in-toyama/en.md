@@ -17,6 +17,7 @@ Go to the city, town or village office for your new address. If you are a mid- t
 
 - **My Number Card.** If you already have a card, update the address after you register. Convenience-store certificates and visa-extension updates: [My Number Card](/en/guides/my-number-card/).
 - **Car.** If you bring or buy a car, you also need inspection, insurance, tax and a parking paper. [Owning a car in Toyama](/en/guides/owning-a-car/)
+- **No car.** Trams, trains, buses and which IC card to buy: [living in Toyama without a car](/en/guides/getting-around-without-a-car/)
 
 ## Where can I learn Japanese or get help with daily life?
 - **Japanese classes.** Look for a class you can get to and confirm the schedule and cost with the organizer. You can also study online. [Japanese classes and study materials](/en/guides/learning-japanese/)

@@ -40,6 +40,7 @@ og_description: What to do if you get sick or injured in Toyama: calling an ambu
 3. Medicine: show your prescription at a pharmacy. Tell the pharmacist about allergies and other medicine you take.
 4. Pregnant or just had a baby? See [Pregnancy and birth](/en/guides/pregnancy-and-birth/).
 5. Checkups and vaccines: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/). Insurance if your company does not cover you: [National Health Insurance](/en/guides/national-health-insurance/).
+6. Hospital stay or operation? There is a monthly cap on what you pay: [big hospital bills and sick pay](/en/guides/high-medical-costs/).
 
 ## Where do I go for a toothache or medicine?
 1. For a dentist, holiday dental care, a pharmacy, or drugstore medicine, see [Dentist and pharmacy in Toyama](/en/guides/dentist-and-pharmacy/).

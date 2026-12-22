@@ -29,7 +29,7 @@ Bisa atau tidaknya pindah kerja tergantung status tinggal (visa) Anda. Halaman i
 1. Mulai 1 April 2027, program magang teknis diganti dengan sistem baru "Ikusei Shuro" (Pekerjaan untuk Pengembangan Keterampilan).
 2. Dalam sistem baru, pekerja bisa pindah perusahaan atas keinginan sendiri setelah 1–2 tahun (tergantung bidang).
 3. Ada syarat, seperti lulus ujian keterampilan dan ujian bahasa Jepang, dan hanya boleh pindah ke jenis pekerjaan yang sama.
-4. Beberapa detail masih diputuskan. Lihat Tanya Jawab resmi.
+4. Lama tahun per bidang, batas biaya, dan nasib peserta magang sekarang: lihat [Ikusei Shuro mulai April 2027](/id/guides/ikusei-shuro/).
 
 ## Bisakah pelajar bekerja penuh waktu setelah lulus?
 1. Selama sekolah, hanya boleh kerja paruh waktu dengan izin. Maksimal 28 jam per minggu, atau 8 jam per hari saat libur panjang.

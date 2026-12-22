@@ -18,6 +18,7 @@ Anda perlu rekening bank untuk menerima gaji dan membayar sewa, telepon, listrik
 ## Apa yang tidak boleh saya lakukan dengan rekening bank?
 1. Jangan pernah menjual, meminjamkan, atau memberikan rekening, kartu ATM, atau PIN kepada siapa pun, bahkan saat pulang ke negara asal. Ini kejahatan di Jepang, dan rekening Anda bisa dipakai untuk penipuan.
 2. Saat meninggalkan Jepang, tutup rekening Anda di bank.
+3. Hukumannya penjara sampai 3 tahun atau denda sampai 5 juta yen (sejak 10 Juli 2026). Baca juga: [tawaran ilegal yang harus dihindari](/id/guides/scams-and-illegal-jobs/).
 
 ## Apa yang harus saya beri tahu ke bank?
 1. Segera beri tahu bank jika alamat, masa tinggal, status tinggal, atau tempat kerja Anda berubah, dan saat Anda mengajukan perpanjangan atau perubahan status.

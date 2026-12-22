@@ -29,7 +29,7 @@ Bạn có thể đổi việc hay không tùy theo tư cách lưu trú (visa). T
 1. Từ ngày 1/4/2027, chế độ thực tập kỹ năng sẽ được thay bằng chế độ mới "Ikusei Shuro" (Lao động phát triển kỹ năng).
 2. Trong chế độ mới, sau 1–2 năm (tùy ngành), người lao động có thể đổi công ty theo nguyện vọng của mình.
 3. Có điều kiện như đỗ kỳ thi kỹ năng và tiếng Nhật, và chỉ được chuyển trong cùng loại công việc.
-4. Một số chi tiết vẫn đang được quyết định. Hãy xem phần Hỏi đáp chính thức.
+4. Số năm theo ngành, giới hạn chi phí và thực tập sinh hiện nay ra sao: xem [Ikusei Shuro từ tháng 4/2027](/vi/guides/ikusei-shuro/).
 
 ## Du học sinh có làm toàn thời gian sau khi tốt nghiệp được không?
 1. Khi đang học, chỉ được làm thêm khi có giấy phép. Tối đa 28 giờ/tuần, hoặc 8 giờ/ngày trong kỳ nghỉ dài.

@@ -18,6 +18,7 @@ You need a bank account to receive your salary and pay rent, phone and utility b
 ## What must I never do with my bank account?
 1. Never sell, lend or give your bank account, cash card or PIN to anyone, even when you leave Japan. It is a crime in Japan and your account can be used for fraud.
 2. When you leave Japan, close your accounts at the bank.
+3. The penalty is up to 3 years in prison or a fine of up to 5 million yen (since July 10, 2026). Read more: [illegal offers to watch for](/en/guides/scams-and-illegal-jobs/).
 
 ## What must I tell my bank?
 1. Tell your bank right away when your address, period of stay, status of residence or workplace changes, and when you apply to renew or change your status.

@@ -18,6 +18,7 @@ Bạn cần tài khoản ngân hàng để nhận lương và trả tiền nhà,
 ## Những điều tuyệt đối không được làm với tài khoản ngân hàng?
 1. Không bao giờ bán, cho mượn hoặc cho người khác tài khoản, thẻ rút tiền hay mã PIN, kể cả khi về nước. Ở Nhật đây là tội phạm, và tài khoản có thể bị dùng để lừa đảo.
 2. Khi về nước, hãy đóng tài khoản ở ngân hàng.
+3. Mức phạt: tù đến 3 năm hoặc phạt tiền đến 5 triệu yên (từ ngày 10/7/2026). Xem thêm: [những lời mời phạm pháp cần tránh](/vi/guides/scams-and-illegal-jobs/).
 
 ## Phải báo cho ngân hàng những gì?
 1. Hãy báo ngay cho ngân hàng khi địa chỉ, thời hạn lưu trú, tư cách lưu trú hoặc nơi làm việc thay đổi, và khi bạn nộp đơn gia hạn hoặc đổi tư cách lưu trú.

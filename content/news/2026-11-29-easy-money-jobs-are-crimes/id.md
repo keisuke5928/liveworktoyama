@@ -20,7 +20,7 @@ Tidak ada kerja mudah dengan gaji sangat tinggi. Jika ragu, jangan memutuskan se
 ## Mengapa rekening bank dan ponsel jadi masalah?
 1. Jual beli rekening bank, dan membuat kontrak ponsel untuk diberikan kepada orang lain, adalah kejahatan.
 2. Polisi menyebut ada penduduk asing yang memberikan rekening bank saat pulang ke negara asal, dibayar atau gratis, tanpa tahu itu kejahatan. Rekening tersebut lalu dipakai untuk penipuan.
-3. Buku panduan Badan Layanan Imigrasi menyebutkan bahwa membeli, menjual, atau memberikan rekening bank (kartu, buku tabungan, ID login, atau kata sandi) bisa dihukum penjara sampai 1 tahun atau denda sampai 1 juta yen.
+3. Menjual atau memberikan rekening bank bisa dihukum penjara sampai 3 tahun atau denda sampai 5 juta yen (lebih berat sejak 10 Juli 2026). Dibayar untuk meneruskan uang yang masuk ke rekening Anda juga kejahatan.
 
 ## Bagaimana jika saya sudah melamar?
 Polisi mengatakan: meskipun diancam, perampokan adalah kejahatan berat. Segera keluar dan langsung lapor polisi. Polisi akan melindungi Anda dan keluarga Anda.

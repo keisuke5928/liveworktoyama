@@ -40,6 +40,7 @@ og_description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: mema
 3. Obat: tunjukkan resep di apotek dan beri tahu apoteker tentang alergi.
 4. Sedang hamil atau baru punya bayi? Lihat [Kehamilan dan kelahiran](/id/guides/pregnancy-and-birth/).
 5. Pemeriksaan kesehatan dan vaksin: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/). Jika perusahaan tidak menanggung asuransi: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
+6. Rawat inap atau operasi? Ada batas biaya per bulan: lihat [biaya rumah sakit yang mahal dan tunjangan sakit](/id/guides/high-medical-costs/).
 
 ## Ke mana jika sakit gigi atau butuh obat?
 1. Dokter gigi, gigi darurat hari libur, apotek, atau obat tanpa resep: lihat [Dokter gigi dan apotek di Toyama](/id/guides/dentist-and-pharmacy/).

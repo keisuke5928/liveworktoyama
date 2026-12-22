@@ -19,7 +19,7 @@ Không có việc dễ mà lương rất cao. Nếu không chắc, đừng tự 
 ## Vì sao tài khoản ngân hàng và điện thoại là vấn đề?
 1. Mua bán tài khoản ngân hàng, và ký hợp đồng điện thoại để đưa cho người khác, là phạm tội.
 2. Cảnh sát cho biết một số người nước ngoài đã cho đi tài khoản ngân hàng khi về nước, có lấy tiền hoặc không, mà không biết đó là phạm tội. Các tài khoản này sau đó bị dùng để lừa đảo.
-3. Sổ tay của Cục Quản lý Xuất nhập cảnh ghi rằng mua, bán hoặc cho tài khoản ngân hàng (thẻ, sổ, ID đăng nhập hay mật khẩu) có thể bị phạt tù đến 1 năm hoặc phạt tiền đến 1 triệu yên.
+3. Bán hoặc cho tài khoản ngân hàng có thể bị phạt tù đến 3 năm hoặc phạt tiền đến 5 triệu yên (nặng hơn từ ngày 10/7/2026). Nhận công để chuyển tiếp tiền vào tài khoản của mình cũng là phạm tội.
 
 ## Nếu đã lỡ ứng tuyển thì sao?
 Cảnh sát nói: dù bị đe dọa, cướp vẫn là tội nghiêm trọng. Hãy thoát ra ngay và báo cảnh sát lập tức. Cảnh sát sẽ bảo vệ bạn và gia đình bạn.

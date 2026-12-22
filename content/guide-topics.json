@@ -29,6 +29,7 @@
   },
   "guides": [
    "sick-or-hurt",
+   "high-medical-costs",
    "dentist-and-pharmacy",
    "national-health-insurance",
    "health-checkups-and-vaccines"
@@ -47,6 +48,7 @@
   "guides": [
    "garbage-sorting",
    "renting-an-apartment",
+   "public-housing",
    "moving-out",
    "phone-and-sim",
    "winter-clothes-and-heating"
@@ -63,6 +65,7 @@
    "id": "Salju, mobil, dan transportasi"
   },
   "guides": [
+   "getting-around-without-a-car",
    "driving-in-snow",
    "heavy-snow-trains-buses-roads",
    "earthquakes-and-heavy-snow",
@@ -139,6 +142,7 @@
   },
   "guides": [
    "renewing-your-stay",
+   "ikusei-shuro",
    "passport-renewal-loss",
    "permanent-residence",
    "visiting-home",
@@ -173,6 +177,7 @@
    "id": "Hari libur dan panduan lain"
   },
   "guides": [
+   "scams-and-illegal-jobs",
    "public-holidays-in-japan",
    "tet-2027-in-toyama"
   ]
