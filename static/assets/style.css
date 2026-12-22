@@ -765,3 +765,4 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
   .newsitem .note{margin:0;font-size:13px}
   .newsitem div>p:last-child{display:none}
 }
+.btns+h2.sh{margin:28px 0 12px}

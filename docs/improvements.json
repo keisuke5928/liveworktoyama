@@ -89,5 +89,33 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-22-5",
+  "date": "2026-12-22",
+  "kind": "reading",
+  "title": "求人・企業・ガイド・企業向けページのUIとデザインの見直し",
+  "why": "求人1件で1画面、応募ボタンが遠い、検索や料金が先頭にない。見つけやすくすれば応募と相談のクリックが増える",
+  "pages": [
+   "/en/jobs/",
+   "/ja/jobs/search/",
+   "/en/guides/",
+   "/en/employers/",
+   "/business/"
+  ],
+  "metric": "apply",
+  "undo": "PR 282",
+  "check_from": "2027-01-07",
+  "baseline": {
+   "clicks": 1,
+   "impressions": 2,
+   "views": 10,
+   "position": 2.0,
+   "engaged": 67,
+   "apply": 12,
+   "cta": 14,
+   "site_clicks": 32,
+   "site_impressions": 2863
+  }
  }
 ]
