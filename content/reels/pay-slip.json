@@ -37,7 +37,7 @@
    "easy": "てどりは 16まん7750えん ぐらいです",
    "from": 200000,
    "to": 167750,
-   "sec": 5.6,
+   "sec": 6.875,
    "paycalc": {
     "pay": 200000
    },
@@ -59,7 +59,9 @@
      "label": "Employment insurance",
      "minus": 1000
     }
-   ]
+   ],
+   "from_label": "Your pay",
+   "to_label": "You take home about"
   },
   {
    "type": "amount",
@@ -70,14 +72,16 @@
    "easy": "2ねんめの 6がつから じゅうみんぜいも",
    "from": 167750,
    "to": 160650,
-   "sec": 4.4,
+   "sec": 5.625,
    "note": "Rough estimate. It usually starts in June and is based on last year's pay.",
    "rows": [
     {
      "label": "Resident tax",
      "minus": 7100
     }
-   ]
+   ],
+   "from_label": "First year",
+   "to_label": "From your second year, about"
   }
  ]
 }

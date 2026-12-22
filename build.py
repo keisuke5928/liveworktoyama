@@ -448,8 +448,8 @@ def header(lang, section, alternates, ja_only=False):
         nav += f'<a href="/business/" class="biz" lang="ja"{biz_cur}>企業のみなさまへ</a>'
     return (
         f'<a class="skip" href="#main">{esc(t(nl, "skip"))}</a>\n<header>\n  <div class="bar">\n'
-        f'    <a class="logo" href="/{nl}/"><picture><source srcset="/img/brand/wordmark-dark.png" media="(prefers-color-scheme: dark)">'
-        f'<img src="/img/brand/wordmark.png" width="800" height="143" alt="Live &amp; Work Toyama"></picture><small lang="{UI[nl]["html_lang"]}">{tagline_html(nl)}</small></a>\n'
+        f'    <a class="logo" href="/{nl}/"><picture><source srcset="/img/brand/wordmark-dark.webp" media="(prefers-color-scheme: dark)">'
+        f'<img src="/img/brand/wordmark.webp" width="800" height="143" alt="Live &amp; Work Toyama"></picture><small lang="{UI[nl]["html_lang"]}">{tagline_html(nl)}</small></a>\n'
         f'    <nav class="desktop-nav" aria-label="{esc(t(nl, "nav_label"))}">{nav}</nav>\n'
         f'    {lang_switch(lang, alternates, ja_only)}\n'
         f'    <details class="mobile-nav" name="header-disclosure"><summary>{esc(t(nl, "mobile_menu"))}</summary>'
