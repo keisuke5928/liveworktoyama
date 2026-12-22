@@ -24,7 +24,7 @@ Di kasir Anda berbicara dengan pelanggan, jadi bahasa Jepang dasar sangat memban
 2. Izin kerja paruh waktu berakhir saat lulus.
 3. Tidak boleh bekerja di bar atau klub yang menjamu tamu, walau hanya bersih-bersih.
 
-## Bahasa Jepang yang dipakai di toko
+## Bahasa Jepang apa yang dipakai di toko?
 1. いらっしゃいませ（irasshaimase）— selamat datang.
 2. レジ（reji）— kasir.
 3. 品出し（しなだし, shinadashi）— menata barang di rak.

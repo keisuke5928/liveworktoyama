@@ -24,7 +24,7 @@ Có, nếu có giấy phép hoạt động ngoài tư cách (資格外活動許�
 ## Cần tiếng Nhật đến mức nào?
 Tùy công việc. Lễ tân cần nhiều tiếng Nhật. Dọn phòng, làm bếp thường cần ít hơn. Hãy xem mục "tiếng Nhật" trong từng tin.
 
-## Tiếng Nhật dùng ở khách sạn
+## Tiếng Nhật dùng ở khách sạn là gì?
 1. いらっしゃいませ (irasshaimase) — xin chào quý khách.
 2. チェックイン／チェックアウト — check-in / check-out.
 3. 少々お待ちください (shōshō omachi kudasai) — xin vui lòng chờ một chút.

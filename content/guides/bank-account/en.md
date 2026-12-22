@@ -29,6 +29,7 @@ You need a bank account to receive your salary and pay rent, phone and utility b
 2. You may need to show your residence card and My Number when you send money abroad.
 3. Never use an unregistered "underground bank" (chika ginko). It is illegal, and both the sender and the operator can be arrested.
 4. Be careful of people who ask you to receive or send money for them. Your account can be used for crime.
+Full steps, the registered-provider list and Toyama contacts: [Sending money abroad](/en/guides/sending-money-abroad/).
 A My Number Card can be used as photo ID at the bank. See [My Number Card](/en/guides/my-number-card/).
 +++ links
 - [Guidebook on Living and Working, Chapter 12, 3-5 Bank accounts (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

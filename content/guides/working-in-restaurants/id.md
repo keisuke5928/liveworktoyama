@@ -19,7 +19,7 @@ Kementerian Pertanian, Kehutanan dan Perikanan menyatakan penerimaan baru Tokute
 ## Di mana lowongan restoran di Toyama?
 Lowongan restoran dan makanan di Toyama ada di bagian bawah halaman ini. Situs ini tidak menerima lamaran dan tidak menjadi perantara. Lamar langsung dari halaman lowongan asli.
 
-## Bahasa Jepang yang dipakai di restoran
+## Bahasa Jepang apa yang dipakai di restoran?
 1. いらっしゃいませ (irasshaimase) — selamat datang.
 2. ご注文はお決まりですか — sudah siap memesan?
 3. 少々お待ちください (shōshō omachi kudasai) — mohon tunggu sebentar.

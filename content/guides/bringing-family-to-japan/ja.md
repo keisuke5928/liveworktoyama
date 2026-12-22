@@ -54,7 +54,7 @@ description: 在留資格「家族滞在」で配偶者・子を呼べる人、�
 1. 外国人在留総合インフォメーションセンター：0570-013904（平日）。富山出張所：076-495-1580。
 2. 富山市の住所：市民課。国民健康保険：076-443-2064。
 3. 母語での相談：富山県外国人ワンストップ相談センター 076-441-6330（平日 9:00〜17:00）。
-4. あとで在留期間を延ばすときは[在留期間の更新](/ja/guides/renewing-your-stay/)。
+4. あとで在留期間を延ばすときは[在留期間の更新](/ja/guides/renewing-your-stay/)。永住は[永住許可](/ja/guides/permanent-residence/)。
 +++ links
 - [在留資格「家族滞在」（出入国在留管理庁）](https://www.moj.go.jp/isa/applications/status/dependent.html)
 - [在留資格一覧表（出入国在留管理庁）](https://www.moj.go.jp/isa/applications/status/qaq5.html)

@@ -35,6 +35,7 @@ description: 富山で在留期間を更新するときの申請時期と場所�
 3. このサイトでは個別の判断はしません。分からないときは入管か行政書士に相談してください。
 4. 配偶者や子どもと暮らしたいときは[家族を日本に呼ぶ](/ja/guides/bringing-family-to-japan/)を見てください。
 5. 入管で在留期間が延びたら、カードに書いてある期限より前にマイナンバーカードも更新します。[マイナンバーカード](/ja/guides/my-number-card/)。
+6. 永住者に変えたいときは[永住許可](/ja/guides/permanent-residence/)を見てください。
 +++ links
 - [在留期間更新許可申請（出入国在留管理庁）](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [令和8年10月1日付け在留許可手数料の額の改定等について（出入国在留管理庁）](https://www.moj.go.jp/isa/01_00644.html)

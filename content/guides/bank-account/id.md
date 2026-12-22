@@ -29,6 +29,7 @@ Anda perlu rekening bank untuk menerima gaji dan membayar sewa, telepon, listrik
 2. Saat mengirim uang ke luar negeri, Anda mungkin diminta menunjukkan kartu izin tinggal dan My Number.
 3. Jangan pernah memakai "bank bawah tanah" (chika ginko) yang tidak terdaftar. Itu ilegal, dan pengirim maupun pengelolanya bisa ditangkap.
 4. Waspadai orang yang meminta Anda menerima atau mengirim uang untuk mereka. Rekening Anda bisa dipakai untuk kejahatan.
+Langkah lengkap, daftar penyedia terdaftar, dan kontak di Toyama: [Mengirim uang ke luar negeri](/id/guides/sending-money-abroad/).
 Di bank, Kartu My Number bisa dipakai sebagai identitas berfoto. Lihat [Kartu My Number](/id/guides/my-number-card/).
 +++ links
 - [Buku panduan hidup dan bekerja, Bab 12, 3-5 Rekening bank (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

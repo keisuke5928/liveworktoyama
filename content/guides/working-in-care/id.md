@@ -30,7 +30,7 @@ Panti perawatan buka 24 jam. Ada shift pagi, siang, sore dan malam. Shift malam 
 ## Jam kerja kaigo di Jepang berapa jam?
 Tidak ada satu jam kerja yang sama untuk semua tempat. Shift tergantung tempat kerja. Menurut Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, jam kerja menurut hukum pada dasarnya paling lama 8 jam sehari dan 40 jam seminggu. Beberapa tempat dengan kurang dari 10 pekerja, termasuk usaha kesehatan dan higiene, punya pengecualian 44 jam seminggu. Lembur dibayar paling sedikit 25% lebih tinggi. Kerja malam dari pukul 22.00 sampai 05.00 juga dibayar paling sedikit 25% lebih tinggi. Cek kontrak dan slip gaji Anda.
 
-## Bahasa Jepang yang dipakai di perawatan lansia
+## Bahasa Jepang apa yang dipakai di perawatan lansia?
 1. 利用者（りようしゃ, riyōsha）— pengguna layanan.
 2. 介助（かいじょ, kaijo）— bantuan (makan, mandi, dll.).
 3. 申し送り（もうしおくり, mōshiokuri）— serah terima ke shift berikutnya.

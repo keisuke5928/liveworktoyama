@@ -24,7 +24,7 @@ Về trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc g
 ## Mùa đông thì sao?
 Toyama có nhiều tuyết vào mùa đông. Một số việc ngoài trời có thể dừng hoặc thay đổi. Hãy hỏi công ty công việc và lương mùa đông thay đổi thế nào.
 
-## Tiếng Nhật dùng ở công trường
+## Tiếng Nhật dùng ở công trường là gì?
 1. 朝礼（ちょうれい, chōrei）— họp buổi sáng.
 2. 足場（あしば, ashiba）— giàn giáo.
 3. 安全帯（あんぜんたい, anzentai）— dây an toàn.
