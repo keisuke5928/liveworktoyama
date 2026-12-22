@@ -3045,7 +3045,7 @@ def build_ja_page(name, section):
 BIZ_TOPICS = (
     ("hire", "採用前・求人準備", "求人票、届出、在留カード、在留期間の更新、留学生の時間など", "column_topic_hire"),
     ("onboard", "受け入れ準備", "住まい、社宅・賃貸の手配、市役所、銀行、生活の立ち上げ", "column_topic_onboard"),
-    ("retain", "定着・現場の多言語化", "入社初月、残業、やさしい日本語、安全の伝え方、退職・帰国の手続き", "column_topic_retain"),
+    ("retain", "定着・現場の多言語化", "入社初月、残業、やさしい日本語、安全の伝え方、年末調整・社会保険、労災・防災、退職・帰国の手続き", "column_topic_retain"),
     ("pr", "店舗・サービスのPR", "多言語メニュー、店頭案内、広告・特典の掲載、紹介キット、配布用カード", "column_topic_pr"),
 )
 
@@ -3290,7 +3290,7 @@ def build_business_column():
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "企業向けコラム：富山の外国人採用",
-        "description": "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+        "description": "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、年末調整・社会保険、労災・防災、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
         "url": BASE + "/business/column/",
         "inLanguage": "ja",
         "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"},
@@ -3300,7 +3300,7 @@ def build_business_column():
             for meta, path in items
         ],
     }
-    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
+    page("ja", "/business/column/", "企業向けコラム：富山の外国人採用", "富山で外国人スタッフを採用する企業さま向けのコラム。求人票、届出、在留カードの確認、在留期間の更新、生活の立ち上げ、社宅・住まいの手配、定着フォロー、年末調整・社会保険、労災・防災、退職・帰国の手続き、現場のやさしい日本語、店舗の多言語案内などを課題別に案内します。",
          body, section="business", ja_only=True, jsonld=[crumbs_ld(crumbs), collection, item_list], slim=True, alternates={"ja": "/business/column/"},
          og_image=og_for("ja", "column"))
 

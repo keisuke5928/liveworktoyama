@@ -43,7 +43,9 @@ pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/busine
   '/business/column/2026-12-22-residence-renewal-change-company-docs/',
   '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
   '/business/column/2026-12-22-company-housing-rental-management-toyama/',
-  '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/');
+  '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/',
+  '/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/',
+  '/business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/');
 for (const l of LANGS) {
   pages.push(`/${l}/perks/`, `/${l}/help/`, `/${l}/help/sick/`, `/${l}/take-home-pay/`);
 }
@@ -1094,6 +1096,8 @@ try {
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-22-residence-renewal-change-company-docs/"]').isVisible() ||
       !await keyboardPage.locator('#topic-onboard a[href="/business/column/2026-12-22-company-housing-rental-management-toyama/"]').isVisible() ||
       !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/column/2026-12-22-multilingual-menu-pop-google-maps/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/#ads-perks"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/ja/perks/"]').isVisible() ||
@@ -1106,12 +1110,19 @@ try {
       !await keyboardPage.locator('#topic-retain').isVisible()) {
     problems.push('business column index: topic chips must jump to the matching group');
   }
+  await keyboardPage.goto(BASE + '/partners/');
+  if (!await keyboardPage.locator('a[data-cta="partners_columns"]').isVisible() ||
+      !await keyboardPage.locator('a[data-cta="partners_biz"]').isVisible()) {
+    problems.push('partners page: column and business links must be visible without JavaScript');
+  }
   await keyboardPage.goto(BASE + '/business/');
   if (!await keyboardPage.locator('#biz-columns').isVisible() ||
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-21-job-posting-for-foreign-workers/"]').isVisible() ||
       !await keyboardPage.locator('#topic-hire a[href="/business/column/2026-12-22-residence-renewal-change-company-docs/"]').isVisible() ||
       !await keyboardPage.locator('#topic-onboard a[href="/business/column/2026-12-22-company-housing-rental-management-toyama/"]').isVisible() ||
       !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/"]').isVisible() ||
+      !await keyboardPage.locator('#topic-retain a[href="/business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/column/2026-12-22-multilingual-menu-pop-google-maps/"]').isVisible() ||
       !await keyboardPage.locator('#topic-pr a[href="/business/#ads-perks"]').isVisible() ||
       !await keyboardPage.locator('a[data-cta="biz_columns_hearing"]').isVisible()) {
