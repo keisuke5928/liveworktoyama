@@ -1,0 +1,105 @@
+{
+ "guide": "minimum-wage-in-japan",
+ "emoji": "💴",
+ "hook": [
+  "Is your pay",
+  "high enough?"
+ ],
+ "hook_easy": "あなたの じきゅうは いくら？",
+ "points": [
+  {
+   "en": "Minimum wage now, per hour: Tokyo ¥1,280, Osaka ¥1,231, Aichi ¥1,195, Toyama ¥1,119.",
+   "easy": "さいてい ちんぎんは けんで ちがいます。とやまは 1119えんです。"
+  },
+  {
+   "en": "The place where you work decides the amount, not where you live. It is the same for Japanese and foreign workers.",
+   "easy": "はたらく ばしょの けんで きまります。がいこくじんも おなじです。"
+  },
+  {
+   "en": "Monthly pay? Divide it by your average working hours in a month. Do not count overtime pay or commuting money.",
+   "easy": "げっきゅうは はたらく じかんで わります。ざんぎょうだいは いれません。"
+  }
+ ],
+ "cta": "All 47 prefectures",
+ "cta_lines": [
+  "See all",
+  "*47 prefectures*",
+  "in 5 languages"
+ ],
+ "scenes": [
+  {
+   "type": "rows",
+   "title": [
+    "Minimum wage",
+    "*per hour, now*"
+   ],
+   "easy": "はたらく けんで ちがいます",
+   "note": "Until the next change, around October 2027",
+   "sec": 5,
+   "rows": [
+    {
+     "label": "Tokyo",
+     "chips": [
+      "¥1,280"
+     ]
+    },
+    {
+     "label": "Osaka",
+     "chips": [
+      "¥1,231"
+     ]
+    },
+    {
+     "label": "Aichi",
+     "chips": [
+      "¥1,195"
+     ]
+    },
+    {
+     "label": "Toyama",
+     "chips": [
+      "¥1,119"
+     ],
+     "tag": "HERE"
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "title": [
+    "Monthly pay?",
+    "*Check it*"
+   ],
+   "easy": "げっきゅう ÷ はたらく じかん",
+   "note": "Example in Toyama. Do not count overtime pay.",
+   "sec": 5.625,
+   "rows": [
+    {
+     "label": "Pay",
+     "chips": [
+      "¥180,000"
+     ]
+    },
+    {
+     "label": "Hours",
+     "chips": [
+      "÷ 168"
+     ]
+    },
+    {
+     "label": "Per hour",
+     "chips": [
+      "¥1,071"
+     ],
+     "tag": "TOO LOW"
+    },
+    {
+     "label": "Minimum",
+     "chips": [
+      "¥1,119"
+     ]
+    }
+   ]
+  }
+ ]
+}

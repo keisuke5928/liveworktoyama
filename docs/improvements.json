@@ -351,5 +351,51 @@
    "site_clicks": 32,
    "site_impressions": 2863
   }
+ },
+ {
+  "id": "2026-12-23-7",
+  "date": "2026-12-23",
+  "kind": "content",
+  "title": "スマホ・SIMガイドの作り直しと、ICチップ本人確認の記事",
+  "why": "2027年4月に全国で変わる。公式の説明は日本語だけで、在留カードの人の注意（住所変更）がまとまっていなかった",
+  "pages": [
+   "/en/guides/phone-and-sim/ /ja/guides/phone-and-sim/ /easy/guides/phone-and-sim/ /vi/guides/phone-and-sim/ /id/guides/phone-and-sim/"
+  ],
+  "metric": "search",
+  "undo": "PRを戻す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766
+  }
+ },
+ {
+  "id": "2026-12-23-8",
+  "date": "2026-12-23",
+  "kind": "social",
+  "title": "図で動く動画（JLPT・最低賃金、0円）",
+  "why": "social がまだ一度も改善の記録になかった。数字が主役のガイドを無料の型で紹介する",
+  "pages": [
+   "/en/guides/jlpt-in-japan/ /en/guides/minimum-wage-in-japan/"
+  ],
+  "metric": "views",
+  "undo": "content/reels の2つを消す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766
+  }
  }
 ]

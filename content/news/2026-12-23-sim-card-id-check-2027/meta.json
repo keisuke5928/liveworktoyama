@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "category": "life",
+  "region": "toyama",
+  "image": "/img/news/2026-12-23-sim-card-id-check-2027.png",
+  "scene": "document",
+  "og_title": [
+    "New phone or SIM?",
+    "ID rules change in April"
+  ],
+  "og_sub": "けいたいの けいやくが かわります",
+  "easy_summary": "2027ねん 4がつから、けいたいや SIMを けいやく する とき、カードの なかの ICチップを よみます。インターネットの けいやくは もう はじまって います。データだけの SIMも おなじです。にせものの メールに きを つけて ください。",
+  "sources": [
+    {
+      "name": {
+        "en": "Ministry of Internal Affairs and Communications",
+        "ja": "総務省",
+        "easy": "そうむしょう",
+        "vi": "Bộ Nội vụ và Truyền thông Nhật Bản",
+        "id": "Kementerian Dalam Negeri dan Komunikasi"
+      },
+      "date": "2026-12-23",
+      "note": {
+        "en": "ID check rules for mobile phones: IC chip from April 2027 in shops, already since April 2026 online; data SIMs included (Japanese page, checked 23 Dec 2026)",
+        "ja": "携帯電話の本人確認ルール。店頭は2027年4月から、オンラインは2026年4月からICチップの読み取りが原則必須。データ通信SIMも対象（2026年12月23日確認）",
+        "easy": "けいたいの ほんにんかくにんの ルール",
+        "vi": "Quy định xác nhận danh tính khi ký hợp đồng di động (trang tiếng Nhật, kiểm tra 23/12/2026)",
+        "id": "Aturan pemeriksaan identitas untuk ponsel (halaman bahasa Jepang, dicek 23 Des 2026)"
+      },
+      "url": "https://www.soumu.go.jp/tokushusagi/id-check/"
+    },
+    {
+      "name": {
+        "en": "SoftBank (for companies)",
+        "ja": "ソフトバンク（法人向け）",
+        "easy": "ソフトバンク",
+        "vi": "SoftBank (cho doanh nghiệp)",
+        "id": "SoftBank (untuk perusahaan)"
+      },
+      "date": "2026-12-23",
+      "note": {
+        "en": "Documents for the IC chip check: a changed address is not written to the chip of a residence card (Japanese page, checked 23 Dec 2026)",
+        "ja": "ICチップ読取の対応書類。在留カードは住所変更後の住所がICチップに書き込まれない（2026年12月23日確認）",
+        "easy": "つかえる カードの せつめい",
+        "vi": "Giấy tờ dùng được: địa chỉ mới không được ghi vào chip của thẻ cư trú (trang tiếng Nhật, kiểm tra 23/12/2026)",
+        "id": "Dokumen yang bisa dipakai: alamat baru tidak ditulis ke chip kartu izin tinggal (halaman bahasa Jepang, dicek 23 Des 2026)"
+      },
+      "url": "https://www.softbank.jp/biz/support/mobile/ic-chip-faq/"
+    }
+  ],
+  "related": [
+    "phone-and-sim",
+    "my-number-card",
+    "scams-and-illegal-jobs"
+  ]
+}
