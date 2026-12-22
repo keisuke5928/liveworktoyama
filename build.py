@@ -26,6 +26,7 @@ from urllib.parse import quote, urlsplit
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
+import readable  # noqa: E402  article text -> easy-to-scan blocks
 import paycalc  # noqa: E402  take-home pay calculator
 
 ROOT = Path(__file__).resolve().parent
@@ -152,6 +153,19 @@ def render_blocks(blocks, h2_ids=False):
         else:
             out.append(f"<{kind}>{inline(val)}</{kind}>")
     return "\n".join(out)
+
+
+def article_blocks(text, lang):
+    return readable.blocks(parse_blocks(text), lang)
+
+
+def contents_html(topics, lang, open_max=0):
+    """The page's own table of contents. Open from the start when it is short enough (open_max)."""
+    if len(topics) < 3:
+        return ""
+    links = "".join(f'<li><a href="#{target}">{esc(label)}</a></li>' for target, label in topics)
+    return (f'<details class="guide-contents"{" open" if len(topics) <= open_max else ""}>'
+            f'<summary>{esc(t(lang, "guide_contents"))}</summary><ol>{links}</ol></details>')
 
 
 def md(text):
@@ -1216,9 +1230,16 @@ def build_news_article(n, lang):
     path = f"/{lang}/news/{n['slug']}/"
     title = d["title"]
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_news"), f"/{lang}/news/"), (title, path)]
-    body_html = md(d.get("body", ""))
-    meaning_html = md(d.get("meaning", ""))
-    minutes = reading_minutes(d.get("short", "") + body_html + meaning_html, lang)
+    body_blocks, words = readable.take_words(article_blocks(d.get("body", ""), lang))
+    if n["category"] == "outings" and outing_summary(n, lang):
+        body_blocks = readable.drop_glance(body_blocks)
+    body_html = render_blocks(body_blocks, h2_ids=True)
+    words_html = render_blocks(words[1:])
+    meaning_html = render_blocks(article_blocks(d.get("meaning", ""), lang))
+    who, short_rest = readable.take_who(parse_blocks(d.get("short", "")))
+    short_html = readable.who_html(who, inline) + render_blocks(readable.blocks(short_rest, lang))
+    topics = [(f"q{i}", plain(label)) for i, (kind, label) in enumerate(body_blocks) if kind == "h2"]
+    minutes = reading_minutes(d.get("short", "") + body_html + meaning_html + words_html, lang)
     tags = (f'<a class="tag" href="/{lang}/news/?topic={quote(n["category"], safe="")}">{esc(t(lang, "cat_" + n["category"]))}</a>'
             f'<span class="tag">{esc(t(lang, "region_" + n["region"]))}</span>')
     suggestions = "".join(
@@ -1238,10 +1259,21 @@ def build_news_article(n, lang):
         suggestion,
         photo_figure(n, d, title, lang),
         outing_summary(n, lang) if n["category"] == "outings" else "",
-        f'<section class="box short" aria-labelledby="h-short"><h2 id="h-short">{esc(t(lang, "in_short"))}</h2>{md(d.get("short", ""))}</section>',
+        f'<section class="box short" aria-labelledby="h-short"><h2 id="h-short">{esc(t(lang, "in_short"))}</h2>{short_html}</section>',
+        contents_html(topics, lang),
         f'<div class="prose">{body_html}</div>',
         f'<section class="box meaning" aria-labelledby="h-mean"><h2 id="h-mean">{esc(t(lang, "meaning"))}</h2>{meaning_html}</section>',
     ]
+    rel = [GUIDE_BY_SLUG[s] for s in n.get("related", []) if s in GUIDE_BY_SLUG]
+    rel_items = "".join(
+        f'<li><a href="/{lang}/guides/{g["slug"]}/" data-cta="news_related_guide">{esc(pick({l: g["lang"][l]["title"] for l in g["lang"]}, lang))}</a></li>' for g in rel
+    )
+    for p in n.get("related_pages", []):
+        rel_items += f'<li><a href="/{lang}/{p}/" data-cta="news_related_page">{esc(t(lang, p + "_h1"))}</a></li>'
+    if rel_items:  # the next step comes right after "What this means for you"
+        parts.append(f'<section class="sect next" aria-labelledby="h-rel"><h2 id="h-rel">{esc(t(lang, "related"))}</h2><ul>{rel_items}</ul></section>')
+    if words:
+        parts.append(f'<section class="box words3" aria-labelledby="h-words"><h2 id="h-words">{inline(words[0][1])}</h2>{words_html}</section>')
     if lang != "easy" and n.get("easy_summary"):
         parts.append(
             f'<section class="box easysum" lang="ja" aria-labelledby="h-easy"><h2 id="h-easy">やさしい にほんごの まとめ</h2><p>{esc(n["easy_summary"])}</p>'
@@ -1259,14 +1291,6 @@ def build_news_article(n, lang):
     url = BASE + path
     parts.append(sponsor_slot(lang, [f"news:{n['category']}"]))
     parts.append(share_block(lang, path, title))
-    rel = [GUIDE_BY_SLUG[s] for s in n.get("related", []) if s in GUIDE_BY_SLUG]
-    rel_items = "".join(
-        f'<li><a href="/{lang}/guides/{g["slug"]}/" data-cta="news_related_guide">{esc(pick({l: g["lang"][l]["title"] for l in g["lang"]}, lang))}</a></li>' for g in rel
-    )
-    for p in n.get("related_pages", []):
-        rel_items += f'<li><a href="/{lang}/{p}/" data-cta="news_related_page">{esc(t(lang, p + "_h1"))}</a></li>'
-    if rel_items:
-        parts.append(f'<section class="sect" aria-labelledby="h-rel"><h2 id="h-rel">{esc(t(lang, "related"))}</h2><ul>{rel_items}</ul></section>')
     parts.append(next_help_block(lang, "news_help"))
     parts.append(bizlink(lang))
     body = band("\n".join(parts), narrow=True)
@@ -1486,15 +1510,12 @@ def build_guide(g, lang):
     d = g["lang"][lang]
     path = f"/{lang}/guides/{g['slug']}/"
     title = d["title"]
-    blocks = parse_blocks(d.get("body", ""))
+    blocks = article_blocks(d.get("body", ""), lang)
     body_html = render_blocks(blocks, h2_ids=True)
     topics = [(f"q{i}", plain(label)) for i, (kind, label) in enumerate(blocks) if kind == "h2"]
     if d.get("links"):
         topics.append(("h-links", t(lang, "official_links")))
-    contents = ""
-    if len(topics) >= 3:
-        links = "".join(f'<li><a href="#{target}">{esc(label)}</a></li>' for target, label in topics)
-        contents = f'<details class="guide-contents"><summary>{esc(t(lang, "guide_contents"))}</summary><ol>{links}</ol></details>'
+    contents = contents_html(topics, lang, open_max=8)
     minutes = reading_minutes(body_html, lang)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_guides"), f"/{lang}/guides/"), (title, path)]
     checked = fmt_date(g["checked"], lang)
@@ -3126,10 +3147,9 @@ def build_business_column():
     items = [(meta, path) for meta, _sec, path in docs]
     for meta, sec, path in docs:
         crumbs = [("ホーム", "/ja/"), ("企業のみなさまへ", "/business/"), ("企業向けコラム", "/business/column/"), (meta["title"], path)]
-        others = "".join(
-            f'<li><a href="{p}">{esc(m["title"])}</a></li>'
-            for m, p in items if p != path
-        )
+        col_html, toc = readable.column(sec["body"])
+        others = [f'<li><a href="{p}">{esc(m["title"])}</a></li>'
+                  for m, p in sorted(items, key=lambda x: x[0].get("topic") != meta.get("topic")) if p != path]
         related = (
             '<nav class="card" aria-labelledby="h-col-related" style="margin-top:28px">'
             '<h2 id="h-col-related">関連ページ</h2>'
@@ -3138,6 +3158,7 @@ def build_business_column():
             '<li><a href="/business/#plan-prep" data-cta="column_related_prep">受け入れ準備セット（料金）</a></li>'
             '<li><a href="/partners/" data-cta="column_related_partners">学校・自治体・支援団体向けの紹介・リンク設置キット</a></li>'
             '<li><a href="/cards/lwt-card-business-ja.pdf" download data-dl="card_business" data-cta="column_related_card">企業向け連絡先カード（PDF）</a></li>'
+            '</ul><details><summary>社員に案内できる生活ガイド</summary><div><ul class="links">'
             '<li><a href="/ja/guides/first-steps-in-toyama/" data-cta="column_related_city">富山に引っ越したら最初にやること</a></li>'
             '<li><a href="/ja/guides/renting-an-apartment/" data-cta="column_related_housing">富山で部屋を借りるには？</a></li>'
             '<li><a href="/ja/guides/bank-account/" data-cta="column_related_bank">銀行口座の作り方</a></li>'
@@ -3146,8 +3167,9 @@ def build_business_column():
             '<li><a href="/ja/help/" data-cta="column_related_help">困ったとき（病気・仕事・住まいなど）</a></li>'
             '<li><a href="/ja/help/housing/">住まいで困ったとき</a></li>'
             '<li><a href="/ja/students/">留学生のアルバイトのルール</a></li>'
-            '</ul>'
-            + (f'<h3>ほかの企業向けコラム</h3><ul class="links">{others}</ul>' if others else "")
+            '</ul></div></details>'
+            + (f'<h3>ほかの企業向けコラム</h3><ul class="links">{"".join(others[:4])}</ul>'
+               f'<details><summary>コラムをもっと見る</summary><div><ul class="links">{"".join(others[4:])}</ul></div></details>' if others else "")
             + '</nav>'
         )
         cta = ('<aside class="card" style="margin-top:28px"><h2>外国人採用の最初の一歩を、富山でお手伝いします</h2>'
@@ -3161,7 +3183,7 @@ def build_business_column():
         date_label = "更新" if meta.get("updated") else "公開"
         body = band(crumbs_html(crumbs, "ja") + f'<p class="meta">{esc(shown)} {date_label} ・ 企業向けコラム</p>'
                     + f'<h1>{esc(meta["title"])}</h1>\n<p class="lead">{esc(meta["description"])}</p>\n'
-                    + sec["body"] + related + cta
+                    + contents_html(toc, "ja", open_max=8) + col_html + related + cta
                     + share_block("ja", path, meta["title"], kind="biz"), narrow=True)
         ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Article", "inLanguage": "ja",
               "headline": meta["title"], "description": meta["description"], "datePublished": meta.get("date"),
