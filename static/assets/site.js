@@ -220,6 +220,22 @@
       });
     }
   }
+  // Top page: cards below the first screen come in softly, once (2026-12-22). Only cards that are still off screen are touched.
+  if (document.body.classList.contains('home-page') && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var rvIO = new IntersectionObserver(function (es) {
+      es.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+        e.target.style.setProperty('--i', Math.min(i, 5));
+        e.target.classList.add('on');
+        rvIO.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -4% 0px' });
+    document.querySelectorAll('.hcat,.jmini,.ncard,.gtile,.hero-map,.season,.two-cards>.card').forEach(function (el) {
+      if (el.getBoundingClientRect().top < innerHeight) return;
+      el.classList.add('rv');
+      el.addEventListener('animationend', function () { el.classList.remove('rv', 'on'); }, { once: true });
+      rvIO.observe(el);
+    });
+  }
   // 2026-12-18: events for shares, language changes, card downloads and job detail links (no personal data)
   var touch = window.matchMedia && matchMedia('(pointer: coarse)').matches;
   document.querySelectorAll('a[data-mobile]').forEach(function (a) { if (touch) a.hidden = false; });

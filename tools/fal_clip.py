@@ -56,6 +56,8 @@ def tool(name, args):
 def main():
     cfg_path = Path(sys.argv[1])
     cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    if cfg.get("scenes"):
+        raise SystemExit("this reel is motion graphics (scenes): no clip needed, run tools/make_guide_reel.mjs")
     inp = {"prompt": f"{cfg['prompt'].rstrip('. ')}. {STYLE}", "duration": 6, "resolution": "768P", "aspect_ratio": "9:16"}
     rpc("initialize", {"protocolVersion": "2025-03-26", "capabilities": {}, "clientInfo": {"name": "lwt", "version": "1"}})
     if "--estimate" in sys.argv:

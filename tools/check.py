@@ -644,6 +644,16 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: guide must match the file name")
         if not slug or not (ROOT / "content" / "guides" / slug).is_dir():
             problems.append(f"reels/{f.name}: guide folder content/guides/{slug} is missing")
+        if cfg.get("scenes"):  # motion graphics (tools/motion_reel.mjs): no AI footage
+            if cfg.get("ai") or cfg.get("video"):
+                problems.append(f"reels/{f.name}: a reel with scenes must not have ai or video")
+            for s in cfg["scenes"]:
+                if s.get("type") not in ("flip", "grid", "amount", "rows"):
+                    problems.append(f"reels/{f.name}: unknown scene type {s.get('type')}")
+            for key in ("hook_easy", "cta"):
+                if not str(cfg.get(key) or "").strip():
+                    problems.append(f"reels/{f.name}: missing '{key}'")
+            continue
         for key in ("video", "prompt", "hook_easy", "cta"):
             if not str(cfg.get(key) or "").strip():
                 problems.append(f"reels/{f.name}: missing '{key}'")

@@ -1,9 +1,6 @@
 {
  "guide": "public-holidays-in-japan",
- "video": "_reels/fal/public-holidays-in-japan.mp4",
- "ai": true,
  "emoji": "📅",
- "prompt": "Quiet Japanese countryside road in early May, fresh green rice fields filled with water reflecting snowy mountains, blue sky, soft morning light, slow drone push forward, no people, no text, no signs, no logos",
  "hook": [
   "Japan holidays 2027",
   "Plan your days off"
@@ -19,9 +16,208 @@
    "easy": "4がつ30にちを やすむと 7にち やすめます。"
   },
   {
-   "en": "Next long weekend: January 9 to 11.",
+   "en": "Next long weekend: January 9 to 11 (if you have weekends off).",
    "easy": "つぎの 3れんきゅうは 1がつ ここのかから 11にちです。"
   }
  ],
- "cta": "Full list + free calendar file"
+ "cta": "Full list + free calendar file",
+ "cta_lines": [
+  "Full list +",
+  "*free calendar*",
+  "for your phone"
+ ],
+ "scenes": [
+  {
+   "type": "flip",
+   "title": [
+    "Japan holidays",
+    "*2027*"
+   ],
+   "easy": "2027ねんの しゅくじつは 17にち",
+   "count_label": "of 17 days off",
+   "pages": [
+    {
+     "date": "2027-01-01",
+     "ja": "元日",
+     "en": "New Year's Day"
+    },
+    {
+     "date": "2027-01-11",
+     "ja": "成人の日",
+     "en": "Coming of Age Day"
+    },
+    {
+     "date": "2027-02-11",
+     "ja": "建国記念の日",
+     "en": "National Foundation Day"
+    },
+    {
+     "date": "2027-02-23",
+     "ja": "天皇誕生日",
+     "en": "Emperor's Birthday"
+    },
+    {
+     "date": "2027-03-21",
+     "ja": "春分の日",
+     "en": "Vernal Equinox Day"
+    },
+    {
+     "date": "2027-03-22",
+     "ja": "振替休日",
+     "en": "Substitute holiday"
+    },
+    {
+     "date": "2027-04-29",
+     "ja": "昭和の日",
+     "en": "Showa Day"
+    },
+    {
+     "date": "2027-05-03",
+     "ja": "憲法記念日",
+     "en": "Constitution Day"
+    },
+    {
+     "date": "2027-05-04",
+     "ja": "みどりの日",
+     "en": "Greenery Day"
+    },
+    {
+     "date": "2027-05-05",
+     "ja": "こどもの日",
+     "en": "Children's Day"
+    },
+    {
+     "date": "2027-07-19",
+     "ja": "海の日",
+     "en": "Marine Day"
+    },
+    {
+     "date": "2027-08-11",
+     "ja": "山の日",
+     "en": "Mountain Day"
+    },
+    {
+     "date": "2027-09-20",
+     "ja": "敬老の日",
+     "en": "Respect for the Aged Day"
+    },
+    {
+     "date": "2027-09-23",
+     "ja": "秋分の日",
+     "en": "Autumnal Equinox Day"
+    },
+    {
+     "date": "2027-10-11",
+     "ja": "スポーツの日",
+     "en": "Sports Day"
+    },
+    {
+     "date": "2027-11-03",
+     "ja": "文化の日",
+     "en": "Culture Day"
+    },
+    {
+     "date": "2027-11-23",
+     "ja": "勤労感謝の日",
+     "en": "Labor Thanksgiving Day"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "start": "2027-04-25",
+   "weeks": 2,
+   "holidays": [
+    "2027-04-29",
+    "2027-05-03",
+    "2027-05-04",
+    "2027-05-05"
+   ],
+   "count_label": "days in a row",
+   "note": "For people who have Saturdays and Sundays off",
+   "steps": [
+    {
+     "title": [
+      "Golden Week",
+      "*May 1–5*"
+     ],
+     "text": "Banks, city offices: closed",
+     "easy": "ぎんこうと しやくしょは おやすみです",
+     "fill": [
+      "2027-05-01",
+      "2027-05-02",
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05"
+     ]
+    },
+    {
+     "title": [
+      "Take ^April 30^",
+      "off, too"
+     ],
+     "text": "April 29 to May 5",
+     "easy": "4がつ30にちも やすむと 7にち やすめます",
+     "accent": [
+      "2027-04-30"
+     ],
+     "fill": [
+      "2027-04-29"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "title": [
+    "Five *3-day*",
+    "weekends"
+   ],
+   "easy": "つぎは 1がつ ここのかから 11にち",
+   "note": "For people who have Saturdays and Sundays off",
+   "rows": [
+    {
+     "label": "Jan 9–11",
+     "chips": [
+      "SAT",
+      "SUN",
+      "MON"
+     ],
+     "tag": "NEXT"
+    },
+    {
+     "label": "Mar 20–22",
+     "chips": [
+      "SAT",
+      "SUN",
+      "MON"
+     ]
+    },
+    {
+     "label": "Jul 17–19",
+     "chips": [
+      "SAT",
+      "SUN",
+      "MON"
+     ]
+    },
+    {
+     "label": "Sep 18–20",
+     "chips": [
+      "SAT",
+      "SUN",
+      "MON"
+     ]
+    },
+    {
+     "label": "Oct 9–11",
+     "chips": [
+      "SAT",
+      "SUN",
+      "MON"
+     ]
+    }
+   ]
+  }
+ ]
 }
