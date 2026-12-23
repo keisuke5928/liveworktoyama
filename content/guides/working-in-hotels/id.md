@@ -18,6 +18,8 @@ Bisa. Tokutei Ginou (Pekerja Berketerampilan Spesifik) punya bidang "akomodasi" 
 
 Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
 
+Setelah Tokutei Ginou 1, Anda bisa naik ke Tokutei Ginou 2 yang tidak membatasi total masa tinggal. Ujian dan pengalaman yang diperlukan: [Tokutei Ginou 2](/id/guides/specified-skilled-worker-2/).
+
 ## Bisakah pelajar kerja paruh waktu di hotel?
 Bisa, jika punya izin kegiatan di luar status (資格外活動許可). Maksimal 28 jam seminggu, dan maksimal 8 jam sehari saat libur panjang sekolah.
 

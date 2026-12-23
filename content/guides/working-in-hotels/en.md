@@ -19,6 +19,8 @@ Yes. "Accommodation" is one of the Specified Skilled Worker fields.
 
 For your own case, ask immigration or a gyoseishoshi (administrative scrivener).
 
+After (i), you can move up to (ii), which has no limit on your total stay. The test and the experience you need: [Specified Skilled Worker (ii)](/en/guides/specified-skilled-worker-2/).
+
 ## Can international students work part-time at a hotel?
 Yes, with permission for activity outside your status (資格外活動許可). You can work up to 28 hours a week, and up to 8 hours a day during long school holidays. See our page for students.
 

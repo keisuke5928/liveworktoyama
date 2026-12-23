@@ -31,7 +31,7 @@ Mỗi ngành quy định thời gian phải làm ở cùng một công ty.
 
 ## Sau khi hết thực tập thì có những con đường nào?
 1. Kỹ năng đặc định số 1: làm việc tối đa 5 năm. Có thể đổi công ty.
-2. Kỹ năng đặc định số 2: không giới hạn tổng thời gian ở lại
+2. Kỹ năng đặc định số 2: không giới hạn tổng thời gian ở lại. Kỳ thi và kinh nghiệm cần có: [Tokutei Ginou số 2](/vi/guides/specified-skilled-worker-2/)
 3. Quy định đổi việc và khai báo: xem [Tôi có đổi việc được không?](/vi/guides/changing-jobs/)
 4. Học tiếng Nhật: xem [học tiếng Nhật ở Toyama](/vi/guides/learning-japanese/)
 

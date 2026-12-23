@@ -19,6 +19,8 @@ Có. Có ngành "sản xuất sản phẩm công nghiệp" và "sản xuất th�
 
 Về trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi.
 
+Sau số 1, bạn có thể lên số 2, không giới hạn tổng thời gian ở Nhật. Kỳ thi và kinh nghiệm cần có: [Tokutei Ginou số 2](/vi/guides/specified-skilled-worker-2/).
+
 ## Cần tiếng Nhật giỏi không?
 Nhiều việc ở nhà máy chỉ cần tiếng Nhật cơ bản. Nhưng bạn phải hiểu quy định an toàn và chỉ thị. Hãy xem mục "tiếng Nhật" trong từng tin.
 

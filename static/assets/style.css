@@ -251,7 +251,7 @@ html[lang=ja] .hero-intro h1{word-break:keep-all;overflow-wrap:anywhere}
 .tel{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);background:var(--card)}
 .tel b{font-size:22px;font-weight:900;color:var(--bay);white-space:nowrap}
 .tel.red b{color:var(--red)}
-.tel span{font-size:13.5px;line-height:1.4;color:var(--soft)}
+.tel span{font-size:13.5px;line-height:1.4;max-width:100%;overflow-wrap:anywhere;color:var(--soft)}
 .ngrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
 .ncard{padding:0;overflow:hidden;display:flex;flex-direction:column}
 .ncard img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-bottom:1px solid var(--line)}
@@ -531,11 +531,16 @@ table.cmp td:last-child,table.cmp th:last-child{font-weight:700}
   .hero3 .lead{font-size:16px;line-height:1.65;margin-bottom:18px}
   .hero-btns{display:grid;grid-template-columns:1fr 1fr}.hero-btns .btn{justify-content:center;padding:0 12px}
   .home-hero .btn.big{min-height:54px;font-size:16.5px;padding:0 10px;gap:8px;white-space:nowrap}
-  html[lang=vi] .home-hero .btn.big{font-size:15px;padding:0 6px;gap:6px}
+  /* long labels (Vietnamese, easy Japanese) also wrap onto two lines on small phones, see max-width:400px below */
+  html:is([lang=vi],.easy) .home-hero .btn.big{font-size:15px}
   .hero-facts{margin-top:8px;gap:0 16px;font-size:14px}
   .hero-photo{width:100%;left:0}
   .hero-photo img{object-position:50% 100%}
   .hero-photo::after{background:linear-gradient(180deg,#00255f 0%,rgb(0 37 95 / .92) 45%,rgb(0 37 95 / .6) 62%,rgb(0 37 95 / 0) 82%)}
+}
+@media (max-width:400px){
+  .home-hero .btn.big{white-space:normal;line-height:1.25;text-align:left;padding:4px 10px}
+  .tel b{font-size:19px}
 }
 html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 /* help tiles under the hero: icon on a warm chip, a soft lift on hover */

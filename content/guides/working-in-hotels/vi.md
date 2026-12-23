@@ -19,6 +19,8 @@ Có. Kỹ năng đặc định có ngành "lưu trú" (宿泊).
 
 Về trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi.
 
+Sau số 1, bạn có thể lên số 2, không giới hạn tổng thời gian ở Nhật. Kỳ thi và kinh nghiệm cần có: [Tokutei Ginou số 2](/vi/guides/specified-skilled-worker-2/).
+
 ## Du học sinh có thể làm thêm ở khách sạn không?
 Có, nếu có giấy phép hoạt động ngoài tư cách (資格外活動許可). Tối đa 28 giờ/tuần, kỳ nghỉ dài tối đa 8 giờ/ngày.
 

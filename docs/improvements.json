@@ -881,5 +881,56 @@
    "engaged_jp": 44,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2026-12-23-25",
+  "date": "2026-12-23",
+  "kind": "content",
+  "title": "特定技能2号のガイドを5言語で追加",
+  "why": "全国で検索される話題なのに専用ページがなかった",
+  "pages": [
+   "guides/specified-skilled-worker-2"
+  ],
+  "metric": "search",
+  "undo": "content/guides/specified-skilled-worker-2 を消し、関連ガイドのリンクを戻す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766,
+   "engaged_jp": 44,
+   "views_jp": 0
+  }
+ },
+ {
+  "id": "2026-12-23-26",
+  "date": "2026-12-23",
+  "kind": "reading",
+  "title": "小さいスマホでボタンの文字がはみ出すのを直した（ベトナム語・やさしい日本語）",
+  "why": "幅320〜375でトップの2つの大事なボタンの文字が端に重なっていた",
+  "pages": [
+   "/vi/",
+   "/easy/"
+  ],
+  "metric": "cta",
+  "undo": "style.css の 400px 以下の指定を戻す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 1,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766,
+   "engaged_jp": 44,
+   "views_jp": 1
+  }
  }
 ]

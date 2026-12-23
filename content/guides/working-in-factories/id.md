@@ -18,6 +18,8 @@ Bisa. Ada bidang "manufaktur produk industri" dan "manufaktur makanan dan minuma
 
 Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
 
+Setelah Tokutei Ginou 1, Anda bisa naik ke Tokutei Ginou 2 yang tidak membatasi total masa tinggal. Ujian dan pengalaman yang diperlukan: [Tokutei Ginou 2](/id/guides/specified-skilled-worker-2/).
+
 ## Apakah harus pandai bahasa Jepang?
 Banyak pekerjaan pabrik hanya butuh bahasa Jepang dasar. Tetapi Anda harus memahami aturan keselamatan dan instruksi. Cek bagian "bahasa Jepang" di setiap lowongan.
 
