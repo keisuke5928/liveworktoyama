@@ -1,0 +1,117 @@
+{
+ "generated": "2026-12-23",
+ "note": "Outside links in content/. gone = fix now, moved = the document is probably gone, unsure = open by hand",
+ "checked": 533,
+ "gone": {},
+ "moved": {},
+ "unsure": {
+  "https://ikusapotoyama.city.toyama.lg.jp/LGArticle/Index/3124": {
+   "why": "403",
+   "files": [
+    "content/guides/nursery-and-school/easy.md",
+    "content/guides/nursery-and-school/en.md",
+    "content/guides/nursery-and-school/id.md",
+    "content/guides/nursery-and-school/ja.md",
+    "content/guides/nursery-and-school/vi.md"
+   ]
+  },
+  "https://ikusapotoyama.city.toyama.lg.jp/LGArticle/Index/4076": {
+   "why": "403",
+   "files": [
+    "content/guides/nursery-and-school/easy.md",
+    "content/guides/nursery-and-school/en.md",
+    "content/guides/nursery-and-school/id.md",
+    "content/guides/nursery-and-school/ja.md",
+    "content/guides/nursery-and-school/vi.md"
+   ]
+  },
+  "https://passport.mofa.gov.vn/": {
+   "why": "000 curl: (35) TLS connect error: error:0A000152:SSL routines::unsafe legacy renegotiation disabled",
+   "files": [
+    "content/guides/passport-renewal-loss/easy.md",
+    "content/guides/passport-renewal-loss/en.md",
+    "content/guides/passport-renewal-loss/id.md",
+    "content/guides/passport-renewal-loss/ja.md",
+    "content/guides/passport-renewal-loss/vi.md"
+   ]
+  },
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2310/initializeYakk?pref=16": {
+   "why": "403",
+   "files": [
+    "content/guides/dentist-and-pharmacy/easy.md",
+    "content/guides/dentist-and-pharmacy/en.md",
+    "content/guides/dentist-and-pharmacy/id.md",
+    "content/guides/dentist-and-pharmacy/ja.md",
+    "content/guides/dentist-and-pharmacy/vi.md"
+   ]
+  },
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16": {
+   "why": "403",
+   "files": [
+    "content/guides/dentist-and-pharmacy/easy.md",
+    "content/guides/dentist-and-pharmacy/en.md",
+    "content/guides/dentist-and-pharmacy/id.md",
+    "content/guides/dentist-and-pharmacy/ja.md",
+    "content/guides/dentist-and-pharmacy/vi.md",
+    "content/guides/first-steps-in-toyama/easy.md",
+    "content/guides/first-steps-in-toyama/en.md",
+    "content/guides/first-steps-in-toyama/id.md",
+    "content/guides/first-steps-in-toyama/ja.md",
+    "content/guides/first-steps-in-toyama/vi.md",
+    "content/guides/sick-or-hurt/easy.md",
+    "content/guides/sick-or-hurt/en.md",
+    "content/guides/sick-or-hurt/id.md",
+    "content/guides/sick-or-hurt/ja.md",
+    "content/guides/sick-or-hurt/vi.md",
+    "content/help/topics.json"
+   ]
+  },
+  "https://www.jidoushatouroku-portal.mlit.go.jp/jidousha/kensatoroku/about/inspect/validity-period/index.html": {
+   "why": "403",
+   "files": [
+    "content/guides/owning-a-car/easy.md",
+    "content/guides/owning-a-car/en.md",
+    "content/guides/owning-a-car/id.md",
+    "content/guides/owning-a-car/ja.md",
+    "content/guides/owning-a-car/vi.md"
+   ]
+  },
+  "https://www.mofa.go.jp/mofaj/link/emblist/asia.html": {
+   "why": "403",
+   "files": [
+    "content/guides/passport-renewal-loss/easy.md",
+    "content/guides/passport-renewal-loss/en.md",
+    "content/guides/passport-renewal-loss/id.md",
+    "content/guides/passport-renewal-loss/ja.md",
+    "content/guides/passport-renewal-loss/vi.md",
+    "content/guides/tet-2027-in-toyama/easy.md",
+    "content/guides/tet-2027-in-toyama/en.md",
+    "content/guides/tet-2027-in-toyama/id.md",
+    "content/guides/tet-2027-in-toyama/ja.md",
+    "content/guides/tet-2027-in-toyama/vi.md"
+   ]
+  },
+  "https://www.pref.toyama.lg.jp/1602/tochikairyoukikaku/r8fuyunokyoukakikan.html": {
+   "why": "000 curl: (28) Connection timed out after 20002 milliseconds",
+   "files": [
+    "content/news/2026-11-30-toyama-winter-waterway-safety/meta.json"
+   ]
+  },
+  "https://www.pref.toyama.lg.jp/documents/58212/fuyunokyoukakikannnogaiyou.pdf": {
+   "why": "000 curl: (60) SSL: no alternative certificate subject name matches target hostname 'www.pref.toyama.lg.jp'",
+   "files": [
+    "content/news/2026-11-30-toyama-winter-waterway-safety/meta.json"
+   ]
+  },
+  "https://www.pu-toyama.ac.jp/tpu/wp-content/uploads/2026/09/618b29a2e062b06d8f196a27a2f898c1.pdf": {
+   "why": "403",
+   "files": [
+    "content/guides/study-in-toyama/easy.md",
+    "content/guides/study-in-toyama/en.md",
+    "content/guides/study-in-toyama/id.md",
+    "content/guides/study-in-toyama/ja.md",
+    "content/guides/study-in-toyama/vi.md"
+   ]
+  }
+ }
+}
