@@ -30,7 +30,7 @@ og_description: Cách lái xe hợp pháp ở Nhật cho người nước ngoài
 1. Bằng lái Nhật có thời hạn. Bạn sẽ nhận bưu thiếp trước thời điểm gia hạn. Không được lái xe khi bằng đã hết hạn.
 2. Khi đổi địa chỉ hoặc tên, hãy báo cho đồn cảnh sát.
 3. Vi phạm giao thông sẽ bị tính điểm phạt. Nếu nhiều điểm trong 3 năm, bằng lái có thể bị đình chỉ hoặc thu hồi.
-4. Vào mùa đông, hãy đọc thêm hướng dẫn lái xe trên đường tuyết.
+4. Vào mùa đông, hãy đọc thêm hướng dẫn [lái xe trên đường tuyết](/vi/guides/driving-in-snow/).
 
 ## Đổi bằng lái ở Toyama thế nào?
 1. Nộp hồ sơ tại Trung tâm Giáo dục Lái xe tỉnh Toyama, 62-1 Takashima, TP. Toyama. Chỉ nhận theo lịch hẹn.
