@@ -86,6 +86,10 @@ def measure(m, pages):
     ev = {e["eventName"]: e["eventCount"] for e in rows(w.get("events"))}
     out.update(engaged=(rows(w.get("totals")) or [{}])[0].get("engagedSessions", 0), apply=ev.get("apply_click", 0), cta=ev.get("cta_click", 0),
                site_clicks=sum(s["clicks"] for s in sections.values()), site_impressions=sum(s["impressions"] for s in sections.values()))
+    jp = w.get("japan") or {}  # visits from Japan only, without the bots (from 2026-12-23)
+    if isinstance(jp.get("totals"), list) and isinstance(jp.get("pages"), list):
+        out["engaged_jp"] = (jp["totals"] or [{}])[0].get("engagedSessions", 0)
+        out["views_jp"] = sum(p["screenPageViews"] for p in jp["pages"] if not pages or any(matches(k, path_of(p["pagePath"])) for k in pages))
     return out
 
 
@@ -93,6 +97,8 @@ def judge(entry, now):
     """good / flat / bad / unknown. Small numbers are never called a success or a failure."""
     a, b = entry["baseline"], now
     key = {"search": "clicks"}.get(entry["metric"], entry["metric"])
+    if key + "_jp" in a and key + "_jp" in b:
+        key += "_jp"
     x, y = a.get(key, 0), b.get(key, 0)
     if key == "clicks" and max(x, y) < 10:
         x, y, key = a["impressions"], b["impressions"], "impressions"

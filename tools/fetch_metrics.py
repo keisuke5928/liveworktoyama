@@ -197,8 +197,10 @@ def main():
         # Simple hints for the review: pages seen in Google but rarely clicked, and pages people leave fast.
         if isinstance(r["search_pages"], list):
             r["hint_low_ctr"] = [p for p in r["search_pages"] if p["impressions"] >= 50 and p["ctr"] < 0.02][:20]
-        if isinstance(r["landing_pages"], list):
-            r["hint_low_engagement"] = [p for p in r["landing_pages"] if p["sessions"] >= 10 and p["engagementRate"] < 0.4][:20]
+        # Visits from Japan only: most "United States" visits are bots that leave at once, and they hid the real picture.
+        lp, least = (r["japan"]["landing_pages"], 5) if isinstance(r["japan"]["landing_pages"], list) else (r["landing_pages"], 10)
+        if isinstance(lp, list):
+            r["hint_low_engagement"] = [p for p in lp if p["sessions"] >= least and p["engagementRate"] < 0.4][:20]
         out[k] = r
     # Views of each news article in the last 28 days, all languages added together (the site sorts its news list by this)
     flt = {"filter": {"fieldName": "pagePath", "stringFilter": {"matchType": "CONTAINS", "value": "/news/"}}}

@@ -85,6 +85,9 @@ def status_rows(m, snaps, news, posts):
     if d and d.get("sessions", 0) > 0.5 * max(now_s or 1, 1):
         reason = (f"訪問の多くが「直接」（{d['sessions']}回のうち読まれたのは {d.get('engagedSessions', 0)}回）で、ボットとみられます。"
                   "訪問の数が増えても良い知らせではないので、判定には使いません。")
+    jt = (w7.get("japan") or {}).get("totals")
+    if isinstance(jt, list) and jt:
+        reason += f"日本からの訪問は {jt[0].get('sessions', 0)}回、そのうち読まれたのは {jt[0].get('engagedSessions', 0)}回です。"
     rows.append({"order": 2, "item": "訪問（参考・ボットをふくむ）", "now": now_s, "before": before_s, "change_pct": pct, "verdict": "参考", "period": period, "reason": reason or "読まれた訪問と同じ動きです。"})
 
     # 3-4. search
@@ -225,9 +228,10 @@ def main():
     save("search_pages", [{"page": x["page"].replace("https://liveworktoyama.com", ""), "clicks": x["clicks"], "impressions": x["impressions"],
                            "ctr": x["ctr"], "position": x["position"]} for x in sorted(sp, key=lambda x: -x["impressions"])[:80]],
          "Search Console via " + src + " (28 days, 2-3 days late)")
-    lp = r28["landing_pages"] if isinstance(r28["landing_pages"], list) else []
+    jp_lp = (r28.get("japan") or {}).get("landing_pages")  # visits from Japan only: most of the others are bots
+    lp = jp_lp if isinstance(jp_lp, list) else r28["landing_pages"] if isinstance(r28["landing_pages"], list) else []
     save("landing", [{"page": x["landingPage"], "sessions": x["sessions"], "engagement_rate": x["engagementRate"],
-                      "avg_session_sec": round(x["averageSessionDuration"])} for x in lp], src + " (last 28 days, first page of each visit)")
+                      "avg_session_sec": round(x["averageSessionDuration"])} for x in lp], src + " (last 28 days, first page of each visit" + (", Japan only)" if isinstance(jp_lp, list) else ")"))
     ap = r28["apply_clicks_by_page"] if isinstance(r28["apply_clicks_by_page"], list) else []
     save("apply_pages", [{"page": x["pagePath"], "clicks": x["eventCount"]} for x in ap], src + " (last 28 days, apply_click by page)")
     # news articles and how often they were read (all languages together)
