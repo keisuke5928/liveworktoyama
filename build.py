@@ -722,12 +722,11 @@ def head(lang, title, desc, path, alternates, og_image=None, og_type="website", 
         '<link rel="preconnect" href="https://fonts.googleapis.com">',
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
         # web fonts load without blocking the first paint (2026-12-18, Lighthouse mobile)
-        '<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet"></noscript>',
+        '<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet"></noscript>',
     ]
     if lang == "vi":
-        lines.append('<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&subset=vietnamese&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&subset=vietnamese&display=swap" rel="stylesheet"></noscript>')
-    # Language chips and the header menu show မြန်မာ on every page
-    lines.append('<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet"></noscript>')
+        lines.append('<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;900&subset=vietnamese&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;900&subset=vietnamese&display=swap" rel="stylesheet"></noscript>')
+    # The မြန်မာ link uses the phone's own font (the web font is 155 KB, and a letters-only copy breaks the script); /my/ loads the font itself
     lines.append(f'<link rel="stylesheet" href="/assets/style.css?v={CSS_V}">')
     if SITE.get("gsc_verification"):
         lines.append(f'<meta name="google-site-verification" content="{esc(SITE["gsc_verification"])}">')
@@ -786,11 +785,13 @@ def write(path, content):
 
 def page(lang, path, title, desc, body, *, section=None, alternates=None, og_image=None, og_type="website",
          jsonld=(), slim=True, ja_only=False, xdefault=None, lastmod=None, sitemap=True, banner=None, extra="",
-         og_title=None, og_desc=None):
+         og_title=None, og_desc=None, noindex=False):
     alternates = alternates or {lang: path}
     full_title = title if title.endswith(SITE["name"]) else f"{title} | {SITE['name']}"
     doc = head(lang, full_title, desc, path, alternates, og_image or default_og_image(lang, path), og_type, jsonld, xdefault, extra=extra,
                og_title=og_title or title, og_desc=og_desc)
+    if noindex:
+        doc = doc.replace('content="max-image-preview:large"', 'content="noindex, follow"', 1)
     body_tag = '<body class="home-page">' if section == "home" else ('<body class="biz-page">' if path == "/business/" else "<body>")
     doc += body_tag + "\n" + header(lang, section, alternates, ja_only)
     if not slim:  # section top pages: the same navy head as the home page instead of a tall drawing (2026-12-22)
@@ -799,7 +800,7 @@ def page(lang, path, title, desc, body, *, section=None, alternates=None, og_ima
     doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer(lang)
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
-    if sitemap:
+    if sitemap and not noindex:
         PAGES.append({"path": path, "alternates": alternates if len(alternates) > 1 else {}, "lastmod": lastmod or SITE["updated"],
                       "xdefault": xdefault})
 
@@ -1620,7 +1621,7 @@ def build_guide(g, lang):
         parts.append(guide_jobs(g["job_category"], lang))
     if d.get("links"):
         parts.append(f'<section class="src" aria-labelledby="h-links"><h2 id="h-links" tabindex="-1">{esc(t(lang, "official_links"))}</h2>{md(d["links"])}</section>')
-    parts.append(f'<p class="upd">{esc(t(lang, "last_checked"))}: {checked}. {esc(t(lang, "rules_change"))}</p>')
+    parts.append(f'<p class="upd">{esc(t(lang, "last_checked"))}: {checked}. {esc(t(lang, "rules_change"))} <a href="/about/#how-{lang}" data-cta="how_guide">{esc(t(lang, "how_link"))}</a></p>')
     related_news = [n for n in NEWS if g["slug"] in n.get("related", []) and lang in n["lang"]][:3]
     if related_news:
         items = "".join(
@@ -1787,7 +1788,7 @@ def build_help_topic(h, lang):
         f'<section class="sect" aria-labelledby="h-faq"><h2 id="h-faq">{esc(t(lang, "help_faq_h"))}</h2>{faq_html}</section>',
         (f'<section class="sect" aria-labelledby="h-g"><h2 id="h-g">{esc(t(lang, "help_guides_h"))}</h2><div class="ggrid">{gl}</div></section>' if gl else ""),
         f'<section class="src" aria-labelledby="h-src"><h2 id="h-src">{esc(t(lang, "help_sources_h"))}</h2><ul>{src}</ul>'
-        f'<p class="note">{esc(t(lang, "help_checked"))}: {fmt_date(HELP_CHECKED, lang)}</p></section>',
+        f'<p class="note">{esc(t(lang, "help_checked"))}: {fmt_date(HELP_CHECKED, lang)} · <a href="/about/#how-{lang}" data-cta="how_help">{esc(t(lang, "how_link"))}</a></p></section>',
         share_block(lang, path, title, kind="page"),
         f'<section class="sect" aria-labelledby="h-other"><h2 id="h-other">{esc(t(lang, "help_other_h"))}</h2>{help_nav(lang, h["slug"])}</section>',
     ]
@@ -2684,7 +2685,7 @@ def build_jobs_city(lang, r, items):
                                      f'<p><a href="{town_path(lang, r)}">{esc(t(lang, "town_h1", city=city))}</a></p>')
         body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>{jobs_about(lang)}')
         last = max([j["checked"] for _, j in items], default=None)
-        tail = "" if n == 1 else f" · {t(lang, 'page_n', n=n)}"  # later pages also show in search, so they carry the count too
+        tail = "" if n == 1 else f" · {t(lang, 'page_n', n=n)}"
         title = t(lang, "jobs_city_title", city=city, n=f"{len(items):,}") + tail
         desc = t(lang, "jobs_city_desc2", city=city, n=f"{len(items):,}") + tail
         city_ld = [crumbs_ld(crumbs)]
@@ -2695,7 +2696,8 @@ def build_jobs_city(lang, r, items):
             city_ld.append(collection_ld(h1, path, lang, city_parts))
         page(lang, path, title, desc, body, section="jobs",
              alternates=alts(lambda l: f"/{l}/jobs/{region_slug(r)}/" + ("" if n == 1 else f"page/{n}/")),
-             jsonld=city_ld, slim=True, lastmod=last)
+             jsonld=city_ld, slim=True, lastmod=last,
+             noindex=n > 1)  # page 2 of 高岡市 was shown in search instead of page 1; every job is still one link away (2026-12-23)
 
 
 def load_employers():
@@ -3007,7 +3009,8 @@ def build_company(c, lang):
     title = t(lang, "emp_page_title_jlpt" if jlpt_only(c["jobs"]) else "emp_page_title", name=name, city=city, jobs="・".join(names) if names else cat)
     desc = about + " " + t(lang, "emp_page_desc", n=len(c["jobs"]), jobs="、".join(short_job_names(c["jobs"], 5)) or cat)
     page(lang, path, title, desc, body, section="jobs",
-         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), xdefault=f"/ja/employers/{c['slug']}/", jsonld=ld, lastmod=max(j["checked"] for j in c["jobs"]))
+         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), xdefault=f"/ja/employers/{c['slug']}/", jsonld=ld, lastmod=max(j["checked"] for j in c["jobs"]),
+         sitemap=lang in ("ja", "en"))  # 600 pages a language: the other three got 3 clicks in 28 days, so guides go first (2026-12-23)
 
 
 def city_jobs_href(lang, region):
@@ -3177,7 +3180,7 @@ def build_ja_page(name, section):
         n_jobs, n_comp = len(JOBS) + len(AUTO_JOBS), len(COMPANIES)
         stats = (f'<div class="stats"><div><b>{n_jobs:,}</b><span>掲載中の求人</span></div><div><b>{n_comp:,}</b><span>掲載企業</span></div>'
                  f'<div><b>6</b><span>言語（ミャンマー語は入口ページ）</span></div><div><b>{len(GUIDES)}</b><span>生活・仕事のガイド</span></div></div>'
-                 f'<p class="note">{TODAY_JST.month}月{TODAY_JST.day}日現在。富山県内の外国籍の方の応募歓迎・外国人積極採用の求人を毎朝更新しています。</p>')
+                 f'<p class="note">{TODAY_JST.month}月{TODAY_JST.day}日現在。富山県内の外国籍の方のための求人情報を毎朝更新しています。</p>')
         body = body.replace("<!--STATS-->", stats)
     if name in ("about", "partners"):
         body += "\n" + band(share_block("ja", path, meta["title"], kind="page"), narrow=True)
@@ -3581,9 +3584,13 @@ SITEMAPS = []
 
 
 def build_sitemap():
-    """One sitemap per language (2026-12-18 brief) plus one for the Japanese-only and Myanmar pages; sitemap.xml is the index."""
-    groups = {l: [p for p in PAGES if p["path"].startswith(f"/{l}/")] for l in LANGS}
+    """Per language: sitemap-<lang>.xml has the pages we write (guides, news, help, towns) and sitemap-jobs-<lang>.xml the
+    automatic job and employer pages, so search engines can read the small lists first (2026-12-23; 9 of 10 URLs were automatic).
+    sitemap-other.xml has the Japanese-only and Myanmar pages; sitemap.xml is the index."""
+    auto = re.compile(r"^/[a-z]+/(jobs/.|employers/.)")
+    groups = {l: [p for p in PAGES if p["path"].startswith(f"/{l}/") and not auto.match(p["path"])] for l in LANGS}
     groups["other"] = [p for p in PAGES if not any(p["path"].startswith(f"/{l}/") for l in LANGS)]
+    groups.update({f"jobs-{l}": [p for p in PAGES if p["path"].startswith(f"/{l}/") and auto.match(p["path"])] for l in LANGS})
     idx = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for name, pages in groups.items():
         if not pages:
@@ -3706,6 +3713,8 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
+    css = OUT / "assets/style.css"  # smaller file for phones: comments and line breaks are only for us
+    css.write_text(re.sub(r"\s*([{};])\s*", r"\1", re.sub(r"\s+", " ", re.sub(r"/\*.*?\*/", "", css.read_text(encoding="utf-8"), flags=re.S))).strip(), encoding="utf-8")
     make_thumbnails()
     (OUT / "data").mkdir(exist_ok=True)
     (OUT / "data" / "jobs.json").write_text(JOBS_JSON, encoding="utf-8")
