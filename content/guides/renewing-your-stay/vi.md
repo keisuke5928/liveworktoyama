@@ -22,7 +22,7 @@ Từ ngày 1/10/2026, lệ phí tùy theo thời gian lưu trú được cấp (
 6. Từ 3 năm đến dưới 5 năm: 64.000 yên.
 7. Từ 5 năm trở lên: 75.000 yên.
 
-Lệ phí trả bằng tem thu nhập (shunyu inshi). Nộp đơn trực tuyến có mức phí và cách trả riêng.
+Lệ phí trả bằng tem thu nhập (shunyu inshi). Nộp trực tuyến rẻ hơn nếu bạn được cấp thời hạn trên 3 tháng: 1 năm là 27.330 yên, 5 năm là 65.550 yên, trả tại cửa hàng tiện lợi hoặc qua ngân hàng. Xem [lệ phí và cách nộp trực tuyến](/vi/guides/online-residence-application/).
 
 ## Mất bao lâu?
 1. Thường từ 2 tuần đến 1 tháng.

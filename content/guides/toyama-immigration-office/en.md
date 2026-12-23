@@ -44,7 +44,7 @@ These are done in other places:
 3. This site does not judge individual cases. Ask immigration or a gyosei-shoshi (administrative lawyer).
 
 ## Do I have to go to the airport?
-1. Online: many applications can be made online. You cannot apply online on the last day of your period of stay. Go to the office that day.
+1. Online: many applications can be made online. You cannot apply online on the last day of your period of stay. Go to the office that day. It is often cheaper too: [fees and steps](/en/guides/online-residence-application/).
 2. Kanazawa: the Kanazawa Branch Office also covers Toyama Prefecture. It is at 3-4-1 Sainen, Kanazawa, phone 076-222-2450.
 +++ links
 - [Nagoya Regional Immigration Services Bureau (Toyama and Kanazawa branch offices)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)

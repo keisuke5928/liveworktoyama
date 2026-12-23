@@ -71,6 +71,15 @@ await Promise.all(queue.map(async (part) => { // six tabs side by side, one view
       out.over = de.scrollWidth - de.clientWidth;
       // tables: on a phone the last column must be on the screen, not hidden to the right
       out.tables = [...document.querySelectorAll('main table')].filter(t => t.offsetWidth && t.scrollWidth - t.parentElement.clientWidth > 8).map(t => t.textContent.trim().slice(0, 20));
+      // amounts such as ¥10,000 must not be cut over two lines in a table
+      out.split = [];
+      document.querySelectorAll('main table td, main table th').forEach(c => {
+        const walk = document.createTreeWalker(c, NodeFilter.SHOW_TEXT);
+        for (let n = walk.nextNode(); n; n = walk.nextNode()) for (const m of n.data.matchAll(/[¥\u2212+]*\d[\d,.]*/g)) {
+          const g = document.createRange(); g.setStart(n, m.index); g.setEnd(n, m.index + m[0].length);
+          if (new Set([...g.getClientRects()].map(q => Math.round(q.top))).size > 1) out.split.push(m[0]);
+        }
+      });
       const footerNav = document.querySelector('footer nav');
       if (footerNav) out.footerOver = footerNav.scrollWidth - footerNav.clientWidth;
       const sel = 'a.btn, button, .chip, header nav a, footer nav a, .hlangs a, .tel, input:not([type=checkbox]):not([type=radio]), select, textarea, summary, a.gtile, a.jmini, .chk';
@@ -102,6 +111,7 @@ await Promise.all(queue.map(async (part) => { // six tabs side by side, one view
       return out;
     }, scheme);
     if (w < 400) res.tables.forEach(x => problems.push(`${u} (${w}px): table is wider than the screen "${x}"`));
+    if (w < 400 && res.split.length) problems.push(`${u} (${w}px): amount cut over two lines in a table "${res.split[0]}" (${res.split.length})`);
     if (res.footerOver > 1) problems.push(`${u} (${w}px): footer links overflow`);
     if (res.over > 0) problems.push(`${u} (${w}px ${scheme}): horizontal scroll +${res.over}px`);
     [...new Set(res.small)].slice(0, 5).forEach(s => problems.push(`${u} (${w}px): small tap target ${s}`));

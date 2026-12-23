@@ -24,6 +24,8 @@ Lệ phí mới cho gia hạn thời gian lưu trú nộp tại quầy (lệ ph�
 7. Từ 5 năm trở lên: 75.000 yên.
 
 Với thay đổi tư cách lưu trú và vĩnh trú, hãy xem bảng lệ phí trên trang chính thức. Hướng dẫn [Gia hạn thời gian lưu trú như thế nào?](/vi/guides/renewing-your-stay/) giải thích khi nào và ở đâu nộp đơn tại Toyama.
+
+Nộp trực tuyến rẻ hơn nếu bạn được cấp thời hạn trên 3 tháng (1 năm: tổng 27.330 yên). Xem [lệ phí và cách nộp trực tuyến](/vi/guides/online-residence-application/).
 +++ meaning
 1. Nếu thẻ lưu trú của bạn sắp hết hạn, hãy kiểm tra lệ phí mới và chuẩn bị tiền trước.
 2. Thông thường bạn có thể xin gia hạn từ khoảng 3 tháng trước khi hết thời gian lưu trú.

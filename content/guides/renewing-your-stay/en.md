@@ -23,7 +23,7 @@ Since October 1, 2026, the fee depends on the period of stay you are granted (ap
 6. 3 years or more, under 5 years: 64,000 yen.
 7. 5 years or more: 75,000 yen.
 
-You pay with revenue stamps (shunyu inshi). Online applications have their own fees and payment methods.
+You pay with revenue stamps (shunyu inshi). Online is cheaper if you are granted more than 3 months: 27,330 yen for 1 year and 65,550 yen for 5 years. You pay at a convenience store or by bank. See [fees and steps for applying online](/en/guides/online-residence-application/).
 
 ## How long does it take?
 1. Usually 2 weeks to 1 month.
