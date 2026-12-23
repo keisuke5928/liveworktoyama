@@ -30,7 +30,9 @@
   "working hours": "/guides/rights-at-work/",
   "mynumber": "/guides/my-number-card/",
   "emergency number": "/guides/help-in-your-language/",
-  "paid leave days": "/paid-leave/"
+  "paid leave days": "/paid-leave/",
+  "halal": "/guides/halal-food-in-toyama/",
+  "mosque": "/guides/halal-food-in-toyama/"
  },
  "vi": {
   "gửi tiền về nhà": "/guides/sending-money-abroad/",
@@ -57,7 +59,8 @@
   "động đất": "/guides/earthquakes-and-heavy-snow/",
   "học tiếng Nhật ở đâu": "/guides/learning-japanese/",
   "làm thêm 28 giờ": "/news/2026-12-11-students-winter-break-part-time/",
-  "sinh con": "/guides/pregnancy-and-birth/"
+  "sinh con": "/guides/pregnancy-and-birth/",
+  "halal": "/guides/halal-food-in-toyama/"
  },
  "id": {
   "kirim uang ke rumah": "/guides/sending-money-abroad/",
@@ -80,7 +83,9 @@
   "cuti": "/guides/paid-holidays-and-insurance/",
   "gempa": "/guides/earthquakes-and-heavy-snow/",
   "belajar bahasa Jepang": "/guides/learning-japanese/",
-  "kerja 28 jam": "/students/"
+  "kerja 28 jam": "/students/",
+  "makanan halal": "/guides/halal-food-in-toyama/",
+  "masjid": "/guides/halal-food-in-toyama/"
  },
  "ja": {
   "在留カードをなくした": "/guides/passport-renewal-loss/",
