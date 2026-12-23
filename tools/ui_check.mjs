@@ -22,6 +22,7 @@ const srv = http.createServer((req, res) => {
     p = path.join(ROOT, '404.html');
   }
   res.setHeader('Content-Type', TYPES[path.extname(p)] || 'application/octet-stream');
+  if (/^\/(assets|img|static)\//.test(req.url)) res.setHeader('Cache-Control', 'max-age=600'); // the browser keeps CSS, fonts and pictures between pages
   res.end(fs.readFileSync(p));
 }).listen(0);
 const BASE = `http://localhost:${srv.address().port}`;
@@ -37,16 +38,7 @@ for (const l of LANGS) {
   pages.push(`/${l}/towns/toyama-city/`);
 }
 pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/business/column/',
-  '/business/column/2026-12-21-onboarding-life-checklist-toyama/',
-  '/business/column/2026-12-21-first-month-retention-multilingual-rules/',
-  '/business/column/2026-12-21-job-posting-for-foreign-workers/',
-  '/business/column/2026-12-21-easy-japanese-safety-instructions/',
-  '/business/column/2026-12-22-residence-renewal-change-company-docs/',
-  '/business/column/2026-12-22-multilingual-menu-pop-google-maps/',
-  '/business/column/2026-12-22-company-housing-rental-management-toyama/',
-  '/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/',
-  '/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/',
-  '/business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/');
+  ...fs.readdirSync(path.join(ROOT, 'business/column')).filter(x => fs.existsSync(path.join(ROOT, 'business/column', x, 'index.html'))).sort().map(x => `/business/column/${x}/`));
 for (const l of LANGS) {
   pages.push(`/${l}/perks/`, `/${l}/help/`, `/${l}/help/sick/`, `/${l}/take-home-pay/`, `/${l}/paid-leave/`);
 }
@@ -55,7 +47,7 @@ const problems = [];
 const seen = new Set();
 const b = await chromium.launch();
 const views = [[375, 'light'], [375, 'dark'], [1280, 'light']];
-const queue = views.flatMap(([w, scheme]) => { const each = pages.map(u => ({ u, w, scheme })); const n = Math.ceil(each.length / 2); return [each.slice(0, n), each.slice(n)]; });
+const queue = views.flatMap(([w, scheme]) => { const each = pages.map(u => ({ u, w, scheme })); const n = Math.ceil(each.length / 2); return [0, 1].map(i => each.slice(i * n, (i + 1) * n)); });
 await Promise.all(queue.map(async (part) => { // six tabs side by side, one view each
   const { w, scheme } = part[0];
   const p = await b.newPage({ viewport: { width: w, height: 800 }, colorScheme: scheme });
@@ -77,6 +69,8 @@ await Promise.all(queue.map(async (part) => { // six tabs side by side, one view
       const out = { over: 0, footerOver: 0, small: [], links: [], contrast: [], fieldContrast: [] };
       const de = document.documentElement;
       out.over = de.scrollWidth - de.clientWidth;
+      // tables: on a phone the last column must be on the screen, not hidden to the right
+      out.tables = [...document.querySelectorAll('main table')].filter(t => t.offsetWidth && t.scrollWidth - t.parentElement.clientWidth > 8).map(t => t.textContent.trim().slice(0, 20));
       const footerNav = document.querySelector('footer nav');
       if (footerNav) out.footerOver = footerNav.scrollWidth - footerNav.clientWidth;
       const sel = 'a.btn, button, .chip, header nav a, footer nav a, .hlangs a, .tel, input:not([type=checkbox]):not([type=radio]), select, textarea, summary, a.gtile, a.jmini, .chk';
@@ -107,6 +101,7 @@ await Promise.all(queue.map(async (part) => { // six tabs side by side, one view
       });
       return out;
     }, scheme);
+    if (w < 400) res.tables.forEach(x => problems.push(`${u} (${w}px): table is wider than the screen "${x}"`));
     if (res.footerOver > 1) problems.push(`${u} (${w}px): footer links overflow`);
     if (res.over > 0) problems.push(`${u} (${w}px ${scheme}): horizontal scroll +${res.over}px`);
     [...new Set(res.small)].slice(0, 5).forEach(s => problems.push(`${u} (${w}px): small tap target ${s}`));
