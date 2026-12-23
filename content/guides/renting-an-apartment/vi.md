@@ -1,41 +1,77 @@
-title: Thuê căn hộ ở Toyama như thế nào?
-description: Cách thuê nhà ở Nhật cho người nước ngoài: các khoản trả ban đầu (tiền đặt cọc, tiền lễ, phí), người bảo lãnh, giấy tờ chủ nhà yêu cầu, quy định khi ở, và việc cần làm khi chuyển đi. Dựa trên hướng dẫn của chính phủ Nhật cho người thuê nhà nước ngoài.
-og_description: Cách thuê nhà ở Nhật cho người nước ngoài: các khoản trả ban đầu (tiền đặt cọc, tiền lễ, phí), người bảo lãnh, giấy tờ chủ nhà yêu cầu, quy định khi ở.
+title: Thuê nhà ở Nhật: trả trước bao nhiêu, tiền cọc có được trả lại không?
+description: Tiền trả ban đầu khoảng 4–7 tháng tiền nhà. Shikikin, reikin, phí môi giới và mức tối đa, công ty bảo lãnh, giấy tờ cần có, và khi trả nhà khoản nào phải trả, khoản nào không phải trả.
 ---
-## Khi bắt đầu thuê phải trả những gì?
-1. Ở Nhật, lúc đầu thường phải trả nhiều khoản, không chỉ tiền nhà tháng đầu. Có thể gồm tiền đặt cọc (shikikin), tiền lễ (reikin) và phí môi giới.
-2. Hãy hỏi công ty bất động sản tổng số tiền trước khi ký. Nói rõ bạn có thể trả bao nhiêu.
-3. Điện, gas, nước thường tính riêng. Bạn tự ký hợp đồng các dịch vụ này. Xem [Mở điện, gas và nước](/vi/guides/starting-utilities/).
-4. Thu nhập không cao? Nhà của tỉnh và thành phố có giá thuê rẻ: xem [nhà ở công tại Toyama](/vi/guides/public-housing/).
+Dành cho: người thuê nhà ở Nhật hoặc sắp trả nhà. Việc làm trước: trước khi ký, xin giấy ghi tổng số tiền phải trả lúc đầu. Sách hướng dẫn của nhà nước cho người nước ngoài ghi mức thông thường là khoảng 4–7 tháng tiền nhà.
+
+## Lúc đầu phải trả những khoản nào?
+Nếu tiền nhà 50.000 yên/tháng thì tổng khoảng 200.000–350.000 yên. Tùy khu vực và phòng.
+1. Tiền cọc (shikikin, 敷金): gửi chủ nhà giữ, khoảng 2 tháng tiền nhà. Khi trả nhà, trừ tiền sửa chữa, phần còn lại được trả lại.
+2. Tiền lễ (reikin, 礼金): trả cho chủ nhà, khoảng 1–2 tháng. Không được trả lại. Có phòng không cần khoản này.
+3. Phí môi giới (chūkai tesūryō, 仲介手数料): phần của người thuê tối đa nửa tháng tiền nhà cộng thuế. Chỉ khi bạn đã đồng ý lúc nhờ môi giới thì mới tối đa 1 tháng cộng thuế.
+4. Phí công ty bảo lãnh: khoảng 35–50% một tháng tiền nhà cho 2 năm.
+5. Khoản khác: trả trước 1 tháng tiền nhà, phí quản lý chung, bảo hiểm cháy và rò nước.
+
+## Làm sao để trả ít hơn lúc đầu?
+1. Tìm phòng không cần tiền cọc và tiền lễ. Xem trong hợp đồng chi phí khi trả nhà có cao không.
+2. Nhà của tỉnh và thành phố có giá thuê rẻ cho người thu nhập không cao. [Nhà ở công ở Toyama](/vi/guides/public-housing/)
+3. Hỏi công ty có ký túc xá hoặc phòng thuê cho nhân viên không.
+4. So sánh tổng số tiền ở 2–3 công ty môi giới.
 
 ## Có cần người bảo lãnh không?
-1. Phần lớn nhà cho thuê cần công ty bảo lãnh (hosho kaisha) hoặc người bảo lãnh tiền nhà (rentai hoshonin).
-2. Công ty bảo lãnh có thu phí. Hãy hỏi số tiền và khi nào phải trả.
-3. Công ty hoặc trường học của bạn có thể giúp. Hãy hỏi họ trước.
+1. Phần lớn phòng cần công ty bảo lãnh (hoshō gaisha) hoặc người bảo lãnh.
+2. Công ty bảo lãnh không phải bảo hiểm. Nếu bạn không trả tiền nhà, họ trả trước cho chủ nhà rồi đòi lại bạn.
+3. Công ty hoặc trường có thể giúp. Hãy hỏi trước.
 
-## Chủ nhà sẽ yêu cầu giấy tờ gì?
-Chủ nhà hoặc công ty môi giới kiểm tra danh tính và công việc hoặc trường học của bạn. Có thể yêu cầu:
-1. Hộ chiếu và thẻ lưu trú.
-2. Giấy xác nhận việc làm, hoặc giấy xác nhận đang học với du học sinh.
-3. Với du học sinh: giấy phép làm thêm.
-4. Giấy tờ chứng minh thu nhập, như phiếu khấu trừ thuế (gensen choshuhyo) hoặc phiếu lương.
+## Cần giấy tờ gì?
+1. Hộ chiếu và thẻ cư trú
+2. Giấy chứng nhận đang làm việc, du học sinh thì giấy chứng nhận đang học
+3. Du học sinh: giấy phép làm thêm
+4. Giấy tờ về thu nhập (gensen chōshūhyō hoặc phiếu lương)
 
-## Cần biết những quy định gì khi ở?
-Bảng kiểm tra của chính phủ cho người thuê nhà có những cam kết như sau:
-1. Trả tiền nhà mỗi tháng trước ngày đã thỏa thuận.
+## Trước khi ký cần xem gì?
+1. Giải thích: công ty môi giới phải giải thích các điểm quan trọng trước hợp đồng. Chỗ nào không hiểu thì hỏi ngay.
+2. Thời hạn: thường là 2 năm. Xem có phí gia hạn (kōshinryō) không.
+3. Điều khoản riêng (tokuyaku, 特約): xem có khoản bắt buộc trả khi trả nhà không, ví dụ tiền dọn phòng.
+4. Số người: báo tất cả người sẽ ở. Nếu không báo, bạn có thể phải rời nhà.
+5. Điện, gas, nước: thường tự ký hợp đồng. [Cách bắt đầu](/vi/guides/starting-utilities/)
+
+## Quy tắc khi ở là gì?
+1. Trả tiền nhà mỗi tháng đúng hạn.
 2. Cởi giày khi vào phòng.
-3. Không cho người khác thuê lại phòng, không để gia đình hay bạn bè không có trong hợp đồng ở cùng.
+3. Không cho người khác thuê lại.
 4. Không nuôi thú cưng nếu hợp đồng không cho phép.
-5. Đổ rác đúng ngày quy định.
-6. Không gây ồn, đặc biệt vào ban đêm.
-7. Không để đồ ở hành lang, cầu thang hay ban công.
-8. Báo cho chủ nhà hoặc công ty môi giới trước khi vắng nhà lâu ngày.
+5. Đổ rác đúng ngày. [Cách đổ rác](/vi/guides/garbage-sorting/)
+6. Buổi tối không gây ồn. Không để đồ ở hành lang, cầu thang.
+7. Báo trước nếu đi vắng lâu.
+
+## Khi trả nhà, khoản nào không phải trả?
+Theo hướng dẫn của nhà nước, hao mòn do sinh hoạt bình thường là phần của chủ nhà, đã tính trong tiền nhà. Nếu hợp đồng có điều khoản riêng thì có thể khác.
+1. Giấy dán tường hoặc chiếu tatami đổi màu do nắng
+2. Vết lõm trên sàn do đặt đồ nội thất
+3. Vết đen trên tường sau tivi hoặc tủ lạnh
+4. Vết áp phích và lỗ đinh ghim nhỏ
+5. Thay khóa hoặc thuê dọn phòng cho người sau, nếu bạn đã dọn dẹp bình thường
+
+## Khi trả nhà, khoản nào phải trả?
+1. Vết ố và mùi thuốc lá
+2. Nấm mốc lan ra vì không lau nước đọng và không báo chủ nhà. [Cửa sổ đọng nước và nấm mốc](/vi/guides/winter-clothes-and-heating/)
+3. Vết xước sàn khi chuyển đồ
+4. Vết cào và mùi do thú cưng
+5. Thay khóa nếu làm mất chìa
+6. Vết bẩn ở bếp, phòng tắm, nhà vệ sinh do không dọn
+Ở càng lâu thì phần bạn phải trả cho giấy dán tường càng ít.
+
+## Không được trả tiền cọc hoặc bị đòi quá nhiều thì làm gì?
+1. Chụp ảnh phòng có ngày tháng vào ngày nhận nhà và ngày trả nhà.
+2. Xin giấy ghi rõ từng khoản. Đừng ký ngay.
+3. Nếu không đồng ý, gọi đường dây tiêu dùng 188. Cần giúp về ngôn ngữ, xem [nơi tư vấn bằng tiếng mẹ đẻ](/vi/guides/help-in-your-language/).
 
 ## Khi chuyển đi cần làm gì?
-1. Báo bằng văn bản cho chủ nhà hoặc công ty môi giới trước khi chuyển. Hợp đồng ghi phải báo trước bao nhiêu tháng.
-2. Không để lại gì trong phòng, kể cả rác. Trả lại tất cả chìa khóa.
-3. Nếu làm bẩn hay hư hỏng phòng, chi phí có thể bị trừ vào tiền đặt cọc. Ví dụ: thay giấy dán tường bị ố nặng do khói thuốc lá.
-4. Báo chuyển nhà ở tòa thị chính. Điện, gas, nước và bưu điện: [Khi trả phòng ở Toyama](/vi/guides/moving-out/).
+1. Báo bằng giấy cho chủ nhà hoặc công ty môi giới, thường trước 1–2 tháng. Xem trong hợp đồng.
+2. Không để lại gì, kể cả rác. Trả tất cả chìa khóa.
+3. Thủ tục ở tòa thị chính, điện, gas, nước, bưu điện: [Trả nhà ở Toyama](/vi/guides/moving-out/)
 +++ links
-- [Hỗ trợ người nước ngoài tìm nhà thuê, sách hướng dẫn 14 ngôn ngữ (Bộ Đất đai, Hạ tầng, Giao thông và Du lịch)](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html)
-- [Sổ tay sinh hoạt và làm việc, Chương 11 Nhà ở (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Sách hướng dẫn tìm nhà, 14 ngôn ngữ, có tiếng Việt (Bộ Đất đai, Hạ tầng, Giao thông và Du lịch)](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000017.html)
+- [Hướng dẫn về chi phí khi trả nhà (cùng bộ, tiếng Nhật)](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000020.html)
+- [Mức tối đa của phí môi giới (cùng bộ, PDF, tiếng Nhật)](https://www.mlit.go.jp/totikensangyo/const/content/001750229.pdf)
+- [Sách hướng dẫn sinh sống và làm việc, chương 11 Nhà ở (Cục Quản lý xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
