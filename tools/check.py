@@ -961,6 +961,13 @@ for page in og_targets:
     if vals["twitter:card"] and vals["twitter:card"] != "summary_large_image":
         problems.append(f"{rel}: twitter:card must be summary_large_image")
 
+# the company PDF must show the same prices as /business/ (run tools/make_service_guide.py after a change)
+guide_src = (ROOT / "tools/make_service_guide.py").read_text(encoding="utf-8")
+biz_text = re.sub(r"<[^>]+>", "", (ROOT / "content/pages-ja/business.html").read_text(encoding="utf-8"))
+for price in set(re.findall(r"\d[\d,]*,000円", guide_src)):
+    if price not in biz_text and not (price == "10,000円" and "1万円" in biz_text):
+        problems.append(f"tools/make_service_guide.py: {price} is not on /business/")
+
 if problems:
     print("\n".join(problems))
     print(f"\nFAILED: {len(problems)} problem(s)")
