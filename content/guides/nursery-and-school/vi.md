@@ -37,7 +37,7 @@ Năm học ở Nhật bắt đầu vào tháng 4. Nhà trẻ và trường học
 4. Phòng Giáo dục trường học TP. Toyama: 076-443-2134. Sổ tay sinh hoạt cho cư dân nước ngoài nói: mang thẻ lưu trú của mọi thành viên gia đình ở Nhật và hộ chiếu của trẻ.
 5. Với trẻ vào tiểu học năm sau, TP. Toyama gửi giấy khám sức khỏe vào tháng 9. Trang thành phố nói bưu thiếp nhập học gửi đầu tháng 2. Nếu không nhận được, gọi Phòng Giáo dục. Tiêm định kỳ: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/).
 6. Giấy vào trung học cơ sở gửi qua trường tiểu học vào cuối tháng 1.
-7. Tỉnh Toyama có sổ tay giữ trẻ và trường học bằng tiếng Nhật, Anh, Trung, Bồ Đào Nha, Tagalog, Nga. Không có tiếng Việt và Indonesia. Cần giúp thì hỏi Trung tâm một cửa.
+7. Tỉnh Toyama có sổ tay giữ trẻ và trường học bằng tiếng Nhật, Anh, Trung, Bồ Đào Nha, Tagalog, Nga. Không có tiếng Việt và Indonesia. Cần giúp thì hỏi Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (076-441-6330).
 
 ## Nếu chuyển nhà giữa năm học?
 1. Đăng ký địa chỉ mới trước. Xem [Thủ tục khi chuyển nhà](/vi/guides/moving-procedures/).
@@ -47,7 +47,7 @@ Năm học ở Nhật bắt đầu vào tháng 4. Nhà trẻ và trường học
 ## Hỏi ở đâu tại Toyama?
 1. Phòng Giữ trẻ TP. Toyama: 076-443-2165. Phòng Giáo dục: 076-443-2134.
 2. Phòng Trẻ em và Nuôi dạy trẻ TP. Takaoka: 0766-20-1377.
-3. Hỗ trợ ngôn ngữ: Trung tâm tư vấn một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+3. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 4. Thành phố khác: hỏi phòng giữ trẻ và hội đồng giáo dục của thành phố đó.
 +++ links
 - [Nhập nhà trẻ tháng 4 (TP. Toyama, tiếng Nhật)](https://ikusapotoyama.city.toyama.lg.jp/LGArticle/Index/4076)
@@ -60,4 +60,4 @@ Năm học ở Nhật bắt đầu vào tháng 4. Nhà trẻ và trường học
 - [Miễn học phí giáo dục mầm non (Cơ quan Trẻ em và Gia đình, tiếng Nhật)](https://www.cfa.go.jp/policies/kokoseido/mushouka/about)
 - [Nhập học của trẻ nước ngoài (Bộ Giáo dục, tiếng Nhật)](https://www.mext.go.jp/a_menu/shotou/shugaku/detail/1422256.htm)
 - [Sổ tay giữ trẻ và giáo dục cho cư dân nước ngoài (tỉnh Toyama, tiếng Nhật)](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
-- [Trung tâm tư vấn một cửa tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

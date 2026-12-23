@@ -31,5 +31,5 @@ Tiền thưởng cũng bị trừ phí bảo hiểm y tế và lương hưu. The
 3. 手取り（てどり, tedori）— số tiền thực nhận. 例：手取りは少なくなります。(Số tiền thực nhận sẽ ít hơn.)
 +++ meaning
 1. Đừng lên kế hoạch chi tiêu dựa vào tiền thưởng trước khi kiểm tra hợp đồng.
-2. Tư vấn miễn phí bằng tiếng Việt: Đường dây nóng tư vấn điều kiện lao động 0120-531-406 (thứ Ba, thứ Tư, thứ Sáu đến Chủ nhật; ngày thường 17:00–22:00, cuối tuần và ngày lễ 9:00–21:00). Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00).
+2. Tư vấn miễn phí bằng tiếng Việt: Đường dây nóng tư vấn điều kiện lao động 0120-531-406 (thứ Ba, thứ Tư, thứ Sáu đến Chủ nhật; ngày thường 17:00–22:00, cuối tuần và ngày lễ 9:00–21:00). Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00).
 3. Thực tập sinh kỹ năng cũng có thể gọi OTIT bằng tiếng Việt: 0120-250-168.

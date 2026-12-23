@@ -40,10 +40,10 @@ Tunjangan anak (jidō teate) adalah uang dari Jepang untuk orang yang membesarka
 
 ## Di mana bisa bertanya?
 1. Loket tunjangan anak di kantor kota tempat Anda tinggal.
-2. Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama (076-441-6330, hari kerja, banyak bahasa) bisa membantu Anda berbicara dengan kantor kota.
+2. Pusat Dukungan Warga Asing Prefektur Toyama (076-441-6330, hari kerja, banyak bahasa) bisa membantu Anda berbicara dengan kantor kota.
 3. Lihat juga: "[Urusan saat pindah rumah](/id/guides/moving-procedures/)", "[Kehamilan dan kelahiran](/id/guides/pregnancy-and-birth/)", "[Penitipan dan sekolah](/id/guides/nursery-and-school/)", "[Membawa keluarga ke Jepang](/id/guides/bringing-family-to-japan/)" dan "[Konsultasi dalam bahasa Anda](/id/guides/help-in-your-language/)".
 +++ links
 - [Panduan tunjangan anak (Badan Anak dan Keluarga, bahasa Jepang)](https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai/)
 - [Perubahan sejak Oktober 2024 (Badan Anak dan Keluarga, bahasa Jepang)](https://www.cfa.go.jp/policies/kokoseido/jidouteate/mottoouen)
 - [Ringkasan tunjangan anak dalam bahasa Inggris (Badan Anak dan Keluarga)](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9eb39a0d-e312-445b-acc1-d7fad22147e9/19a648de/20241128-en-02.pptx)
-- [Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

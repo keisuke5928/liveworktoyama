@@ -56,7 +56,7 @@ Nếu bạn sống ở Nhật, từ 20 đến 59 tuổi, và không tham gia Nen
 2. Văn phòng Nenkin Toyama: 7-1 Ushijimashin-machi. Điện thoại người tham gia Nenkin Quốc dân: 0570-003-004. Từ số bắt đầu bằng 050: 03-6630-2525.
 3. Dịch vụ phiên dịch của đường dây này có tiếng Anh, tiếng Việt, tiếng Indonesia và ngôn ngữ khác. Giờ tiếng Anh trên thông báo: thứ Hai 8:30–19:00, thứ Ba đến thứ Sáu 8:30–17:15, thứ Bảy thứ hai 9:30–16:00.
 4. Nếu sống ở thành phố khác, hỏi quầy Nenkin Quốc dân của thành phố đó.
-5. Tư vấn bằng ngôn ngữ của bạn: Trung tâm tư vấn một cửa, 076-441-6330, ngày thường 9:00–17:00.
+5. Tư vấn bằng ngôn ngữ của bạn: Trung tâm hỗ trợ người nước ngoài, 076-441-6330, ngày thường 9:00–17:00.
 6. Bảo hiểm y tế khi công ty không đóng: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
 +++ links
 - [Hướng dẫn Nenkin Quốc dân cho người nước ngoài (Cơ quan Nenkin, tiếng Nhật dễ)](https://www.nenkin.go.jp/tokusetsu/gaikoku_nenkin.html)
@@ -73,4 +73,4 @@ Nếu bạn sống ở Nhật, từ 20 đến 59 tuổi, và không tham gia Nen
 - [Quầy và số điện thoại (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/kokuho/1003826.html)
 - [Sau khi nghỉ việc (FAQ TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008439/1009885/1008703.html)
 - [Văn phòng Nenkin Toyama (Cơ quan Nenkin, tiếng Nhật)](https://www.nenkin.go.jp/section/soudan/toyama/toyama.html)
-- [Trung tâm tư vấn một cửa Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

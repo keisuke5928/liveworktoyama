@@ -41,7 +41,7 @@ Di Toyama banyak orang butuh mobil untuk kerja dan belanja. SIM saja tidak cukup
 2. Kei car: Organisasi Uji Kendaraan Ringan Toyama, 050-3816-1852.
 3. Pajak mobil: 076-424-9211. Pajak kei car Kota Toyama: 076-443-2031.
 4. Surat atau pemberitahuan parkir: kantor polisi tempat parkir. Nomor utama Polisi Prefektur: 076-441-2211.
-5. Bantuan bahasa: Pusat Konsultasi Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
+5. Bantuan bahasa: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 +++ links
 - [Masa berlaku surat uji KIR (Kementerian Pertanahan, bahasa Jepang)](https://www.jidoushatouroku-portal.mlit.go.jp/jidousha/kensatoroku/about/inspect/validity-period/index.html)
 - [Asuransi tanggung jawab wajib (Kementerian Pertanahan, bahasa Jepang)](https://www.mlit.go.jp/jidosha/jibaiseki/about/overview/index.html)
@@ -54,4 +54,4 @@ Di Toyama banyak orang butuh mobil untuk kerja dan belanja. SIM saja tidak cukup
 - [Jam layanan Cabang Transportasi Toyama (bahasa Jepang)](https://wwwtb.mlit.go.jp/hokushin/toyama/profile/profile.html)
 - [Organisasi Uji Kendaraan Ringan, kantor Toyama](https://www.keikenkyo.or.jp/office/details.html?pdid=41)
 - [Ubah alamat registrasi kendaraan (Kementerian Pertanahan, bahasa Jepang)](https://www.mlit.go.jp/jidosha/carinf/rcl/registration.html)
-- [Pusat Konsultasi Satu Atap Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

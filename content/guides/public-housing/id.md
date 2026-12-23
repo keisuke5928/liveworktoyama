@@ -46,7 +46,7 @@ Surat domisili dan surat penghasilan didapat di balai kota. Jika baru pindah ker
 1. Rumah milik prefektur: pendaftaran rutin tahun fiskal 2026 adalah 1–7 Februari dan 1–7 Agustus. Di waktu lain juga bisa jika ada rumah kosong. Tanyakan jadwal berikutnya ke pusat pengelolaan rumah prefektur (076-471-5500, bahasa Jepang).
 2. Rumah milik Kota Toyama: 076-471-5291 (bahasa Jepang)
 3. Rumah milik Kota Takaoka: 0766-20-1403 (bahasa Jepang)
-4. Jika sulit berbahasa Jepang: minta bantuan menelepon ke Pusat Konsultasi Satu Atap untuk Warga Asing Toyama (076-441-6330, hari kerja).
+4. Jika sulit berbahasa Jepang: minta bantuan menelepon ke Pusat Dukungan Warga Asing Prefektur Toyama (076-441-6330, hari kerja).
 
 ## Apa aturan setelah pindah masuk?
 1. Laporkan penghasilan setiap tahun. Jika tidak, sewanya naik.

@@ -46,7 +46,7 @@ City hall gives you the residence record and the income certificate. If you chan
 1. Prefectural housing: the regular rounds for fiscal 2026 were February 1–7 and August 1–7. You can also apply at other times if homes are empty. Ask the Prefectural Housing Center (076-471-5500, Japanese) for the next dates.
 2. Toyama City housing: 076-471-5291 (Japanese)
 3. Takaoka City housing: 0766-20-1403 (Japanese)
-4. If Japanese is hard: ask the Toyama One-Stop Consultation Center for Foreign Residents (076-441-6330, weekdays) for help with the call.
+4. If Japanese is hard: ask the Toyama Foreign Resident Support Center (076-441-6330, weekdays) for help with the call.
 
 ## What are the rules after I move in?
 1. Report your income every year. If you do not, the rent goes up.

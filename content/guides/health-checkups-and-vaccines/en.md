@@ -45,7 +45,7 @@ If you have a fever or pain, see [If you get sick or hurt](/en/guides/sick-or-hu
 2. Cancer screening: Community Health Division, 076-428-1153.
 3. Vaccines: Health Prevention Division, 076-428-1152. Child flu subsidy: Child Welfare Division, 076-443-2055.
 4. Takaoka City vaccines: Health Promotion Division, 0766-20-1349. Other city numbers are on the prefecture flu page.
-5. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+5. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 +++ links
 - [Specific health checks (Toyama City, Japanese)](https://www.city.toyama.lg.jp/health/kenshin/1010465/1010466/1003866.html)
 - [Cancer and milestone screening (Toyama City, Japanese)](https://www.city.toyama.lg.jp/health/kenshin/1010465/1004421.html)

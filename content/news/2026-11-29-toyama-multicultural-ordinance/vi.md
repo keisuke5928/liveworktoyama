@@ -30,5 +30,5 @@ Không. Dự thảo không phải là luật. Tư cách lưu trú, quy tắc là
 +++ meaning
 1. Hôm nay không có gì thay đổi. Bạn không cần làm gì.
 2. Nếu thấy bài đăng trên mạng xã hội về chuyện này, hãy kiểm tra trên trang web của tỉnh. Có những bài đăng không đúng.
-3. Nếu gặp khó khăn trong cuộc sống hoặc công việc, bạn vẫn có thể gọi Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00 đến 17:00).
+3. Nếu gặp khó khăn trong cuộc sống hoặc công việc, bạn vẫn có thể gọi Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00 đến 17:00).
 4. Chúng tôi sẽ thông báo lại khi tỉnh quyết định.

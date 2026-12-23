@@ -37,7 +37,7 @@ Tahun ajaran di Jepang dimulai April. Penitipan anak dan sekolah sama-sama perlu
 4. Bagian Bimbingan Sekolah Kota Toyama: 076-443-2134. Buku panduan hidup untuk warga asing mengatakan: bawa kartu izin tinggal semua anggota keluarga di Jepang dan paspor anak.
 5. Untuk anak yang masuk SD tahun depan, Kota Toyama mengirim pemberitahuan pemeriksaan kesehatan pada September. Halaman kota menyebut kartu pos masuk sekolah dikirim awal Februari. Jika tidak sampai, telepon Bagian Bimbingan Sekolah. Vaksin rutin: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/).
 6. Pemberitahuan masuk SMP dikirim lewat SD pada akhir Januari.
-7. Prefektur Toyama menerbitkan buku penitipan dan sekolah dalam bahasa Jepang, Inggris, Tionghoa, Portugis, Tagalog, dan Rusia. Tidak ada bahasa Vietnam dan Indonesia. Jika perlu bantuan, hubungi Pusat Satu Atap.
+7. Prefektur Toyama menerbitkan buku penitipan dan sekolah dalam bahasa Jepang, Inggris, Tionghoa, Portugis, Tagalog, dan Rusia. Tidak ada bahasa Vietnam dan Indonesia. Jika perlu bantuan, hubungi Pusat Dukungan Warga Asing Prefektur Toyama (076-441-6330).
 
 ## Jika pindah di tengah tahun ajaran?
 1. Daftarkan alamat baru dulu. Lihat [Urusan saat pindah](/id/guides/moving-procedures/).
@@ -47,7 +47,7 @@ Tahun ajaran di Jepang dimulai April. Penitipan anak dan sekolah sama-sama perlu
 ## Di mana bertanya di Toyama?
 1. Bagian Penitipan Kota Toyama: 076-443-2165. Bagian Bimbingan Sekolah: 076-443-2134.
 2. Bagian Anak dan Pengasuhan Kota Takaoka: 0766-20-1377.
-3. Bantuan bahasa: Pusat Konsultasi Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
+3. Bantuan bahasa: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 4. Kota lain: tanyakan bagian penitipan dan dewan pendidikan kota itu.
 +++ links
 - [Masuk penitipan April (Kota Toyama, bahasa Jepang)](https://ikusapotoyama.city.toyama.lg.jp/LGArticle/Index/4076)
@@ -60,4 +60,4 @@ Tahun ajaran di Jepang dimulai April. Penitipan anak dan sekolah sama-sama perlu
 - [Pendidikan anak usia dini dan penitipan gratis (Badan Anak dan Keluarga, bahasa Jepang)](https://www.cfa.go.jp/policies/kokoseido/mushouka/about)
 - [Masuk sekolah anak asing (Kementerian Pendidikan, bahasa Jepang)](https://www.mext.go.jp/a_menu/shotou/shugaku/detail/1422256.htm)
 - [Buku penitipan dan pendidikan untuk warga asing (Prefektur Toyama, bahasa Jepang)](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
-- [Pusat Konsultasi Satu Atap Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

@@ -41,7 +41,7 @@ In Toyama many people need a car for work and shopping. A license is only the fi
 2. Kei cars: Light Motor Vehicle Inspection Organization Toyama Office, 050-3816-1852.
 3. Automobile tax: 076-424-9211. Toyama City kei-car tax: 076-443-2031.
 4. Parking certificate or kei-car parking notice: the police station for the parking place. Prefectural Police main number: 076-441-2211.
-5. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+5. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 +++ links
 - [Vehicle inspection certificate validity (MLIT, Japanese)](https://www.jidoushatouroku-portal.mlit.go.jp/jidousha/kensatoroku/about/inspect/validity-period/index.html)
 - [Compulsory automobile liability insurance (MLIT, Japanese)](https://www.mlit.go.jp/jidosha/jibaiseki/about/overview/index.html)
@@ -54,4 +54,4 @@ In Toyama many people need a car for work and shopping. A license is only the fi
 - [Toyama Transport Branch hours and counters (MLIT Hokuriku-Shinetsu, Japanese)](https://wwwtb.mlit.go.jp/hokushin/toyama/profile/profile.html)
 - [Light Motor Vehicle Inspection Organization Toyama Office](https://www.keikenkyo.or.jp/office/details.html?pdid=41)
 - [Change of address on vehicle registration (MLIT, Japanese)](https://www.mlit.go.jp/jidosha/carinf/rcl/registration.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

@@ -42,7 +42,7 @@ If your company does not cover you, you join National Health Insurance (NHI) in 
 ## Where can I ask in Toyama?
 1. Toyama City Insurance and Pension Division: 076-443-2064.
 2. If you live in another city, ask that city’s NHI counter.
-3. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+3. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 4. Checkups and vaccines: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/).
 5. Pension if you are 20 to 59 and not in Employees' Pension: [National Pension](/en/guides/national-pension/).
 +++ links

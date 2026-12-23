@@ -46,7 +46,7 @@ Nếu phiếu khấu trừ thuế ghi thuế thu nhập là 0 yên thì không c
 
 ## Hỏi ở đâu tại Toyama?
 1. Cục thuế nơi bạn ở: có thể hỏi về tờ khai của mình.
-2. Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Có thể hỏi bằng nhiều ngôn ngữ.
+2. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Có thể hỏi bằng nhiều ngôn ngữ.
 3. Nếu bạn nuôi gia đình ở nước ngoài, xem "[Điều chỉnh thuế cuối năm và gia đình ở nước ngoài](/vi/news/2026-11-29-year-end-tax-family-abroad/)". Giữ biên lai chuyển tiền: [Gửi tiền ra nước ngoài](/vi/guides/sending-money-abroad/).
 
 Khai trực tuyến có thể dùng chứng thư điện tử chữ ký trên thẻ My Number. Nếu chứng thư hết hạn sau khi chuyển nhà hoặc gia hạn visa, hãy cập nhật trước. Xem [Thẻ My Number](/vi/guides/my-number-card/).
@@ -60,4 +60,4 @@ Khai trực tuyến có thể dùng chứng thư điện tử chữ ký trên th
 - [Góc tạo tờ khai (Cục Thuế Quốc gia)](https://www.keisan.nta.go.jp/)
 - [Tìm cục thuế (Cục Thuế Quốc gia, tiếng Nhật)](https://www.nta.go.jp/about/organization/access/map.htm)
 - [Thuế thu nhập cá nhân bằng tiếng Anh (Cục Thuế Quốc gia)](https://www.nta.go.jp/english/taxes/individual/index.htm)
-- [Trung tâm tư vấn một cửa cho người nước ngoài (tỉnh Toyama)](https://www.pref.toyama.jp/1018/kurashi/kyousei/kokusai/kj00007754.html)
+- [Trung tâm hỗ trợ người nước ngoài (tỉnh Toyama)](https://www.pref.toyama.jp/140631/kurashi/kyousei/kokusai/kj00007754.html)

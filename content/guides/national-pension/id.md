@@ -56,7 +56,7 @@ Jika Anda tinggal di Jepang, berusia 20–59 tahun, dan tidak ikut Pensiun Karya
 2. Kantor Pensiun Toyama: 7-1 Ushijimashin-machi. Telepon peserta Pensiun Nasional: 0570-003-004. Dari nomor 050: 03-6630-2525.
 3. Layanan juru bahasa di saluran itu mencakup bahasa Inggris, Vietnam, Indonesia, dan bahasa lain. Jam bahasa Inggris pada pemberitahuan: Senin 8.30–19.00, Selasa–Jumat 8.30–17.15, Sabtu kedua 9.30–16.00.
 4. Jika tinggal di kota lain, tanyakan ke loket Pensiun Nasional kota itu.
-5. Bantuan dalam bahasa Anda: Pusat Konsultasi Satu Atap, 076-441-6330, hari kerja 9.00–17.00.
+5. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing, 076-441-6330, hari kerja 9.00–17.00.
 6. Asuransi kesehatan jika perusahaan tidak menanggung: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 +++ links
 - [Panduan Pensiun Nasional untuk warga asing (Japan Pension Service, bahasa Jepang mudah)](https://www.nenkin.go.jp/tokusetsu/gaikoku_nenkin.html)
@@ -73,4 +73,4 @@ Jika Anda tinggal di Jepang, berusia 20–59 tahun, dan tidak ikut Pensiun Karya
 - [Loket dan nomor telepon (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/kokuho/1003826.html)
 - [Setelah berhenti kerja (FAQ Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/faq/1008439/1009885/1008703.html)
 - [Kantor Pensiun Toyama (Japan Pension Service, bahasa Jepang)](https://www.nenkin.go.jp/section/soudan/toyama/toyama.html)
-- [Pusat Konsultasi Satu Atap Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

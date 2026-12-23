@@ -7,7 +7,7 @@ Banyak orang di Toyama mengirim uang untuk biaya hidup keluarga. Badan Layanan K
 ## Untuk siapa, dan langkah pertama?
 1. Untuk siapa: orang di Jepang yang ingin mengirim uang ke keluarga di luar negeri, atau yang ditawari transfer “murah dan cepat” oleh orang atau toko tanpa pendaftaran. Langkah pertama: sebelum membayar, cek apakah bank atau perusahaan ada di daftar Badan Layanan Keuangan.
 2. Tanyakan biaya, kurs, negara tujuan yang bisa dikirim, dan berapa lama uang sampai.
-3. Jika tidak yakin penyedia itu sah, jangan dipakai. Tanyakan ke perusahaan, sekolah, atau Pusat Konsultasi Satu Atap Prefektur Toyama.
+3. Jika tidak yakin penyedia itu sah, jangan dipakai. Tanyakan ke perusahaan, sekolah, atau Pusat Dukungan Warga Asing Prefektur Toyama.
 
 ## Bagaimana mengirim uang dari Jepang ke luar negeri?
 1. Badan Layanan Keuangan menyatakan Anda dapat memakai bank atau perusahaan transfer dana.
@@ -38,7 +38,7 @@ Banyak orang di Toyama mengirim uang untuk biaya hidup keluarga. Badan Layanan K
 
 ## Di mana bertanya di Toyama?
 1. Kantor konsultasi pengguna jasa keuangan Badan Layanan Keuangan: 0570-016811 (telepon IP: 03-5251-6811), hari kerja 10.00–17.00. Brosur bahasa Inggris menyatakan konsultasi tidak dilayani dalam bahasa Inggris; hubungi melalui orang yang mengerti bahasa Jepang. Email bahasa Inggris: equestion@fsa.go.jp.
-2. Bantuan dalam bahasa Anda: Pusat Konsultasi Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
+2. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 3. Jika Anda menduga ada kejahatan: saluran konsultasi polisi #9110. Darurat: 110.
 +++ links
 - [Hidup di Jepang: rekening bank dan kirim uang, 15 bahasa (Badan Layanan Keuangan)](https://www.fsa.go.jp/user/livinginjapan.html)
@@ -48,4 +48,4 @@ Banyak orang di Toyama mengirim uang untuk biaya hidup keluarga. Badan Layanan K
 - [Daftar usaha berizin dan terdaftar (Badan Layanan Keuangan, bahasa Jepang)](https://www.fsa.go.jp/menkyo/menkyo.html)
 - [Daftar perusahaan transfer dana (Badan Layanan Keuangan, PDF bahasa Jepang)](https://www.fsa.go.jp/menkyo/menkyoj/shikin_idou.pdf)
 - [Potongan tanggungan, termasuk kerabat di luar negeri (Kantor Pajak Nasional, bahasa Jepang)](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm)
-- [Pusat dukungan warga asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

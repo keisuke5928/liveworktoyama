@@ -29,4 +29,4 @@ Jika mengajukan di loket, Anda akan menerima kartu pos setelah pemeriksaan seles
 1. Jika Anda sudah mendapat tawaran kerja untuk bulan April, bersiaplah sekarang. Tanyakan dokumen yang diperlukan kepada perusahaan dan sekolah Anda.
 2. Di Toyama, pengajuan dilakukan di Kantor Cabang Toyama, Biro Imigrasi Regional Nagoya (Bandara Toyama, terminal domestik lantai 1, 076-495-1580, hari kerja). Pengajuan online juga bisa.
 3. Pekerjaan Anda harus sesuai dengan status yang Anda ajukan. Kami tidak bisa menilai kasus Anda. Tanyakan ke kantor imigrasi atau gyoseishoshi (ahli administrasi).
-4. Bertanya dalam bahasa Anda: Pusat Informasi Izin Tinggal 0570-013904, atau Pusat Dukungan Penduduk Asing Prefektur Toyama 076-441-6330 (hari kerja).
+4. Bertanya dalam bahasa Anda: Pusat Informasi Izin Tinggal 0570-013904, atau Pusat Dukungan Warga Asing Prefektur Toyama 076-441-6330 (hari kerja).

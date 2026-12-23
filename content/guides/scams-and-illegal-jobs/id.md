@@ -38,7 +38,7 @@ Sejak 10 Juli 2026 hukumannya lebih berat.
 ## Kehilangan uang karena ditipu, bertanya ke mana?
 1. Konsultasi polisi: #9110
 2. Belanja dan kontrak: 188 (hotline konsumen)
-3. Dalam bahasa Anda: Pusat Konsultasi Satu Atap untuk Warga Asing Toyama (076-441-6330, hari kerja)
+3. Dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama (076-441-6330, hari kerja)
 
 ## Bagaimana mencari kerja dengan aman?
 1. Pilih lowongan yang menulis nama perusahaan, isi pekerjaan, gaji, dan lokasi.

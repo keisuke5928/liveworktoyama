@@ -56,7 +56,7 @@ If you live in Japan, are 20 to 59, and are not in Employees' Pension, you join 
 2. Toyama Pension Office: 7-1 Ushijimashin-machi. National Pension joiners' dial: 0570-003-004. From a 050 number: 03-6630-2525.
 3. The joiners' dial interpretation service lists English, Vietnamese, Indonesian and other languages. English hours on the notice: Monday 8:30 to 19:00, Tuesday to Friday 8:30 to 17:15, second Saturday 9:30 to 16:00.
 4. If you live in another city, ask that city's National Pension desk.
-5. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+5. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 6. Health insurance if your company does not cover you: [National Health Insurance](/en/guides/national-health-insurance/).
 +++ links
 - [National Pension guide for foreign residents (Japan Pension Service, easy Japanese)](https://www.nenkin.go.jp/tokusetsu/gaikoku_nenkin.html)
@@ -73,4 +73,4 @@ If you live in Japan, are 20 to 59, and are not in Employees' Pension, you join 
 - [Counters and phone numbers (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/kokuho/1003826.html)
 - [After leaving a company (Toyama City FAQ, Japanese)](https://www.city.toyama.lg.jp/faq/1008439/1009885/1008703.html)
 - [Toyama Pension Office (Japan Pension Service, Japanese)](https://www.nenkin.go.jp/section/soudan/toyama/toyama.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

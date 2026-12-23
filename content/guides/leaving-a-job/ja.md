@@ -55,4 +55,4 @@ description: 会社を辞めたあと14日以内にする手続き、会社か�
 - [「給与所得の源泉徴収票」の提出範囲と提出枚数等（国税庁）](https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm)
 - [管轄地域と所在地一覧（富山労働局）](https://jsite.mhlw.go.jp/toyama-roudoukyoku/hw/hello.html)
 - [外国人雇用サービスコーナー（富山労働局）](https://jsite.mhlw.go.jp/toyama-roudoukyoku/roudoukyoku/gyoumu_naiyou/gaikokujinkoyou.html)
-- [富山県外国人ワンストップ相談センター（富山県）](https://www.pref.toyama.jp/1018/kurashi/kyousei/kokusai/kj00007754.html)
+- [富山県外国人ワンストップ相談センター（富山県）](https://www.pref.toyama.jp/140631/kurashi/kyousei/kokusai/kj00007754.html)

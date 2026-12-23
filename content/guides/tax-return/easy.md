@@ -53,4 +53,4 @@ description: かいしゃで はたらく ひとの おおくは かくていし
 - [医療費控除（国税庁）](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm)
 - [確定申告書等作成コーナー（国税庁）](https://www.keisan.nta.go.jp/)
 - [税務署の所在地（国税庁）](https://www.nta.go.jp/about/organization/access/map.htm)
-- [富山県外国人ワンストップ相談センター（富山県）](https://www.pref.toyama.jp/1018/kurashi/kyousei/kokusai/kj00007754.html)
+- [富山県外国人ワンストップ相談センター（富山県）](https://www.pref.toyama.jp/140631/kurashi/kyousei/kokusai/kj00007754.html)

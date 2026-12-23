@@ -30,5 +30,5 @@ Tidak. Rancangan bukan hukum. Status tinggal, aturan kerja, dan layanan yang And
 +++ meaning
 1. Hari ini tidak ada yang berubah. Anda tidak perlu melakukan apa pun.
 2. Jika Anda melihat unggahan di media sosial tentang hal ini, periksa faktanya di situs web prefektur. Ada unggahan yang tidak benar.
-3. Jika ada masalah dalam kehidupan atau pekerjaan, Anda tetap bisa menelepon Pusat Konsultasi Satu Atap untuk Penduduk Asing Prefektur Toyama: 076-441-6330 (hari kerja 09.00 sampai 17.00).
+3. Jika ada masalah dalam kehidupan atau pekerjaan, Anda tetap bisa menelepon Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 09.00 sampai 17.00).
 4. Kami akan memberi kabar lagi setelah prefektur memutuskan.

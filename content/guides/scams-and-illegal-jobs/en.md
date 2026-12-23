@@ -38,7 +38,7 @@ They became heavier on July 10, 2026.
 ## I lost money in a scam. Who can help?
 1. Police advice: #9110
 2. Shopping and contracts: 188 (Consumer Hotline)
-3. In your language: Toyama One-Stop Consultation Center for Foreign Residents (076-441-6330, weekdays)
+3. In your language: Toyama Foreign Resident Support Center (076-441-6330, weekdays)
 
 ## How can I look for work safely?
 1. Choose job ads that give the company name, the work, the pay and the place.

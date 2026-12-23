@@ -48,7 +48,7 @@ April is the start of the school year in Japan. Nursery places and school enroll
 ## Where can I ask in Toyama?
 1. Toyama City Childcare Division: 076-443-2165. School Guidance Division: 076-443-2134.
 2. Takaoka City Child and Childcare Division: 0766-20-1377.
-3. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+3. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 4. Other cities: ask that city's childcare office and board of education.
 +++ links
 - [April nursery entry (Toyama City Ikusapo Toyama, Japanese)](https://ikusapotoyama.city.toyama.lg.jp/LGArticle/Index/4076)
@@ -61,4 +61,4 @@ April is the start of the school year in Japan. Nursery places and school enroll
 - [Free early-childhood education and childcare (Children and Families Agency, Japanese)](https://www.cfa.go.jp/policies/kokoseido/mushouka/about)
 - [School enrollment of foreign children (MEXT, Japanese)](https://www.mext.go.jp/a_menu/shotou/shugaku/detail/1422256.htm)
 - [Childcare and education guidebooks for foreign residents (Toyama Prefecture, Japanese)](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

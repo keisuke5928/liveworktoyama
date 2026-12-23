@@ -53,7 +53,7 @@ Kartu My Number tidak wajib, tetapi dipakai sebagai identitas berfoto, kartu asu
 1. Bagian Warga Kota Toyama: 076-443-2048. Loket My Number: 076-443-2269.
 2. Penangguhan kartu hilang: 0120-95-0178.
 3. Kota lain: tanyakan loket My Number kota itu.
-4. Bantuan bahasa: Pusat Konsultasi Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
+4. Bantuan bahasa: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 +++ links
 - [Kartu My Number (Kementerian Dalam Negeri, bahasa Jepang)](https://www.soumu.go.jp/kojinbango_card/03.html)
 - [Ubah masa kartu setelah perpanjangan masa tinggal (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1013115.html)
@@ -64,4 +64,4 @@ Kartu My Number tidak wajib, tetapi dipakai sebagai identitas berfoto, kartu asu
 - [Cetak surat di minimarket (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/koseki/1010194/1004758.html)
 - [Kartu My Number hilang (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1019048.html)
 - [Penerbitan ulang Kartu My Number (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1013542.html)
-- [Pusat Konsultasi Satu Atap Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

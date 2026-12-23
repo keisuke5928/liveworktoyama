@@ -31,7 +31,7 @@ image_alt: Illustration of a town in Toyama with the Tateyama mountains
 ## What if Japanese is hard for me?
 1. Write your symptoms in simple Japanese before you call. For example: 「ねつが あります」(I have a fever), 「おなかが いたいです」(My stomach hurts).
 2. Ask a friend or co-worker who speaks Japanese to help.
-3. During the day, the Toyama Foreign Residents One-Stop Consultation Center (076-441-6330) can help in many languages.
+3. During the day, the Toyama Foreign Resident Support Center (076-441-6330) can help in many languages.
 
 ## 3 Japanese words from this article
 1. 救急車（きゅうきゅうしゃ, kyūkyūsha）— ambulance. 例：救急車を呼びます。(I call an ambulance.)

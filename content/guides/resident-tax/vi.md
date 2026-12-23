@@ -41,9 +41,9 @@ Thuế cư trú (jūminzei) là thuế nộp cho thành phố hoặc thị trấ
 
 ## Hỏi ở đâu?
 1. Quầy thuế của tòa thị chính nơi bạn sống.
-2. Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama (076-441-6330, ngày thường, nhiều ngôn ngữ, có tiếng Việt).
+2. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (076-441-6330, ngày thường, nhiều ngôn ngữ, có tiếng Việt).
 +++ links
 - [Thuế cư trú cho người nước ngoài (Bộ Nội vụ và Truyền thông, tiếng Nhật)](https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/individual-inhabitant-tax.html)
 - [Tờ rơi về thuế cư trú bằng tiếng Việt (Bộ Nội vụ và Truyền thông)](https://www.soumu.go.jp/main_content/000679122.pdf)
 - [Thuế suất thuế cư trú (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/zei/1010208/1003324.html)
-- [Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

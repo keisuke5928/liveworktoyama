@@ -56,7 +56,7 @@ Pedoman juga melihat apakah Anda menaati kewajiban imigrasi, membayar pajak dan 
 ## Di mana bertanya di Toyama?
 1. Kantor Cabang Toyama: 076-495-1580, hari kerja 9.00–16.00.
 2. Pusat Informasi: 0570-013904, hari kerja.
-3. Bantuan dalam bahasa Anda: Pusat Konsultasi Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
+3. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 4. Ingin keluarga tinggal bersama: [Membawa keluarga ke Jepang](/id/guides/bringing-family-to-japan/).
 +++ links
 - [Permohonan izin tinggal tetap (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/16-4.html)
@@ -67,4 +67,4 @@ Pedoman juga melihat apakah Anda menaati kewajiban imigrasi, membayar pajak dan 
 - [Untuk penduduk tetap dan Profesional Berketerampilan Tinggi (ii) (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri10_00058.html)
 - [Kartu izin tinggal khusus dan masa berlaku kartu baru (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/tokutei.html)
 - [Kantor Cabang Toyama, Biro Imigrasi Regional Nagoya (bahasa Jepang)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)
-- [Pusat dukungan warga asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

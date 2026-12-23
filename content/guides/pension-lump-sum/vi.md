@@ -56,7 +56,7 @@ Cơ quan Hưu trí Nhật nói bạn chỉ xin được khi đủ tất cả đi
 1. Văn phòng Hưu trí Toyama: 7-1 Ushijimashin-machi, thành phố Toyama. Ngày thường 8:30–17:15. Ngày mở cửa đầu tuần mở đến 19:00. Thứ Bảy thứ hai trong tháng mở 9:30–16:00. Nghỉ các thứ Bảy khác, Chủ nhật, ngày lễ, và 29/12–3/1. Từ cửa bắc ga Toyama đi bộ khoảng 5 phút.
 2. Thông báo chuyển đi: Phòng Công dân thành phố Toyama, 076-443-2048. Xem [Khi trả phòng ở Toyama](/vi/guides/moving-out/).
 3. Sở thuế theo địa chỉ cuối: Sở thuế Toyama phụ trách thành phố Toyama (076-432-4191). Sở thuế Takaoka phụ trách Takaoka, Himi và Imizu. Sở thuế Uozu phụ trách Uozu, Namerikawa, Kurobe và các thị trấn gần đó. Sở thuế Tonami phụ trách Tonami, Oyabe và Nanto.
-4. Hỗ trợ ngôn ngữ: Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+4. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 +++ links
 - [Tiền rút lương hưu một lần (Cơ quan Hưu trí Nhật, tiếng Anh)](https://www.nenkin.go.jp/international/english/japanese-system/benefit/payment.html)
 - [Thủ tục xin tiền rút một lần (Cơ quan Hưu trí Nhật, tiếng Nhật)](https://www.nenkin.go.jp/service/jukyu/tetsuduki/sonota-kyufu/20140710.html)
@@ -68,4 +68,4 @@ Cơ quan Hưu trí Nhật nói bạn chỉ xin được khi đủ tất cả đi
 - [Ví dụ đánh thuế thu nhập nghỉ việc theo lựa chọn (Cơ quan Thuế Quốc gia, tiếng Nhật)](https://www.nta.go.jp/taxes/shiraberu/shinkoku/kisairei/pdf/taisyokusentaku.pdf)
 - [Sở thuế ở Toyama (Cơ quan Thuế Quốc gia, tiếng Nhật)](https://www.nta.go.jp/about/organization/kanazawa/location/toyama.htm)
 - [Thông báo chuyển đi khi rời thành phố Toyama ra nước ngoài (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008506.html)
-- [Trung tâm tư vấn một cửa Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

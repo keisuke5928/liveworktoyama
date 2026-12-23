@@ -46,7 +46,7 @@ The health ministry says medicine you can buy without a prescription is sold at 
 1. Holiday dental care: Toyama Prefectural Dental Health Center, 076-433-2039.
 2. Holiday pharmacies: Toyama Pharmaceutical Association, 076-420-5450, and the holiday list on its website.
 3. Night or holiday medical advice for adults: #7119. For a child: #8000. See [If you get sick or hurt](/en/guides/sick-or-hurt/).
-4. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+4. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 5. Checkups and vaccines: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/). Insurance if your company does not cover you: [National Health Insurance](/en/guides/national-health-insurance/).
 +++ links
 - [Holiday and night dental care (Toyama Prefectural Dental Health Center, Japanese)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)

@@ -28,5 +28,5 @@ Polisi mengatakan: meskipun diancam, perampokan adalah kejahatan berat. Segera k
 1. Sebelum meninggalkan Jepang, tutup rekening di bank dan batalkan kontrak ponsel. Jangan pernah menjual atau memberikannya kepada siapa pun.
 2. Jangan kirim foto kartu izin tinggal atau paspor kepada orang yang tidak dikenal.
 3. Layanan konsultasi polisi: #9110 (bahasa Jepang). Dalam keadaan darurat, telepon 110.
-4. Bantuan dalam bahasa Anda: Pusat Dukungan Penduduk Asing Prefektur Toyama 076-441-6330 (hari kerja).
+4. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama 076-441-6330 (hari kerja).
 5. Mencari kerja yang sungguhan? Daftar lowongan kami mencantumkan tautan ke halaman asli dan tanggal kami memeriksanya.

@@ -53,7 +53,7 @@ Thẻ My Number không bắt buộc, nhưng dùng làm giấy tờ có ảnh, th
 1. Phòng Công dân TP. Toyama: 076-443-2048. Quầy My Number: 076-443-2269.
 2. Tạm dừng khi mất thẻ: 0120-95-0178.
 3. Thành phố khác: hỏi quầy My Number của thành phố đó.
-4. Hỗ trợ ngôn ngữ: Trung tâm tư vấn một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+4. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 +++ links
 - [Thẻ My Number (Bộ Nội vụ, tiếng Nhật)](https://www.soumu.go.jp/kojinbango_card/03.html)
 - [Đổi hạn thẻ sau khi gia hạn thời hạn lưu trú (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1013115.html)
@@ -64,4 +64,4 @@ Thẻ My Number không bắt buộc, nhưng dùng làm giấy tờ có ảnh, th
 - [In giấy tại cửa hàng tiện lợi (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/koseki/1010194/1004758.html)
 - [Mất thẻ My Number (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1019048.html)
 - [Cấp lại thẻ My Number (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1013542.html)
-- [Trung tâm tư vấn một cửa tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

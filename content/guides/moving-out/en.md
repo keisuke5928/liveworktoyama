@@ -54,7 +54,7 @@ When you leave a room in Toyama, the city office, the utility companies and the 
 ## Where can I ask in Toyama?
 1. Move-out notice: Toyama City Citizens Section, 076-443-2048.
 2. Water: 076-432-8588.
-3. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+3. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 4. Other cities in Toyama have their own counters. Ask that city office.
 Full steps for visa extension, address change, convenience-store certificates and a lost card: [My Number Card](/en/guides/my-number-card/).
 +++ links
@@ -71,4 +71,4 @@ Full steps for visa extension, address change, convenience-store certificates an
 - [Stop gas (Nihonkai Gas, Japanese)](https://www.ngas.co.jp/moving/procedure/stop/)
 - [Mail forwarding (Japan Post, Japanese)](https://www.post.japanpost.jp/service/receive/relocation/)
 - [Moving overseas: mail is not forwarded abroad (Japan Post, Japanese)](https://www.post.japanpost.jp/question/101.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

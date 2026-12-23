@@ -6,7 +6,7 @@ Nhiều người ở Toyama gửi tiền về cho gia đình. Cơ quan Dịch v�
 ## Dành cho ai, việc làm trước là gì?
 1. Dành cho: người ở Nhật muốn gửi tiền cho gia đình ở nước ngoài, hoặc bị mời chuyển “rẻ, nhanh” bởi người hoặc cửa hàng không đăng ký. Việc làm trước: trước khi trả tiền, kiểm tra ngân hàng hoặc công ty có trong danh sách của Cơ quan Dịch vụ Tài chính.
 2. Hỏi phí, tỷ giá, nước gửi được, và thời gian tiền tới.
-3. Nếu không chắc nhà cung cấp có hợp pháp, đừng dùng. Hỏi công ty, trường, hoặc Trung tâm tư vấn một cửa tỉnh Toyama.
+3. Nếu không chắc nhà cung cấp có hợp pháp, đừng dùng. Hỏi công ty, trường, hoặc Trung tâm hỗ trợ người nước ngoài tỉnh Toyama.
 
 ## Gửi tiền từ Nhật ra nước ngoài thế nào?
 1. Cơ quan Dịch vụ Tài chính nói bạn có thể dùng ngân hàng hoặc công ty chuyển tiền (funds transfer service provider).
@@ -37,7 +37,7 @@ Nhiều người ở Toyama gửi tiền về cho gia đình. Cơ quan Dịch v�
 
 ## Hỏi ở đâu tại Toyama?
 1. Phòng tư vấn người dùng dịch vụ tài chính của Cơ quan Dịch vụ Tài chính: 0570-016811 (điện thoại IP: 03-5251-6811), ngày thường 10:00–17:00. Tờ tiếng Anh nói không tư vấn bằng tiếng Anh; hãy liên hệ qua người hiểu tiếng Nhật. Email tiếng Anh: equestion@fsa.go.jp.
-2. Tư vấn bằng tiếng của bạn: Trung tâm tư vấn một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+2. Tư vấn bằng tiếng của bạn: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 3. Nếu nghĩ đang có tội phạm: đường dây tư vấn cảnh sát #9110. Khẩn cấp: 110.
 +++ links
 - [Sống ở Nhật: tài khoản ngân hàng và chuyển tiền, 15 ngôn ngữ (Cơ quan Dịch vụ Tài chính)](https://www.fsa.go.jp/user/livinginjapan.html)

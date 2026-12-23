@@ -45,7 +45,7 @@ People in company health insurance (Kyokai Kenpo and others) can get "shobyo tea
 1. Company insurance: your company, or Kyokai Kenpo or your health insurance society. The name is on Mynaportal or your eligibility certificate (shikaku kakuninsho).
 2. National Health Insurance: the insurance desk at your city or town hall. In Takaoka, call 0766-20-1361.
 3. At the hospital: tell the payment desk or the consultation room "Kogaku ryoyohi o tsukaitai desu" (I want to use the high-cost medical care system).
-4. In your language: Toyama One-Stop Consultation Center for Foreign Residents (076-441-6330, weekdays)
+4. In your language: Toyama Foreign Resident Support Center (076-441-6330, weekdays)
 5. Related guides: [when you are sick or hurt](/en/guides/sick-or-hurt/) and [National Health Insurance](/en/guides/national-health-insurance/)
 +++ links
 - [High-cost medical care benefits (Ministry of Health, Labour and Welfare, Japanese)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html)

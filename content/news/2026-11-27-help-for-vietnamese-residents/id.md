@@ -4,7 +4,7 @@ og_description: Badan Imigrasi, Kementerian Kesehatan, Tenaga Kerja dan Kesejaht
 image_alt: Ilustrasi kartu izin tinggal dan dokumen di depan pegunungan Tateyama
 ---
 +++ short
-1. Untuk siapa: warga Vietnam di Jepang yang punya masalah di tempat kerja atau kehidupan sehari-hari. Langkah pertama: segera berkonsultasi. Peserta magang teknis bisa menelepon layanan gratis berbahasa Vietnam dari OTIT (0120-250-168). Siapa saja bisa menghubungi Pusat Dukungan Penduduk Asing Prefektur Toyama (076-441-6330, hari kerja).
+1. Untuk siapa: warga Vietnam di Jepang yang punya masalah di tempat kerja atau kehidupan sehari-hari. Langkah pertama: segera berkonsultasi. Peserta magang teknis bisa menelepon layanan gratis berbahasa Vietnam dari OTIT (0120-250-168). Siapa saja bisa menghubungi Pusat Dukungan Warga Asing Prefektur Toyama (076-441-6330, hari kerja).
 2. Badan Imigrasi Jepang, Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, dan OTIT menerbitkan panduan untuk warga Vietnam yang kesulitan, bersama Kedutaan Vietnam.
 3. Peserta magang Vietnam bisa berkonsultasi gratis dalam bahasa Vietnam: 0120-250-168. Untuk bahasa Indonesia: 0120-250-192.
 4. Panduan ini juga menjelaskan sistem perintah keluar bagi orang yang melewati masa tinggal.

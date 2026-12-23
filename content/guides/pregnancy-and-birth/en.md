@@ -47,7 +47,7 @@ If you are pregnant, or a baby was just born, several offices need a notice. Dea
 1. Pregnancy and handbook: Toyama City Child Health Division, 076-443-2248, or a Health and Welfare Center.
 2. Birth registration: Toyama City Citizens Section, 076-443-2075.
 3. National Health Insurance lump-sum: 076-443-2064.
-4. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+4. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 5. For a sick child at night: #8000. See [If you get sick or hurt](/en/guides/sick-or-hurt/).
 +++ links
 - [When you become pregnant (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kosodate/ninshin/1004522.html)
@@ -60,4 +60,4 @@ If you are pregnant, or a baby was just born, several offices need a notice. Dea
 - [Application to acquire a status of residence (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/procedures/16-10.html)
 - [Childbirth lump-sum (Ministry of Health, Labour and Welfare, Japanese)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan/index.html)
 - [Childbirth lump-sum, National Health Insurance (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1010201/1003850.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

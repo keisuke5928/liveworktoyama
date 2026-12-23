@@ -39,7 +39,7 @@ Dates of public holidays and Golden Week: [Japan public holidays 2027](/en/guide
 
 ## Where can I ask in Toyama?
 1. Days off and pay: your company first. If you cannot talk to the company, Toyama labor consultation corner: 076-415-8733 (weekdays 9:30 to 16:30, except 12:00 to 13:00).
-2. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00. Vietnamese is available.
+2. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00. Vietnamese is available.
 3. Re-entry and period of stay: Toyama Branch of immigration, 076-495-1580. General questions: 0570-013904 (weekdays).
 4. Passport: Embassy of Viet Nam in Tokyo, 03-3466-3311. Toyama is not in the Osaka consulate area.
 +++ links
@@ -52,5 +52,5 @@ Dates of public holidays and Golden Week: [Japan public holidays 2027](/en/guide
 - [Passport procedures (Embassy of Viet Nam in Japan, Vietnamese)](https://vnembassy-jp.org/vi/h%E1%BB%99-chi%E1%BA%BFu)
 - [Foreign missions in Japan: Asia (Ministry of Foreign Affairs of Japan, Japanese)](https://www.mofa.go.jp/mofaj/link/emblist/asia.html)
 - [Nagoya Regional Immigration, Toyama Branch (Japanese)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)
 - [Labor consultation corners in Toyama (Toyama Labour Bureau, Japanese)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/roudoukyoku/kanren_shisetsu/kona.html)

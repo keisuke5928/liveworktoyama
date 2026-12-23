@@ -45,7 +45,7 @@ Bộ Y tế nói thuốc mua không cần đơn được bán ở nhà thuốc v
 1. Nha khoa ngày nghỉ: Trung tâm sức khỏe nha khoa tỉnh Toyama, 076-433-2039.
 2. Nhà thuốc ngày nghỉ: Hội Dược sĩ tỉnh Toyama, 076-420-5450, và danh sách ngày nghỉ trên trang web.
 3. Tư vấn y tế đêm hoặc ngày nghỉ cho người lớn: #7119. Trẻ em: #8000. Xem [Khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/).
-4. Tư vấn bằng tiếng mẹ đẻ: Trung tâm một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+4. Tư vấn bằng tiếng mẹ đẻ: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 5. Khám sức khỏe và tiêm chủng: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/). Nếu công ty không có bảo hiểm: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
 +++ links
 - [Khám răng ngày nghỉ và đêm (Trung tâm nha khoa tỉnh Toyama, tiếng Nhật)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)

@@ -46,7 +46,7 @@ Giấy cư trú và chứng nhận thu nhập lấy ở tòa thị chính. Nếu
 1. Nhà của tỉnh: các đợt chính của năm tài khóa 2026 là 1–7/2 và 1–7/8. Thời gian khác vẫn đăng ký được nếu còn nhà trống. Hỏi lịch tiếp theo ở Trung tâm quản lý nhà của tỉnh (076-471-5500, tiếng Nhật).
 2. Nhà của thành phố Toyama: 076-471-5291 (tiếng Nhật)
 3. Nhà của thành phố Takaoka: 0766-20-1403 (tiếng Nhật)
-4. Nếu khó nói tiếng Nhật: nhờ Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama (076-441-6330, ngày thường, có tiếng Việt) giúp gọi điện.
+4. Nếu khó nói tiếng Nhật: nhờ Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (076-441-6330, ngày thường, có tiếng Việt) giúp gọi điện.
 
 ## Vào ở rồi phải giữ quy định gì?
 1. Khai báo thu nhập hằng năm. Nếu không khai, tiền thuê sẽ tăng.

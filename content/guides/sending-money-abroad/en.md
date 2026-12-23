@@ -7,7 +7,7 @@ Many people in Toyama send money home for family living costs. The Financial Ser
 ## Who is this for, and what should I do first?
 1. Who this is for: people in Japan who want to send money to family abroad, or who were offered a “cheap, fast” transfer by a person or a shop with no registration. First: check that the bank or company is on the Financial Services Agency list before you pay.
 2. Ask the provider the fee, the exchange rate, which countries it can send to, and how long the money takes.
-3. If you are not sure a provider is legal, do not use it. Ask your company, school, or the Toyama One-Stop Consultation Center.
+3. If you are not sure a provider is legal, do not use it. Ask your company, school, or the Toyama Foreign Resident Support Center.
 
 ## How can I send money abroad from Japan?
 1. The Financial Services Agency says you can use a bank or a funds transfer service provider.
@@ -38,7 +38,7 @@ Many people in Toyama send money home for family living costs. The Financial Ser
 
 ## Where can I ask in Toyama?
 1. Financial Services Agency counseling office for financial service users: 0570-016811 (IP phone: 03-5251-6811), weekdays 10:00 to 17:00. The English pamphlet says counseling is not offered in English; contact them through a person who understands Japanese. English email: equestion@fsa.go.jp.
-2. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+2. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 3. If you think a crime is happening: police advice line #9110. Emergency: 110.
 +++ links
 - [Living in Japan: bank accounts and sending money, 15 languages (Financial Services Agency)](https://www.fsa.go.jp/user/livinginjapan.html)

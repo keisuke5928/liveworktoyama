@@ -70,7 +70,7 @@ Berhenti, tolong orang yang terluka, dan telepon 110. Kecelakaan kecil pun harus
 
 ## Di mana saya bisa bertanya?
 1. Konsultasi polisi yang tidak darurat: #9110.
-2. Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama (076-441-6330, hari kerja, banyak bahasa).
+2. Pusat Dukungan Warga Asing Prefektur Toyama (076-441-6330, hari kerja, banyak bahasa).
 +++ links
 - [Buku aturan sepeda dengan daftar denda (Badan Kepolisian Nasional, September 2025, PDF bahasa Jepang)](https://www.npa.go.jp/bureau/traffic/bicycle/pdf/rulebook.pdf)
 - [Aturan lalu lintas sepeda (Badan Kepolisian Nasional, bahasa Jepang)](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)
@@ -82,4 +82,4 @@ Berhenti, tolong orang yang terluka, dan telepon 110. Kecelakaan kecil pun harus
 - [Parkir sepeda di sekitar Stasiun Toyama (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/road/1010293/1006376.html)
 - [Sepeda yang diangkut: penyimpanan dan biaya (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/road/1010293/1006382.html)
 - [Cara membuang barang besar seperti sepeda (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/faq/1008441/1009895/1008841.html)
-- [Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

@@ -28,5 +28,5 @@ Anda sendiri yang mengajukan klaim. Kementerian menyatakan Anda tetap bisa menga
 1. Jika cedera saat kerja, beri tahu atasan dan pergi ke rumah sakit. Katakan "rosai desu".
 2. Simpan kuitansi dan catat tanggal, jam, tempat, dan kejadiannya.
 3. Kantor Pengawas Standar Ketenagakerjaan di Toyama (bagian kecelakaan kerja): Toyama 076-432-9143 (Kota Toyama), Takaoka 0766-89-1332 (Takaoka, Himi, Imizu), Uozu 0765-22-0579 (Uozu, Kurobe, Namerikawa, Kabupaten Nakaniikawa, Kabupaten Shimoniikawa), Tonami 0763-32-3323 (Tonami, Oyabe, Nanto).
-4. Peserta magang teknis juga bisa bertanya ke OTIT dalam bahasa ibu. Bantuan dalam bahasa Anda: Pusat Dukungan Penduduk Asing Prefektur Toyama 076-441-6330 (hari kerja).
+4. Peserta magang teknis juga bisa bertanya ke OTIT dalam bahasa ibu. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama 076-441-6330 (hari kerja).
 5. Beberapa tunjangan tidak bisa diterima setelah pulang ke negara asal. Tanyakan sebelum meninggalkan Jepang.

@@ -46,7 +46,7 @@ Khi mang thai hoặc vừa sinh, cần báo cho vài cơ quan. Hạn rất ngắ
 1. Khai thai và sổ: Phòng Sức khỏe trẻ em TP. Toyama, 076-443-2248, hoặc Trung tâm Y tế và Phúc lợi.
 2. Khai sinh: Phòng Công dân TP. Toyama, 076-443-2075.
 3. Tiền hỗ trợ sinh của Bảo hiểm Y tế Quốc dân: 076-443-2064.
-4. Hỗ trợ ngôn ngữ: Trung tâm tư vấn một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+4. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 5. Trẻ ốm ban đêm: #8000. Xem [Khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/).
 +++ links
 - [Khi mang thai (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kosodate/ninshin/1004522.html)
@@ -59,4 +59,4 @@ Khi mang thai hoặc vừa sinh, cần báo cho vài cơ quan. Hạn rất ngắ
 - [Đơn xin tư cách lưu trú (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/16-10.html)
 - [Tiền hỗ trợ sinh (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan/index.html)
 - [Tiền hỗ trợ sinh, Bảo hiểm Y tế Quốc dân (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1010201/1003850.html)
-- [Trung tâm tư vấn một cửa tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

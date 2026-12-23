@@ -42,10 +42,10 @@ Resident tax (jūminzei) is a tax you pay to your city or town. Foreigners pay i
 
 ## Where can I ask?
 1. The tax section of your city or town office.
-2. The Toyama One-Stop Consultation Center for Foreign Residents (076-441-6330, weekdays, many languages) can help you talk to the city office.
+2. The Toyama Foreign Resident Support Center (076-441-6330, weekdays, many languages) can help you talk to the city office.
 +++ links
 - [Resident tax for foreigners working in Japan (Ministry of Internal Affairs and Communications, Japanese)](https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/individual-inhabitant-tax.html)
 - [Resident tax leaflet in English (Ministry of Internal Affairs and Communications)](https://www.soumu.go.jp/main_content/000679118.pdf)
 - [Resident tax leaflet in Vietnamese (Ministry of Internal Affairs and Communications)](https://www.soumu.go.jp/main_content/000679122.pdf)
 - [Tax rates of city and prefecture resident tax (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/zei/1010208/1003324.html)
-- [Toyama One-Stop Consultation Center for Foreign Residents](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

@@ -53,7 +53,7 @@ Khi rời phòng ở Toyama, tòa thị chính, công ty điện nước và bư
 ## Hỏi ở đâu tại Toyama?
 1. Thông báo chuyển đi: Phòng Công dân thành phố Toyama, 076-443-2048.
 2. Nước: 076-432-8588.
-3. Hỗ trợ ngôn ngữ: Trung tâm tư vấn một cửa, 076-441-6330, ngày thường 9:00–17:00.
+3. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài, 076-441-6330, ngày thường 9:00–17:00.
 4. Các thành phố khác ở Toyama có quầy riêng. Hỏi tòa thị chính nơi đó.
 Các bước khi gia hạn visa, đổi địa chỉ, in giấy ở cửa hàng tiện lợi và mất thẻ: [Thẻ My Number](/vi/guides/my-number-card/).
 +++ links
@@ -70,4 +70,4 @@ Các bước khi gia hạn visa, đổi địa chỉ, in giấy ở cửa hàng 
 - [Cắt gas (Nihonkai Gas, tiếng Nhật)](https://www.ngas.co.jp/moving/procedure/stop/)
 - [Chuyển thư (Japan Post, tiếng Nhật)](https://www.post.japanpost.jp/service/receive/relocation/)
 - [Chuyển ra nước ngoài: thư không chuyển ra nước ngoài (Japan Post, tiếng Nhật)](https://www.post.japanpost.jp/question/101.html)
-- [Trung tâm tư vấn một cửa Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

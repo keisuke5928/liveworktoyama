@@ -968,6 +968,13 @@ for price in set(re.findall(r"\d[\d,]*,000円", guide_src)):
     if price not in biz_text and not (price == "10,000円" and "1万円" in biz_text):
         problems.append(f"tools/make_service_guide.py: {price} is not on /business/")
 
+# one name per language for the prefecture's consultation center (076-441-6330), so it does not look like several offices
+OLD_CENTER = re.compile(r"One-Stop Consultation Center|[Tt]rung tâm (?:tư vấn )?một cửa|[Pp]usat (?:Konsultasi )?(?:Satu Atap|Terpadu)")
+for f in (ROOT / "content").rglob("*"):
+    if f.suffix in (".md", ".json") and "jobs_auto" not in f.parts and OLD_CENTER.search(f.read_text(encoding="utf-8")):
+        problems.append(f"{f.relative_to(ROOT)}: use the center's one name (Toyama Foreign Resident Support Center / "
+                        "Trung tâm hỗ trợ người nước ngoài tỉnh Toyama / Pusat Dukungan Warga Asing Prefektur Toyama)")
+
 if problems:
     print("\n".join(problems))
     print(f"\nFAILED: {len(problems)} problem(s)")

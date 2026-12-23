@@ -45,7 +45,7 @@ Người có bảo hiểm y tế của công ty (Kyokai Kenpo...) có thể nh�
 1. Bảo hiểm công ty: hỏi công ty, Kyokai Kenpo hoặc hiệp hội bảo hiểm y tế. Tên bảo hiểm ghi trên Mynaportal hoặc giấy xác nhận tư cách (shikaku kakuninsho).
 2. Bảo hiểm Y tế Quốc dân: quầy bảo hiểm ở tòa thị chính. Tại Takaoka, gọi 0766-20-1361.
 3. Tại bệnh viện: nói với quầy thu tiền hoặc phòng tư vấn "Kogaku ryoyohi o tsukaitai desu" (Tôi muốn dùng chế độ chi phí y tế cao).
-4. Bằng tiếng Việt: Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama (076-441-6330, ngày thường)
+4. Bằng tiếng Việt: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (076-441-6330, ngày thường)
 5. Hướng dẫn liên quan: [khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/) và [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/)
 +++ links
 - [Chế độ chi phí y tế cao (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html)

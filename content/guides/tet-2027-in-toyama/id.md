@@ -39,7 +39,7 @@ Tanggal merah dan Golden Week: [Hari libur Jepang 2027](/id/guides/public-holida
 
 ## Di Toyama bertanya ke mana?
 1. Cuti dan gaji: tanya perusahaan dulu. Jika sulit bicara ke perusahaan: konter konsultasi ketenagakerjaan Toyama, 076-415-8733 (hari kerja 9.30–16.30, kecuali 12.00–13.00).
-2. Bantuan bahasa: Pusat Konsultasi Satu Atap, 076-441-6330, hari kerja 9.00–17.00.
+2. Bantuan bahasa: Pusat Dukungan Warga Asing, 076-441-6330, hari kerja 9.00–17.00.
 3. Masuk kembali dan masa tinggal: Kantor Cabang Toyama, 076-495-1580. Pertanyaan umum: 0570-013904 (hari kerja).
 4. Paspor: Kedutaan Vietnam di Tokyo, 03-3466-3311. Toyama tidak termasuk wilayah Konsulat Osaka.
 +++ links
@@ -52,5 +52,5 @@ Tanggal merah dan Golden Week: [Hari libur Jepang 2027](/id/guides/public-holida
 - [Prosedur paspor (Kedutaan Vietnam di Jepang, bahasa Vietnam)](https://vnembassy-jp.org/vi/h%E1%BB%99-chi%E1%BA%BFu)
 - [Daftar perwakilan asing di Jepang: Asia (Kementerian Luar Negeri Jepang, bahasa Jepang)](https://www.mofa.go.jp/mofaj/link/emblist/asia.html)
 - [Kantor Cabang Toyama, Imigrasi Nagoya (bahasa Jepang)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)
-- [Pusat Konsultasi Satu Atap Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
 - [Konter konsultasi ketenagakerjaan di Toyama (Biro Tenaga Kerja Toyama, bahasa Jepang)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/roudoukyoku/kanren_shisetsu/kona.html)

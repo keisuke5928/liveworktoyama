@@ -23,4 +23,4 @@ Badan Meteorologi Jepang (JMA) menyediakan peringatan dan imbauan cuaca, prakira
 1. Pasang Safety tips hari ini, pilih bahasa, dan izinkan notifikasi.
 2. Simpan halaman JMA bahasa Indonesia di ponsel Anda: [JMA bahasa Indonesia](https://www.data.jma.go.jp/multi/index.html?lang=id).
 3. Pelajari dua kata: "keiho" (peringatan) dan "hinan" (evakuasi).
-4. Bantuan dalam bahasa Anda: Pusat Dukungan Penduduk Asing Prefektur Toyama 076-441-6330 (hari kerja). Dalam keadaan darurat, telepon 119 atau 110.
+4. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama 076-441-6330 (hari kerja). Dalam keadaan darurat, telepon 119 atau 110.

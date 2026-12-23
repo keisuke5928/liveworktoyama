@@ -49,7 +49,7 @@ Your passport is issued by your own country. The city office and immigration in 
 1. Passport: your embassy in Tokyo (links below). City hall cannot renew a foreign passport.
 2. Lost item report: the nearest police station or koban. Toyama police station list is on the police website.
 3. Residence card: Toyama Branch of immigration, 076-495-1580. General immigration questions: 0570-013904 (weekdays).
-4. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+4. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 +++ links
 - [Foreign missions in Japan: Asia (Ministry of Foreign Affairs of Japan, Japanese)](https://www.mofa.go.jp/mofaj/link/emblist/asia.html)
 - [Passport procedures (Embassy of Viet Nam in Japan, Vietnamese)](https://vnembassy-jp.org/vi/h%E1%BB%99-chi%E1%BA%BFu)
@@ -67,4 +67,4 @@ Your passport is issued by your own country. The city office and immigration in 
 - [Immigration Q&A on new and lost passports (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/immigration/faq/kanri_qa.html?lang=ja)
 - [Nagoya Regional Immigration, Toyama Branch (Japanese)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)
 - [Copy of resident record (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/koseki/1010190/1004734.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

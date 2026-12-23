@@ -53,7 +53,7 @@ A My Number Card is optional, but it is used as photo ID, as a health insurance 
 1. Toyama City Citizens Section: 076-443-2048. My Number desk: 076-443-2269.
 2. Lost-card suspension: 0120-95-0178.
 3. Other cities: ask that city's My Number counter.
-4. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+4. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 +++ links
 - [My Number Card (Ministry of Internal Affairs and Communications, Japanese)](https://www.soumu.go.jp/kojinbango_card/03.html)
 - [Changing the card period after a period-of-stay extension (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1013115.html)
@@ -64,4 +64,4 @@ A My Number Card is optional, but it is used as photo ID, as a health insurance 
 - [Convenience-store certificates (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/koseki/1010194/1004758.html)
 - [Lost My Number Card (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1019048.html)
 - [Reissue of a My Number Card (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1013542.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

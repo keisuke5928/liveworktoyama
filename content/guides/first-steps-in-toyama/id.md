@@ -22,7 +22,7 @@ Datanglah ke kantor pemerintah kota, kota kecil, atau desa yang melayani alamat 
 
 ## Di mana saya bisa belajar bahasa Jepang atau meminta bantuan?
 - **Kelas bahasa Jepang.** Cari kelas yang mudah Anda jangkau. Tanyakan jadwal dan biaya kepada penyelenggara. Anda juga bisa belajar secara daring. [Kelas bahasa Jepang dan bahan belajar](/id/guides/learning-japanese/)
-- **Bantuan dalam bahasa Anda.** Hubungi Pusat Konsultasi Terpadu untuk Warga Asing di Toyama di [076-441-6330](tel:0764416330), Senin–Jumat pukul 09.00–17.00, kecuali hari libur nasional. Sampaikan bahasa yang ingin Anda gunakan dan bantuan yang Anda perlukan. [Tempat berkonsultasi dalam bahasa Anda](/id/guides/help-in-your-language/)
+- **Bantuan dalam bahasa Anda.** Hubungi Pusat Dukungan Warga Asing Prefektur Toyama di [076-441-6330](tel:0764416330), Senin–Jumat pukul 09.00–17.00, kecuali hari libur nasional. Sampaikan bahasa yang ingin Anda gunakan dan bantuan yang Anda perlukan. [Tempat berkonsultasi dalam bahasa Anda](/id/guides/help-in-your-language/)
 ## Bagaimana berkeliling Kota Toyama tanpa mobil?
 Di Kota Toyama, trem kota (市内電車) adalah cara paling mudah untuk bepergian tanpa mobil.
 

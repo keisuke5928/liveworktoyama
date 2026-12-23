@@ -29,7 +29,7 @@ image_alt: Ilustrasi dokumen dan kalender di depan Pegunungan Tateyama
 
 ## Di Toyama bertanya ke mana?
 1. Kantor Cabang Toyama, Biro Imigrasi Regional Nagoya: lantai 1 terminal domestik Bandara Toyama. Telepon 076-495-1580.
-2. Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9.00–17.00). Bisa bertanya dalam banyak bahasa.
+2. Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9.00–17.00). Bisa bertanya dalam banyak bahasa.
 3. Lihat "[Untuk pelajar asing](/id/students/)" dan "[Info lowongan](/id/jobs/)" di Toyama.
 
 ## 3 kata bahasa Jepang dari artikel ini

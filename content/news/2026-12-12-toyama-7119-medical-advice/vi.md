@@ -31,7 +31,7 @@ image_alt: Hình minh họa thị trấn Toyama và dãy núi Tateyama
 ## Nếu tôi không giỏi tiếng Nhật?
 1. Viết triệu chứng bằng tiếng Nhật đơn giản trước khi gọi. Ví dụ: 「ねつが あります」(Tôi bị sốt), 「おなかが いたいです」(Tôi đau bụng).
 2. Nhờ bạn bè hoặc đồng nghiệp biết tiếng Nhật giúp.
-3. Ban ngày, Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama (076-441-6330) hỗ trợ nhiều ngôn ngữ.
+3. Ban ngày, Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (076-441-6330) hỗ trợ nhiều ngôn ngữ.
 
 ## 3 từ tiếng Nhật trong bài
 1. 救急車（きゅうきゅうしゃ, kyūkyūsha）— xe cấp cứu. 例：救急車を呼びます。(Tôi gọi xe cấp cứu.)
