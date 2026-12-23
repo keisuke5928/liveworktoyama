@@ -3,7 +3,7 @@ description: Aturan dasar kerja di Jepang untuk pekerja asing di Toyama: jam ker
 ---
 Hukum ketenagakerjaan Jepang melindungi semua pekerja, termasuk pekerja asing, pekerja paruh waktu, dan pekerja alih daya. Berikut aturan dasarnya.
 
-[Hitung gaji bersih Anda tahun 2027](/id/take-home-pay/) (gratis, 5 bahasa).
+[Hitung gaji bersih Anda tahun 2027](/id/take-home-pay/) (gratis, 5 bahasa). Berapa hari cuti Anda sekarang? [Hitung cuti berbayar](/id/paid-leave/) (gratis).
 
 ## Berapa lama saya boleh disuruh bekerja?
 1. Batas menurut hukum adalah 8 jam per hari dan 40 jam per minggu.

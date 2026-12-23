@@ -21,7 +21,7 @@ Tanggal merah dan Golden Week: [Hari libur Jepang 2027](/id/guides/public-holida
 1. Lihat masa tinggal di kartu izin tinggal. Jika hampir habis, ajukan perpanjangan dulu.
 2. Anda boleh berangkat saat permohonan perpanjangan sedang diproses. Imigrasi bisa menghubungi Anda, jadi tanyakan ke imigrasi sebelum berangkat.
 3. Cek masa berlaku paspor. Jika hampir habis atau hilang, lihat "[Perpanjang atau paspor hilang](/id/guides/passport-renewal-loss/)".
-4. Minta hari libur ke perusahaan lebih awal. Anda bisa memakai cuti berbayar. Tanggal Tet 2027 dan cuti di Toyama: lihat "[Tet 2027 di Toyama](/id/guides/tet-2027-in-toyama/)".
+4. Minta hari libur ke perusahaan lebih awal. Anda bisa memakai cuti berbayar. Tanggal Tet 2027 dan cuti di Toyama: lihat "[Tet 2027 di Toyama](/id/guides/tet-2027-in-toyama/)". Berapa hari cuti Anda sekarang? [Hitung cuti berbayar](/id/paid-leave/) (gratis).
 5. Peserta magang teknis dan pekerja berketerampilan spesifik: bicarakan rencana Anda dengan perusahaan dan lembaga pengawas atau lembaga pendukung sebelum membeli tiket.
 
 ## Di Toyama bertanya ke mana?

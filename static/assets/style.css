@@ -572,7 +572,7 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 /* take-home pay calculator */
 .paycalc[hidden],.paycalc .hours[hidden]{display:none}
 .paycalc{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));align-items:end}
-.paycalc input[type=number],.paycalc select{font:inherit;font-size:16px;font-weight:400;width:100%;min-width:0;min-height:48px;padding:0 12px;border:1px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink)}
+.paycalc input[type=number],.paycalc input[type=date],.paycalc select{font:inherit;font-size:16px;font-weight:400;width:100%;min-width:0;min-height:48px;padding:0 12px;border:1px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink)}
 .paycalc .chks{grid-column:1/-1;display:grid;gap:2px}
 .paycalc .chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:400}
 .paycalc .chk input{width:22px;height:22px;flex:none}
@@ -582,6 +582,8 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 .prow.net{border-top:0;align-items:baseline;font-weight:700;font-size:18px}
 .prow>span:first-child{min-width:0}
 .prow.net strong{font-size:clamp(26px,7.5vw,32px);line-height:1.2;white-space:nowrap;flex:none;letter-spacing:0}
+#leaveout .prow:not(.net){flex-wrap:wrap;gap:0 14px}
+#leaveout .prow span+span{margin-left:auto;font-weight:700}
 .tscroll{overflow-x:auto}
 .paytable{border-collapse:collapse;width:100%;font-size:15px}
 .paytable th,.paytable td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}

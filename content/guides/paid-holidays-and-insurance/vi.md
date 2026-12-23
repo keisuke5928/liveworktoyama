@@ -4,6 +4,8 @@ description: Nghỉ phép có lương (yukyu), bảo hiểm y tế, bảo hiểm
 Ngày lễ và Tuần lễ Vàng: [Lịch nghỉ lễ Nhật Bản 2027](/vi/guides/public-holidays-in-japan/).
 
 ## Tôi được nghỉ phép có lương bao nhiêu ngày?
+Bạn đang có bao nhiêu ngày? [Tính ngày nghỉ phép có lương](/vi/paid-leave/) (miễn phí).
+
 1. Sau 6 tháng làm việc và đi làm từ 80% số ngày làm việc trở lên, người làm toàn thời gian được ít nhất 10 ngày nghỉ phép có lương mỗi năm. Số ngày tăng dần mỗi năm.
 2. Người làm bán thời gian cũng được nghỉ phép có lương, tùy theo số ngày làm việc.
 3. Hãy báo cho công ty sớm khi muốn nghỉ.
