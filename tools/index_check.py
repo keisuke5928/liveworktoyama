@@ -3,7 +3,7 @@
 
 Hand-made pages (guides, news, help, columns, towns ...) are all checked. The automatic job and employer
 pages are only sampled, because there are thousands. Runs in GitHub Actions (metrics.yml) with GA_SA_KEY.
-Google allows 2,000 checks a day; this uses about 1,100.
+Google allows 2,000 checks a day; this uses about 900.
 
 Output: docs/metrics/index.json  {generated, by_section, not_indexed}
 """
@@ -15,15 +15,18 @@ import os
 import re
 import sys
 import threading
+import time
 import urllib.request
 from zoneinfo import ZoneInfo
 
 from fetch_metrics import LANGS, OUT, session
 
 BASE = "https://liveworktoyama.com"
-SAMPLE = 40  # automatic pages checked per language and kind
-AUTO = re.compile(r"^/[a-z]+/(jobs/(hw|jg)-|employers/)")
+SAMPLE = 20  # automatic pages checked per language and kind
+BUDGET = 420  # seconds; pages not reached by then are left out
+AUTO = re.compile(r"^/[a-z]+/(jobs|employers)/")
 local = threading.local()
+START = time.monotonic()
 
 
 def section(path):
@@ -51,6 +54,8 @@ def choose(paths):
 
 
 def inspect(path, site):
+    if time.monotonic() - START > BUDGET:
+        return path, None
     if not hasattr(local, "s"):
         local.s = session()
     try:
@@ -76,8 +81,8 @@ def main():
     if "error" in first:  # no permission: say so once instead of 1,000 times
         print("URL inspection failed:", first["error"])
         return 1
-    with concurrent.futures.ThreadPoolExecutor(8) as ex:
-        res = dict(ex.map(lambda p: inspect(p, site), paths))
+    with concurrent.futures.ThreadPoolExecutor(16) as ex:
+        res = {p: r for p, r in ex.map(lambda p: inspect(p, site), paths) if r}
     secs, left = {}, {}
     for p, r in res.items():
         o = secs.setdefault(section(p), {"checked": 0, "indexed": 0, "states": collections.Counter()})
