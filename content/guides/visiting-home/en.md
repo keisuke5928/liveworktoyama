@@ -21,7 +21,7 @@ Dates of public holidays and Golden Week: [Japan public holidays 2027](/en/guide
 1. Look at the period of stay on your residence card. If it ends soon, apply for an extension first.
 2. You can leave Japan while your extension application is in process. Immigration may contact you about it, so check with immigration before you leave.
 3. Check that your passport is still valid. If it is close to expiry, or lost, see [Passport renewal and loss](/en/guides/passport-renewal-loss/).
-4. Ask your company for days off early. You can use paid holidays. For Tet 2027 dates and days off in Toyama, see [Tet 2027 in Toyama](/en/guides/tet-2027-in-toyama/).
+4. Ask your company for days off early. You can use paid holidays. For Tet 2027 dates and days off in Toyama, see [Tet 2027 in Toyama](/en/guides/tet-2027-in-toyama/). How many days do you have now? [Paid leave calculator](/en/paid-leave/) (free).
 5. Technical intern trainees and Specified Skilled Workers: talk about your plan with your company and your supervising or support organization before you buy a ticket.
 
 ## Where can I ask in Toyama?

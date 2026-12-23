@@ -3,7 +3,7 @@ description: Các quy định cơ bản về lao động ở Nhật cho người
 ---
 Luật lao động Nhật Bản bảo vệ mọi người lao động, kể cả người nước ngoài, người làm bán thời gian và lao động phái cử. Dưới đây là các quy định cơ bản.
 
-[Tính lương về tay năm 2027](/vi/take-home-pay/) (miễn phí, 5 ngôn ngữ).
+[Tính lương về tay năm 2027](/vi/take-home-pay/) (miễn phí, 5 ngôn ngữ). Bạn đang có bao nhiêu ngày? [Tính ngày nghỉ phép có lương](/vi/paid-leave/) (miễn phí).
 
 ## Tôi có thể bị yêu cầu làm việc bao nhiêu giờ?
 1. Giới hạn theo luật là 8 giờ mỗi ngày và 40 giờ mỗi tuần.

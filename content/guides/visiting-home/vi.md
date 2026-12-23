@@ -21,7 +21,7 @@ Ngày lễ và Tuần lễ Vàng: [Lịch nghỉ lễ Nhật Bản 2027](/vi/gui
 1. Xem thời hạn lưu trú trên thẻ cư trú. Nếu sắp hết, hãy xin gia hạn trước.
 2. Bạn có thể xuất cảnh khi đang chờ kết quả gia hạn. Cục xuất nhập cảnh có thể liên lạc với bạn, nên hãy hỏi cục xuất nhập cảnh trước khi đi.
 3. Kiểm tra hạn của hộ chiếu. Nếu sắp hết hạn hoặc bị mất, xem "[Gia hạn hoặc mất hộ chiếu](/vi/guides/passport-renewal-loss/)".
-4. Xin nghỉ với công ty sớm. Bạn có thể dùng ngày nghỉ phép có lương. Ngày Tết 2027 và cách xin nghỉ ở Toyama: xem "[Tết 2027 ở Toyama](/vi/guides/tet-2027-in-toyama/)".
+4. Xin nghỉ với công ty sớm. Bạn có thể dùng ngày nghỉ phép có lương. Ngày Tết 2027 và cách xin nghỉ ở Toyama: xem "[Tết 2027 ở Toyama](/vi/guides/tet-2027-in-toyama/)". Bạn đang có bao nhiêu ngày? [Tính ngày nghỉ phép có lương](/vi/paid-leave/) (miễn phí).
 5. Thực tập sinh kỹ năng và người lao động kỹ năng đặc định: hãy trao đổi kế hoạch với công ty và nghiệp đoàn hoặc tổ chức hỗ trợ trước khi mua vé.
 
 ## Ở Toyama hỏi ở đâu?

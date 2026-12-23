@@ -4,6 +4,8 @@ description: Paid holidays (yukyu), health insurance, work injury insurance (ros
 Dates of public holidays and Golden Week: [Japan public holidays 2027](/en/guides/public-holidays-in-japan/).
 
 ## How many paid holidays do I get?
+How many days do you have now? [Paid leave calculator](/en/paid-leave/) (free).
+
 1. After 6 months of work with good attendance (80% or more of work days), full-time workers get at least 10 days of paid holiday a year. The number goes up each year.
 2. Part-time workers also get paid holidays, based on how many days they work.
 3. Tell your company early when you want to take a day off.

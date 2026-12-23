@@ -29,6 +29,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
 import readable  # noqa: E402  article text -> easy-to-scan blocks
 import paycalc  # noqa: E402  take-home pay calculator
+import paidleave  # noqa: E402  paid leave calculator
 import minwage  # noqa: E402  minimum wage table
 import overtime  # noqa: E402  overtime pay table
 import paystats  # noqa: E402  pay counted from the job listings
@@ -351,6 +352,7 @@ def news_card_image(n, home=False):
 GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>'
 CSS_V = hashlib.md5((ROOT / "static/assets/style.css").read_bytes()).hexdigest()[:8]
 JS_V = hashlib.md5((ROOT / "static/assets/site.js").read_bytes() + (ROOT / "static/assets/jobsearch.js").read_bytes()).hexdigest()[:8]
+LEAVE_V = hashlib.md5((ROOT / "static/assets/paidleave.js").read_bytes()).hexdigest()[:8]
 PAY_V = hashlib.md5((ROOT / "static/assets/paycalc.js").read_bytes()).hexdigest()[:8]
 CONTENT_SEARCH_V = hashlib.md5((ROOT / "static/assets/contentsearch.js").read_bytes()).hexdigest()[:8]
 SEARCH_ALIASES = json.loads((C / "search-aliases.json").read_text(encoding="utf-8"))
@@ -1052,6 +1054,7 @@ def now_guide_chips(lang, cta_prefix):
         )
     x = paycalc.D["text"][lang]
     chips.append(f'<a class="chip" href="/{lang}/take-home-pay/" data-cta="{cta_prefix}take_home_pay">{esc(x["crumb"])}</a>')
+    chips.append(f'<a class="chip" href="/{lang}/paid-leave/" data-cta="{cta_prefix}paid_leave">{esc(paidleave.D["text"][lang]["crumb"])}</a>')
     if "public-holidays-in-japan" in GUIDE_BY_SLUG:
         chips.append(f'<a class="chip" href="/{lang}/guides/public-holidays-in-japan/" data-cta="{cta_prefix}public_holidays">{esc(x["hol_chip"])}</a>')
     if not chips:
@@ -1158,6 +1161,7 @@ def build_home(lang):
     first = "".join(f'<a class="chip" href="/{lang}/guides/{g["slug"]}/" data-cta="home_guide">{esc((g["lang"].get(lang) or g["lang"]["en"])["title"])}</a>' for g in GUIDES[:6])
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><ul class="ptiles five">{tiles}</ul>{ai_note(lang)}<div class="chips">{first}</div>'
                         f'<div class="btns home-actions"><a class="btn sm" href="/{lang}/take-home-pay/" data-cta="home_paycalc">{esc(paycalc.D["text"][lang]["h1"])}</a>'
+                        f'<a class="btn sm" href="/{lang}/paid-leave/" data-cta="home_paidleave">{esc(paidleave.D["text"][lang]["h1"])}</a>'
                         f'<a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
     # 7. Contact card (PDF) for people and for companies; 8. follow and updates
     pdf, biz_pdf = card_pdf(lang), card_pdf("business-ja")
@@ -1413,6 +1417,7 @@ def build_guides_list(lang):
                 f'<nav class="chips guide-topics" aria-label="{esc(t(lang, "guide_topics"))}">{nav}</nav>')
     body += "\n" + band(now_guide_chips(lang, "guides_now_")
                         + f'<div class="btns"><a class="btn sm" href="/{lang}/take-home-pay/" data-cta="guides_paycalc">{esc(paycalc.D["text"][lang]["h1"])}</a>'
+                          f'<a class="btn sm" href="/{lang}/paid-leave/" data-cta="guides_paidleave">{esc(paidleave.D["text"][lang]["h1"])}</a>'
                           f'<a class="btn sm ghost" href="/{lang}/search/?type=guides" data-cta="guides_search">{esc(t(lang, "content_search_guides"))}</a></div>', cls="first-visit")
     secs = "".join(
         f'<section class="guide-topic" aria-labelledby="topic-{x["id"]}">{topic_photo(x)}<h2 id="topic-{x["id"]}" tabindex="-1">{icon(x["icon"])}{esc(x["title"][lang])}</h2><ul class="glist">'
@@ -3599,6 +3604,7 @@ def build_llms():
         f"- [Burmese / မြန်မာ]({BASE}/my/): one page in Burmese: emergency numbers, phone help in Burmese, job-change rules, winter safety",
         f"- [Job listings]({BASE}/en/jobs/): how job listings work",
         f"- [Japan take-home pay calculator 2027]({BASE}/en/take-home-pay/): monthly or hourly pay after health insurance, pension, employment insurance, income tax and resident tax, for all 47 prefectures; also in Easy Japanese, Japanese, Vietnamese and Indonesian",
+        f"- [Japan paid leave calculator]({BASE}/en/paid-leave/): days of annual paid leave (yukyu) from the start date and days per week, for full-time and part-time workers; when the next days come and when they expire; also in Easy Japanese, Japanese, Vietnamese and Indonesian",
         f"- [International students]({BASE}/en/students/): part-time work rules (28 hours a week, 8 hours a day in long holidays)",
         "",
         "## Life guides (English)",
@@ -3712,6 +3718,7 @@ def main():
         build_students(lang)
         build_perks(lang)
         paycalc.build(globals(), lang)
+        paidleave.build(globals(), lang)
         if HELP:
             build_help_hub(lang)
             for h in HELP:

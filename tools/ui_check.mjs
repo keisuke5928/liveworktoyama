@@ -47,7 +47,7 @@ pages.push('/business/', '/about/', '/partners/', '/my/', '/yado-app/', '/busine
   '/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/',
   '/business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/');
 for (const l of LANGS) {
-  pages.push(`/${l}/perks/`, `/${l}/help/`, `/${l}/help/sick/`, `/${l}/take-home-pay/`);
+  pages.push(`/${l}/perks/`, `/${l}/help/`, `/${l}/help/sick/`, `/${l}/take-home-pay/`, `/${l}/paid-leave/`);
 }
 
 const problems = [];
