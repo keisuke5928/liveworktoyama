@@ -22,6 +22,14 @@ Thẻ My Number không bắt buộc, nhưng dùng làm giấy tờ có ảnh, th
 3. Nếu không cập nhật trước hạn in trên thẻ, thẻ hết hiệu lực và phải xin cấp lại.
 4. Thành phố khác có quầy riêng. Hỏi tòa thị chính đó. Mang thẻ lưu trú mới khi thành phố yêu cầu.
 
+## Có thể gộp thẻ lưu trú và thẻ My Number thành một không?
+1. Có: từ ngày 14/6/2026 bạn có thể chọn một thẻ gộp (tokutei zairyu card). Không bắt buộc, vẫn dùng hai thẻ được.
+2. Điểm tốt: sau khi gia hạn ở Cục Xuất nhập cảnh và nhận thẻ này, bạn không cần đến tòa thị chính để cập nhật thẻ My Number.
+3. Nơi đăng ký: quầy của Cục Xuất nhập cảnh, cùng lúc với gia hạn hoặc đổi tư cách. Hoặc tòa thị chính, cùng lúc với khai báo như chuyển đến từ thành phố khác. Nếu chỉ muốn đổi thẻ, hãy đến Cục Xuất nhập cảnh. Nộp đơn trực tuyến thì không làm được thẻ này.
+4. Thời gian và phí: lâu hơn thẻ lưu trú thường khoảng 10 ngày đến 2 tuần. Lần đầu về nguyên tắc miễn phí.
+5. Lưu ý: mỗi lần gia hạn phải đăng ký lại, nếu không sẽ nhận thẻ lưu trú thường. Chứng thư điện tử trên thẻ cũ ngừng khoảng 1 tuần trước khi nhận thẻ mới, nên có thể có vài ngày không dùng làm thẻ bảo hiểm y tế được.
+6. Nếu bằng lái nằm trên thẻ My Number: dữ liệu bằng lái không chuyển sang thẻ mới. Phải ghi lại tại trung tâm bằng lái (có phí).
+
 ## Chuyển nhà thì sao?
 1. Trước hết nộp giấy chuyển đến hoặc chuyển chỗ ở tòa thị chính. Xem [Thủ tục chuyển nhà](/vi/guides/moving-procedures/).
 2. TP. Toyama: nếu chuyển đến từ thành phố khác, nộp giấy chuyển đến trong 14 ngày kể từ ngày chuyển đến và trong 30 ngày kể từ ngày dự kiến chuyển đi. Sau đó cập nhật thẻ My Number trong 90 ngày kể từ ngày nộp giấy chuyển đến. Quá hạn thì thẻ hết hiệu lực.
@@ -55,6 +63,7 @@ Thẻ My Number không bắt buộc, nhưng dùng làm giấy tờ có ảnh, th
 3. Thành phố khác: hỏi quầy My Number của thành phố đó.
 4. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 +++ links
+- [Thẻ gộp (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/tokutei.html)
 - [Thẻ My Number (Bộ Nội vụ, tiếng Nhật)](https://www.soumu.go.jp/kojinbango_card/03.html)
 - [Đổi hạn thẻ sau khi gia hạn thời hạn lưu trú (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1013115.html)
 - [Thẻ My Number có hạn không? (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008437/1012686/1013444.html)

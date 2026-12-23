@@ -47,6 +47,7 @@ Untuk pengajuan sejak 1 Oktober 2026, online lebih murah jika Anda mendapat masa
 1. Anda sangat kesulitan uang dan ingin meminta keringanan biaya (menjadi 10.000 yen): tidak bisa online. Imigrasi juga melihat keadaan seperti status pengungsi atau penyakit, lalu memutuskan.
 2. Anda tidak punya Kartu My Number atau lupa PIN.
 3. Hari ini adalah hari terakhir masa tinggal Anda.
+4. Anda ingin satu kartu gabungan kartu izin tinggal dan [Kartu My Number](/id/guides/my-number-card/). Ini hanya bisa diajukan di loket.
 
 ## Bertanya ke mana?
 1. Cara memakai situs: meja bantuan sistem pengajuan online 050-3786-3053 (hari kerja 9.00–17.00, libur 29 Desember–3 Januari).

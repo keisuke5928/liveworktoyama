@@ -47,6 +47,7 @@ Với đơn nộp từ ngày 1/10/2026, nộp trực tuyến rẻ hơn nếu b�
 1. Bạn rất khó khăn về tiền và muốn xin giảm lệ phí (còn 10.000 yên): không làm trực tuyến được. Cục Xuất nhập cảnh xem cả hoàn cảnh như tị nạn hoặc bệnh tật rồi quyết định.
 2. Bạn không có thẻ My Number hoặc không nhớ mã PIN.
 3. Hôm nay là ngày cuối của thời hạn lưu trú.
+4. Bạn muốn gộp thẻ lưu trú và [thẻ My Number](/vi/guides/my-number-card/) thành một. Chỉ đăng ký được tại quầy.
 
 ## Hỏi ở đâu?
 1. Cách dùng trang web: bộ phận hỗ trợ hệ thống nộp đơn trực tuyến 050-3786-3053 (ngày thường 9:00–17:00, nghỉ 29/12 đến 3/1).

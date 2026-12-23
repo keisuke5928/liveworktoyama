@@ -47,6 +47,7 @@ For applications since October 1, 2026, online is cheaper if you are granted mor
 1. You want to ask for the reduced fee (10,000 yen) because you are in serious financial difficulty: this cannot be done online. Immigration also looks at reasons such as refugee status or illness, and decides.
 2. You have no My Number Card, or you do not know the PINs.
 3. Today is the last day of your period of stay.
+4. You want one card that combines your residence card and [My Number Card](/en/guides/my-number-card/). You can only ask for it at the window.
 
 ## Who can I ask?
 1. Using the website: Online Residence Application System help desk, 050-3786-3053 (weekdays 9:00 to 17:00, closed December 29 to January 3).
