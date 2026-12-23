@@ -26,6 +26,7 @@ const srv = http.createServer((req, res) => {
 }).listen(0);
 const BASE = `http://localhost:${srv.address().port}`;
 
+const SEARCH_QUERIES = JSON.parse(fs.readFileSync(new URL('./search_queries.json', import.meta.url)));
 const LANGS = ['en', 'easy', 'ja', 'vi', 'id'];
 const pick = (dir) => { try { const d = fs.readdirSync(path.join(ROOT, dir)).filter(x => fs.existsSync(path.join(ROOT, dir, x, 'index.html'))); return d.sort().reverse()[0]; } catch { return null; } };
 const pages = [];
@@ -541,6 +542,18 @@ try {
     }
     await form.locator('button[type="reset"]').click();
     await contentSearch.locator('#content-results article[data-content-type="news"]:visible').first().waitFor();
+    // What readers really type, as words or as a sentence, and the page that should come first (tools/search_queries.json).
+    const wrong = await contentSearch.evaluate(([expected, prefix]) => {
+      const f = document.getElementById('content-search'), i = f.querySelector('input[type=search]'), out = [];
+      for (const [q, page] of Object.entries(expected)) {
+        i.value = q;
+        f.dispatchEvent(new Event('submit', { cancelable: true }));
+        const first = document.querySelector('#content-results article:not([hidden]) h2 a');
+        if (first?.getAttribute('href') !== prefix + page) out.push(`"${q}" gives ${first?.getAttribute('href') || 'nothing'}, not ${page}`);
+      }
+      return out;
+    }, [SEARCH_QUERIES[lang], '/' + lang]);
+    wrong.forEach((x) => problems.push(`${lang}: content search ${x}`));
     if (lang === 'ja' || lang === 'easy') {
       const queries = lang === 'ja' ? ['富山　転校'] : ['とやま がっこう', 'とやまにきたばかり'];
       const guide = results.locator(`a[href="/${lang}/guides/first-steps-in-toyama/"]`);

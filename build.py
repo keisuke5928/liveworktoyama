@@ -1446,6 +1446,20 @@ def build_content_search(lang):
     description = t(lang, "content_search_lead")
     examples = {}
     cards = []
+    # Tools and the "Get help" pages answer many searches too. They show under "All".
+    pay, leave = paycalc.D["text"][lang], paidleave.D["text"][lang]
+    others = [("take-home-pay", f"/{lang}/take-home-pay/", pay["h1"], pay["desc"], "", t(lang, "nav_guides")),
+              ("paid-leave", f"/{lang}/paid-leave/", leave["h1"], leave["desc"], "", t(lang, "nav_guides")),
+              ("students", f"/{lang}/students/", t(lang, "students_h1"), t(lang, "students_desc"), " ".join(c["h"] for c in t(lang, "students_cards") if not c.get("until")), t(lang, "nav_students")),
+              ("jobs", f"/{lang}/jobs/", t(lang, "jobs_h1"), t(lang, "jobs_desc"), "", t(lang, "nav_jobs"))]
+    others += [("help-" + h["slug"], f"/{lang}/help/{h['slug']}/", pick(h["title"], lang), pick(h["desc"], lang),
+                " ".join(q for q, _ in pick(h["faq"], lang)), t(lang, "nav_help")) for h in HELP]
+    for key, url, name, about, headings, label in others:
+        aliases = "|".join(SEARCH_ALIASES.get(key, {}).get(lang, ()))
+        cards.append(
+            f'<article class="card content-result" data-content-type="other" data-headings="{esc(headings)}" data-aliases="{esc(aliases)}">'
+            f'<h2><a href="{esc(url)}">{esc(name)}</a></h2><div class="content-result-meta"><span class="tag">{esc(label)}</span></div>'
+            f'<p>{esc(about)}</p></article>')
     for section, items in (("guides", GUIDES), ("news", NEWS)):
         label = esc(t(lang, "nav_" + section))
         for item in items:
@@ -1454,7 +1468,7 @@ def build_content_search(lang):
                 continue
             headings = " ".join(plain(text) for kind, text in parse_blocks(d.get("body", "")) if kind in ("h2", "h3"))
             keywords = SEARCH_ALIASES.get(item["slug"], {}).get(lang, ())
-            aliases = " ".join(keywords)
+            aliases = "|".join(keywords)
             if keywords:
                 examples[item["slug"]] = (keywords[0], section)
             url = f"/{lang}/{section}/{item['slug']}/"
