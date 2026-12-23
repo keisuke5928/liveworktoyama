@@ -2696,7 +2696,32 @@ def build_employers_list(lang):
          alternates=alts(lambda l: f"/{l}/employers/"), jsonld=[crumbs_ld(crumbs)], slim=False)
 
 
-def employer_cta(name):
+# Practical columns for the company's own staff, by the kind of work (ends of the file names in content/business-column)
+COLUMNS_BY_CAT = {
+    "logistics": ("tokutei-ginou-logistics-warehouse", "job-posting-for-foreign-workers"),
+    "manufacturing": ("easy-japanese-safety-instructions", "tokutei-ginou-overtime"),
+    "care": ("easy-japanese-safety-instructions", "first-month-retention-multilingual-rules"),
+    "food": ("hiring-international-students-part-time", "easy-japanese-safety-instructions"),
+    "retail": ("hiring-international-students-part-time", "multilingual-menu-pop-google-maps"),
+    "hotel": ("hiring-international-students-part-time", "first-month-retention-multilingual-rules"),
+    "construction": ("workers-comp-disaster-preparedness-toyama", "tokutei-ginou-overtime"),
+    "office": ("residence-renewal-change-company-docs", "year-end-tax-dependents-social-insurance-toyama"),
+    "agriculture": ("company-housing-rental-management-toyama", "onboarding-life-checklist-toyama"),
+    "other": ("onboarding-life-checklist-toyama", "foreign-staff-exit-checklist-toyama"),
+}
+
+
+def column_links(cat):
+    lis = ""
+    for name in (*COLUMNS_BY_CAT.get(cat, COLUMNS_BY_CAT["other"]), "hiring-foreign-workers-procedures"):
+        f = next((C / "business-column").glob(f"*-{name}.html"), None)
+        if f:
+            title = re.search(r"^title:\s*(.+)$", f.read_text(encoding="utf-8"), re.M)[1]
+            lis += f'<li><a data-cta="employer_column" href="/business/column/{f.stem}/">{esc(title)}</a></li>'
+    return f'<h3>外国人スタッフの採用・受け入れの実務（無料で読めます）</h3><ul class="collinks">{lis}</ul>' if lis else ""
+
+
+def employer_cta(name, cat="", lang=""):
     """Japanese box for the company's own staff: free corrections and help with hiring foreign staff (B2B entry)."""
     subj = quote(f"【Live & Work Toyama】{name} の掲載について")
     contact = esc("/business/?contact=hiring&company=" + quote(name, safe="") + "#contact-biz")
@@ -2704,6 +2729,7 @@ def employer_cta(name):
             '<p>このページは、公開されている求人情報をもとに自動で作成しています。掲載は無料で、お申し込みなしに有料へ切り替わることはありません。掲載内容の修正・削除のご依頼も無料で、すぐに対応します。</p>'
             '<p>外国人スタッフの採用を進めたい場合は、多言語の求人ページ制作や面接通訳などもご相談いただけます。</p>'
             '<p>求人を5言語でまとめて一覧の上部に載せる「求人の有料掲載（PR）」は、1求人 月10,000円（税抜）から。<a data-cta="employer_paid" href="/business/#plan-paid">内容を見る</a></p>'
+            + (column_links(cat) if lang == "ja" else "") +
             f'<div class="btns"><a class="btn sm" data-cta="employer_biz" href="{contact}">無料ヒアリング・掲載内容の確認</a>'
             f'<a class="btn sm ghost" data-cta="employer_mail" href="mailto:info@liveworktoyama.com?subject={subj}">メールで直接連絡する</a>'
             '<a class="btn sm ghost" data-cta="employer_plans" href="/business/">企業向けサービスを見る</a></div>'
@@ -2743,7 +2769,8 @@ def build_employer(e, lang):
         f'<p class="upd">{esc(t(lang, "emp_disclaimer"))}</p>',
         f'<div class="rule" style="margin-top:20px"><p>{esc(t(lang, "jobs_note"))}</p></div>',
     ]
-    parts.append(employer_cta(pick(e["name"], "ja")))
+    ejobs = employer_jobs(e) + employer_auto_jobs(e)
+    parts.append(employer_cta(pick(e["name"], "ja"), ejobs[0].get("category", "") if ejobs else "", lang))
     body = band("\n".join(parts), narrow=True)
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Organization", "name": pick(e["name"], "ja"),
           "alternateName": pick(e["name"], "en"), **({"url": e["website"]} if web_url(e.get("website")) else {}),
@@ -2905,7 +2932,7 @@ def build_company(c, lang):
         f'<p class="upd">{esc(t(lang, "emp_disclaimer"))}</p>',
         f'<div class="rule" style="margin-top:20px"><p>{esc(t(lang, "jobs_note"))}</p></div>',
     ]
-    parts.append(employer_cta(name))
+    parts.append(employer_cta(name, c["category"], lang))
     body = band("\n".join(parts), narrow=True)
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Organization", "name": name,
           **({"url": info["website"]} if web_url(info.get("website")) and info.get("site_ok") else {}),
