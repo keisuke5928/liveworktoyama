@@ -1043,5 +1043,30 @@
    "engaged_jp": 44,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2026-12-23-31",
+  "date": "2026-12-23",
+  "kind": "business",
+  "title": "企業向けコラム：富山の会社が使える補助金の一覧",
+  "why": "「富山県 外国人 採用」が5位・表示13・クリック0。県の補助金をまとめたページがなかった",
+  "pages": [
+   "/business/column/2026-12-23-toyama-subsidies-foreign-workers/"
+  ],
+  "metric": "search",
+  "undo": "コラムと2つのリンクを消す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766,
+   "engaged_jp": 44,
+   "views_jp": 0
+  }
  }
 ]
