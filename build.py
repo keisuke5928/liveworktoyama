@@ -1862,6 +1862,13 @@ for _g in GUIDES:  # guides with numbers counted from the open listings ("live":
         _g["checked"] = max([j["checked"] for j in AUTO_JOBS] + [_g["checked"]])
         for _d in _g["lang"].values():
             _d.update({k: _fill(v) for k, v in _d.items()})
+for _g in GUIDES:  # guides about one kind of job: "How much is the pay?" goes second, counted from the open listings
+    if _g.get("job_category") and AUTO_JOBS:
+        for _l, _d in _g["lang"].items():
+            _parts = re.split(r"(?m)^(?=## )", _d["body"])
+            if len(_parts) > 2:
+                _pay = paystats.job_pay(AUTO_JOBS, _g["job_category"], _l)
+                _d["body"] = "".join(_parts[:2] + ([_pay + "\n"] if _pay else []) + _parts[2:])
 _cf = C / "jobs_auto" / "companies.json"
 COMPANY_INFO = json.loads(_cf.read_text(encoding="utf-8")) if _cf.exists() else {}
 for _ci in COMPANY_INFO.values():  # show the address that actually opened (https when available)
