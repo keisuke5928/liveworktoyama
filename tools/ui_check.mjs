@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Automatic UI check of the built site (_site/). Run after `python3 build.py`:
 //   node tools/ui_check.mjs
-// Checks at phone width 375px (and 1280px): no horizontal scroll, tap targets >= 44px,
+// Checks at phone width 375px (and 1280px; 320 and 360px for overflow): no horizontal scroll, tap targets >= 44px,
 // header/footer links open, every internal link on the checked pages opens, dark mode text is readable.
 // Exit code 1 when something fails, so the daily/weekly tasks do not publish a broken page.
 import { createRequire } from 'node:module';
@@ -53,9 +53,12 @@ for (const l of LANGS) {
 const problems = [];
 const seen = new Set();
 const b = await chromium.launch();
-for (const [w, scheme] of [[375, 'light'], [375, 'dark'], [1280, 'light']]) {
+const views = [[375, 'light'], [375, 'dark'], [1280, 'light']];
+const queue = views.flatMap(([w, scheme]) => { const each = pages.map(u => ({ u, w, scheme })); const n = Math.ceil(each.length / 2); return [each.slice(0, n), each.slice(n)]; });
+await Promise.all(queue.map(async (part) => { // six tabs side by side, one view each
+  const { w, scheme } = part[0];
   const p = await b.newPage({ viewport: { width: w, height: 800 }, colorScheme: scheme });
-  for (const u of pages) {
+  for (const { u } of part) {
     if (scheme === 'dark' && !u.endsWith('/') ) continue;
     const r = await p.goto(BASE + u);
     if (!r || r.status() !== 200) { problems.push(`${u}: HTTP ${r && r.status()}`); continue; }
@@ -111,7 +114,30 @@ for (const [w, scheme] of [[375, 'light'], [375, 'dark'], [1280, 'light']]) {
     res.links.forEach(h => seen.add(h.split('#')[0]));
   }
   await p.close();
-}
+}));
+// small phones: nothing wider than the screen, and button labels stay inside their button (long Vietnamese / easy Japanese words)
+await Promise.all([320, 360].map(async (w) => {
+  const p = await b.newPage({ viewport: { width: w, height: 700 } });
+  for (const u of LANGS.flatMap(l => ['', 'jobs/', 'help/', 'help/work/', 'guides/', 'towns/toyama-city/', 'take-home-pay/'].map(x => `/${l}/${x}`)).concat('/my/', '/business/')) {
+    await p.goto(BASE + u);
+    const bad = await p.evaluate(() => {
+      const out = [];
+      const over = document.documentElement.scrollWidth - document.documentElement.clientWidth;
+      if (over > 0) out.push(`horizontal scroll +${over}px`);
+      document.querySelectorAll('.btn, .chip').forEach(el => {
+        const box = el.getBoundingClientRect();
+        if (!box.width || !el.textContent.trim()) return;
+        const range = document.createRange(); range.selectNodeContents(el);
+        const parts = [...range.getClientRects()].filter(x => x.width > 1);
+        const room = Math.min(...parts.map(x => Math.min(box.right - x.right, x.left - box.left)));
+        if (room < 4) out.push(`label touches the edge "${el.textContent.trim().slice(0, 24)}" ${room.toFixed(0)}px`);
+      });
+      return out;
+    });
+    bad.slice(0, 5).forEach(x => problems.push(`${u} (${w}px): ${x}`));
+  }
+  await p.close();
+}));
 // every internal link found on the checked pages must open
 for (const h of seen) {
   const f = path.join(ROOT, decodeURIComponent(h.split('?')[0]));
