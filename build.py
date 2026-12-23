@@ -1158,7 +1158,7 @@ def build_home(lang):
     body += "\n" + band(f'{sea}<div class="shead"><h2 class="sh">{esc(t(lang, "home_news"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{cards}</div>', cls="tint")
     # 6. Life guides
     tiles = "".join(f'<li><a class="ptile" href="/{lang}/guides/#topic-{x["id"]}" data-cta="home_guide_topic">{topic_photo(x)}<b>{esc(x["title"][lang])}</b></a></li>' for x in GUIDE_TOPICS)
-    first = "".join(f'<a class="chip" href="/{lang}/guides/{g["slug"]}/" data-cta="home_guide">{esc((g["lang"].get(lang) or g["lang"]["en"])["title"])}</a>' for g in GUIDES[:6])
+    first = "".join(f'<a class="chip" href="/{lang}/guides/{g["slug"]}/" data-cta="home_guide">{esc((g["lang"].get(lang) or g["lang"]["en"])["title"])}</a>' for g in home_guides(lang))
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><ul class="ptiles five">{tiles}</ul>{ai_note(lang)}<div class="chips">{first}</div>'
                         f'<div class="btns home-actions"><a class="btn sm" href="/{lang}/take-home-pay/" data-cta="home_paycalc">{esc(paycalc.D["text"][lang]["h1"])}</a>'
                         f'<a class="btn sm" href="/{lang}/paid-leave/" data-cta="home_paidleave">{esc(paidleave.D["text"][lang]["h1"])}</a>'
@@ -1390,6 +1390,8 @@ def build_news_article(n, lang):
          og_title=d.get("og_title") or title, og_desc=d.get("og_description") or d["description"])
 
 
+INDEX_FILE = ROOT / "docs/metrics/index.json"
+NOT_INDEXED = json.loads(INDEX_FILE.read_text(encoding="utf-8")).get("not_indexed", {}) if INDEX_FILE.exists() else {}
 GUIDE_TOPICS = json.loads((C / "guide-topics.json").read_text(encoding="utf-8"))
 
 
@@ -1561,6 +1563,31 @@ def guide_jobs(cat, lang):
             f'<p class="note">{esc(t(lang, "jobs_note"))}</p></section>')
 
 
+def unread(slug, lang):
+    """True when Google has not registered this guide yet (tools/index_check.py, every Monday)."""
+    return f"/{lang}/guides/{slug}/" in NOT_INDEXED
+
+
+def home_guides(lang, n=8):
+    """Guides linked straight from the home page: first steps, then the ones Google has not read yet (a different set each day)."""
+    new = [g for g in GUIDES if lang in g["lang"] and unread(g["slug"], lang)]
+    if new:
+        k = datetime.date.today().toordinal() * (n - 1) % len(new)
+        new = (new[k:] + new[:k])[:n - 1]
+    first = GUIDE_BY_SLUG["first-steps-in-toyama"]  # always there for people who are new
+    return [first, *new, *(g for g in GUIDES if g not in new and g is not first)][:n]
+
+
+def more_guides(g, lang, n=6):
+    """Guides on the same topic, then of the same pillar; not those the text already links to.
+    Guides Google has not read yet come first, so it finds them from pages it already visits (2026-12-23)."""
+    linked = set(re.findall(rf"/{lang}/guides/([a-z0-9-]+)/", g["lang"][lang].get("body", "")))
+    topic, idx = guide_topic(g), GUIDES.index(g)
+    others = [x for x in GUIDES if x is not g and lang in x["lang"] and x["slug"] not in linked]
+    near = lambda x: (0 if guide_topic(x) is topic else 1 if x["pillar"] == g["pillar"] else 2)
+    return sorted(others, key=lambda x: (near(x), not unread(x["slug"], lang), (GUIDES.index(x) - idx) % len(GUIDES)))[:n]
+
+
 def build_guide(g, lang):
     d = g["lang"][lang]
     path = f"/{lang}/guides/{g['slug']}/"
@@ -1602,9 +1629,7 @@ def build_guide(g, lang):
         )
         parts.append(f'<section class="sect guide-news" aria-labelledby="h-related-news">'
                      f'<h2 id="h-related-news">{esc(t(lang, "related_news"))}</h2><ul>{items}</ul></section>')
-    others = [x for x in GUIDES if x["slug"] != g["slug"] and lang in x["lang"]]
-    idx = GUIDES.index(g)
-    others = sorted(others, key=lambda x: (x["pillar"] != g["pillar"], (GUIDES.index(x) - idx) % len(GUIDES)))[:3]
+    others = more_guides(g, lang)
     rel = "".join(f'<li><a href="/{lang}/guides/{x["slug"]}/" data-cta="guide_more">{esc(x["lang"][lang]["title"])}</a></li>' for x in others)
     parts.append(sponsor_slot(lang, [f"guide:{g['slug']}", f"pillar:{g['pillar']}"]))
     parts.append(share_block(lang, f"/{lang}/guides/{g['slug']}/", d["title"], kind="guide"))
