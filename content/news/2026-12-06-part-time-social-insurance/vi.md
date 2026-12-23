@@ -50,4 +50,4 @@ Theo Cơ quan Hưu trí Nhật Bản, người nước ngoài đã tham gia lư�
 1. Nếu bạn làm từ 20 giờ/tuần và phiếu lương không có bảo hiểm y tế, lương hưu, hãy hỏi công ty: "Tôi có thuộc điều kiện bảo hiểm xã hội không?"
 2. Số tiền thực nhận giảm một chút, nhưng bạn được trợ cấp khi ốm, bị thương và có lương hưu hoặc tiền rút một lần sau này.
 3. Du học sinh làm thêm thường không thuộc đối tượng vì điều kiện "không phải học sinh, sinh viên".
-4. Tư vấn miễn phí bằng tiếng Việt: Đường dây nóng tư vấn điều kiện lao động 0120-531-406 (ngày thường 17:00–22:00, cuối tuần và ngày lễ 9:00–21:00; xem ngày làm việc trên trang chính thức). Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00).
+4. Tư vấn miễn phí bằng tiếng Việt: Đường dây nóng tư vấn điều kiện lao động 0120-531-406 (ngày thường 17:00–22:00, cuối tuần và ngày lễ 9:00–21:00; xem ngày làm việc trên trang chính thức). Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00).

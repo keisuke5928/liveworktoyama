@@ -50,4 +50,4 @@ Menurut Badan Pensiun Jepang, orang asing yang ikut pensiun 6 bulan atau lebih d
 1. Jika Anda bekerja 20 jam atau lebih per minggu dan slip gaji tidak ada asuransi kesehatan atau pensiun, tanyakan ke perusahaan: "Apakah saya memenuhi syarat asuransi sosial?"
 2. Gaji bersih sedikit berkurang, tetapi Anda mendapat tunjangan saat sakit atau cedera, serta pensiun atau pembayaran sekaligus di kemudian hari.
 3. Mahasiswa asing yang kerja paruh waktu biasanya tidak termasuk karena syarat "bukan pelajar".
-4. Konsultasi gratis dalam bahasa Indonesia: Hotline Konsultasi Kondisi Kerja 0120-613-803 (hari kerja 17:00–22:00, akhir pekan dan hari libur 9:00–21:00; cek hari layanan di situs resmi). Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9:00–17:00).
+4. Konsultasi gratis dalam bahasa Indonesia: Hotline Konsultasi Kondisi Kerja 0120-613-803 (hari kerja 17:00–22:00, akhir pekan dan hari libur 9:00–21:00; cek hari layanan di situs resmi). Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9:00–17:00).

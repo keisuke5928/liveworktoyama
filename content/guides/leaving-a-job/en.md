@@ -57,4 +57,4 @@ After you leave a job, several steps have deadlines. Check them in this order, w
 - [Withholding slip for salary (National Tax Agency, Japanese)](https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm)
 - [Hello Work offices (Toyama Labour Bureau, Japanese)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/hw/hello.html)
 - [Foreign worker service corner (Toyama Labour Bureau, Japanese and Portuguese)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/roudoukyoku/gyoumu_naiyou/gaikokujinkoyou.html)
-- [Toyama Foreign Resident Support Center (Toyama Prefecture)](https://www.pref.toyama.jp/1018/kurashi/kyousei/kokusai/kj00007754.html)
+- [Toyama Foreign Resident Support Center (Toyama Prefecture)](https://www.pref.toyama.jp/140631/kurashi/kyousei/kokusai/kj00007754.html)

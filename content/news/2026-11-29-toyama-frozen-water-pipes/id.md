@@ -34,5 +34,5 @@ Bulan Desember akan dimulai. Saat gelombang dingin Januari 2023, banyak warga Ko
 +++ meaning
 1. Jika menyewa, beri tahu pemilik rumah atau perusahaan lebih dulu. Gedung Anda mungkin punya aturan sendiri.
 2. Pertanyaan soal pipa membeku dan bocor (bahasa Jepang): Pusat Pengelolaan Fasilitas Air Kota Toyama 076-432-8570. Perbaikan kebocoran dan tagihan: Bagian Tarif Air 076-432-8513.
-3. Jika sulit menjelaskan dalam bahasa Jepang, Pusat Dukungan Penduduk Asing Prefektur Toyama bisa membantu pada hari kerja: 076-441-6330.
+3. Jika sulit menjelaskan dalam bahasa Jepang, Pusat Dukungan Warga Asing Prefektur Toyama bisa membantu pada hari kerja: 076-441-6330.
 4. Ini anjuran Kota Toyama. Di kota lain, tanyakan ke kantor kota.

@@ -43,7 +43,7 @@ Each field sets how long you must work at the same company first.
 1. OTIT hotline in your language (free): Vietnamese 0120-250-168 (Mon–Sat), Indonesian 0120-250-192 (Tue, Thu, Sat), English 0120-250-147 (Tue, Thu, Sat), Burmese 0120-250-302 (Tue)
 2. Hours: weekdays 11:00–19:00, weekends 9:00–17:00
 3. OTIT Toyama office: 0120-163-423 (weekdays 9:00–17:00)
-4. Toyama One-Stop Consultation Center for Foreign Residents: 076-441-6330 (weekdays, many languages)
+4. Toyama Foreign Resident Support Center: 076-441-6330 (weekdays, many languages)
 +++ links
 - [Ikusei Shuro system (Ministry of Health, Labour and Welfare, Japanese)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/global_cooperation/index_00029.html)
 - [Outline of the system, July 2026 (Immigration Services Agency, PDF on the Shimane Labour Bureau site, Japanese)](https://jsite.mhlw.go.jp/shimane-roudoukyoku/content/contents/002767031.pdf)

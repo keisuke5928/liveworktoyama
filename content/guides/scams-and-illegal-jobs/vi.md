@@ -38,7 +38,7 @@ Từ ngày 10/7/2026, mức phạt nặng hơn.
 ## Bị lừa mất tiền thì hỏi ở đâu?
 1. Tư vấn của cảnh sát: #9110
 2. Mua hàng và hợp đồng: 188 (đường dây nóng người tiêu dùng)
-3. Bằng tiếng Việt: Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama (076-441-6330, ngày thường)
+3. Bằng tiếng Việt: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (076-441-6330, ngày thường)
 
 ## Tìm việc an toàn như thế nào?
 1. Chọn tin tuyển dụng có tên công ty, nội dung việc, lương và địa điểm.

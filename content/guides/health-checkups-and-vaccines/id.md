@@ -45,7 +45,7 @@ Jika demam atau nyeri, lihat [Jika sakit atau terluka](/id/guides/sick-or-hurt/)
 2. Skrining kanker: Divisi Kesehatan Masyarakat, 076-428-1153.
 3. Vaksin: Divisi Pencegahan Kesehatan, 076-428-1152. Subsidi flu anak: Divisi Kesejahteraan Anak, 076-443-2055.
 4. Vaksin Kota Takaoka: Divisi Promosi Kesehatan, 0766-20-1349. Nomor kota lain ada di halaman flu prefektur.
-5. Bantuan dalam bahasa Anda: Pusat Konsultasi Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
+5. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 +++ links
 - [Pemeriksaan kesehatan khusus (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/health/kenshin/1010465/1010466/1003866.html)
 - [Skrining kanker dan pemeriksaan usia tertentu (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/health/kenshin/1010465/1004421.html)

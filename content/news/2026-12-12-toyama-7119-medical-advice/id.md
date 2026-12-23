@@ -31,7 +31,7 @@ image_alt: Ilustrasi kota di Toyama dengan pegunungan Tateyama
 ## Bagaimana jika bahasa Jepang saya kurang?
 1. Tulis gejala dalam bahasa Jepang sederhana sebelum menelepon. Contoh: 「ねつが あります」(Saya demam), 「おなかが いたいです」(Perut saya sakit).
 2. Minta bantuan teman atau rekan kerja yang bisa bahasa Jepang.
-3. Pada siang hari, Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama (076-441-6330) melayani banyak bahasa.
+3. Pada siang hari, Pusat Dukungan Warga Asing Prefektur Toyama (076-441-6330) melayani banyak bahasa.
 
 ## 3 kata bahasa Jepang dari artikel ini
 1. 救急車（きゅうきゅうしゃ, kyūkyūsha）— ambulans. 例：救急車を呼びます。(Saya memanggil ambulans.)

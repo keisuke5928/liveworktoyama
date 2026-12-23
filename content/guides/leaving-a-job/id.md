@@ -43,7 +43,7 @@ Setelah berhenti kerja, ada beberapa prosedur dengan batas waktu. Sudah punya pe
 ## Di Toyama bertanya ke mana?
 1. Hello Work Toyama: 45 Okudashinmachi, Kota Toyama. Telepon 076-431-8609.
 2. Hello Work Takaoka (0766-21-1515): konsultasi kerja dengan penerjemah bahasa Portugis (Senin, Rabu, Kamis, 13.00–17.00; libur hari libur nasional dan Tahun Baru).
-3. Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9.00–17.00). Bisa bertanya dalam banyak bahasa.
+3. Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9.00–17.00). Bisa bertanya dalam banyak bahasa.
 4. Bagian Asuransi dan Pensiun Kota Toyama: Asuransi Kesehatan Nasional 076-443-2064, Pensiun Nasional 076-443-2067.
 +++ links
 - [Pemberitahuan tentang lembaga tempat bernaung (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html)
@@ -57,4 +57,4 @@ Setelah berhenti kerja, ada beberapa prosedur dengan batas waktu. Sudah punya pe
 - [Slip pemotongan pajak gaji (Badan Pajak Nasional, bahasa Jepang)](https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm)
 - [Daftar kantor Hello Work (Biro Tenaga Kerja Toyama, bahasa Jepang)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/hw/hello.html)
 - [Layanan kerja untuk warga asing (Biro Tenaga Kerja Toyama)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/roudoukyoku/gyoumu_naiyou/gaikokujinkoyou.html)
-- [Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama](https://www.pref.toyama.jp/1018/kurashi/kyousei/kokusai/kj00007754.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.pref.toyama.jp/140631/kurashi/kyousei/kokusai/kj00007754.html)

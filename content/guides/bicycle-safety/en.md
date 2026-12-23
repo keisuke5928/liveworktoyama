@@ -70,7 +70,7 @@ Stop, help anyone who is hurt, and call 110. Even a small accident must be repor
 
 ## Where can I ask?
 1. Police advice when it is not an emergency: #9110.
-2. The Toyama One-Stop Consultation Center for Foreign Residents (076-441-6330, weekdays, many languages).
+2. The Toyama Foreign Resident Support Center (076-441-6330, weekdays, many languages).
 +++ links
 - [Bicycle rule book with blue-ticket fines (National Police Agency, September 2025, Japanese PDF)](https://www.npa.go.jp/bureau/traffic/bicycle/pdf/rulebook.pdf)
 - [Bicycle traffic rules (National Police Agency, Japanese)](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)
@@ -82,4 +82,4 @@ Stop, help anyone who is hurt, and call 110. Even a small accident must be repor
 - [Bicycle parking around Toyama Station (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/road/1010293/1006376.html)
 - [Removed bicycles: storage and fee (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/road/1010293/1006382.html)
 - [How to throw away large items such as bicycles (Toyama City, Japanese)](https://www.city.toyama.lg.jp/faq/1008441/1009895/1008841.html)
-- [Toyama One-Stop Consultation Center for Foreign Residents](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

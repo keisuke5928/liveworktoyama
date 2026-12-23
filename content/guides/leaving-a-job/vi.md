@@ -42,7 +42,7 @@ Sau khi nghỉ việc, có nhiều thủ tục có hạn chót. Dù đã có vi�
 ## Ở Toyama hỏi ở đâu?
 1. Hello Work Toyama: 45 Okudashinmachi, thành phố Toyama. Điện thoại 076-431-8609.
 2. Hello Work Takaoka (0766-21-1515): tư vấn việc làm có phiên dịch tiếng Bồ Đào Nha (thứ Hai, thứ Tư, thứ Năm, 13:00–17:00; nghỉ ngày lễ và Tết).
-3. Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Có thể hỏi bằng nhiều ngôn ngữ.
+3. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Có thể hỏi bằng nhiều ngôn ngữ.
 4. Phòng Bảo hiểm - Lương hưu thành phố Toyama: Bảo hiểm Y tế Quốc dân 076-443-2064, Nenkin Quốc dân 076-443-2067.
 +++ links
 - [Thông báo về cơ quan trực thuộc (Cục Quản lý Xuất nhập cảnh và Lưu trú, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html)
@@ -56,4 +56,4 @@ Sau khi nghỉ việc, có nhiều thủ tục có hạn chót. Dù đã có vi�
 - [Phiếu khấu trừ thuế tại nguồn tiền lương (Cục Thuế quốc gia, tiếng Nhật)](https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm)
 - [Danh sách Hello Work (Cục Lao động Toyama, tiếng Nhật)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/hw/hello.html)
 - [Góc dịch vụ việc làm cho người nước ngoài (Cục Lao động Toyama)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/roudoukyoku/gyoumu_naiyou/gaikokujinkoyou.html)
-- [Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama](https://www.pref.toyama.jp/1018/kurashi/kyousei/kokusai/kj00007754.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.pref.toyama.jp/140631/kurashi/kyousei/kokusai/kj00007754.html)

@@ -45,7 +45,7 @@ Peserta asuransi kesehatan perusahaan (Kyokai Kenpo dan lainnya) bisa menerima "
 1. Asuransi perusahaan: tanyakan ke perusahaan, Kyokai Kenpo, atau lembaga asuransi kesehatan. Namanya ada di Mynaportal atau surat konfirmasi peserta (shikaku kakuninsho).
 2. Asuransi Kesehatan Nasional: loket asuransi di balai kota. Di Takaoka: 0766-20-1361.
 3. Di rumah sakit: katakan kepada kasir atau ruang konsultasi "Kogaku ryoyohi o tsukaitai desu" (Saya ingin memakai sistem biaya medis tinggi).
-4. Dalam bahasa Anda: Pusat Konsultasi Satu Atap untuk Warga Asing Toyama (076-441-6330, hari kerja)
+4. Dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama (076-441-6330, hari kerja)
 5. Panduan terkait: [saat sakit atau cedera](/id/guides/sick-or-hurt/) dan [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/)
 +++ links
 - [Sistem biaya medis tinggi (Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan, bahasa Jepang)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html)

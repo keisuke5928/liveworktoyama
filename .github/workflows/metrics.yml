@@ -13,6 +13,11 @@ on:
         type: boolean
         default: false
 
+      links:
+        description: Also check the outside links in guides and news
+        type: boolean
+        default: false
+
 permissions:
   contents: write
 
@@ -49,6 +54,15 @@ jobs:
         env:
           GA_SA_KEY: ${{ secrets.GA_SA_KEY }}
           GSC_SITE: ${{ vars.GSC_SITE || 'sc-domain:liveworktoyama.com' }}
+      # Outside links that are gone (official pages move often): Mondays, and when started by hand with "links" ticked
+      - name: Check outside links
+        if: ${{ inputs.links || github.event_name == 'schedule' }}
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || { [ "$(TZ=Asia/Tokyo date +%u)" = 1 ] && ! grep -q "\"generated\": \"$(TZ=Asia/Tokyo date +%F)\"" docs/metrics/links.json 2>/dev/null; }; then
+            python3 tools/link_check.py --save
+          fi
       - name: Commit the summary
         run: |
           if [ -n "$(git status --porcelain docs/metrics)" ]; then

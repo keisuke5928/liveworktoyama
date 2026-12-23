@@ -31,5 +31,5 @@ Bonus juga dipotong iuran asuransi kesehatan dan pensiun. Menurut Badan Pensiun 
 3. 手取り（てどり, tedori）— gaji bersih yang diterima. 例：手取りは少なくなります。(Gaji bersih menjadi lebih kecil.)
 +++ meaning
 1. Jangan merencanakan pengeluaran dari bonus sebelum mengecek kontrak.
-2. Konsultasi gratis dalam bahasa Indonesia: Hotline Konsultasi Kondisi Kerja 0120-613-803 (hari kerja 17:00–22:00, akhir pekan dan hari libur 9:00–21:00; cek hari layanan di situs resmi). Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9:00–17:00).
+2. Konsultasi gratis dalam bahasa Indonesia: Hotline Konsultasi Kondisi Kerja 0120-613-803 (hari kerja 17:00–22:00, akhir pekan dan hari libur 9:00–21:00; cek hari layanan di situs resmi). Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9:00–17:00).
 3. Peserta magang teknis juga bisa menelepon OTIT dalam bahasa Indonesia: 0120-250-192.

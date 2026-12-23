@@ -57,7 +57,7 @@ The Japan Pension Service says you can claim only if all of these are true:
 1. Toyama Pension Office: 7-1 Ushijimashin-machi, Toyama City. Weekdays 8:30 to 17:15. The first open day of the week is open until 19:00. The second Saturday is open 9:30 to 16:00. Closed Saturdays otherwise, Sundays, holidays, and 29 December to 3 January. From Toyama Station north exit, about 5 minutes on foot.
 2. Toyama City office for the move-out notice: Citizens Section, 076-443-2048. See [Moving out of a home in Toyama](/en/guides/moving-out/).
 3. Tax office for your last address: Toyama Tax Office covers Toyama City (076-432-4191). Takaoka Tax Office covers Takaoka, Himi and Imizu. Uozu Tax Office covers Uozu, Namerikawa, Kurobe and nearby towns. Tonami Tax Office covers Tonami, Oyabe and Nanto.
-4. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+4. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 +++ links
 - [Lump-sum Withdrawal Payments (Japan Pension Service, English)](https://www.nenkin.go.jp/international/english/japanese-system/benefit/payment.html)
 - [How to claim the Lump-sum Withdrawal Payment (Japan Pension Service, Japanese)](https://www.nenkin.go.jp/service/jukyu/tetsuduki/sonota-kyufu/20140710.html)
@@ -69,4 +69,4 @@ The Japan Pension Service says you can claim only if all of these are true:
 - [Example of optional taxation of retirement income (National Tax Agency, Japanese)](https://www.nta.go.jp/taxes/shiraberu/shinkoku/kisairei/pdf/taisyokusentaku.pdf)
 - [Tax offices in Toyama (National Tax Agency, Japanese)](https://www.nta.go.jp/about/organization/kanazawa/location/toyama.htm)
 - [Move-out notice when leaving Toyama City for overseas (Toyama City, Japanese)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008506.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

@@ -45,7 +45,7 @@ Nếu sốt hoặc đau, xem [Khi bị ốm hoặc bị thương](/vi/guides/sic
 2. Tầm soát ung thư: Phòng Sức khỏe cộng đồng, 076-428-1153.
 3. Tiêm chủng: Phòng Phòng chống dịch, 076-428-1152. Trợ cấp cúm cho trẻ: Phòng Phúc lợi trẻ em, 076-443-2055.
 4. Tiêm chủng TP. Takaoka: Phòng Tăng cường sức khỏe, 0766-20-1349. Số của thành phố khác có trên trang cúm của tỉnh.
-5. Tư vấn bằng tiếng của bạn: Trung tâm tư vấn một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+5. Tư vấn bằng tiếng của bạn: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 +++ links
 - [Khám sức khỏe đặc định (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/health/kenshin/1010465/1010466/1003866.html)
 - [Tầm soát ung thư và khám theo mốc tuổi (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/health/kenshin/1010465/1004421.html)

@@ -52,7 +52,7 @@ Electricity, gas and water are usually not included in the rent. You start these
 2. Hokuriku Electric Power: 0120-776-453.
 3. Nihonkai Gas: 0570-024-077 or 076-442-0770.
 4. LP gas consultation: 076-441-6997.
-5. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+5. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 6. When you leave the room: [Moving out](/en/guides/moving-out/).
 +++ links
 - [Start or stop water (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/suido/1018438/1007641.html)
@@ -63,4 +63,4 @@ Electricity, gas and water are usually not included in the rent. You start these
 - [Contact desk (Hokuriku Electric Power, Japanese)](https://www.rikuden.co.jp/tetsuzuki/toiawase.html)
 - [Gas start and stop (Nihonkai Gas, Japanese)](https://www.ngas.co.jp/moving/procedure/)
 - [LP gas customer consultation (Toyama Prefecture LP Gas Association, Japanese)](https://www.toyamalp.jp/consultation/)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

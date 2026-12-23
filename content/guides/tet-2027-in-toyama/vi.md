@@ -39,7 +39,7 @@ Ngày lễ và Tuần lễ Vàng: [Lịch nghỉ lễ Nhật Bản 2027](/vi/gui
 
 ## Ở Toyama hỏi ở đâu?
 1. Ngày nghỉ và lương: hỏi công ty trước. Nếu khó nói với công ty: quầy tư vấn lao động Toyama, 076-415-8733 (ngày thường 9:30–16:30, trừ 12:00–13:00).
-2. Hỗ trợ ngôn ngữ: Trung tâm tư vấn một cửa, 076-441-6330, ngày thường 9:00–17:00. Có tiếng Việt.
+2. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài, 076-441-6330, ngày thường 9:00–17:00. Có tiếng Việt.
 3. Tái nhập cảnh và thời hạn lưu trú: Chi nhánh Toyama, 076-495-1580. Câu hỏi chung: 0570-013904 (ngày thường).
 4. Hộ chiếu: Đại sứ quán Việt Nam tại Tokyo, 03-3466-3311. Toyama không thuộc Tổng lãnh sự quán Osaka.
 +++ links
@@ -52,5 +52,5 @@ Ngày lễ và Tuần lễ Vàng: [Lịch nghỉ lễ Nhật Bản 2027](/vi/gui
 - [Thủ tục hộ chiếu (Đại sứ quán Việt Nam tại Nhật Bản)](https://vnembassy-jp.org/vi/h%E1%BB%99-chi%E1%BA%BFu)
 - [Danh sách cơ quan đại diện nước ngoài tại Nhật: châu Á (Bộ Ngoại giao Nhật Bản, tiếng Nhật)](https://www.mofa.go.jp/mofaj/link/emblist/asia.html)
 - [Chi nhánh Toyama, Cục xuất nhập cảnh Nagoya (tiếng Nhật)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)
-- [Trung tâm tư vấn một cửa tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
 - [Quầy tư vấn lao động ở Toyama (Cục Lao động Toyama, tiếng Nhật)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/roudoukyoku/kanren_shisetsu/kona.html)

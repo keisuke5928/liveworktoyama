@@ -26,4 +26,4 @@ Các tỉnh khác: [Lương tối thiểu 47 tỉnh](/vi/guides/minimum-wage-in-
 +++ meaning
 1. Hãy xem phiếu lương tháng 10 và tháng 11. Nếu lương giờ không tăng, hãy kiểm tra theo cách ở trên.
 2. Tư vấn miễn phí bằng tiếng Việt: Đường dây nóng tư vấn điều kiện lao động 0120-531-406 (thứ Ba, thứ Tư, thứ Sáu đến Chủ nhật; ngày thường 17:00–22:00, cuối tuần và ngày lễ 9:00–21:00).
-3. Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Thực tập sinh kỹ năng cũng có thể gọi OTIT bằng tiếng Việt: 0120-250-168.
+3. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Thực tập sinh kỹ năng cũng có thể gọi OTIT bằng tiếng Việt: 0120-250-168.

@@ -40,10 +40,10 @@ Trợ cấp nuôi con (jidō teate) là tiền Nhật Bản trả cho người �
 
 ## Có thể hỏi ở đâu?
 1. Quầy trợ cấp nuôi con ở tòa thị chính nơi bạn sống.
-2. Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama (076-441-6330, ngày thường, nhiều ngôn ngữ) có thể giúp bạn trao đổi với tòa thị chính.
+2. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (076-441-6330, ngày thường, nhiều ngôn ngữ) có thể giúp bạn trao đổi với tòa thị chính.
 3. Xem thêm: "[Thủ tục khi chuyển nhà](/vi/guides/moving-procedures/)", "[Mang thai và sinh con](/vi/guides/pregnancy-and-birth/)", "[Nhà trẻ và trường học](/vi/guides/nursery-and-school/)", "[Đưa gia đình sang Nhật](/vi/guides/bringing-family-to-japan/)" và "[Tư vấn bằng tiếng mẹ đẻ](/vi/guides/help-in-your-language/)".
 +++ links
 - [Hướng dẫn trợ cấp nuôi con (Cơ quan Trẻ em và Gia đình, tiếng Nhật)](https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai/)
 - [Thay đổi từ tháng 10/2024 (Cơ quan Trẻ em và Gia đình, tiếng Nhật)](https://www.cfa.go.jp/policies/kokoseido/jidouteate/mottoouen)
 - [Tóm tắt trợ cấp nuôi con bằng tiếng Anh (Cơ quan Trẻ em và Gia đình)](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9eb39a0d-e312-445b-acc1-d7fad22147e9/19a648de/20241128-en-02.pptx)
-- [Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

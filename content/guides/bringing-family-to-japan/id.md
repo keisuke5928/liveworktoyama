@@ -54,7 +54,7 @@ Halaman Dependent mencantumkan dokumen berikut untuk pengajuan COE. Surat yang d
 ## Di mana bertanya di Toyama?
 1. Pusat Informasi Izin Tinggal: 0570-013904 (hari kerja). Cabang Toyama: 076-495-1580.
 2. Alamat Kota Toyama: Bagian Warga. Asuransi Kesehatan Nasional: 076-443-2064.
-3. Bantuan dalam bahasa Anda: Pusat Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
+3. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 4. Untuk memperpanjang masa tinggal nanti, lihat [Perpanjang masa tinggal](/id/guides/renewing-your-stay/). Tinggal tetap: [Izin tinggal tetap](/id/guides/permanent-residence/).
 +++ links
 - [Status Dependent (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/status/dependent.html)
@@ -69,4 +69,4 @@ Halaman Dependent mencantumkan dokumen berikut untuk pengajuan COE. Surat yang d
 - [Masuk Asuransi Kesehatan Nasional (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1003835.html)
 - [Buku Asuransi Kesehatan Nasional Reiwa 8 (Kota Toyama, PDF bahasa Jepang)](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/019/507/r8handbook.pdf)
 - [Syarat penghasilan tanggungan (Kyokai Kenpo, bahasa Jepang)](https://www.kyoukaikenpo.or.jp/about/business/public_relations/004/index.html)
-- [Pusat Konsultasi Satu Atap Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

@@ -61,4 +61,4 @@ Online filing can use the signature electronic certificate on a My Number Card. 
 - [Tax return creation corner (National Tax Agency)](https://www.keisan.nta.go.jp/)
 - [Find your tax office (National Tax Agency, Japanese)](https://www.nta.go.jp/about/organization/access/map.htm)
 - [Individual income tax in English (National Tax Agency)](https://www.nta.go.jp/english/taxes/individual/index.htm)
-- [Toyama Foreign Resident Support Center (Toyama Prefecture)](https://www.pref.toyama.jp/1018/kurashi/kyousei/kokusai/kj00007754.html)
+- [Toyama Foreign Resident Support Center (Toyama Prefecture)](https://www.pref.toyama.jp/140631/kurashi/kyousei/kokusai/kj00007754.html)

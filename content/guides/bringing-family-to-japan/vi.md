@@ -54,7 +54,7 @@ Trang Dependent liệt kê các giấy sau cho đơn COE. Giấy cấp tại Nh�
 ## Hỏi ở đâu tại Toyama?
 1. Trung tâm thông tin lưu trú: 0570-013904 (ngày thường). Chi nhánh Toyama: 076-495-1580.
 2. Địa chỉ TP. Toyama: Phòng Công dân. Bảo hiểm y tế quốc dân: 076-443-2064.
-3. Tư vấn bằng tiếng mẹ đẻ: Trung tâm một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+3. Tư vấn bằng tiếng mẹ đẻ: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 4. Khi gia hạn sau này, xem [Gia hạn thời gian lưu trú](/vi/guides/renewing-your-stay/). Vĩnh trú: [Vĩnh trú](/vi/guides/permanent-residence/).
 +++ links
 - [Tư cách lưu trú gia đình (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/status/dependent.html)
@@ -69,4 +69,4 @@ Trang Dependent liệt kê các giấy sau cho đơn COE. Giấy cấp tại Nh�
 - [Vào Bảo hiểm y tế quốc dân (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1003835.html)
 - [Sổ tay bảo hiểm y tế quốc dân năm Reiwa 8 (TP. Toyama, PDF tiếng Nhật)](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/019/507/r8handbook.pdf)
 - [Điều kiện thu nhập người phụ thuộc (Kyokai Kenpo, tiếng Nhật)](https://www.kyoukaikenpo.or.jp/about/business/public_relations/004/index.html)
-- [Trung tâm tư vấn một cửa tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

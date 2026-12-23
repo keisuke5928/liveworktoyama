@@ -54,7 +54,7 @@ Immigration’s Dependent page lists these for a COE application. Japanese paper
 ## Where can I ask in Toyama?
 1. Immigration Information Center: 0570-013904 (weekdays). Toyama Branch: 076-495-1580.
 2. Toyama City address: Citizens Section. National Health Insurance: 076-443-2064.
-3. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+3. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 4. To renew a stay later, see [Renewing your stay](/en/guides/renewing-your-stay/). Permanent residence: [Permanent residence](/en/guides/permanent-residence/).
 +++ links
 - [Dependent status (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/status/dependent.html)
@@ -69,4 +69,4 @@ Immigration’s Dependent page lists these for a COE application. Japanese paper
 - [National Health Insurance enrollment (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1003835.html)
 - [National Health Insurance handbook, Reiwa 8 (Toyama City, Japanese PDF)](https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/019/507/r8handbook.pdf)
 - [Dependent certification income rules (Kyokai Kenpo, Japanese)](https://www.kyoukaikenpo.or.jp/about/business/public_relations/004/index.html)
-- [Toyama One-Stop Consultation Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

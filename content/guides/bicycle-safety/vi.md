@@ -70,7 +70,7 @@ Dừng lại, giúp người bị thương và gọi 110. Tai nạn nhỏ cũng 
 
 ## Có thể hỏi ở đâu?
 1. Hỏi cảnh sát khi không khẩn cấp: #9110.
-2. Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama (076-441-6330, ngày thường, nhiều ngôn ngữ).
+2. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (076-441-6330, ngày thường, nhiều ngôn ngữ).
 +++ links
 - [Sổ tay luật xe đạp, có bảng tiền phạt (Cơ quan Cảnh sát Quốc gia, 9/2025, PDF tiếng Nhật)](https://www.npa.go.jp/bureau/traffic/bicycle/pdf/rulebook.pdf)
 - [Luật giao thông cho xe đạp (Cơ quan Cảnh sát Quốc gia, tiếng Nhật)](https://www.npa.go.jp/bureau/traffic/bicycle/portal/rule.html)
@@ -82,4 +82,4 @@ Dừng lại, giúp người bị thương và gọi 110. Tai nạn nhỏ cũng 
 - [Bãi đỗ xe đạp quanh ga Toyama (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/road/1010293/1006376.html)
 - [Xe đạp bị dọn đi: nơi giữ và phí (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/road/1010293/1006382.html)
 - [Cách bỏ đồ lớn như xe đạp (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008441/1009895/1008841.html)
-- [Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

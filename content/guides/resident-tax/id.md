@@ -42,9 +42,9 @@ Pajak penduduk (jūminzei) adalah pajak yang dibayar ke kota atau desa tempat An
 
 ## Di mana bisa bertanya?
 1. Loket pajak di kantor kota atau desa tempat Anda tinggal.
-2. Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama (076-441-6330, hari kerja, banyak bahasa).
+2. Pusat Dukungan Warga Asing Prefektur Toyama (076-441-6330, hari kerja, banyak bahasa).
 +++ links
 - [Pajak penduduk untuk orang asing (Kementerian Dalam Negeri dan Komunikasi, bahasa Jepang)](https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/individual-inhabitant-tax.html)
 - [Brosur pajak penduduk dalam bahasa Inggris (Kementerian Dalam Negeri dan Komunikasi)](https://www.soumu.go.jp/main_content/000679118.pdf)
 - [Tarif pajak penduduk (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/zei/1010208/1003324.html)
-- [Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

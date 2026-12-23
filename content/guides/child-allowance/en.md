@@ -40,10 +40,10 @@ The child allowance (jidō teate) is money from Japan for people who raise child
 
 ## Where can I ask?
 1. The child allowance counter at your city or town office.
-2. The Toyama One-Stop Consultation Center for Foreign Residents (076-441-6330, weekdays, many languages) can help you talk to the city office.
+2. The Toyama Foreign Resident Support Center (076-441-6330, weekdays, many languages) can help you talk to the city office.
 3. See also our guides "[Moving procedures](/en/guides/moving-procedures/)", "[Pregnancy and birth](/en/guides/pregnancy-and-birth/)", "[Nursery and school](/en/guides/nursery-and-school/)", "[Bringing family to Japan](/en/guides/bringing-family-to-japan/)" and "[Help in your language](/en/guides/help-in-your-language/)".
 +++ links
 - [Child allowance guide (Children and Families Agency, Japanese)](https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai/)
 - [Child allowance changes from October 2024 (Children and Families Agency, Japanese)](https://www.cfa.go.jp/policies/kokoseido/jidouteate/mottoouen)
 - [The outline of the child allowance in English (Children and Families Agency, PowerPoint)](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9eb39a0d-e312-445b-acc1-d7fad22147e9/19a648de/20241128-en-02.pptx)
-- [Toyama One-Stop Consultation Center for Foreign Residents](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)

@@ -42,7 +42,7 @@ Nếu công ty không cho bạn tham gia bảo hiểm y tế, bạn tham gia B�
 ## Hỏi ở đâu tại Toyama?
 1. Phòng Bảo hiểm và Lương hưu TP. Toyama: 076-443-2064.
 2. Nếu sống ở thành phố khác, hỏi quầy NHI của thành phố đó.
-3. Tư vấn bằng tiếng của bạn: Trung tâm tư vấn một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+3. Tư vấn bằng tiếng của bạn: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 4. Khám sức khỏe và tiêm chủng: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/).
 5. Nenkin nếu từ 20 đến 59 tuổi và không vào Nenkin công ty: [Nenkin Quốc dân](/vi/guides/national-pension/).
 +++ links

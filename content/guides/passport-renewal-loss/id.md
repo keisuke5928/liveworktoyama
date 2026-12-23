@@ -50,7 +50,7 @@ Paspor diterbitkan oleh negara Anda. Kantor kota dan imigrasi Jepang tidak bisa 
 1. Paspor: kedutaan di Tokyo (tautan di bawah). Kantor kota tidak memperpanjang paspor asing.
 2. Barang hilang: kantor polisi atau koban terdekat. Daftar kantor polisi ada di situs polisi prefektur.
 3. Kartu izin tinggal: Kantor Cabang Toyama, 076-495-1580. Pertanyaan umum: 0570-013904 (hari kerja).
-4. Bantuan bahasa: Pusat Konsultasi Satu Atap, 076-441-6330, hari kerja 9.00–17.00.
+4. Bantuan bahasa: Pusat Dukungan Warga Asing, 076-441-6330, hari kerja 9.00–17.00.
 +++ links
 - [Daftar perwakilan asing di Jepang: Asia (Kementerian Luar Negeri Jepang, bahasa Jepang)](https://www.mofa.go.jp/mofaj/link/emblist/asia.html)
 - [Prosedur paspor (Kedutaan Vietnam di Jepang, bahasa Vietnam)](https://vnembassy-jp.org/vi/h%E1%BB%99-chi%E1%BA%BFu)
@@ -68,4 +68,4 @@ Paspor diterbitkan oleh negara Anda. Kantor kota dan imigrasi Jepang tidak bisa 
 - [Tanya jawab paspor baru dan hilang (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/immigration/faq/kanri_qa.html?lang=ja)
 - [Kantor Cabang Toyama, Imigrasi Nagoya (bahasa Jepang)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)
 - [Salinan juminhyo (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/koseki/1010190/1004734.html)
-- [Pusat Konsultasi Satu Atap Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

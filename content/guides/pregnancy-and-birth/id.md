@@ -46,7 +46,7 @@ Jika Anda hamil, atau bayi baru lahir, beberapa kantor perlu pemberitahuan. Bata
 1. Kehamilan dan buku: Bagian Kesehatan Anak Kota Toyama, 076-443-2248, atau Pusat Kesehatan dan Kesejahteraan.
 2. Akta kelahiran: Bagian Warga Kota Toyama, 076-443-2075.
 3. Tunjangan persalinan Asuransi Kesehatan Nasional: 076-443-2064.
-4. Bantuan bahasa: Pusat Konsultasi Satu Atap Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
+4. Bantuan bahasa: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 5. Anak sakit malam hari: #8000. Lihat [Jika sakit atau cedera](/id/guides/sick-or-hurt/).
 +++ links
 - [Saat hamil (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kosodate/ninshin/1004522.html)
@@ -59,4 +59,4 @@ Jika Anda hamil, atau bayi baru lahir, beberapa kantor perlu pemberitahuan. Bata
 - [Permohonan status izin tinggal (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/16-10.html)
 - [Tunjangan persalinan (Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan, bahasa Jepang)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan/index.html)
 - [Tunjangan persalinan, Asuransi Kesehatan Nasional (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1010201/1003850.html)
-- [Pusat Konsultasi Satu Atap Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Prefektur Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

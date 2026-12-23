@@ -49,7 +49,7 @@ Hộ chiếu do nước bạn cấp. Tòa thị chính và cục xuất nhập c
 1. Hộ chiếu: đại sứ quán ở Tokyo (link bên dưới). Tòa thị chính không gia hạn hộ chiếu nước ngoài.
 2. Đồ mất: đồn cảnh sát hoặc koban gần nhất. Danh sách đồn có trên trang cảnh sát tỉnh.
 3. Thẻ cư trú: Chi nhánh Toyama, 076-495-1580. Câu hỏi chung: 0570-013904 (ngày thường).
-4. Hỗ trợ ngôn ngữ: Trung tâm tư vấn một cửa, 076-441-6330, ngày thường 9:00–17:00.
+4. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài, 076-441-6330, ngày thường 9:00–17:00.
 +++ links
 - [Danh sách cơ quan đại diện nước ngoài tại Nhật: châu Á (Bộ Ngoại giao Nhật Bản, tiếng Nhật)](https://www.mofa.go.jp/mofaj/link/emblist/asia.html)
 - [Thủ tục hộ chiếu (Đại sứ quán Việt Nam tại Nhật Bản)](https://vnembassy-jp.org/vi/h%E1%BB%99-chi%E1%BA%BFu)
@@ -67,4 +67,4 @@ Hộ chiếu do nước bạn cấp. Tòa thị chính và cục xuất nhập c
 - [Hỏi đáp về hộ chiếu mới và hộ chiếu mất (Cục xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/immigration/faq/kanri_qa.html?lang=ja)
 - [Chi nhánh Toyama, Cục xuất nhập cảnh Nagoya (tiếng Nhật)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)
 - [Bản sao juminhyo (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/koseki/1010190/1004734.html)
-- [Trung tâm tư vấn một cửa tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

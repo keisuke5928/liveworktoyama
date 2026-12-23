@@ -21,7 +21,7 @@ Hãy bắt đầu bằng việc đăng ký địa chỉ mới. Sau đó, tìm hi
 
 ## Tôi có thể học tiếng Nhật hoặc xin hỗ trợ ở đâu?
 - **Lớp tiếng Nhật.** Tìm một lớp bạn có thể đến học, rồi hỏi đơn vị tổ chức về lịch học và chi phí. Bạn cũng có thể học trực tuyến. [Lớp tiếng Nhật và tài liệu học](/vi/guides/learning-japanese/)
-- **Hỗ trợ bằng ngôn ngữ của bạn.** Gọi Trung tâm tư vấn một cửa dành cho người nước ngoài tỉnh Toyama theo số [076-441-6330](tel:0764416330), từ thứ Hai đến thứ Sáu, 9:00–17:00, trừ ngày lễ. Hãy cho biết bạn muốn dùng ngôn ngữ nào và cần hỗ trợ việc gì. [Nơi tư vấn bằng ngôn ngữ của bạn](/vi/guides/help-in-your-language/)
+- **Hỗ trợ bằng ngôn ngữ của bạn.** Gọi Trung tâm hỗ trợ người nước ngoài tỉnh Toyama theo số [076-441-6330](tel:0764416330), từ thứ Hai đến thứ Sáu, 9:00–17:00, trừ ngày lễ. Hãy cho biết bạn muốn dùng ngôn ngữ nào và cần hỗ trợ việc gì. [Nơi tư vấn bằng ngôn ngữ của bạn](/vi/guides/help-in-your-language/)
 ## Không có ô tô thì đi lại trong thành phố Toyama thế nào?
 Trong thành phố Toyama, tàu điện nội thành (市内電車) là cách đi lại dễ nhất khi không có ô tô.
 

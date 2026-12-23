@@ -56,7 +56,7 @@ Hướng dẫn cũng xem việc tuân thủ nghĩa vụ xuất nhập cảnh, n�
 ## Hỏi ở đâu tại Toyama?
 1. Chi nhánh Toyama: 076-495-1580, ngày thường 9:00–16:00.
 2. Trung tâm thông tin: 0570-013904, ngày thường.
-3. Tư vấn bằng tiếng của bạn: Trung tâm tư vấn một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+3. Tư vấn bằng tiếng của bạn: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 4. Muốn gia đình sang sống cùng: [Đưa gia đình sang Nhật](/vi/guides/bringing-family-to-japan/).
 +++ links
 - [Đơn xin vĩnh trú (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/16-4.html)

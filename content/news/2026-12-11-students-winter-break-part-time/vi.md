@@ -28,7 +28,7 @@ image_alt: Hình minh họa giấy tờ và lịch trước dãy núi Tateyama
 
 ## Ở Toyama hỏi ở đâu?
 1. Văn phòng Toyama, Cục Xuất nhập cảnh Nagoya: tầng 1 nhà ga nội địa sân bay Toyama. Điện thoại 076-495-1580.
-2. Trung tâm tư vấn một cửa cho người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Có thể hỏi bằng nhiều ngôn ngữ.
+2. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Có thể hỏi bằng nhiều ngôn ngữ.
 3. Xem "[Dành cho du học sinh](/vi/students/)" và "[Thông tin tuyển dụng](/vi/jobs/)" ở Toyama.
 
 ## 3 từ tiếng Nhật trong bài

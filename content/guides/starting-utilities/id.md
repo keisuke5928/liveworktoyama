@@ -52,7 +52,7 @@ Listrik, gas, dan air biasanya tidak termasuk sewa. Anda sendiri yang memulai ko
 2. Hokuriku Electric: 0120-776-453.
 3. Nihonkai Gas: 0570-024-077 atau 076-442-0770.
 4. Konsultasi gas LP: 076-441-6997.
-5. Bantuan dalam bahasa Anda: Pusat Konsultasi Satu Atap, 076-441-6330, hari kerja 9.00–17.00.
+5. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing, 076-441-6330, hari kerja 9.00–17.00.
 6. Saat keluar dari rumah: [Saat keluar dari rumah](/id/guides/moving-out/).
 +++ links
 - [Mulai atau hentikan air (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/suido/1018438/1007641.html)
@@ -63,4 +63,4 @@ Listrik, gas, dan air biasanya tidak termasuk sewa. Anda sendiri yang memulai ko
 - [Loket kontak (Hokuriku Electric, bahasa Jepang)](https://www.rikuden.co.jp/tetsuzuki/toiawase.html)
 - [Mulai dan hentikan gas (Nihonkai Gas, bahasa Jepang)](https://www.ngas.co.jp/moving/procedure/)
 - [Konsultasi gas LP Prefektur Toyama (bahasa Jepang)](https://www.toyamalp.jp/consultation/)
-- [Pusat Konsultasi Satu Atap Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Pusat Dukungan Warga Asing Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

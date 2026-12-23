@@ -56,7 +56,7 @@ The guideline also looks at whether you followed immigration duties, paid taxes 
 ## Where can I ask in Toyama?
 1. Toyama Branch Office: 076-495-1580, weekdays 9:00 to 16:00.
 2. Immigration Information Center: 0570-013904, weekdays.
-3. Help in your language: Toyama One-Stop Consultation Center, 076-441-6330, weekdays 9:00 to 17:00.
+3. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 4. Family who want to live with you: [Bringing family to Japan](/en/guides/bringing-family-to-japan/).
 +++ links
 - [Permanent residence application (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/procedures/16-4.html)

@@ -40,7 +40,7 @@ description: Mua và giữ ô tô ở Toyama: đăng kiểm (shaken), bảo hi�
 2. Xe kei: Hiệp hội Đăng kiểm xe hạng nhẹ Toyama, 050-3816-1852.
 3. Thuế ô tô: 076-424-9211. Thuế xe kei TP. Toyama: 076-443-2031.
 4. Giấy chứng nhận hoặc thông báo chỗ đậu: đồn cảnh sát quản lý chỗ đậu. Số chính Cảnh sát tỉnh: 076-441-2211.
-5. Hỗ trợ ngôn ngữ: Trung tâm tư vấn một cửa tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
+5. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 +++ links
 - [Hạn giấy đăng kiểm (Bộ Đất đai, tiếng Nhật)](https://www.jidoushatouroku-portal.mlit.go.jp/jidousha/kensatoroku/about/inspect/validity-period/index.html)
 - [Bảo hiểm trách nhiệm bắt buộc (Bộ Đất đai, tiếng Nhật)](https://www.mlit.go.jp/jidosha/jibaiseki/about/overview/index.html)
@@ -53,4 +53,4 @@ description: Mua và giữ ô tô ở Toyama: đăng kiểm (shaken), bảo hi�
 - [Giờ làm việc Chi cục Vận tải Toyama (tiếng Nhật)](https://wwwtb.mlit.go.jp/hokushin/toyama/profile/profile.html)
 - [Hiệp hội Đăng kiểm xe hạng nhẹ, văn phòng Toyama](https://www.keikenkyo.or.jp/office/details.html?pdid=41)
 - [Đổi địa chỉ đăng ký xe (Bộ Đất đai, tiếng Nhật)](https://www.mlit.go.jp/jidosha/carinf/rcl/registration.html)
-- [Trung tâm tư vấn một cửa tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama](https://www.tic-toyama.or.jp/life/consultation.html)

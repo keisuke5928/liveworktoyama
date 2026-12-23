@@ -29,4 +29,4 @@ Prefektur lain: [UMR semua prefektur di Jepang](/id/guides/minimum-wage-in-japan
 +++ meaning
 1. Lihat slip gaji bulan Oktober dan November. Jika gaji per jam tidak naik, cek dengan cara di atas.
 2. Konsultasi gratis dalam bahasa Indonesia: Hotline Konsultasi Kondisi Kerja 0120-613-803 (hari kerja 17:00–22:00, akhir pekan dan hari libur 9:00–21:00; cek hari layanan di situs resmi).
-3. Pusat Konsultasi Satu Atap untuk Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9:00–17:00). Peserta magang teknis juga bisa menelepon OTIT dalam bahasa Indonesia: 0120-250-192.
+3. Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9:00–17:00). Peserta magang teknis juga bisa menelepon OTIT dalam bahasa Indonesia: 0120-250-192.

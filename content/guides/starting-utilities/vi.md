@@ -52,7 +52,7 @@ og_description: Mở điện, gas và nước sau khi vào nhà ở Toyama: gọ
 2. Hokuriku Electric: 0120-776-453.
 3. Nihonkai Gas: 0570-024-077 hoặc 076-442-0770.
 4. Tư vấn gas LP: 076-441-6997.
-5. Tư vấn bằng ngôn ngữ của bạn: Trung tâm tư vấn một cửa, 076-441-6330, ngày thường 9:00–17:00.
+5. Tư vấn bằng ngôn ngữ của bạn: Trung tâm hỗ trợ người nước ngoài, 076-441-6330, ngày thường 9:00–17:00.
 6. Khi trả phòng: [Khi trả phòng](/vi/guides/moving-out/).
 +++ links
 - [Mở hoặc khóa nước (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/suido/1018438/1007641.html)
@@ -63,4 +63,4 @@ og_description: Mở điện, gas và nước sau khi vào nhà ở Toyama: gọ
 - [Quầy liên lạc (Hokuriku Electric, tiếng Nhật)](https://www.rikuden.co.jp/tetsuzuki/toiawase.html)
 - [Mở và khóa gas (Nihonkai Gas, tiếng Nhật)](https://www.ngas.co.jp/moving/procedure/)
 - [Tư vấn gas LP tỉnh Toyama (tiếng Nhật)](https://www.toyamalp.jp/consultation/)
-- [Trung tâm tư vấn một cửa Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Trung tâm hỗ trợ người nước ngoài Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
