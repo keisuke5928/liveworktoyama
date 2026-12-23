@@ -1,0 +1,81 @@
+{
+  "name": {
+    "en": "Takaoka Seisakusho Co., Ltd.",
+    "ja": "株式会社高岡製作所"
+  },
+  "industry": "manufacturing",
+  "region": "takaoka",
+  "location": {
+    "en": "Yokkaichi, Takaoka City",
+    "easy": "たかおかし よっかいち",
+    "ja": "高岡市四日市",
+    "vi": "Yokkaichi, TP. Takaoka",
+    "id": "Yokkaichi, Kota Takaoka"
+  },
+  "founded": "1942",
+  "tagline": {
+    "en": "Makes cast-iron parts for machines and trucks, in Takaoka City.",
+    "easy": "きかいや トラックの てつの ぶひんを つくる かいしゃです（たかおかし）。",
+    "ja": "建設機械やトラックなどの鋳物部品をつくる会社（高岡市）。",
+    "vi": "Sản xuất chi tiết gang đúc cho máy móc và xe tải, tại TP. Takaoka.",
+    "id": "Membuat komponen besi cor untuk mesin dan truk, di Kota Takaoka."
+  },
+  "about": {
+    "en": "Takaoka Seisakusho was founded in 1942. It casts iron parts and finishes them with precise machining: parts for construction machines, trucks and forklifts, and also water-pipe fittings. The company's website gives 60 employees (September 2024) and ISO 9001 and 14001 certification.",
+    "easy": "1942ねんに できた かいしゃです。てつを とかして ぶひんを つくり、きかいで けずります。しゃいんは 60にんです（2024ねん9がつ）。",
+    "ja": "1942年創立。銑鉄鋳物の製造と精密機械加工の会社です。建設機械、トラック、フォークリフトの部品や、上下水道の部品を手がけています。公式サイトによると従業員は60人（2024年9月）、ISO9001・14001の認証を取得しています。",
+    "vi": "Công ty thành lập năm 1942, đúc chi tiết gang và gia công chính xác: linh kiện máy xây dựng, xe tải, xe nâng và phụ kiện đường nước. Theo trang web, công ty có 60 nhân viên (9/2024) và chứng nhận ISO 9001, 14001.",
+    "id": "Perusahaan ini berdiri tahun 1942. Mereka mengecor komponen besi dan mengerjakannya dengan mesin presisi: komponen alat berat, truk, forklift, dan sambungan pipa air. Menurut situsnya ada 60 karyawan (September 2024) dan sertifikasi ISO 9001 dan 14001."
+  },
+  "hiring": {
+    "en": "In December 2026 the company has a full-time machine operator posting at Hello Work. It says that staff of many nationalities work there, including Brazil, the Philippines, Indonesia and Vietnam. The recruitment page also lists molding, melting, finishing, inspection and quality jobs; which ones are open changes, so ask the company.",
+    "easy": "2026ねん 12がつ、ハローワークに きかいの しごとを だして います。いろいろな くにの しゃいんが いると かいて あります。ほかの しごとも あります。いま あるか、かいしゃに きいて ください。",
+    "ja": "2026年12月、ハローワークに機械加工オペレーターの正社員求人を出しています。求人票には、ブラジル、フィリピン、インドネシア、ベトナムなど、さまざまな国籍の社員が在籍しているとあります。採用ページには造型・溶解・鋳仕上げ・製品検査・品質保証の職種もあり、募集中の職種はその都度変わります。",
+    "vi": "Tháng 12/2026, công ty đăng tin tuyển nhân viên vận hành máy toàn thời gian tại Hello Work. Tin ghi có nhân viên nhiều quốc tịch như Brazil, Philippines, Indonesia, Việt Nam. Trang tuyển dụng còn có các việc làm khuôn, nấu chảy, hoàn thiện, kiểm tra và quản lý chất lượng; vị trí đang tuyển thay đổi, hãy hỏi công ty.",
+    "id": "Pada Desember 2026 perusahaan memasang lowongan operator mesin penuh waktu di Hello Work. Lowongan menyebutkan ada karyawan dari berbagai negara, antara lain Brasil, Filipina, Indonesia, dan Vietnam. Halaman rekrutmen juga memuat pekerjaan cetakan, peleburan, finishing, pemeriksaan, dan mutu; posisi yang dibuka berubah-ubah, jadi tanyakan ke perusahaan."
+  },
+  "sources": [
+    {
+      "name": {
+        "en": "Hello Work Internet Service (posting 16020-13858061)",
+        "easy": "ハローワーク（16020-13858061）",
+        "ja": "ハローワークインターネットサービス（求人番号 16020-13858061）",
+        "vi": "Hello Work Internet Service (mã 16020-13858061)",
+        "id": "Hello Work Internet Service (no. 16020-13858061)"
+      },
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013858061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+      "date": "2026-12-24"
+    },
+    {
+      "name": {
+        "en": "Company website: company profile",
+        "easy": "かいしゃの サイト（かいしゃの こと）",
+        "ja": "公式サイト「会社概要」",
+        "vi": "Trang web công ty: hồ sơ công ty",
+        "id": "Situs perusahaan: profil"
+      },
+      "url": "https://takaoka-ss.com/business-info/companyprofile/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": {
+        "en": "Company website: recruitment",
+        "easy": "かいしゃの サイト（さいよう）",
+        "ja": "公式サイト「リクルート」",
+        "vi": "Trang web công ty: tuyển dụng",
+        "id": "Situs perusahaan: rekrutmen"
+      },
+      "url": "https://takaoka-ss.com/recruitpage/",
+      "date": "2026-12-24"
+    }
+  ],
+  "checked": "2026-12-24",
+  "employees": {
+    "en": "60 (September 2024)",
+    "easy": "60にん",
+    "ja": "60人（2024年9月）",
+    "vi": "60 (9/2024)",
+    "id": "60 (September 2024)"
+  },
+  "website": "https://takaoka-ss.com/"
+}

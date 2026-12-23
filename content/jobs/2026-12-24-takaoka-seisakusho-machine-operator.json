@@ -1,0 +1,84 @@
+{
+  "status": "open",
+  "employer_id": "takaoka-seisakusho",
+  "title": {
+    "en": "Machine operator, metal parts (no experience needed)",
+    "easy": "きかいで てつの ぶひんを けずる しごと（けいけん なくても OK）",
+    "ja": "機械加工オペレーター（未経験可）",
+    "vi": "Nhân viên vận hành máy gia công kim loại (không cần kinh nghiệm)",
+    "id": "Operator mesin komponen logam (tanpa pengalaman)"
+  },
+  "employer": {
+    "en": "Takaoka Seisakusho Co., Ltd.",
+    "ja": "株式会社高岡製作所"
+  },
+  "region": "takaoka",
+  "category": "manufacturing",
+  "employment": "full_time",
+  "pay": {
+    "per": "month",
+    "min": 220000,
+    "max": 350000
+  },
+  "pay_text": {
+    "en": "¥220,000–350,000 a month, based on age, experience, licenses and skills. Extra pay: ¥1,000 per night shift, late-night pay and family allowance. Raises once a year, bonus twice a year.",
+    "easy": "1かげつ 220,000えん〜350,000えん。やきんは 1かい 1,000えん プラス。ボーナスは 1ねんに 2かい。",
+    "ja": "月給220,000〜350,000円（年齢・経験・資格・能力などで決定）。交代手当（夜勤1日1,000円）、深夜労働手当、扶養家族手当など。昇給年1回、賞与年2回",
+    "vi": "¥220.000–350.000/tháng, tùy tuổi, kinh nghiệm, chứng chỉ và năng lực. Thêm ¥1.000 mỗi ca đêm, phụ cấp làm khuya và phụ cấp gia đình. Tăng lương 1 lần/năm, thưởng 2 lần/năm.",
+    "id": "¥220.000–350.000 per bulan, tergantung usia, pengalaman, sertifikat, dan kemampuan. Tambahan ¥1.000 per giliran malam, tunjangan larut malam, dan tunjangan keluarga. Kenaikan gaji 1 kali dan bonus 2 kali setahun."
+  },
+  "hours": {
+    "en": "Day shift 8:00–17:45. Night shift 17:45–3:30 on the company's page, 18:15–4:00 in the Hello Work posting for this job. Day and night change every week. Saturdays and Sundays off, 121 days off a year.",
+    "easy": "ひる 8じ〜17じ45ふん。よる 17じ45ふん〜3じ30ぷん（ハローワークでは 18じ15ふん〜4じ）。1しゅうかんごとに ひると よるが かわります。どよう・にちようは やすみ。",
+    "ja": "日勤 8:00〜17:45。夜勤は採用ページで17:45〜3:30、この職種のハローワーク求人票で18:15〜4:00。1週間ごとに日勤と夜勤が交代。土日休み、年間休日121日",
+    "vi": "Ca ngày 8:00–17:45. Ca đêm 17:45–3:30 theo trang công ty, 18:15–4:00 theo tin Hello Work của công việc này. Đổi ca ngày/đêm mỗi tuần. Nghỉ thứ Bảy, Chủ nhật; 121 ngày nghỉ/năm.",
+    "id": "Giliran siang 8:00–17:45. Giliran malam 17:45–3:30 menurut halaman perusahaan, 18:15–4:00 menurut lowongan Hello Work untuk pekerjaan ini. Siang dan malam bergantian tiap minggu. Libur Sabtu dan Minggu, 121 hari libur per tahun."
+  },
+  "japanese": "unknown",
+  "housing": "none",
+  "foreign_welcome": {
+    "en": "The Hello Work posting says that people of many nationalities work there, including Brazil, the Philippines, Indonesia and Vietnam (section: notes on the job)",
+    "easy": "ハローワークの しごとの かみに「ブラジル、フィリピン、インドネシア、ベトナムなど、いろいろな くにの しゃいんが いる」と かいて あります",
+    "ja": "ハローワークの求人票（求人に関する特記事項）に、ブラジル、フィリピン、インドネシア、ベトナムなど、さまざまな国籍の社員が在籍しているとの記載",
+    "vi": "Tin Hello Work (mục ghi chú) cho biết có nhân viên nhiều quốc tịch, như Brazil, Philippines, Indonesia và Việt Nam",
+    "id": "Lowongan Hello Work (bagian catatan) menyebutkan ada karyawan dari berbagai negara, antara lain Brasil, Filipina, Indonesia, dan Vietnam"
+  },
+  "summary": {
+    "en": "Run computer-controlled lathes and machining centers that cut cast-iron parts to shape. Senior staff teach beginners, and you can visit the factory before you apply. A car license is a plus, not a must.",
+    "easy": "きかいを つかって、てつの ぶひんを けずります。せんぱいが おしえます。おうぼの まえに こうじょうを みる ことが できます。",
+    "ja": "鋳物製品を加工するNC旋盤・マシニングセンターのオペレーター。未経験者には先輩社員が指導。応募前の工場見学もできます。普通自動車免許は「あれば尚可」（必須ではありません）。",
+    "vi": "Vận hành máy tiện NC và trung tâm gia công để gia công chi tiết gang đúc. Nhân viên có kinh nghiệm hướng dẫn người mới; có thể tham quan nhà máy trước khi ứng tuyển. Có bằng lái ô tô thì tốt, không bắt buộc.",
+    "id": "Mengoperasikan mesin bubut NC dan machining center untuk komponen besi cor. Karyawan senior mengajari pemula, dan Anda bisa melihat pabrik sebelum melamar. SIM mobil menjadi nilai tambah, tidak wajib."
+  },
+  "students_ok": false,
+  "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013858061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
+  "source_name": {
+    "en": "Hello Work Internet Service (posting 16020-13858061)",
+    "easy": "ハローワーク（16020-13858061）",
+    "ja": "ハローワークインターネットサービス（求人番号 16020-13858061）",
+    "vi": "Hello Work Internet Service (mã 16020-13858061)",
+    "id": "Hello Work Internet Service (no. 16020-13858061)"
+  },
+  "official_url": "https://takaoka-ss.com/recruitpage/",
+  "official_name": {
+    "en": "Takaoka Seisakusho recruitment page",
+    "ja": "高岡製作所 採用情報"
+  },
+  "first_listed": "2026-12-24",
+  "checked": "2026-12-24",
+  "paid": false,
+  "points": {
+    "en": "1. Place: the factory in Yokkaichi, Takaoka City. About 10 minutes by car from Takaoka-Yabunami Station. You can commute by car (parking available).\n2. Age: 18 to 59, because the job has night work and the retirement age is 60.\n3. Paid leave: the recruitment page says 5 days when you join.\n4. Other benefits: lunch box for ¥230, a bath at the workplace, and a company trip paid by the company.\n5. How to apply: contact the company by phone or its form, then an interview and a workplace visit. Hello Work's online application needs no referral letter.",
+    "easy": "1. ばしょ：たかおかし よっかいちの こうじょう。くるまで いく ことが できます。\n2. としは 18さいから 59さいまで。\n3. はいった ときに ゆうきゅうが 5にち あります。\n4. べんとうは 230えん。おふろも あります。\n5. おうぼ：かいしゃに でんわか フォームで れんらく します。そのあと めんせつと けんがく。",
+    "ja": "1. 場所：高岡市四日市の工場。高岡やぶなみ駅から車で約10分。マイカー通勤可（駐車場あり）\n2. 年齢：18〜59歳（深夜の仕事があり、定年が60歳のため）\n3. 有給休暇：採用ページに「入社時に5日付与」と記載\n4. 福利厚生：弁当（個人負担230円）、社員浴槽、社員旅行（全額会社負担）\n5. 応募の流れ：会社に電話かフォームで連絡 → 面接・職場見学 → 採用。ハローワークのオンライン自主応募なら紹介状は不要",
+    "vi": "1. Địa điểm: nhà máy ở Yokkaichi, TP. Takaoka. Khoảng 10 phút đi ô tô từ ga Takaoka-Yabunami. Được đi làm bằng ô tô (có chỗ đỗ).\n2. Tuổi: 18–59, vì có ca đêm và tuổi nghỉ hưu là 60.\n3. Nghỉ phép có lương: trang tuyển dụng ghi 5 ngày khi vào công ty.\n4. Phúc lợi khác: cơm hộp ¥230, có phòng tắm tại công ty, du lịch công ty do công ty trả toàn bộ.\n5. Cách ứng tuyển: liên hệ công ty qua điện thoại hoặc biểu mẫu, sau đó phỏng vấn và tham quan. Ứng tuyển trực tuyến qua Hello Work không cần giấy giới thiệu.",
+    "id": "1. Lokasi: pabrik di Yokkaichi, Kota Takaoka. Sekitar 10 menit naik mobil dari Stasiun Takaoka-Yabunami. Boleh naik mobil sendiri (ada parkir).\n2. Usia: 18–59, karena ada kerja malam dan usia pensiun 60.\n3. Cuti berbayar: halaman rekrutmen menulis 5 hari saat mulai bekerja.\n4. Fasilitas lain: bekal ¥230, tempat mandi di tempat kerja, dan wisata perusahaan yang dibayar penuh.\n5. Cara melamar: hubungi perusahaan lewat telepon atau formulir, lalu wawancara dan kunjungan kerja. Lamaran online Hello Work tidak perlu surat pengantar."
+  },
+  "why": {
+    "en": "The posting itself says that staff from countries such as Brazil, the Philippines, Indonesia and Vietnam work there. Beginners are taught, and you can see the factory before you apply.",
+    "easy": "ブラジル、フィリピン、インドネシア、ベトナムなどの しゃいんが いると かいて あります。はじめてでも おしえて もらえます。おうぼの まえに こうじょうを みられます。",
+    "ja": "求人票に、ブラジル・フィリピン・インドネシア・ベトナムなどの社員が在籍していると書かれています。未経験でも先輩の指導があり、応募の前に工場を見学できます。",
+    "vi": "Tin tuyển dụng ghi rõ có nhân viên từ Brazil, Philippines, Indonesia, Việt Nam. Người mới được hướng dẫn, và có thể tham quan nhà máy trước khi ứng tuyển.",
+    "id": "Lowongannya menyebutkan ada karyawan dari Brasil, Filipina, Indonesia, dan Vietnam. Pemula diajari, dan Anda bisa melihat pabrik sebelum melamar."
+  }
+}
