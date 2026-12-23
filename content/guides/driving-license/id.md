@@ -30,7 +30,7 @@ Di Toyama, banyak pekerjaan dan keperluan sehari-hari membutuhkan mobil. Mengemu
 1. SIM Jepang punya masa berlaku. Kartu pos akan datang sebelum waktu perpanjangan. Anda tidak boleh mengemudi dengan SIM yang sudah habis.
 2. Jika alamat atau nama berubah, laporkan ke kantor polisi.
 3. Pelanggaran lalu lintas memberi poin. Jika poin terlalu banyak dalam 3 tahun, SIM bisa ditangguhkan atau dicabut.
-4. Pada musim dingin, baca juga panduan mengemudi di jalan bersalju.
+4. Pada musim dingin, baca juga panduan [mengemudi di jalan bersalju](/id/guides/driving-in-snow/).
 
 ## Bagaimana cara mengganti SIM di Toyama?
 1. Ajukan di Pusat Pendidikan Pengemudi Prefektur Toyama, 62-1 Takashima, Kota Toyama. Hanya dengan janji.

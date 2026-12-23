@@ -18,7 +18,7 @@ In January 2024, the Noto Peninsula earthquake also caused damage in Toyama. Pre
 
 ## How do I stay safe in heavy snow?
 1. Before you start your car, clear snow around the exhaust pipe. Blocked exhaust can cause carbon monoxide poisoning.
-2. If you are stuck in snow in your car, keep the exhaust clear and open a window a little.
+2. If you are stuck in snow in your car, keep the exhaust clear and open a window a little. [Who to call and the cost](/en/guides/driving-in-snow/)
 3. Do not clear snow from roofs alone. Many accidents happen every winter.
 4. To check trains, buses, roads and frozen pipes, see [Heavy snow: trains, buses, roads and frozen pipes](/en/guides/heavy-snow-trains-buses-roads/).
 

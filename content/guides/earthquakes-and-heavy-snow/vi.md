@@ -18,7 +18,7 @@ Trận động đất bán đảo Noto vào tháng 1 năm 2024 cũng gây thiệ
 
 ## Làm sao an toàn khi tuyết lớn?
 1. Trước khi nổ máy xe, gạt tuyết quanh ống xả. Ống xả bị bịt có thể gây ngộ độc khí CO.
-2. Nếu xe bị kẹt trong tuyết, giữ ống xả thông thoáng và mở hé cửa sổ.
+2. Nếu xe bị kẹt trong tuyết, giữ ống xả thông thoáng và mở hé cửa sổ. [Gọi ai và chi phí](/vi/guides/driving-in-snow/)
 3. Không dọn tuyết trên mái nhà một mình. Mỗi mùa đông có nhiều tai nạn.
 4. Để xem tàu, xe buýt, đường và ống nước đóng băng, xem [Tuyết lớn: tàu, xe buýt, đường và ống nước](/vi/guides/heavy-snow-trains-buses-roads/).
 

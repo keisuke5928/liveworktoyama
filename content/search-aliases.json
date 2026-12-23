@@ -673,32 +673,46 @@
     "en": [
       "driving in snow Toyama",
       "winter tires Japan",
-      "snow chains Toyama"
+      "snow chains Toyama",
+      "summer tires on snow fine Japan",
+      "car stuck in snow Japan",
+      "JAF English"
     ],
     "easy": [
       "ゆきみち うんてん",
       "ふゆの タイヤ",
       "チェーン くるま",
-      "スタッドレス とやま"
+      "スタッドレス とやま",
+      "ゆきで くるまが うごかない",
+      "なつの タイヤ いはん"
     ],
     "ja": [
       "雪道 運転 富山",
       "冬タイヤ",
-      "チェーン規制"
+      "チェーン規制",
+      "スタッドレス いつから 富山",
+      "ノーマルタイヤ 雪 違反",
+      "雪 車 動けない"
     ],
     "vi": [
       "lái xe đường tuyết Toyama",
       "lốp mùa đông Nhật",
       "xích xe tuyết",
       "lái xe đường tuyết",
-      "lốp mùa đông Toyama"
+      "lốp mùa đông Toyama",
+      "phạt lốp mùa hè tuyết",
+      "xe bị kẹt tuyết",
+      "JAF tiếng Việt"
     ],
     "id": [
       "mengemudi salju Toyama",
       "ban musim dingin Jepang",
       "rantai ban salju",
       "mengemudi jalan salju",
-      "ban musim dingin Toyama"
+      "ban musim dingin Toyama",
+      "denda ban musim panas salju",
+      "mobil terjebak salju",
+      "JAF bahasa Indonesia"
     ]
   },
   "driving-license": {

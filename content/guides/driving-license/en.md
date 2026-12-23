@@ -30,7 +30,7 @@ In Toyama, many jobs and daily errands need a car. Driving without a valid licen
 1. A Japanese license has an expiry date. A postcard comes before renewal time. You cannot drive with an expired license.
 2. When your address or name changes, tell the police station.
 3. Traffic violations give you penalty points. Too many points in three years can lead to suspension or cancellation of your license.
-4. In winter, read our guide on driving in snow.
+4. In winter, read our guide on [driving in snow](/en/guides/driving-in-snow/).
 
 ## How do I change my license in Toyama?
 1. Apply at the Toyama Prefectural Driver Education Center, 62-1 Takashima, Toyama City. Appointments only.
