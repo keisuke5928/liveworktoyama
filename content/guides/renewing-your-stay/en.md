@@ -10,7 +10,7 @@ og_description: Toyama immigration office at the airport: when to apply to exten
 ## Where is Toyama immigration, and where do I apply?
 1. Toyama Branch Office, Nagoya Regional Immigration Services Bureau: Toyama Airport domestic terminal building 1F, 30 Akigashima, Toyama City. Phone 076-495-1580.
 2. Hours: 9:00 to 16:00 on weekdays (closed on Saturdays, Sundays and holidays). The application window is open 9:00 to 12:00 and 13:00 to 16:00.
-3. Buses run from around Toyama Station to Toyama Airport.
+3. Buses run from around Toyama Station to Toyama Airport. Bus times and parking: [Toyama Immigration Office](/en/guides/toyama-immigration-office/).
 4. You can also apply online. Your company, school or supervising organization may apply for you if they are approved by immigration.
 
 ## How much does it cost?

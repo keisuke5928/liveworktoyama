@@ -28,7 +28,7 @@ Immigration lists Dependent status for the spouse or child of a person who stays
 1. The usual first step is a Certificate of Eligibility (COE) for Dependent status. Apply early, so the certificate is ready before entry.
 2. After the COE is issued, the family member applies for a visa at a Japanese embassy or consulate, then enters Japan.
 3. The person in Japan, or another person allowed by immigration, can submit the papers. Ask the information center who can submit for you.
-4. In Toyama, the local office is the Toyama Branch of Nagoya Regional Immigration: 1F, Toyama Airport domestic terminal, 30 Akigashima, Toyama City. Phone 076-495-1580. Weekdays 9:00 to 16:00.
+4. In Toyama, the local office is the Toyama Branch of Nagoya Regional Immigration: 1F, Toyama Airport domestic terminal, 30 Akigashima, Toyama City. Phone 076-495-1580. Weekdays 9:00 to 16:00. Bus times and parking: [Toyama Immigration Office](/en/guides/toyama-immigration-office/).
 
 ## What papers does immigration list?
 Immigration’s Dependent page lists these for a COE application. Japanese papers issued in Japan must be within 3 months of the issue date. Foreign-language papers need a Japanese translation.

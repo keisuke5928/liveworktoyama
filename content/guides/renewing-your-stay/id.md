@@ -10,7 +10,7 @@ og_description: Kapan dan di mana mengajukan perpanjangan masa tinggal di Toyama
 ## Di mana mengajukan di Toyama?
 1. Kantor Cabang Toyama, Biro Imigrasi Regional Nagoya: lantai 1 gedung terminal domestik Bandara Toyama, 30 Akigashima, Kota Toyama. Telepon 076-495-1580.
 2. Jam layanan: 09.00–16.00 hari kerja (tutup Sabtu, Minggu, hari libur). Loket pengajuan buka 09.00–12.00 dan 13.00–16.00.
-3. Ada bus dari sekitar Stasiun Toyama ke Bandara Toyama.
+3. Ada bus dari sekitar Stasiun Toyama ke Bandara Toyama. Jadwal bus dan parkir: [Kantor Imigrasi Toyama](/id/guides/toyama-immigration-office/).
 4. Anda juga bisa mengajukan secara online. Perusahaan, sekolah, atau lembaga pengawas yang disetujui imigrasi bisa mengajukan atas nama Anda.
 
 ## Berapa biayanya?

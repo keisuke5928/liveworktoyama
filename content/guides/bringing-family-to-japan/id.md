@@ -28,7 +28,7 @@ Halaman Dependent imigrasi mencantumkan suami/istri atau anak yang ditanggung ol
 1. Langkah pertama biasanya Certificate of Eligibility (COE) untuk status Dependent. Ajukan lebih awal agar siap sebelum masuk Jepang.
 2. Setelah sertifikat terbit, anggota keluarga mengajukan visa di kedutaan atau konsulat Jepang, lalu masuk Jepang.
 3. Orang di Jepang, atau orang lain yang diizinkan imigrasi, bisa menyerahkan dokumen. Tanyakan pusat informasi siapa yang boleh menyerahkan.
-4. Di Toyama: Cabang Toyama Biro Imigrasi Nagoya, lantai 1 terminal domestik Bandara Toyama, 30 Akigashima, Kota Toyama. Telepon 076-495-1580. Hari kerja 9.00–16.00.
+4. Di Toyama: Cabang Toyama Biro Imigrasi Nagoya, lantai 1 terminal domestik Bandara Toyama, 30 Akigashima, Kota Toyama. Telepon 076-495-1580. Hari kerja 9.00–16.00. Jadwal bus dan parkir: [Kantor Imigrasi Toyama](/id/guides/toyama-immigration-office/).
 
 ## Dokumen apa yang dicantumkan imigrasi?
 Halaman Dependent mencantumkan dokumen berikut untuk pengajuan COE. Surat yang diterbitkan di Jepang harus dalam 3 bulan sejak tanggal terbit. Dokumen bahasa asing perlu terjemahan bahasa Jepang.

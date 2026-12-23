@@ -1873,5 +1873,6 @@
       "apartemen murah"
     ]
   },
-  "study-in-toyama": {"en": ["Japanese language school", "study in Japan", "student visa", "university", "tuition"], "easy": ["りゅうがく", "にほんごがっこう", "だいがく"], "ja": ["日本語学校", "留学", "富山国際学院", "富山大学 留学生", "魚津 日本語学校"], "vi": ["du học", "trường tiếng Nhật", "học phí", "đại học Toyama"], "id": ["sekolah bahasa Jepang", "kuliah di Jepang", "visa pelajar", "universitas Toyama"]}
+  "study-in-toyama": {"en": ["Japanese language school", "study in Japan", "student visa", "university", "tuition"], "easy": ["りゅうがく", "にほんごがっこう", "だいがく"], "ja": ["日本語学校", "留学", "富山国際学院", "富山大学 留学生", "魚津 日本語学校"], "vi": ["du học", "trường tiếng Nhật", "học phí", "đại học Toyama"], "id": ["sekolah bahasa Jepang", "kuliah di Jepang", "visa pelajar", "universitas Toyama"]},
+  "toyama-immigration-office": {"en": ["immigration office", "Toyama immigration", "nyukan", "immigration bureau", "visa office", "airport bus"], "easy": ["にゅうかん", "とやま くうこう", "ビザの まどぐち"], "ja": ["富山入管", "入管 富山", "富山出張所", "入国管理局", "富山空港 入管", "入管 受付時間"], "vi": ["cục xuất nhập cảnh", "nyukan Toyama", "văn phòng nhập cảnh", "gia hạn visa ở đâu"], "id": ["kantor imigrasi", "imigrasi Toyama", "nyukan", "perpanjang visa di mana"]}
 }

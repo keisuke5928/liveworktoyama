@@ -37,7 +37,7 @@ Paspor diterbitkan oleh negara Anda. Kantor kota dan imigrasi Jepang tidak bisa 
 1. Simpan kartu izin tinggal. Nomor paspor tidak tercetak di kartu izin tinggal.
 2. Imigrasi menyatakan Anda bisa membawa paspor lama dan baru. Anda tidak wajib memindahkan stempel ke paspor baru.
 3. Jika ingin memindahkan stempel yang masih berlaku, bawa kedua paspor ke kantor imigrasi wilayah Anda. Jika paspor lama hilang, bawa surat kehilangan jika ada.
-4. Di Toyama: Kantor Cabang Toyama, Imigrasi Nagoya, lantai 1 terminal domestik Bandara Toyama, 30 Akigashima. Telepon 076-495-1580. Hari kerja 9.00–16.00.
+4. Di Toyama: Kantor Cabang Toyama, Imigrasi Nagoya, lantai 1 terminal domestik Bandara Toyama, 30 Akigashima. Telepon 076-495-1580. Hari kerja 9.00–16.00. Jadwal bus dan parkir: [Kantor Imigrasi Toyama](/id/guides/toyama-immigration-office/).
 
 ## Bagaimana jika kartu izin tinggal juga hilang?
 1. Ajukan kartu izin tinggal baru di imigrasi dalam 14 hari setelah Anda tahu kartu hilang.
