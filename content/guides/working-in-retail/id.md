@@ -1,7 +1,5 @@
-title: Bagaimana cara bekerja di toko atau supermarket di Jepang? Pekerjaan, visa dan bahasa Jepang
-description: Untuk orang asing yang ingin bekerja di supermarket, minimarket, atau toko obat di Jepang: isi pekerjaan, visa yang boleh bekerja (kerja paruh waktu pelajar, ritel tidak termasuk bidang Pekerja Berketerampilan Spesifik), bahasa Jepang di toko, dan lowongan toko terbaru di Toyama.
-og_title: Bagaimana cara bekerja di toko atau supermarket di Jepang?
-og_description: Kerja di supermarket, minimarket, atau toko obat di Jepang: isi pekerjaan, visa yang boleh bekerja, bahasa Jepang di toko, dan lowongan di Toyama.
+title: Kerja di supermarket dan toko di Jepang: gaji, visa, syarat
+description: Kerja di supermarket, minimarket, atau toko obat di Jepang: gaji dari lowongan yang masih buka di Toyama, visa yang boleh dipakai (tidak termasuk Tokutei Ginou), dan bahasa Jepang di toko.
 ---
 ## Ada pekerjaan apa saja?
 1. Supermarket: menata barang di rak, cek harga, kasir, memotong ikan atau sayur di belakang.

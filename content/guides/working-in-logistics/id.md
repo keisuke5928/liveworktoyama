@@ -1,7 +1,5 @@
-title: Bagaimana cara kerja di gudang atau jadi sopir truk di Jepang? Syarat dan ujian SSW
-description: Untuk orang asing yang ingin bekerja di gudang (picking, pengemasan, forklift) atau sebagai sopir truk di Jepang: ujian SSW (tokutei ginou) gudang logistik yang dibuka Oktober 2026, syarat sopir truk (SIM, JLPT N4), dan lowongan logistik terbaru di Toyama.
-og_title: Bagaimana cara bekerja di gudang atau sebagai sopir di Jepang?
-og_description: Kerja gudang atau sopir truk di Jepang untuk orang asing: jenis pekerjaan, visa, syarat bahasa Jepang, dan lowongan di Toyama.
+title: Kerja gudang dan sopir truk di Jepang: gaji, syarat, ujian SSW
+description: Kerja gudang (picking, packing, forklift) atau sopir truk di Jepang: gaji dari lowongan di Toyama, ujian Tokutei Ginou gudang yang dibuka Oktober 2026, syarat SIM dan JLPT N4.
 ---
 ## Ada pekerjaan apa saja?
 1. Gudang: mengambil barang dari rak (ピッキング), memilah, memeriksa, mengemas, memindahkan barang dengan forklift.

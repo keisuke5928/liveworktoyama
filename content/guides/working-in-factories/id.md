@@ -1,6 +1,5 @@
-title: Bagaimana bekerja di pabrik di Jepang? Pekerjaan, visa dan bahasa Jepang
-description: Informasi untuk orang asing yang ingin bekerja di pabrik di Jepang: jenis pekerjaan, Tokutei Ginou bidang manufaktur (ujian dan bahasa Jepang), kerja shift, kata-kata keselamatan, dan lowongan pabrik terbaru di Toyama.
-og_description: Informasi untuk orang asing yang ingin bekerja di pabrik di Jepang: jenis pekerjaan, Tokutei Ginou bidang manufaktur (ujian dan bahasa Jepang), kerja shift, kata-kata keselamatan.
+title: Kerja pabrik di Jepang: gaji, jenis pekerjaan, dan visa
+description: Kerja pabrik di Jepang: gaji dari lowongan di Toyama, jenis pekerjaan, ujian Tokutei Ginou bidang manufaktur, JLPT N4, shift, dan lembur.
 ---
 ## Pekerjaan apa saja di pabrik?
 1. Pengolahan mesin dan logam: memotong, press, mengelas, mengecat.
