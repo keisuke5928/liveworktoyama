@@ -63,6 +63,16 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || { [ "$(TZ=Asia/Tokyo date +%u)" = 1 ] && ! grep -q "\"generated\": \"$(TZ=Asia/Tokyo date +%F)\"" docs/metrics/links.json 2>/dev/null; }; then
             python3 tools/link_check.py --save
           fi
+      # Phone numbers against the official pages the site links to: same days as the links
+      - name: Check phone numbers
+        if: ${{ inputs.links || github.event_name == 'schedule' }}
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || { [ "$(TZ=Asia/Tokyo date +%u)" = 1 ] && ! grep -q "\"generated\": \"$(TZ=Asia/Tokyo date +%F)\"" docs/metrics/phones.json 2>/dev/null; }; then
+            command -v pdftotext >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils; }
+            python3 tools/phone_check.py --save
+          fi
       - name: Commit the summary
         run: |
           if [ -n "$(git status --porcelain docs/metrics)" ]; then

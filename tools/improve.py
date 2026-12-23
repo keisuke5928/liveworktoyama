@@ -204,6 +204,10 @@ def plan(m, log, now):
         print("これまでの結果：" + "、".join(f"{k} 良{v.count('good')}・変化なし{v.count('flat')}・悪{v.count('bad')}・不明{v.count('unknown')}" for k, v in tally.items()))
     dates = due_dates(now)
     print("\n## 2. 期限が来た案内\n" + ("\n".join("- " + r for r in dates) or "なし"))
+    links, phones = load(ROOT / "docs/metrics/links.json", {}), load(ROOT / "docs/metrics/phones.json", {})
+    broken = [f"- リンク切れ {u}（{len(v['files'])}ファイル）" for k in ("gone", "moved") for u, v in links.get(k, {}).items()]
+    broken += [f"- 公式ページで見つからない電話番号 {n}（{w[0]} など{len(w)}ファイル）" for n, w in phones.get("look", {}).items()]
+    print("\n## 2-2. リンク切れと電話番号（先に直す）\n" + ("\n".join(broken) or "なし"))
     print("\n## 3. 数字から見た候補（点数は、28日で取りこぼしているクリックの目安）")
     for score, kind, page, text in candidates(m, log, now)[:12]:
         print(f"- {score:.0f}点 [{kind}] {page} … {text}")

@@ -49,3 +49,4 @@ description: にほんで しごとを かえられるかは、ビザ（ざい�
 - [がいこくじん ぎのうじっしゅう きこう（OTIT）](https://www.otit.go.jp/)
 - [ざいりゅうしかくを かえる てつづき（にゅうかん）](https://www.moj.go.jp/isa/applications/procedures/16-2.html)
 - [アルバイトの きょか（しかくがい かつどう きょか）（にゅうかん）](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html)
+- [ぎのうじっしゅう きこう とやまの でんわ](https://www.otit.go.jp/about/office/)

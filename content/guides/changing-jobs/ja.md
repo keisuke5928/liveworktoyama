@@ -51,3 +51,4 @@ description: 日本で仕事を変えられるかは在留資格によって違�
 - [育成就労制度Q&A（出入国在留管理庁）](https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html)
 - [外国人技能実習機構（OTIT）](https://www.otit.go.jp/)
 - [資格外活動許可について（出入国在留管理庁）](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html)
+- [外国人技能実習機構 富山支所の電話と場所](https://www.otit.go.jp/about/office/)

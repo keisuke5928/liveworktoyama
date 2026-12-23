@@ -52,3 +52,4 @@ Whether you can change jobs depends on your status of residence (visa). This pag
 - [Employment for Skill Development Q&A (Immigration Services Agency)](https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html)
 - [Organization for Technical Intern Training (OTIT)](https://www.otit.go.jp/)
 - [Permission to work part-time (Immigration Services Agency)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html)
+- [OTIT offices: Toyama phone and address (Japanese)](https://www.otit.go.jp/about/office/)

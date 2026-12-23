@@ -52,3 +52,4 @@ Bạn có thể đổi việc hay không tùy theo tư cách lưu trú (visa). T
 - [Hỏi đáp về chế độ Ikusei Shuro (tiếng Nhật)](https://www.moj.go.jp/isa/applications/faq/ikusei_qa_00002.html)
 - [Cơ quan Thực tập Kỹ năng Người nước ngoài (OTIT)](https://www.otit.go.jp/)
 - [Giấy phép làm thêm ngoài tư cách lưu trú (tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00045.html)
+- [OTIT: điện thoại và địa chỉ văn phòng Toyama (tiếng Nhật)](https://www.otit.go.jp/about/office/)
