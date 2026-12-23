@@ -26,7 +26,7 @@ image_alt: Hình minh họa thị trấn Toyama và dãy núi Tateyama
 ## Khám bệnh ở đâu vào ban đêm hoặc ngày nghỉ?
 1. Trang Toyama Medical Information Guide (とやま医療情報ガイド, www.qq.pref.toyama.jp) có danh sách bệnh viện, phòng khám mở cửa ban đêm và ngày nghỉ.
 2. Ở thành phố Toyama có trung tâm khám cấp cứu ban đêm và ngày nghỉ (富山市・医師会急患センター). Xem hướng dẫn "Khi bị ốm hoặc bị thương".
-3. Mang theo thẻ bảo hiểm y tế (hoặc thẻ My Number) và tiền.
+3. Mang theo thẻ bảo hiểm My Number (hoặc giấy xác nhận bảo hiểm 資格確認書) và tiền.
 
 ## Nếu tôi không giỏi tiếng Nhật?
 1. Viết triệu chứng bằng tiếng Nhật đơn giản trước khi gọi. Ví dụ: 「ねつが あります」(Tôi bị sốt), 「おなかが いたいです」(Tôi đau bụng).

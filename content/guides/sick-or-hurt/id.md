@@ -10,7 +10,7 @@ og_description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: mema
 1. Di Jepang, orang biasanya pergi ke klinik kecil dulu. Rumah sakit besar bisa mengenakan biaya tambahan (sering beberapa ribu yen) tanpa surat rujukan.
 2. Pilih klinik yang tepat: naika (penyakit dalam, flu, demam), geka atau seikei-geka (luka, tulang), shika (gigi), jibika (THT), hifuka (kulit), fujinka (kandungan), shonika (anak).
 3. Banyak klinik tutup hari Minggu, hari libur, dan satu sore di hari kerja. Periksa jam buka dulu.
-4. Bawa kartu izin tinggal, kartu asuransi kesehatan (atau kartu My Number), dan uang tunai.
+4. Bawa kartu izin tinggal, kartu asuransi My Number (atau surat konfirmasi keanggotaan asuransi 資格確認書), dan uang tunai.
 5. Dengan asuransi kesehatan, biasanya Anda membayar 30%. Tanpa asuransi, 100%.
 
 ## Ke mana di Kota Toyama pada malam hari atau hari libur?
@@ -18,7 +18,7 @@ og_description: Apa yang harus dilakukan jika sakit atau terluka di Toyama: mema
 2. Penyakit dalam, anak, bedah: Senin–Jumat 19:00–24:00; Sabtu 14:00–24:00 (anak 19:00–24:00); Minggu dan hari libur 9:00–17:30 dan 18:30–24:00.
 3. Dokter mata, THT, dan kulit: hanya pada hari Minggu tertentu.
 4. Pendaftaran mulai 20 menit sebelum jam praktik dan berakhir 15 menit sebelum tutup. Biasanya obat hanya untuk 1 hari. Besoknya pergilah ke klinik biasa.
-5. Jika lupa kartu asuransi, Anda membayar penuh dulu.
+5. Jika lupa kartu atau surat asuransi, Anda membayar penuh dulu.
 
 ## Ke mana di Takaoka pada malam hari atau hari libur?
 1. Pusat Gawat Darurat Kota Takaoka: 7-1 Honmaru-machi, Takaoka (dekat halte trem Manyosen "Kyukan Iryo Center-mae"). Telepon 0766-25-7111 (tidak melayani konsultasi gejala).

@@ -26,7 +26,7 @@ image_alt: Ilustrasi kota di Toyama dengan pegunungan Tateyama
 ## Di mana saya bisa berobat pada malam hari atau hari libur?
 1. Situs Toyama Medical Information Guide (とやま医療情報ガイド, www.qq.pref.toyama.jp) memuat rumah sakit dan klinik yang buka malam hari dan hari libur.
 2. Di Kota Toyama ada pusat layanan gawat darurat malam dan hari libur (富山市・医師会急患センター). Lihat panduan "Saat sakit atau terluka".
-3. Bawa kartu asuransi kesehatan (atau kartu My Number) dan uang.
+3. Bawa kartu asuransi My Number (atau surat konfirmasi keanggotaan asuransi 資格確認書) dan uang.
 
 ## Bagaimana jika bahasa Jepang saya kurang?
 1. Tulis gejala dalam bahasa Jepang sederhana sebelum menelepon. Contoh: 「ねつが あります」(Saya demam), 「おなかが いたいです」(Perut saya sakit).

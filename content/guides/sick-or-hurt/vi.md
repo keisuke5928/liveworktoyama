@@ -10,7 +10,7 @@ og_description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: g�
 1. Ở Nhật, mọi người thường đến phòng khám nhỏ trước. Đến bệnh viện lớn mà không có giấy giới thiệu có thể bị tính thêm phí (thường vài nghìn yên).
 2. Chọn đúng khoa: naika (nội khoa, cảm, sốt), geka hoặc seikei-geka (chấn thương, xương), shika (nha khoa), jibika (tai mũi họng), hifuka (da liễu), fujinka (phụ khoa), shonika (nhi khoa).
 3. Nhiều phòng khám nghỉ Chủ nhật, ngày lễ và một buổi chiều trong tuần. Hãy xem giờ khám trước.
-4. Mang thẻ lưu trú, thẻ bảo hiểm y tế (hoặc thẻ My Number) và tiền mặt.
+4. Mang thẻ lưu trú, thẻ bảo hiểm My Number (hoặc giấy xác nhận bảo hiểm 資格確認書) và tiền mặt.
 5. Có bảo hiểm y tế, bạn thường trả 30% chi phí. Không có bảo hiểm thì trả 100%.
 
 ## Ban đêm và ngày nghỉ ở TP. Toyama đi đâu?
@@ -18,7 +18,7 @@ og_description: Cần làm gì khi bị ốm hoặc bị thương ở Toyama: g�
 2. Nội khoa, nhi khoa, ngoại khoa: thứ Hai đến thứ Sáu 19:00–24:00; thứ Bảy 14:00–24:00 (nhi khoa 19:00–24:00); Chủ nhật, ngày lễ 9:00–17:30 và 18:30–24:00.
 3. Mắt, tai mũi họng và da liễu: chỉ khám vào một số ngày Chủ nhật.
 4. Nhận bệnh từ 20 phút trước giờ khám và kết thúc 15 phút trước giờ đóng cửa. Thuốc thường chỉ cho 1 ngày. Ngày hôm sau hãy đến phòng khám thông thường.
-5. Nếu quên thẻ bảo hiểm, bạn phải trả toàn bộ chi phí trước.
+5. Nếu quên thẻ hoặc giấy xác nhận bảo hiểm, bạn phải trả toàn bộ chi phí trước.
 
 ## Ban đêm và ngày nghỉ ở Takaoka đi đâu?
 1. Trung tâm cấp cứu TP. Takaoka: 7-1 Honmaru-machi, Takaoka (gần trạm tàu điện Manyosen "Kyukan Iryo Center-mae"). Điện thoại 0766-25-7111 (không tư vấn bệnh).

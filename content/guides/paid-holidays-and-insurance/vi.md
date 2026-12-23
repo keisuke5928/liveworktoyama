@@ -15,9 +15,10 @@ Bạn đang có bao nhiêu ngày? [Tính ngày nghỉ phép có lương](/vi/pai
 7. Thông thường bạn có thể nghỉ phép khi muốn, với bất kỳ lý do nào. Xem thêm [Quyền lợi khi làm việc](/vi/guides/rights-at-work/).
 
 ## Bảo hiểm y tế hoạt động thế nào?
-1. Xuất trình thẻ bảo hiểm (hoặc thẻ My Number) ở bệnh viện. Bạn thường trả 30% chi phí.
-2. Nếu công ty không có bảo hiểm: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/). Khám của công ty và thành phố: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/).
-2. Nếu chi phí y tế trong một tháng quá cao, bạn có thể được hoàn lại một phần.
+1. Ở bệnh viện, hãy xuất trình thẻ My Number đã đăng ký làm thẻ bảo hiểm y tế, hoặc giấy xác nhận tư cách bảo hiểm (資格確認書, shikaku kakuninsho). Bạn thường trả 30% chi phí. Thẻ bảo hiểm y tế kiểu cũ đã hết hạn ngày 1/12/2025, không dùng được nữa.
+2. Không có thẻ My Number đã đăng ký? Cơ quan bảo hiểm gửi giấy xác nhận cho bạn miễn phí, không cần làm đơn. Nếu chưa có, hãy hỏi công ty hoặc tòa thị chính.
+3. Nếu công ty không có bảo hiểm: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/). Khám của công ty và thành phố: [Khám sức khỏe và tiêm chủng](/vi/guides/health-checkups-and-vaccines/).
+4. Nếu chi phí y tế trong một tháng quá cao, bạn có thể được hoàn lại một phần.
 
 ## Nếu bị thương khi làm việc thì sao?
 1. Nếu bị thương khi làm việc hoặc trên đường đi làm, hãy báo cho công ty ngay.
@@ -35,3 +36,4 @@ Bạn đang có bao nhiêu ngày? [Tính ngày nghỉ phép có lương](/vi/pai
 4. Tiền ăn khi nằm viện và phòng riêng không được tính.
 +++ links
 - [Sổ tay sinh hoạt và làm việc, Chương 3, 6 và 7 (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Thẻ bảo hiểm My Number và giấy xác nhận tư cách (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)](https://www.mhlw.go.jp/stf/newpage_08277.html)

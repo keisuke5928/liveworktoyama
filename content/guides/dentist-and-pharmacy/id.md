@@ -6,7 +6,7 @@ Sakit gigi atau butuh obat sering terjadi setelah kerja atau pada hari Minggu. H
 
 ## Untuk siapa, dan langkah pertama?
 1. Untuk siapa: orang di Toyama yang sakit gigi, mulut berdarah atau bengkak, atau butuh resep maupun obat tanpa resep. Langkah pertama: jika bukan darurat, cari klinik gigi terdekat dan cek jam buka. Hari Minggu, libur, Obon, atau Tahun Baru, gunakan layanan gigi hari libur di bawah.
-2. Bawa kartu izin tinggal, kartu asuransi atau kartu My Number, dan uang tunai. Banyak klinik tidak menerima kartu kredit.
+2. Bawa kartu izin tinggal, kartu asuransi My Number (atau surat konfirmasi keanggotaan asuransi 資格確認書), dan uang tunai. Banyak klinik tidak menerima kartu kredit.
 3. Dengan asuransi kesehatan, biasanya Anda membayar 30% biaya. Tanpa asuransi, 100%.
 
 ## Bagaimana mencari dokter gigi?

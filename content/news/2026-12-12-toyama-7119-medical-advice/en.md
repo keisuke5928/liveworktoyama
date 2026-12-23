@@ -26,7 +26,7 @@ image_alt: Illustration of a town in Toyama with the Tateyama mountains
 ## Where can I see a doctor at night or on a holiday?
 1. The Toyama Medical Information Guide (とやま医療情報ガイド, www.qq.pref.toyama.jp) lists hospitals and clinics open at night and on holidays.
 2. In Toyama City, there is an emergency clinic for night and holidays (富山市・医師会急患センター). Our guide on getting sick or hurt has the details.
-3. Bring your health insurance card (or My Number card) and money.
+3. Bring your My Number health insurance card (or eligibility certificate) and money.
 
 ## What if Japanese is hard for me?
 1. Write your symptoms in simple Japanese before you call. For example: 「ねつが あります」(I have a fever), 「おなかが いたいです」(My stomach hurts).

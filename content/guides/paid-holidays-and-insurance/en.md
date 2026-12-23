@@ -15,9 +15,10 @@ How many days do you have now? [Paid leave calculator](/en/paid-leave/) (free).
 7. You can usually take paid holidays when you want, for any reason. For more work rules, see [Your rights at work](/en/guides/rights-at-work/).
 
 ## How does health insurance work?
-1. Show your insurance card (or My Number card) at hospitals. You usually pay 30% of the cost.
-2. If medical costs in one month are very high, you may get part of the money back.
-3. If your company does not cover you, join National Health Insurance: [National Health Insurance](/en/guides/national-health-insurance/). Company and city checkups: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/).
+1. At the hospital, show your My Number card registered as a health insurance card, or your eligibility certificate (資格確認書, shikaku kakuninsho). You usually pay 30% of the cost. The old health insurance cards ended on December 1, 2025 and cannot be used.
+2. No registered My Number card? Your health insurance sends you the eligibility certificate free, without an application. If you do not have one, ask your company or your city office.
+3. If medical costs in one month are very high, you may get part of the money back.
+4. If your company does not cover you, join National Health Insurance: [National Health Insurance](/en/guides/national-health-insurance/). Company and city checkups: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/).
 
 ## What if I get injured at work?
 1. If you are injured at work or on your way to work, tell your company right away.
@@ -35,3 +36,4 @@ How many days do you have now? [Paid leave calculator](/en/paid-leave/) (free).
 4. Meals in hospital and private rooms are not included.
 +++ links
 - [Guidebook on Living and Working, Chapters 3, 6 and 7 (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [My Number health insurance card and eligibility certificate (Ministry of Health, Labour and Welfare, Japanese)](https://www.mhlw.go.jp/stf/newpage_08277.html)
