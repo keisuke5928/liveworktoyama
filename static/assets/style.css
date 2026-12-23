@@ -590,6 +590,7 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 .paytable th:first-child{text-align:left}
 .minwage small{display:block;font-weight:400;font-size:12px}
 .minwage tr.on{background:var(--bayf)}
+.towns td,.towns th{text-align:left;white-space:normal;vertical-align:top}.towns th[scope=row],.towns th[scope=row] small{white-space:nowrap}.towns .cellink{display:flex;align-items:flex-start;min-height:44px}
 @media(max-width:480px){.minwage{font-size:14px}.minwage th,.minwage td{padding:8px 4px}}
 .paytable.words th,.paytable.words td{text-align:left;vertical-align:top}
 .paytable.words th[scope=row]{white-space:nowrap}

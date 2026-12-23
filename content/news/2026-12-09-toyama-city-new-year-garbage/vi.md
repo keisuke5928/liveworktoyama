@@ -24,7 +24,7 @@ Tùy khu vực. Trong các lịch chúng tôi đã xem:
 
 ## Rác dọn dẹp cuối năm thì sao?
 1. Không bỏ rác vào ngày không thu gom. Hãy để ở nhà đến tháng 1.
-2. Đồ lớn (sofa, giường…) cần đăng ký riêng. Hãy hỏi tòa thị chính.
+2. Đồ lớn (sofa, giường…): ở TP. Toyama có thể để ở điểm tập kết, không cần đăng ký. [Xem bỏ vào ngày nào](/vi/guides/garbage-sorting/).
 3. Nếu bạn sống ở thành phố khác (Takaoka, Imizu, Namerikawa…), ngày sẽ khác. Hãy xem trang web của thành phố.
 
 Phòng khám, nha sĩ, tàu điện mở từ 30/12 đến 3/1: xem [Tết Dương lịch 2027 ở Toyama](/vi/news/2026-12-22-toyama-new-year-clinics-trams-post/).

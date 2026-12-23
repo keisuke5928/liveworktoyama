@@ -8,7 +8,7 @@ og_description: Những việc cần làm ở tòa thị chính sau khi chuyển
 3. Khi chuyển sang thành phố khác, báo chuyển đi ở tòa thị chính cũ và báo chuyển đến ở tòa thị chính mới. Trong cùng thành phố chỉ cần một thông báo. Điện, gas, nước, bưu điện và quầy ở Toyama: [Khi trả phòng ở Toyama](/vi/guides/moving-out/).
 4. Bạn có thể đăng ký thẻ My Number. Thẻ dùng cho thuế, bảo hiểm, khám sức khỏe và nhiều dịch vụ trực tuyến, và dùng được như thẻ bảo hiểm y tế. Nếu đã có thẻ, hãy cập nhật sau khi chuyển nhà. Xem [Thẻ My Number](/vi/guides/my-number-card/). Nếu có ô tô, cũng đổi giấy tờ xe: [Sở hữu ô tô](/vi/guides/owning-a-car/).
 5. Nếu công ty không cho bạn tham gia bảo hiểm y tế và lương hưu, hãy tham gia Bảo hiểm Y tế Quốc dân và Lương hưu Quốc dân ở tòa thị chính. Xem [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/) và [Nenkin Quốc dân](/vi/guides/national-pension/). Mở điện, gas và nước: [Mở điện, gas và nước](/vi/guides/starting-utilities/).
-6. Xin lịch thu gom rác và thông tin dành cho cư dân nước ngoài.
+6. Xin [lịch thu gom rác](/vi/guides/garbage-sorting/) và thông tin dành cho cư dân nước ngoài.
 7. Lấy bản sao phiếu cư trú (juminhyo) nếu công ty, ngân hàng hoặc cửa hàng điện thoại yêu cầu.
 8. Nếu có con, hãy đăng ký trợ cấp nuôi con ở tòa thị chính mới trong 15 ngày. Xem [hướng dẫn trợ cấp nuôi con](/vi/guides/child-allowance/). Nhà trẻ và trường: [Nhà trẻ và trường học](/vi/guides/nursery-and-school/).
 

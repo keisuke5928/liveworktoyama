@@ -25,7 +25,7 @@ It depends on your district. In the calendars we checked:
 
 ## What if I clean my room before New Year?
 1. Do not put garbage out on a day with no collection. Keep it at home until January.
-2. Big items (sofa, bed, etc.) need a separate request. Ask your city office.
+2. Big items (sofa, bed, etc.): in Toyama City you can put them at the collection point without booking. [Check which day](/en/guides/garbage-sorting/).
 3. If you live in another city (Takaoka, Imizu, Namerikawa, etc.), the days are different. Check your city's website.
 
 Clinics, dentists and trams open December 30 to January 3: see [Toyama at New Year 2026–2027](/en/news/2026-12-22-toyama-new-year-clinics-trams-post/).

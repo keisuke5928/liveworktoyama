@@ -235,7 +235,7 @@ def main():
     if a.cmd == "plan":
         return plan(m, log, now)
     if a.cmd == "record":
-        pages = [p.strip() for p in a.pages.split(",") if p.strip()]
+        pages = [p for p in re.split(r"[\s,]+", a.pages) if p]
         n = sum(1 for e in log if e["date"] == now.isoformat()) + 1
         log.append({"id": f"{now}-{n}", "date": now.isoformat(), "kind": a.kind, "title": a.title, "why": a.why, "pages": pages, "metric": a.metric,
                     "undo": a.undo, "check_from": (now + datetime.timedelta(days=CHECK_DAYS)).isoformat(), "baseline": measure(m, pages)})
