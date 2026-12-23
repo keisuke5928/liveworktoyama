@@ -5,7 +5,8 @@ Hand-made pages (guides, news, help, columns, towns ...) are all checked. The au
 pages are only sampled, because there are thousands. Runs in GitHub Actions (metrics.yml) with GA_SA_KEY.
 Google allows 2,000 checks a day; this uses about 900.
 
-Output: docs/metrics/index.json  {generated, by_section, not_indexed}
+Output: docs/metrics/index.json  {generated, sitemaps, hubs, by_section, not_indexed}
+hubs = the day Google last read our entrance pages; new pages are found from these and from the sitemaps.
 """
 import collections
 import concurrent.futures
@@ -16,6 +17,7 @@ import re
 import sys
 import threading
 import time
+import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -70,6 +72,18 @@ def inspect(path, site):
                   "canonical": x.get("googleCanonical", "")}
 
 
+def sitemaps(site):
+    """When Google last read each sitemap, and what it says about it."""
+    try:
+        r = session().get(f"https://www.googleapis.com/webmasters/v3/sites/{urllib.parse.quote(site, safe='')}/sitemaps", timeout=60)
+        if r.status_code != 200:
+            return {"error": f"{r.status_code} {r.text[:200]}"}
+        keep = ("lastSubmitted", "lastDownloaded", "isPending", "errors", "warnings", "contents")
+        return {x["path"].replace(BASE, ""): {k: x[k] for k in keep if k in x} for x in r.json().get("sitemap", [])}
+    except Exception as e:
+        return {"error": type(e).__name__}
+
+
 def main():
     if not os.environ.get("GA_SA_KEY"):
         print("GA_SA_KEY is not set; nothing to do.")
@@ -95,6 +109,8 @@ def main():
             if left[p].get("canonical") == BASE + p:
                 del left[p]["canonical"]
     out = {"generated": today.isoformat(), "note": "Google index status. Sections ending in /* are samples.",
+           "sitemaps": sitemaps(site),
+           "hubs": {p: res[p].get("crawled") for p in sorted(res) if p.count("/") <= 3 and "error" not in res[p]},
            "by_section": dict(sorted(secs.items())), "not_indexed": dict(sorted(left.items()))}
     (OUT / "index.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("checked", len(res), "indexed", sum(o["indexed"] for o in secs.values()))

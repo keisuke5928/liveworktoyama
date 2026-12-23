@@ -782,3 +782,5 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 /* Header on one line on computers in every language (2026-12-23: Vietnamese used two lines at any width) */
 @media(min-width:961px){.bar{max-width:1320px;flex-wrap:nowrap;column-gap:12px;padding-inline:max(2.5vw,16px)}.bar nav{flex-wrap:nowrap}.bar nav a{padding:0 9px;white-space:nowrap}}
 @media(min-width:961px) and (max-width:1279px){.logo small{display:none}}
+.collinks{list-style:none;margin:4px 0 14px;padding:0}
+.collinks a{display:flex;align-items:center;min-height:44px;padding:4px 0;line-height:1.5}
