@@ -1,29 +1,56 @@
-title: Thủ tục ở tòa thị chính và Cục Xuất nhập cảnh sau khi chuyển nhà
-description: Những việc cần làm ở tòa thị chính sau khi chuyển đến Toyama (đăng ký địa chỉ trong 14 ngày, My Number, bảo hiểm và lương hưu), những thay đổi phải báo cho Cục Xuất nhập cảnh, và những điều cần biết về thẻ lưu trú.
-og_description: Những việc cần làm ở tòa thị chính sau khi chuyển đến Toyama (đăng ký địa chỉ trong 14 ngày, My Number, bảo hiểm và lương hưu), những thay đổi phải báo cho Cục Xuất nhập cảnh.
+title: Chuyển nhà ở Toyama: việc cần làm trong 14 ngày và sau đó
+description: Sau khi chuyển nhà, đến tòa thị chính trong 14 ngày với thẻ cư trú. Giấy tờ cho gia đình, quầy nhận người nước ngoài, bảo hiểm, trợ cấp nuôi con (15 ngày), xe và bằng lái, xếp theo thời hạn.
 ---
-## Sau khi chuyển nhà cần làm gì ở tòa thị chính?
-1. Đăng ký địa chỉ ở tòa thị chính trong vòng 14 ngày sau khi chuyển đến. Mang theo thẻ lưu trú. Địa chỉ mới sẽ được ghi ở mặt sau thẻ.
-2. Ở TP. Toyama, quầy làm thủ tục là Phòng Công dân (Shimin-ka) tầng 1 tòa thị chính. Công ty hoặc trường có thể giúp bạn lần đầu.
-3. Khi chuyển sang thành phố khác, báo chuyển đi ở tòa thị chính cũ và báo chuyển đến ở tòa thị chính mới. Trong cùng thành phố chỉ cần một thông báo. Điện, gas, nước, bưu điện và quầy ở Toyama: [Khi trả phòng ở Toyama](/vi/guides/moving-out/).
-4. Bạn có thể đăng ký thẻ My Number. Thẻ dùng cho thuế, bảo hiểm, khám sức khỏe và nhiều dịch vụ trực tuyến, và dùng được như thẻ bảo hiểm y tế. Nếu đã có thẻ, hãy cập nhật sau khi chuyển nhà. Xem [Thẻ My Number](/vi/guides/my-number-card/). Nếu có ô tô, cũng đổi giấy tờ xe: [Sở hữu ô tô](/vi/guides/owning-a-car/).
-5. Nếu công ty không cho bạn tham gia bảo hiểm y tế và lương hưu, hãy tham gia Bảo hiểm Y tế Quốc dân và Lương hưu Quốc dân ở tòa thị chính. Xem [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/) và [Nenkin Quốc dân](/vi/guides/national-pension/). Mở điện, gas và nước: [Mở điện, gas và nước](/vi/guides/starting-utilities/).
-6. Xin [lịch thu gom rác](/vi/guides/garbage-sorting/) và thông tin dành cho cư dân nước ngoài.
-7. Lấy bản sao phiếu cư trú (juminhyo) nếu công ty, ngân hàng hoặc cửa hàng điện thoại yêu cầu.
-8. Nếu có con, hãy đăng ký trợ cấp nuôi con ở tòa thị chính mới trong 15 ngày. Xem [hướng dẫn trợ cấp nuôi con](/vi/guides/child-allowance/). Nhà trẻ và trường: [Nhà trẻ và trường học](/vi/guides/nursery-and-school/).
+Dành cho: người chuyển đến Toyama hoặc chuyển nhà trong Toyama. Việc làm trước: trong 14 ngày sau khi bắt đầu ở, mang thẻ cư trú của cả gia đình đến tòa thị chính. Không thể báo trước khi chuyển vào.
 
-## Cần báo những gì cho Cục Quản lý Xuất nhập cảnh?
-1. Khi đổi hoặc nghỉ công ty, trường học, nhiều loại visa phải báo trong vòng 14 ngày. Có thể làm trực tuyến.
-2. Thẻ lưu trú có ngày hết hạn. Thông thường có thể xin gia hạn từ khoảng 3 tháng trước khi hết hạn.
-3. Với câu hỏi về visa của riêng bạn, hãy hỏi Cục Xuất nhập cảnh hoặc gyoseishoshi.
+## Cần làm gì và trước khi nào?
+1. Trong 14 ngày: báo địa chỉ ở tòa thị chính. Nếu công ty không có bảo hiểm cho bạn, tham gia cả Bảo hiểm Y tế Quốc dân và Lương hưu Quốc dân.
+2. Trong 15 ngày: trợ cấp nuôi con (nếu có con), đăng ký xe và chỗ đỗ xe (nếu có ô tô).
+3. Trong 90 ngày: đổi địa chỉ trên thẻ My Number (nếu từ thành phố khác đến TP. Toyama).
+4. Càng sớm càng tốt: bằng lái xe, công ty, ngân hàng, điện thoại, bưu điện.
 
-## Cần biết gì về thẻ lưu trú?
-1. Người từ 16 tuổi trở lên phải luôn mang theo thẻ lưu trú.
-2. Nếu làm mất, hãy xin cấp lại tại Cục Xuất nhập cảnh trong vòng 14 ngày kể từ khi phát hiện. Mang hộ chiếu, ảnh (4 cm x 3 cm) và giấy tờ cho biết lý do mất, ví dụ giấy báo mất đồ của cảnh sát.
-3. Khi về nước hẳn, hãy trả thẻ ở sân bay. Xem thêm hướng dẫn [Khi rời Nhật Bản](/vi/guides/leaving-japan/).
+## Mang gì đến tòa thị chính? (TP. Toyama)
+1. Thẻ cư trú của tất cả người chuyển nhà. Địa chỉ mới được ghi ở mặt sau.
+2. Nếu ở cùng gia đình: giấy tờ chứng minh quan hệ, ví dụ giấy kết hôn hoặc giấy khai sinh, và bản dịch tiếng Nhật. Cần khi chủ hộ là người nước ngoài.
+3. Nếu từ thành phố khác đến: giấy chứng nhận chuyển đi (tenshutsu shōmeisho) của tòa thị chính cũ.
+4. Thẻ My Number nếu có.
 
-## Khi chuyển nhà mà đã có thẻ My Number thì sao?
-Cập nhật thẻ sau khi báo địa chỉ. Ở TP. Toyama, nếu chuyển đến từ thành phố khác, phải cập nhật trong 90 ngày kể từ giấy chuyển đến, nếu không thẻ có thể hết hiệu lực. Xem [Thẻ My Number](/vi/guides/my-number-card/).
+## Đến quầy nào?
+1. Phòng Công dân (Shimin-ka) tầng 1 tòa thị chính TP. Toyama, trung tâm dịch vụ hành chính, hoặc trung tâm khu vực loại trung tâm (chūkaku-gata chiku sentā). Các trung tâm khu vực khác và Toyama Shimin Koryukan không nhận thủ tục này của người nước ngoài.
+2. Chuyển trong cùng thành phố: chỉ một thông báo (tenkyo todoke).
+3. Từ thành phố khác: báo chuyển đi ở nơi cũ và báo chuyển đến ở nơi mới. [Trả nhà ở Toyama](/vi/guides/moving-out/)
+4. Nếu sống ở thành phố, thị trấn khác, hãy hỏi tòa thị chính nơi đó.
+
+## Có thể làm gì khác cùng lúc ở tòa thị chính?
+1. [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/) và [Nenkin Quốc dân](/vi/guides/national-pension/): nếu không có bảo hiểm và lương hưu của công ty.
+2. [Trợ cấp nuôi con](/vi/guides/child-allowance/): xin trong 15 ngày tính từ ngày hôm sau ngày chuyển nhà. Nộp muộn có thể mất một phần tiền.
+3. [Nhà trẻ và trường học](/vi/guides/nursery-and-school/): thủ tục chuyển trường.
+4. [Thẻ My Number](/vi/guides/my-number-card/): đổi địa chỉ nếu đã có thẻ. Cần mã PIN. Cũng có thể gộp với thẻ cư trú thành một thẻ.
+5. Bản sao phiếu cư trú (jūminhyō): công ty, ngân hàng hoặc cửa hàng điện thoại có thể yêu cầu.
+6. [Lịch thu gom rác](/vi/guides/garbage-sorting/): ngày đổ rác khác nhau tùy khu vực.
+
+## Bằng lái xe và ô tô thì sao?
+1. Bằng lái: đổi địa chỉ ở đồn cảnh sát, trung tâm đào tạo lái xe tỉnh Toyama hoặc trung tâm gia hạn bằng lái Takaoka. Mang bằng lái và thẻ cư trú.
+2. Giờ nhận ở đồn cảnh sát: thứ Hai đến thứ Sáu, 9:00–12:00 và 13:00–16:00. Nghỉ ngày lễ và từ 29/12 đến 3/1.
+3. Ô tô: đổi địa chỉ đăng ký trong 15 ngày. Thủ tục này riêng với tòa thị chính. [Sở hữu ô tô](/vi/guides/owning-a-car/)
+
+## Còn việc gì cho nhà mới?
+1. [Mở điện, gas và nước](/vi/guides/starting-utilities/)
+2. Báo địa chỉ mới cho công ty.
+3. Báo địa chỉ mới cho ngân hàng và công ty điện thoại.
+4. Báo chuyển nhà ở bưu điện. Thư gửi đến địa chỉ cũ sẽ được chuyển đến nhà mới trong 1 năm.
+
+## Có phải báo Cục Xuất nhập cảnh không?
+1. Nếu chỉ chuyển nhà thì không. Báo ở tòa thị chính là đủ.
+2. Nếu đổi hoặc nghỉ công ty, trường học: nhiều loại visa phải báo trong 14 ngày. Có thể làm trực tuyến.
+3. Gia hạn lưu trú: thường nộp được từ khoảng 3 tháng trước khi hết hạn. [Gia hạn lưu trú](/vi/guides/renewing-your-stay/)
+
+## Cần biết gì về thẻ cư trú?
+1. Người từ 16 tuổi trở lên phải luôn mang theo.
+2. Nếu làm mất: báo cảnh sát, rồi xin thẻ mới ở Cục Xuất nhập cảnh trong 14 ngày kể từ khi phát hiện. Mang hộ chiếu và ảnh (4 cm x 3 cm).
+3. Khi rời Nhật hẳn: trả thẻ ở sân bay. [Khi rời Nhật Bản](/vi/guides/leaving-japan/)
 +++ links
-- [Sổ tay sinh hoạt và làm việc ở Nhật Bản (phần thủ tục ở tòa thị chính)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Thay đổi địa chỉ: chuyển đến, chuyển trong thành phố, chuyển đi (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
+- [Đổi thông tin trên bằng lái xe (Cảnh sát tỉnh Toyama, tiếng Nhật)](https://police.pref.toyama.jp/6117/untenmenkyo/menkyoshou/kj00011301.html)
+- [Sổ tay sinh hoạt và làm việc ở Nhật Bản (Cục Quản lý xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Trung tâm hỗ trợ người nước ngoài tỉnh Toyama (hỗ trợ thủ tục)](https://www.tic-toyama.or.jp/life/consultation.html)

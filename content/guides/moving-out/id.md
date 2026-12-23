@@ -11,7 +11,7 @@ Saat meninggalkan kamar di Toyama, kantor kota, perusahaan utilitas, dan kantor 
 ## Apa yang harus dikatakan kepada pemilik?
 1. Beri tahu pemilik atau agen secara tertulis sebelum pindah. Kontrak menyebutkan berapa bulan sebelumnya. Lihat [Menyewa apartemen](/id/guides/renting-an-apartment/).
 2. Jangan tinggalkan apa pun di kamar, termasuk sampah. Kembalikan semua kunci. Barang besar: lihat [cara membuangnya](/id/guides/garbage-sorting/).
-3. Jika kamar kotor atau rusak, biayanya bisa dipotong dari uang jaminan.
+3. Jika kamar kotor atau rusak, biayanya bisa dipotong dari uang jaminan. Keausan normal tidak perlu dibayar. [Yang harus dan tidak harus dibayar](/id/guides/renting-an-apartment/)
 
 ## Bagaimana mengajukan pemberitahuan pindah keluar di Kota Toyama?
 1. Ajukan pemberitahuan pindah keluar (tenshutsu todoke) saat meninggalkan Kota Toyama ke kota lain atau ke luar negeri.

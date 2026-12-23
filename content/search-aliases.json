@@ -852,11 +852,11 @@
     ]
   },
   "renting-an-apartment": {
-    "en": ["rent apartment Toyama foreigner", "guarantor rent Japan", "shikikin reikin", "apartment", "rent a room"],
-    "easy": ["へやを かりる とやま", "ほしょうにん", "しききん れいきん", "へや かりる とやま", "アパート", "いえを かりる"],
-    "ja": ["部屋を借りる 富山 外国人", "保証人 賃貸", "敷金 礼金", "アパート", "部屋を借りる"],
-    "vi": ["thuê nhà Toyama", "người bảo lãnh thuê nhà", "tiền cọc shikikin", "tiền cọc tiền lễ", "thuê nhà", "thuê phòng"],
-    "id": ["sewa rumah Toyama", "penjamin sewa", "deposit shikikin", "deposit uang kunci", "sewa apartemen", "sewa kamar"]
+    "en": ["rent apartment Toyama foreigner", "guarantor rent Japan", "shikikin reikin", "apartment", "rent a room", "deposit not returned", "key money", "initial cost apartment", "moving out cost"],
+    "easy": ["へやを かりる とやま", "ほしょうにん", "しききん れいきん", "へや かりる とやま", "アパート", "いえを かりる", "しききん もどらない"],
+    "ja": ["部屋を借りる 富山 外国人", "保証人 賃貸", "敷金 礼金", "アパート", "部屋を借りる", "初期費用", "敷金 戻らない", "原状回復", "仲介手数料"],
+    "vi": ["thuê nhà Toyama", "người bảo lãnh thuê nhà", "tiền cọc shikikin", "tiền cọc tiền lễ", "thuê nhà", "thuê phòng", "tiền cọc không trả lại", "chi phí ban đầu thuê nhà", "phí môi giới"],
+    "id": ["sewa rumah Toyama", "penjamin sewa", "deposit shikikin", "deposit uang kunci", "sewa apartemen", "sewa kamar", "deposit tidak kembali", "biaya awal sewa", "komisi agen"]
   },
   "resident-tax": {
     "en": [
