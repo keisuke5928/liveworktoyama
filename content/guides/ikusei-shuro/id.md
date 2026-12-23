@@ -42,7 +42,7 @@ Setiap bidang menentukan berapa lama Anda harus bekerja di perusahaan yang sama.
 ## Bertanya ke mana?
 1. Telepon konsultasi OTIT dalam bahasa Anda (gratis): Indonesia 0120-250-192 (Selasa, Kamis, Sabtu), Vietnam 0120-250-168 (Senin–Sabtu), Inggris 0120-250-147 (Selasa, Kamis, Sabtu)
 2. Jam: hari kerja 11.00–19.00, Sabtu dan Minggu 9.00–17.00
-3. Kantor OTIT Toyama: 0120-163-423 (hari kerja 9.00–17.00)
+3. Kantor OTIT Toyama: 076-471-8564 (hari kerja 9.00–17.00)
 4. Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja, banyak bahasa)
 +++ links
 - [Sistem Ikusei Shuro (Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan, bahasa Jepang)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/global_cooperation/index_00029.html)

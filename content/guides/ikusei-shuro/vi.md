@@ -42,7 +42,7 @@ Mỗi ngành quy định thời gian phải làm ở cùng một công ty.
 ## Hỏi ở đâu?
 1. Điện thoại tư vấn bằng tiếng mẹ đẻ của OTIT (miễn phí): tiếng Việt 0120-250-168 (thứ Hai–thứ Bảy), tiếng Indonesia 0120-250-192 (thứ Ba, Năm, Bảy), tiếng Anh 0120-250-147 (thứ Ba, Năm, Bảy)
 2. Giờ nhận: ngày thường 11:00–19:00, thứ Bảy và Chủ nhật 9:00–17:00
-3. Văn phòng OTIT Toyama: 0120-163-423 (ngày thường 9:00–17:00)
+3. Văn phòng OTIT Toyama: 076-471-8564 (ngày thường 9:00–17:00)
 4. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường, có tiếng Việt)
 +++ links
 - [Chế độ Ikusei Shuro (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/global_cooperation/index_00029.html)

@@ -25,7 +25,7 @@ Nếu bị nợ lương, đột ngột bị cho thôi việc hoặc phải làm 
 
 1. **Đường dây miễn phí buổi tối và cuối tuần.** Ngày thường 17:00–22:00, thứ Bảy, Chủ nhật và ngày lễ 9:00–21:00. Tiếng Việt [0120-531-406](tel:0120531406) vào thứ Ba, thứ Tư, thứ Sáu, thứ Bảy và Chủ nhật. Tiếng Anh [0120-531-401](tel:0120531401) hằng ngày. Tiếng Indonesia [0120-613-803](tel:0120613803) vào thứ Năm và Chủ nhật.
 2. **Đường dây ban ngày cho lao động nước ngoài, có tính cước.** Tiếng Việt [0570-001-706](tel:0570001706) và tiếng Anh [0570-001-701](tel:0570001701), thứ Hai đến thứ Sáu, 10:00–15:00 (nghỉ 12:00–13:00). Theo thông báo của Bộ, đường dây tiếng Indonesia ban ngày đang tạm ngừng.
-3. Xem đường dẫn của Bộ ở cuối trang để biết số theo ngôn ngữ và lịch nghỉ cuối năm, đầu năm. Bạn cũng có thể liên hệ Văn phòng Thanh tra Tiêu chuẩn Lao động phụ trách nơi làm việc.
+3. Cả hai đường dây trên nghỉ từ 29/12 đến 3/1. Số của các ngôn ngữ khác: xem đường dẫn của Bộ ở cuối trang. Bạn cũng có thể liên hệ Văn phòng Thanh tra Tiêu chuẩn Lao động phụ trách nơi làm việc.
 
 ## Nên chuẩn bị gì và có thể nói gì bằng tiếng Nhật?
 - Với thư từ cơ quan hành chính, hãy chuẩn bị sẵn thư và ghi lại tên cơ quan gửi, nội dung, hạn trả lời nếu tìm thấy.

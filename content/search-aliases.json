@@ -322,11 +322,11 @@
     "id": ["kirim uang ke Indonesia", "transfer uang dari Jepang", "bank bawah tanah", "kirim uang ke kampung", "kirim uang ke rumah"]
   },
   "my-number-card": {
-    "en": ["My Number Card renewal Japan", "My Number Card visa extension", "convenience store juminhyo", "My Number Card expiry foreigner", "lost My Number Card", "mynumber", "my number"],
-    "easy": ["マイナンバーカード こうしん", "ビザが のびた カード", "コンビニ じゅうみんひょう", "マイナンバーカード なくした", "マイナンバー コンビニ", "カード なくした", "マイナンバー"],
-    "ja": ["マイナンバーカード 更新 外国人", "在留期間 マイナンバーカード", "コンビニ交付 富山市", "マイナンバーカード 紛失", "マイナンバー"],
-    "vi": ["gia hạn thẻ My Number", "thẻ My Number hết hạn visa", "in giấy cư trú konbini", "mất thẻ My Number", "thẻ My Number cửa hàng tiện lợi", "my number", "thẻ my number"],
-    "id": ["perpanjang kartu My Number", "kartu My Number habis visa", "cetak surat penduduk minimarket", "kartu My Number hilang", "kartu My Number minimarket", "my number", "kartu my number"]
+    "en": ["My Number Card renewal Japan", "My Number Card visa extension", "convenience store juminhyo", "My Number Card expiry foreigner", "lost My Number Card", "mynumber", "my number", "combined residence card", "tokutei zairyu card"],
+    "easy": ["マイナンバーカード こうしん", "ビザが のびた カード", "コンビニ じゅうみんひょう", "マイナンバーカード なくした", "マイナンバー コンビニ", "カード なくした", "マイナンバー", "カード 1まい"],
+    "ja": ["マイナンバーカード 更新 外国人", "在留期間 マイナンバーカード", "コンビニ交付 富山市", "マイナンバーカード 紛失", "マイナンバー", "特定在留カード", "在留カード 一体化"],
+    "vi": ["gia hạn thẻ My Number", "thẻ My Number hết hạn visa", "in giấy cư trú konbini", "mất thẻ My Number", "thẻ My Number cửa hàng tiện lợi", "my number", "thẻ my number", "gộp thẻ lưu trú"],
+    "id": ["perpanjang kartu My Number", "kartu My Number habis visa", "cetak surat penduduk minimarket", "kartu My Number hilang", "kartu My Number minimarket", "my number", "kartu my number", "gabung kartu izin tinggal"]
   },
   "national-health-insurance": {
     "en": ["National Health Insurance Japan", "kokuho foreigner", "join health insurance Toyama", "NHI premium Japan", "health insurance after quitting job", "insurance", "health insurance card"],

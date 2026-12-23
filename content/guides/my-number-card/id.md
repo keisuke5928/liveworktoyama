@@ -22,6 +22,14 @@ Kartu My Number tidak wajib, tetapi dipakai sebagai identitas berfoto, kartu asu
 3. Jika tidak memperbarui sebelum tanggal habis yang tercetak, kartu tidak berlaku dan Anda harus mengajukan penerbitan ulang.
 4. Kota lain punya loket sendiri. Tanyakan ke balai kota itu. Bawa kartu izin tinggal baru jika kota memintanya.
 
+## Bisakah kartu izin tinggal dan Kartu My Number digabung?
+1. Bisa: sejak 14 Juni 2026 Anda bisa memilih satu kartu gabungan (tokutei zairyu card). Tidak wajib, dua kartu tetap boleh.
+2. Kelebihannya: setelah imigrasi memperpanjang masa tinggal dan memberi kartu ini, Anda tidak perlu ke balai kota untuk memperbarui Kartu My Number.
+3. Tempat mengajukan: loket imigrasi, bersamaan dengan perpanjangan atau perubahan status. Atau balai kota, bersamaan dengan laporan seperti pindah dari kota lain. Jika hanya ingin menukar kartu, datanglah ke imigrasi. Lewat pengajuan online tidak bisa.
+4. Waktu dan biaya: sekitar 10 hari sampai 2 minggu lebih lama daripada kartu izin tinggal biasa. Kartu pertama pada prinsipnya gratis.
+5. Perhatikan: ajukan lagi setiap kali memperpanjang masa tinggal. Jika tidak, Anda mendapat kartu biasa. Sertifikat elektronik di kartu lama berhenti sekitar 1 minggu sebelum kartu baru diterima, jadi mungkin ada hari ketika kartu tidak bisa dipakai sebagai kartu asuransi kesehatan.
+6. Jika SIM Anda ada di Kartu My Number: data SIM tidak pindah ke kartu baru. Data harus direkam lagi di pusat SIM (ada biaya).
+
 ## Bagaimana jika pindah rumah?
 1. Ajukan dulu pemberitahuan pindah masuk atau pindah alamat di balai kota. Lihat [Prosedur pindah](/id/guides/moving-procedures/).
 2. Kota Toyama: jika pindah masuk dari kota lain, ajukan pemberitahuan pindah masuk dalam 14 hari sejak pindah masuk dan dalam 30 hari sejak tanggal rencana pindah keluar. Lalu perbarui Kartu My Number dalam 90 hari sejak pemberitahuan pindah masuk. Jika lewat, kartu tidak berlaku.
@@ -55,6 +63,7 @@ Kartu My Number tidak wajib, tetapi dipakai sebagai identitas berfoto, kartu asu
 3. Kota lain: tanyakan loket My Number kota itu.
 4. Bantuan bahasa: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 +++ links
+- [Kartu gabungan (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/tokutei.html)
 - [Kartu My Number (Kementerian Dalam Negeri, bahasa Jepang)](https://www.soumu.go.jp/kojinbango_card/03.html)
 - [Ubah masa kartu setelah perpanjangan masa tinggal (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1013115.html)
 - [Apakah Kartu My Number punya masa berlaku? (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/faq/1008437/1012686/1013444.html)

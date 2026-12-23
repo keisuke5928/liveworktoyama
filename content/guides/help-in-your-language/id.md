@@ -25,7 +25,7 @@ Jika gaji belum dibayar, Anda diberhentikan mendadak, atau jam kerja terlalu pan
 
 1. **Hotline gratis pada malam hari dan akhir pekan.** Hari kerja pukul 17:00–22:00, Sabtu, Minggu, dan hari libur pukul 9:00–21:00. Bahasa Indonesia [0120-613-803](tel:0120613803) pada Kamis dan Minggu. Bahasa Inggris [0120-531-401](tel:0120531401) setiap hari. Bahasa Vietnam [0120-531-406](tel:0120531406) pada Selasa, Rabu, Jumat, Sabtu, dan Minggu.
 2. **Telepon siang hari untuk pekerja asing, dengan biaya panggilan.** Bahasa Inggris [0570-001-701](tel:0570001701) dan bahasa Vietnam [0570-001-706](tel:0570001706), Senin–Jumat pukul 10:00–15:00, kecuali pukul 12:00–13:00. Menurut pengumuman kementerian, layanan bahasa Indonesia pada siang hari sedang dihentikan sementara.
-3. Lihat tautan kementerian di akhir halaman untuk bahasa lain dan jadwal libur akhir tahun. Anda juga dapat menghubungi Kantor Pengawas Standar Ketenagakerjaan yang menangani lokasi tempat kerja Anda.
+3. Kedua nomor di atas libur 29 Desember–3 Januari. Untuk bahasa lain, lihat tautan kementerian di akhir halaman. Anda juga dapat menghubungi Kantor Pengawas Standar Ketenagakerjaan yang menangani lokasi tempat kerja Anda.
 
 ## Apa yang perlu saya siapkan, dan apa yang bisa saya katakan dalam bahasa Jepang?
 - Jika menerima surat dari kantor pemerintah, siapkan suratnya. Catat pengirim, isi pokok, dan batas waktu balasan jika tertera.

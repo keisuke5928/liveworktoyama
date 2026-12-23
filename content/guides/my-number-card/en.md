@@ -22,6 +22,14 @@ A My Number Card is optional, but it is used as photo ID, as a health insurance 
 3. If you do not update the card before the printed expiry, the card expires and you must apply for reissue.
 4. Other cities have their own counters. Ask that city office. Bring the new residence card when the city asks for it.
 
+## Can I combine my residence card and My Number Card?
+1. Yes: since June 14, 2026 you can choose one combined card (tokutei zairyu card). It is not required. You can keep two cards.
+2. Good point: after immigration extends your stay and gives you this card, you do not need to go to the city office to update your My Number Card.
+3. Where to ask: the immigration office window, together with an extension or change of status. Or the city office, together with a notice such as moving in from another city. To only swap your card, go to immigration. You cannot get it with an online application.
+4. Time and cost: it takes about 10 days to 2 weeks longer than a normal residence card. The first one is free as a rule.
+5. Be careful: ask for it again each time you extend your stay, or you will get a normal residence card. The digital certificates on your current card stop about 1 week before you receive the new card, so you may not be able to use it as your health insurance card for some days.
+6. If your driver's license is on your My Number Card: the license data does not move to the new card. Have it recorded again at the driver's license center (there is a fee).
+
 ## What if I move house?
 1. First file the moving-in or moving notice at the city office. See [Moving procedures](/en/guides/moving-procedures/).
 2. Toyama City: if you move in from another city, file the moving-in notice within 14 days of moving in and within 30 days of the planned moving-out date. Then update the My Number Card within 90 days of the moving-in notice. If you miss these periods, the card expires.
@@ -55,6 +63,7 @@ A My Number Card is optional, but it is used as photo ID, as a health insurance 
 3. Other cities: ask that city's My Number counter.
 4. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 +++ links
+- [Combined card, with a leaflet in English (Immigration Services Agency)](https://www.moj.go.jp/isa/tokutei.html)
 - [My Number Card (Ministry of Internal Affairs and Communications, Japanese)](https://www.soumu.go.jp/kojinbango_card/03.html)
 - [Changing the card period after a period-of-stay extension (Toyama City, Japanese)](https://www.city.toyama.lg.jp/kurashi/koseki/1010193/1013115.html)
 - [Does a My Number Card have an expiry date? (Toyama City, Japanese)](https://www.city.toyama.lg.jp/faq/1008437/1012686/1013444.html)

@@ -23,7 +23,7 @@ Bisa atau tidaknya pindah kerja tergantung status tinggal (visa) Anda. Halaman i
 3. Jangan kabur dari tempat kerja. Bekerja di tempat lain melanggar hukum dan Anda bisa dideportasi.
 4. Telepon konsultasi OTIT dalam bahasa Indonesia (gratis): 0120-250-192, setiap Selasa, Kamis, dan Sabtu.
 5. Jam: hari kerja 11:00–19:00, Sabtu dan Minggu 9:00–17:00.
-6. Kantor OTIT Toyama: 0120-163-423, hari kerja 9:00–17:00 (bahasa Jepang).
+6. Kantor OTIT Toyama: 076-471-8564, hari kerja 9:00–17:00 (bahasa Jepang).
 
 ## Apa yang berubah mulai April 2027?
 1. Mulai 1 April 2027, program magang teknis diganti dengan sistem baru "Ikusei Shuro" (Pekerjaan untuk Pengembangan Keterampilan).
