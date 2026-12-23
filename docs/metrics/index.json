@@ -1,0 +1,1115 @@
+{
+ "generated": "2026-12-23",
+ "note": "Google index status. Sections ending in /* are samples.",
+ "by_section": {
+  "/": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/about": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/business": {
+   "checked": 2,
+   "indexed": 2,
+   "states": {
+    "Submitted and indexed": 2
+   }
+  },
+  "/business/column": {
+   "checked": 14,
+   "indexed": 3,
+   "states": {
+    "URL is unknown to Google": 10,
+    "Submitted and indexed": 3,
+    "Discovered - currently not indexed": 1
+   }
+  },
+  "/easy": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/easy/employers": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/easy/employers/*": {
+   "checked": 20,
+   "indexed": 19,
+   "states": {
+    "Submitted and indexed": 19,
+    "URL is unknown to Google": 1
+   }
+  },
+  "/easy/guides": {
+   "checked": 60,
+   "indexed": 33,
+   "states": {
+    "Submitted and indexed": 33,
+    "URL is unknown to Google": 27
+   }
+  },
+  "/easy/help": {
+   "checked": 8,
+   "indexed": 8,
+   "states": {
+    "Submitted and indexed": 8
+   }
+  },
+  "/easy/jobs": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/easy/jobs/*": {
+   "checked": 20,
+   "indexed": 19,
+   "states": {
+    "Discovered - currently not indexed": 1,
+    "Submitted and indexed": 19
+   }
+  },
+  "/easy/news": {
+   "checked": 39,
+   "indexed": 26,
+   "states": {
+    "Submitted and indexed": 26,
+    "URL is unknown to Google": 3,
+    "Discovered - currently not indexed": 10
+   }
+  },
+  "/easy/search": {
+   "checked": 1,
+   "indexed": 0,
+   "states": {
+    "Discovered - currently not indexed": 1
+   }
+  },
+  "/easy/students": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/easy/take-home-pay": {
+   "checked": 1,
+   "indexed": 0,
+   "states": {
+    "URL is unknown to Google": 1
+   }
+  },
+  "/easy/towns": {
+   "checked": 15,
+   "indexed": 15,
+   "states": {
+    "Submitted and indexed": 15
+   }
+  },
+  "/en": {
+   "checked": 1,
+   "indexed": 0,
+   "states": {
+    "Duplicate, Google chose different canonical than user": 1
+   }
+  },
+  "/en/employers": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/en/employers/*": {
+   "checked": 20,
+   "indexed": 16,
+   "states": {
+    "Submitted and indexed": 16,
+    "URL is unknown to Google": 1,
+    "Crawled - currently not indexed": 1,
+    "Discovered - currently not indexed": 2
+   }
+  },
+  "/en/guides": {
+   "checked": 60,
+   "indexed": 33,
+   "states": {
+    "Submitted and indexed": 33,
+    "URL is unknown to Google": 20,
+    "Discovered - currently not indexed": 7
+   }
+  },
+  "/en/help": {
+   "checked": 8,
+   "indexed": 8,
+   "states": {
+    "Submitted and indexed": 8
+   }
+  },
+  "/en/jobs": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/en/jobs/*": {
+   "checked": 20,
+   "indexed": 20,
+   "states": {
+    "Submitted and indexed": 20
+   }
+  },
+  "/en/news": {
+   "checked": 39,
+   "indexed": 31,
+   "states": {
+    "Submitted and indexed": 31,
+    "URL is unknown to Google": 3,
+    "Crawled - currently not indexed": 1,
+    "Discovered - currently not indexed": 4
+   }
+  },
+  "/en/search": {
+   "checked": 1,
+   "indexed": 0,
+   "states": {
+    "Discovered - currently not indexed": 1
+   }
+  },
+  "/en/students": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/en/take-home-pay": {
+   "checked": 1,
+   "indexed": 0,
+   "states": {
+    "URL is unknown to Google": 1
+   }
+  },
+  "/en/towns": {
+   "checked": 15,
+   "indexed": 15,
+   "states": {
+    "Submitted and indexed": 15
+   }
+  },
+  "/id": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/id/employers": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/id/employers/*": {
+   "checked": 20,
+   "indexed": 18,
+   "states": {
+    "Submitted and indexed": 18,
+    "URL is unknown to Google": 2
+   }
+  },
+  "/id/guides": {
+   "checked": 60,
+   "indexed": 33,
+   "states": {
+    "Submitted and indexed": 33,
+    "URL is unknown to Google": 27
+   }
+  },
+  "/id/help": {
+   "checked": 8,
+   "indexed": 8,
+   "states": {
+    "Submitted and indexed": 8
+   }
+  },
+  "/id/jobs": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/id/jobs/*": {
+   "checked": 20,
+   "indexed": 17,
+   "states": {
+    "Discovered - currently not indexed": 3,
+    "Submitted and indexed": 17
+   }
+  },
+  "/id/news": {
+   "checked": 39,
+   "indexed": 36,
+   "states": {
+    "Submitted and indexed": 36,
+    "URL is unknown to Google": 3
+   }
+  },
+  "/id/search": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/id/students": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/id/take-home-pay": {
+   "checked": 1,
+   "indexed": 0,
+   "states": {
+    "URL is unknown to Google": 1
+   }
+  },
+  "/id/towns": {
+   "checked": 15,
+   "indexed": 15,
+   "states": {
+    "Submitted and indexed": 15
+   }
+  },
+  "/ja": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/ja/employers": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/ja/employers/*": {
+   "checked": 20,
+   "indexed": 19,
+   "states": {
+    "Submitted and indexed": 19,
+    "Discovered - currently not indexed": 1
+   }
+  },
+  "/ja/guides": {
+   "checked": 60,
+   "indexed": 33,
+   "states": {
+    "Submitted and indexed": 33,
+    "URL is unknown to Google": 27
+   }
+  },
+  "/ja/help": {
+   "checked": 8,
+   "indexed": 8,
+   "states": {
+    "Submitted and indexed": 8
+   }
+  },
+  "/ja/jobs": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/ja/jobs/*": {
+   "checked": 20,
+   "indexed": 20,
+   "states": {
+    "Submitted and indexed": 20
+   }
+  },
+  "/ja/news": {
+   "checked": 39,
+   "indexed": 35,
+   "states": {
+    "Submitted and indexed": 35,
+    "URL is unknown to Google": 3,
+    "Discovered - currently not indexed": 1
+   }
+  },
+  "/ja/search": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/ja/students": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/ja/take-home-pay": {
+   "checked": 1,
+   "indexed": 0,
+   "states": {
+    "URL is unknown to Google": 1
+   }
+  },
+  "/ja/towns": {
+   "checked": 15,
+   "indexed": 15,
+   "states": {
+    "Submitted and indexed": 15
+   }
+  },
+  "/my": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/partners": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/poster": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/vi": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/vi/employers": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/vi/employers/*": {
+   "checked": 20,
+   "indexed": 18,
+   "states": {
+    "Submitted and indexed": 18,
+    "URL is unknown to Google": 2
+   }
+  },
+  "/vi/guides": {
+   "checked": 60,
+   "indexed": 33,
+   "states": {
+    "Submitted and indexed": 33,
+    "URL is unknown to Google": 27
+   }
+  },
+  "/vi/help": {
+   "checked": 8,
+   "indexed": 8,
+   "states": {
+    "Submitted and indexed": 8
+   }
+  },
+  "/vi/jobs": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/vi/jobs/*": {
+   "checked": 20,
+   "indexed": 19,
+   "states": {
+    "Discovered - currently not indexed": 1,
+    "Submitted and indexed": 19
+   }
+  },
+  "/vi/news": {
+   "checked": 39,
+   "indexed": 36,
+   "states": {
+    "Submitted and indexed": 36,
+    "URL is unknown to Google": 3
+   }
+  },
+  "/vi/search": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/vi/students": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  },
+  "/vi/take-home-pay": {
+   "checked": 1,
+   "indexed": 0,
+   "states": {
+    "URL is unknown to Google": 1
+   }
+  },
+  "/vi/towns": {
+   "checked": 15,
+   "indexed": 15,
+   "states": {
+    "Submitted and indexed": 15
+   }
+  },
+  "/yado-app": {
+   "checked": 1,
+   "indexed": 1,
+   "states": {
+    "Submitted and indexed": 1
+   }
+  }
+ },
+ "not_indexed": {
+  "/business/column/2026-12-09-tokutei-ginou-logistics-warehouse/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/business/column/2026-12-21-easy-japanese-safety-instructions/": {
+   "state": "URL is unknown to Google"
+  },
+  "/business/column/2026-12-21-first-month-retention-multilingual-rules/": {
+   "state": "URL is unknown to Google"
+  },
+  "/business/column/2026-12-21-job-posting-for-foreign-workers/": {
+   "state": "URL is unknown to Google"
+  },
+  "/business/column/2026-12-21-onboarding-life-checklist-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/business/column/2026-12-22-company-housing-rental-management-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/business/column/2026-12-22-foreign-staff-exit-checklist-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/business/column/2026-12-22-multilingual-menu-pop-google-maps/": {
+   "state": "URL is unknown to Google"
+  },
+  "/business/column/2026-12-22-residence-renewal-change-company-docs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/employers/c-4b2148f876/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/bringing-family-to-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/dentist-and-pharmacy/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/getting-around-without-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/health-checkups-and-vaccines/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/heavy-snow-trains-buses-roads/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/high-medical-costs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/ikusei-shuro/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/jlpt-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/minimum-wage-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/moving-out/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/my-number-card/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/national-health-insurance/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/national-pension/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/nursery-and-school/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/overtime-pay-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/owning-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/passport-renewal-loss/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/pay-in-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/pension-lump-sum/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/permanent-residence/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/pregnancy-and-birth/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/public-holidays-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/public-housing/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/scams-and-illegal-jobs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/sending-money-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/starting-utilities/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/guides/tet-2027-in-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/jobs/asahi/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-28-kansui-park-winter-lights/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-28-shinminato-uchikawa/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-28-takaoka-daibutsu/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-28-toyama-minimum-wage-1119/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-29-bicycle-blue-tickets/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-29-disaster-alerts-in-your-language/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-29-hurt-at-work-rosai/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-29-toyama-frozen-water-pipes/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-29-toyama-multicultural-ordinance/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-11-29-year-end-tax-family-abroad/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-12-21-applying-from-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/news/2026-12-22-toyama-new-year-clinics-trams-post/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/news/2026-12-23-sim-card-id-check-2027/": {
+   "state": "URL is unknown to Google"
+  },
+  "/easy/search/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/take-home-pay/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/": {
+   "state": "Duplicate, Google chose different canonical than user",
+   "crawled": "2026-12-21",
+   "canonical": "https://liveworktoyama.com/"
+  },
+  "/en/employers/c-17c4b48cad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/employers/c-8e26fd1c94/": {
+   "state": "Crawled - currently not indexed",
+   "crawled": "2026-12-09"
+  },
+  "/en/employers/c-acaddae3cb/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/employers/c-c4f5a575a1/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/bringing-family-to-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/dentist-and-pharmacy/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/getting-around-without-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/health-checkups-and-vaccines/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/heavy-snow-trains-buses-roads/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/high-medical-costs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/ikusei-shuro/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/jlpt-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/minimum-wage-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/moving-out/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/my-number-card/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/national-health-insurance/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/national-pension/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/nursery-and-school/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/overtime-pay-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/owning-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/passport-renewal-loss/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/pay-in-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/pension-lump-sum/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/permanent-residence/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/pregnancy-and-birth/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/public-holidays-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/public-housing/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/scams-and-illegal-jobs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/sending-money-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/starting-utilities/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/guides/tet-2027-in-toyama/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/news/2026-11-28-takaoka-daibutsu/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/news/2026-11-29-year-end-tax-family-abroad/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/news/2026-11-30-iwase-old-port-town/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/news/2026-12-04-toyama-glass-art-museum/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/news/2026-12-12-toyama-7119-medical-advice/": {
+   "state": "Crawled - currently not indexed",
+   "crawled": "2026-12-12"
+  },
+  "/en/news/2026-12-21-applying-from-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/news/2026-12-22-toyama-new-year-clinics-trams-post/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/news/2026-12-23-sim-card-id-check-2027/": {
+   "state": "URL is unknown to Google"
+  },
+  "/en/search/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/take-home-pay/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/employers/c-4b2148f876/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/employers/c-c4f5a575a1/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/bringing-family-to-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/dentist-and-pharmacy/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/getting-around-without-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/health-checkups-and-vaccines/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/heavy-snow-trains-buses-roads/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/high-medical-costs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/ikusei-shuro/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/jlpt-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/minimum-wage-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/moving-out/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/my-number-card/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/national-health-insurance/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/national-pension/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/nursery-and-school/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/overtime-pay-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/owning-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/passport-renewal-loss/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/pay-in-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/pension-lump-sum/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/permanent-residence/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/pregnancy-and-birth/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/public-holidays-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/public-housing/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/scams-and-illegal-jobs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/sending-money-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/starting-utilities/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/guides/tet-2027-in-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/jobs/asahi/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/id/jobs/imizu/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/id/jobs/tateyama/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/id/news/2026-12-21-applying-from-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/news/2026-12-22-toyama-new-year-clinics-trams-post/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/news/2026-12-23-sim-card-id-check-2027/": {
+   "state": "URL is unknown to Google"
+  },
+  "/id/take-home-pay/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/employers/c-7e595ebcfc/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/ja/guides/bringing-family-to-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/dentist-and-pharmacy/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/getting-around-without-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/health-checkups-and-vaccines/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/heavy-snow-trains-buses-roads/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/high-medical-costs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/ikusei-shuro/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/jlpt-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/minimum-wage-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/moving-out/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/my-number-card/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/national-health-insurance/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/national-pension/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/nursery-and-school/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/overtime-pay-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/owning-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/passport-renewal-loss/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/pay-in-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/pension-lump-sum/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/permanent-residence/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/pregnancy-and-birth/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/public-holidays-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/public-housing/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/scams-and-illegal-jobs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/sending-money-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/starting-utilities/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/guides/tet-2027-in-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/news/2026-11-27-help-for-vietnamese-residents/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/ja/news/2026-12-21-applying-from-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/news/2026-12-22-toyama-new-year-clinics-trams-post/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/news/2026-12-23-sim-card-id-check-2027/": {
+   "state": "URL is unknown to Google"
+  },
+  "/ja/take-home-pay/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/employers/c-17c4b48cad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/employers/c-4b2148f876/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/bringing-family-to-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/dentist-and-pharmacy/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/getting-around-without-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/health-checkups-and-vaccines/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/heavy-snow-trains-buses-roads/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/high-medical-costs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/ikusei-shuro/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/jlpt-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/minimum-wage-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/moving-out/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/my-number-card/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/national-health-insurance/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/national-pension/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/nursery-and-school/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/overtime-pay-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/owning-a-car/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/passport-renewal-loss/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/pay-in-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/pension-lump-sum/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/permanent-residence/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/pregnancy-and-birth/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/public-holidays-in-japan/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/public-housing/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/scams-and-illegal-jobs/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/sending-money-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/starting-utilities/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/guides/tet-2027-in-toyama/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/jobs/asahi/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/vi/news/2026-12-21-applying-from-abroad/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/news/2026-12-22-toyama-new-year-clinics-trams-post/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/news/2026-12-23-sim-card-id-check-2027/": {
+   "state": "URL is unknown to Google"
+  },
+  "/vi/take-home-pay/": {
+   "state": "URL is unknown to Google"
+  }
+ }
+}
