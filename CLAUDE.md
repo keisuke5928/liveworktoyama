@@ -227,6 +227,7 @@
    2-2. 最低賃金の一覧（ガイド minimum-wage-in-japan、2026-12-22）：金額は content/minwage.json、表は tools/minwage.py（本文の [[minwage]] に入る）。毎年10月、厚生労働省の一覧（saiteichingin.mhlw.go.jp）で47都道府県の金額と発効日を直し、5言語の題名・説明・本文の年と金額、給与明細ガイドも合わせる
    2-3. 富山の給料（ガイド pay-in-toyama、2026-12-23）：掲載中の求人から tools/paystats.py が毎回集計する（本文の {month_mid} などと [[pay-month]]・[[pay-hour]]）。数字を手で書かない。残業代の早見表は tools/overtime.py（ガイド overtime-pay-in-japan）
    2-4. 有給休暇の日数計算（/<言語>/paid-leave/、2026-12-23）：日数の表と文章は content/paidleave.json、ページは tools/paidleave.py、画面の計算は static/assets/paidleave.js。直したら `node tools/paidleave_test.mjs`。日付は集めない（GA4 には cta_click の paidleave_use だけ）。日数の決まりが変わったときだけ直す
+   2-5. 在留申請の窓口とオンラインの手数料（ガイド online-residence-application、2026-12-23）：表は tools/onlinefee.py（本文の [[online-fee]]）。入管が手数料を変えたら、表・5言語の本文と説明・更新ガイド・企業向けコラムの金額も直す
    3. 祝日ガイド（public-holidays-in-japan）：URL は毎年同じ。2月ごろ内閣府が次の年の祝日を発表したら、tools/make_calendar.py の HOLIDAYS に足して .ics を作り、5言語の本文を直す
 19. 画面の作りの決まり（2026-12-22 オーナー指示「収益化するためにも、利用者が使いやすいサービスにするためにもUI、UXの改善」「サイトデザインもその観点から」）
    1. ボタンの色：オレンジ（btn warm）はその画面でいちばんしてほしい操作だけ、紺は次へ進む操作、枠線だけのボタンはその他。赤のボタンは使わない（赤は緊急・注意だけ）

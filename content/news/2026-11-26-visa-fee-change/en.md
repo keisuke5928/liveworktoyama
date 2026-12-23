@@ -25,6 +25,8 @@ For an extension of period of stay at the immigration window, the new fees are (
 7. 5 years or more: 75,000 yen.
 
 For change of status and permanent residence, check the fee table on the official page. Our guide [How do I renew my period of stay?](/en/guides/renewing-your-stay/) explains when and where to apply in Toyama.
+
+Online applications are cheaper if you are granted more than 3 months (1 year: 27,330 yen in total). See [fees and steps for applying online](/en/guides/online-residence-application/).
 +++ meaning
 1. If your residence card expires soon, check the new fee and plan for it in your budget.
 2. You can usually apply for an extension from about three months before your period of stay ends.

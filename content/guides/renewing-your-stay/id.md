@@ -23,7 +23,7 @@ Sejak 1 Oktober 2026, biaya tergantung masa tinggal yang diberikan (pengajuan di
 6. 3 tahun sampai kurang dari 5 tahun: 64.000 yen.
 7. 5 tahun atau lebih: 75.000 yen.
 
-Biaya dibayar dengan materai pendapatan (shunyu inshi). Pengajuan online punya biaya dan cara bayar sendiri.
+Biaya dibayar dengan materai pendapatan (shunyu inshi). Online lebih murah jika Anda mendapat masa lebih dari 3 bulan: 1 tahun 27.330 yen, 5 tahun 65.550 yen, dibayar di minimarket atau lewat bank. Lihat [biaya dan cara mengajukan online](/id/guides/online-residence-application/).
 
 ## Berapa lama prosesnya?
 1. Biasanya 2 minggu sampai 1 bulan.

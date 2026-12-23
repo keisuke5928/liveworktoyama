@@ -44,7 +44,7 @@ Các thủ tục sau làm ở nơi khác:
 3. Trang này không đánh giá từng trường hợp. Hãy hỏi nhập cảnh hoặc hành chính thư sĩ (gyosei-shoshi).
 
 ## Không đến sân bay có nộp đơn được không?
-1. Trực tuyến: nhiều loại đơn nộp được qua mạng. Ngày cuối cùng của thời gian lưu trú không nộp qua mạng được, hãy đến quầy.
+1. Trực tuyến: nhiều loại đơn nộp được qua mạng. Ngày cuối cùng của thời gian lưu trú không nộp qua mạng được, hãy đến quầy. Lệ phí thường cũng rẻ hơn: [lệ phí và cách làm](/vi/guides/online-residence-application/).
 2. Kanazawa: văn phòng Kanazawa cũng phụ trách tỉnh Toyama. Địa chỉ 3-4-1 Sainen, Kanazawa, điện thoại 076-222-2450.
 +++ links
 - [Cục Xuất nhập cảnh khu vực Nagoya (văn phòng Toyama, Kanazawa)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)

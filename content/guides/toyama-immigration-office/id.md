@@ -44,7 +44,7 @@ Urusan ini di tempat lain:
 3. Situs ini tidak menilai kasus pribadi. Tanyakan ke imigrasi atau gyosei-shoshi (konsultan hukum administrasi).
 
 ## Apakah bisa tanpa pergi ke bandara?
-1. Online: banyak pengajuan bisa dilakukan online. Pada hari terakhir masa tinggal, pengajuan online tidak bisa. Datanglah ke loket.
+1. Online: banyak pengajuan bisa dilakukan online. Pada hari terakhir masa tinggal, pengajuan online tidak bisa. Datanglah ke loket. Biayanya sering juga lebih murah: [biaya dan caranya](/id/guides/online-residence-application/).
 2. Kanazawa: kantor cabang Kanazawa juga melayani Prefektur Toyama. Alamat 3-4-1 Sainen, Kanazawa, telepon 076-222-2450.
 +++ links
 - [Biro Imigrasi Regional Nagoya (cabang Toyama dan Kanazawa)](https://www.moj.go.jp/isa/about/region/nagoya/index.html)

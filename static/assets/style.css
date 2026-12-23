@@ -600,7 +600,9 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 .paytable.words th,.paytable.words td{text-align:left;vertical-align:top}
 .paytable.words th[scope=row]{white-space:nowrap}
 .paytable thead th{font-size:13px;vertical-align:bottom}
-@media(max-width:480px){.paytable{font-size:14px}.paytable th,.paytable td{padding:8px 4px}.paytable thead th{font-size:12px;overflow-wrap:anywhere}
+.paytable:not(.words):not(.towns) td{white-space:nowrap}
+.paytable tbody th{overflow-wrap:break-word}
+@media(max-width:480px){.paytable{font-size:14px}.paytable th,.paytable td{padding:8px 3px}.paytable thead th{font-size:12px;overflow-wrap:anywhere}
 .paytable.words th[scope=row]{white-space:normal;min-width:5.2em}.paytable.words td{min-width:5em}}
 .thp{display:flex;align-items:center;min-height:44px;font-size:14px}
 

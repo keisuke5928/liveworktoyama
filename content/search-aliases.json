@@ -222,6 +222,13 @@
       "beli obat Jepang"
     ]
   },
+  "online-residence-application": {
+    "en": ["online visa renewal", "apply for visa online", "renew residence card online", "visa fee online", "how much is visa renewal", "fake immigration email", "service-dgft.com"],
+    "easy": ["ビザ インターネット", "オンライン しんせい", "ビザ いくら", "にゅうかん メール"],
+    "ja": ["在留申請 オンライン", "オンライン申請", "ビザ更新 手数料", "在留カード 更新 料金", "ビザ更新 オンライン 安い", "入管 支払いメール", "service-dgft.com"],
+    "vi": ["gia hạn visa online", "nộp đơn trực tuyến", "lệ phí gia hạn visa", "gia hạn visa bao nhiêu tiền", "email nhập cảnh lừa đảo"],
+    "id": ["perpanjang visa online", "pengajuan visa online", "biaya perpanjang visa", "berapa biaya visa", "email imigrasi palsu"]
+  },
   "renewing-your-stay": {
     "en": ["renew my visa", "visa renewal", "my visa is about to expire", "visa expired", "extend visa", "renew visa"],
     "easy": ["びざを のばす", "びざの きげんが きれる", "ざいりゅう こうしん とやま", "にゅうかん くうこう", "ビザ こうしん とやま", "ざいりゅう きげん", "ビザを のばす", "ビザの こうしん"],

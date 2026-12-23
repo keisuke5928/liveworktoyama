@@ -24,6 +24,8 @@ Biaya baru untuk perpanjangan masa tinggal di loket (biaya lama 6.000 yen):
 7. 5 tahun atau lebih: 75.000 yen.
 
 Untuk perubahan status dan izin tinggal tetap, cek tabel biaya di halaman resmi. Panduan [Bagaimana cara memperpanjang masa tinggal?](/id/guides/renewing-your-stay/) menjelaskan kapan dan di mana mengajukan di Toyama.
+
+Pengajuan online lebih murah jika Anda mendapat masa lebih dari 3 bulan (1 tahun: total 27.330 yen). Lihat [biaya dan cara mengajukan online](/id/guides/online-residence-application/).
 +++ meaning
 1. Jika kartu izin tinggal Anda akan segera habis, periksa biaya baru dan siapkan uangnya.
 2. Biasanya Anda bisa mengajukan perpanjangan mulai sekitar tiga bulan sebelum masa tinggal berakhir.
