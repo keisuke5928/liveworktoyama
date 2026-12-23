@@ -25,7 +25,9 @@ Situs sekolah menulis rencana tanggal buka April 2027. Kelas belum dimulai.
 2899-2 Kanayamadani, Kota Uozu, Prefektur Toyama. Pada Oktober 2025, Kota Uozu menandatangani perjanjian untuk memakai bekas tempat penitipan anak Matsukura. Saat itu, dokumen kota menyebut buka sekitar Oktober 2026 dengan 80 siswa. Setelah itu, data pengakuan dan situs sekolah menyebut April 2027 dan 100 siswa.
 
 ## Apakah sudah bisa mendaftar sekarang?
-Situs sekolah menampilkan kalender penerimaan. Jadwal dan dokumen bisa berubah, jadi cek situs resmi sebelum mendaftar. Situs ini tidak menerima pendaftaran sekolah.
+Menurut sekolah, pendaftaran ditutup sekitar 5 bulan sebelum mulai, jadi tanyakan ke sekolah apakah April 2027 masih dibuka. Syaratnya lulus SMA, bahasa Jepang level N5, dan bukti kemampuan membayar. Biaya pendaftaran 20.000 yen. Jadwal bisa berubah. Situs ini tidak menerima pendaftaran sekolah.
+
+Bandingkan dengan sekolah lain: [sekolah bahasa Jepang di Toyama, biaya dan jadwal](/id/guides/study-in-toyama/).
 
 ## 3 kata bahasa Jepang dari artikel ini
 1. 開校（かいこう, kaikō）— pembukaan sekolah. 例：学校は2027年4月に開校する予定です。(Sekolah direncanakan dibuka April 2027.)

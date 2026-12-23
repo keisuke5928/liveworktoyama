@@ -21,9 +21,9 @@ Tahun ini TIC juga mengadakan kelas di Kurobe (sampai 15 November) dan Nanto (sa
 2. Anda bisa belajar di rumah setelah kerja, sesuai kecepatan sendiri.
 
 ## Apakah ada sekolah bahasa Jepang di Toyama?
-1. Sekolah bahasa Jepang yang diakui Kementerian Pendidikan Jepang direncanakan buka di Uozu pada April 2027. Ini akan menjadi sekolah resmi pertama di Prefektur Toyama.
-2. Sekolah ini berencana menerima sekitar 100 siswa, terutama dari Asia, dan membantu lulusan mendapat pekerjaan di Toyama.
-3. Cara mendaftar belum diumumkan. Lihat [artikel berita kami](/id/news/2026-11-25-uozu-japanese-school/).
+1. Ada. Untuk status "Pelajar" ada sekolah di Kota Toyama dan Imizu, dan yang ketiga direncanakan buka di Uozu pada April 2027.
+2. Lama kursus 1,5 atau 2 tahun. Total biaya sekitar 1,14 sampai 1,57 juta yen.
+3. Biaya, syarat, dan jadwal daftar: [sekolah bahasa Jepang dan universitas di Toyama](/id/guides/study-in-toyama/).
 
 ## Bagaimana memilih kelas?
 1. Pilih dulu berdasarkan hari dan tempat. Kelas yang bisa Anda datangi setiap minggu adalah kelas terbaik.

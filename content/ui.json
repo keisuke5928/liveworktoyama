@@ -212,6 +212,12 @@
     "text": "Our job listings include part-time jobs at companies that welcome foreign applicants. Each listing shows the date we checked it and a link to the original page. Apply on that page, and first check that the job fits the rules above.",
     "link": "jobs",
     "link_text": "How listings work"
+   },
+   {
+    "h": "Want to come to Toyama as a student?",
+    "text": "Compare the 3 Japanese language schools (fees, conditions, application dates) and see the university deadlines.",
+    "link": "guides/study-in-toyama",
+    "link_text": "Schools and fees in Toyama"
    }
   ],
   "students_rule": "For questions about your own visa, ask your school, the Immigration Services Agency or a gyoseishoshi (licensed administrative scrivener).",
@@ -880,6 +886,12 @@
     "text": "このサイトの しごとの じょうほうに、がいこくじん かんげいの アルバイトが あります。かくにんした ひづけと、もとの ページの リンクも かいて あります。おうぼは もとの ページで します。うえの ルールに あうか、さきに たしかめましょう。",
     "link": "jobs",
     "link_text": "しごとの じょうほうに ついて"
+   },
+   {
+    "h": "とやまに りゅうがく したい ひと",
+    "text": "にほんごがっこう 3つの おかねと もうしこみの じきが わかります。",
+    "link": "guides/study-in-toyama",
+    "link_text": "がっこうと おかねを みる"
    }
   ],
   "students_rule": "じぶんの ビザの ことは、がっこう、にゅうかん、ぎょうせいしょし に きいて ください。",
@@ -1536,6 +1548,12 @@
     "text": "このサイトの求人情報には、外国籍の方を歓迎する企業のパート・アルバイトの求人があります。各求人に確認日と元のページへのリンクがあります。応募は元のページから行い、先に上のルールに合うか確かめてください。",
     "link": "jobs",
     "link_text": "求人情報の掲載について"
+   },
+   {
+    "h": "富山に留学したいときは？",
+    "text": "日本語学校3校の学費・条件・出願の時期と、大学の締め切りを比べられます。",
+    "link": "guides/study-in-toyama",
+    "link_text": "富山の日本語学校と大学を見る"
    }
   ],
   "students_rule": "ご自身の在留資格については、学校、出入国在留管理庁、または行政書士にご相談ください。",
@@ -2194,6 +2212,12 @@
     "text": "Mục việc làm của trang này có việc bán thời gian ở các công ty chào đón người nước ngoài. Mỗi tin ghi ngày chúng tôi kiểm tra và đường dẫn đến trang gốc. Hãy ứng tuyển trên trang gốc, và trước đó hãy kiểm tra công việc có phù hợp với quy định ở trên không.",
     "link": "jobs",
     "link_text": "Cách chúng tôi đăng việc làm"
+   },
+   {
+    "h": "Muốn du học ở Toyama?",
+    "text": "So sánh 3 trường tiếng Nhật (học phí, điều kiện, thời gian nộp hồ sơ) và hạn nộp của các trường đại học.",
+    "link": "guides/study-in-toyama",
+    "link_text": "Xem trường và học phí ở Toyama"
    }
   ],
   "students_rule": "Với câu hỏi về visa của riêng bạn, hãy hỏi trường, Cục Quản lý Xuất nhập cảnh hoặc gyoseishoshi.",
@@ -2850,6 +2874,12 @@
     "text": "Daftar lowongan di situs ini memuat kerja paruh waktu di perusahaan yang menyambut pelamar asing. Setiap lowongan mencantumkan tanggal kami memeriksanya dan tautan ke halaman aslinya. Lamarlah di halaman itu, dan periksa dulu apakah pekerjaan itu sesuai dengan aturan di atas.",
     "link": "jobs",
     "link_text": "Cara kami memuat lowongan"
+   },
+   {
+    "h": "Ingin sekolah di Toyama?",
+    "text": "Bandingkan 3 sekolah bahasa Jepang (biaya, syarat, jadwal daftar) dan lihat batas waktu universitas.",
+    "link": "guides/study-in-toyama",
+    "link_text": "Lihat sekolah dan biaya di Toyama"
    }
   ],
   "students_rule": "Untuk pertanyaan tentang visa Anda sendiri, tanyakan ke sekolah, Badan Layanan Imigrasi, atau gyoseishoshi.",

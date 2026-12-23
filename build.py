@@ -32,6 +32,7 @@ import paycalc  # noqa: E402  take-home pay calculator
 import minwage  # noqa: E402  minimum wage table
 import overtime  # noqa: E402  overtime pay table
 import paystats  # noqa: E402  pay counted from the job listings
+import studytable  # noqa: E402  Japanese language school table
 
 ROOT = Path(__file__).resolve().parent
 C = ROOT / "content"
@@ -1561,7 +1562,7 @@ def build_guide(g, lang):
     title = d["title"]
     blocks = article_blocks(d.get("body", ""), lang)
     body_html = render_blocks(blocks, h2_ids=True)
-    for mark, table in ((minwage.MARK, lambda: minwage.table(lang, short_date)), (overtime.MARK, lambda: overtime.table(lang)),
+    for mark, table in ((minwage.MARK, lambda: minwage.table(lang, short_date)), (overtime.MARK, lambda: overtime.table(lang)), (studytable.MARK, lambda: studytable.table(lang)),
                         *((f"[[pay-{per}]]", lambda per=per: paystats.table(AUTO_JOBS, per, lang, lambda c: esc(t(lang, "job_cat_" + c)))) for per in ("month", "hour"))):
         if mark in body_html:
             body_html = body_html.replace(f"<p>{mark}</p>", table())

@@ -25,7 +25,9 @@ The school website says the planned opening date is April 2027. Classes have not
 2899-2 Kanayamadani, Uozu City, Toyama. In October 2025, Uozu City signed a location agreement to use the former Matsukura nursery school. At that time, city papers said the school would open around October 2026 with 80 students. Later certification and school information say April 2027 and 100 students.
 
 ## Can I apply now?
-The school site shows a yearly recruitment calendar. Dates and documents can change, so check the official school site before you apply. This site does not accept school applications.
+The school says applications close about 5 months before you start, so ask the school whether April 2027 is still open. You need high school graduation, N5-level Japanese and proof that you can pay. The application fee is 20,000 yen. Dates can change, and this site does not accept applications.
+
+Compare it with the other schools: [Japanese language schools in Toyama, fees and dates](/en/guides/study-in-toyama/).
 
 ## 3 Japanese words from this article
 1. 開校（かいこう, kaikō）— opening of a school. 例：学校は2027年4月に開校する予定です。(The school is planned to open in April 2027.)

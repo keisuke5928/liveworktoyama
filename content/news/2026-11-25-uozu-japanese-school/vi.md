@@ -25,7 +25,9 @@ Trang của trường ghi ngày khai giảng dự kiến là tháng 4/2027. Hi�
 2899-2 Kanayamadani, thành phố Uozu, tỉnh Toyama. Tháng 10/2025, TP. Uozu ký thỏa thuận dùng nhà trẻ Matsukura cũ. Khi đó tài liệu của thành phố ghi mở khoảng tháng 10/2026 với 80 học viên. Sau đó, thông tin công nhận và trang trường ghi tháng 4/2027 và 100 học viên.
 
 ## Bây giờ nộp hồ sơ được chưa?
-Trang trường có lịch tuyển sinh trong năm. Thời hạn và giấy tờ có thể đổi, hãy xem trang chính thức trước khi nộp. Trang này không nhận hồ sơ nhập học.
+Trường cho biết hạn nộp là khoảng 5 tháng trước khi nhập học, vì vậy hãy hỏi trường xem kỳ tháng 4/2027 còn nhận không. Cần tốt nghiệp THPT, tiếng Nhật trình độ N5 và giấy tờ chứng minh tài chính. Phí xét hồ sơ 20.000 yên. Lịch có thể thay đổi. Trang này không nhận hồ sơ nhập học.
+
+So sánh với các trường khác: [trường tiếng Nhật ở Toyama, học phí và lịch nộp hồ sơ](/vi/guides/study-in-toyama/).
 
 ## 3 từ tiếng Nhật trong bài
 1. 開校（かいこう, kaikō）— khai giảng, trường bắt đầu. 例：学校は2027年4月に開校する予定です。(Trường dự kiến khai giảng tháng 4/2027.)

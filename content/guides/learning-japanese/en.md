@@ -21,9 +21,9 @@ TIC also ran classes in Kurobe (until November 15) and Nanto (until September 27
 2. You can study at home, after work, at your own pace.
 
 ## Is there a Japanese language school in Toyama?
-1. A Japanese language school approved by the Ministry of Education is planned to open in Uozu in April 2027. It will be the first approved school in Toyama Prefecture.
-2. It plans to accept about 100 students, mainly from Asia, and to help graduates find work in Toyama.
-3. How to apply has not been announced yet. See [our news article](/en/news/2026-11-25-uozu-japanese-school/) for details.
+1. Yes. For people with a "Student" status there are schools in Toyama City and Imizu, and a third is planned to open in Uozu in April 2027.
+2. Courses are 1.5 or 2 years. The total is about 1.14 to 1.57 million yen.
+3. Fees, conditions and application dates: [Japanese language schools and universities in Toyama](/en/guides/study-in-toyama/).
 
 ## How do I choose a class?
 1. Choose by day and place first. A class you can go to every week is the best class.
