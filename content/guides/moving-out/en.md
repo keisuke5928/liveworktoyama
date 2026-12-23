@@ -11,7 +11,7 @@ When you leave a room in Toyama, the city office, the utility companies and the 
 
 ## What do I tell the landlord?
 1. Tell the landlord or agent in writing before you move. The contract says how many months before. See [Renting an apartment](/en/guides/renting-an-apartment/).
-2. Leave nothing in the room, including garbage. Return all keys.
+2. Leave nothing in the room, including garbage. Return all keys. Big items: [how to throw them away](/en/guides/garbage-sorting/).
 3. If you dirtied or damaged the room, the cost can be taken from your deposit.
 
 ## How do I file a move-out notice in Toyama City?

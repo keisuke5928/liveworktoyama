@@ -25,7 +25,7 @@ Tergantung wilayah. Di kalender yang kami cek:
 
 ## Bagaimana dengan sampah bersih-bersih akhir tahun?
 1. Jangan buang sampah pada hari tanpa pengumpulan. Simpan di rumah sampai Januari.
-2. Barang besar (sofa, kasur, dll.) perlu permohonan terpisah. Tanyakan ke kantor kota.
+2. Barang besar (sofa, kasur, dll.): di Kota Toyama bisa ditaruh di tempat pengumpulan tanpa mendaftar. [Lihat harinya](/id/guides/garbage-sorting/).
 3. Jika Anda tinggal di kota lain (Takaoka, Imizu, Namerikawa, dll.), jadwalnya berbeda. Cek situs kota Anda.
 
 Klinik, dokter gigi dan trem yang buka 30 Desember–3 Januari: lihat [Tahun Baru 2027 di Toyama](/id/news/2026-12-22-toyama-new-year-clinics-trams-post/).

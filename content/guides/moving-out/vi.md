@@ -10,7 +10,7 @@ Khi rời phòng ở Toyama, tòa thị chính, công ty điện nước và bư
 
 ## Báo gì với chủ nhà?
 1. Báo chủ nhà hoặc công ty bất động sản bằng văn bản trước khi chuyển. Hợp đồng ghi phải báo trước bao nhiêu tháng. Xem [Thuê căn hộ](/vi/guides/renting-an-apartment/).
-2. Không để lại gì trong phòng, kể cả rác. Trả hết chìa khóa.
+2. Không để lại gì trong phòng, kể cả rác. Trả hết chìa khóa. Đồ lớn: xem [cách vứt](/vi/guides/garbage-sorting/).
 3. Nếu làm bẩn hoặc hư phòng, chi phí có thể bị trừ từ tiền đặt cọc.
 
 ## Nộp thông báo chuyển đi ở thành phố Toyama thế nào?
