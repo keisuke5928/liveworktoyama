@@ -5,7 +5,7 @@ description: Cách tìm nha sĩ và nhà thuốc ở Toyama, cấp cứu răng n
 
 ## Dành cho ai, việc làm trước là gì?
 1. Dành cho: người ở Toyama bị đau răng, chảy máu hoặc sưng miệng, hoặc cần đơn thuốc hay thuốc không kê đơn. Việc làm trước: nếu không cấp cứu, tìm phòng khám răng gần nhà và xem giờ khám. Chủ nhật, ngày lễ, Obon hoặc năm mới thì dùng dịch vụ nha khoa ngày nghỉ bên dưới.
-2. Mang thẻ lưu trú, thẻ bảo hiểm hoặc thẻ My Number, và tiền mặt. Nhiều phòng khám không nhận thẻ tín dụng.
+2. Mang thẻ lưu trú, thẻ bảo hiểm My Number (hoặc giấy xác nhận bảo hiểm 資格確認書), và tiền mặt. Nhiều phòng khám không nhận thẻ tín dụng.
 3. Có bảo hiểm y tế thì thường trả 30% chi phí. Không có thì trả 100%.
 
 ## Tìm nha sĩ thế nào?

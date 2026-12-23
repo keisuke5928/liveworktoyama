@@ -10,7 +10,7 @@ og_description: What to do if you get sick or injured in Toyama: calling an ambu
 1. In Japan, people usually go to a small clinic first, not a big hospital. Big hospitals may charge an extra fee (often several thousand yen) without a referral letter.
 2. Choose the right clinic: naika (internal medicine, for colds and fever), geka or seikei-geka (injuries, bones), shika (dentist), jibika (ear, nose and throat), hifuka (skin), fujinka (women), shonika (children).
 3. Many clinics are closed on Sundays, holidays and one weekday afternoon. Check the hours before you go.
-4. Bring your residence card, your health insurance card or My Number card, and cash. Many clinics do not take credit cards.
+4. Bring your residence card, your My Number health insurance card (or eligibility certificate), and cash. Many clinics do not take credit cards.
 5. With health insurance, you usually pay 30% of the cost. Without it, you pay 100%.
 
 ## Where can I go at night or on holidays in Toyama City?
@@ -18,7 +18,7 @@ og_description: What to do if you get sick or injured in Toyama: calling an ambu
 2. Internal medicine, children and surgery: Monday to Friday 19:00 to 24:00. Saturday 14:00 to 24:00 (children 19:00 to 24:00). Sundays and holidays 9:00 to 17:30 and 18:30 to 24:00.
 3. Eye, ear-nose-throat and skin doctors are there on some Sundays only.
 4. Reception starts 20 minutes before and ends 15 minutes before closing. Usually you get medicine for one day only, so go to a normal clinic the next day.
-5. If you forget your insurance card, you pay the full cost first.
+5. If you forget it, you pay the full cost first.
 
 ## Where can I go at night or on holidays in Takaoka?
 1. Takaoka City Emergency Medical Center (Takaoka-shi Kyukan Iryo Center): 7-1 Honmaru-machi, Takaoka. Near the Kyukan Iryo Center-mae stop of the Manyosen tram. Phone 0766-25-7111 (this number does not give medical advice).

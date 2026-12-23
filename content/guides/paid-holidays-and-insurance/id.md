@@ -15,9 +15,10 @@ Berapa hari cuti Anda sekarang? [Hitung cuti berbayar](/id/paid-leave/) (gratis)
 7. Biasanya Anda bisa mengambil cuti kapan saja, dengan alasan apa pun. Lihat juga [Hak Anda di tempat kerja](/id/guides/rights-at-work/).
 
 ## Bagaimana cara kerja asuransi kesehatan?
-1. Tunjukkan kartu asuransi (atau kartu My Number) di rumah sakit. Biasanya Anda membayar 30% dari biaya.
-2. Jika perusahaan tidak menanggung asuransi: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/). Pemeriksaan perusahaan dan kota: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/).
-2. Jika biaya pengobatan dalam satu bulan sangat tinggi, sebagian uang bisa dikembalikan.
+1. Di rumah sakit, tunjukkan kartu My Number yang sudah didaftarkan sebagai kartu asuransi kesehatan, atau surat konfirmasi keanggotaan (資格確認書, shikaku kakuninsho). Biasanya Anda membayar 30% dari biaya. Kartu asuransi lama sudah berakhir 1 Desember 2025 dan tidak bisa dipakai lagi.
+2. Belum punya kartu My Number yang terdaftar? Asuransi Anda mengirim surat konfirmasi itu gratis, tanpa permohonan. Jika belum ada, tanyakan ke perusahaan atau kantor kota.
+3. Jika perusahaan tidak menanggung asuransi: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/). Pemeriksaan perusahaan dan kota: [Pemeriksaan kesehatan dan vaksin](/id/guides/health-checkups-and-vaccines/).
+4. Jika biaya pengobatan dalam satu bulan sangat tinggi, sebagian uang bisa dikembalikan.
 
 ## Bagaimana jika saya terluka saat bekerja?
 1. Jika terluka saat bekerja atau dalam perjalanan ke tempat kerja, segera beri tahu perusahaan.
@@ -35,3 +36,4 @@ Berapa hari cuti Anda sekarang? [Hitung cuti berbayar](/id/paid-leave/) (gratis)
 4. Biaya makan di rumah sakit dan kamar pribadi tidak termasuk.
 +++ links
 - [Buku panduan hidup dan bekerja, Bab 3, 6, dan 7 (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Kartu asuransi My Number dan surat konfirmasi keanggotaan (Kementerian Kesehatan, bahasa Jepang)](https://www.mhlw.go.jp/stf/newpage_08277.html)

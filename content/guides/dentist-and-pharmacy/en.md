@@ -6,7 +6,7 @@ A toothache or a need for medicine is common after work or on a Sunday. This pag
 
 ## Who is this for, and what should I do first?
 1. Who this is for: people in Toyama with a toothache, bleeding or swelling in the mouth, or who need a prescription or drugstore medicine. First: if the pain is not an emergency, find a nearby dental clinic and check the hours. If it is a Sunday, holiday, Obon or New Year, use the holiday dental services below.
-2. Bring your residence card, your health insurance card or My Number card, and cash. Many clinics do not take credit cards.
+2. Bring your residence card, your My Number health insurance card (or eligibility certificate), and cash. Many clinics do not take credit cards.
 3. With health insurance you usually pay 30% of the cost. Without it, you pay 100%.
 
 ## How do I find a dentist?
