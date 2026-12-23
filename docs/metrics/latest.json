@@ -10,7 +10,7 @@
     "engagedSessions": 75,
     "screenPageViews": 400,
     "engagementRate": 0.2517,
-    "averageSessionDuration": 30.1569
+    "averageSessionDuration": 54.3722
    }
   ],
   "pages": [
@@ -449,7 +449,7 @@
     "landingPage": "/ja",
     "sessions": 34,
     "engagementRate": 0.6176,
-    "averageSessionDuration": 169.8806
+    "averageSessionDuration": 382.1202
    },
    {
     "landingPage": "/en",
@@ -548,6 +548,12 @@
     "averageSessionDuration": 0.8183
    },
    {
+    "landingPage": "(not set)",
+    "sessions": 3,
+    "engagementRate": 0.3333,
+    "averageSessionDuration": 5.2359
+   },
+   {
     "landingPage": "/business/column/2026-12-21-job-posting-for-foreign-workers",
     "sessions": 3,
     "engagementRate": 0,
@@ -618,12 +624,6 @@
     "sessions": 3,
     "engagementRate": 0.6667,
     "averageSessionDuration": 46.0719
-   },
-   {
-    "landingPage": "(not set)",
-    "sessions": 2,
-    "engagementRate": 0.5,
-    "averageSessionDuration": 7.8538
    },
    {
     "landingPage": "/easy/news/2026-12-21-applying-from-abroad",
@@ -719,7 +719,7 @@
    },
    {
     "sessionDefaultChannelGroup": "Unassigned",
-    "sessions": 3,
+    "sessions": 2,
     "engagedSessions": 0,
     "engagementRate": 0
    }
@@ -762,12 +762,6 @@
     "engagedSessions": 2
    },
    {
-    "sessionSource": "(not set)",
-    "sessionMedium": "(not set)",
-    "sessions": 3,
-    "engagedSessions": 0
-   },
-   {
     "sessionSource": "aocr.org",
     "sessionMedium": "referral",
     "sessions": 3,
@@ -778,6 +772,12 @@
     "sessionMedium": "organic",
     "sessions": 3,
     "engagedSessions": 3
+   },
+   {
+    "sessionSource": "(not set)",
+    "sessionMedium": "(not set)",
+    "sessions": 2,
+    "engagedSessions": 0
    },
    {
     "sessionSource": "l.meta.ai",
@@ -871,11 +871,7 @@
    },
    {
     "country": "(not set)",
-    "activeUsers": 10
-   },
-   {
-    "country": "",
-    "activeUsers": 5
+    "activeUsers": 15
    },
    {
     "country": "France",
@@ -968,7 +964,7 @@
      "engagedSessions": 44,
      "screenPageViews": 162,
      "engagementRate": 0.6197,
-     "averageSessionDuration": 90.0017
+     "averageSessionDuration": 191.6376
     }
    ],
    "landing_pages": [
@@ -977,7 +973,14 @@
      "sessions": 32,
      "engagedSessions": 20,
      "engagementRate": 0.625,
-     "averageSessionDuration": 127.4445
+     "averageSessionDuration": 352.9492
+    },
+    {
+     "landingPage": "(not set)",
+     "sessions": 3,
+     "engagedSessions": 1,
+     "engagementRate": 0.3333,
+     "averageSessionDuration": 5.2359
     },
     {
      "landingPage": "/ja/news/2026-12-11-tonami-tulip-winter-lights",
@@ -992,13 +995,6 @@
      "engagedSessions": 3,
      "engagementRate": 1,
      "averageSessionDuration": 109.0714
-    },
-    {
-     "landingPage": "(not set)",
-     "sessions": 2,
-     "engagedSessions": 1,
-     "engagementRate": 0.5,
-     "averageSessionDuration": 7.8538
     },
     {
      "landingPage": "/en/jobs/jg-16020-13967761",
@@ -1020,13 +1016,6 @@
      "engagedSessions": 2,
      "engagementRate": 1,
      "averageSessionDuration": 95.5326
-    },
-    {
-     "landingPage": "",
-     "sessions": 1,
-     "engagedSessions": 0,
-     "engagementRate": 0,
-     "averageSessionDuration": 0
     },
     {
      "landingPage": "/easy/employers/c-03570d9efc",
@@ -1183,13 +1172,6 @@
      "averageSessionDuration": 24.7191
     },
     {
-     "landingPage": "/ja/take-home-pay",
-     "sessions": 1,
-     "engagedSessions": 0,
-     "engagementRate": 0,
-     "averageSessionDuration": 0
-    },
-    {
      "landingPage": "/poster",
      "sessions": 1,
      "engagedSessions": 1,
@@ -1210,7 +1192,7 @@
      "sessions": 31,
      "engagedSessions": 20,
      "engagementRate": 0.6452,
-     "averageSessionDuration": 101.0957
+     "averageSessionDuration": 333.8747
     },
     {
      "sessionDefaultChannelGroup": "Organic Search",
@@ -1227,18 +1209,18 @@
      "averageSessionDuration": 81.278
     },
     {
-     "sessionDefaultChannelGroup": "Unassigned",
-     "sessions": 3,
-     "engagedSessions": 0,
-     "engagementRate": 0,
-     "averageSessionDuration": 6.2964
-    },
-    {
      "sessionDefaultChannelGroup": "Referral",
      "sessions": 2,
      "engagedSessions": 0,
      "engagementRate": 0,
      "averageSessionDuration": 4.6889
+    },
+    {
+     "sessionDefaultChannelGroup": "Unassigned",
+     "sessions": 2,
+     "engagedSessions": 0,
+     "engagementRate": 0,
+     "averageSessionDuration": 9.4445
     },
     {
      "sessionDefaultChannelGroup": "Organic Social",
@@ -1254,7 +1236,7 @@
      "sessions": 53,
      "engagedSessions": 34,
      "engagementRate": 0.6415,
-     "averageSessionDuration": 90.251
+     "averageSessionDuration": 226.4047
     },
     {
      "deviceCategory": "desktop",
@@ -4386,31 +4368,18 @@
     "position": 6.8
    }
   ],
-  "hint_low_engagement": [
-   {
-    "landingPage": "/en",
-    "sessions": 24,
-    "engagementRate": 0.0833,
-    "averageSessionDuration": 4.54
-   },
-   {
-    "landingPage": "/business/column/2026-12-21-onboarding-life-checklist-toyama",
-    "sessions": 20,
-    "engagementRate": 0.2,
-    "averageSessionDuration": 4.0864
-   }
-  ]
+  "hint_low_engagement": []
  },
  "last28d": {
   "totals": [
    {
     "activeUsers": 1063,
     "newUsers": 1077,
-    "sessions": 1181,
+    "sessions": 1180,
     "engagedSessions": 298,
     "screenPageViews": 1678,
-    "engagementRate": 0.2523,
-    "averageSessionDuration": 52.4324
+    "engagementRate": 0.2525,
+    "averageSessionDuration": 58.5922
    }
   ],
   "pages": [
@@ -4855,7 +4824,7 @@
     "landingPage": "/ja",
     "sessions": 77,
     "engagementRate": 0.5325,
-    "averageSessionDuration": 293.5594
+    "averageSessionDuration": 387.2756
    },
    {
     "landingPage": "/ja/news/2026-11-25-uozu-japanese-school",
@@ -4877,9 +4846,9 @@
    },
    {
     "landingPage": "(not set)",
-    "sessions": 13,
-    "engagementRate": 0.1538,
-    "averageSessionDuration": 58.8542
+    "sessions": 14,
+    "engagementRate": 0.1429,
+    "averageSessionDuration": 54.6504
    },
    {
     "landingPage": "/en/employers/c-dcba61a107",
@@ -5112,13 +5081,13 @@
     "engagementRate": 0.75
    },
    {
-    "sessionDefaultChannelGroup": "Unassigned",
-    "sessions": 6,
+    "sessionDefaultChannelGroup": "Referral",
+    "sessions": 5,
     "engagedSessions": 0,
     "engagementRate": 0
    },
    {
-    "sessionDefaultChannelGroup": "Referral",
+    "sessionDefaultChannelGroup": "Unassigned",
     "sessions": 5,
     "engagedSessions": 0,
     "engagementRate": 0
@@ -5182,7 +5151,7 @@
    {
     "sessionSource": "(not set)",
     "sessionMedium": "(not set)",
-    "sessions": 6,
+    "sessions": 5,
     "engagedSessions": 0
    },
    {
@@ -5281,8 +5250,8 @@
   "devices": [
    {
     "deviceCategory": "desktop",
-    "sessions": 781,
-    "engagementRate": 0.2074
+    "sessions": 780,
+    "engagementRate": 0.2077
    },
    {
     "deviceCategory": "mobile",
@@ -5318,16 +5287,16 @@
     "activeUsers": 31
    },
    {
+    "country": "(not set)",
+    "activeUsers": 21
+   },
+   {
     "country": "Germany",
     "activeUsers": 18
    },
    {
     "country": "United Kingdom",
     "activeUsers": 17
-   },
-   {
-    "country": "(not set)",
-    "activeUsers": 16
    },
    {
     "country": "France",
@@ -5344,10 +5313,6 @@
    {
     "country": "Poland",
     "activeUsers": 6
-   },
-   {
-    "country": "",
-    "activeUsers": 5
    },
    {
     "country": "Canada",
@@ -5379,6 +5344,10 @@
    },
    {
     "country": "Brazil",
+    "activeUsers": 2
+   },
+   {
+    "country": "India",
     "activeUsers": 2
    }
   ],
@@ -5428,7 +5397,7 @@
      "engagedSessions": 166,
      "screenPageViews": 723,
      "engagementRate": 0.6409,
-     "averageSessionDuration": 215.1965
+     "averageSessionDuration": 243.0581
     }
    ],
    "landing_pages": [
@@ -5437,7 +5406,7 @@
      "sessions": 71,
      "engagedSessions": 40,
      "engagementRate": 0.5634,
-     "averageSessionDuration": 294.4558
+     "averageSessionDuration": 396.0916
     },
     {
      "landingPage": "/ja/news/2026-11-25-uozu-japanese-school",
@@ -5448,10 +5417,10 @@
     },
     {
      "landingPage": "(not set)",
-     "sessions": 10,
+     "sessions": 11,
      "engagedSessions": 2,
-     "engagementRate": 0.2,
-     "averageSessionDuration": 76.5105
+     "engagementRate": 0.1818,
+     "averageSessionDuration": 69.555
     },
     {
      "landingPage": "/ja/news/2026-12-07-new-year-holiday-closures",
@@ -5634,13 +5603,6 @@
      "engagedSessions": 2,
      "engagementRate": 1,
      "averageSessionDuration": 2525.4655
-    },
-    {
-     "landingPage": "",
-     "sessions": 1,
-     "engagedSessions": 0,
-     "engagementRate": 0,
-     "averageSessionDuration": 0
     },
     {
      "landingPage": "/easy/employers/c-03570d9efc",
@@ -5851,6 +5813,13 @@
      "engagedSessions": 1,
      "engagementRate": 1,
      "averageSessionDuration": 119.2638
+    },
+    {
+     "landingPage": "/ja/employers/c-7911d0d403",
+     "sessions": 1,
+     "engagedSessions": 0,
+     "engagementRate": 0,
+     "averageSessionDuration": 0
     }
    ],
    "channels": [
@@ -5866,7 +5835,7 @@
      "sessions": 108,
      "engagedSessions": 65,
      "engagementRate": 0.6019,
-     "averageSessionDuration": 284.4156
+     "averageSessionDuration": 351.2318
     },
     {
      "sessionDefaultChannelGroup": "Organic Social",
@@ -5883,18 +5852,18 @@
      "averageSessionDuration": 81.278
     },
     {
-     "sessionDefaultChannelGroup": "Unassigned",
-     "sessions": 3,
-     "engagedSessions": 0,
-     "engagementRate": 0,
-     "averageSessionDuration": 6.2964
-    },
-    {
      "sessionDefaultChannelGroup": "Referral",
      "sessions": 2,
      "engagedSessions": 0,
      "engagementRate": 0,
      "averageSessionDuration": 4.6889
+    },
+    {
+     "sessionDefaultChannelGroup": "Unassigned",
+     "sessions": 2,
+     "engagedSessions": 0,
+     "engagementRate": 0,
+     "averageSessionDuration": 9.4445
     }
    ],
    "devices": [
@@ -5903,7 +5872,7 @@
      "sessions": 182,
      "engagedSessions": 115,
      "engagementRate": 0.6319,
-     "averageSessionDuration": 161.1564
+     "averageSessionDuration": 200.8056
     },
     {
      "deviceCategory": "desktop",
@@ -11601,40 +11570,11 @@
   ],
   "hint_low_engagement": [
    {
-    "landingPage": "/en",
-    "sessions": 128,
-    "engagementRate": 0.0625,
-    "averageSessionDuration": 1.7964
-   },
-   {
-    "landingPage": "/business/column/2026-12-21-onboarding-life-checklist-toyama",
-    "sessions": 20,
-    "engagementRate": 0.2,
-    "averageSessionDuration": 4.0864
-   },
-   {
     "landingPage": "(not set)",
-    "sessions": 13,
-    "engagementRate": 0.1538,
-    "averageSessionDuration": 58.8542
-   },
-   {
-    "landingPage": "/en/employers/c-dcba61a107",
-    "sessions": 12,
-    "engagementRate": 0,
-    "averageSessionDuration": 0
-   },
-   {
-    "landingPage": "/en/employers/c-b7e2d8e3c3",
-    "sessions": 10,
-    "engagementRate": 0.1,
-    "averageSessionDuration": 0.0079
-   },
-   {
-    "landingPage": "/en/news/2026-12-06-part-time-social-insurance",
-    "sessions": 10,
-    "engagementRate": 0.3,
-    "averageSessionDuration": 185.063
+    "sessions": 11,
+    "engagedSessions": 2,
+    "engagementRate": 0.1818,
+    "averageSessionDuration": 69.555
    }
   ]
  },

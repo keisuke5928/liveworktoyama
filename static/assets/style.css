@@ -251,7 +251,7 @@ html[lang=ja] .hero-intro h1{word-break:keep-all;overflow-wrap:anywhere}
 .tel{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);background:var(--card)}
 .tel b{font-size:22px;font-weight:900;color:var(--bay);white-space:nowrap}
 .tel.red b{color:var(--red)}
-.tel span{font-size:13.5px;line-height:1.4;color:var(--soft)}
+.tel span{font-size:13.5px;line-height:1.4;max-width:100%;overflow-wrap:anywhere;color:var(--soft)}
 .ngrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
 .ncard{padding:0;overflow:hidden;display:flex;flex-direction:column}
 .ncard img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-bottom:1px solid var(--line)}
