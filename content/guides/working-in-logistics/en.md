@@ -23,7 +23,7 @@ Yes. The field is "automobile transportation" (自動車運送業). For truck dr
 1. Pass the skills test for trucks.
 2. Japanese: JLPT N4 or higher, or the JFT-Basic test.
 3. You need a Japanese driver's license. People who come from abroad can stay up to 6 months first to get the license.
-4. Taxi and bus drivers need JLPT N3 or higher.
+4. Taxi and bus drivers usually need JLPT N3 or higher and a class 2 license. Some companies can also hire people with N4 if a Japanese-speaking helper rides with them. This does not apply to chartered buses.
 
 For your own case, ask immigration or a gyoseishoshi (administrative scrivener).
 

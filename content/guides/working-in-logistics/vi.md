@@ -24,7 +24,7 @@ Có. Ngành là "vận tải ô tô" (自動車運送業). Với tài xế xe t�
 1. Đỗ kỳ thi kỹ năng dành cho xe tải.
 2. Tiếng Nhật: JLPT N4 trở lên hoặc JFT-Basic.
 3. Cần bằng lái xe của Nhật. Người đến từ nước ngoài được lưu trú tối đa 6 tháng trước để lấy bằng.
-4. Tài xế taxi, xe buýt cần JLPT N3 trở lên.
+4. Tài xế taxi, xe buýt thường cần JLPT N3 trở lên và bằng lái loại 2. Một số công ty cũng có thể nhận người có N4 nếu có người hỗ trợ tiếng Nhật đi cùng xe. Xe buýt thuê chuyến không áp dụng.
 
 Trường hợp của bạn, hãy hỏi Cục Xuất nhập cảnh hoặc gyoseishoshi.
 
