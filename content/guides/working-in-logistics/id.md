@@ -22,7 +22,7 @@ Bisa. Bidangnya "transportasi mobil" (自動車運送業). Untuk sopir truk:
 1. Lulus ujian keterampilan untuk truk.
 2. Bahasa Jepang: JLPT N4 atau lebih, atau JFT-Basic.
 3. Perlu SIM Jepang. Orang yang datang dari luar negeri boleh tinggal maksimal 6 bulan dulu untuk mendapatkan SIM.
-4. Sopir taksi dan bus perlu JLPT N3 atau lebih.
+4. Sopir taksi dan bus biasanya perlu JLPT N3 atau lebih dan SIM kelas 2. Sebagian perusahaan juga bisa menerima orang dengan N4 jika ada pendamping berbahasa Jepang di kendaraan. Ini tidak berlaku untuk bus carteran.
 
 Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
 

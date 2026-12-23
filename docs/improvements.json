@@ -1016,5 +1016,85 @@
    "engaged_jp": 44,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2026-12-23-30",
+  "date": "2026-12-23",
+  "kind": "business",
+  "title": "企業向けコラム：外国人ドライバー（特定技能 自動車運送業）",
+  "why": "「外国人 物流ドライバー」「運送業界 外国人雇用」「外国人ドライバー 特定技能」で5〜7位に出ているのは働く人向けのページで、クリック0。企業向けの専用ページがなかった",
+  "pages": [
+   "/business/column/2026-12-23-tokutei-ginou-truck-driver/",
+   "/ja/guides/working-in-logistics/"
+  ],
+  "metric": "search",
+  "undo": "コラムを消し、物流ガイドと物流倉庫コラムのリンクを外す（N3・N4の訂正は残す）",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 170,
+   "views": 0,
+   "position": 9.0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766,
+   "engaged_jp": 44,
+   "views_jp": 0
+  }
+ },
+ {
+  "id": "2026-12-23-31",
+  "date": "2026-12-23",
+  "kind": "business",
+  "title": "企業向けコラム：富山の会社が使える補助金の一覧",
+  "why": "「富山県 外国人 採用」が5位・表示13・クリック0。県の補助金をまとめたページがなかった",
+  "pages": [
+   "/business/column/2026-12-23-toyama-subsidies-foreign-workers/"
+  ],
+  "metric": "search",
+  "undo": "コラムと2つのリンクを消す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766,
+   "engaged_jp": 44,
+   "views_jp": 0
+  }
+ },
+ {
+  "id": "2026-12-23-32",
+  "date": "2026-12-23",
+  "kind": "quality",
+  "title": "スマホで表の右の列が切れる不具合を直し、自動チェックに追加",
+  "why": "手取り計算の表が4言語で19〜66pxはみ出し、手取り額の列が見えなかった",
+  "pages": [
+   "/en/take-home-pay/",
+   "/vi/take-home-pay/",
+   "/id/take-home-pay/",
+   "/ja/take-home-pay/"
+  ],
+  "metric": "engaged",
+  "undo": "style.css の max-width:480px の .paytable を消す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766,
+   "engaged_jp": 44,
+   "views_jp": 1
+  }
  }
 ]
