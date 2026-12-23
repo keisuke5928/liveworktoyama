@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Ask Search Console which of our pages Google has in its index (URL Inspection API, read-only).
+
+Hand-made pages (guides, news, help, columns, towns ...) are all checked. The automatic job and employer
+pages are only sampled, because there are thousands. Runs in GitHub Actions (metrics.yml) with GA_SA_KEY.
+Google allows 2,000 checks a day; this uses about 1,100.
+
+Output: docs/metrics/index.json  {generated, by_section, not_indexed}
+"""
+import collections
+import concurrent.futures
+import datetime
+import json
+import os
+import re
+import sys
+import threading
+import urllib.request
+from zoneinfo import ZoneInfo
+
+from fetch_metrics import LANGS, OUT, session
+
+BASE = "https://liveworktoyama.com"
+SAMPLE = 40  # automatic pages checked per language and kind
+AUTO = re.compile(r"^/[a-z]+/(jobs/(hw|jg)-|employers/)")
+local = threading.local()
+
+
+def section(path):
+    seg = [x for x in path.split("/") if x]
+    if AUTO.match(path) and len(seg) > 2:
+        return "/" + "/".join(seg[:2]) + "/*"
+    return "/" + "/".join(seg[:2] if seg and seg[0] in LANGS else seg[:2 if len(seg) > 2 else 1])
+
+
+def sitemap_paths():
+    def get(u):
+        with urllib.request.urlopen(u, timeout=60) as r:
+            return re.findall(r"<loc>([^<]+)</loc>", r.read().decode())
+    return [u[len(BASE):] for m in get(BASE + "/sitemap.xml") for u in get(m)]
+
+
+def choose(paths):
+    auto, own = collections.defaultdict(list), []
+    for p in paths:
+        (auto[section(p)] if section(p).endswith("/*") else own).append(p)
+    for v in auto.values():
+        v.sort()
+        own += v[::max(1, len(v) // SAMPLE)][:SAMPLE]
+    return own[:1900]
+
+
+def inspect(path, site):
+    if not hasattr(local, "s"):
+        local.s = session()
+    try:
+        r = local.s.post("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+                         json={"inspectionUrl": BASE + path, "siteUrl": site}, timeout=90)
+    except Exception as e:
+        return path, {"error": type(e).__name__}
+    if r.status_code != 200:
+        return path, {"error": f"{r.status_code} {r.text[:200]}"}
+    x = r.json().get("inspectionResult", {}).get("indexStatusResult", {})
+    return path, {"verdict": x.get("verdict"), "state": x.get("coverageState"), "crawled": (x.get("lastCrawlTime") or "")[:10],
+                  "canonical": x.get("googleCanonical", "")}
+
+
+def main():
+    if not os.environ.get("GA_SA_KEY"):
+        print("GA_SA_KEY is not set; nothing to do.")
+        return 0
+    today = datetime.datetime.now(ZoneInfo("Asia/Tokyo")).date()
+    site = os.environ.get("GSC_SITE", "sc-domain:liveworktoyama.com")
+    paths = choose(sitemap_paths())
+    first = inspect(paths[0], site)[1]
+    if "error" in first:  # no permission: say so once instead of 1,000 times
+        print("URL inspection failed:", first["error"])
+        return 1
+    with concurrent.futures.ThreadPoolExecutor(8) as ex:
+        res = dict(ex.map(lambda p: inspect(p, site), paths))
+    secs, left = {}, {}
+    for p, r in res.items():
+        o = secs.setdefault(section(p), {"checked": 0, "indexed": 0, "states": collections.Counter()})
+        o["checked"] += 1
+        o["states"][r.get("state") or r.get("error", "unknown")[:60]] += 1
+        if r.get("verdict") == "PASS":
+            o["indexed"] += 1
+        else:
+            left[p] = {k: v for k, v in r.items() if v and k != "verdict"}
+            if left[p].get("canonical") == BASE + p:
+                del left[p]["canonical"]
+    out = {"generated": today.isoformat(), "note": "Google index status. Sections ending in /* are samples.",
+           "by_section": dict(sorted(secs.items())), "not_indexed": dict(sorted(left.items()))}
+    (OUT / "index.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("checked", len(res), "indexed", sum(o["indexed"] for o in secs.values()))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
