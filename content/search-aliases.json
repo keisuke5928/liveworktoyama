@@ -1562,5 +1562,12 @@
   "ja": ["ハラル", "ハラール", "ムスリム", "イスラム教", "豚肉なし", "モスク", "礼拝", "ハラール食材"],
   "vi": ["halal", "đồ ăn halal", "thịt halal", "đạo Hồi", "không thịt heo", "nhà thờ Hồi giáo"],
   "id": ["halal", "makanan halal", "restoran halal", "toko halal", "daging halal", "masjid", "musala", "salat", "tanpa babi", "Muslim"]
+ },
+ "marriage-and-divorce": {
+  "en": ["marriage", "get married", "marry a Japanese", "wedding", "divorce", "spouse visa", "husband died", "wife died", "domestic violence", "custody"],
+  "easy": ["けっこん", "りこん", "おっと", "つま", "ぼうりょく"],
+  "ja": ["結婚", "婚姻届", "国際結婚", "離婚", "離婚届", "配偶者ビザ", "親権", "DV", "死別"],
+  "vi": ["kết hôn", "đăng ký kết hôn", "lấy chồng Nhật", "lấy vợ", "cưới", "ly hôn", "ly dị", "visa vợ chồng", "bạo lực gia đình", "quyền nuôi con"],
+  "id": ["menikah", "nikah", "kawin", "menikah dengan orang Jepang", "cerai", "bercerai", "visa pasangan", "KDRT", "hak asuh"]
  }
 }

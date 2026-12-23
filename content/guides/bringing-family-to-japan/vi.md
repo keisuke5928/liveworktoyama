@@ -56,6 +56,7 @@ Trang Dependent liệt kê các giấy sau cho đơn COE. Giấy cấp tại Nh�
 2. Địa chỉ TP. Toyama: Phòng Công dân. Bảo hiểm y tế quốc dân: 076-443-2064.
 3. Tư vấn bằng tiếng mẹ đẻ: Trung tâm hỗ trợ người nước ngoài tỉnh Toyama, 076-441-6330, ngày thường 9:00–17:00.
 4. Khi gia hạn sau này, xem [Gia hạn thời gian lưu trú](/vi/guides/renewing-your-stay/). Vĩnh trú: [Vĩnh trú](/vi/guides/permanent-residence/).
+5. Đăng ký kết hôn hoặc ly hôn ở Nhật: [Kết hôn và ly hôn](/vi/guides/marriage-and-divorce/).
 +++ links
 - [Tư cách lưu trú gia đình (Cục Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/status/dependent.html)
 - [Danh sách tư cách lưu trú (tiếng Nhật)](https://www.moj.go.jp/isa/applications/status/qaq5.html)

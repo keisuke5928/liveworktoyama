@@ -32,7 +32,9 @@
   "emergency number": "/guides/help-in-your-language/",
   "paid leave days": "/paid-leave/",
   "halal": "/guides/halal-food-in-toyama/",
-  "mosque": "/guides/halal-food-in-toyama/"
+  "mosque": "/guides/halal-food-in-toyama/",
+  "get married": "/guides/marriage-and-divorce/",
+  "divorce": "/guides/marriage-and-divorce/"
  },
  "vi": {
   "gửi tiền về nhà": "/guides/sending-money-abroad/",
@@ -60,7 +62,9 @@
   "học tiếng Nhật ở đâu": "/guides/learning-japanese/",
   "làm thêm 28 giờ": "/news/2026-12-11-students-winter-break-part-time/",
   "sinh con": "/guides/pregnancy-and-birth/",
-  "halal": "/guides/halal-food-in-toyama/"
+  "halal": "/guides/halal-food-in-toyama/",
+  "kết hôn": "/guides/marriage-and-divorce/",
+  "ly hôn": "/guides/marriage-and-divorce/"
  },
  "id": {
   "kirim uang ke rumah": "/guides/sending-money-abroad/",
@@ -85,7 +89,9 @@
   "belajar bahasa Jepang": "/guides/learning-japanese/",
   "kerja 28 jam": "/students/",
   "makanan halal": "/guides/halal-food-in-toyama/",
-  "masjid": "/guides/halal-food-in-toyama/"
+  "masjid": "/guides/halal-food-in-toyama/",
+  "menikah": "/guides/marriage-and-divorce/",
+  "cerai": "/guides/marriage-and-divorce/"
  },
  "ja": {
   "在留カードをなくした": "/guides/passport-renewal-loss/",
@@ -110,7 +116,9 @@
   "日本語教室": "/guides/learning-japanese/",
   "アルバイト 28時間": "/news/2026-12-11-students-winter-break-part-time/",
   "妊娠": "/guides/pregnancy-and-birth/",
-  "パスポート 期限": "/guides/passport-renewal-loss/"
+  "パスポート 期限": "/guides/passport-renewal-loss/",
+  "結婚": "/guides/marriage-and-divorce/",
+  "離婚": "/guides/marriage-and-divorce/"
  },
  "easy": {
   "びょうき": "/guides/sick-or-hurt/",
@@ -130,6 +138,7 @@
   "びょういん": "/guides/sick-or-hurt/",
   "けいさつ": "/help/accident/",
   "ぜいきん": "/guides/tax-return/",
-  "アパート": "/guides/renting-an-apartment/"
+  "アパート": "/guides/renting-an-apartment/",
+  "けっこん": "/guides/marriage-and-divorce/"
  }
 }

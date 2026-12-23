@@ -56,6 +56,7 @@ Immigration’s Dependent page lists these for a COE application. Japanese paper
 2. Toyama City address: Citizens Section. National Health Insurance: 076-443-2064.
 3. Help in your language: Toyama Foreign Resident Support Center, 076-441-6330, weekdays 9:00 to 17:00.
 4. To renew a stay later, see [Renewing your stay](/en/guides/renewing-your-stay/). Permanent residence: [Permanent residence](/en/guides/permanent-residence/).
+5. To register a marriage in Japan, or after a divorce: [Marriage and divorce in Japan](/en/guides/marriage-and-divorce/).
 +++ links
 - [Dependent status (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/status/dependent.html)
 - [List of statuses of residence (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/status/qaq5.html)
