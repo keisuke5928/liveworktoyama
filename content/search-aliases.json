@@ -997,11 +997,17 @@
     "en": [
       "winter clothes Toyama",
       "heating cost Japan",
+      "kerosene heater",
+      "kerosene",
+      "carbon monoxide",
+      "electricity bill winter",
       "how to stay warm Toyama"
     ],
     "easy": [
       "ふゆの ふく とやま",
       "だんぼう",
+      "とうゆ",
+      "ストーブ",
       "さむい へや",
       "ふゆ ふく とやま",
       "だんぼう でんきだい"
@@ -1009,17 +1015,25 @@
     "ja": [
       "冬の服装 富山",
       "暖房 電気代",
+      "灯油",
+      "石油ストーブ",
+      "一酸化炭素中毒",
       "寒い 部屋"
     ],
     "vi": [
       "quần áo mùa đông Toyama",
       "sưởi ấm Nhật",
+      "lò sưởi dầu",
+      "dầu hỏa",
+      "ngộ độc khí CO",
       "tiền điện mùa đông",
       "tiền sưởi đắt"
     ],
     "id": [
       "pakaian musim dingin Toyama",
       "pemanas Jepang",
+      "minyak tanah",
+      "keracunan gas",
       "tagihan listrik musim dingin",
       "biaya pemanas mahal"
     ]
