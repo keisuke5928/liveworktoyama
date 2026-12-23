@@ -31,7 +31,7 @@ Pedoman juga melihat apakah Anda menaati kewajiban imigrasi, membayar pajak dan 
 
 ## Kapan dan di mana mengajukan di Toyama?
 1. Ajukan ke kantor imigrasi wilayah tempat Anda tinggal, sebelum masa tinggal berakhir.
-2. Kantor Cabang Toyama, Biro Imigrasi Regional Nagoya: lantai 1 terminal domestik Bandara Toyama, 30 Akigashima, Kota Toyama. Telepon 076-495-1580. Jam loket: hari kerja 9.00–16.00. Tutup Sabtu, Minggu, dan hari libur.
+2. Kantor Cabang Toyama, Biro Imigrasi Regional Nagoya: lantai 1 terminal domestik Bandara Toyama, 30 Akigashima, Kota Toyama. Telepon 076-495-1580. Jam loket: hari kerja 9.00–16.00. Tutup Sabtu, Minggu, dan hari libur. Jadwal bus dan parkir: [Kantor Imigrasi Toyama](/id/guides/toyama-immigration-office/).
 3. Pertanyaan formulir: Pusat Informasi Izin Tinggal, 0570-013904 (hari kerja).
 4. Imigrasi menerbitkan daftar periksa. Jika ada satu saja jawaban “Tidak”, halaman itu menyatakan izin lebih mungkin ditolak. Daftar tanpa “Tidak” tidak menjamin izin.
 5. Penjamin biasanya warga Jepang, penduduk tetap, atau penduduk tetap khusus yang tinggal di Jepang.

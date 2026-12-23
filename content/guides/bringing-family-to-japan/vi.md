@@ -28,7 +28,7 @@ Trang Dependent của Cục Xuất nhập cảnh liệt kê vợ/chồng hoặc 
 1. Bước đầu thường là Giấy chứng nhận tư cách lưu trú (COE) cho tư cách gia đình. Nộp sớm để kịp trước khi nhập cảnh.
 2. Khi có giấy, người thân xin visa tại đại sứ quán hoặc lãnh sự quán Nhật, rồi nhập cảnh.
 3. Người ở Nhật, hoặc người được nhập cảnh cho phép, có thể nộp giấy. Hỏi trung tâm thông tin ai được nộp hộ.
-4. Ở Toyama: Chi nhánh Toyama của Cục Xuất nhập cảnh Nagoya, tầng 1 nhà ga quốc nội sân bay Toyama, 30 Akigashima, TP. Toyama. Điện thoại 076-495-1580. Ngày thường 9:00–16:00.
+4. Ở Toyama: Chi nhánh Toyama của Cục Xuất nhập cảnh Nagoya, tầng 1 nhà ga quốc nội sân bay Toyama, 30 Akigashima, TP. Toyama. Điện thoại 076-495-1580. Ngày thường 9:00–16:00. Giờ xe buýt và bãi đỗ: [Nyukan Toyama](/vi/guides/toyama-immigration-office/).
 
 ## Cục Xuất nhập cảnh liệt kê giấy tờ gì?
 Trang Dependent liệt kê các giấy sau cho đơn COE. Giấy cấp tại Nhật phải trong vòng 3 tháng kể từ ngày cấp. Giấy tiếng nước ngoài cần bản dịch tiếng Nhật.

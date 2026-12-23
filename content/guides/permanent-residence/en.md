@@ -31,7 +31,7 @@ The guideline also looks at whether you followed immigration duties, paid taxes 
 
 ## When and where do I apply in Toyama?
 1. Apply at the regional immigration office for the place where you live, before your period of stay ends.
-2. Toyama Branch Office, Nagoya Regional Immigration Services Bureau: Toyama Airport domestic terminal 1F, 30 Akigashima, Toyama City. Phone 076-495-1580. Window hours: weekdays 9:00 to 16:00. Closed Saturdays, Sundays and holidays.
+2. Toyama Branch Office, Nagoya Regional Immigration Services Bureau: Toyama Airport domestic terminal 1F, 30 Akigashima, Toyama City. Phone 076-495-1580. Window hours: weekdays 9:00 to 16:00. Closed Saturdays, Sundays and holidays. Bus times and parking: [Toyama Immigration Office](/en/guides/toyama-immigration-office/).
 3. Questions about forms: Immigration Information Center, 0570-013904 (weekdays).
 4. Immigration publishes checklists. If even one answer is “No”, the page says permission is more likely to be refused. A checklist with no “No” does not promise permission.
 5. A guarantor is usually a Japanese national, permanent resident or special permanent resident living in Japan.

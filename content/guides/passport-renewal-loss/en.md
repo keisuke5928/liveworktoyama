@@ -36,7 +36,7 @@ Your passport is issued by your own country. The city office and immigration in 
 1. Keep your residence card. A new passport number is not printed on the residence card.
 2. Immigration says you can carry both the old and new passports. You do not have to move stamps to the new passport.
 3. If you want valid stamps moved, take both passports to the immigration office for your address. If you lost the old passport, also bring the loss papers if you have them.
-4. In Toyama, that office is the Toyama Branch of Nagoya Regional Immigration: 1F, Toyama Airport domestic terminal, 30 Akigashima, Toyama City. Phone 076-495-1580. Weekdays 9:00 to 16:00.
+4. In Toyama, that office is the Toyama Branch of Nagoya Regional Immigration: 1F, Toyama Airport domestic terminal, 30 Akigashima, Toyama City. Phone 076-495-1580. Weekdays 9:00 to 16:00. Bus times and parking: [Toyama Immigration Office](/en/guides/toyama-immigration-office/).
 
 ## What if I also lose my residence card?
 1. Apply for a new residence card at immigration within 14 days after you notice the loss.

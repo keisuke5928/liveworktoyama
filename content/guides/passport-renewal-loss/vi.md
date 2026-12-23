@@ -36,7 +36,7 @@ Hộ chiếu do nước bạn cấp. Tòa thị chính và cục xuất nhập c
 1. Giữ thẻ cư trú. Số hộ chiếu không in trên thẻ cư trú.
 2. Cục xuất nhập cảnh cho biết mang cả hộ chiếu cũ và mới thì làm thủ tục được. Không bắt buộc chuyển dấu sang hộ chiếu mới.
 3. Nếu muốn chuyển dấu còn hạn, mang cả hai hộ chiếu đến cục xuất nhập cảnh nơi bạn sống. Nếu mất hộ chiếu cũ, mang giấy tờ mất nếu có.
-4. Ở Toyama: Chi nhánh Toyama, Cục xuất nhập cảnh Nagoya, tầng 1 nhà ga nội địa sân bay Toyama, 30 Akigashima. Điện thoại 076-495-1580. Ngày thường 9:00–16:00.
+4. Ở Toyama: Chi nhánh Toyama, Cục xuất nhập cảnh Nagoya, tầng 1 nhà ga nội địa sân bay Toyama, 30 Akigashima. Điện thoại 076-495-1580. Ngày thường 9:00–16:00. Giờ xe buýt và bãi đỗ: [Nyukan Toyama](/vi/guides/toyama-immigration-office/).
 
 ## Nếu mất cả thẻ cư trú?
 1. Xin cấp lại thẻ cư trú tại cục xuất nhập cảnh trong 14 ngày kể từ khi biết bị mất.

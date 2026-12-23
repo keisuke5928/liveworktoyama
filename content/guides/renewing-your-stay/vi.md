@@ -9,7 +9,7 @@ description: Khi nào và ở đâu nộp đơn gia hạn thời gian lưu trú 
 ## Ở Toyama nộp đơn ở đâu?
 1. Văn phòng chi nhánh Toyama, Cục Quản lý Xuất nhập cảnh khu vực Nagoya: tầng 1 nhà ga quốc nội Sân bay Toyama, 30 Akigashima, TP. Toyama. Điện thoại 076-495-1580.
 2. Giờ làm việc: 9:00–16:00 ngày thường (nghỉ thứ Bảy, Chủ nhật, ngày lễ). Quầy nhận đơn mở 9:00–12:00 và 13:00–16:00.
-3. Có xe buýt từ khu vực ga Toyama đến Sân bay Toyama.
+3. Có xe buýt từ khu vực ga Toyama đến Sân bay Toyama. Giờ xe buýt và bãi đỗ: [Nyukan Toyama](/vi/guides/toyama-immigration-office/).
 4. Có thể nộp đơn trực tuyến. Công ty, trường học hoặc nghiệp đoàn được Cục Xuất nhập cảnh chấp thuận có thể nộp thay bạn.
 
 ## Lệ phí bao nhiêu?

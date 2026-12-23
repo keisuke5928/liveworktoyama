@@ -31,7 +31,7 @@ Hướng dẫn cũng xem việc tuân thủ nghĩa vụ xuất nhập cảnh, n�
 
 ## Ở Toyama nộp đơn khi nào, ở đâu?
 1. Nộp tại cục xuất nhập cảnh nơi bạn sống, trước khi hết thời hạn lưu trú.
-2. Chi nhánh Toyama, Cục Xuất nhập cảnh Nagoya: tầng 1 nhà ga quốc nội sân bay Toyama, 30 Akigashima, TP. Toyama. Điện thoại 076-495-1580. Giờ cửa: ngày thường 9:00–16:00. Nghỉ thứ Bảy, Chủ nhật và ngày lễ.
+2. Chi nhánh Toyama, Cục Xuất nhập cảnh Nagoya: tầng 1 nhà ga quốc nội sân bay Toyama, 30 Akigashima, TP. Toyama. Điện thoại 076-495-1580. Giờ cửa: ngày thường 9:00–16:00. Nghỉ thứ Bảy, Chủ nhật và ngày lễ. Giờ xe buýt và bãi đỗ: [Nyukan Toyama](/vi/guides/toyama-immigration-office/).
 3. Hỏi về giấy tờ: Trung tâm thông tin lưu trú, 0570-013904 (ngày thường).
 4. Cục xuất nhập cảnh có bảng kiểm. Nếu có dù chỉ một câu “Không”, trang này nói khả năng bị từ chối cao hơn. Bảng kiểm không có “Không” cũng không bảo đảm được cấp phép.
 5. Người bảo lãnh thường là người Nhật, người vĩnh trú hoặc người vĩnh trú đặc biệt đang sống ở Nhật.
