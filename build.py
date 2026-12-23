@@ -971,6 +971,35 @@ def hero_photo(lang):
     return f'<figure class="hero-photo">{pic}<figcaption>{esc(t(lang, "photo_credit"))}: Live &amp; Work Toyama</figcaption></figure>'
 
 
+def ai_photo(name, alt="", cls="ph"):
+    """Picture made with AI (static/img/ai/, 2026-12-23): mood pictures for job types, guide topics and plans.
+    Never a real company, person or place, so every block that uses them shows ai_note()."""
+    if not (ROOT / f"static/img/ai/{name}-720.jpg").exists():
+        return ""
+    src = f"/img/ai/{name}"
+    return (f'<picture class="{cls}"><source type="image/webp" srcset="{src}-360.webp 360w, {src}-720.webp 720w" sizes="(min-width:821px) 360px, 50vw">'
+            f'<img src="{src}-720.jpg" width="720" height="480" alt="{esc(alt)}" loading="lazy" decoding="async"></picture>')
+
+
+def ai_note(lang):
+    return f'<p class="note ai-note">{esc(t(lang, "ai_note"))}</p>'
+
+
+def job_type_tiles(lang):
+    """Job types as photo tiles with the number of open jobs, most jobs first."""
+    n = {c: sum(1 for j in JOBS + AUTO_JOBS if j.get("category") == c) for c in JOB_CATS}
+    order = sorted((c for c in JOB_CATS if n[c] and ai_photo("job-" + c)), key=lambda c: -n[c])
+    rest = [c for c in JOB_CATS if n[c] and c not in order]
+    tiles = "".join(f'<li><a class="ptile" href="/{lang}/jobs/search/?cat={c}" data-cta="job_type_tile">{ai_photo("job-" + c)}'
+                    f'<b>{esc(t(lang, "job_cat_" + c))} <span>{n[c]:,}</span></b></a></li>' for c in order)
+    chips = "".join(f'<a class="chip" href="/{lang}/jobs/search/?cat={c}">{esc(t(lang, "job_cat_" + c))} <span>{n[c]}</span></a>' for c in rest)
+    return f'<ul class="ptiles">{tiles}</ul>' + (f'<div class="chips">{chips}</div>' if chips else "") + ai_note(lang)
+
+
+def topic_photo(x):
+    return ai_photo("job-manufacturing" if x["id"] == "industry" else "topic-" + x["id"])
+
+
 def card_pdf(lang):
     return f"/cards/lwt-card-{lang}.pdf" if (ROOT / "static" / "cards" / f"lwt-card-{lang}.pdf").exists() else None
 
@@ -1095,7 +1124,8 @@ def build_home(lang):
                  + (f'<span class="why"><b>{esc(t(lang, "job_why"))}</b><ul>' + "".join(f"<li>{esc(w)}</li>" for w in why[:3]) + '</ul></span>' if why else "") + '</a>')
     jobs = (f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_jobs"))}</h2><a href="/{lang}/jobs/">{esc(t(lang, "jobs_total", n=f"{len(allj):,}"))} →</a></div>'
             f'<div class="jobs2">{find}<div>' + (f'<h3>{esc(t(lang, "home_featured"))}</h3><div class="feat3">{feat}</div>' if feat else "") + '</div></div>'
-            f'<p class="note noref">{esc(t(lang, "job_no_referral"))}</p>')
+            f'<p class="note noref">{esc(t(lang, "job_no_referral"))}</p>'
+            f'<h3 class="ptiles-h">{esc(t(lang, "f_cat"))}</h3>{job_type_tiles(lang)}')
     body += "\n" + band(jobs, cls="tint")
     # 4. Town map: job counts by town are shown on the map only
     if TOWN_MAP:
@@ -1123,11 +1153,9 @@ def build_home(lang):
                   f'<h3><a href="{url}">{esc(news_title(n, lang))}</a></h3></article>')
     body += "\n" + band(f'{sea}<div class="shead"><h2 class="sh">{esc(t(lang, "home_news"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{cards}</div>', cls="tint")
     # 6. Life guides
-    tiles = ""
-    for g in GUIDES[:6]:
-        d = g["lang"].get(lang) or g["lang"]["en"]
-        tiles += f'<a class="card gtile" href="/{lang}/guides/{g["slug"]}/" data-cta="home_guide"><b>{esc(d["title"])}</b><span class="note">{esc(d.get("description", ""))}</span></a>'
-    body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><div class="ggrid">{tiles}</div>'
+    tiles = "".join(f'<li><a class="ptile" href="/{lang}/guides/#topic-{x["id"]}" data-cta="home_guide_topic">{topic_photo(x)}<b>{esc(x["title"][lang])}</b></a></li>' for x in GUIDE_TOPICS)
+    first = "".join(f'<a class="chip" href="/{lang}/guides/{g["slug"]}/" data-cta="home_guide">{esc((g["lang"].get(lang) or g["lang"]["en"])["title"])}</a>' for g in GUIDES[:6])
+    body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "nav_guides"))}</h2><a href="/{lang}/guides/">{esc(t(lang, "home_guides_n", n=len(GUIDES)))} →</a></div><ul class="ptiles five">{tiles}</ul>{ai_note(lang)}<div class="chips">{first}</div>'
                         f'<div class="btns home-actions"><a class="btn sm" href="/{lang}/take-home-pay/" data-cta="home_paycalc">{esc(paycalc.D["text"][lang]["h1"])}</a>'
                         f'<a class="btn sm ghost" href="/{lang}/search/">{esc(t(lang, "content_search"))}</a></div>')
     # 7. Contact card (PDF) for people and for companies; 8. follow and updates
@@ -1386,10 +1414,10 @@ def build_guides_list(lang):
                         + f'<div class="btns"><a class="btn sm" href="/{lang}/take-home-pay/" data-cta="guides_paycalc">{esc(paycalc.D["text"][lang]["h1"])}</a>'
                           f'<a class="btn sm ghost" href="/{lang}/search/?type=guides" data-cta="guides_search">{esc(t(lang, "content_search_guides"))}</a></div>', cls="first-visit")
     secs = "".join(
-        f'<section class="guide-topic" aria-labelledby="topic-{x["id"]}"><h2 id="topic-{x["id"]}" tabindex="-1">{icon(x["icon"])}{esc(x["title"][lang])}</h2><ul class="glist">'
+        f'<section class="guide-topic" aria-labelledby="topic-{x["id"]}">{topic_photo(x)}<h2 id="topic-{x["id"]}" tabindex="-1">{icon(x["icon"])}{esc(x["title"][lang])}</h2><ul class="glist">'
         + "".join(f'<li><a href="/{lang}/guides/{g["slug"]}/" data-cta="guides_list"><b>{esc(g["lang"][lang]["title"])}</b>'
                   f'<span class="note">{esc(g["lang"][lang]["description"])}</span></a></li>' for g in items[x["id"]]) + "</ul></section>" for x in groups)
-    body += "\n" + band(f'<p class="note" data-guide-none role="status" hidden>{esc(t(lang, "no_results"))} <a href="/{lang}/search/">{esc(t(lang, "content_search_guides"))}</a></p><div class="gtopics">{secs}</div>', cls="tint")
+    body += "\n" + band(f'<p class="note" data-guide-none role="status" hidden>{esc(t(lang, "no_results"))} <a href="/{lang}/search/">{esc(t(lang, "content_search_guides"))}</a></p><div class="gtopics">{secs}</div>{ai_note(lang)}', cls="tint")
     body += "\n" + band(lang_chips(lang, lambda l: f"/{l}/guides/", "guides_lang_"))
     body += "\n" + band(share_block(lang, path, t(lang, "guides_h1"), kind="page"), narrow=True)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (t(lang, "nav_guides"), path)]
@@ -2412,11 +2440,8 @@ def build_jobs(lang):
         links = "".join(
             f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))} <span>{len(all_jobs_in(r))}</span></a>'
             for r in REGION_ORDER if all_jobs_in(r))
-        per_cat = {c: sum(1 for j in JOBS + AUTO_JOBS if j.get("category") == c) for c in JOB_CATS}
-        types = "".join(f'<a class="chip" href="/{lang}/jobs/search/?cat={c}">{esc(t(lang, "job_cat_" + c))} <span>{n}</span></a>'
-                        for c, n in sorted(per_cat.items(), key=lambda x: -x[1]) if n)
-        inner += (f'<div class="two-lists"><div><h2>{esc(t(lang, "jobs_by_city"))}</h2><div class="chips">{links}</div></div>'
-                  f'<div><h2>{esc(t(lang, "f_cat"))}</h2><div class="chips">{types}</div></div></div>'
+        inner += (f'<h2>{esc(t(lang, "f_cat"))}</h2>{job_type_tiles(lang)}'
+                  f'<h2>{esc(t(lang, "jobs_by_city"))}</h2><div class="chips">{links}</div>'
                   + (f'<p><a class="btn ghost sm" href="/{lang}/employers/">{esc(t(lang, "employers_link"))}</a></p>' if EMPLOYERS or COMPANIES else "")
                   + jobs_about(lang, t(lang, "jobs_lead")))
         if JOBS:
@@ -3106,6 +3131,7 @@ def build_ja_page(name, section):
     if name == "partners":
         ld.append(partners_webpage_ld(meta))
     body = body.replace("<!--CRUMBS-->", crumbs_html(crumbs, "ja"))
+    body = re.sub(r"<!--AI:([a-z-]+)-->", lambda m: ai_photo(m[1]), body).replace("<!--AINOTE-->", ai_note("ja"))
     if "<!--COLUMNS-->" in body:
         body = body.replace("<!--COLUMNS-->", biz_column_groups_html(compact=True) if BIZ_COLUMNS else "")
     if "<!--STATS-->" in body:  # numbers that update every day

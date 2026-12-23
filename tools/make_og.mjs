@@ -65,7 +65,7 @@ function jaDoc(file) {
 
 jobs.push({ lang: 'ja', key: 'partners', label: '学校・自治体のみなさまへ', title: '紹介・リンク設置キット', sub: 'ポスター、連絡先カード、紹介文を無料で使えます', icon: 'book' });
 jobs.push({ lang: 'ja', key: 'about', label: 'About / 掲載方針', title: '運営者情報と求人掲載方針', sub: '職業紹介や応募の取り次ぎはしません', icon: 'book' });
-jobs.push({ lang: 'ja', key: 'business', label: '企業のみなさまへ', title: '富山の外国人採用支援', sub: '多言語の求人・SNS広告・面接通訳', icon: 'work' });
+jobs.push({ lang: 'ja', key: 'business', label: '企業のみなさまへ', title: '富山の外国人採用支援', sub: '多言語の求人・SNS広告・面接通訳', icon: 'work', photo: 'static/img/ai/biz-hero-1280.jpg' });
 jobs.push({ lang: 'ja', key: 'poster', label: '掲示用ポスター', title: '外国人の方向け A4ポスター', sub: '寮・休憩室・窓口に貼れます', icon: 'book' });
 jobs.push({ lang: 'ja', key: 'yado-app', label: '宿のはじめて帳', title: '外国人スタッフ向けアプリ', sub: '開発中。試験導入する宿を募集しています', icon: 'home' });
 jobs.push({ lang: 'ja', key: 'column', label: '企業向けコラム', title: '富山の外国人採用', sub: '届出、在留カード、受け入れ準備、定着フォロー', icon: 'work' });
@@ -105,7 +105,10 @@ h1{font-size:${String(j.key).startsWith('column') ? (j.title.length > 36 ? 38 : 
 .sub{font-size:28px;line-height:1.4;color:#cfe0f2;font-weight:500}
 .foot{position:absolute;left:86px;right:70px;bottom:44px;height:86px;display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:18px;padding:0 28px}
 .foot img{height:54px}.foot span{color:#00255f;font-weight:700;font-size:26px}
-</style></head><body><div class="band"></div><div class="wrap">
+.photo{position:absolute;inset:0 0 0 38%;background-size:cover;background-position:55% 40%}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#00255f 0%,rgb(0 37 95 / .72) 35%,rgb(0 37 95 / .2) 100%)}
+.ai{position:absolute;right:18px;top:14px;font-size:17px;color:#fff;text-shadow:0 1px 4px #000}
+</style></head><body>${j.photo ? `<div class="photo" style="background-image:url(data:image/jpeg;base64,${fs.readFileSync(path.join(ROOT, j.photo)).toString('base64')})"></div><span class="ai">イメージ（AIで作成）</span>` : ''}<div class="band"></div><div class="wrap">
 <div class="label"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc999" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[j.icon] || ''}</svg>${esc(j.label)}</div>
 <h1>${heading(j)}</h1>${j.sub && j.sub !== j.title ? `<p class="sub">${esc(j.sub)}</p>` : ''}</div>
 <div class="foot"><img src="${logo}" alt=""><span>liveworktoyama.com</span></div></body></html>`;
