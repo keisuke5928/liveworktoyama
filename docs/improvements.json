@@ -490,5 +490,49 @@
    "site_clicks": 27,
    "site_impressions": 2766
   }
+ },
+ {
+  "id": "2026-12-23-13",
+  "date": "2026-12-23",
+  "kind": "quality",
+  "title": "改善の候補と答え合わせを、日本からの訪問の数字で行うようにした。Google の登録状況も週1回測る",
+  "why": "28日の利用者1,063人のうち707人がアメリカからの、すぐ閉じる訪問（ほとんどボット）。日本は152人で、全体の数字では良し悪しが見えない",
+  "pages": [],
+  "metric": "engaged",
+  "undo": "fetch_metrics.py・improve.py・dashboard_data.py の japan の部分を外す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 27,
+   "impressions": 2766,
+   "views": 299,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766
+  }
+ },
+ {
+  "id": "2026-12-23-14",
+  "date": "2026-12-23",
+  "kind": "reading",
+  "title": "市町村ページの最初の画面を、求人の答え（件数・職種・給料・働き方）に変えた",
+  "why": "28日で表示402・クリック0。検索語は「○○市 求人」なのに、スマホの最初の画面の半分が地図で、最初の求人3件は同じ会社だった",
+  "pages": [
+   "/ja/towns"
+  ],
+  "metric": "search",
+  "undo": "build.py の town_facts と one_per_employer を使わず、地図を先頭に戻す",
+  "check_from": "2027-01-08",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 383,
+   "views": 2,
+   "engaged": 75,
+   "apply": 8,
+   "cta": 15,
+   "site_clicks": 27,
+   "site_impressions": 2766
+  }
  }
 ]

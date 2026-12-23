@@ -14,6 +14,7 @@ Content layout
   content/pages-ja/<name>.html      Japanese-only pages (business, partners, about)
 """
 import datetime
+import functools
 import hashlib
 import html
 import json
@@ -2318,20 +2319,55 @@ def news_cards(items, lang):
     return out
 
 
+@functools.lru_cache(maxsize=1)
+def job_rows():
+    return job_index()
+
+
+def town_facts(lang, r, items):
+    """First screen of a town page: what kinds of jobs, how many and the usual pay, all counted from the open listings."""
+    base = f"/{lang}/jobs/search/?city={r}"
+    groups = sorted(citycat_groups(r).items(), key=lambda x: -len(x[1]))
+    chips = "".join(f'<a class="chip" href="/{lang}/jobs/{region_slug(r)}/{c}/">{esc(t(lang, "job_cat_" + c))} <span>{len(v)}</span></a>' for c, v in groups)
+    jobs = [j for _, j in items]
+    quick = [("emp_full_time", "&amp;emp=full_time", sum(j["employment"] == "full_time" for j in jobs)),
+             ("emp_part_time", "&amp;emp=part_time", sum(j["employment"] == "part_time" for j in jobs)),
+             ("opt_housing", "&amp;housing=1", sum(1 for x in job_rows() if x["r"] == r and x["hs"]))]
+    links = "".join(f'<li><a href="{base}{q}">{esc(t(lang, k))}</a> <b>{n}</b></li>' for k, q, n in quick if n)
+    pays = ""
+    for per in ("month", "hour"):
+        v = [j["pay"]["min"] for j in jobs if (j.get("pay") or {}).get("per") == per and j["pay"].get("min")]
+        if len(v) >= 10:  # too few listings do not show a usual amount
+            pays += f'<div><dt>{esc(t(lang, "town_pay_" + per))}</dt><dd>{fmt_yen(paystats._mid(v))}<span>{esc(t(lang, "town_pay_n", n=len(v)))}</span></dd></div>'
+    return (f'<div class="town-facts">' + (f'<dl>{pays}</dl><p class="note">{esc(t(lang, "town_pay_note"))}</p>' if pays else "")
+            + (f'<ul>{links}</ul>' if links else "") + "</div>",
+            f'<nav class="chips town-cats" aria-label="{esc(t(lang, "jobs_by_cat_in_city"))}">{chips}</nav>' if chips else "")
+
+
+def one_per_employer(items, n):
+    """The newest listings, one per company first, so that one chain does not fill the list."""
+    items = sorted(items, key=lambda kj: kj[1].get("published") or kj[1].get("checked") or "", reverse=True)
+    seen, first, rest = set(), [], []
+    for kj in items:
+        name = kj[1].get("employer_ja") or pick(kj[1].get("employer") or {"ja": ""}, "ja")
+        (rest if name in seen else first).append(kj)
+        seen.add(name)
+    return (first + rest)[:n]
+
+
 def build_town(lang, r):
     city = t(lang, "region_" + r)
     path = town_path(lang, r)
     items = all_jobs_in(r)
     h1 = t(lang, "town_h1", city=city)
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (city, path)]
+    facts, cats = town_facts(lang, r, items) if items else ("", "")
     body = band(f'<div class="town-hero"><div>{crumbs_html(crumbs, lang)}<h1>{esc(h1)}</h1><p class="lead">{esc(t(lang, "town_lead", city=city))}</p>'
-                f'<p class="tstat">{esc(t(lang, "jobs_count", n=len(items)))}</p>'
+                f'<p class="tstat">{esc(t(lang, "jobs_count", n=len(items)))}</p>{cats}'
                 + (f'<div class="btns"><a class="btn" href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "town_jobs_all", n=len(items), city=city))}</a></div>' if items else "")
-                + f'</div><div class="town-map">{town_map(lang, r)}</div></div>', cls="map-hero")
+                + f'</div>{facts}</div>', cls="map-hero")
     local = [n for n in NEWS if n.get("region") == r and lang in n["lang"]]
-    if local:
-        body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_news_h", city=city))}</h2></div><div class="ngrid">{news_cards(local[:6], lang)}</div>')
-    newest = sorted(items, key=lambda kj: kj[1].get("published") or kj[1].get("checked") or "", reverse=True)[:4]
+    newest = one_per_employer(items, 6)
     if newest:
         cards = "".join(job_card(j, lang) if kind == "c" else auto_card(j, lang) for kind, j in newest)
         jobs = (f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_jobs_h", city=city))}</h2>'
@@ -2339,13 +2375,15 @@ def build_town(lang, r):
                 f'<div class="newslist">{cards}</div><p class="note">{esc(t(lang, "jobs_note"))}</p>')
     else:
         jobs = f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_jobs_h", city=city))}</h2></div><p>{esc(t(lang, "town_jobs_none"))}</p>'
-    body += "\n" + band(jobs, cls="tint")
+    body += "\n" + band(jobs, cls="tint")  # jobs first: most people arrive from a search for jobs in the town
+    if local:
+        body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_news_h", city=city))}</h2></div><div class="ngrid">{news_cards(local[:6], lang)}</div>')
     pref = [n for n in NEWS if n.get("region") != r and lang in n["lang"]][:3]
     if pref:
         body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_pref_h"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{news_cards(pref, lang)}</div>')
     tiles = guide_tiles(lang, TOWN_GUIDES)
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "town_guides_h"))}</h2></div><div class="ggrid">{tiles}</div>'
-                         f'<div class="shead" style="margin-top:32px"><h2 class="sh">{esc(t(lang, "town_other_h"))}</h2></div><div class="chips">{town_chips(lang, r)}</div>', cls="tint")
+                         f'<div class="shead" style="margin-top:32px"><h2 class="sh">{esc(t(lang, "town_other_h"))}</h2></div><div class="chips">{town_chips(lang, r)}</div><div class="town-map small">{town_map(lang, r)}</div>', cls="tint")
     body += "\n" + band(f'<p class="note">Map: {esc(TOWN_MAP["source"])}</p>', top0=True)
     last = max([j["checked"] for _, j in items], default=None)
     town_parts = [{"@type": "WebPage", "name": t(lang, "jobs_city_h1", city=city), "url": BASE + f"/{lang}/jobs/{region_slug(r)}/"}]
