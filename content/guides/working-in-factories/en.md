@@ -19,6 +19,8 @@ Yes. The fields are "industrial products manufacturing" and "food and beverage m
 
 For your own case, ask immigration or a gyoseishoshi (administrative scrivener).
 
+After (i), you can move up to (ii), which has no limit on your total stay. The test and the experience you need: [Specified Skilled Worker (ii)](/en/guides/specified-skilled-worker-2/).
+
 ## Do I need to speak Japanese well?
 Many factory jobs need only basic Japanese. But you must understand safety rules and instructions. Check "Japanese" in each listing.
 

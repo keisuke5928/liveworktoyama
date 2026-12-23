@@ -1837,6 +1837,39 @@
       "meminjamkan kartu izin tinggal"
     ]
   },
+  "specified-skilled-worker-2": {
+    "en": [
+      "Specified Skilled Worker 2",
+      "SSW 2",
+      "SSW ii",
+      "tokutei ginou 2",
+      "tokutei gino 2"
+    ],
+    "easy": [
+      "とくていぎのう 2ごう",
+      "とくてい ぎのう 2",
+      "5ねん おわる"
+    ],
+    "ja": [
+      "特定技能2号",
+      "特定技能 5年 終わる",
+      "特定技能2号 試験",
+      "特定技能 家族",
+      "特定技能 実務経験"
+    ],
+    "vi": [
+      "tokutei 2",
+      "tokutei ginou 2",
+      "kỹ năng đặc định số 2",
+      "kỹ năng đặc định 2 gia đình"
+    ],
+    "id": [
+      "tokutei ginou 2",
+      "SSW 2",
+      "visa SSW 5 tahun habis",
+      "tokutei ginou keluarga"
+    ]
+  },
   "ikusei-shuro": {
     "en": [
       "ikusei shuro",

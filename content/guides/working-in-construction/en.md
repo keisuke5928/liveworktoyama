@@ -17,6 +17,8 @@ Yes. There are three work categories: civil engineering, building, and lifelines
 
 For your own case, ask immigration or a gyoseishoshi (administrative scrivener).
 
+After (i), you can move up to (ii), which has no limit on your total stay. The test and the experience you need: [Specified Skilled Worker (ii)](/en/guides/specified-skilled-worker-2/).
+
 ## What should I know about safety?
 1. Always wear a helmet and a safety harness when you work high up.
 2. Join the morning meeting (朝礼). The day's dangers are explained there.

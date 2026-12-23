@@ -16,6 +16,8 @@ Tokutei Ginou punya bidang "jasa makanan" (外食業). Pekerjaannya memasak, mel
 
 Kementerian Pertanian, Kehutanan dan Perikanan menyatakan penerimaan baru Tokutei Ginou No. 1 bidang jasa makanan sedang dihentikan, karena jumlah orang dengan status ini sudah mencapai batas 50.000 orang. Cek halaman kementerian di bawah untuk informasi terbaru. Kerja paruh waktu pelajar adalah aturan yang berbeda. Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
 
+Setelah Tokutei Ginou 1, Anda bisa naik ke Tokutei Ginou 2 yang tidak membatasi total masa tinggal. Ujian dan pengalaman yang diperlukan: [Tokutei Ginou 2](/id/guides/specified-skilled-worker-2/).
+
 ## Di mana lowongan restoran di Toyama?
 Lowongan restoran dan makanan di Toyama ada di bagian bawah halaman ini. Situs ini tidak menerima lamaran dan tidak menjadi perantara. Lamar langsung dari halaman lowongan asli.
 

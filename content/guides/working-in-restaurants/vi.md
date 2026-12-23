@@ -17,6 +17,8 @@ Kỹ năng đặc định có ngành "dịch vụ ăn uống" (外食業). Công
 
 Bộ Nông Lâm Thủy sản cho biết việc tiếp nhận mới kỹ năng đặc định số 1 ngành dịch vụ ăn uống đang bị dừng, vì số người có tư cách này đã đạt giới hạn 50.000 người. Hãy xem trang của bộ bên dưới để biết tin mới nhất. Làm thêm của du học sinh là quy định khác. Về trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi.
 
+Sau số 1, bạn có thể lên số 2, không giới hạn tổng thời gian ở Nhật. Kỳ thi và kinh nghiệm cần có: [Tokutei Ginou số 2](/vi/guides/specified-skilled-worker-2/).
+
 ## Tiếng Nhật dùng ở nhà hàng là gì?
 1. いらっしゃいませ (irasshaimase) — xin chào quý khách.
 2. ご注文はお決まりですか — quý khách đã chọn món chưa?

@@ -18,7 +18,7 @@ Immigration lists Dependent status for the spouse or child of a person who stays
 5. There is no age limit, if the person is supported by you.
 
 ## Who generally cannot invite family this way?
-1. Specified Skilled Worker (i): immigration says family accompaniment is not allowed in principle. Specified Skilled Worker (ii) can bring a spouse and child if they get Dependent status.
+1. Specified Skilled Worker (i): immigration says family accompaniment is not allowed in principle. Specified Skilled Worker (ii) can bring a spouse and child if they get Dependent status. How to move up: [Specified Skilled Worker (ii)](/en/guides/specified-skilled-worker-2/).
 2. There are some exceptions for Specified Skilled Worker (i), for example a child born in Japan to two Specified Skilled Worker (i) parents, or a spouse or child who already had Dependent status when the parent changed from Student. Immigration may then allow Designated Activities. Ask immigration. This site does not decide.
 3. Technical Intern Training is not on the Dependent list. A technical intern trainee cannot invite a spouse or child to live in Japan on Dependent status.
 4. A student at a Japanese language school cannot invite family on Dependent status, whatever the type of school.

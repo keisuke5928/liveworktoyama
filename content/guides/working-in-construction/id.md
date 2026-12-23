@@ -19,6 +19,8 @@ Bisa. Ada 3 kategori: teknik sipil, bangunan, serta infrastruktur dan peralatan.
 
 Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
 
+Setelah Tokutei Ginou 1, Anda bisa naik ke Tokutei Ginou 2 yang tidak membatasi total masa tinggal. Ujian dan pengalaman yang diperlukan: [Tokutei Ginou 2](/id/guides/specified-skilled-worker-2/).
+
 ## Apa yang perlu diperhatikan soal keselamatan?
 1. Selalu pakai helm dan sabuk pengaman saat bekerja di tempat tinggi.
 2. Ikuti rapat pagi (朝礼). Bahaya hari itu dijelaskan di sana.

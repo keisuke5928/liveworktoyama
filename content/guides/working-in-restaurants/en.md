@@ -17,6 +17,8 @@ Yes, with permission for activity outside your status (資格外活動許可). Y
 
 The Ministry of Agriculture, Forestry and Fisheries says new acceptance of Specified Skilled Worker (i) in food service is currently stopped, because the number of people with this status reached the limit of 50,000. Check the ministry page below for the latest news. Student part-time work is a different rule. For your own case, ask immigration or a gyoseishoshi (administrative scrivener).
 
+After (i), you can move up to (ii), which has no limit on your total stay. The test and the experience you need: [Specified Skilled Worker (ii)](/en/guides/specified-skilled-worker-2/).
+
 ## What Japanese words are used at a restaurant?
 1. いらっしゃいませ (irasshaimase) — welcome.
 2. ご注文はお決まりですか (go-chūmon wa okimari desu ka) — are you ready to order?

@@ -17,6 +17,8 @@ Có. Có 3 hạng mục: dân dụng, kiến trúc, hạ tầng và thiết bị
 
 Về trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi.
 
+Sau số 1, bạn có thể lên số 2, không giới hạn tổng thời gian ở Nhật. Kỳ thi và kinh nghiệm cần có: [Tokutei Ginou số 2](/vi/guides/specified-skilled-worker-2/).
+
 ## Cần chú ý gì về an toàn?
 1. Luôn đội mũ bảo hiểm và đeo dây an toàn khi làm trên cao.
 2. Tham gia họp buổi sáng (朝礼). Ở đó sẽ giải thích nguy hiểm trong ngày.

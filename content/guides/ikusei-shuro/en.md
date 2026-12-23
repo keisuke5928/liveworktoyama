@@ -31,7 +31,7 @@ Each field sets how long you must work at the same company first.
 
 ## What can I do after my training ends?
 1. Specified Skilled Worker (i): work for up to 5 years. You can change companies.
-2. Specified Skilled Worker (ii): no limit on the total length of stay
+2. Specified Skilled Worker (ii): no limit on the total length of stay. The test and experience you need: [Specified Skilled Worker (ii)](/en/guides/specified-skilled-worker-2/)
 3. Rules on changing jobs and reporting: see [Can I change jobs?](/en/guides/changing-jobs/)
 4. Studying Japanese: see [learning Japanese in Toyama](/en/guides/learning-japanese/)
 

@@ -18,7 +18,7 @@ Trang Dependent của Cục Xuất nhập cảnh liệt kê vợ/chồng hoặc 
 5. Không có giới hạn tuổi nếu người đó được bạn nuôi dưỡng.
 
 ## Ai thường không mời gia đình theo cách này?
-1. Kỹ năng đặc định số 1: Cục Xuất nhập cảnh nói về nguyên tắc không được đưa gia đình theo. Số 2 có thể đưa vợ/chồng và con nếu họ được tư cách gia đình.
+1. Kỹ năng đặc định số 1: Cục Xuất nhập cảnh nói về nguyên tắc không được đưa gia đình theo. Số 2 có thể đưa vợ/chồng và con nếu họ được tư cách gia đình. Cách lên số 2: [Tokutei Ginou số 2](/vi/guides/specified-skilled-worker-2/).
 2. Số 1 vẫn có ngoại lệ. Ví dụ: con sinh ở Nhật của hai người cùng tư cách số 1, hoặc vợ/chồng hay con đã có tư cách gia đình khi người kia đổi từ Du học sang số 1. Khi đó có thể được đổi sang Designated Activities. Hãy hỏi nhập cảnh. Trang này không quyết định.
 3. Thực tập kỹ năng không nằm trong danh sách Dependent. Thực tập sinh không mời vợ/chồng hoặc con sang sống bằng tư cách gia đình.
 4. Du học sinh trường tiếng Nhật không mời gia đình bằng tư cách gia đình, dù loại trường nào.

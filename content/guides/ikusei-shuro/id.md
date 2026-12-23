@@ -31,7 +31,7 @@ Setiap bidang menentukan berapa lama Anda harus bekerja di perusahaan yang sama.
 
 ## Setelah magang selesai, ada jalan apa?
 1. Pekerja Berketerampilan Spesifik 1: bekerja sampai 5 tahun. Bisa pindah perusahaan.
-2. Pekerja Berketerampilan Spesifik 2: tidak ada batas total masa tinggal
+2. Pekerja Berketerampilan Spesifik 2: tidak ada batas total masa tinggal. Ujian dan pengalaman yang diperlukan: [Tokutei Ginou 2](/id/guides/specified-skilled-worker-2/)
 3. Aturan pindah kerja dan pelaporan: lihat [Bolehkah saya pindah kerja?](/id/guides/changing-jobs/)
 4. Belajar bahasa Jepang: lihat [belajar bahasa Jepang di Toyama](/id/guides/learning-japanese/)
 
