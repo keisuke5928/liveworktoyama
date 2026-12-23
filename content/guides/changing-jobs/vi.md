@@ -23,7 +23,7 @@ Bạn có thể đổi việc hay không tùy theo tư cách lưu trú (visa). T
 3. Đừng bỏ trốn khỏi nơi làm việc. Làm việc ở nơi khác là vi phạm pháp luật và có thể bị trục xuất.
 4. Điện thoại tư vấn tiếng Việt của OTIT (miễn phí): 0120-250-168, thứ Hai đến thứ Bảy.
 5. Giờ: ngày thường 11:00–19:00, thứ Bảy và Chủ nhật 9:00–17:00.
-6. Văn phòng OTIT Toyama: 0120-163-423, ngày thường 9:00–17:00 (tiếng Nhật).
+6. Văn phòng OTIT Toyama: 076-471-8564, ngày thường 9:00–17:00 (tiếng Nhật).
 
 ## Từ tháng 4/2027 có gì thay đổi?
 1. Từ ngày 1/4/2027, chế độ thực tập kỹ năng sẽ được thay bằng chế độ mới "Ikusei Shuro" (Lao động phát triển kỹ năng).

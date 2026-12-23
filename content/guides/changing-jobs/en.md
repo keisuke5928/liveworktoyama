@@ -23,7 +23,7 @@ Whether you can change jobs depends on your status of residence (visa). This pag
 3. Do not run away from your workplace. Working somewhere else is illegal. You can be deported.
 4. OTIT free phone in your language: Vietnamese 0120-250-168 (Monday to Saturday), Indonesian 0120-250-192 (Tuesday, Thursday, Saturday).
 5. Hours: weekdays 11:00 to 19:00, Saturday and Sunday 9:00 to 17:00.
-6. OTIT Toyama office: 0120-163-423, weekdays 9:00 to 17:00.
+6. OTIT Toyama office: 076-471-8564, weekdays 9:00 to 17:00.
 
 ## What changes in April 2027?
 1. From April 1, 2027, technical intern training will change to a new system, "Employment for Skill Development" (Ikusei Shuro).
