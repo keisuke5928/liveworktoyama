@@ -1,6 +1,6 @@
 {
   "date": "2026-11-25",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "category": "news",
   "region": "uozu",
   "image": "/img/news/2026-11-25-uozu-japanese-school.png",
@@ -77,18 +77,18 @@
         "vi": "ICA International Conversation Academy Uozu",
         "id": "ICA International Conversation Academy Uozu"
       },
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "note": {
-        "en": "planned opening April 2027, checked 21 Dec 2026",
-        "ja": "開校予定日 2027年4月（2026年12月21日確認）",
-        "easy": "2027ねん 4がつに はじまる よてい（2026ねん 12がつ 21にちに たしかめました）",
-        "vi": "khai giảng dự kiến tháng 4/2027, kiểm tra 21/12/2026",
-        "id": "rencana buka April 2027, dicek 21 Des 2026"
+        "en": "planned opening April 2027; admission page checked 23 Dec 2026",
+        "ja": "開校予定日 2027年4月。入学の流れ（2026年12月23日確認）",
+        "easy": "2027ねん 4がつに はじまる よてい（2026ねん 12がつ 23にちに たしかめました）",
+        "vi": "khai giảng dự kiến tháng 4/2027, kiểm tra 23/12/2026",
+        "id": "rencana buka April 2027, dicek 23 Des 2026"
       },
-      "url": "https://uozu.icaschool.jp/"
+      "url": "https://uozu.icaschool.jp/admission"
     }
   ],
-  "related": ["learning-japanese", "first-steps-in-toyama", "moving-procedures"],
+  "related": ["study-in-toyama", "learning-japanese", "first-steps-in-toyama", "moving-procedures"],
   "related_pages": [
     "students"
   ],

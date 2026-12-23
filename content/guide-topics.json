@@ -14,7 +14,9 @@
    "moving-procedures",
    "help-in-your-language",
    "my-number-card",
-   "learning-japanese", "jlpt-in-japan"
+   "learning-japanese",
+   "study-in-toyama",
+   "jlpt-in-japan"
   ]
  },
  {
@@ -86,7 +88,8 @@
    "id": "Uang dan pajak"
   },
   "guides": [
-   "pay-slip", "minimum-wage-in-japan",
+   "pay-slip",
+   "minimum-wage-in-japan",
    "resident-tax",
    "tax-return",
    "bank-account",
@@ -109,7 +112,9 @@
    "changing-jobs",
    "leaving-a-job",
    "paid-holidays-and-insurance",
-   "pay-in-toyama", "rights-at-work", "overtime-pay-in-japan"
+   "pay-in-toyama",
+   "rights-at-work",
+   "overtime-pay-in-japan"
   ]
  },
  {

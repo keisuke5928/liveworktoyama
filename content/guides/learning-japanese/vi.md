@@ -21,9 +21,9 @@ Năm nay TIC cũng có lớp ở Kurobe (đến 15/11) và Nanto (đến 27/9). 
 2. Bạn có thể học ở nhà sau giờ làm, theo tốc độ của mình.
 
 ## Toyama có trường tiếng Nhật không?
-1. Một trường tiếng Nhật được Bộ Giáo dục Nhật Bản công nhận dự kiến khai giảng tại Uozu vào tháng 4 năm 2027. Đây sẽ là trường được công nhận đầu tiên ở tỉnh Toyama.
-2. Trường dự kiến nhận khoảng 100 học viên, chủ yếu từ châu Á, và hỗ trợ học viên tìm việc ở Toyama sau khi tốt nghiệp.
-3. Cách nộp hồ sơ chưa được công bố. Xem [bài tin tức](/vi/news/2026-11-25-uozu-japanese-school/) để biết thêm.
+1. Có. Với tư cách "Du học", có trường ở TP. Toyama và Imizu, và trường thứ ba dự kiến mở ở Uozu vào tháng 4/2027.
+2. Khóa học 1,5 năm hoặc 2 năm. Tổng học phí khoảng 1,14 đến 1,57 triệu yên.
+3. Học phí, điều kiện và thời gian nộp hồ sơ: [trường tiếng Nhật và đại học ở Toyama](/vi/guides/study-in-toyama/).
 
 ## Chọn lớp như thế nào?
 1. Trước tiên hãy chọn theo ngày và địa điểm. Lớp bạn đi được mỗi tuần là lớp tốt nhất.
