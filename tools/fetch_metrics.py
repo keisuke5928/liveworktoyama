@@ -140,6 +140,18 @@ def main():
         r["devices"] = ga(s, prop, days, ["deviceCategory"], ["sessions", "engagementRate"], limit=5)
         r["countries"] = ga(s, prop, days, ["country"], ["activeUsers"], limit=20)
         r["browser_languages"] = ga(s, prop, days, ["language"], ["activeUsers"], limit=20)
+        # Most visits are "direct, desktop, United States" and leave at once (probably bots). Visits from Japan show the real readers.
+        jp = {"filter": {"fieldName": "country", "stringFilter": {"value": "Japan"}}}
+        mets = ["sessions", "engagedSessions", "engagementRate", "averageSessionDuration"]
+        r["japan"] = {
+            "totals": ga(s, prop, days, [], ["activeUsers", "sessions", "engagedSessions", "screenPageViews", "engagementRate", "averageSessionDuration"], limit=1, flt=jp,
+                         order={"metric": {"metricName": "sessions"}, "desc": True}),
+            "landing_pages": ga(s, prop, days, ["landingPage"], mets, limit=60, flt=jp),
+            "channels": ga(s, prop, days, ["sessionDefaultChannelGroup"], mets, limit=10, flt=jp),
+            "devices": ga(s, prop, days, ["deviceCategory"], mets, limit=5, flt=jp),
+            "pages": ga(s, prop, days, ["pagePath"], ["screenPageViews", "activeUsers", "userEngagementDuration"], limit=60, flt=jp)}
+        r["search_countries"] = gsc(s, site, days, ["country"], today, limit=25)
+        r["search_devices"] = gsc(s, site, days, ["device"], today, limit=5)
         flt = {"filter": {"fieldName": "eventName", "stringFilter": {"value": "apply_click"}}}
         r["apply_clicks_by_page"] = ga(s, prop, days, ["pagePath"], ["eventCount"], limit=50, flt=flt)
         typ = ga(s, prop, days, ["customEvent:link_type"], ["eventCount"], limit=5, flt=flt)

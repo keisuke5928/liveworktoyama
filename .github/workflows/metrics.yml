@@ -7,6 +7,11 @@ on:
     - cron: "0 20 * * *"
     - cron: "17 23 * * *"
   workflow_dispatch:
+    inputs:
+      index:
+        description: Also check which pages are in the Google index
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,6 +37,17 @@ jobs:
         env:
           GA_SA_KEY: ${{ secrets.GA_SA_KEY }}
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GSC_SITE: ${{ vars.GSC_SITE || 'sc-domain:liveworktoyama.com' }}
+      # Which pages Google has in its index: Mondays, and when started by hand with "index" ticked
+      - name: Check the Google index
+        if: ${{ inputs.index || github.event_name == 'schedule' }}
+        continue-on-error: true
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || { [ "$(TZ=Asia/Tokyo date +%u)" = 1 ] && ! grep -q "\"generated\": \"$(TZ=Asia/Tokyo date +%F)\"" docs/metrics/index.json 2>/dev/null; }; then
+            python3 tools/index_check.py
+          fi
+        env:
+          GA_SA_KEY: ${{ secrets.GA_SA_KEY }}
           GSC_SITE: ${{ vars.GSC_SITE || 'sc-domain:liveworktoyama.com' }}
       - name: Commit the summary
         run: |
