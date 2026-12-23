@@ -21,6 +21,7 @@ Datanglah ke kantor pemerintah kota, kota kecil, atau desa yang melayani alamat 
 - **Listrik, gas, air.** Jika tidak termasuk sewa, nyalakan sendiri. [Menyalakan listrik, gas, dan air](/id/guides/starting-utilities/)
 
 ## Di mana saya bisa belajar bahasa Jepang atau meminta bantuan?
+- **Makanan halal.** Restoran dan toko di Toyama, serta cara membaca label. [Makanan halal di Toyama](/id/guides/halal-food-in-toyama/)
 - **Kelas bahasa Jepang.** Cari kelas yang mudah Anda jangkau. Tanyakan jadwal dan biaya kepada penyelenggara. Anda juga bisa belajar secara daring. [Kelas bahasa Jepang dan bahan belajar](/id/guides/learning-japanese/)
 - **Bantuan dalam bahasa Anda.** Hubungi Pusat Dukungan Warga Asing Prefektur Toyama di [076-441-6330](tel:0764416330), Senin–Jumat pukul 09.00–17.00, kecuali hari libur nasional. Sampaikan bahasa yang ingin Anda gunakan dan bantuan yang Anda perlukan. [Tempat berkonsultasi dalam bahasa Anda](/id/guides/help-in-your-language/)
 ## Bagaimana berkeliling Kota Toyama tanpa mobil?

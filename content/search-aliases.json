@@ -1555,5 +1555,12 @@
     "ja": ["交通事故", "警察"],
     "vi": ["tai nạn", "cảnh sát"],
     "id": ["kecelakaan", "polisi"]
-  }
+  },
+ "halal-food-in-toyama": {
+  "en": ["halal", "halal food", "halal restaurant", "halal meat", "halal shop", "mosque", "masjid", "prayer room", "Muslim", "no pork", "pork free"],
+  "easy": ["ハラル", "ハラール", "ぶたにく", "イスラム", "モスク", "おいのり"],
+  "ja": ["ハラル", "ハラール", "ムスリム", "イスラム教", "豚肉なし", "モスク", "礼拝", "ハラール食材"],
+  "vi": ["halal", "đồ ăn halal", "thịt halal", "đạo Hồi", "không thịt heo", "nhà thờ Hồi giáo"],
+  "id": ["halal", "makanan halal", "restoran halal", "toko halal", "daging halal", "masjid", "musala", "salat", "tanpa babi", "Muslim"]
+ }
 }

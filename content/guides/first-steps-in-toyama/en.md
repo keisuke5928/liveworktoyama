@@ -22,6 +22,7 @@ Go to the city, town or village office for your new address. If you are a mid- t
 - **Utilities.** Start electricity, gas and water yourself unless they are included. [Starting utilities](/en/guides/starting-utilities/)
 
 ## Where can I learn Japanese or get help with daily life?
+- **Halal food.** Restaurants and shops in Toyama, and how to read food labels. [Halal food in Toyama](/en/guides/halal-food-in-toyama/)
 - **Japanese classes.** Look for a class you can get to and confirm the schedule and cost with the organizer. You can also study online. [Japanese classes and study materials](/en/guides/learning-japanese/)
 - **Help in your language.** Call the Toyama Foreign Resident Support Center at [076-441-6330](tel:0764416330), Monday to Friday, 9:00–17:00, except public holidays. Tell them what language you need and what you want help with. [Where to get help in your language](/en/guides/help-in-your-language/)
 ## How do I get around Toyama City without a car?
