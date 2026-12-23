@@ -55,6 +55,7 @@ description: かぞくたいざいで おっと・つまや こどもを よべ�
 2. とやましの じゅうしょ：しみんか。こくみんけんこうほけん：076-443-2064。
 3. ことばの てつだい：がいこくじん ワンストップ そうだん センター 076-441-6330（へいじつ 9:00〜17:00）。
 4. あとで ざいりゅうきかんを のばす ときは [ざいりゅうきかんの こうしん](/easy/guides/renewing-your-stay/)。えいじゅうは [えいじゅう きょか](/easy/guides/permanent-residence/)。
+5. けっこん・りこんの とき：[けっこん・りこんの てつづき](/easy/guides/marriage-and-divorce/)。
 +++ links
 - [かぞくたいざい（にゅうかん）](https://www.moj.go.jp/isa/applications/status/dependent.html)
 - [ざいりゅうしかくの いちらん（にゅうかん）](https://www.moj.go.jp/isa/applications/status/qaq5.html)

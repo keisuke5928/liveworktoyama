@@ -56,6 +56,7 @@ Halaman Dependent mencantumkan dokumen berikut untuk pengajuan COE. Surat yang d
 2. Alamat Kota Toyama: Bagian Warga. Asuransi Kesehatan Nasional: 076-443-2064.
 3. Bantuan dalam bahasa Anda: Pusat Dukungan Warga Asing Prefektur Toyama, 076-441-6330, hari kerja 9.00–17.00.
 4. Untuk memperpanjang masa tinggal nanti, lihat [Perpanjang masa tinggal](/id/guides/renewing-your-stay/). Tinggal tetap: [Izin tinggal tetap](/id/guides/permanent-residence/).
+5. Menikah atau bercerai di Jepang: [Menikah dan bercerai](/id/guides/marriage-and-divorce/).
 +++ links
 - [Status Dependent (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/status/dependent.html)
 - [Daftar status tinggal (bahasa Jepang)](https://www.moj.go.jp/isa/applications/status/qaq5.html)
