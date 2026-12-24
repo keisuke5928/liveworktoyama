@@ -20,7 +20,7 @@ photo_alt: Takaoka Daibutsu diterangi lampu di malam hari, dilihat dari jalan ku
 1. Parkir gratis 1: 8 mobil, 10:00–17:00.
 2. Parkir gratis 2: 4 mobil, 9:00–19:00.
 3. Kalau penuh: gedung parkir Otaya milik kota (御旅屋駐車場), berbayar, buka 24 jam.
-4. Tahun Baru: dari jam 23:00 tanggal 31 Desember sampai 19:00 tanggal 1 Januari, beberapa jalan di sekitar patung ditutup untuk mobil karena banyak orang ke Kuil Imizu di dekatnya. Naiklah kereta.
+4. Tahun Baru: dari jam 23:00 tanggal 31 Desember sampai 19:00 tanggal 1 Januari, beberapa jalan di sekitar patung ditutup untuk mobil karena banyak orang ke Kuil Imizu di dekatnya. Naiklah kereta. [Hatsumode di Takaoka](/id/news/2026-12-25-takaoka-new-year-visit/): jam gratis di Zuiryu-ji dan parkir dekat Kuil Imizu.
 
 ## Apa yang bisa dilihat?
 Patung ini dibuat dengan teknik pengecoran perunggu tradisional Takaoka. Pembuatannya dimulai tahun 1907 dan selesai setelah 26 tahun. Situs wisata Takaoka menyebut patung ini dijuluki "Buddha paling tampan di Jepang".

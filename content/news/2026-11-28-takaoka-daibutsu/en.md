@@ -20,7 +20,7 @@ photo_alt: The Takaoka Daibutsu lit up at night, seen from the temple path
 1. Free parking 1: 8 cars, 10:00 to 17:00.
 2. Free parking 2: 4 cars, 9:00 to 19:00.
 3. If both are full: the city's Otaya parking garage (御旅屋駐車場). It is paid and open 24 hours.
-4. New Year: from 23:00 on 31 December to 19:00 on 1 January, some roads around the Buddha are closed to cars because many people visit Imizu Shrine nearby. Take the train.
+4. New Year: from 23:00 on 31 December to 19:00 on 1 January, some roads around the Buddha are closed to cars because many people visit Imizu Shrine nearby. Take the train. [Hatsumode in Takaoka](/en/news/2026-12-25-takaoka-new-year-visit/): free entry at Zuiryu-ji and parking near Imizu Shrine.
 
 ## What can I see?
 The Buddha is made of bronze by Takaoka's metal craftsmen, a local tradition. Work started in 1907 and took 26 years. The Takaoka tourism site says people call it "the most handsome Buddha in Japan".

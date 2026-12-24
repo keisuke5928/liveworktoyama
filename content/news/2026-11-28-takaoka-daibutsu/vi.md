@@ -20,7 +20,7 @@ photo_alt: Tượng Phật lớn Takaoka được chiếu sáng vào ban đêm, 
 1. Bãi miễn phí 1: 8 xe, 10:00–17:00.
 2. Bãi miễn phí 2: 4 xe, 9:00–19:00.
 3. Khi hết chỗ: bãi đỗ xe Otaya của thành phố (御旅屋駐車場), có thu phí, mở 24 giờ.
-4. Năm mới: từ 23:00 ngày 31/12 đến 19:00 ngày 1/1, một số đường quanh tượng Phật cấm ô tô vì nhiều người đến đền Imizu gần đó. Hãy đi tàu.
+4. Năm mới: từ 23:00 ngày 31/12 đến 19:00 ngày 1/1, một số đường quanh tượng Phật cấm ô tô vì nhiều người đến đền Imizu gần đó. Hãy đi tàu. [Đi lễ đầu năm ở Takaoka](/vi/news/2026-12-25-takaoka-new-year-visit/): giờ miễn phí ở chùa Zuiryu-ji và bãi đỗ xe gần đền Imizu.
 
 ## Có thể xem gì?
 Tượng Phật được làm bằng kỹ thuật đúc đồng truyền thống của Takaoka. Tượng bắt đầu làm từ năm 1907 và hoàn thành sau 26 năm. Trang du lịch Takaoka giới thiệu rằng tượng được gọi là "tượng Phật đẹp trai nhất Nhật Bản".

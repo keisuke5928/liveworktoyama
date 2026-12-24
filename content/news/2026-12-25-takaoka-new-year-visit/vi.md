@@ -11,7 +11,7 @@ image_alt: Hình minh họa thị trấn trước dãy núi Tateyama
 ## Thông tin nhanh
 1. Chi phí: Zuiryu-ji miễn phí đêm 31/12 và ngày 1/1. Vào đền Imizu miễn phí. Tượng Phật lớn Takaoka cúng tùy tâm.
 2. Đường đi: đi tàu Ainokaze Toyama từ ga Toyama đến ga Takaoka. Người lớn 390 yên.
-3. Giờ: hãy xem giờ tàu về trước khi đi. Đến ngày 23/12, công ty tàu chưa thông báo tàu đêm đặc biệt.
+3. Giờ: hãy xem giờ tàu về trước khi đi. Đến ngày 25/12, công ty tàu chưa thông báo tàu đêm đặc biệt.
 4. Ăn uống: dịp năm mới có quán nghỉ. Chưa xác nhận món halal hay chay.
 5. Lưu ý mùa đông: đường có tuyết hoặc đóng băng. Mặc ấm và đi giày không trơn.
 

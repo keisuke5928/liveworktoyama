@@ -11,7 +11,7 @@ image_alt: Illustration of a town in front of the Tateyama mountains
 ## At a glance
 1. Cost: Zuiryu-ji is free on New Year's Eve night and on 1 January. Imizu Shrine is free to enter. The Takaoka Daibutsu is by donation (any amount).
 2. Getting there: take the Ainokaze Toyama Railway from Toyama Station to Takaoka Station. Adults 390 yen.
-3. Time: check your train home before you go. As of 23 December, the railway has not announced any special late-night trains.
+3. Time: check your train home before you go. As of 25 December, the railway has not announced any special late-night trains.
 4. Food: some shops and restaurants close for New Year. We could not confirm halal or vegetarian food.
 5. Winter tips: paths can be snowy or icy. Wear warm clothes and shoes that do not slip.
 
