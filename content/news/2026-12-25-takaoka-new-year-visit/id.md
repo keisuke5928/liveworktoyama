@@ -11,7 +11,7 @@ image_alt: Ilustrasi kota di depan Pegunungan Tateyama
 ## Sekilas
 1. Biaya: Zuiryu-ji gratis pada malam 31 Desember dan 1 Januari. Masuk Kuil Imizu gratis. Takaoka Daibutsu dengan sumbangan sukarela.
 2. Cara ke sana: naik kereta Ainokaze Toyama dari Stasiun Toyama ke Stasiun Takaoka. Dewasa 390 yen.
-3. Waktu: cek kereta pulang sebelum berangkat. Sampai 23 Desember belum ada pengumuman kereta khusus tengah malam.
+3. Waktu: cek kereta pulang sebelum berangkat. Sampai 25 Desember belum ada pengumuman kereta khusus tengah malam.
 4. Makanan: ada toko dan restoran yang tutup saat Tahun Baru. Halal atau vegetarian belum dipastikan.
 5. Tips musim dingin: jalan bisa bersalju atau beku. Pakai baju hangat dan sepatu yang tidak licin.
 

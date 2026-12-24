@@ -35,7 +35,8 @@ const dir = path.join(NEWS, id);
 // Every post gets a photo no other article has used (2026-12-17 owner: the same photos kept coming back on SNS).
 // fetch_photo.py auto picks a new free photo from Wikimedia Commons when the article has none of its own.
 // If Wikimedia cannot be reached, the reel still gets made with the landscape pool below.
-try {
+// --no-fetch skips this when re-rendering right after Wikimedia refused (429).
+if (!argv.includes('--no-fetch')) try {
   execFileSync('python3', [path.join(ROOT, 'tools/fetch_photo.py'), 'auto', id], { stdio: 'inherit', timeout: 15 * 60 * 1000 });
 } catch (e) {
   console.warn(`no new photo for ${id} (${e.message.split('\n')[0]}); using the landscape pool`);
