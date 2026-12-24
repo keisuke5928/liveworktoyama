@@ -9,7 +9,7 @@ Bạn có thể đổi việc hay không tùy theo tư cách lưu trú (visa). T
 2. Cần xin phép kể cả khi chuyển sang công ty cùng ngành, vì giấy phép ghi rõ tên công ty của bạn.
 3. Trong thời gian xét duyệt, bạn không được làm việc ở công ty mới.
 4. Nộp hồ sơ tại Cục Xuất nhập cảnh hoặc trực tuyến. Có lệ phí.
-5. Nếu chưa đóng thuế hoặc bảo hiểm xã hội, việc xét duyệt có thể lâu hơn hoặc không được cấp phép.
+5. Nếu chưa đóng thuế hoặc bảo hiểm xã hội, việc xét duyệt có thể lâu hơn hoặc không được cấp phép. Xem [Nợ thuế, bảo hiểm, nenkin và gia hạn visa](/vi/guides/unpaid-tax-and-visa/).
 
 ## Khi nghỉ việc hoặc vào công ty mới, phải báo gì cho Cục Xuất nhập cảnh?
 1. Với nhiều visa lao động, phải thông báo trong vòng 14 ngày sau khi hợp đồng kết thúc, và trong vòng 14 ngày sau khi ký hợp đồng mới.

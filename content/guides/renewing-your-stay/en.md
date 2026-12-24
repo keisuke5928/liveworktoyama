@@ -37,6 +37,7 @@ You pay with revenue stamps (shunyu inshi). Online is cheaper if you are granted
 4. If you want a spouse or child to live with you, see [Bringing family to Japan](/en/guides/bringing-family-to-japan/).
 5. After immigration extends your period of stay, also update your My Number Card before the date printed on the card. See [My Number Card](/en/guides/my-number-card/).
 6. If you want to change to Permanent Resident status, see [Permanent residence](/en/guides/permanent-residence/).
+7. From March 19, 2027, you also need papers that show you paid tax and joined and paid social insurance. See [Unpaid tax, insurance or pension and your visa](/en/guides/unpaid-tax-and-visa/).
 +++ links
 - [Extension of period of stay (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [New fees from October 1, 2026 (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/01_00644.html)

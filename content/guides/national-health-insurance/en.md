@@ -37,7 +37,7 @@ If your company does not cover you, you join National Health Insurance (NHI) in 
 ## What if I cannot pay the premium?
 1. The health ministry says to ask the city office early. A reduction or split payments may be possible.
 2. If you do not pay for a long time, the city may send a reminder, seize property, or ask you to pay the full clinic cost first.
-3. The ministry’s guide for foreign residents says premium payment can be used when judging a visa extension or a change of status. Ask immigration or a gyoseishoshi about your own case. This site does not judge individual cases.
+3. The ministry’s guide for foreign residents says premium payment can be used when judging a visa extension or a change of status. Ask immigration or a gyoseishoshi about your own case. This site does not judge individual cases. See [Unpaid tax, insurance or pension and your visa](/en/guides/unpaid-tax-and-visa/).
 
 ## Where can I ask in Toyama?
 1. Toyama City Insurance and Pension Division: 076-443-2064.

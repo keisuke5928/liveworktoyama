@@ -36,6 +36,7 @@ Lệ phí trả bằng tem thu nhập (shunyu inshi). Nộp trực tuyến rẻ 
 4. Nếu muốn vợ/chồng hoặc con sống cùng, xem [Đưa gia đình sang Nhật](/vi/guides/bringing-family-to-japan/).
 5. Sau khi nhập cảnh gia hạn thời hạn lưu trú, cũng cập nhật thẻ My Number trước ngày in trên thẻ. Xem [Thẻ My Number](/vi/guides/my-number-card/).
 6. Nếu muốn đổi sang tư cách Vĩnh trú, xem [Vĩnh trú](/vi/guides/permanent-residence/).
+7. Từ ngày 19/3/2027, cần thêm giấy tờ cho thấy đã nộp thuế và đã tham gia, đóng bảo hiểm xã hội. Xem [Nợ thuế, bảo hiểm, nenkin và gia hạn visa](/vi/guides/unpaid-tax-and-visa/).
 +++ links
 - [Gia hạn thời gian lưu trú (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [Lệ phí mới từ 1/10/2026 (tiếng Nhật)](https://www.moj.go.jp/isa/01_00644.html)

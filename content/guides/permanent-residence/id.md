@@ -15,11 +15,15 @@ Izin tinggal tetap adalah salah satu perubahan status tinggal. Imigrasi memeriks
 3. Penduduk Tetap, Suami/Istri Warga Jepang, Suami/Istri Penduduk Tetap, dan Penduduk Jangka Panjang tidak dibatasi jenis pekerjaannya. Lihat [Bisakah ganti pekerjaan?](/id/guides/changing-jobs/).
 
 ## Berapa lama harus tinggal di Jepang?
-Pedoman imigrasi menyatakan, pada prinsipnya, Anda harus tinggal di Jepang secara terus-menerus selama 10 tahun atau lebih, dan setidaknya 5 tahun di antaranya dengan status kerja atau status tinggal seperti Suami/Istri Warga Jepang.
-1. Suami/istri warga Jepang, penduduk tetap, atau penduduk tetap khusus: pedoman menyatakan pernikahan yang nyata harus berlangsung 5 tahun atau lebih, dan Anda harus tinggal di Jepang terus-menerus 3 tahun atau lebih. Anak kandung atau yang setara harus tinggal di Jepang terus-menerus 3 tahun atau lebih.
-2. Penduduk Jangka Panjang: terus-menerus 5 tahun atau lebih.
-3. Profesional Berketerampilan Tinggi: menurut pedoman, 3 tahun dengan 70 poin atau lebih, atau 1 tahun dengan 80 poin atau lebih.
-4. Ini jangka waktu biasa dalam pedoman. Imigrasi tetap memutuskan setiap kasus. Cek pedoman terbaru sebelum mengajukan.
+Syaratnya berubah untuk permohonan mulai 1 April 2027. Aturan umumnya tetap: tinggal di Jepang terus-menerus 10 tahun atau lebih, dan minimal 5 tahun di antaranya dengan status kerja atau status tinggal seperti Suami/Istri Warga Jepang. Masa sebagai Pemagang Teknis dan Pekerja Berketerampilan Spesifik (i) tidak dihitung dalam 5 tahun ini.
+1. Suami/istri warga Jepang atau penduduk tetap, sampai 31 Maret 2027: pernikahan yang nyata 3 tahun atau lebih, dan tinggal di Jepang terus-menerus 1 tahun atau lebih.
+2. Suami/istri, mulai 1 April 2027: pernikahan yang nyata 5 tahun atau lebih, dan tinggal di Jepang terus-menerus 3 tahun atau lebih.
+3. Anak kandung atau yang setara: tinggal terus-menerus 1 tahun atau lebih sampai 31 Maret 2027, dan 3 tahun atau lebih mulai 1 April 2027.
+4. Penduduk Jangka Panjang: terus-menerus 5 tahun atau lebih.
+5. Profesional Berketerampilan Tinggi: 3 tahun dengan 70 poin atau lebih, atau 1 tahun dengan 80 poin atau lebih.
+6. Masa izin Anda sekarang: harus masa terpanjang untuk status itu. Masa 3 tahun dianggap terpanjang sampai 31 Maret 2027. Setelah itu hanya dalam kasus terbatas.
+7. Bahasa Jepang, mulai 1 April 2027: imigrasi juga melihat apakah kemampuan Anda sekitar tingkat B1. Sebagian orang, seperti tenaga ahli tingkat tinggi, dikecualikan.
+8. Ini jangka waktu umum. Imigrasi memutuskan setiap kasus. Cek pedoman terbaru sebelum mengajukan.
 
 ## Apa yang diperiksa imigrasi?
 Halaman permohonan mencantumkan tiga poin:
@@ -27,7 +31,7 @@ Halaman permohonan mencantumkan tiga poin:
 2. Punya harta atau keterampilan cukup untuk hidup mandiri.
 3. Tinggal tetap dianggap sesuai kepentingan Jepang.
 Untuk suami/istri atau anak warga Jepang, penduduk tetap, atau penduduk tetap khusus, poin 1 dan 2 tidak wajib.
-Pedoman juga melihat apakah Anda menaati kewajiban imigrasi, membayar pajak dan iuran publik seperti asuransi kesehatan dan nenkin. Bayar pajak penduduk dan nenkin tepat waktu. Lihat [Pajak penduduk](/id/guides/resident-tax/).
+Pedoman juga melihat apakah Anda menaati kewajiban imigrasi, membayar pajak dan iuran publik seperti asuransi kesehatan dan nenkin. Bayar pajak penduduk dan nenkin tepat waktu. Lihat [Pajak penduduk](/id/guides/resident-tax/). Lihat [Tunggakan pajak, asuransi, nenkin, dan visa](/id/guides/unpaid-tax-and-visa/).
 
 ## Kapan dan di mana mengajukan di Toyama?
 1. Ajukan ke kantor imigrasi wilayah tempat Anda tinggal, sebelum masa tinggal berakhir.
@@ -62,6 +66,7 @@ Pedoman juga melihat apakah Anda menaati kewajiban imigrasi, membayar pajak dan 
 - [Permohonan izin tinggal tetap (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/16-4.html)
 - [Izin tinggal tetap (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/eizyuu_00001.html)
 - [Pedoman izin tinggal tetap, revisi 1 Oktober 2026 (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/10_00279)
+- [Pedoman izin tinggal tetap yang berlaku sampai 31 Maret 2027 (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html)
 - [Biaya baru sejak 1 Oktober 2026 (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/01_00644.html)
 - [Pengurangan biaya sejak 1 Oktober 2026 (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/10_00273.html)
 - [Untuk penduduk tetap dan Profesional Berketerampilan Tinggi (ii) (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri10_00058.html)

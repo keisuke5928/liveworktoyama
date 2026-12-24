@@ -37,7 +37,7 @@ Jika perusahaan tidak menanggung asuransi kesehatan, Anda ikut Asuransi Kesehata
 ## Bagaimana jika tidak bisa membayar iuran?
 1. Kementerian Kesehatan menyarankan bertanya ke balai kota lebih awal. Pengurangan atau cicilan mungkin bisa.
 2. Jika lama tidak membayar, kota bisa mengirim teguran, menyita harta, atau meminta Anda membayar penuh biaya klinik dulu.
-3. Panduan kementerian untuk warga asing menulis status pembayaran iuran dapat dipakai saat menilai perpanjangan izin tinggal atau perubahan status. Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi. Situs ini tidak menilai kasus pribadi.
+3. Panduan kementerian untuk warga asing menulis status pembayaran iuran dapat dipakai saat menilai perpanjangan izin tinggal atau perubahan status. Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi. Situs ini tidak menilai kasus pribadi. Lihat [Tunggakan pajak, asuransi, nenkin, dan visa](/id/guides/unpaid-tax-and-visa/).
 
 ## Di mana bertanya di Toyama?
 1. Divisi Asuransi dan Pensiun Kota Toyama: 076-443-2064.

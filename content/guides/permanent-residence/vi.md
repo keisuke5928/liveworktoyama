@@ -15,11 +15,15 @@ Vĩnh trú là một loại đổi tư cách lưu trú. Cục xuất nhập cả
 3. Vĩnh trú, Vợ/chồng người Nhật, Vợ/chồng người vĩnh trú và Định trú không bị giới hạn loại việc. Xem [Có đổi việc được không?](/vi/guides/changing-jobs/).
 
 ## Phải sống ở Nhật bao nhiêu năm?
-Hướng dẫn của cục xuất nhập cảnh nói, về nguyên tắc, phải sống liên tục ở Nhật từ 10 năm trở lên, và trong đó ít nhất 5 năm với tư cách lao động hoặc tư cách cư trú như Vợ/chồng người Nhật.
-1. Vợ/chồng của người Nhật, người vĩnh trú hoặc người vĩnh trú đặc biệt: hướng dẫn nói hôn nhân thực tế phải kéo dài từ 5 năm trở lên, và phải sống liên tục ở Nhật từ 3 năm trở lên. Con đẻ hoặc tương tự phải sống liên tục ở Nhật từ 3 năm trở lên.
-2. Định trú: liên tục từ 5 năm trở lên.
-3. Chuyên gia cao cấp: theo hướng dẫn, 3 năm với từ 70 điểm, hoặc 1 năm với từ 80 điểm.
-4. Đây là thời gian thường thấy trong hướng dẫn. Cục xuất nhập cảnh vẫn xét từng trường hợp. Hãy xem hướng dẫn mới nhất trước khi nộp.
+Điều kiện thay đổi với đơn nộp từ ngày 1/4/2027. Nguyên tắc chung không đổi: sống liên tục ở Nhật từ 10 năm trở lên, trong đó ít nhất 5 năm với tư cách lao động hoặc tư cách cư trú như Vợ/chồng người Nhật. Thời gian Thực tập kỹ năng và Kỹ năng đặc định số 1 không được tính vào 5 năm này.
+1. Vợ/chồng của người Nhật hoặc người vĩnh trú, nộp đến 31/3/2027: hôn nhân thực tế từ 3 năm trở lên và sống liên tục ở Nhật từ 1 năm trở lên.
+2. Vợ/chồng, nộp từ 1/4/2027: hôn nhân thực tế từ 5 năm trở lên và sống liên tục ở Nhật từ 3 năm trở lên.
+3. Con đẻ hoặc tương tự: sống liên tục ở Nhật từ 1 năm trở lên nếu nộp đến 31/3/2027, từ 3 năm trở lên nếu nộp từ 1/4/2027.
+4. Định trú: liên tục từ 5 năm trở lên.
+5. Chuyên gia cao cấp: 3 năm với từ 70 điểm, hoặc 1 năm với từ 80 điểm.
+6. Thời hạn lưu trú hiện tại: cần có thời hạn dài nhất của tư cách đó. Đến 31/3/2027, thời hạn 3 năm được coi là dài nhất. Sau đó chỉ áp dụng trong một số trường hợp.
+7. Tiếng Nhật, nộp từ 1/4/2027: cục cũng xem bạn có trình độ khoảng B1 trở lên không. Một số người, như nhân lực trình độ cao, được miễn.
+8. Đây là thời gian theo nguyên tắc. Cục xuất nhập cảnh xét từng trường hợp. Hãy xem hướng dẫn mới nhất trước khi nộp.
 
 ## Cục xuất nhập cảnh xem những gì?
 Trang nộp đơn nêu 3 điểm:
@@ -27,7 +31,7 @@ Trang nộp đơn nêu 3 điểm:
 2. Có tài sản hoặc kỹ năng đủ để tự sống.
 3. Việc vĩnh trú được coi là phù hợp lợi ích của Nhật Bản.
 Với vợ/chồng hoặc con của người Nhật, người vĩnh trú hoặc người vĩnh trú đặc biệt, điểm 1 và 2 không bắt buộc.
-Hướng dẫn cũng xem việc tuân thủ nghĩa vụ xuất nhập cảnh, nộp thuế và các khoản công như bảo hiểm y tế và nenkin. Hãy nộp thuế cư trú và nenkin đúng hạn. Xem [Thuế cư trú](/vi/guides/resident-tax/).
+Hướng dẫn cũng xem việc tuân thủ nghĩa vụ xuất nhập cảnh, nộp thuế và các khoản công như bảo hiểm y tế và nenkin. Hãy nộp thuế cư trú và nenkin đúng hạn. Xem [Thuế cư trú](/vi/guides/resident-tax/). Xem [Nợ thuế, bảo hiểm, nenkin và gia hạn visa](/vi/guides/unpaid-tax-and-visa/).
 
 ## Ở Toyama nộp đơn khi nào, ở đâu?
 1. Nộp tại cục xuất nhập cảnh nơi bạn sống, trước khi hết thời hạn lưu trú.
@@ -62,6 +66,7 @@ Hướng dẫn cũng xem việc tuân thủ nghĩa vụ xuất nhập cảnh, n�
 - [Đơn xin vĩnh trú (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/16-4.html)
 - [Cấp phép vĩnh trú (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/eizyuu_00001.html)
 - [Hướng dẫn vĩnh trú, sửa 1/10/2026 (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/10_00279)
+- [Hướng dẫn vĩnh trú dùng đến 31/3/2027 (Cục Quản lý xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html)
 - [Lệ phí mới từ 1/10/2026 (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/01_00644.html)
 - [Giảm lệ phí từ 1/10/2026 (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/10_00273.html)
 - [Dành cho người vĩnh trú và chuyên gia cao cấp số 2 (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri10_00058.html)

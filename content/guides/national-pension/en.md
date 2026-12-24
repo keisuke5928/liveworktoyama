@@ -49,7 +49,7 @@ If you live in Japan, are 20 to 59, and are not in Employees' Pension, you join 
 ## What happens if I do not pay?
 1. The Japan Pension Service sends a notice. If you still do not pay, property can be seized, including that of a spouse or the head of household.
 2. Unpaid months can mean you cannot get disability or survivor benefits. They also do not count toward the old-age pension.
-3. The Japan Pension Service notice for foreign residents says that if you take no action, you may lose your status of residence. Ask immigration or a gyoseishoshi about your own case.
+3. The Japan Pension Service notice for foreign residents says that if you take no action, you may lose your status of residence. Ask immigration or a gyoseishoshi about your own case. See [Unpaid tax, insurance or pension and your visa](/en/guides/unpaid-tax-and-visa/).
 
 ## Where can I ask in Toyama?
 1. Toyama City National Pension desk: 076-443-2067.

@@ -3,7 +3,7 @@ description: Pajak penduduk di Jepang dihitung dari gaji tahun lalu dan mulai di
 og_title: Pajak penduduk (jūminzei) di Jepang untuk orang asing: kenapa gaji turun di tahun ke-2
 og_description: Pajak penduduk di Jepang dihitung dari gaji tahun lalu dan mulai dibayar bulan Juni.
 ---
-Pajak penduduk (jūminzei) adalah pajak yang dibayar ke kota atau desa tempat Anda tinggal. Orang asing juga membayarnya. Jika ada pajak penduduk yang belum dibayar, perpanjangan masa tinggal bisa tidak disetujui. Saat menilai tinggal tetap, imigrasi juga melihat pembayaran pajak. [Izin tinggal tetap](/id/guides/permanent-residence/).
+Pajak penduduk (jūminzei) adalah pajak yang dibayar ke kota atau desa tempat Anda tinggal. Orang asing juga membayarnya. Jika ada pajak penduduk yang belum dibayar, perpanjangan masa tinggal bisa tidak disetujui. Saat menilai tinggal tetap, imigrasi juga melihat pembayaran pajak. [Izin tinggal tetap](/id/guides/permanent-residence/). Lihat [Tunggakan pajak, asuransi, nenkin, dan visa](/id/guides/unpaid-tax-and-visa/).
 
 [Hitung gaji bersih Anda tahun 2027](/id/take-home-pay/) (gratis, 5 bahasa).
 

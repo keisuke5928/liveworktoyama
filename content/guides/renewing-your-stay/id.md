@@ -37,6 +37,7 @@ Biaya dibayar dengan materai pendapatan (shunyu inshi). Online lebih murah jika 
 4. Jika ingin suami/istri atau anak tinggal bersama, lihat [Membawa keluarga ke Jepang](/id/guides/bringing-family-to-japan/).
 5. Setelah imigrasi memperpanjang masa tinggal, perbarui juga Kartu My Number sebelum tanggal yang tercetak di kartu. Lihat [Kartu My Number](/id/guides/my-number-card/).
 6. Jika ingin pindah ke status Penduduk Tetap, lihat [Izin tinggal tetap](/id/guides/permanent-residence/).
+7. Mulai 19 Maret 2027, perlu juga dokumen yang menunjukkan pembayaran pajak serta keikutsertaan dan pembayaran asuransi sosial. Lihat [Tunggakan pajak, asuransi, nenkin, dan visa](/id/guides/unpaid-tax-and-visa/).
 +++ links
 - [Perpanjangan masa tinggal (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [Biaya baru sejak 1 Oktober 2026 (bahasa Jepang)](https://www.moj.go.jp/isa/01_00644.html)

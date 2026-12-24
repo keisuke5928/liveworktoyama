@@ -37,7 +37,7 @@ Nếu công ty không cho bạn tham gia bảo hiểm y tế, bạn tham gia B�
 ## Nếu không đóng được phí thì sao?
 1. Bộ Y tế nói hãy hỏi tòa thị chính sớm. Có thể được giảm hoặc chia nhỏ lần đóng.
 2. Nếu không đóng lâu, thành phố có thể nhắc nợ, kê biên tài sản, hoặc yêu cầu trả toàn bộ chi phí khám trước.
-3. Hướng dẫn của bộ dành cho người nước ngoài viết việc đóng phí có thể được dùng khi xét gia hạn lưu trú hoặc đổi tư cách. Trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi. Trang này không đánh giá từng trường hợp.
+3. Hướng dẫn của bộ dành cho người nước ngoài viết việc đóng phí có thể được dùng khi xét gia hạn lưu trú hoặc đổi tư cách. Trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi. Trang này không đánh giá từng trường hợp. Xem [Nợ thuế, bảo hiểm, nenkin và gia hạn visa](/vi/guides/unpaid-tax-and-visa/).
 
 ## Hỏi ở đâu tại Toyama?
 1. Phòng Bảo hiểm và Lương hưu TP. Toyama: 076-443-2064.
