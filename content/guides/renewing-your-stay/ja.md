@@ -36,6 +36,7 @@ description: 富山で在留期間を更新するときの申請時期と場所�
 4. 配偶者や子どもと暮らしたいときは[家族を日本に呼ぶ](/ja/guides/bringing-family-to-japan/)を見てください。
 5. 入管で在留期間が延びたら、カードに書いてある期限より前にマイナンバーカードも更新します。[マイナンバーカード](/ja/guides/my-number-card/)。
 6. 永住者に変えたいときは[永住許可](/ja/guides/permanent-residence/)を見てください。
+7. 2027年3月19日からは、税金と社会保険の加入・支払いが分かる書類も必要になります。[税金・保険・年金の未払いと在留期間の更新](/ja/guides/unpaid-tax-and-visa/)。
 +++ links
 - [在留期間更新許可申請（出入国在留管理庁）](https://www.moj.go.jp/isa/applications/procedures/16-3.html)
 - [令和8年10月1日付け在留許可手数料の額の改定等について（出入国在留管理庁）](https://www.moj.go.jp/isa/01_00644.html)

@@ -1,6 +1,7 @@
 {
   "jlpt-in-japan": {"en": ["JLPT", "JLPT results", "JLPT 2027", "Japanese test", "N4 N3 N2"], "easy": ["にほんごのうりょくしけん", "JLPT", "にほんごの しけん"], "ja": ["日本語能力試験", "JLPT 結果", "JLPT 申し込み", "日能試 富山"], "vi": ["JLPT", "kết quả JLPT", "đăng ký JLPT", "thi tiếng Nhật"], "id": ["JLPT", "hasil JLPT", "daftar JLPT", "ujian bahasa Jepang"]},
   "pay-in-toyama": {"en": ["average salary Toyama", "salary in Toyama", "how much pay", "part-time pay"], "easy": ["きゅうりょう いくら", "しごとの きゅうりょう", "バイトの じきゅう"], "ja": ["富山 給料", "富山 平均 月給", "富山 時給 相場", "外国人 給料"], "vi": ["lương ở Toyama", "lương trung bình", "lương điều dưỡng Toyama"], "id": ["gaji di Toyama", "gaji kaigo", "gaji pabrik Jepang", "gaji rata-rata"]},
+  "unpaid-tax-and-visa": {"en": ["unpaid tax visa", "unpaid tax", "I did not pay tax", "can't pay tax", "cannot pay health insurance", "tax payment plan", "tax certificate", "visa renewal tax", "missed pension payment"], "easy": ["ぜいきん はらって いない", "ぜいきん はらえない", "ねんきん はらって いない", "ほけん はらえない", "のうぜいしょうめいしょ"], "ja": ["税金 未払い ビザ", "住民税 滞納", "税金が払えない", "住民税が払えない", "年金 未納 ビザ", "国保 滞納", "納税証明書", "課税証明書", "分割納付"], "vi": ["nợ thuế", "nợ nenkin", "nợ bảo hiểm", "không đóng thuế có gia hạn visa được không", "giấy chứng nhận nộp thuế", "trả góp thuế"], "id": ["menunggak pajak", "tidak bisa bayar pajak", "belum bayar nenkin", "belum bayar asuransi", "surat pajak", "cicilan pajak"]},
   "overtime-pay-in-japan": {"en": ["overtime pay", "overtime rate Japan", "zangyo", "night work pay", "fixed overtime"], "easy": ["ざんぎょう", "ざんぎょうだい", "よるの しごと"], "ja": ["残業代", "割増賃金", "深夜手当", "固定残業代", "特定技能 残業"], "vi": ["tăng ca", "tiền tăng ca", "lương làm thêm giờ", "làm đêm"], "id": ["lembur", "uang lembur", "zangyo", "kerja malam"]},
   "minimum-wage-in-japan": {"en": ["minimum wage Japan", "minimum wage Tokyo", "minimum wage by prefecture", "hourly wage"], "easy": ["さいていちんぎん", "じきゅう", "ひくい きゅうりょう"], "ja": ["最低賃金", "最賃", "時給 全国", "都道府県 最低賃金"], "vi": ["lương tối thiểu", "lương tối thiểu vùng Nhật", "lương giờ"], "id": ["UMR Jepang", "upah minimum Jepang", "UMR Tokyo", "gaji per jam"]},
   "first-steps-in-toyama": {
@@ -913,6 +914,7 @@
     ],
     "easy": [
       "かくていしんこく",
+      "ぜいきん",
       "ぜいきん しんこく",
       "ぜいきん もどる",
       "かくていしんこく ひつよう"

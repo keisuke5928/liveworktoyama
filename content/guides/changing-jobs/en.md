@@ -9,7 +9,7 @@ Whether you can change jobs depends on your status of residence (visa). This pag
 2. You need this even in the same field. Your permission names your company.
 3. You cannot work at the new company while immigration checks your application.
 4. Apply at the immigration office or online. A fee is needed.
-5. Unpaid taxes or social insurance can slow down or stop the permission.
+5. Unpaid taxes or social insurance can slow down or stop the permission. See [Unpaid tax, insurance or pension and your visa](/en/guides/unpaid-tax-and-visa/).
 
 ## What must I tell immigration when I leave or join a company?
 1. Many work visas must send a notice within 14 days after the contract ends. Send another one within 14 days after a new contract.

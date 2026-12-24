@@ -15,11 +15,15 @@ Permanent residence is a change of status of residence. Immigration checks each 
 3. Permanent Resident, Spouse or Child of Japanese National, Spouse or Child of Permanent Resident, and Long-Term Resident have no limit on the type of work. See [Can I change jobs?](/en/guides/changing-jobs/).
 
 ## How long must I have lived in Japan?
-Immigration’s guideline says that, in principle, you must have lived in Japan for 10 years or more in a row, and that at least 5 of those years must be with a work status or a residence status such as Spouse of Japanese National.
-1. Spouse of a Japanese national, a permanent resident or a special permanent resident: the guideline says a real marriage must have lasted 5 years or more, and you must have lived in Japan for 3 years or more in a row. A biological child or similar must have lived in Japan for 3 years or more in a row.
-2. Long-Term Resident: 5 years or more in a row.
-3. Highly Skilled Professional: 3 years with 70 points or more, or 1 year with 80 points or more, under the guideline.
-4. These are the guideline’s usual periods. Immigration still decides each case. Check the latest guideline before you apply.
+The rules change for applications made on or after April 1, 2027. The usual rule stays the same: 10 years or more in a row in Japan, with at least 5 of those years on a work status or a residence status such as Spouse of Japanese National. Years as a Technical Intern Trainee or Specified Skilled Worker (i) do not count toward these 5 years.
+1. Spouse of a Japanese national or permanent resident, until March 31, 2027: a real marriage for 3 years or more, and 1 year or more in a row in Japan.
+2. Spouse, from April 1, 2027: a real marriage for 5 years or more, and 3 years or more in a row in Japan.
+3. Biological child or similar: 1 year or more in a row in Japan until March 31, 2027, and 3 years or more from April 1, 2027.
+4. Long-Term Resident: 5 years or more in a row.
+5. Highly Skilled Professional: 3 years with 70 points or more, or 1 year with 80 points or more.
+6. Length of your current stay: you need the longest period for your status. A 3-year period is treated as the longest until March 31, 2027. After that, it counts only in limited cases.
+7. Japanese, from April 1, 2027: immigration also looks at whether your Japanese is about B1 level. Some people, such as highly skilled professionals, are exempt.
+8. These are usual periods. Immigration decides each case. Check the latest guideline before you apply.
 
 ## What does immigration check?
 The application page lists three points:
@@ -27,7 +31,7 @@ The application page lists three points:
 2. You have enough assets or skills to live independently.
 3. Your permanent residence is considered to be in Japan’s interest.
 For a spouse or child of a Japanese national, a permanent resident or a special permanent resident, points 1 and 2 are not required.
-The guideline also looks at whether you followed immigration duties, paid taxes and public charges such as health insurance and pension, and similar points. Pay resident tax and pension on time. See [Resident tax](/en/guides/resident-tax/).
+The guideline also looks at whether you followed immigration duties, paid taxes and public charges such as health insurance and pension, and similar points. Pay resident tax and pension on time. See [Resident tax](/en/guides/resident-tax/). See [Unpaid tax, insurance or pension and your visa](/en/guides/unpaid-tax-and-visa/).
 
 ## When and where do I apply in Toyama?
 1. Apply at the regional immigration office for the place where you live, before your period of stay ends.
@@ -62,6 +66,7 @@ The guideline also looks at whether you followed immigration duties, paid taxes 
 - [Permanent residence application (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/procedures/16-4.html)
 - [Permanent residence permission (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/procedures/eizyuu_00001.html)
 - [Guidelines for permanent residence, revised 1 October 2026 (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/10_00279)
+- [Permanent residence guideline used until March 31, 2027 (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html)
 - [New fees from 1 October 2026 (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/01_00644.html)
 - [Fee reduction from 1 October 2026 (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/10_00273.html)
 - [For permanent residents and Highly Skilled Professional (ii) (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri10_00058.html)

@@ -49,7 +49,7 @@ Jika Anda tinggal di Jepang, berusia 20–59 tahun, dan tidak ikut Pensiun Karya
 ## Apa yang terjadi jika tidak membayar?
 1. Japan Pension Service mengirim pemberitahuan. Jika tetap tidak membayar, harta bisa disita, termasuk milik pasangan atau kepala rumah tangga.
 2. Bulan yang tidak dibayar bisa membuat Anda tidak mendapat tunjangan cacat atau ahli waris. Bulan itu juga tidak dihitung untuk pensiun hari tua.
-3. Pemberitahuan Japan Pension Service untuk warga asing menulis jika tidak melakukan apa pun, Anda mungkin kehilangan status tinggal. Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi.
+3. Pemberitahuan Japan Pension Service untuk warga asing menulis jika tidak melakukan apa pun, Anda mungkin kehilangan status tinggal. Untuk kasus Anda, tanyakan ke imigrasi atau gyoseishoshi. Lihat [Tunggakan pajak, asuransi, nenkin, dan visa](/id/guides/unpaid-tax-and-visa/).
 
 ## Di Toyama, bertanya ke mana?
 1. Bagian Pensiun Nasional Kota Toyama: 076-443-2067.

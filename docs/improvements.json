@@ -1365,5 +1365,34 @@
    "engaged_jp": 49,
    "views_jp": 7
   }
+ },
+ {
+  "id": "2026-12-24-2",
+  "date": "2026-12-24",
+  "kind": "content",
+  "title": "ガイド「税金・保険・年金の未払いと在留期間の更新」を5言語で追加し、永住ガイドの条件を訂正",
+  "why": "悩みリサーチで多く、2027年3月19日から書類が増えるのに、サイトには1行しかなかった",
+  "pages": [
+   "/ja/guides/unpaid-tax-and-visa/",
+   "/en/guides/unpaid-tax-and-visa/",
+   "/vi/guides/unpaid-tax-and-visa/",
+   "/id/guides/unpaid-tax-and-visa/",
+   "/easy/guides/unpaid-tax-and-visa/"
+  ],
+  "metric": "search",
+  "undo": "ガイドは残し、題名と説明を直す",
+  "check_from": "2027-01-09",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 81,
+   "apply": 6,
+   "cta": 19,
+   "site_clicks": 25,
+   "site_impressions": 2406,
+   "engaged_jp": 49,
+   "views_jp": 0
+  }
  }
 ]

@@ -9,7 +9,7 @@ Bisa atau tidaknya pindah kerja tergantung status tinggal (visa) Anda. Halaman i
 2. Izin ini diperlukan meskipun pindah ke perusahaan di bidang yang sama, karena izin Anda mencantumkan nama perusahaan.
 3. Selama permohonan diperiksa, Anda tidak boleh bekerja di perusahaan baru.
 4. Ajukan di kantor imigrasi atau secara online. Ada biaya.
-5. Jika ada pajak atau asuransi sosial yang belum dibayar, pemeriksaan bisa lebih lama atau izin tidak diberikan.
+5. Jika ada pajak atau asuransi sosial yang belum dibayar, pemeriksaan bisa lebih lama atau izin tidak diberikan. Lihat [Tunggakan pajak, asuransi, nenkin, dan visa](/id/guides/unpaid-tax-and-visa/).
 
 ## Apa yang harus dilaporkan ke imigrasi saat keluar atau masuk perusahaan?
 1. Untuk banyak visa kerja, laporkan dalam 14 hari setelah kontrak berakhir, dan dalam 14 hari setelah menandatangani kontrak baru.

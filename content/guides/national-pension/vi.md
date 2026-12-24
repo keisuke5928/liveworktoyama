@@ -49,7 +49,7 @@ Nếu bạn sống ở Nhật, từ 20 đến 59 tuổi, và không tham gia Nen
 ## Nếu không đóng phí thì sao?
 1. Cơ quan Nenkin gửi thông báo. Nếu vẫn không đóng, tài sản có thể bị kê biên, kể cả của vợ/chồng hoặc chủ hộ.
 2. Tháng chưa đóng có thể khiến bạn không nhận được Nenkin thương tật hoặc tử tuất. Tháng đó cũng không được tính vào Nenkin tuổi già.
-3. Thông báo của Cơ quan Nenkin dành cho người nước ngoài viết nếu không làm gì, bạn có thể mất tư cách lưu trú. Trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi.
+3. Thông báo của Cơ quan Nenkin dành cho người nước ngoài viết nếu không làm gì, bạn có thể mất tư cách lưu trú. Trường hợp của bạn, hãy hỏi cục xuất nhập cảnh hoặc gyoseishoshi. Xem [Nợ thuế, bảo hiểm, nenkin và gia hạn visa](/vi/guides/unpaid-tax-and-visa/).
 
 ## Ở Toyama hỏi ở đâu?
 1. Bộ phận Nenkin Quốc dân TP. Toyama: 076-443-2067.
