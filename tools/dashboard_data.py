@@ -101,15 +101,25 @@ def status_rows(m, snaps, news, posts):
     gain = sorted(((pg, x["impressions"] - sp_prev.get(pg, {}).get("impressions", 0)) for pg, x in sp_now.items()), key=lambda x: -x[1])[:3]
     short = lambda u: u.replace("https://liveworktoyama.com", "")
     reason_i = ("表示が増えたページ：" + "、".join(f"{short(pg)}（+{g}）" for pg, g in gain if g > 0) + "。") if prev and gain and gain[0][1] > 0 else ""
-    if sum(1 for pg in sp_now if "/jobs/" in pg) > sum(1 for pg in sp_prev if "/jobs/" in pg):
+    if vi == "ダメ":
+        loss = sorted(((pg, x["impressions"] - sp_now.get(pg, {}).get("impressions", 0)) for pg, x in sp_prev.items()), key=lambda x: -x[1])[:3]
+        reason_i = ("表示が減ったページ：" + "、".join(f"{short(pg)}（-{g}）" for pg, g in loss if g > 0) + "。") if prev and loss and loss[0][1] > 0 else "前の7日間より表示が減りました。"
+        last = [r.get("impressions") or 0 for r in sd[-7:]]
+        if len(last) == 7 and last[-1] < 0.5 * sorted(last)[3]:
+            reason_i += f"最新の日（{sd[-1]['date'][5:]}）は {last[-1]} 回と少なく、集計の途中の可能性があります。"
+    elif sum(1 for pg in sp_now if "/jobs/" in pg) > sum(1 for pg in sp_prev if "/jobs/" in pg):
         reason_i += "求人の1件ずつのページ（Google のしごと検索用）が検索に出はじめています。"
     ctr_now = now_c / now_i if now_c is not None and now_i else None
     ctr_before = before_c / before_i if before_c is not None and before_i else None
     reason_c = ""
     if ctr_now is not None and ctr_before is not None:
-        reason_c = f"表示が {before_i}→{now_i} 回に増え、クリックも増えました。ただしクリック率は {ctr_before*100:.1f}% → {ctr_now*100:.1f}% に下がっています。"
-        if ctr_now < ctr_before:
+        word = lambda n, b: "増え" if n > b else "減り" if n < b else "変わらず"
+        reason_c = (f"表示は {before_i}→{now_i} 回で{word(now_i, before_i)}、クリックは {before_c}→{now_c} 回で{word(now_c, before_c)}ました。"
+                    f"クリック率は {ctr_before*100:.1f}% → {ctr_now*100:.1f}% です。").replace("変わらずました", "変わりません").replace("変わらず、", "変わらず、")
+        if now_i > before_i and ctr_now < ctr_before:
             reason_c += "増えた表示の多くが、まだクリックにつながっていません。題名・説明の見直しで伸ばせます（検索タブの「伸びしろのある言葉」）。"
+        elif now_i < before_i and now_c < before_c:
+            reason_c += "表示が減った分、クリックも減っています。"
     rows.append({"order": 3, "item": "検索からのクリック", "now": now_c, "before": before_c, "change_pct": pc, "verdict": vc, "period": period_c + "（2〜3日遅れ）", "reason": reason_c})
     rows.append({"order": 4, "item": "検索での表示回数", "now": now_i, "before": before_i, "change_pct": pi, "verdict": vi, "period": period_i + "（2〜3日遅れ）", "reason": reason_i or "大きな変化はありません。"})
 
