@@ -1339,5 +1339,31 @@
    "engaged_jp": 44,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2026-12-24-1",
+  "date": "2026-12-24",
+  "kind": "business",
+  "title": "企業向けに採用診断と採用コンサルティングを追加",
+  "why": "オーナー指示「企業向けで採用支援、採用コンサルを行いたい」。求人制作・広告だけでは、準備や進め方で困っている企業の相談先がなかった。許可がいらない助言と資料づくりに絞った",
+  "pages": [
+   "/business/"
+  ],
+  "metric": "cta",
+  "undo": "business.html の #consulting・#plan-diagnosis・#plan-consulting、build.py の offers、サービス資料、CLAUDE.md 7章1-7 を外す",
+  "check_from": "2027-01-09",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 3,
+   "views": 7,
+   "position": 2.0,
+   "engaged": 81,
+   "apply": 6,
+   "cta": 19,
+   "site_clicks": 25,
+   "site_impressions": 2406,
+   "engaged_jp": 49,
+   "views_jp": 7
+  }
  }
 ]

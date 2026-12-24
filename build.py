@@ -2809,7 +2809,7 @@ def employer_cta(name, cat="", lang=""):
     contact = esc("/business/?contact=hiring&company=" + quote(name, safe="") + "#contact-biz")
     return ('<aside class="card bizcta" lang="ja"><h2>この企業の採用ご担当者さまへ</h2>'
             '<p>このページは、公開されている求人情報をもとに自動で作成しています。掲載は無料で、お申し込みなしに有料へ切り替わることはありません。掲載内容の修正・削除のご依頼も無料で、すぐに対応します。</p>'
-            '<p>外国人スタッフの採用を進めたい場合は、多言語の求人ページ制作や面接通訳などもご相談いただけます。</p>'
+            '<p>外国人スタッフの採用を進めたい場合は、多言語の求人ページ制作、面接通訳、<a data-cta="employer_consult" href="/business/#consulting">採用診断・採用コンサルティング</a>もご相談いただけます。</p>'
             '<p>求人を5言語でまとめて一覧の上部に載せる「求人の有料掲載（PR）」は、1求人 月10,000円（税抜）から。<a data-cta="employer_paid" href="/business/#plan-paid">内容を見る</a></p>'
             + (column_links(cat) if lang == "ja" else "") +
             f'<div class="btns"><a class="btn sm" data-cta="employer_biz" href="{contact}">無料ヒアリング・掲載内容の確認</a>'
@@ -3274,6 +3274,8 @@ def business_service_ld():
     """Employer services already shown on /business/. Prices stay tax-exclusive; no placement or dispatch."""
     offers = [
         ("お試しプラン", "30000", "今の求人を、英語とやさしい日本語の求人ページに作り直し、Live & Work Toyamaに掲載します。税抜。"),
+        ("採用診断", "50000", "今の求人1件、採用ページ、面接、受け入れ準備を確認し、直す点を報告書にまとめます。1回。税抜。"),
+        ("採用コンサルティング", "60000", "月額。3か月から。月2回の打ち合わせとメール相談で、募集条件・求人・面接・受け入れを見直します。候補者の紹介や応募の勧誘は行いません。税抜。"),
         ("求人の有料掲載（PR）", "10000", "1求人あたり月額。5言語でまとめ、PRと表示して掲載します。税抜。"),
         ("採用スタートパック", None, "初期100,000円（税抜）、月30,000円（税抜）。多言語の求人ページ、SNS広告の設定と運用、月1回の報告。"),
         ("留学生アルバイト採用プラン", None, "初期30,000円（税抜）、月15,000円（税抜）。魚津・黒部・滑川周辺向け。"),
@@ -3292,7 +3294,7 @@ def business_service_ld():
         "@context": "https://schema.org",
         "@type": "Service",
         "name": "富山の外国人採用支援",
-        "serviceType": "多言語の求人ページ制作、SNS広告、求人掲載、面接通訳、受け入れ資料づくり",
+        "serviceType": "採用コンサルティング、採用診断、多言語の求人ページ制作、SNS広告、求人掲載、面接通訳、受け入れ資料づくり",
         "description": "英語・やさしい日本語・ベトナム語・インドネシア語の求人ページ制作、SNS広告、面接通訳、受け入れ準備。応募は企業に直接届きます。料金は税抜です。",
         "url": BASE + "/business/",
         "provider": {"@id": BASE + "/#org"},
@@ -3410,7 +3412,7 @@ def build_business_column():
             + '</nav>'
         )
         cta = ('<aside class="card" style="margin-top:28px"><h2>外国人採用の最初の一歩を、富山でお手伝いします</h2>'
-               '<p>多言語の求人ページ制作、外国人に届くSNS広告、面接通訳、受け入れ資料づくり。応募は貴社に直接届きます。まずは無料ヒアリング（30分）でご状況をお聞かせください。</p>'
+               '<p>採用診断・採用コンサルティング、多言語の求人ページ制作、外国人に届くSNS広告、面接通訳、受け入れ資料づくり。応募は貴社に直接届きます。まずは無料ヒアリング（30分）でご状況をお聞かせください。</p>'
                '<div class="btns"><a class="btn warm" data-cta="column_biz" href="/business/?contact=hiring#contact-biz">無料ヒアリングを申し込む</a>'
                '<a class="btn ghost" data-cta="column_plans" href="/business/#business-plans-title">プランと料金を見る</a>'
                '<a class="btn ghost" data-cta="column_prep" href="/business/#plan-prep">受け入れ準備セットを見る</a>'
