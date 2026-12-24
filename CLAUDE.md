@@ -164,6 +164,7 @@
    4. 受け入れ準備セット：50,000円〜
    5. 通訳：対面10,000円／時間（2時間から）、オンライン5,000円／30分
    6. 広告費：実費（企業から媒体へ直接支払い）
+   7. 採用診断：50,000円（1回）。採用コンサルティング：月60,000円、3か月から（2026-12-24 オーナー指示「企業向けで採用支援、採用コンサルを行いたい」。金額はこちらで決めた初期値）。進め方と確認シートは docs/採用診断の進め方.md。助言と資料づくりだけ。会社に代わる候補者探し・スカウト・応募の勧誘は、報酬をもらうと委託募集の許可が要るので行わない
 2. 行わないこと：求職者の紹介、応募の取り次ぎ、合否判断、成功報酬の請求、在留資格の個別判断や申請書類作成、特定技能の義務的支援の代行
 3. Meta広告は国籍でターゲティングしない。地域と言語で配信する
 4. 問い合わせ先はメールのみ掲載する（電話番号は当面載せない。2026-11-26 オーナー指示）。メールは info@liveworktoyama.com（2026-11-27開設。Cloudflare Email Routing でオーナーの Gmail に転送。ネームサーバーは Cloudflare の lisa / milan.ns.cloudflare.com、サイトのレコードは「DNS only」のまま）
@@ -295,7 +296,7 @@
    3. 将来：Oiyo Home（住まい）、受け入れキット、定着支援
 2. 見る数字（週次の見直しで毎週見る）
    1. /business/ の閲覧数、企業ページ（/<言語>/employers/）の閲覧数
-   2. GA4 の cta_click（data-cta：biz_hero・biz_mail・biz_draft・biz_copy・biz_copy_email・biz_plans_cta・biz_float・employer_mail・employer_biz・employer_plans・jobs_biz・employer_paid・biz_paid・employer_column）の数。会社名・入力内容は送らない
+   2. GA4 の cta_click（data-cta：biz_hero・biz_mail・biz_draft・biz_copy・biz_copy_email・biz_plans_cta・biz_float・employer_mail・employer_biz・employer_plans・jobs_biz・employer_paid・biz_paid・employer_consult・biz_diagnosis・biz_consulting・employer_column）の数。会社名・入力内容は送らない
    3. apply_click（求人の応募ボタン）の数。読者の役に立っていることの実績として企業向けに示す
 3. 自動で行ってよい改善（12章3の範囲）：企業ページ・求人ページから企業向けページへの導線、企業向けページの見せ方（数字、事例、よくある質問の追加）、問い合わせボタンの文言と位置。読者（外国人）向けの使いやすさを下げない範囲で行う
 4. 以前は許可が必要としていたもの（12章4）。2026-12-06 オーナー指示で、収益化のための変更は確認なしで進めてよい（8章4）。広告・アフィリエイトの導入はオーナーのアカウント登録が要るので準備まで進めて報告する：料金・サービス内容の変更、新しい有料プラン、広告（Google AdSense など）やアフィリエイトの導入、企業への営業メールの送信
