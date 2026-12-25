@@ -1394,5 +1394,35 @@
    "engaged_jp": 49,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2026-12-25-1",
+  "date": "2026-12-25",
+  "kind": "search",
+  "title": "建設の仕事ガイドに19職種の表（日本語名・内容・区分）を追加し、題名を検索の言葉に（5言語）",
+  "why": "インドネシア語版は28日で表示50・クリック0・8.4位。「建設の仕事は何がある？」の検索に3行しか答えがなかった → 国交省の表の19職種を5言語の表に → 建設ガイドの表示・クリック・順位を見る",
+  "pages": [
+   "/id/guides/working-in-construction/",
+   "/ja/guides/working-in-construction/",
+   "/en/guides/working-in-construction/",
+   "/vi/guides/working-in-construction/",
+   "/easy/guides/working-in-construction/"
+  ],
+  "metric": "search",
+  "undo": "tools/kenjobs.py と [[construction-jobs]] を外し、題名を前の版に戻す",
+  "check_from": "2027-01-10",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 40,
+   "views": 0,
+   "position": 8.8,
+   "engaged": 83,
+   "apply": 8,
+   "cta": 18,
+   "site_clicks": 21,
+   "site_impressions": 1808,
+   "engaged_jp": 52,
+   "views_jp": 0
+  }
  }
 ]

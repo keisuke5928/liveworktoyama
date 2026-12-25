@@ -1,13 +1,12 @@
-title: How can I work in construction in Japan? Jobs, visa and Japanese
-description: Construction jobs for foreign workers in Japan: types of work, the Specified Skilled Worker (construction) test and Japanese level, safety and winter work, useful Japanese on site, and the newest construction job listings in Toyama.
-og_description: Construction jobs for foreign workers in Japan: types of work, the Specified Skilled Worker (construction) test and Japanese level, safety and winter work.
+title: Construction jobs in Japan: 19 types with Japanese names, pay, visa
+description: The 19 construction jobs foreign workers can do in Japan as Specified Skilled Workers, with their Japanese names, pay in current listings, the test and Japanese level you need.
 ---
 ## What kind of construction jobs are there?
-1. Civil engineering (土木): roads, bridges, rivers.
-2. Building (建築): houses and buildings, scaffolding, interior work.
-3. Lifelines and equipment: pipes, electric work, insulation.
+The government lists 19 construction jobs for the Specified Skilled Worker status, in 3 categories: civil engineering (土木, roads, bridges, rivers), building (建築, houses and buildings) and lifelines and equipment (ライフライン・設備, pipes and electricity). The table shows what each one is called in Japanese.
 
-The newest construction listings in Toyama are at the bottom of this page.
+[[construction-jobs]]
+
+Other work that belongs to the same category, such as repairs, is also allowed. The newest construction listings in Toyama are at the bottom of this page.
 
 ## Can I work in construction as a Specified Skilled Worker?
 Yes. There are three work categories: civil engineering, building, and lifelines and equipment.
@@ -34,4 +33,5 @@ In Toyama, it snows a lot in winter. Some outdoor work stops or changes because 
 4. 危ない（あぶない, abunai）— dangerous! watch out!
 5. 現場（げんば, genba）— work site.
 +++ links
+- [List of construction jobs (Ministry of Land, Infrastructure, Transport and Tourism, in Japanese, PDF)](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/content/001499402.pdf)
 - [Specified Skilled Worker (Immigration Services Agency)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)

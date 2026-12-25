@@ -33,6 +33,7 @@ import paidleave  # noqa: E402  paid leave calculator
 import minwage  # noqa: E402  minimum wage table
 import garbagetable  # noqa: E402  garbage bags by municipality
 import onlinefee  # noqa: E402  window and online immigration fees
+import kenjobs  # noqa: E402  construction jobs of the Specified Skilled Worker
 import overtime  # noqa: E402  overtime pay table
 import paystats  # noqa: E402  pay counted from the job listings
 import studytable  # noqa: E402  Japanese language school table
@@ -1612,7 +1613,7 @@ def build_guide(g, lang):
     blocks = article_blocks(d.get("body", ""), lang)
     body_html = render_blocks(blocks, h2_ids=True)
     for mark, table in ((minwage.MARK, lambda: minwage.table(lang, short_date)), (overtime.MARK, lambda: overtime.table(lang)), (studytable.MARK, lambda: studytable.table(lang)), (garbagetable.MARK, lambda: garbagetable.table(lang)),
-                        (onlinefee.MARK, lambda: onlinefee.table(lang)),
+                        (onlinefee.MARK, lambda: onlinefee.table(lang)), (kenjobs.MARK, lambda: kenjobs.table(lang)),
                         *((f"[[pay-{per}]]", lambda per=per: paystats.table(AUTO_JOBS, per, lang, lambda c: esc(t(lang, "job_cat_" + c)))) for per in ("month", "hour"))):
         if mark in body_html:
             body_html = body_html.replace(f"<p>{mark}</p>", table())

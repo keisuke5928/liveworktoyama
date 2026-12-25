@@ -1,15 +1,15 @@
 title: Job bangunan di Jepang namanya apa? Konstruksi, jenis pekerjaan dan visa
-description: Job bangunan di Jepang disebut konstruksi (建設). Ada teknik sipil, bangunan, serta pipa dan listrik. Syarat Tokutei Ginou, keselamatan, kerja musim dingin, dan lowongan di Toyama.
+description: Job bangunan di Jepang disebut kensetsu (建設). Daftar 19 pekerjaan konstruksi dengan nama Jepangnya, gaji di lowongan, syarat Tokutei Ginou, dan bahasa Jepang di lokasi kerja.
 ---
 ## Job bangunan di Jepang namanya apa?
 Dalam bahasa Jepang, pekerjaan bangunan atau konstruksi disebut kensetsu (建設). Di Tokutei Ginou, bidang ini dibagi menjadi 3: teknik sipil, bangunan, serta infrastruktur dan peralatan.
 
 ## Bidang konstruksi di Jepang apa saja?
-1. Teknik sipil (土木): jalan, jembatan, sungai.
-2. Bangunan (建築): rumah dan gedung, perancah, interior.
-3. Infrastruktur dan peralatan: pipa, listrik, insulasi.
+Ada 19 pekerjaan konstruksi untuk Tokutei Ginou, dibagi menjadi 3 kategori: teknik sipil (土木: jalan, jembatan, sungai), bangunan (建築: rumah dan gedung), serta infrastruktur dan peralatan (ライフライン・設備: pipa, listrik). Tabel ini berisi nama setiap pekerjaan dalam bahasa Jepang.
 
-Lowongan konstruksi terbaru di Toyama ada di bagian bawah halaman ini. Situs ini tidak menerima lamaran. Lamar langsung dari halaman lowongan asli.
+[[construction-jobs]]
+
+Pekerjaan lain dalam kategori yang sama, seperti perbaikan, juga boleh. Lowongan konstruksi terbaru di Toyama ada di bagian bawah halaman ini. Situs ini tidak menerima lamaran. Lamar langsung dari halaman lowongan asli.
 
 ## Bisakah bekerja di konstruksi dengan visa Tokutei Ginou?
 Bisa. Ada 3 kategori: teknik sipil, bangunan, serta infrastruktur dan peralatan.
@@ -36,5 +36,6 @@ Di Toyama banyak salju saat musim dingin. Sebagian pekerjaan luar ruangan bisa b
 4. 危ない（あぶない, abunai）— bahaya! hati-hati!
 5. 現場（げんば, genba）— lokasi kerja.
 +++ links
+- [Daftar pekerjaan konstruksi (Kementerian Pertanahan, Infrastruktur, Transportasi dan Pariwisata, bahasa Jepang, PDF)](https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/content/001499402.pdf)
 - [Tokutei Ginou bidang konstruksi (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/ssw/construction.html)
 - [Tokutei Ginou (Badan Imigrasi)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
