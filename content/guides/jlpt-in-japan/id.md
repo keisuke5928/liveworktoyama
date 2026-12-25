@@ -7,7 +7,6 @@ Halaman ini untuk orang yang mengikuti JLPT (日本語能力試験) di Jepang. U
 1. Online: akhir Januari 2027. Masuk ke MyJLPT dan buka halaman hasil.
 2. Lewat pos: surat hasil dikirim akhir Februari 2027. Yang lulus menerima sertifikat bersama surat itu.
 3. Tanggal pastinya diumumkan di situs JEES akhir Januari.
-4. Pindah rumah? Alamat surat bisa diubah di MyJLPT sampai Jumat, 25 Desember 2026.
 
 ## Kapan JLPT 2027?
 Saat kami periksa tanggal 23 Desember 2026, jadwal 2027 belum ada di situs resmi untuk ujian di Jepang (JEES). Jadwal tahun 2026:
