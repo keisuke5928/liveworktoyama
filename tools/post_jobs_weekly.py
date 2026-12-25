@@ -47,7 +47,7 @@ def message():
     new = [j for j in live if (j.get("published") or "") >= since]
     stated = [j for j in new if (j.get("basis") or {}).get("kind") == "hw_text"]
     picks = (stated + [j for j in new if j not in stated])[:5]
-    lines = [f"🧭 Toyama job listings for foreign applicants — week of {today:%b %d}",
+    lines = [f"🧭 Toyama job listings for foreign residents — week of {today:%b %d}",
              f"{len(live):,} listings, all re-checked on Hello Work in the last 3 days. New this week: {len(new)}.", ""]
     for j in picks:
         bits = [CAT.get(j["category"], "🔧"), EMP.get(j["employment"], ""), CITY.get(j["region"], ""), pay(j.get("pay"))]
@@ -60,10 +60,10 @@ def message():
     lines += ["", f"🔎 Search by town, job type and pay: {SITE}/en/jobs/search/{UTM}",
               f"🇯🇵 日本語: {SITE}/ja/jobs/{UTM}",
               "",
-              "やさしい にほんご：とやまけんの「がいこくじんも おうぼ できる」しごとの じょうほうです。おうぼは もとの ページから して ください。",
+              "やさしい にほんご：がいこくじんの ための、とやまけんの しごとの じょうほうです。おうぼは もとの ページから して ください。",
               "Apply on the original job page (Hello Work or the company). We list jobs; we do not introduce or pass on applications. "
               "Check that your status of residence allows the job before you apply.",
-              "", "#Toyama #JobsInJapan #富山 #求人 #外国人歓迎 #ViecLamNhatBan #LowonganJepang"]
+              "", "#Toyama #JobsInJapan #富山 #求人 #ViecLamNhatBan #LowonganJepang"]
     return "\n".join(lines), len(new)
 
 

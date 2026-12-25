@@ -7,7 +7,6 @@ Trang này dành cho người thi JLPT (日本語能力試験) tại Nhật. K�
 1. Trên mạng: cuối tháng 1/2027. Đăng nhập MyJLPT và mở trang kết quả.
 2. Qua bưu điện: giấy báo kết quả được gửi cuối tháng 2/2027. Người đỗ nhận kèm giấy chứng nhận.
 3. Ngày chính xác sẽ được báo trên trang JEES vào cuối tháng 1.
-4. Nếu chuyển nhà: bạn có thể đổi địa chỉ nhận giấy trên MyJLPT đến thứ Sáu, 25/12/2026.
 
 ## JLPT 2027 thi ngày nào?
 Khi chúng tôi kiểm tra ngày 23/12/2026, trang chính thức cho người thi tại Nhật (JEES) chưa có lịch 2027. Lịch năm 2026 như sau:

@@ -7,7 +7,6 @@ This page is for people who take the JLPT (日本語能力試験) in Japan. The 
 1. Online: late January 2027. Log in to MyJLPT and open the results page.
 2. By post: the result letter is sent in late February 2027. If you passed, the certificate comes with it.
 3. The exact day will be announced on the JEES website in late January.
-4. Moving house? You can change the address for the letter in MyJLPT until Friday, December 25, 2026.
 
 ## When is the JLPT in 2027?
 The 2027 dates were not on the official site for Japan (JEES) when we checked on December 23, 2026. This was the schedule in 2026:
