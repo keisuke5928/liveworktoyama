@@ -2324,7 +2324,8 @@ def build_auto_job_page(j, lang):
     body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>', narrow=True)
     body += "\n" + band(share_block(lang, path, h1, kind="page"), narrow=True)
     page(lang, path, title, desc, body, section="jobs", alternates={l: job_path(j, l) for l in JOB_PAGE_LANGS},
-         xdefault=job_path(j, "en"), jsonld=[job_posting_ld(j, lang), crumbs_ld(crumbs)], slim=True, lastmod=j["checked"])
+         hreflang={lang: path}, jsonld=([job_posting_ld(j, lang)] if lang == "ja" else []) + [crumbs_ld(crumbs)], slim=True, lastmod=j["checked"],
+         noindex=lang != "ja")  # same listing twice: the English copies had 0 clicks in 12 days; English town pages stay in search (2026-12-26)
 
 
 def all_jobs_in(region):

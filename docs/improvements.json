@@ -1436,10 +1436,11 @@
    "/easy/employers",
    "/vi/employers",
    "/id/employers",
-   "/ja/employers"
+   "/ja/employers",
+   "/en/jobs"
   ],
   "metric": "search",
-  "undo": "build.py の企業ページの noindex と hreflang を外す",
+  "undo": "build.py の企業ページと英語の求人1件ごとのページの noindex と hreflang を外す",
   "check_from": "2027-01-11",
   "baseline": {
    "clicks": 5,
