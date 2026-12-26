@@ -190,6 +190,11 @@ def plan(m, log, now):
     print(f"# 今日の改善の材料（{now}、数字は {m['generated']} 取得）")
     if m["generated"] != now.isoformat():
         print("!! 数字が今日のものではない。GitHub Actions の Fetch site metrics を実行してからやり直す")
+    sd = [r["impressions"] for r in m.get("search_daily") or [] if isinstance(r, dict)]
+    base = sorted(sd[-9:-2])[3] if len(sd) >= 9 else 0  # the middle day of the week before the last two days
+    if base >= 50 and max(sd[-2:]) < base * 0.4:  # both days, so one slow day does not ring (2026-12-26)
+        print(f"!! 検索の表示が急に減っている：最近2日 {sd[-2:]}、その前の週のまん中 {base}。ほかの改善より先に search_days_by_section（どの種類のページが減ったか）と、"
+              "Search Console の「手動による対策」「セキュリティの問題」（オーナーが見る）を確かめる")
     print("\n## 1. 前の改善の答え合わせ（bad は元に戻すか、別の直し方にする）")
     due = [e for e in log if not e.get("result") and days_since(e["check_from"], now) >= 0]
     for e in due:

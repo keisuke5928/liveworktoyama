@@ -1424,5 +1424,34 @@
    "engaged_jp": 52,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2026-12-26-1",
+  "date": "2026-12-26",
+  "kind": "quality",
+  "title": "検索の急減の調査。日本語以外の自動の企業ページ2,556と求人0件の78ページを検索の対象から外し、日ごとの内訳と警告を追加",
+  "why": "表示が12/21の257回→12/23の21回。ガイドもニュースも全言語で同時に消えたが登録は残る → 中身の近い自動ページが多すぎる可能性（未確定） → 企業ページを日本語だけ検索に出す → ガイド・ニュースの1日の表示を見る",
+  "pages": [
+   "/en/employers",
+   "/easy/employers",
+   "/vi/employers",
+   "/id/employers",
+   "/ja/employers"
+  ],
+  "metric": "search",
+  "undo": "build.py の企業ページの noindex と hreflang を外す",
+  "check_from": "2027-01-11",
+  "baseline": {
+   "clicks": 5,
+   "impressions": 275,
+   "views": 1,
+   "engaged": 81,
+   "apply": 4,
+   "cta": 15,
+   "site_clicks": 17,
+   "site_impressions": 1554,
+   "engaged_jp": 45,
+   "views_jp": 5
+  }
  }
 ]
