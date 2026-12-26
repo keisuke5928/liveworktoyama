@@ -787,10 +787,11 @@ def write(path, content):
 
 def page(lang, path, title, desc, body, *, section=None, alternates=None, og_image=None, og_type="website",
          jsonld=(), slim=True, ja_only=False, xdefault=None, lastmod=None, sitemap=True, banner=None, extra="",
-         og_title=None, og_desc=None, noindex=False):
+         og_title=None, og_desc=None, noindex=False, hreflang=None):
     alternates = alternates or {lang: path}
+    hreflang = hreflang or alternates  # what search engines see; the language menu always uses alternates
     full_title = title if title.endswith(SITE["name"]) else f"{title} | {SITE['name']}"
-    doc = head(lang, full_title, desc, path, alternates, og_image or default_og_image(lang, path), og_type, jsonld, xdefault, extra=extra,
+    doc = head(lang, full_title, desc, path, hreflang, og_image or default_og_image(lang, path), og_type, jsonld, xdefault, extra=extra,
                og_title=og_title or title, og_desc=og_desc)
     if noindex:
         doc = doc.replace('content="max-image-preview:large"', 'content="noindex, follow"', 1)
@@ -803,7 +804,7 @@ def page(lang, path, title, desc, body, *, section=None, alternates=None, og_ima
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
     if sitemap and not noindex:
-        PAGES.append({"path": path, "alternates": alternates if len(alternates) > 1 else {}, "lastmod": lastmod or SITE["updated"],
+        PAGES.append({"path": path, "alternates": hreflang if len(hreflang) > 1 else {}, "lastmod": lastmod or SITE["updated"],
                       "xdefault": xdefault})
 
 
@@ -3026,8 +3027,8 @@ def build_company(c, lang):
     title = t(lang, "emp_page_title_jlpt" if jlpt_only(c["jobs"]) else "emp_page_title", name=name, city=city, jobs="・".join(names) if names else cat)
     desc = about + " " + t(lang, "emp_page_desc", n=len(c["jobs"]), jobs="、".join(short_job_names(c["jobs"], 5)) or cat)
     page(lang, path, title, desc, body, section="jobs",
-         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), xdefault=f"/ja/employers/{c['slug']}/", jsonld=ld, lastmod=max(j["checked"] for j in c["jobs"]),
-         sitemap=lang in ("ja", "en"))  # 600 pages a language: the other three got 3 clicks in 28 days, so guides go first (2026-12-23)
+         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), hreflang={lang: path}, jsonld=ld, lastmod=max(j["checked"] for j in c["jobs"]),
+         noindex=lang != "ja")  # 640 pages a language with the same facts: only Japanese stays in search (6 of 29 clicks came from the other four, 2026-12-26)
 
 
 def city_jobs_href(lang, region):
@@ -3144,7 +3145,7 @@ def build_company_closed(c, lang):
                       "addressLocality": t("en", "region_" + region)}}]
     page(lang, path, t(lang, "emp_page_title_closed", name=name, city=city),
          t(lang, "emp_page_desc_closed", name=name, city=city), body, section="jobs",
-         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), xdefault=f"/ja/employers/{c['slug']}/", jsonld=ld, lastmod=last)
+         alternates=alts(lambda l: f"/{l}/employers/{c['slug']}/"), hreflang={lang: path}, jsonld=ld, lastmod=last, noindex=True)  # nothing to apply for: kept for people with the link (2026-12-26)
 
 
 def build_students(lang):
