@@ -82,6 +82,35 @@ def by_section(rows):
     return sorted(out.values(), key=lambda o: -o["impressions"])
 
 
+def section_days(s, site, today, days=21):
+    """Impressions and clicks a day by section, up to yesterday (the last days are still partial).
+    Shows which kind of page fell when the total falls (2026-12-26)."""
+    end = today - datetime.timedelta(days=1)
+    url = f"https://www.googleapis.com/webmasters/v3/sites/{quote(site, safe='')}/searchAnalytics/query"
+    def ask(dims, start):
+        r = s.post(url, json={"startDate": start.isoformat(), "endDate": end.isoformat(), "dimensions": dims, "rowLimit": 25000,
+                              "dataState": "all"}, timeout=60)
+        return r.json() if r.status_code == 200 else {"error": r.text[:300]}
+    start = end - datetime.timedelta(days=days - 1)
+    got = ask(["date", "page"], start)
+    if "error" in got:
+        return got
+    out = {}
+    for row in got.get("rows", []):
+        day, page = row["keys"]
+        for x in by_section([{"page": page, "clicks": row["clicks"], "impressions": row["impressions"]}]):
+            o = out.setdefault(day, {}).setdefault(x["section"], [0, 0, 0])  # pages, impressions, clicks
+            o[0] += 1
+            o[1] += x["impressions"]
+            o[2] += x["clicks"]
+    countries = {}
+    for row in ask(["date", "country"], start).get("rows", []):
+        countries.setdefault(row["keys"][0], {})[row["keys"][1]] = row["impressions"]
+    return {"_columns": ["pages", "impressions", "clicks"], "partial_from": got.get("metadata", {}).get("first_incomplete_date"),
+            "days": {d: dict(sorted(v.items(), key=lambda kv: -kv[1][1])[:16]) for d, v in sorted(out.items())},
+            "countries": {d: dict(sorted(v.items(), key=lambda kv: -kv[1])[:6]) for d, v in sorted(countries.items())}}
+
+
 def lang_of(path):
     seg = (path or "/").strip("/").split("/")[0]
     return seg if seg in LANGS else ("ja-only" if seg in ("business", "partners", "about") else "other")
@@ -222,6 +251,7 @@ def main():
     # Search Console clicks and impressions day by day (last 28 days of data, 2-3 days late)
     sd = gsc(s, site, 28, ["date"], today, limit=40)
     out["search_daily"] = sorted(sd, key=lambda r: r["date"]) if isinstance(sd, list) else sd
+    out["search_days_by_section"] = section_days(s, site, today)
     # Which sitemaps Search Console knows about (read-only). Empty list = sitemap not submitted yet.
     r = s.get(f"https://www.googleapis.com/webmasters/v3/sites/{quote(site, safe='')}/sitemaps", timeout=60)
     out["sitemaps"] = [{k: m.get(k) for k in ("path", "lastSubmitted", "lastDownloaded", "isPending", "warnings", "errors")}
