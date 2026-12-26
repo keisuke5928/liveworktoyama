@@ -7,6 +7,8 @@ image_alt: Hình minh họa thị trấn với dãy núi Tateyama phía sau
 2. Công viên Tulip Tonami bên cạnh có đèn trang trí buổi tối "KIRAKIRA Mission 2026" đến thứ Sáu 25/12. Đèn bật từ 17:00 đến 21:00 (thứ Sáu, thứ Bảy đến 22:00).
 3. Đi tàu từ ga Toyama qua Takaoka đến ga Tonami, rồi đi bộ khoảng 15 phút.
 +++ body
+**Cập nhật (ngày 27/12/2026): Triển lãm Giáng sinh và đèn trang trí ở công viên đã kết thúc. Tulip Shikisaikan nghỉ đến hết ngày 3/1. Triển lãm tiếp theo, "Vườn năm mới", từ ngày 4 đến 26/1/2027.**
+
 ## Thông tin nhanh
 1. Chi phí: triển lãm ở Tulip Shikisaikan người lớn 310 yên, từ 65 tuổi 250 yên, học sinh tiểu học và THCS 160 yên, trẻ nhỏ miễn phí.
 2. Thời gian: triển lãm đến 26/12. Đèn ở công viên đến 25/12.

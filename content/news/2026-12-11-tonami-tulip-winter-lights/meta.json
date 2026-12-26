@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-11",
+  "updated": "2026-12-27",
   "category": "outings",
   "region": "tonami",
   "image": "/img/news/2026-12-11-tonami-tulip-winter-lights.png",
@@ -83,6 +83,24 @@
         "id": "Akses: Stasiun Tonami (Jalur Johana), jalan kaki 15 menit"
       },
       "url": "https://www.city.tonami.lg.jp/section/1607p/"
+    },
+    {
+      "name": {
+        "en": "Tulip Shikisaikan: next exhibit",
+        "ja": "チューリップ四季彩館：次回展示「新春の庭」",
+        "easy": "しきさいかん：つぎの てんじ",
+        "vi": "Tulip Shikisaikan: triển lãm tiếp theo",
+        "id": "Tulip Shikisaikan: pameran berikutnya"
+      },
+      "date": "2026-11-01",
+      "note": {
+        "en": "New Year Garden, 4 to 26 January 2027 (checked 2026-12-27)",
+        "ja": "1月4日〜26日（2026年12月27日確認）",
+        "easy": "しんしゅんの にわ",
+        "vi": "Vườn năm mới, 4–26/1/2027 (kiểm tra 27/12/2026)",
+        "id": "Taman Tahun Baru, 4–26 Januari 2027 (dicek 27/12/2026)"
+      },
+      "url": "https://tulipfair.or.jp/%e6%ac%a1%e5%9b%9e%e5%b1%95%e7%a4%ba%e3%81%af%e3%80%8c%e6%96%b0%e6%98%a5%e3%81%ae%e5%ba%ad%e3%80%8d/"
     }
   ],
   "related": [

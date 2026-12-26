@@ -8,6 +8,8 @@ image_alt: Ilustrasi kota dengan Pegunungan Tateyama di belakangnya
 2. Taman Tulip Tonami di sebelahnya punya iluminasi malam "KIRAKIRA Mission 2026" sampai Jumat 25 Desember. Lampu menyala 17.00–21.00 (Jumat dan Sabtu sampai 22.00).
 3. Naik kereta dari Stasiun Toyama lewat Takaoka ke Stasiun Tonami, lalu jalan kaki sekitar 15 menit.
 +++ body
+**Pembaruan (27 Desember 2026): Pameran Natal dan iluminasi taman sudah selesai. Tulip Shikisaikan tutup sampai 3 Januari. Pameran berikutnya, "Taman Tahun Baru", berlangsung 4–26 Januari 2027.**
+
 ## Sekilas
 1. Biaya: pameran di Tulip Shikisaikan dewasa 310 yen, usia 65+ 250 yen, siswa SD dan SMP 160 yen, anak kecil gratis.
 2. Tanggal: pameran sampai 26 Desember. Iluminasi taman sampai 25 Desember.

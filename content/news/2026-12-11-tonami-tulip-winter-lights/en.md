@@ -8,6 +8,8 @@ image_alt: Illustration of a town with the Tateyama mountains behind it
 2. Tonami Tulip Park next door has evening lights, "KIRAKIRA Mission 2026", until Friday 25 December. Lights are on from 17:00 to 21:00 (Friday and Saturday to 22:00).
 3. Take the train from Toyama Station through Takaoka to Tonami Station. Then walk about 15 minutes.
 +++ body
+**Update (December 27, 2026): The Christmas exhibit and the park lights have ended. Tulip Shikisaikan is closed until January 3. The next exhibit, "New Year Garden", is from January 4 to 26, 2027.**
+
 ## At a glance
 1. Cost: the exhibit at Tulip Shikisaikan is 310 yen for adults, 250 yen for 65 and over, 160 yen for elementary and junior high students. Small children are free.
 2. Dates: the exhibit runs until 26 December. The park lights run until 25 December.
