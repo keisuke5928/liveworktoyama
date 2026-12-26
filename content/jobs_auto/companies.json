@@ -3,13 +3,234 @@
   "employees": 2954,
   "founded": "1999",
   "website": "http://www.care-partner.com/",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "https://www.care-partner.com/recruit",
+  "links": [
+   [
+    "● 施設を探す",
+    "https://www.care-partner.com/place"
+   ],
+   [
+    "● サービス",
+    "https://www.care-partner.com/service"
+   ],
+   [
+    "● 企業情報",
+    "https://www.care-partner.com/corporate"
+   ],
+   [
+    "● ニュース",
+    "https://www.care-partner.com/news"
+   ],
+   [
+    "● 採用",
+    "https://www.care-partner.com/recruit"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.care-partner.com/contact"
+   ],
+   [
+    "日本語（JP）",
+    "https://www.care-partner.com/"
+   ],
+   [
+    "English（EN）",
+    "https://www.care-partner.com/en"
+   ],
+   [
+    "Bahasa Indonesia（ID）",
+    "https://www.care-partner.com/id"
+   ],
+   [
+    "介護・看護サービスの選び方",
+    "https://www.care-partner.com/service/guide"
+   ],
+   [
+    "デイサービス",
+    "https://www.care-partner.com/service/dayservice"
+   ],
+   [
+    "住宅型有料老人ホーム",
+    "https://www.care-partner.com/service/soerugarden"
+   ],
+   [
+    "訪問介護",
+    "https://www.care-partner.com/service/homecare"
+   ],
+   [
+    "訪問看護",
+    "https://www.care-partner.com/service/visitingnursing"
+   ],
+   [
+    "居宅介護支援",
+    "https://www.care-partner.com/service/inhomesupport"
+   ],
+   [
+    "サービス付き高齢者向け住宅",
+    "https://www.care-partner.com/service/eldergarden"
+   ],
+   [
+    "高齢者グループホーム",
+    "https://www.care-partner.com/service/grouphome"
+   ],
+   [
+    "認可保育園・小規模保育",
+    "https://www.care-partner.com/service/childcare"
+   ],
+   [
+    "保育業務委託（法人向け）",
+    "https://www.care-partner.com/service/outsourcing"
+   ],
+   [
+    "障がい者グループホーム",
+    "https://www.care-partner.com/service/shogaisha-grouphome"
+   ],
+   [
+    "障がい者総合支援",
+    "https://www.care-partner.com/service/support-disabilities"
+   ],
+   [
+    "福祉用具貸与・販売",
+    "https://www.care-partner.com/service/welfare-equipment"
+   ],
+   [
+    "家政婦紹介センター",
+    "https://www.care-partner.com/service/housekeeper"
+   ],
+   [
+    "会社概要",
+    "https://www.care-partner.com/corporate/overview"
+   ],
+   [
+    "動画一覧",
+    "https://www.care-partner.com/corporate/movie"
+   ],
+   [
+    "企業理念",
+    "https://www.care-partner.com/corporate/philosophy"
+   ],
+   [
+    "サステナビリティ",
+    "https://www.care-partner.com/sustainability"
+   ],
+   [
+    "ダイバーシティ",
+    "https://www.care-partner.com/diversity"
+   ],
+   [
+    "● 保育事業 公開情報",
+    "https://www.care-partner.com/childcare-information"
+   ],
+   [
+    "法人・業務委託のお問い合わせ",
+    "https://www.care-partner.com/contact/?type=business"
+   ],
+   [
+    "新卒採用サイトへ",
+    "https://www.care-partner.com/recruit/recruit_new/"
+   ],
+   [
+    "中途採用サイトへ",
+    "https://www.care-partner.com/recruit/recruit_career/"
+   ],
+   [
+    "健康経営",
+    "https://www.care-partner.com/health"
+   ],
+   [
+    "処遇改善情報公開",
+    "https://www.care-partner.com/improvement"
+   ],
+   [
+    "決算公告",
+    "https://www.care-partner.com/kessan"
+   ],
+   [
+    "虐待防止・指針",
+    "https://www.care-partner.com/prevention"
+   ],
+   [
+    "事業所重要事項 一覧",
+    "https://www.care-partner.com/jigyosho"
+   ],
+   [
+    "新規開設情報 一覧",
+    "https://www.care-partner.com/new-open"
+   ],
+   [
+    "家政婦のお問い合わせ",
+    "https://www.care-partner.com/contact-kaseifu/"
+   ],
+   [
+    "よくある質問一覧",
+    "https://www.care-partner.com/faq"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.care-partner.com/privacy-policy"
+   ],
+   [
+    "カスタマーハラスメントに対する基本方針",
+    "https://www.kentaku.co.jp/site/customerharassment/"
+   ],
+   [
+    "ソーシャルメディア利用規約",
+    "https://www.care-partner.com/sns"
+   ],
+   [
+    "ENTRY",
+    "https://www.care-partner.com/recruit_new-entry/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/dayservice/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/soerugarden/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/grouphome/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/eldergarden/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/homecare/"
+   ],
+   [
+    "詳しくみる",
+    "https://www.care-partner.com/service/inhomesupport/"
+   ],
+   [
+    "GROUP SITE",
+    "https://www.kentaku.co.jp/corporate/group/"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.care-partner.com/privacy-policy/"
+   ],
+   [
+    "PEOPLE社員インタビュー",
+    "https://www.care-partner.com/recruit/recruit_career/people/4/"
+   ],
+   [
+    "募集職種を探す",
+    "https://care-partner-job.net/jobfind-pc/area/All"
+   ],
+   [
+    "近くの勤務地を探す",
+    "https://job01.locationsmart.org/map.html?id=carepartner"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "ケアパートナー株式会社 – 介護、看護、保育、障がい者支援に関するサービスを全国に展開",
+  "site_url": "https://www.care-partner.com/",
+  "site_checked": "2026-12-27"
  },
  "株式会社 バロン": {
   "employees": 578,
@@ -42,7 +263,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社バロン | いたるトコロで、いたるココロを。 | 富山の建物メンテナンス・ビル清掃・リフォーム・不動産・介護サービス",
   "site_url": "https://www.baron-jp.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "テクノプロ・IT社 富山支店 株式会社テクノプロ": {
   "employees": 19799,
@@ -699,7 +920,7 @@
   "site_foreign_words": [],
   "site_title": "テクノプロ・デザイン社",
   "site_url": "https://www.technopro.com/design/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 富士技研": {
   "employees": 21,
@@ -711,17 +932,17 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 アベニュー(フレッシュランチ39魚津店)": {
   "employees": 40,
   "founded": "1992",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 ストアリンク": {
   "employees": 12,
   "founded": "2020",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "イオンベーカリー 株式会社": {
   "employees": 2210,
@@ -862,7 +1083,7 @@
   "site_foreign_words": [],
   "site_title": "焼きたてパン カンテボーレ｜イオンベーカリー株式会社",
   "site_url": "https://www.aeon-bakery.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "協同組合ひびき": {
   "employees": 11,
@@ -939,19 +1160,110 @@
   ],
   "site_title": "トップページ - 協同組合ひびき",
   "site_url": "https://www.coop-hibiki.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "三東テクノスチール株式会社": {
   "employees": 48,
   "founded": "2014",
   "website": "http://www.santo-tec.co.jp",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_ok": true,
+  "recruit_url": "http://www.santo-tec.co.jp/recruit/",
+  "links": [
+   [
+    "会社案内",
+    "http://www.santo-tec.co.jp/about/"
+   ],
+   [
+    "工場",
+    "http://www.santo-tec.co.jp/factory/"
+   ],
+   [
+    "実績",
+    "http://www.santo-tec.co.jp/works/"
+   ],
+   [
+    "採用TOP",
+    "http://www.santo-tec.co.jp/recruit/"
+   ],
+   [
+    "お仕事紹介",
+    "http://www.santo-tec.co.jp/flow"
+   ],
+   [
+    "インターンシップ",
+    "https://santo-tec.co.jp/archives/269"
+   ],
+   [
+    "福利厚生・資格取得",
+    "http://www.santo-tec.co.jp/benefit"
+   ],
+   [
+    "採用情報",
+    "http://www.santo-tec.co.jp/information/"
+   ],
+   [
+    "エントリー／お問い合わせ",
+    "http://www.santo-tec.co.jp/entry/"
+   ],
+   [
+    "お問い合わせ",
+    "http://www.santo-tec.co.jp/contact/"
+   ],
+   [
+    "NEWS",
+    "http://www.santo-tec.co.jp/news/"
+   ],
+   [
+    "お仕事紹介",
+    "http://www.santo-tec.co.jp/flow/"
+   ],
+   [
+    "福利厚生・資格取得",
+    "http://www.santo-tec.co.jp/benefit/"
+   ],
+   [
+    "大変だけど、いや大変だから… VIEW MORE",
+    "http://www.santo-tec.co.jp/interview-1/"
+   ],
+   [
+    "教えたり教えられたり… VIEW MORE",
+    "http://www.santo-tec.co.jp/interview-2/"
+   ],
+   [
+    "外国人の私も仲間になれた… VIEW MORE",
+    "http://www.santo-tec.co.jp/interview-3/"
+   ],
+   [
+    "やりたい気持ちがあれば… VIEW MORE",
+    "http://www.santo-tec.co.jp/interview-4/"
+   ],
+   [
+    "私一人のために入社式をしてくれた… VIEW MORE",
+    "http://www.santo-tec.co.jp/interview-5/"
+   ],
+   [
+    "考える前につっ走る私にも… VIEW MORE",
+    "http://www.santo-tec.co.jp/interview-6/"
+   ],
+   [
+    "VIEW MORE",
+    "http://www.santo-tec.co.jp/recruit/entry/"
+   ],
+   [
+    "プライバシーポリシー",
+    "http://www.santo-tec.co.jp/policy/"
+   ],
+   [
+    "プライバシーポリシー",
+    "http://www.santo-tec.co.jp/recruit/entry/policy.html"
+   ]
+  ],
+  "site_foreign_words": [
+   "外国人"
+  ],
+  "site_title": "三東テクノスチール株式会社｜街の、骨格になる。",
+  "site_url": "http://www.santo-tec.co.jp",
+  "site_checked": "2026-12-27"
  },
  "学校法人 浦山学園": {
   "employees": 98,
@@ -1020,7 +1332,7 @@
   "site_foreign_words": [],
   "site_title": "学校法人 浦山学園 | Urayama Gakuen",
   "site_url": "https://www.urayama.ac.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "徳永食品 株式会社": {
   "employees": 39,
@@ -1083,19 +1395,19 @@
   ],
   "site_title": "徳永食品株式会社 – ホルモン・もつ・食肉加工品　OEM",
   "site_url": "https://www.tokunaga-shokuhin.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 健心会 坂東病院": {
   "employees": 83,
   "founded": "1987",
   "website": "http://bando-hp.jp",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "iryou",
+  "site_url": "http://bando-hp.jp",
+  "site_checked": "2026-12-27"
  },
  "富山石油 株式会社": {
   "employees": 410,
@@ -1200,7 +1512,7 @@
   "site_foreign_words": [],
   "site_title": "富山石油グループ | 暮らしのエネルギーをサポート",
   "site_url": "https://www.tomiseki.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 双星会": {
   "employees": 383,
@@ -1249,7 +1561,7 @@
   "site_foreign_words": [],
   "site_title": "医療法人社団　双星会",
   "site_url": "https://toyama-souseikai.or.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ビレッジ・フィールド": {
   "employees": 150,
@@ -1370,7 +1682,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社ビレッジ・フィールド/ふる里の風グループは介護分野を専門とする会社です。",
   "site_url": "https://furusatonokaze.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 タカギセイコー 福光工場": {
   "employees": 944,
@@ -1472,11 +1784,11 @@
     "https://www.takagi-seiko.co.jp/recruit/event/tax_event/news/"
    ],
    [
-    "NEW 2026.11.26 インターンシップ 【各職種】1dayインターンシップを開催します！（12月） 受付中",
+    "2026.11.26 インターンシップ 【各職種】1dayインターンシップを開催します！（12月） 開催終了",
     "https://www.takagi-seiko.co.jp/recruit/event/845/"
    ],
    [
-    "NEW 2026.11.26 会社説明会 【各職種】WEB会社説明会を開催します！（12月） 受付中",
+    "2026.11.26 会社説明会 【各職種】WEB会社説明会を開催します！（12月） 開催終了",
     "https://www.takagi-seiko.co.jp/recruit/event/839/"
    ],
    [
@@ -1499,7 +1811,7 @@
   "site_foreign_words": [],
   "site_title": "タカギセイコー｜“願い” を “カタチ” に",
   "site_url": "https://www.takagi-seiko.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "チュ-モク株式会社": {
   "employees": 122,
@@ -1568,149 +1880,24 @@
   "site_foreign_words": [],
   "site_title": "チューモク株式会社｜創り、築き、未来へ",
   "site_url": "https://www.chumoku.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ケーユー": {
   "employees": 670,
   "founded": "2007",
   "website": "https://www.keiyu.co.jp/",
-  "site_ok": true,
-  "recruit_url": "https://www.keiyu.co.jp/recruit/",
-  "links": [
-   [
-    "ホーム",
-    "https://www.keiyu.co.jp/"
-   ],
-   [
-    "中古車を探す",
-    "https://www.keiyu.co.jp/used/"
-   ],
-   [
-    "店舗を探す",
-    "https://www.keiyu.co.jp/shop/"
-   ],
-   [
-    "充実のサービス",
-    "https://www.keiyu.co.jp/service/"
-   ],
-   [
-    "無料買取査定",
-    "https://keiyu-kaitori.com/"
-   ],
-   [
-    "動画紹介",
-    "https://www.keiyu.co.jp/movie/"
-   ],
-   [
-    "車知識ガイド",
-    "https://www.keiyu.co.jp/column/"
-   ],
-   [
-    "お問い合わせ",
-    "https://www.keiyu.co.jp/contact/"
-   ],
-   [
-    "会社概要",
-    "https://www.keiyu.co.jp/company/"
-   ],
-   [
-    "採用情報",
-    "https://www.keiyu.co.jp/recruit/"
-   ],
-   [
-    "新卒採用サイトはこちら",
-    "https://www.recruit.ku-hd.com/"
-   ],
-   [
-    "(株)シュテルン世田谷メルセデス・ベンツ",
-    "http://www.stern-setagaya.co.jp/"
-   ],
-   [
-    "(株)モトーレン東名横浜BMW、MINI",
-    "http://www.tomeiyokohama-bmw.jp/jp/tomeiyokohama-bmw/ja/"
-   ],
-   [
-    "(株)ファイブスター東名横浜フォルクスワーゲン",
-    "http://www.vw-fkc.jp/"
-   ],
-   [
-    "(株)ファイブスター東名横浜クライスラー、ジープ",
-    "http://www.gmc-cjd-ty.jp/"
-   ],
-   [
-    "(株)RSケーユーハーレーダビッドソン相模原",
-    "http://hd-sagamihara.jp/"
-   ],
-   [
-    "スズキアリーナケーユー東名横浜",
-    "https://www.suzuki.co.jp/dealer/13209859/"
-   ],
-   [
-    "ケーユーメンバーズカード",
-    "https://www.keiyu.co.jp/service/card/"
-   ],
-   [
-    "保証制度",
-    "https://www.keiyu.co.jp/service/guarantee/"
-   ],
-   [
-    "提携団体",
-    "https://www.keiyu.co.jp/service/affiliation/"
-   ],
-   [
-    "サービス工場",
-    "https://www.keiyu.co.jp/service/workshop/"
-   ],
-   [
-    "福祉車両",
-    "https://www.keiyu.co.jp/service/welfare/"
-   ],
-   [
-    "自動車保険",
-    "https://www.keiyu.co.jp/service/insurance/"
-   ],
-   [
-    "情報セキュリティーポリシー(PDF)",
-    "https://www.keiyu.co.jp/service/insurance/pdf/security-policy.pdf"
-   ],
-   [
-    "利益相反管理方針",
-    "https://www.keiyu.co.jp/service/insurance/pdf/management-policy.pdf"
-   ],
-   [
-    "オフシーズンタイヤ保管サービス",
-    "https://www.keiyu.co.jp/service/workshop/offset.html "
-   ],
-   [
-    "ケーユーのこだわり",
-    "https://www.keiyu.co.jp/positive/"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.keiyu.co.jp/privacy/"
-   ],
-   [
-    "電子公告",
-    "https://www.keiyu.co.jp/koukoku/"
-   ],
-   [
-    "古物営業法に基づく表記(PDF)",
-    "https://www.keiyu.co.jp/share/kobutsu.pdf"
-   ],
-   [
-    "サイトマップ",
-    "https://www.keiyu.co.jp/sitemap/"
-   ]
-  ],
+  "site_ok": false,
+  "recruit_url": "",
+  "links": [],
   "site_foreign_words": [],
-  "site_title": "中古車検索・販売ならケーユーで！",
-  "site_url": "https://www.keiyu.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_title": "",
+  "site_url": "",
+  "site_checked": "2026-12-27"
  },
  "株式会社 つくし工房": {
   "employees": 81,
   "founded": "1985",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 オフィスケィ": {
   "employees": 133,
@@ -1722,11 +1909,11 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 内田鉄工": {
   "employees": 13,
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "山口アルク 株式会社": {
   "employees": 43,
@@ -1738,7 +1925,7 @@
   "site_foreign_words": [],
   "site_title": "指定されたページ（URL）は見つかりません。",
   "site_url": "https://www.yamaguchi-alc.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "TSK 株式会社(旧社名 ティ・エス・ケイ株式会社)": {
   "employees": 97,
@@ -1798,8 +1985,8 @@
     "https://tsk-corp.jp/recruit/careers"
    ],
    [
-    "インタビュー 2026.04.08 海外営業としてベトナム赴任2年目。 「ここでしか経験できないことがたくさんある」",
-    "https://tsk-corp.jp/journal/1191/"
+    "インタビュー 2025.10.01 真空成形事業の最前線で活躍。ベトナムと日本を技術でつなぐ唯一無二の“仕事人”",
+    "https://tsk-corp.jp/journal/1004/"
    ],
    [
     "#採用",
@@ -1808,10 +1995,6 @@
    [
     "#社員インタビュー",
     "https://tsk-corp.jp/tag/%e7%a4%be%e5%93%a1%e3%82%a4%e3%83%b3%e3%82%bf%e3%83%93%e3%83%a5%e3%83%bc/"
-   ],
-   [
-    "インタビュー 2025.10.01 真空成形事業の最前線で活躍。ベトナムと日本を技術でつなぐ唯一無二の“仕事人”",
-    "https://tsk-corp.jp/journal/1004/"
    ],
    [
     "インタビュー 2025.09.01 リクルート担当として活躍。 目標に向かってまっすぐ進む、これが“私らしい働き方”",
@@ -1830,6 +2013,10 @@
     "https://tsk-corp.jp/journal/843/"
    ],
    [
+    "インタビュー 2025.04.08 青年海外協力隊を経てTSKに入社。 「海外で働きたい」思い叶え、ベトナムで躍動",
+    "https://tsk-corp.jp/journal/824/"
+   ],
+   [
     "View More",
     "https://tsk-corp.jp/tag/採用/"
    ],
@@ -1843,7 +2030,7 @@
   ],
   "site_title": "TSK株式会社 PART OF NEFAB GROUP | 現場の物流デザイン",
   "site_url": "https://www.tsk-corp.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 陽光福祉会": {
   "employees": 135,
@@ -1858,51 +2045,51 @@
    ],
    [
     "陽光福祉会とは",
-    "https://www.youkou-fukushikai.or.jp/about.html"
+    "https://www.youkou-fukushikai.or.jp/about.html?2026121403"
    ],
    [
     "くれは苑",
-    "https://www.youkou-fukushikai.or.jp/facility/kurehaen.html"
+    "https://www.youkou-fukushikai.or.jp/facility/kurehaen.html?2026121403"
    ],
    [
     "くれは陽光苑",
-    "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html"
+    "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html?2026121403"
    ],
    [
     "特別養護老人ホーム",
-    "https://www.youkou-fukushikai.or.jp/service/01.html"
+    "https://www.youkou-fukushikai.or.jp/service/01.html?2026121403"
    ],
    [
     "ショートステイ",
-    "https://www.youkou-fukushikai.or.jp/service/02.html"
+    "https://www.youkou-fukushikai.or.jp/service/02.html?2026121403"
    ],
    [
     "デイサービス",
-    "https://www.youkou-fukushikai.or.jp/service/03.html"
+    "https://www.youkou-fukushikai.or.jp/service/03.html?2026121403"
    ],
    [
     "居宅介護支援センター",
-    "https://www.youkou-fukushikai.or.jp/service/04.html"
+    "https://www.youkou-fukushikai.or.jp/service/04.html?2026121403"
    ],
    [
     "空き情報",
-    "https://www.youkou-fukushikai.or.jp/service/05.html"
+    "https://www.youkou-fukushikai.or.jp/service/05.html?2026121403"
    ],
    [
     "小規模多機能型居宅介護",
-    "https://www.youkou-fukushikai.or.jp/service/06.html"
+    "https://www.youkou-fukushikai.or.jp/service/06.html?2026121403"
    ],
    [
     "小規模特別養護老人ホーム",
-    "https://www.youkou-fukushikai.or.jp/service/07.html"
+    "https://www.youkou-fukushikai.or.jp/service/07.html?2026121403"
    ],
    [
     "認知症高齢者グループホーム",
-    "https://www.youkou-fukushikai.or.jp/service/08.html"
+    "https://www.youkou-fukushikai.or.jp/service/08.html?2026121403"
    ],
    [
     "認知症対応型デイサービス",
-    "https://www.youkou-fukushikai.or.jp/service/09.html"
+    "https://www.youkou-fukushikai.or.jp/service/09.html?2026121403"
    ],
    [
     "職員募集要項",
@@ -1928,12 +2115,12 @@
   "site_foreign_words": [],
   "site_title": "社会福祉法人 陽光福祉会｜富山市呉羽の地域密着型介護サービス施設｜富山県富山市",
   "site_url": "https://www.youkou-fukushikai.or.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "ホテルテトラリゾート立山国際": {
   "employees": 300,
   "founded": "2012",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "有限会社 北陸車検": {
   "employees": 9,
@@ -1945,7 +2132,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "オヤマ運輸機工 株式会社": {
   "employees": 12,
@@ -1953,13 +2140,38 @@
   "hw_checked": "2026-11-26",
   "website": "http://www.oyamauk.com",
   "website_source": "hellowork",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "https://www.oyamauk.com/recruit/",
+  "links": [
+   [
+    "オヤマ運輸機工株式会社",
+    "https://www.oyamauk.com/"
+   ],
+   [
+    "会社案内",
+    "https://www.oyamauk.com/aboutus/"
+   ],
+   [
+    "安全への取組",
+    "https://www.oyamauk.com/safetyefforts/"
+   ],
+   [
+    "採用情報",
+    "https://www.oyamauk.com/recruit/"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.oyamauk.com/contact/"
+   ],
+   [
+    "ドラEVERから応募する",
+    "https://doraever.jp/job-1180631"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "トップページ | オヤマ運輸機工㈱ – 3ｔ-10ｔユニック車　運送会社",
+  "site_url": "https://www.oyamauk.com",
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 薫風会 太田病院": {
   "employees": 88,
@@ -1971,7 +2183,7 @@
   "site_foreign_words": [],
   "site_title": "ホーム | 太田病院 | 富山県小矢部市",
   "site_url": "https://www.otahospital.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ニホンパッケージ": {
   "employees": 281,
@@ -2020,7 +2232,7 @@
   "site_foreign_words": [],
   "site_title": "国内・海外輸送なら日本海側唯一の物流企業｜ニホンパッケージ",
   "site_url": "https://www.n-package.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 中田工務店": {
   "employees": 27,
@@ -2044,6 +2256,10 @@
    [
     "施工事例",
     "https://kknakada.co.jp/case"
+   ],
+   [
+    "土地＋建物参考プラン",
+    "https://kknakada.co.jp/setplan"
    ],
    [
     "土地建物",
@@ -2173,7 +2389,7 @@
   "site_foreign_words": [],
   "site_title": "富山で注文住宅｜中田工務店｜新築・リフォーム・土地探し",
   "site_url": "https://www.kknakada.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 シキノハイテック": {
   "employees": 395,
@@ -2342,7 +2558,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社 シキノハイテック",
   "site_url": "https://www.shikino.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 池原鉄筋工業": {
   "employees": 8,
@@ -2356,7 +2572,7 @@
   "site_foreign_words": [],
   "site_title": "有限会社　池原鉄筋工業",
   "site_url": "https://ikehara.t.video-c.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 日本ビルサービス": {
   "employees": 195,
@@ -2368,24 +2584,145 @@
   "site_foreign_words": [],
   "site_title": "砺波青少年自然の家",
   "site_url": "https://shizentonami.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "野手建設運輸 有限会社": {
   "employees": 22,
   "founded": "1978",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "アクサ生命保険 株式会社 高岡営業所 砺波駐在": {
   "employees": 7607,
   "founded": "1994",
   "website": "http://www.axa.co.jp/",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "https://www.axa.co.jp/recruitment/ag/?utm_source=global-navigation&amp;utm_medium=referral&amp;utm_campaign=in_LifeHP",
+  "links": [
+   [
+    "アクサ生命ホームページ",
+    "https://www.axa.co.jp/"
+   ],
+   [
+    "サイトマップ",
+    "https://www.axa.co.jp/recruitment/ag/sitemap/"
+   ],
+   [
+    "特色ある商品ラインナップ",
+    "https://www.axa.co.jp/recruitment/ag/about-products/"
+   ],
+   [
+    "アクサ生命独自の経営サポート",
+    "https://www.axa.co.jp/recruitment/ag/about-solution/"
+   ],
+   [
+    "成功に導く報酬体系",
+    "https://www.axa.co.jp/recruitment/ag/about-pay/"
+   ],
+   [
+    "トレーニング",
+    "https://www.axa.co.jp/recruitment/ag/training/"
+   ],
+   [
+    "代理店支援システム",
+    "https://www.axa.co.jp/recruitment/ag/bk-support/"
+   ],
+   [
+    "代理店専用ホットライン",
+    "https://www.axa.co.jp/recruitment/ag/hotline/"
+   ],
+   [
+    "営業店一覧",
+    "https://www2.axa.co.jp/info/branch/pb.html"
+   ],
+   [
+    "社員インタビュー",
+    "https://youtu.be/f6Ytpd1fhyk"
+   ],
+   [
+    "代理店インタビュー",
+    "https://www.axa.co.jp/recruitment/ag/interview-1/"
+   ],
+   [
+    "株式会社 TFPホールディングス 代表取締役 田中 壮 様（東京都港区）",
+    "https://www.axa.co.jp/recruitment/ag/interview-3/"
+   ],
+   [
+    "資料・請求",
+    "https://www.axa-life.jp/AG-recruitment-form/"
+   ],
+   [
+    "アクサダイレクト生命",
+    "https://www.axa-direct-life.co.jp/"
+   ],
+   [
+    "アクサダイレクト",
+    "https://www2.axa.co.jp/adj/"
+   ],
+   [
+    "営業店一覧",
+    "https://www2.axa.co.jp/info/branch/agent.html"
+   ],
+   [
+    "株式会社 フューチャー.ラボ代表取締役 西澤 明英 様（長野県長野市）",
+    "https://www.axa.co.jp/recruitment/ag/interview-2/"
+   ],
+   [
+    "サイトポリシー",
+    "https://www2.axa.co.jp/other/notice/notice.html"
+   ],
+   [
+    "個人情報の取り扱い",
+    "https://www2.axa.co.jp/other/personal/personal.html"
+   ],
+   [
+    "勧誘方針",
+    "https://www2.axa.co.jp/other/policy/policy.html"
+   ],
+   [
+    "取引時確認について",
+    "https://www2.axa.co.jp/other/honnin/honnin.html"
+   ],
+   [
+    "商品詳細はこちら",
+    "https://www.axa.co.jp/product/saving/unit-link/"
+   ],
+   [
+    "商品詳細はこちら",
+    "https://www.axa.co.jp/product/nursing_care/ltc-ul/"
+   ],
+   [
+    "商品詳細はこちら",
+    "https://www.axa.co.jp/product/saving/ul-annuity/"
+   ],
+   [
+    "商品詳細はこちら",
+    "https://www.axa.co.jp/product/saving/ul-term/"
+   ],
+   [
+    "商品詳細はこちら",
+    "https://www.axa.co.jp/product/medical/smart-care/"
+   ],
+   [
+    "商品詳細はこちら",
+    "https://www.axa.co.jp/product/chronic/smart-care-with-you/"
+   ],
+   [
+    "商品詳細はこちら",
+    "https://www.axa.co.jp/product/cancer/my-therapy/"
+   ],
+   [
+    "採用情報",
+    "https://www.axa.co.jp/recruitment/"
+   ],
+   [
+    "代理店制度のご案内",
+    "https://www.axa.co.jp/recruitment/ag"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "アクサ生命保険株式会社",
+  "site_url": "https://www.axa.co.jp/",
+  "site_checked": "2026-12-27"
  },
  "株式会社 アイペック": {
   "employees": 74,
@@ -2397,7 +2734,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 高松メッキ": {
   "employees": 190,
@@ -2506,7 +2843,7 @@
   "site_foreign_words": [],
   "site_title": "メッキ加工　表面処理　富山県富山市八尾町　高松メッキ　TAKAMATSU PLATING Co.,Ltd.",
   "site_url": "https://www.takamatsu-p.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 高志インテック": {
   "employees": 544,
@@ -2710,12 +3047,16 @@
    [
     "TISインテックグループ新卒採用",
     "https://www.tisi.jp/group_recruit/"
+   ],
+   [
+    "こちら",
+    "https://www.tisi.jp/saiyo-harassment/"
    ]
   ],
   "site_foreign_words": [],
   "site_title": "高志インテック",
   "site_url": "https://www.koushi-intec.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 清幸会": {
   "employees": 114,
@@ -2792,7 +3133,7 @@
   "site_foreign_words": [],
   "site_title": "医療法人社団 清幸会 島田病院 | 富山県富山市",
   "site_url": "https://www.seikoukai-shimada.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ifD": {
   "employees": 141,
@@ -2893,7 +3234,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社ifD(イフディ)｜サービス付高齢者向け住宅｜デイサービス｜企業主導型保育事業｜訪問看護・介護｜居宅介護支援",
   "site_url": "https://if-d.net/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 北陸ヨシナカ 富山工場": {
   "employees": 67,
@@ -2905,12 +3246,12 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "高岡秋吉 株式会社": {
   "employees": 57,
   "founded": "1973",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 高田製作所": {
   "employees": 23,
@@ -2973,7 +3314,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社 高田製作所｜富山県高岡市 鋳物メーカー",
   "site_url": "https://www.imono.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社昭建": {
   "employees": 8,
@@ -2985,22 +3326,22 @@
   "site_foreign_words": [],
   "site_title": "会社概要｜防水工事の株式会社昭建｜富山県・石川県・福井県",
   "site_url": "https://shoken.biz/company.html",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 深松組 北陸支店": {
   "employees": 155,
   "founded": "1925",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 こころ": {
   "employees": 10,
   "founded": "2010",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 長谷川製作所": {
   "employees": 120,
   "founded": "1923",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社マツモト 久金工場": {
   "employees": 40,
@@ -3012,12 +3353,12 @@
   "site_foreign_words": [],
   "site_title": "TOP - 株式会社マツモト [富山県]",
   "site_url": "https://www.mtmt.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 楽笑": {
   "employees": 16,
   "founded": "2007",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "社会福祉法人 富山ふなん会": {
   "employees": 118,
@@ -3025,18 +3366,123 @@
   "hw_checked": "2026-11-26",
   "website": "http://www.funankai.jp/",
   "website_source": "hellowork",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "http://www.funankai.jp/recruit",
+  "links": [
+   [
+    "Home",
+    "http://www.funankai.jp/"
+   ],
+   [
+    "ふなん苑",
+    "http://www.funankai.jp/funan"
+   ],
+   [
+    "ひかり苑",
+    "http://www.funankai.jp/hikari"
+   ],
+   [
+    "デイサービスまちなか",
+    "http://www.funankai.jp/machinaka"
+   ],
+   [
+    "お問合せ",
+    "http://www.funankai.jp/contact"
+   ],
+   [
+    "情報公開",
+    "http://www.funankai.jp/disclosure-1"
+   ],
+   [
+    "スタッフ募集",
+    "http://www.funankai.jp/recruit"
+   ],
+   [
+    "ブログ",
+    "http://www.funankai.jp/blog"
+   ],
+   [
+    "面会の再開について",
+    "http://www.funankai.jp/blog/9257/123"
+   ],
+   [
+    "かき氷",
+    "http://www.funankai.jp/blog/9216/123"
+   ],
+   [
+    "あじさい祭り",
+    "http://www.funankai.jp/blog/9208/123"
+   ],
+   [
+    "お散歩♪",
+    "http://www.funankai.jp/blog/9199/123"
+   ],
+   [
+    "面会について",
+    "http://www.funankai.jp/blog/9192/123"
+   ],
+   [
+    "居宅介護支援事業所募集 ふなん苑・ひかり苑",
+    "http://www.funankai.jp/recruit/9182/123 "
+   ],
+   [
+    "太田地域包括・まちなか地域包括募集",
+    "http://www.funankai.jp/recruit/9177/123 "
+   ],
+   [
+    "☆ふなん苑介護職員募集☆",
+    "http://www.funankai.jp/recruit/9173/123 "
+   ],
+   [
+    "☆ひかり苑介護職員募集☆",
+    "http://www.funankai.jp/recruit/9168/123 "
+   ],
+   [
+    "厚生労働省",
+    "http://www.mhlw.go.jp/"
+   ],
+   [
+    "富山市福祉保健部介護保険課",
+    "http://www.city.toyama.toyama.jp/fukushihokenbu/kaigohokenka/fukushikaigohokenka.html"
+   ],
+   [
+    "2025年2月25日",
+    "http://www.funankai.jp/date/2025/02/25"
+   ],
+   [
+    "ふなん会 管理局",
+    "http://www.funankai.jp/author/funan-kanriad"
+   ],
+   [
+    "スタッフ募集",
+    "http://www.funankai.jp/category/recruit"
+   ],
+   [
+    "太田地域包括・まちなか地域包括募集",
+    "http://www.funankai.jp/recruit/9177/123"
+   ],
+   [
+    "ひな祭り",
+    "http://www.funankai.jp/blog/9185/123"
+   ],
+   [
+    "☆ふなん苑介護職員募集☆",
+    "http://www.funankai.jp/recruit/9173/123"
+   ],
+   [
+    "居宅介護支援事業所募集 ふなん苑・ひかり苑",
+    "http://www.funankai.jp/recruit/9182/123"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "社会福祉法人 富山ふなん会 公式サイト｜特別養老人ホーム、ケアハウス、デイサービス、在宅介護サービス",
+  "site_url": "http://www.funankai.jp/",
+  "site_checked": "2026-12-27"
  },
  "有限会社 緑の丘": {
   "employees": 21,
   "founded": "2004",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "田組 株式会社": {
   "employees": 15,
@@ -3075,9 +3521,9 @@
    ]
   ],
   "site_foreign_words": [],
-  "site_title": "ホーム | 富山の土木建設・不動産｜TAKUMI GROUPオフィシャルサイト",
+  "site_title": "富山の土木建設・不動産｜TAKUMI GROUPオフィシャルサイト",
   "site_url": "https://takumigroup.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 三輝": {
   "employees": 48,
@@ -3122,7 +3568,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社三輝 | 富山県高岡の住宅用・ビル用アルミサッシ ・高品質なアルミ製品・加工",
   "site_url": "https://www.sanki-alumi.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "ダイセン北陸株式会社": {
   "employees": 4,
@@ -3136,7 +3582,7 @@
   "site_foreign_words": [],
   "site_title": "【ダイセン北陸】ホーム",
   "site_url": "https://daisenhokuriku.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 斉藤木工所": {
   "employees": 17,
@@ -3233,7 +3679,7 @@
   "site_foreign_words": [],
   "site_title": "斉藤木工所 | 無垢にこだわるオーダーメイド建具家具 富山県砺波市",
   "site_url": "https://saitomokko.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "チムニー 株式会社": {
   "employees": 3599,
@@ -3480,7 +3926,7 @@
   ],
   "site_title": "【公式】チムニー株式会社 | まぐろの解体ショー、活魚、旬の素材を生かした「はなの舞」「さかなや道場」など展開",
   "site_url": "https://www.chimney.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社エスアール": {
   "employees": 165,
@@ -3614,16 +4060,24 @@
     "https://www.recruit-kksr.com/kksr2/e01/p09/k09202/JHL_1_10_DSDATE%2CID/MLlist.htm"
    ],
    [
-    "正社員 2026.11.09 【神奈川県厚木市】社員に頼られる「縁の下の力持ち」,会社の急成長を支える総務事務",
+    "契約社員 2026.12.25 【相模原市 契約社員】レアメタルリサイクルセンター作業員",
+    "https://www.recruit-kksr.com/kksr2/AE1225912478/MDdetail.htm"
+   ],
+   [
+    "正社員 2026.12.24 【産業廃棄物の法人営業】お客様の課題を解決するやりがいのある仕事です。",
+    "https://www.recruit-kksr.com/kksr2/AB1211054314/MDdetail.htm"
+   ],
+   [
+    "正社員 2026.11.09 【神奈川県厚木市】総務事務職",
     "https://www.recruit-kksr.com/kksr2/AE1110128311/MDdetail.htm"
    ],
    [
-    "正社員 2026.09.17 【群馬県太田市 大型ドライバー 正社員】経験者も未経験者も歓迎/年間休日123日以上",
-    "https://www.recruit-kksr.com/kksr2/AB1221291105/MDdetail.htm"
+    "正社員 2026.10.14 【相模原市】産業廃棄物収集運搬ドライバー（正社員）",
+    "https://www.recruit-kksr.com/kksr2/AB1207976101/MDdetail.htm"
    ],
    [
-    "正社員 2026.05.20 【神奈川県厚木市 営業事務 正社員】 年間休日125日以上/ 営業部を支える事務のお仕事",
-    "https://www.recruit-kksr.com/kksr2/AC0805242188/MDdetail.htm"
+    "正社員 2026.09.17 【群馬県太田市】産業廃棄物収集運搬 大型ドライバー（正社員）",
+    "https://www.recruit-kksr.com/kksr2/AB1221291105/MDdetail.htm"
    ],
    [
     "トップページ",
@@ -3639,15 +4093,19 @@
    ],
    [
     "応募する",
+    "https://ss.job-gear.jp/jobgear/f/q.do?id=30028402000&kcn=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9%E3%82%A2%E3%83%BC%E3%83%AB&gid=AE1225912478&sflg=2&t=f&svid=%E6%8E%A1%E7%94%A8%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8"
+   ],
+   [
+    "応募する",
+    "https://ss.job-gear.jp/jobgear/f/q.do?id=30028402000&kcn=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9%E3%82%A2%E3%83%BC%E3%83%AB&gid=AB1211054314&sflg=2&t=f&svid=%E6%8E%A1%E7%94%A8%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8"
+   ],
+   [
+    "応募する",
     "https://ss.job-gear.jp/jobgear/f/q.do?id=30028402000&kcn=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9%E3%82%A2%E3%83%BC%E3%83%AB&gid=AE1110128311&sflg=2&t=f&svid=%E6%8E%A1%E7%94%A8%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8"
    ],
    [
     "応募する",
     "https://ss.job-gear.jp/jobgear/f/q.do?id=30028402000&kcn=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9%E3%82%A2%E3%83%BC%E3%83%AB&gid=AB1207976101&sflg=2&t=f&svid=%E6%8E%A1%E7%94%A8%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8"
-   ],
-   [
-    "詳細を見る",
-    "https://www.recruit-kksr.com/kksr2/AB1207976101/MDdetail.htm"
    ],
    [
     "応募する",
@@ -3656,12 +4114,16 @@
    [
     "応募する",
     "https://ss.job-gear.jp/jobgear/f/q.do?id=30028402000&kcn=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9%E3%82%A2%E3%83%BC%E3%83%AB&gid=AC0805242188&sflg=2&t=f&svid=%E6%8E%A1%E7%94%A8%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8"
+   ],
+   [
+    "詳細を見る",
+    "https://www.recruit-kksr.com/kksr2/AC0805242188/MDdetail.htm"
    ]
   ],
   "site_foreign_words": [],
   "site_title": "厚木市にある㈱エスアールは,産業廃棄物処理業社です。電池処理やPCB、アスベストなど対応します",
   "site_url": "https://kk-sr.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 篠はら": {
   "employees": 28,
@@ -3774,12 +4236,12 @@
   "site_foreign_words": [],
   "site_title": "篠はら | 富山で実績80,000件以上の屋根・外壁・内装リフォーム専門店 | 相談・診断無料",
   "site_url": "https://shinohara-117.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 申山": {
   "employees": 170,
   "founded": "1989",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "有限会社 日和": {
   "employees": 70,
@@ -3791,7 +4253,7 @@
   "site_foreign_words": [],
   "site_title": "bLГabxRxRs",
   "site_url": "https://www.toyama-hiyori.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "大道建設工業 株式会社": {
   "employees": 17,
@@ -3832,19 +4294,136 @@
   "site_foreign_words": [],
   "site_title": "大道建設工業株式会社 | 道路・河川工事や農地整備など土木工事で富山の安心・安全を守る",
   "site_url": "https://daidoukensetsu.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "木村産業 株式会社": {
   "employees": 62,
   "founded": "1992",
   "website": "http://www.kimura-sangyou.com",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "http://www.kimura-sangyou.com/recruit.html",
+  "links": [
+   [
+    "お問い合わせ",
+    "http://www.kimura-sangyou.com/inquiry.html"
+   ],
+   [
+    "サイトマップ",
+    "http://www.kimura-sangyou.com/sitemap.html"
+   ],
+   [
+    "トップページ",
+    "http://www.kimura-sangyou.com/index.html"
+   ],
+   [
+    "事業系一般廃棄物収集運搬",
+    "http://www.kimura-sangyou.com/service01.html"
+   ],
+   [
+    "産業廃棄物",
+    "http://www.kimura-sangyou.com/service02.html"
+   ],
+   [
+    "ダストボックス",
+    "http://www.kimura-sangyou.com/service02-1.html"
+   ],
+   [
+    "FRP及び廃プラリサイクル",
+    "http://www.kimura-sangyou.com/service02-2.html"
+   ],
+   [
+    "廃棄物持ち込み",
+    "http://www.kimura-sangyou.com/service02-3.html"
+   ],
+   [
+    "事務所・店舗の不用品片付け",
+    "http://www.kimura-sangyou.com/service02-4.html"
+   ],
+   [
+    "パソコンデータの廃棄処分",
+    "http://www.kimura-sangyou.com/service02-5.html"
+   ],
+   [
+    "リサイクル工場",
+    "http://www.kimura-sangyou.com/service07.html"
+   ],
+   [
+    "医療系廃棄物収集運搬",
+    "http://www.kimura-sangyou.com/service03.html"
+   ],
+   [
+    "古紙・ダンボールの回収",
+    "http://www.kimura-sangyou.com/service04.html"
+   ],
+   [
+    "その他サービス",
+    "http://www.kimura-sangyou.com/service05.html"
+   ],
+   [
+    "ブログ",
+    "http://kimurasangyou.blog.fc2.com/"
+   ],
+   [
+    "施設紹介",
+    "http://www.kimura-sangyou.com/facilities01.html"
+   ],
+   [
+    "社内設備",
+    "http://www.kimura-sangyou.com/facilities03.html"
+   ],
+   [
+    "車両",
+    "http://www.kimura-sangyou.com/facilities02.html"
+   ],
+   [
+    "会社概要",
+    "http://www.kimura-sangyou.com/company01.html"
+   ],
+   [
+    "経営理念・社訓",
+    "http://www.kimura-sangyou.com/company02.html"
+   ],
+   [
+    "事業概要",
+    "http://www.kimura-sangyou.com/company03.html"
+   ],
+   [
+    "会社組織図",
+    "http://www.kimura-sangyou.com/company08.html"
+   ],
+   [
+    "会社情報・アクセス",
+    "http://www.kimura-sangyou.com/company04.html"
+   ],
+   [
+    "社会環境への取り組み",
+    "http://www.kimura-sangyou.com/company05.html"
+   ],
+   [
+    "優良事業所認定",
+    "http://www.kimura-sangyou.com/company07.html"
+   ],
+   [
+    "採用情報",
+    "http://www.kimura-sangyou.com/recruit.html"
+   ],
+   [
+    "関連リンク集",
+    "http://www.kimura-sangyou.com/links.html"
+   ],
+   [
+    "コンプライアンス方針",
+    "http://www.kimura-sangyou.com/compliance.html"
+   ],
+   [
+    "個人情報保護方針",
+    "http://www.kimura-sangyou.com/privacy.html"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "木村産業株式会社［富山県富山市　一般廃棄物、産業廃棄物の収集運搬］",
+  "site_url": "http://www.kimura-sangyou.com",
+  "site_checked": "2026-12-27"
  },
  "安達建設 株式会社": {
   "employees": 96,
@@ -3853,22 +4432,6 @@
   "site_ok": true,
   "recruit_url": "https://adachi-kensetsu.biz/pages/160/",
   "links": [
-   [
-    "RSS(別ウィンドウで開きます)",
-    "https://adachi-kensetsu.biz/files/rss/block852.xml?1788848789"
-   ],
-   [
-    "アバター参加！「建設業とは？」「安達建設で働くって？」30分のジユウトーーク！",
-    "https://adachi-kensetsu.biz/pages/116/"
-   ],
-   [
-    "RSS(別ウィンドウで開きます)",
-    "https://adachi-kensetsu.biz/files/rss/block853.xml?1795137599"
-   ],
-   [
-    "メタバースルームに入ってみる！",
-    "https://oricohxr.works/9k9yvBJ/"
-   ],
    [
     "土木施工管理",
     "https://adachi-kensetsu.biz/pages/164/"
@@ -3882,6 +4445,26 @@
     "https://adachi-kensetsu.biz/pages/165/"
    ],
    [
+    "RSS(別ウィンドウで開きます)",
+    "https://adachi-kensetsu.biz/files/rss/block852.xml?1788848789"
+   ],
+   [
+    "アバター参加！「建設業とは？」「安達建設で働くって？」30分のジユウトーーク！",
+    "https://adachi-kensetsu.biz/pages/116/"
+   ],
+   [
+    "RSS(別ウィンドウで開きます)",
+    "https://adachi-kensetsu.biz/files/rss/block853.xml?1796089068"
+   ],
+   [
+    "メタバースルームに入ってみる！",
+    "https://oricohxr.works/9k9yvBJ/"
+   ],
+   [
+    "メタバースの操作方法について",
+    "https://adachi-kensetsu.biz/pages/198/"
+   ],
+   [
     "個人情報保護方針",
     "https://adachi-kensetsu.biz/pages/158/"
    ],
@@ -3893,7 +4476,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "https://adachi-kensetsu.biz",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ウオームハート": {
   "employees": 45,
@@ -3930,7 +4513,7 @@
   "site_foreign_words": [],
   "site_title": "はぁとふるケア あさがお｜株式会社 ウォームハート｜富山県小矢部市のグループホーム・小規模多機能居宅介護施設",
   "site_url": "https://warm-heart.sub.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 萬葉の杜福祉会": {
   "employees": 43,
@@ -3942,7 +4525,7 @@
   "site_foreign_words": [],
   "site_title": "ケアハウス万葉の杜と朝日山ケアセンターの社会福祉法人萬葉の杜福祉会",
   "site_url": "https://www.manyounomori.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 すかいらーくレストランツ": {
   "employees": 97949,
@@ -4097,7 +4680,7 @@
   ],
   "site_title": "すかいらーくグループ",
   "site_url": "https://www.skylark.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ヤマシタ": {
   "employees": 111,
@@ -4225,7 +4808,7 @@
   ],
   "site_title": "ステンレス加工・サッシ・建築金物製作なら株式会社ヤマシタ",
   "site_url": "https://www.y-ft.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社アスパーク 富山オフィス": {
   "employees": 3587,
@@ -4306,7 +4889,7 @@
   "site_foreign_words": [],
   "site_title": "ASPARK | 開発支援、製品開発のアスパーク",
   "site_url": "https://www.aspark.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "共栄建設工業 株式会社": {
   "employees": 16,
@@ -4397,7 +4980,7 @@
   "site_foreign_words": [],
   "site_title": "共栄建設工業（株）｜富山市山田地域｜農村土木工事で里山を守る",
   "site_url": "https://kyoueikensetsukougyou.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 シンコー": {
   "employees": 10,
@@ -4409,11 +4992,11 @@
   "site_foreign_words": [],
   "site_title": "株式会社シンコー（公式ホームページ）",
   "site_url": "https://www.sinkoo.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "日本郵便株式会社 富山西郵便局": {
   "employees": 150000,
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "クリーン産業 株式会社": {
   "employees": 134,
@@ -4486,7 +5069,7 @@
   "site_foreign_words": [],
   "site_title": "クリーン産業株式会社",
   "site_url": "https://www.clean-sangyo.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ウェルテクノ": {
   "employees": 73,
@@ -4551,7 +5134,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社ウェルテクノ",
   "site_url": "https://www.weltechno.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 射水万葉会": {
   "employees": 856,
@@ -4848,12 +5431,12 @@
   "site_foreign_words": [],
   "site_title": "社会福祉法人 射水万葉会",
   "site_url": "https://www.imizu-manyoukai.or.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "加賀ワークス株式会社 金沢オフィス": {
   "employees": 55,
   "founded": "2009",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社アデランス": {
   "employees": 6119,
@@ -4868,7 +5451,7 @@
    ],
    [
     "応募する",
-    "https://www.career-cloud.asia/27/form/entryb/index/3f5665b2d1d41b15e34c5f909d40e363"
+    "https://www.career-cloud.asia/27/form/entryb/index/290e3550d798c7bcd4f42bf971372112"
    ],
    [
     "詳細をみる",
@@ -4876,7 +5459,7 @@
    ],
    [
     "応募する",
-    "https://www.career-cloud.asia/27/form/entryb/select/2de1a5bada168a60a2a3fa1a3ea6fba2"
+    "https://www.career-cloud.asia/27/form/entryb/select/9c6e912885b3857a8891ccf7966aa062"
    ],
    [
     "詳細をみる",
@@ -4884,7 +5467,7 @@
    ],
    [
     "応募する",
-    "https://www.career-cloud.asia/27/form/entryb/select/0a8328f0c91b78395c5dddf69b956129"
+    "https://www.career-cloud.asia/27/form/entryb/select/d31da9dd44f4acd731cbf089567ffc99"
    ],
    [
     "詳細をみる",
@@ -4892,7 +5475,7 @@
    ],
    [
     "応募する",
-    "https://www.career-cloud.asia/27/form/entryb/select/32a87e5abb5709810e7753b253da942f"
+    "https://www.career-cloud.asia/27/form/entryb/select/4a13991f3e7e686fb4fbbf02942e3e3f"
    ],
    [
     "詳細をみる",
@@ -4910,7 +5493,7 @@
   "site_foreign_words": [],
   "site_title": "アデランス 採用情報",
   "site_url": "https://www.aderans.co.jp/corporate/job",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社MAE": {
   "employees": 170,
@@ -4922,7 +5505,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 山田写真製版所": {
   "employees": 106,
@@ -4961,24 +5544,24 @@
   "site_foreign_words": [],
   "site_title": "YPP株式会社山田写真製版所",
   "site_url": "https://www.yppnet.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 フィール": {
   "employees": 96,
   "founded": "2008",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社やす": {
   "employees": 9,
   "founded": "2017",
   "website": "https://www.menya-yasu.com/",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
   "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_url": "https://www.menya-yasu.com/",
+  "site_checked": "2026-12-27"
  },
  "分家工業株式会社 高周波事業所": {
   "employees": 64,
@@ -5021,7 +5604,7 @@
    ],
    [
     "印刷",
-    "https://bunke.co.jp/print3.pdf?d=20261126170611"
+    "https://bunke.co.jp/print3.pdf?d=20261227065519"
    ],
    [
     "プライバシーポリシー",
@@ -5029,13 +5612,13 @@
    ],
    [
     "印刷",
-    "https://bunke.co.jp/print3.pdf?d=20261126170612"
+    "https://bunke.co.jp/print3.pdf?d=20261227065520"
    ]
   ],
   "site_foreign_words": [],
   "site_title": "分家工業株式会社",
   "site_url": "https://bunke.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 緑寿会 特別養護老人ホ-ム 越野荘": {
   "employees": 196,
@@ -5089,12 +5672,8 @@
     "https://koshijisakura.e-294.net/"
    ],
    [
-    "越之湖 介護職（介護福祉士）住吉 強 平成30年（2018） 入職 学んでみて、知らなかった介護の面白さに気付きました。",
-    "https://www.ryokujyukai.jp/recruit/r-interview/210/"
-   ],
-   [
-    "越野荘 介護職上村 哲也 令和4年（2022） 入職 介護の経験がない分、新しいことの連続で毎日が楽しいです。",
-    "https://www.ryokujyukai.jp/recruit/r-interview/101/"
+    "越野荘 介護職（介護福祉士）沢田 蘭穂 平成24年（2012） 入職 困っていることを相談できる優しい先輩職員がいます。",
+    "https://www.ryokujyukai.jp/recruit/r-interview/206/"
    ],
    [
     "サイトポリシー",
@@ -5116,7 +5695,7 @@
   "site_foreign_words": [],
   "site_title": "社会福祉法人 緑寿会 越野荘",
   "site_url": "https://koshinosou.e-294.net",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 清楽会(清楽園)": {
   "employees": 83,
@@ -5201,7 +5780,7 @@
   "site_foreign_words": [],
   "site_title": "社会福祉法人 清楽会 – つながる心 あふれる笑顔",
   "site_url": "https://www.seirakuen.site",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 加野ダイカスト工業所": {
   "employees": 31,
@@ -5213,7 +5792,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人財団 五省会 西能病院": {
   "employees": 549,
@@ -5395,24 +5974,24 @@
     "https://www.sainouhp.or.jp/recruit/2023/12/01/4142/"
    ],
    [
-    "2026.10.23 【五省会】正看護師・准看護師を募集します",
-    "https://www.sainouhp.or.jp/recruit/2026/10/23/4775/"
+    "2026.12.18 【五省会】栄養士・調理師を募集します",
+    "https://www.sainouhp.or.jp/recruit/2026/12/18/4783/"
+   ],
+   [
+    "2026.12.18 【五省会】介護支援専門員（ケアマネージャー） を募集します",
+    "https://www.sainouhp.or.jp/recruit/2026/12/18/4042/"
+   ],
+   [
+    "2026.12.18 【五省会】正看護師・准看護師を募集します",
+    "https://www.sainouhp.or.jp/recruit/2026/12/18/4775/"
+   ],
+   [
+    "2026.12.18 【西能病院】リハビリ補助を募集します（健康運動指導士 または 柔道整復師の方は尚可）",
+    "https://www.sainouhp.or.jp/recruit/2026/12/18/4589/"
    ],
    [
     "2026.10.05 【五省会】 作業療法士募集のご案内",
     "https://www.sainouhp.or.jp/recruit/2026/10/05/4717/"
-   ],
-   [
-    "2026.10.01 《薬学生（6年制）》奨学金返還を助成します",
-    "https://www.sainouhp.or.jp/recruit/2026/10/01/2357/"
-   ],
-   [
-    "2026.07.25 【五省会】介護支援専門員（ケアマネージャー） を募集します",
-    "https://www.sainouhp.or.jp/recruit/2026/07/25/4042/"
-   ],
-   [
-    "2026.01.01 【五省会】奨学金生(看護師・介護福祉士養成校対象)を募集します",
-    "https://www.sainouhp.or.jp/recruit/2026/01/01/4231/"
    ],
    [
     "Home",
@@ -5441,6 +6020,14 @@
    [
     "ソーシャルメディアポリシー",
     "https://www.sainouhp.or.jp/social-media-policy/"
+   ],
+   [
+    "2026.10.01 《薬学生（6年制）》奨学金返還を助成します",
+    "https://www.sainouhp.or.jp/recruit/2026/10/01/2357/"
+   ],
+   [
+    "2026.01.01 【五省会】奨学金生(看護師・介護福祉士養成校対象)を募集します",
+    "https://www.sainouhp.or.jp/recruit/2026/01/01/4231/"
    ],
    [
     "2024.08.20 【2025年新規学卒 医療事務職】選考試験のご案内 ※終了",
@@ -5502,7 +6089,7 @@
   "site_foreign_words": [],
   "site_title": "特定医療法人財団 五省会 富山市",
   "site_url": "https://www.sainouhp.or.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 とやまヒューマンサービス": {
   "employees": 140,
@@ -5514,7 +6101,7 @@
   "site_foreign_words": [],
   "site_title": "有限会社コンティニュー｜香川県の介護施設紹介",
   "site_url": "https://www.kaigosoudan.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 アクトジャパン": {
   "employees": 20,
@@ -5526,12 +6113,12 @@
   "site_foreign_words": [],
   "site_title": "【公式】株式会社アクトジャパン トップページ・事業内容ページ",
   "site_url": "https://www.act-j.net",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 リアン": {
   "employees": 56,
   "founded": "2015",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "一宮運輸株式会社 富山支店": {
   "employees": 1600,
@@ -5596,7 +6183,7 @@
   "site_foreign_words": [],
   "site_title": "一宮運輸株式会社 | 総合支援型の物流パートナー",
   "site_url": "https://www.ichimiya.co.jp/tran/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 セイアグリーシステム": {
   "employees": 65,
@@ -5610,7 +6197,7 @@
   "site_foreign_words": [],
   "site_title": "セイアグリー健康卵使用の洋菓子工房 フェルヴェール",
   "site_url": "https://www.ferver.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "分家工業 株式会社": {
   "employees": 64,
@@ -5653,7 +6240,7 @@
    ],
    [
     "印刷",
-    "https://bunke.co.jp/print3.pdf?d=20261126170618"
+    "https://bunke.co.jp/print3.pdf?d=20261227065525"
    ],
    [
     "プライバシーポリシー",
@@ -5661,13 +6248,13 @@
    ],
    [
     "印刷",
-    "https://bunke.co.jp/print3.pdf?d=20261126170620"
+    "https://bunke.co.jp/print3.pdf?d=20261227065526"
    ]
   ],
   "site_foreign_words": [],
   "site_title": "分家工業株式会社",
   "site_url": "https://bunke.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "デンソー工業株式会社 富山工場": {
   "employees": 140,
@@ -5744,11 +6331,11 @@
   "site_foreign_words": [],
   "site_title": "ワイヤーハーネス加工のデンソー工業 - 民生用から産業用まで",
   "site_url": "https://www.denso-k.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "NPO法人ダイバーシティこどもの家": {
   "founded": "2024",
-  "hw_checked": "2026-11-26",
+  "hw_checked": "2026-12-27",
   "employees": 8
  },
  "沢田鉄工株式会社": {
@@ -5794,7 +6381,7 @@
   "site_foreign_words": [],
   "site_title": "沢田鉄工株式会社 | 時代とともに進化する鉄学",
   "site_url": "https://sawada-tekko.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "ドルフィン・ワークス株式会社 つるぎ恋月": {
   "employees": 56,
@@ -5805,7 +6392,7 @@
   "site_foreign_words": [],
   "site_title": "つるぎ恋月｜立山連峰を望む富山・上市町の天然温泉旅館",
   "site_url": "https://www.tsurugi-koizuki.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ユーロ富山": {
   "employees": 22,
@@ -5817,7 +6404,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 光風会": {
   "employees": 299,
@@ -5831,7 +6418,7 @@
   "site_foreign_words": [],
   "site_title": "社会福祉法人 光風会",
   "site_url": "https://www.koufuukai.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 KANAYA": {
   "employees": 28,
@@ -5843,7 +6430,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "金剛化学株式会社": {
   "employees": 226,
@@ -5855,7 +6442,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "フルタフーズ 株式会社": {
   "employees": 264,
@@ -6024,7 +6611,7 @@
   "site_foreign_words": [],
   "site_title": "富山から全国へ。昔亭・フルタフーズ",
   "site_url": "https://sekitei-furuta.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 青木工業所": {
   "employees": 29,
@@ -6069,12 +6656,12 @@
   "site_foreign_words": [],
   "site_title": "トップ | 株式会社青木工業所",
   "site_url": "https://www.aoki-kogyosho.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "サンゼキカイ 株式会社": {
   "employees": 11,
   "founded": "1990",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 上田合金所": {
   "employees": 19,
@@ -6086,7 +6673,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社上田合金所 | 富山県での機械部品の銅合金鋳造ならお任せください",
   "site_url": "https://uedametal.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "アイムケア株式会社": {
   "employees": 40,
@@ -6149,7 +6736,7 @@
   "site_foreign_words": [],
   "site_title": "アイムケア 株式会社",
   "site_url": "https://www.aim-care.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 金太郎温泉": {
   "employees": 110,
@@ -6263,23 +6850,23 @@
     "https://kintarouonsen.co.jp/rooms/villa/"
    ],
    [
-    "和モダン 和室ベッドタイプ",
+    "和モダン和室 2ベッド／3階・立山連峰側・富山湾側",
     "https://kintarouonsen.co.jp/rooms/villa/modern_bed.php"
    ],
    [
-    "露天風呂付 和モダン和洋室",
+    "露天風呂付和モダン和洋室 2ベッド／4階・立山連峰側",
     "https://kintarouonsen.co.jp/rooms/villa/modern.php"
    ],
    [
-    "富山湾ビュー 和モダン和洋室",
+    "和モダン和洋室 2ベッド／4階・富山湾側",
     "https://kintarouonsen.co.jp/rooms/villa/shower.php"
    ],
    [
-    "露天風呂付 スイートルーム",
+    "露天風呂付スイートルーム 2ベッド／4階・立山連峰側",
     "https://kintarouonsen.co.jp/rooms/villa/suite.php"
    ],
    [
-    "富山湾ビュースイートルーム",
+    "スイートルーム 2ベッド／4階・富山湾側",
     "https://kintarouonsen.co.jp/rooms/villa/special.php"
    ],
    [
@@ -6326,7 +6913,7 @@
   "site_foreign_words": [],
   "site_title": "北陸 富山 日本の名湯 金太郎温泉｜富山県 魚津市 温泉宿｜最安値で予約",
   "site_url": "https://kintarouonsen.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 iソフト": {
   "employees": 33,
@@ -6411,7 +6998,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社ｉソフト｜富山のシステム開発・クラウド・情報セキュリティ",
   "site_url": "https://isoftware.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 明寿会 アルカディア雨晴": {
   "employees": 335,
@@ -6544,7 +7131,7 @@
   "site_foreign_words": [],
   "site_title": "富山県の介護老人保健施設・グループホーム・デイサービス「医療法人社団 明寿会」",
   "site_url": "https://www.meijukai.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 サンクリーンYOU&ME": {
   "employees": 40,
@@ -6552,13 +7139,13 @@
   "hw_checked": "2026-11-26",
   "website": "http://suncleanyou-me.com",
   "website_source": "hellowork",
-  "site_ok": false,
-  "recruit_url": "",
+  "site_ok": true,
+  "recruit_url": "https://gwun82skv.jbplt.jp/recruit/624480",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "射水市の清掃代行・ハウスクリーニング・リフォーム他｜有限会社サンクリーンYOU＆ME（ユーアンドミー）｜富山県",
+  "site_url": "https://suncleanyou-me.com",
+  "site_checked": "2026-12-27"
  },
  "いちごいちえ株式会社": {
   "employees": 10,
@@ -6582,10 +7169,6 @@
    [
     "Recruit",
     "https://www.ichigoichie-toyama.com/recruit/"
-   ],
-   [
-    "News",
-    "https://www.ichigoichie-toyama.com/news/"
    ],
    [
     "Instagram",
@@ -6615,7 +7198,7 @@
   "site_foreign_words": [],
   "site_title": "高岡市駅南のサービス付き高齢者住宅いちごいちえ",
   "site_url": "https://www.ichigoichie-toyama.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 一栄建設": {
   "employees": 17,
@@ -6696,12 +7279,12 @@
   "site_foreign_words": [],
   "site_title": "有限会社一榮建設 - 富山県の型枠工事のプロフェッショナル 一栄建設",
   "site_url": "https://ichiei-k.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社そよかぜ サンケア下関": {
   "employees": 40,
   "founded": "2010",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "杉木鉄工 株式会社": {
   "employees": 24,
@@ -6713,23 +7296,23 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 熊野製作所": {
   "employees": 61,
   "founded": "1980",
   "website": "https://www.youtube.com/watch?v=9JGva1xbBqA",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "- YouTube",
+  "site_url": "https://www.youtube.com/watch?v=9JGva1xbBqA",
+  "site_checked": "2026-12-27"
  },
  "丸善水産": {
   "employees": 8,
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "ダイワ通信株式会社": {
   "employees": 100,
@@ -6836,11 +7419,11 @@
    ],
    [
     "マイナビ2026",
-    "https://job.mynavi.jp/26/pc/search/corp218858/outline.html"
+    "https://job.mynavi.jp/28/pc/search/corp218858/outline.html"
    ],
    [
     "マイナビ転職",
-    "https://tenshoku.mynavi.jp/jobinfo-187155-1-13-1/"
+    "https://tenshoku.mynavi.jp/jobinfo-187155-3-30-1/?ty=cmpa"
    ],
    [
     "プレスリリース",
@@ -6858,7 +7441,7 @@
   "site_foreign_words": [],
   "site_title": "ダイワ通信株式会社",
   "site_url": "https://www.daiwawa.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 西日本宇佐美 北陸支店": {
   "employees": 2856,
@@ -7316,8 +7899,8 @@
     "https://usami-net.com/content/recruit/fresh/guideline/faq/"
    ],
    [
-    "2026.11.21 東日本宇佐美（上信越）WEB会社説明会 1月21日(木)開催",
-    "https://usami-net.com/content/recruit/fresh/information-session/1539/"
+    "2026.12.25 東日本宇佐美（東北）WEB会社説明会 2月25日(木)開催",
+    "https://usami-net.com/content/recruit/fresh/information-session/1554/"
    ],
    [
     "SS販売部門 2017年入社谷田 萌",
@@ -7356,24 +7939,24 @@
     "https://usami-net.com/content/recruit/fresh/category/information-session/"
    ],
    [
-    "東日本宇佐美（東北）対面会社説明会 1月21日(木)開催",
-    "https://usami-net.com/content/recruit/fresh/information-session/1544/"
+    "東日本宇佐美（東北）対面会社説明会 2月25日(木)開催",
+    "https://usami-net.com/content/recruit/fresh/information-session/1556/"
    ],
    [
-    "東日本宇佐美（東北）WEB会社説明会 1月21日(木)開催",
-    "https://usami-net.com/content/recruit/fresh/information-session/1541/"
+    "東日本宇佐美（北海道）WEB会社説明会 2月24日(水)開催",
+    "https://usami-net.com/content/recruit/fresh/information-session/1552/"
    ],
    [
-    "西日本宇佐美WEB会社説明会 1月20日(水)開催",
-    "https://usami-net.com/content/recruit/fresh/information-session/1537/"
+    "東日本宇佐美（埼玉栃木・千葉茨城）WEB会社説明会 2月22日(月)開催",
+    "https://usami-net.com/content/recruit/fresh/information-session/1550/"
    ],
    [
-    "東日本宇佐美（北海道）WEB会社説明会 1月20日(水)開催",
-    "https://usami-net.com/content/recruit/fresh/information-session/1535/"
+    "東日本宇佐美（上信越）WEB会社説明会 2月18日(木)開催",
+    "https://usami-net.com/content/recruit/fresh/information-session/1548/"
    ],
    [
-    "東日本宇佐美（埼玉栃木・千葉茨城）WEB会社説明会 1月17日(月)開催",
-    "https://usami-net.com/content/recruit/fresh/information-session/1533/"
+    "西日本宇佐美WEB会社説明会 2月9日(火)開催",
+    "https://usami-net.com/content/recruit/fresh/information-session/1546/"
    ],
    [
     "マイナビエントリー",
@@ -7401,7 +7984,7 @@
   ],
   "site_title": "宇佐美鉱油｜日本のハイウェーを結ぶ宇佐美",
   "site_url": "https://usami-net.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "S・TEC 株式会社": {
   "employees": 3000,
@@ -7442,12 +8025,12 @@
   "site_foreign_words": [],
   "site_title": "S・TEC株式会社 公式サイト　｜　S・TEC Co.Ltd.",
   "site_url": "https://www.stec-ltd.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ふれあいの里": {
   "employees": 15,
   "founded": "2020",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "有限会社 こいずみエイジングくらぶ(ケアグループ マーガレッ ト)": {
   "employees": 32,
@@ -7510,7 +8093,7 @@
   "site_foreign_words": [],
   "site_title": "ケアグループ マーガレット〈公式サイト〉｜ケアグループ マーガレットは、富山市小泉町にあるディサービス、訪問ヘルパー、訪問ナース、プランセンターを展開し、医療・",
   "site_url": "https://margaret.toyama.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 山口技研": {
   "employees": 31,
@@ -7615,12 +8198,12 @@
   "site_foreign_words": [],
   "site_title": "株式会社 山口技研〈精密部品加工と装置設計製作の２本柱〉 | 治具製作、アルミ・ステンレス研磨加工、放電加工、FA装置設計など",
   "site_url": "https://www.yamaguchi-giken.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 スズキアリーナ砺波": {
   "employees": 9,
   "founded": "2004",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 ワイケーコウキ": {
   "employees": 30,
@@ -7628,21 +8211,174 @@
   "website": "http://www.yk-kouki.jp",
   "site_ok": true,
   "recruit_url": "https://www.yk-kouki.jp/recruit-information/",
-  "links": [],
+  "links": [
+   [
+    "問合せ",
+    "https://www.yk-kouki.jp/contact"
+   ],
+   [
+    "アクセス",
+    "https://www.yk-kouki.jp/access"
+   ],
+   [
+    "TOP",
+    "https://yk-kouki.jp/"
+   ],
+   [
+    "ABOUT",
+    "https://www.yk-kouki.jp/about/"
+   ],
+   [
+    "発注をお考えの方へ",
+    "https://www.yk-kouki.jp/about/flow/"
+   ],
+   [
+    "SERVICE",
+    "https://www.yk-kouki.jp/service/"
+   ],
+   [
+    "レーザー加工",
+    "https://www.yk-kouki.jp/service/laser/"
+   ],
+   [
+    "溶接・製缶溶接",
+    "https://www.yk-kouki.jp/service/welding/"
+   ],
+   [
+    "精密板金",
+    "https://www.yk-kouki.jp/service/precision/"
+   ],
+   [
+    "板金加工",
+    "https://www.yk-kouki.jp/service/metal/"
+   ],
+   [
+    "その他 金属加工",
+    "https://www.yk-kouki.jp/service/other-works/"
+   ],
+   [
+    "MACHINE",
+    "https://www.yk-kouki.jp/machine/"
+   ],
+   [
+    "PRODUCTS",
+    "https://www.yk-kouki.jp/works/"
+   ],
+   [
+    "COMPANY",
+    "https://www.yk-kouki.jp/company/"
+   ],
+   [
+    "ワイケーコウキの取り組み",
+    "https://www.yk-kouki.jp/company/attempt/"
+   ],
+   [
+    "RECRUIT",
+    "https://www.yk-kouki.jp/recruit-information/"
+   ],
+   [
+    "生産管理職",
+    "https://www.yk-kouki.jp/recruit-information/production-manager/"
+   ],
+   [
+    "CADオペレータ",
+    "https://www.yk-kouki.jp/recruit-information/cad-operator/"
+   ],
+   [
+    "レーザー加工機オペレータ",
+    "https://www.yk-kouki.jp/recruit-information/laser-machine-operator/"
+   ],
+   [
+    "製品加工",
+    "https://www.yk-kouki.jp/recruit-information/product-processing/"
+   ],
+   [
+    "製品検査員",
+    "https://www.yk-kouki.jp/recruit-information/product-inspector/"
+   ],
+   [
+    "新卒",
+    "https://www.yk-kouki.jp/recruit-information/new-graduate/"
+   ],
+   [
+    "CONTACT",
+    "https://www.yk-kouki.jp/contact/"
+   ],
+   [
+    "ホーム",
+    "https://www.yk-kouki.jp"
+   ],
+   [
+    "製造管理職",
+    "https://www.yk-kouki.jp/recruit-information/manufacturing-manager/"
+   ],
+   [
+    "米田 直幸 製造部 主任 平面の図面が 立体になっていくのが とても面白いです",
+    "https://www.yk-kouki.jp/staff-interview/yoneda/"
+   ],
+   [
+    "林 亜紀子 設計部 主任 自分の仕事が 形になるのが 嬉しいです",
+    "https://www.yk-kouki.jp/staff-interview/hayashi/"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.yk-kouki.jp//contact/"
+   ],
+   [
+    "トップ",
+    "http://yk-kouki-jp.check-xserver.jp/"
+   ],
+   [
+    "サイトマップ",
+    "https://www.yk-kouki.jp/sitemap/"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.yk-kouki.jp/privacypolicy/"
+   ],
+   [
+    "製造管理",
+    "https://keita2023.xsrv.jp/yk/recruit/manufacturing-manager/"
+   ],
+   [
+    "レーザー加工機オペレータ",
+    "https://keita2023.xsrv.jp/yk/recruit/laser-machine-operator/"
+   ],
+   [
+    "生産管理",
+    "https://keita2023.xsrv.jp/yk/recruit/production-manager/"
+   ],
+   [
+    "製品検査",
+    "https://keita2023.xsrv.jp/yk/recruit/product-inspector/"
+   ],
+   [
+    "CADオペレータ",
+    "https://keita2023.xsrv.jp/yk/recruit/cad-operator/"
+   ],
+   [
+    "製品加工",
+    "https://keita2023.xsrv.jp/yk/recruit/product-processing/"
+   ],
+   [
+    "新卒",
+    "https://keita2023.xsrv.jp/yk/recruit-information/new-graduate/"
+   ]
+  ],
   "site_foreign_words": [],
   "site_title": "ワイケーコウキ",
   "site_url": "https://www.yk-kouki.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "北陸カーサポート 株式会社": {
   "employees": 24,
   "founded": "2015",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "合名会社 早川屋(セブンイレブン青海八久保店)": {
   "employees": 30,
   "founded": "1926",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 河村産業所 富山工場": {
   "employees": 320,
@@ -7663,7 +8399,7 @@
   "site_foreign_words": [],
   "site_title": "Љ͑YƏ",
   "site_url": "https://kawamura-ss.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 創建社": {
   "employees": 6,
@@ -7675,7 +8411,7 @@
   "site_foreign_words": [],
   "site_title": "ツーバイフォー Z空調 創建社 TOPページ | 注文住宅 | アパート | 福祉施設 | 大型施設 店舗 | 建築 | 設計・施工 | ナチュラルヴィレッジ ",
   "site_url": "https://soukensha.net",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 仲瀬組": {
   "employees": 11,
@@ -7687,7 +8423,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "富山医療生活協同組合": {
   "employees": 480,
@@ -7800,7 +8536,7 @@
   "site_foreign_words": [],
   "site_title": "富山医療生活協同組合｜くらしと健康をまもるネットワーク",
   "site_url": "https://www.toyama-hcoop.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 開進堂楽器": {
   "employees": 150,
@@ -7812,10 +8548,6 @@
    [
     "会社概要",
     "https://mpc-web.jp/recruit/company"
-   ],
-   [
-    "店舗紹介",
-    "https://mpc-web.jp/recruit/store"
    ],
    [
     "データで見る",
@@ -7834,20 +8566,20 @@
     "https://mpc-web.jp/recruit/plan"
    ],
    [
-    "教室運営事業部",
+    "教室スタッフ",
     "https://mpc-web.jp/recruit/education-business"
    ],
    [
-    "店舗事業部",
+    "店舗スタッフ/BlueGuitarsスタッフ",
     "https://mpc-web.jp/recruit/store-business"
    ],
    [
-    "業務部",
-    "https://mpc-web.jp/recruit/business-department"
+    "技術スタッフ",
+    "https://mpc-web.jp/recruit/piano-maintenance"
    ],
    [
-    "ピアノメンテナンス",
-    "https://mpc-web.jp/recruit/piano-maintenance"
+    "業務スタッフ",
+    "https://mpc-web.jp/recruit/business-department"
    ],
    [
     "社員紹介",
@@ -7858,16 +8590,64 @@
     "https://mpc-web.jp/recruit/instructor"
    ],
    [
-    "富山県",
-    "https://mpc-web.jp/recruit/recruit-info?active-tab=toyama"
+    "新卒採用",
+    "https://mpc-web.jp/recruit/new-education"
    ],
    [
-    "石川県",
-    "https://mpc-web.jp/recruit/recruit-info?active-tab=ishikawa"
+    "店舗スタッフ",
+    "https://mpc-web.jp/recruit/new-store"
    ],
    [
-    "福井県",
-    "https://mpc-web.jp/recruit/recruit-info/?active-tab=fukui"
+    "BlueGuitarsスタッフ",
+    "https://mpc-web.jp/recruit/new-blueguitars"
+   ],
+   [
+    "技術スタッフ",
+    "https://mpc-web.jp/recruit/new-piano"
+   ],
+   [
+    "業務スタッフ",
+    "https://mpc-web.jp/recruit/new-department"
+   ],
+   [
+    "キャリア採用",
+    "https://mpc-web.jp/recruit/career-education"
+   ],
+   [
+    "店舗スタッフ",
+    "https://mpc-web.jp/recruit/career-store"
+   ],
+   [
+    "BlueGuitarsスタッフ",
+    "https://mpc-web.jp/recruit/career-blueguitars"
+   ],
+   [
+    "技術スタッフ",
+    "https://mpc-web.jp/recruit/career-piano"
+   ],
+   [
+    "業務スタッフ",
+    "https://mpc-web.jp/recruit/career-department"
+   ],
+   [
+    "アルバイト採用",
+    "https://mpc-web.jp/recruit/part-education"
+   ],
+   [
+    "店舗スタッフ",
+    "https://mpc-web.jp/recruit/part-store"
+   ],
+   [
+    "BlueGuitarsスタッフ",
+    "https://mpc-web.jp/recruit/part-blueguitars"
+   ],
+   [
+    "技術スタッフ",
+    "https://mpc-web.jp/recruit/part-piano"
+   ],
+   [
+    "業務スタッフ",
+    "https://mpc-web.jp/recruit/part-department"
    ],
    [
     "ピアノ科講師",
@@ -7882,92 +8662,84 @@
     "https://mpc-web.jp/recruit/entry"
    ],
    [
-    "福井県",
-    "https://mpc-web.jp/recruit/recruit-info?active-tab=fukui"
-   ],
-   [
     "supports HTML5 video",
     "http://videojs.com/html5-video-support/"
    ],
    [
-    "リクルートサイトを公開いたしました。",
-    "https://mpc-web.jp/recruit/news/18881"
+    "テスト",
+    "https://mpc-web.jp/recruit/news/20671"
    ],
    [
-    "店舗事業部 2018年入社 （新卒）",
+    "BlueGuitarsスタッフ 2018年入社 （新卒）",
     "https://mpc-web.jp/recruit/member_c/20196"
    ],
    [
-    "ピアノメンテナンス 2025年入社 （新卒）",
+    "技術スタッフ 2025年入社 （新卒）",
     "https://mpc-web.jp/recruit/member_c/20172"
    ],
    [
-    "店舗事業部 2025年入社",
+    "店舗スタッフ 2025年入社",
     "https://mpc-web.jp/recruit/member_c/20151"
    ],
    [
-    "店舗事業部 2021年入社 （新卒）",
+    "店舗スタッフ 2021年入社 （新卒）",
     "https://mpc-web.jp/recruit/member_c/20143"
    ],
    [
-    "教室運営事業部 2022年入社",
+    "教室スタッフ 2022年入社",
     "https://mpc-web.jp/recruit/member_c/19998"
    ],
    [
-    "店舗事業部 2022年入社 （新卒）",
+    "店舗スタッフ 2022年入社 （新卒）",
     "https://mpc-web.jp/recruit/member_c/19997"
    ],
    [
-    "店舗事業部 2021年入社 （新卒）",
+    "店舗スタッフ 2021年入社 （新卒）",
     "https://mpc-web.jp/recruit/member_c/19988"
    ],
    [
-    "ピアノメンテナンス 2004年入社",
+    "技術スタッフ 2004年入社",
     "https://mpc-web.jp/recruit/member_c/19708"
    ],
    [
-    "ピアノメンテナンス 1985年入社",
+    "技術スタッフ 1985年入社",
     "https://mpc-web.jp/recruit/member_c/19696"
    ],
    [
-    "店舗事業部 2024年入社 （新卒）",
+    "店舗スタッフ 2024年入社 （新卒）",
     "https://mpc-web.jp/recruit/member_c/19336"
    ],
    [
-    "店舗事業部 2018年入社",
+    "店舗スタッフ 2018年入社",
     "https://mpc-web.jp/recruit/member_c/19339"
    ],
    [
-    "業務部 1998年入社 （新卒）",
+    "業務スタッフ 1998年入社 （新卒）",
     "https://mpc-web.jp/recruit/member_c/19362"
    ],
    [
-    "教室運営事業部 1997年入社",
+    "教室スタッフ 1997年入社",
     "https://mpc-web.jp/recruit/member_c/19342"
    ],
    [
-    "業務部 1984年入社",
+    "業務スタッフ 1984年入社",
     "https://mpc-web.jp/recruit/member_c/19365"
    ],
    [
-    "教室運営事業部 2020年入社",
+    "教室スタッフ 2020年入社",
     "https://mpc-web.jp/recruit/member_c/19383"
    ],
    [
-    "教室運営事業部 2017年入社 （新卒）",
+    "教室スタッフ 2017年入社 （新卒）",
     "https://mpc-web.jp/recruit/member_c/19409"
    ],
    [
-    "店舗事業部 1984年入社",
+    "店舗スタッフ 1984年入社",
     "https://mpc-web.jp/recruit/member_c/19418"
    ],
    [
-    "店舗事業部 2015年入社 （新卒）",
+    "店舗スタッフ 2015年入社 （新卒）",
     "https://mpc-web.jp/recruit/member_c/19386"
-   ],
-   [
-    "採用情報一覧",
-    "https://mpc-web.jp/recruit/recruit-info"
    ],
    [
     "プライバシーポリシー",
@@ -7989,7 +8761,7 @@
   "site_foreign_words": [],
   "site_title": "MPC 富山・石川・福井で楽器販売・修理・買取・教室事業を展開",
   "site_url": "https://www.mpc-web.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 楽山会": {
   "employees": 160,
@@ -8001,29 +8773,98 @@
   "site_foreign_words": [],
   "site_title": "yR - xRːsiw߂j Rc@Af^ItBXRISEIAVlی{ ݂ܖ쉑AK⃊nre[VAݑPAZ^[AO[vz[  - Ö@lВc yR",
   "site_url": "https://rakusankai.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "二上観光 有限会社": {
   "employees": 20,
   "founded": "2014",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 吉岡成機": {
   "employees": 18,
   "founded": "1981",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社ビジュアルビジョン けあビジョンホーム朝日町": {
   "employees": 2077,
   "founded": "1980",
   "website": "http://www.visualvision.co.jp",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "http://www.visualvision.co.jp/saiyo/",
+  "links": [
+   [
+    "VisualVision Group",
+    "http://www.visualvision.co.jp"
+   ],
+   [
+    "VVとは",
+    "http://www.visualvision.co.jp/vvtoha/"
+   ],
+   [
+    "教育",
+    "http://www.visualvision.co.jp/education/"
+   ],
+   [
+    "介護",
+    "http://www.visualvision.co.jp/kaigo/"
+   ],
+   [
+    "保育",
+    "http://www.visualvision.co.jp/hoiku/"
+   ],
+   [
+    "料飲",
+    "http://www.visualvision.co.jp/ryoin/"
+   ],
+   [
+    "フィットネス",
+    "http://www.visualvision.co.jp/fitnes/"
+   ],
+   [
+    "不動産",
+    "http://www.visualvision.co.jp/fudosan/"
+   ],
+   [
+    "採用情報",
+    "http://www.visualvision.co.jp/saiyo/"
+   ],
+   [
+    "お問い合わせ",
+    "http://www.visualvision.co.jp/mail/"
+   ],
+   [
+    "マイナビ2027",
+    "https://job.mynavi.jp/27/pc/search/corp265857/outline.html"
+   ],
+   [
+    "マイナビ2026",
+    "https://job.mynavi.jp/26/pc/search/corp265857/outline.html"
+   ],
+   [
+    "リクナビ2027",
+    "https://job.rikunabi.com/n/company_jobs/?key=AAAAAZYheoOlGVGfOfnAeyosguDZfvs8j3l8L8YTiUHGDQfCpt1KHg%3D%3D"
+   ],
+   [
+    "リクナビ2026",
+    "https://job.rikunabi.com/2026/company/r515700083/"
+   ],
+   [
+    "VV健康宣言",
+    "http://www.visualvision.co.jp/kenko/"
+   ],
+   [
+    "プライバシーポリシー",
+    "http://www.visualvision.co.jp/privacy/"
+   ],
+   [
+    "HOME",
+    "http://www.visualvision.co.jp/"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "VisualVision Group | 夢を叶えるヒューマンケアグループ",
+  "site_url": "http://www.visualvision.co.jp",
+  "site_checked": "2026-12-27"
  },
  "三晶MEC 株式会社": {
   "employees": 361,
@@ -8124,7 +8965,7 @@
   "site_foreign_words": [],
   "site_title": "三晶MEC 株式会社",
   "site_url": "https://www.sansho-mec.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "北菱電興株式会社": {
   "employees": 347,
@@ -8134,90 +8975,138 @@
   "recruit_url": "https://www.hokuryodenko.co.jp/recruit/",
   "links": [
    [
-    "INTERVIEW",
-    "https://www.hokuryodenko.co.jp/recruit/interview/"
+    "企業情報",
+    "https://www.hokuryodenko.co.jp/company/"
    ],
    [
-    "PROJECT",
-    "https://www.hokuryodenko.co.jp/recruit/history/"
+    "サステナビリティ",
+    "https://www.hokuryodenko.co.jp/sustainability/"
    ],
    [
-    "KEYWORD",
-    "https://www.hokuryodenko.co.jp/recruit/keyword/"
+    "ウェルビーイング",
+    "https://www.hokuryodenko.co.jp/wellbeing/"
    ],
    [
-    "RECRUIT",
-    "https://www.hokuryodenko.co.jp/recruit/recruitment/"
+    "事業一覧",
+    "https://www.hokuryodenko.co.jp/business/"
    ],
    [
-    "Q & A",
-    "https://www.hokuryodenko.co.jp/recruit/qa/"
+    "お知らせ",
+    "https://www.hokuryodenko.co.jp/news/"
    ],
    [
-    "ENTRY",
-    "https://www.hokuryodenko.co.jp/recruit/entry/"
+    "採用情報",
+    "https://www.hokuryodenko.co.jp/recruit/"
    ],
    [
-    "READ MORE",
-    "https://www.hokuryodenko.co.jp/recruit/story/"
+    "お問い合わせ",
+    "https://www.hokuryodenko.co.jp/contactus/"
    ],
    [
-    "キャリアプラン",
-    "https://www.hokuryodenko.co.jp/recruit/career"
+    "TOP",
+    "https://www.hokuryodenko.co.jp/"
    ],
    [
-    "募集要項",
-    "https://www.hokuryodenko.co.jp/recruit/recruitment"
+    "環境を知る 2026.10.27 【富山支店・富山ホクリョー座談会】部署を超えた連携で、地域のものづくりを支える手応え",
+    "https://www.hokuryodenko.co.jp/recruit/cross-talk-toyama"
    ],
    [
-    "よくある質問",
-    "https://www.hokuryodenko.co.jp/recruit/qa"
+    "人を知る 2026.10.27 北菱電興の中堅社員3人が語る、成長を支える環境とキャリアの描き方",
+    "https://www.hokuryodenko.co.jp/recruit/cross-talk-midcareer"
    ],
    [
-    "応募はこちらから",
-    "https://www.hokuryodenko.co.jp/recruit/entry"
+    "人を知る 2026.10.27 専門知識ゼロからの挑戦。顧客とメーカーの架け橋として成長する技術営業",
+    "https://www.hokuryodenko.co.jp/recruit/interview-01"
    ],
    [
-    "北菱電興リクルートサイト",
-    "https://www.hokuryodenko.co.jp/recruit"
+    "募集要項 2026.10.28 中途採用 ご案内 #中途",
+    "https://www.hokuryodenko.co.jp/recruit/mid-carrer"
    ],
    [
-    "TOPICS",
-    "https://www.hokuryodenko.co.jp/recruit/topics"
+    "募集要項 2026.10.28 新卒採用 募集要項 #新卒",
+    "https://www.hokuryodenko.co.jp/recruit/new-graduate"
    ],
    [
-    "INTERVIEW01 機器事業部 機器FA部 FAシステム課 （2017年入社） 営業",
-    "https://www.hokuryodenko.co.jp/recruit/interview/interviewee01/"
+    "環境を知る 2026.10.27 自ら描くキャリア。挑戦と成長を後押しする北菱電興の人財育成 #新卒 #中途 #キャリア",
+    "https://www.hokuryodenko.co.jp/recruit/career-development"
    ],
    [
-    "INTERVIEW02 機電事業部 冷熱システム部 営業二課 （2015年入社） 営業",
-    "https://www.hokuryodenko.co.jp/recruit/interview/interviewee02/"
+    "環境を知る 2026.10.27 研修と現場の実践で力をつける1〜3年目の研修とサポート制度 #新卒 #キャリア",
+    "https://www.hokuryodenko.co.jp/recruit/training"
    ],
    [
-    "INTERVIEW03 富山支店 電機部 工業システム課 （2016年入社） 営業",
-    "https://www.hokuryodenko.co.jp/recruit/interview/interviewee03/"
+    "仕事を知る 2026.10.27 「仕事体験」で会社・仕事・自分を知る。自分らしいキャリアを探すきっかけに #新卒",
+    "https://www.hokuryodenko.co.jp/recruit/work-program"
    ],
    [
-    "INTERVIEW04 技術開発事業部 開発部 開発企画グループ 開発二課 （2016年入社） 開発",
-    "https://www.hokuryodenko.co.jp/recruit/interview/interviewee05/"
+    "最新号をチェック",
+    "https://www.hokuryodenko.co.jp/SmartSmileLetter_vol_11.pdf"
    ],
    [
-    "INTERVIEW05 施設事業部 空調部 工事二課 （2016年入社） 工事",
-    "https://www.hokuryodenko.co.jp/recruit/interview/interviewee06/"
+    "バックナンバー",
+    "https://www.hokuryodenko.co.jp/news/letter"
    ],
    [
-    "NEO-KOTO輝 技術開発事業部 開発部 宮越 祐子✕若林 達也",
-    "https://www.hokuryodenko.co.jp/recruit/history/neo-koto/"
+    "数字で見る",
+    "https://www.hokuryodenko.co.jp/recruit/data/"
    ],
    [
-    "アシストプロジェクト 技術開発事業部 開発部 松田 啓✕粟森 雄大",
-    "https://www.hokuryodenko.co.jp/recruit/history/assist/"
+    "動画を見る（YouTube）",
+    "https://youtu.be/knpYawLl3bQ?si=YzsN4kKlvG1tl8ZJ"
+   ],
+   [
+    "FAシステム",
+    "https://www.hokuryodenko.co.jp/business/fa-system"
+   ],
+   [
+    "三菱冷熱住設・ビルシステム",
+    "https://www.hokuryodenko.co.jp/business/building/"
+   ],
+   [
+    "情報通信・映像システム",
+    "https://www.hokuryodenko.co.jp/business/ict-solution"
+   ],
+   [
+    "社会/環境システム事業",
+    "https://www.hokuryodenko.co.jp/business/infrastructure"
+   ],
+   [
+    "施設事業",
+    "https://www.hokuryodenko.co.jp/business/facility"
+   ],
+   [
+    "開発事業/半導体・デバイス",
+    "https://www.hokuryodenko.co.jp/business/development/"
+   ],
+   [
+    "新卒採用",
+    "https://www.hokuryodenko.co.jp/recruit/new-graduate/"
+   ],
+   [
+    "中途採用",
+    "https://www.hokuryodenko.co.jp/recruit/mid-carrer/"
+   ],
+   [
+    "いちごファーム Hakusan",
+    "https://select-type.com/s/15farm-hakusan"
+   ],
+   [
+    "プライバシーポリシー",
+    "https://www.hokuryodenko.co.jp/privacy/"
+   ],
+   [
+    "求職者等に対するハラスメント防止方針",
+    "https://www.hokuryodenko.co.jp/recruitment-policy.pdf"
+   ],
+   [
+    "会社を知る 北菱電興が求める人物像——誠実さを土台に、自由と責任を持って挑戦・成長する姿勢",
+    "https://www.hokuryodenko.co.jp/recruit/ideal-candidate"
    ]
   ],
   "site_foreign_words": [],
-  "site_title": "北菱電興株式会社",
+  "site_title": "石川・北陸の技術商社・システム開発・設備工事｜北菱電興株式会社",
   "site_url": "https://www.hokuryodenko.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "新光モータース 株式会社": {
   "employees": 44,
@@ -8229,7 +9118,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 シーアンドエス": {
   "employees": 95,
@@ -8273,16 +9162,12 @@
    [
     "求人に関するお問合せはこちらから",
     "https://www.Kameiten.com/mailform/conta_rec.html"
-   ],
-   [
-    "076-422-2210",
-    "callto:0764222210"
    ]
   ],
   "site_foreign_words": [],
   "site_title": "有限会社シーアンドエス TOPページ | 赤から富山中島店 | 道とん堀 | ローソン |",
   "site_url": "https://www.Kameiten.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 梶尾組": {
   "employees": 11,
@@ -8291,11 +9176,60 @@
   "website_source": "hellowork",
   "site_ok": true,
   "recruit_url": "https://www.kajiogumi.com/recruit",
-  "links": [],
+  "links": [
+   [
+    "採用情報|有限会社梶尾組",
+    "https://www.kajiogumi.com/"
+   ],
+   [
+    "事業内容",
+    "https://www.kajiogumi.com/business"
+   ],
+   [
+    "採用情報",
+    "https://www.kajiogumi.com/recruit"
+   ],
+   [
+    "現場のリアル",
+    "https://www.kajiogumi.com/real"
+   ],
+   [
+    "会社概要",
+    "https://www.kajiogumi.com/company"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.kajiogumi.com/contact"
+   ],
+   [
+    "オフィシャルブログ",
+    "https://www.kajiogumi.com/blog"
+   ],
+   [
+    "お盆休みのお知らせ｜一緒に働く仲間も募集しています！",
+    "https://www.kajiogumi.com/archives/1206"
+   ],
+   [
+    "🏗️基礎配筋の重要性",
+    "https://www.kajiogumi.com/archives/1204"
+   ],
+   [
+    "🏗️梁・柱・スラブの配筋方法",
+    "https://www.kajiogumi.com/archives/1202"
+   ],
+   [
+    "特定商取引に関する法律 第17条",
+    "https://bit.ly/2NhOTF9"
+   ],
+   [
+    "大きな地図で見る",
+    "https://maps.app.goo.gl/rjNxVGeTuRL2ehiv9"
+   ]
+  ],
   "site_foreign_words": [],
   "site_title": "富山市で信頼と実績の確かな鉄筋工事｜有限会社梶尾組",
   "site_url": "https://www.kajiogumi.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 継和会 介護老人保健施設 豊佳苑": {
   "employees": 130,
@@ -8345,7 +9279,7 @@
   "site_foreign_words": [],
   "site_title": "豊佳苑｜医療法人社団 継和会｜介護老人保健施設｜富山市婦中町",
   "site_url": "https://www.houka-en.jp",
-  "site_checked": "2026-11-26",
+  "site_checked": "2026-12-27",
   "founded": "1946"
  },
  "医療法人社団 東方会 おおやま病院": {
@@ -8403,7 +9337,7 @@
   "site_foreign_words": [],
   "site_title": "おおやま病院｜富山県富山市｜内科・消化器内科・循環器内科・整形外科・耳鼻咽喉科",
   "site_url": "https://www.ooyamahp.or.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 アルペン会": {
   "employees": 198,
@@ -8417,7 +9351,7 @@
   "site_foreign_words": [],
   "site_title": "リハビリテーション病院 アルペンリハビレッジ｜ALPEN REHAVILLAGE",
   "site_url": "https://www.alpen-reha.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 戸出福祉会": {
   "employees": 253,
@@ -8510,7 +9444,7 @@
   "site_foreign_words": [],
   "site_title": "社会福祉法人 戸出福祉会 | だいご苑 | 富山県高岡市 | 富山県高岡市の老人ホーム「だいご苑」のホームページです。",
   "site_url": "https://www.daigoen.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 Tecken": {
   "employees": 12,
@@ -8567,7 +9501,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社Tecken - 図面から製作、現場施工まで 一貫してできるモノづくり",
   "site_url": "https://tecken.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "金原開発 株式会社": {
   "employees": 64,
@@ -8579,7 +9513,7 @@
   "site_foreign_words": [],
   "site_title": "金原開発株式会社｜構造物解体　運送　産業廃棄物中間処理　リサイクル",
   "site_url": "https://www.kanahara.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 千鳥": {
   "employees": 10,
@@ -8589,9 +9523,9 @@
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "ホーム | 富山県高岡市の居酒屋で個室和食といえば｜海と山と酒 陣太鼓",
+  "site_title": "富山県高岡市の居酒屋で個室和食といえば｜海と山と酒 陣太鼓",
   "site_url": "https://www.jindaiko.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ひかり": {
   "employees": 17,
@@ -8603,7 +9537,7 @@
   "site_foreign_words": [],
   "site_title": "t@Co[[U[nځEYAGnځAnځAXeXnڂȂǂ̊eH́AЂЂ",
   "site_url": "https://www.kk-hkr.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "北陸中古農機具センター 富山高岡支店 (椿商事株式会社 富山 高岡支店)": {
   "employees": 33,
@@ -8611,11 +9545,24 @@
   "website": "https://noukigu.center/",
   "site_ok": true,
   "recruit_url": "https://noukigu.center/15876128080664",
-  "links": [],
+  "links": [
+   [
+    "会社概要",
+    "https://noukigu.center/access"
+   ],
+   [
+    "トップページ",
+    "https://noukigu.center/"
+   ],
+   [
+    "ログイン（あきばれホームページ）",
+    "https://www.akibare-hp.com/startpage/auth/sign_in"
+   ]
+  ],
   "site_foreign_words": [],
   "site_title": "中古農機具の買取・販売なら中古農機具センター - 中古農機具の買取・販売なら中古農機具センターグループ",
   "site_url": "https://noukigu.center/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 干野設備": {
   "employees": 14,
@@ -8627,7 +9574,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 かな和工業": {
   "employees": 30,
@@ -8639,19 +9586,68 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 小矢部精機": {
   "employees": 93,
   "founded": "1969",
   "website": "http://www.oyabe-seiki.co.jp",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "http://www.oyabe-seiki.co.jp/recruit.html",
+  "links": [
+   [
+    "HOME",
+    "http://www.oyabe-seiki.co.jp/index.html"
+   ],
+   [
+    "会社概要",
+    "http://www.oyabe-seiki.co.jp/company.html"
+   ],
+   [
+    "OYBの製品",
+    "http://www.oyabe-seiki.co.jp/product.html"
+   ],
+   [
+    "KARAKURI",
+    "http://www.oyabe-seiki.co.jp/karakuri.html"
+   ],
+   [
+    "ピッキングマシン",
+    "http://www.oyabe-seiki.co.jp/appf/preview.html"
+   ],
+   [
+    "RECRUIT",
+    "http://www.oyabe-seiki.co.jp/recruit.html"
+   ],
+   [
+    "お問合せ",
+    "http://www.oyabe-seiki.co.jp/contact.html"
+   ],
+   [
+    "フォーム",
+    "https://forms.gle/Xf127z3k5JmsqLzr9"
+   ],
+   [
+    "→リクナビはこちらから",
+    "https://job.rikunabi.com/2022/company/r406312085/"
+   ],
+   [
+    "マイナビ 2026",
+    "https://job.mynavi.jp/26/pc/search/corp101888/outline.html"
+   ],
+   [
+    "マイナビ 2027",
+    "https://job.mynavi.jp/27/pc/search/corp101888/outline.html"
+   ],
+   [
+    "マイナビ",
+    "https://job.mynavi.jp/25/pc/search/corp101888/outline.html"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "株式会社 小矢部精機　～無から有への創造～",
+  "site_url": "http://www.oyabe-seiki.co.jp",
+  "site_checked": "2026-12-27"
  },
  "ホクモウ株式会社": {
   "employees": 303,
@@ -8760,7 +9756,7 @@
   "site_foreign_words": [],
   "site_title": "ホクモウ株式会社｜定置網のリーディングカンパニー",
   "site_url": "https://www.hokumo.net/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "特定非営利活動法人 ハートランド福井": {
   "employees": 90,
@@ -8772,7 +9768,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社共立メンテナンス": {
   "employees": 5580,
@@ -9154,6 +10150,10 @@
     "https://www.kyoritsugroup.co.jp/kyomo/list/detail.html"
    ],
    [
+    "汎用DB",
+    "https://www.kyoritsugroup.co.jp/kyomo/list/tabid356.html"
+   ],
+   [
     "カスタマーハラスメントに対する基本方針",
     "https://www.kyoritsugroup.co.jp/customer-harassment/"
    ],
@@ -9506,6 +10506,10 @@
     "https://www.kyoritsugroup.co.jp/en/cookiepolicy/"
    ],
    [
+    "メンテナンス",
+    "https://www.kyoritsugroup.co.jp/maintenance/"
+   ],
+   [
     "マルチステークホルダー方針",
     "https://www.kyoritsugroup.co.jp/sustainability/policy/"
    ],
@@ -9546,6 +10550,10 @@
     "https://resort-yumeguri.bizpla.jp/job/"
    ],
    [
+    "応募者等カスタマーハラスメントの義務化に関して",
+    "https://www.kyoritsugroup.co.jp/Portals/0/images/recruit/customer-harassment.pdf"
+   ],
+   [
     "食トップ",
     "https://www.kyoritsugroup.co.jp/sustainability/social/food/"
    ],
@@ -9568,20 +10576,12 @@
    [
     "News",
     "https://www.kyoritsugroup.co.jp/en/news/"
-   ],
-   [
-    "Multi-Stakeholder Policy",
-    "https://www.kyoritsugroup.co.jp/en/sustainability/multistakeholder/"
-   ],
-   [
-    "Learn More About Hiring new graduates",
-    "https://job.kyoritsugroup.co.jp/newgraduate/?utm_source=www.kyoritsugroup.co.jp&amp;utm_medium=referral&amp;utm_campaign=en"
    ]
   ],
   "site_foreign_words": [],
   "site_title": "共立メンテナンス｜よい朝のために。KYORITSU HOTELS & DORMITORIES",
   "site_url": "https://www.kyoritsugroup.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "楽天トータルソリューションズ株式会社": {
   "employees": 956,
@@ -9729,6 +10729,10 @@
    [
     "【入社後のキャリアパス】",
     "https://total-solutions.rakuten.co.jp/careers/r-crew/"
+   ],
+   [
+    "R CREW新卒採用に応募する",
+    "https://mypage.3030.i-webs.jp/rcrew-2028/applicant/login/baitai-entry/entrycd/SHP"
    ],
    [
     "北海道",
@@ -9928,7 +10932,7 @@
   ],
   "site_title": "楽天トータルソリューションズ株式会社",
   "site_url": "https://total-solutions.rakuten.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "北陸電気工事 株式会社": {
   "employees": 1323,
@@ -10125,7 +11129,7 @@
   "site_foreign_words": [],
   "site_title": "北陸電気工事株式会社　～まるごとあんしん北陸電工～",
   "site_url": "https://www.rikudenko.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "太平ビルサービス 株式会社 富山支店": {
   "employees": 24171,
@@ -10137,7 +11141,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 斉藤製作所": {
   "employees": 36,
@@ -10258,7 +11262,7 @@
   "site_foreign_words": [],
   "site_title": "プラスチック成形・容器、精密工業製品『株式会社斉藤製作所』",
   "site_url": "https://www.saito-inc.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 渡辺鉄工": {
   "employees": 63,
@@ -10319,7 +11323,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社 渡辺鉄工｜プラント機器の製造・設備の新規改修・メンテナンス",
   "site_url": "https://www.watanabetekkou.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "エムアールティ 株式会社": {
   "employees": 93,
@@ -10464,12 +11468,12 @@
   "site_foreign_words": [],
   "site_title": "メタルソー｜エムアールティ株式会社 – メタルソー・フライス・カッター（超硬・ハイス）の製造メーカー",
   "site_url": "https://mrt-metalsaw.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "西村運輸 株式会社": {
   "employees": 40,
   "founded": "1970",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 笹倉製作所": {
   "employees": 36,
@@ -10516,12 +11520,12 @@
   "site_foreign_words": [],
   "site_title": "株式会社笹倉製作所 | 富山県の株式会社笹倉製作所は、金属研削・金属研磨を中心に、精密な機械加工を行う機械部品加工会社です。",
   "site_url": "https://www.sasakura-ss.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 功連会 南富山中川病院": {
   "employees": 110,
   "founded": "1969",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "社会福祉法人 富山城南会": {
   "employees": 673,
@@ -10533,7 +11537,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 北陸シー・アイ・シー研究所": {
   "employees": 81,
@@ -10541,18 +11545,18 @@
   "hw_checked": "2026-11-26",
   "website": "http://www.hokuriku-cic.com/",
   "website_source": "hellowork",
-  "site_ok": true,
+  "site_ok": false,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "株式会社北陸シー・アイ・シー研究所 公式ホームページ - トップページ",
-  "site_url": "https://www.hokuriku-cic.com/",
-  "site_checked": "2026-11-26"
+  "site_title": "",
+  "site_url": "",
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 和合福祉会": {
   "employees": 95,
   "founded": "1990",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "社会福祉法人 アルペン会": {
   "employees": 255,
@@ -10641,7 +11645,7 @@
   "site_foreign_words": [],
   "site_title": "社会福祉法人 アルペン会 | 特別養護老人ホーム・ ケアハウス・在宅介護（デイサービス・ホームヘルプなど）",
   "site_url": "https://www.alpen.or.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "旭産業 株式会社": {
   "employees": 140,
@@ -10715,20 +11719,12 @@
     "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&amp;action=kyujinhyoBtn&amp;kJNo=1601022765761&amp;kJKbn=1&amp;iNFTeikyoRiyoDtiID=&amp;kSNo="
    ],
    [
-    "■品質管理職",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&amp;action=kyujinhyoBtn&amp;kJNo=1601019943061&amp;kJKbn=1&amp;iNFTeikyoRiyoDtiID=&amp;kSNo="
-   ],
-   [
-    "「とやま健康企業宣言」銀（Step1）に認定されまし...",
-    "https://asahi-sangyou.jp/?news=20260806"
-   ],
-   [
-    "高校生・高専生ものづくり応援フェス2026協賛",
-    "https://asahi-sangyou.jp/?news=20261005"
-   ],
-   [
     "「富山県奨学金返還助成制度」企業登録のお知らせ",
     "https://asahi-sangyou.jp/?news=%e3%80%8c%e5%af%8c%e5%b1%b1%e7%9c%8c%e5%a5%a8%e5%ad%a6%e9%87%91%e8%bf%94%e9%82%84%e5%8a%a9%e6%88%90%e5%88%b6%e5%ba%a6%e3%80%8d%e4%bc%81%e6%a5%ad%e7%99%bb%e9%8c%b2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89"
+   ],
+   [
+    "中途採用情報",
+    "https://asahi-sangyou.jp/?news=career"
    ],
    [
     "30代・40代・50代のための合同企業説明会",
@@ -10739,12 +11735,16 @@
     "https://asahi-sangyou.jp/?news_category=news-noncategory"
    ],
    [
-    "中途採用情報",
-    "https://asahi-sangyou.jp/?news=career"
+    "高校生・高専生ものづくり応援フェス2026協賛",
+    "https://asahi-sangyou.jp/?news=20261005"
    ],
    [
     "サステナビリティ",
     "https://asahi-sangyou.jp/?news_category=news-sdgs"
+   ],
+   [
+    "「とやま健康企業宣言」銀（Step1）に認定されました",
+    "https://asahi-sangyou.jp/?news=20260806"
    ],
    [
     "富山労働局「中高年世代活躍応援プロジェクト」参加",
@@ -10826,7 +11826,7 @@
   "site_foreign_words": [],
   "site_title": "旭産業株式会社 – オンリーワンのプレス加工技術で世界のものづくりに貢献",
   "site_url": "https://asahi-sangyou.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 アルシス": {
   "employees": 19,
@@ -10838,7 +11838,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 クラフト": {
   "employees": 9,
@@ -10852,19 +11852,136 @@
   "site_foreign_words": [],
   "site_title": "クラフト［CRAFT］｜富山｜中古車販売・新車販売・車検・整備・板金塗装・ドレスアップ・保険",
   "site_url": "https://www.craft2004.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 神通福祉会": {
   "employees": 114,
   "founded": "2003",
   "website": "http://asunaronosato.jp",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "http://asunaronosato.jp/?tid=100471",
+  "links": [
+   [
+    "HOME",
+    "http://asunaronosato.jp/"
+   ],
+   [
+    "お知らせ",
+    "http://asunaronosato.jp/?tid=100002"
+   ],
+   [
+    "サービス",
+    "http://asunaronosato.jp/?tid=100472"
+   ],
+   [
+    "施設の紹介",
+    "http://asunaronosato.jp/?tid=100004"
+   ],
+   [
+    "行事案内",
+    "http://asunaronosato.jp/?tid=100005"
+   ],
+   [
+    "施設案内",
+    "http://asunaronosato.jp/?tid=100474"
+   ],
+   [
+    "交通アクセス",
+    "http://asunaronosato.jp/?tid=100475"
+   ],
+   [
+    "076-433-8800",
+    "http://asunaronosato.jp/?tid=100463"
+   ],
+   [
+    "076-432-7800",
+    "http://asunaronosato.jp/?tid=100492"
+   ],
+   [
+    "よくあるご質問",
+    "http://asunaronosato.jp/?tid=100506"
+   ],
+   [
+    "あすなろの郷",
+    "https://www.instagram.com/asunaro.dayservice.official/"
+   ],
+   [
+    "あすなろハウス永楽",
+    "https://www.instagram.com/asunaro.house.eiraku_official/"
+   ],
+   [
+    "ご挨拶",
+    "http://asunaronosato.jp/?tid=100505"
+   ],
+   [
+    "情報公開",
+    "http://asunaronosato.jp/?tid=100587"
+   ],
+   [
+    "ショートステイあすなろの郷",
+    "http://asunaronosato.jp/?tid=100489"
+   ],
+   [
+    "デイサービスあすなろの郷",
+    "http://asunaronosato.jp/?tid=100499"
+   ],
+   [
+    "訪問介護ヘルパーステーション永楽",
+    "http://asunaronosato.jp/?tid=100514"
+   ],
+   [
+    "居宅介護支援事業所",
+    "http://asunaronosato.jp/?tid=100511"
+   ],
+   [
+    "地域包括支援センター",
+    "http://asunaronosato.jp/?tid=100510"
+   ],
+   [
+    "空き情報Vacancy",
+    "http://asunaronosato.jp/?tid=100470"
+   ],
+   [
+    "採用情報Adoption",
+    "http://asunaronosato.jp/?tid=100471"
+   ],
+   [
+    "採用情報",
+    "http://asunaronosato.jp/?tid=100487"
+   ],
+   [
+    "採用へのお問い合わせ",
+    "http://asunaronosato.jp/?tid=100602"
+   ],
+   [
+    "お問い合わせContact",
+    "http://asunaronosato.jp/?tid=100476"
+   ],
+   [
+    "施設へのお問い合わせ",
+    "http://asunaronosato.jp/?tid=100601"
+   ],
+   [
+    "▼ 採用に関するご質問",
+    "http://asunaronosato.jp/?tid=100502"
+   ],
+   [
+    "スタッフ紹介",
+    "http://asunaronosato.jp/?tid=100007"
+   ],
+   [
+    "各種ご案内",
+    "http://asunaronosato.jp/?tid=100008"
+   ],
+   [
+    "サイトマップ",
+    "http://asunaronosato.jp/?tid=100027"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "特別養護老人ホーム あすなろの郷",
+  "site_url": "http://asunaronosato.jp",
+  "site_checked": "2026-12-27"
  },
  "有限会社 エーアン・ティ": {
   "employees": 20,
@@ -10929,7 +12046,7 @@
   "site_foreign_words": [],
   "site_title": "あすケア五福【公式サイト】サービス付き高齢者向け住宅（サ高住）[富山市五福]｜サービス案内",
   "site_url": "https://www.uscare.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ディライフ": {
   "employees": 130,
@@ -10941,17 +12058,17 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 立工業": {
   "employees": 9,
   "founded": "2013",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "三愛オブリ北陸 株式会社": {
   "employees": 75,
   "founded": "1957",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 ニヤクコーポレーション 中部支店 富山事業所": {
   "employees": 2808,
@@ -10963,7 +12080,7 @@
   "site_foreign_words": [],
   "site_title": "jNR[|[VO[v",
   "site_url": "https://www.niyac.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 親和会 富山西リハビリテーション病院": {
   "employees": 470,
@@ -11046,12 +12163,12 @@
   "site_foreign_words": [],
   "site_title": "富山西リハビリテーション病院",
   "site_url": "https://toyama-nishireha.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "第一建設 株式会社": {
   "employees": 6,
   "founded": "1950",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 丸栄製作所": {
   "employees": 136,
@@ -11109,6 +12226,10 @@
     "https://www.marueiss.co.jp/recruit_news/"
    ],
    [
+    "2026.12.01 オープンカンパニー 【2028年卒向け】1月開催！オープンカンパニーのご案内",
+    "https://www.marueiss.co.jp/recruit_news/%e3%80%902028%e5%b9%b4%e5%8d%92%e5%90%91%e3%81%91%e3%80%911%e6%9c%88%e9%96%8b%e5%82%ac%ef%bc%81%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%82%ab%e3%83%b3%e3%83%91%e3%83%8b%e3%83%bc%e3%81%ae%e3%81%94/"
+   ],
+   [
     "2026.11.02 オープンカンパニー 【2028年卒向け】11、12月開催！オープンカンパニーのご案内",
     "https://www.marueiss.co.jp/recruit_news/%e3%80%902028%e5%b9%b4%e5%8d%92%e5%90%91%e3%81%91%e3%80%9111%e3%80%8112%e6%9c%88%e9%96%8b%e5%82%ac%ef%bc%81%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%82%ab%e3%83%b3%e3%83%91%e3%83%8b%e3%83%bc%e3%81%ae/"
    ],
@@ -11119,10 +12240,6 @@
    [
     "2026.11.02 会社説明会 【新卒向け】12月開催 Web・対面説明会/工場見学のご案内",
     "https://www.marueiss.co.jp/recruit_news/%e3%80%90%e6%96%b0%e5%8d%92%e5%90%91%e3%81%91%e3%80%9112%e6%9c%88%e9%96%8b%e5%82%ac%e3%80%80web%e3%83%bb%e5%af%be%e9%9d%a2%e8%aa%ac%e6%98%8e%e4%bc%9a-%e5%b7%a5%e5%a0%b4%e8%a6%8b%e5%ad%a6%e3%81%ae/"
-   ],
-   [
-    "2026.10.05 会社説明会 【新卒向け】10、11月開催 Web・対面説明会/工場見学のご案内",
-    "https://www.marueiss.co.jp/recruit_news/%e3%80%90%e6%96%b0%e5%8d%92%e5%90%91%e3%81%91%e3%80%9110%e3%80%8111%e6%9c%88%e9%96%8b%e5%82%ac%e3%80%80web%e3%83%bb%e5%af%be%e9%9d%a2%e8%aa%ac%e6%98%8e%e4%bc%9a-%e5%b7%a5%e5%a0%b4%e8%a6%8b%e5%ad%a6/"
    ],
    [
     "マイナビ2028",
@@ -11145,6 +12262,10 @@
     "https://www.marueiss.co.jp/privacy/"
    ],
    [
+    "【新卒向け】10、11月開催 Web・対面説明会/工場見学のご案内",
+    "https://www.marueiss.co.jp/recruit_news/%e3%80%90%e6%96%b0%e5%8d%92%e5%90%91%e3%81%91%e3%80%9110%e3%80%8111%e6%9c%88%e9%96%8b%e5%82%ac%e3%80%80web%e3%83%bb%e5%af%be%e9%9d%a2%e8%aa%ac%e6%98%8e%e4%bc%9a-%e5%b7%a5%e5%a0%b4%e8%a6%8b%e5%ad%a6/"
+   ],
+   [
     "採用動画公開中！社員のリアルな声をお届けします",
     "https://www.marueiss.co.jp/recruit_news/%e6%8e%a1%e7%94%a8%e5%8b%95%e7%94%bb%e5%85%ac%e9%96%8b%e4%b8%ad%ef%bc%81%e7%a4%be%e5%93%a1%e3%81%ae%e3%83%aa%e3%82%a2%e3%83%ab%e3%81%aa%e5%a3%b0%e3%82%92%e3%81%8a%e5%b1%8a%e3%81%91%e3%81%97%e3%81%be/"
    ]
@@ -11152,7 +12273,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社 丸栄製作所 | 「面白く夢が持てる会社創造」",
   "site_url": "https://www.marueiss.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 ホクシン工業": {
   "employees": 17,
@@ -11191,31 +12312,23 @@
   "site_foreign_words": [],
   "site_title": "有限会社ホクシン工業 | アルミ スチール ステンレス 金属加工会社",
   "site_url": "https://hokushin-technology.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "酒井容器 株式会社": {
   "employees": 19,
   "founded": "1968",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 ホテルニューオータニ高岡": {
   "employees": 164,
   "founded": "1983",
   "website": "http://www.newotani-takaoka.co.jp",
   "site_ok": true,
-  "recruit_url": "https://www.newotani-takaoka.co.jp/company",
+  "recruit_url": "https://www.newotani-takaoka.co.jp/recruit/",
   "links": [
    [
-    "JP",
+    "TOP",
     "https://www.newotani-takaoka.co.jp/"
-   ],
-   [
-    "EN",
-    "https://www.newotani-takaoka.co.jp/en/"
-   ],
-   [
-    "ニューオータニクラブ 宿泊予約",
-    "https://www.newotani.co.jp/group/noc/"
    ],
    [
     "宿泊",
@@ -11226,24 +12339,40 @@
     "https://www.newotani-takaoka.co.jp/restaurant"
    ],
    [
-    "ウエディング 宴会",
+    "ウエディング",
     "https://www.newotani-takaoka.co.jp/wedding/"
+   ],
+   [
+    "宴会",
+    "https://www.newotani-takaoka.co.jp/banquet-hall"
    ],
    [
     "ショップ",
     "https://www.newotani-takaoka.co.jp/shop"
    ],
    [
-    "イベント 会社概要",
+    "イベント",
     "https://www.newotani-takaoka.co.jp/event"
+   ],
+   [
+    "会社概要",
+    "https://www.newotani-takaoka.co.jp/company/"
    ],
    [
     "アクセス",
     "https://www.newotani-takaoka.co.jp/access/"
    ],
    [
+    "EN",
+    "https://www.newotani-takaoka.co.jp/en/"
+   ],
+   [
+    "ニューオータニクラブ",
+    "https://www.newotani.co.jp/group/noc/"
+   ],
+   [
     "宿泊予約",
-    "https://d-reserve.jp/GSEA001F01300/GSEA001A01?hotelCode=0000002469&sumrm=1&lt001=0&lnum001=1"
+    "https://d-reserve.jp/GSEA001F01300/GSEA001A01?hotelCode=0000002469&amp;sumrm=1&amp;lt001=0&amp;lnum001=1"
    ],
    [
     "レストラン＆バー",
@@ -11254,24 +12383,12 @@
     "https://www.newotani-takaoka.co.jp/banquet-hall/"
    ],
    [
-    "ホテルニューオータニ高岡採用情報 Recruit 高岡で唯一のシティホテルで、 私たちと一緒に働きませんか？",
-    "https://www.newotani-takaoka.co.jp/recruit"
+    "− 採用情報",
+    "https://www.newotani-takaoka.co.jp/recruit/"
    ],
    [
-    "Banquet 宴会",
-    "https://www.newotani-takaoka.co.jp/banquet-hall"
-   ],
-   [
-    "Company会社概要/採用情報",
-    "https://www.newotani-takaoka.co.jp/company"
-   ],
-   [
-    "Accessアクセス",
-    "https://www.newotani-takaoka.co.jp/access"
-   ],
-   [
-    "− ニューオータニホテルズ − 宿泊予約 − レストラン予約",
-    "https://www.newotani.co.jp/"
+    "− お問い合わせ",
+    "https://www.newotani-takaoka.co.jp/contact/"
    ],
    [
     "− プライバシーポリシー",
@@ -11286,26 +12403,30 @@
     "https://www.newotani-takaoka.co.jp/faq/"
    ],
    [
-    "− お問い合わせ",
-    "https://www.newotani-takaoka.co.jp/contact/"
-   ],
-   [
     "− サイトマップ",
     "https://www.newotani-takaoka.co.jp/sitemap/"
    ],
    [
-    "− 採用情報",
-    "https://www.newotani-takaoka.co.jp/recruit/"
+    "宿泊予約",
+    "https://d-reserve.jp/GSEA001F01300/GSEA001A01?hotelCode=0000002469&sumrm=1&lt001=0&lnum001=1"
    ],
    [
     "2026新卒の皆さまへ",
     "https://www.newotani-takaoka.co.jp/recruit/to-all-2025-new-graduates"
+   ],
+   [
+    "キャリア求人",
+    "https://www.newotani-takaoka.co.jp/recruit"
+   ],
+   [
+    "− ニューオータニホテルズ",
+    "https://www.newotani.co.jp/"
    ]
   ],
   "site_foreign_words": [],
   "site_title": "ホテルニューオータニ高岡: The New Otani",
   "site_url": "https://www.newotani-takaoka.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "なかじま建設 有限会社": {
   "employees": 15,
@@ -11344,9 +12465,9 @@
    ]
   ],
   "site_foreign_words": [],
-  "site_title": "ホーム | なかじま建設",
+  "site_title": "なかじま建設",
   "site_url": "https://www.nakajimakensetu.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "KYODOU株式会社": {
   "employees": 260,
@@ -11379,7 +12500,7 @@
   "site_foreign_words": [],
   "site_title": "KYODOU - 無職・休職からの社会復帰支援に取り組んでいます -",
   "site_url": "https://kyodou.main.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人ひいらぎ会 『特別養護老人ホームすずらん』": {
   "employees": 90,
@@ -11393,7 +12514,7 @@
   "site_foreign_words": [],
   "site_title": "富山県射水市の社会福祉法人ひいらぎ会　特別養護老人ホームすずらん（公式ホームページ）",
   "site_url": "https://suzuran-imizu.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 喜寿会": {
   "employees": 118,
@@ -11401,13 +12522,62 @@
   "website": "http://kijukai.or.jp",
   "site_ok": true,
   "recruit_url": "https://kijukai.or.jp/pages/100/",
-  "links": [],
+  "links": [
+   [
+    "⇒腰痛予防プロジェクト",
+    "https://kijukai.or.jp/publics/index/69/"
+   ],
+   [
+    "もっと見る",
+    "https://kijukai.or.jp/pages/40/"
+   ],
+   [
+    "看護職員",
+    "https://kijukai.or.jp/pages/53/"
+   ],
+   [
+    "特養介護職員",
+    "https://kijukai.or.jp/pages/63/"
+   ],
+   [
+    "デイ介護職員",
+    "https://kijukai.or.jp/pages/108/"
+   ],
+   [
+    "介護支援専門員",
+    "https://kijukai.or.jp/pages/55/"
+   ],
+   [
+    "管理栄養士",
+    "https://kijukai.or.jp/pages/57/"
+   ],
+   [
+    "調理員",
+    "https://kijukai.or.jp/pages/58/"
+   ],
+   [
+    "各職種共通事項",
+    "https://kijukai.or.jp/pages/60/"
+   ],
+   [
+    "応募フォーム",
+    "https://kijukai.or.jp/pages/13/"
+   ],
+   [
+    "詳細はこちら",
+    "https://kijukai.or.jp/pages/1/"
+   ],
+   [
+    "ログイン画面へ",
+    "https://kijukai.or.jp/pages/60/login=true"
+   ]
+  ],
   "site_foreign_words": [
    "外国人"
   ],
   "site_title": "社会福祉法人喜寿会",
   "site_url": "https://kijukai.or.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団志貴野会 サンバリ-福岡病院": {
   "employees": 322,
@@ -11588,29 +12758,29 @@
   "site_foreign_words": [],
   "site_title": "サンバリー医療福祉グループ｜療養型病院・老人保健施設",
   "site_url": "https://www.sunvery-group.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 藤久": {
   "employees": 7,
   "founded": "2000",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "新湊うまいもん 株式会社": {
   "employees": 27,
   "founded": "2010",
   "website": "http://kittokito-ichiba.co.jp",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "新湊きっときと市場|新湊うまいもん株式会社",
+  "site_url": "http://kittokito-ichiba.co.jp",
+  "site_checked": "2026-12-27"
  },
  "株式会社 ケアサポートたなか": {
   "employees": 12,
   "founded": "2011",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 タカオカメガ": {
   "employees": 13,
@@ -11645,7 +12815,7 @@
   "site_foreign_words": [],
   "site_title": "富山県射水市｜研削材料・工作機械・機械工具・輸入機械｜治具製作・OEM加工｜株式会社タカオカメガ",
   "site_url": "https://www.takaokameg.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "大高建設株式会社": {
   "employees": 72,
@@ -11737,19 +12907,52 @@
   ],
   "site_title": "大高建設株式会社｜黒部川の防人",
   "site_url": "https://o-taka.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "廣川建設工業 株式会社": {
   "employees": 32,
   "founded": "1907",
   "website": "http://www.hirokawakk.co.jp",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "http://www.hirokawakk.co.jp/saiyo.html",
+  "links": [
+   [
+    "ホーム",
+    "http://www.hirokawakk.co.jp/index.html"
+   ],
+   [
+    "事業内容",
+    "http://www.hirokawakk.co.jp/business.html"
+   ],
+   [
+    "会社概要",
+    "http://www.hirokawakk.co.jp/company.html"
+   ],
+   [
+    "SDGsへの取組",
+    "http://www.hirokawakk.co.jp/sdgs.html"
+   ],
+   [
+    "リクルート",
+    "http://www.hirokawakk.co.jp/saiyo.html"
+   ],
+   [
+    "お問い合せ",
+    "http://www.hirokawakk.co.jp/mail/postmail.html"
+   ],
+   [
+    "新卒エントリーフォーム",
+    "http://www.hirokawakk.co.jp/mail/recmail.html"
+   ],
+   [
+    "プライバシーポリシー",
+    "http://www.hirokawakk.co.jp/privacy.html"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "廣川建設工業株式会社",
+  "site_url": "http://www.hirokawakk.co.jp",
+  "site_checked": "2026-12-27"
  },
  "株式会社 杉本工業所": {
   "employees": 30,
@@ -11804,12 +13007,12 @@
   "site_foreign_words": [],
   "site_title": "株式会社 杉本工業所",
   "site_url": "https://sugimoto-k.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "松倉建設 株式会社": {
   "employees": 15,
   "founded": "1967",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 桑山 富山工場": {
   "employees": 450,
@@ -11934,19 +13137,19 @@
   "site_foreign_words": [],
   "site_title": "株式会社桑山",
   "site_url": "https://www.kuwayama.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "魚津漁業協同組合": {
   "employees": 30,
   "founded": "1996",
   "website": "http://www.jf-uozu.or.jp/",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "JF魚津 jfuozu 魚津漁業協同組合 蜃気楼のみえる街魚津 しんきろう漁協",
+  "site_url": "http://www.jf-uozu.or.jp/",
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 海望福祉会(あんどの里)": {
   "employees": 174,
@@ -11987,7 +13190,7 @@
   "site_foreign_words": [],
   "site_title": "社会福祉法人 海望福祉会",
   "site_url": "https://www.kaiboufukushi.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 バンテクニカ": {
   "employees": 38,
@@ -11999,7 +13202,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社バンテクニカ | 工作機械製造と金属の板金加工をメインに機械の設計・加工まで",
   "site_url": "https://www.bantechnica.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 拓友": {
   "employees": 21,
@@ -12040,12 +13243,12 @@
   "site_foreign_words": [],
   "site_title": "株式会社拓友",
   "site_url": "https://takuyuu.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 東京ブレッド": {
   "employees": 57,
   "founded": "2015",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 ホクペレ": {
   "employees": 49,
@@ -12132,7 +13335,7 @@
   "site_foreign_words": [],
   "site_title": "プラスチック・リサイクルで再生原料へ【株式会社ホクペレ】",
   "site_url": "https://www.hokupere.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "中越鉄工 株式会社": {
   "employees": 78,
@@ -12144,7 +13347,7 @@
   "site_foreign_words": [],
   "site_title": "中越鉄工株式会社｜鉄構・建築・土木のプロフェッショナル【富山】",
   "site_url": "https://www.chutetsu.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 東洋電制製作所": {
   "employees": 343,
@@ -12191,19 +13394,19 @@
    ],
    [
     "会社概要",
-    "https://www.toyodensei.co.jp/outline"
+    "https://www.toyodensei.co.jp/outline-2"
    ],
    [
     "東洋電制について",
-    "https://www.toyodensei.co.jp/outline/about-2"
+    "https://www.toyodensei.co.jp/outline-2/about-2"
    ],
    [
     "沿革",
-    "https://www.toyodensei.co.jp/outline/history-2"
+    "https://www.toyodensei.co.jp/outline-2/history-2"
    ],
    [
     "各事業所案内",
-    "https://www.toyodensei.co.jp/outline/foundry-2"
+    "https://www.toyodensei.co.jp/outline-2/foundry-2"
    ],
    [
     "ニュースリリース",
@@ -12219,7 +13422,7 @@
    ],
    [
     "社員データ",
-    "https://www.toyodensei.co.jp/career-2/career%e7%a4%be%e5%93%a1%e3%83%87%e3%83%bc%e3%82%bf"
+    "https://www.toyodensei.co.jp/career-2/career%e7%a4%be%e5%93%a1%e3%83%87%e3%83%bc%e3%82%bf-7"
    ],
    [
     "フォトギャラリー",
@@ -12258,6 +13461,26 @@
     "https://www.toyodensei.co.jp/career-2/career%e7%a4%be%e5%93%a1%e3%83%87%e3%83%bc%e3%82%bf-2"
    ],
    [
+    "社員データ",
+    "https://www.toyodensei.co.jp/career-2/career%e7%a4%be%e5%93%a1%e3%83%87%e3%83%bc%e3%82%bf-3"
+   ],
+   [
+    "社員データ",
+    "https://www.toyodensei.co.jp/career-2/career%e7%a4%be%e5%93%a1%e3%83%87%e3%83%bc%e3%82%bf-4"
+   ],
+   [
+    "社員データ",
+    "https://www.toyodensei.co.jp/career-2/career%e7%a4%be%e5%93%a1%e3%83%87%e3%83%bc%e3%82%bf-5"
+   ],
+   [
+    "社員データ",
+    "https://www.toyodensei.co.jp/career-2/career%e7%a4%be%e5%93%a1%e3%83%87%e3%83%bc%e3%82%bf-5-2"
+   ],
+   [
+    "社員データ",
+    "https://www.toyodensei.co.jp/career-2/career%e7%a4%be%e5%93%a1%e3%83%87%e3%83%bc%e3%82%bf-6"
+   ],
+   [
     "Viet Nam",
     "https://www.toyodensei.co.jp/viet-nam"
    ],
@@ -12269,19 +13492,19 @@
   "site_foreign_words": [],
   "site_title": "(株）東洋電制製作所｜制御盤　一貫生産｜FA制御から　大量生産まで　完全対応",
   "site_url": "https://www.toyodensei.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 大江鐵工": {
   "employees": 48,
   "founded": "1953",
   "website": "http://www.ohe-iw.co.jp",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
   "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_url": "http://www.ohe-iw.co.jp",
+  "site_checked": "2026-12-27"
  },
  "中野合金 株式会社": {
   "employees": 39,
@@ -12293,7 +13516,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ビクトル": {
   "employees": 6,
@@ -12305,7 +13528,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社ビクトル｜省エネ対策専門企業｜富山市",
   "site_url": "https://www.victoll.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 ハセ川自動車": {
   "employees": 90,
@@ -12319,7 +13542,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 金山産業": {
   "employees": 37,
@@ -12357,6 +13580,10 @@
     "https://www.kanayama-s.co.jp/contact.php"
    ],
    [
+    "Airワーク から応募する",
+    "https://arwrk.net/recruit/p8zapu331zxqqbj"
+   ],
+   [
     "解体工事",
     "https://www.kanayama-s.co.jp/dismantling.php"
    ],
@@ -12376,7 +13603,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社金山産業",
   "site_url": "https://www.kanayama-s.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "日清医療食品株式会社 近畿支店北陸営業所": {
   "employees": 50292,
@@ -12460,6 +13687,10 @@
    [
     "食事を楽しんでいただくために",
     "https://www.nifs.co.jp/our-thoughts/enjoyment/"
+   ],
+   [
+    "お客様のニーズに合わせて",
+    "https://www.nifs.co.jp/our-thoughts/services/"
    ],
    [
     "Voice事例紹介",
@@ -12570,10 +13801,6 @@
     "https://nifs-job.net/jobfind-pc/area/All"
    ],
    [
-    "お問合わせ",
-    "https://www.nifs.co.jp/contact/"
-   ],
-   [
     "衛生管理",
     "https://www.nifs.co.jp/our-thoughts/sanitation/"
    ],
@@ -12590,12 +13817,8 @@
     "https://www.nifs.co.jp/our-thoughts/enjoyment/moose-food/"
    ],
    [
-    "やわら御膳",
-    "https://www.nifs.co.jp/our-thoughts/enjoyment/yawara/"
-   ],
-   [
-    "外食産業とのコラボ",
-    "https://www.nifs.co.jp/our-thoughts/enjoyment/special-sunday/"
+    "イベント食",
+    "https://www.nifs.co.jp/our-thoughts/enjoyment/eventmeal/"
    ],
    [
     "専門職",
@@ -12610,20 +13833,16 @@
     "https://www.nifs.co.jp/human-resource-development/central-kitchen/"
    ],
    [
-    "人材育成",
-    "https://www.nifs.co.jp/our-thoughts/rearing/"
+    "シン・食事サービス",
+    "https://www.nifs.co.jp/sin"
    ],
    [
-    "研修教育",
-    "https://www.nifs.co.jp/our-thoughts/rearing/training/"
+    "医食のチカラ",
+    "https://www.nifs.co.jp/ishoku"
    ],
    [
-    "キャリアステップ",
-    "https://www.nifs.co.jp/our-thoughts/rearing/career-steps/"
-   ],
-   [
-    "一心館",
-    "https://www.nifs.co.jp/our-thoughts/rearing/original-program/"
+    "モバイルプラス",
+    "https://www.nifs.co.jp/our-thoughts/services/mobile-plus"
    ],
    [
     "福祉施設へのサービス一覧",
@@ -12648,6 +13867,10 @@
    [
     "新卒採用 セントラルキッチン職（管理栄養士・栄養士・調理師・調理補助）",
     "https://nifs.stg.commude.biz/central_kitchen/"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.nifs.co.jp/contact/"
    ],
    [
     "私たちの理念",
@@ -12754,20 +13977,20 @@
     "https://nifs.snar.jp/jobboard/detail.aspx?id=1nwJRo70u_MEWTShPuztLg"
    ],
    [
+    "2026/12/08 仕事紹介動画がYouTubeにアップされました！【シゴロク】",
+    "https://www.nifs.co.jp/career/senmon/news/844/"
+   ],
+   [
+    "2026/12/01 治療食等献立・調理技術コンテストで受賞！名古屋支店チームが挑戦",
+    "https://www.nifs.co.jp/career/senmon/news/831/"
+   ],
+   [
     "2026/07/06 授業で使えるキャリア教育教材「おしごと年鑑2026」に協賛",
     "https://www.nifs.co.jp/career/senmon/news/808/"
    ],
    [
     "2026/06/25 【2026年6月】龍谷大学 × 日清医療食品 管理栄養士の育成に向けた産学連携",
     "https://www.nifs.co.jp/career/senmon/news/803/"
-   ],
-   [
-    "2026/03/24 2028年春以降卒業者対象！エントリー開始いたしました♪",
-    "https://www.nifs.co.jp/career/senmon/news/750/"
-   ],
-   [
-    "2026/02/27 管理栄養士養成課程の教科書『給食経営管理論』に 当社の動画が採用",
-    "https://www.nifs.co.jp/career/senmon/news/745/"
    ],
    [
     "ViewMore",
@@ -12969,19 +14192,228 @@
   "site_foreign_words": [],
   "site_title": "日清医療食品株式会社 | 病院給食を委託するなら　食事提供業務【病院・特養・老健・保育所・医院・福祉向け給食受託】",
   "site_url": "https://www.nifs.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社EVERYFOOD 関西北陸支社 北陸グループ": {
   "employees": 9200,
   "founded": "1967",
   "website": "http://www.NGF-penguin.co.jp",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "https://everygroup.co.jp/ef/recruit/",
+  "links": [
+   [
+    "事業を知る",
+    "https://everygroup.co.jp/ef/recruit/business/"
+   ],
+   [
+    "3分でわかるEVERYFOOD",
+    "https://everygroup.co.jp/ef/recruit/about/"
+   ],
+   [
+    "栄養士を知る",
+    "https://everygroup.co.jp/ef/recruit/job/nutritionist/"
+   ],
+   [
+    "調理師を知る",
+    "https://everygroup.co.jp/ef/recruit/job/cook/"
+   ],
+   [
+    "栄養士インタビュー",
+    "https://everygroup.co.jp/ef/recruit/interview-job/nutritionist/"
+   ],
+   [
+    "調理師インタビュー",
+    "https://everygroup.co.jp/ef/recruit/interview-job/cook/"
+   ],
+   [
+    "座談会",
+    "https://everygroup.co.jp/ef/recruit/crosstalk/"
+   ],
+   [
+    "特別ブログ",
+    "https://everygroup.co.jp/ef/recruit/blog/"
+   ],
+   [
+    "キャリア",
+    "https://everygroup.co.jp/ef/recruit/recruitment/career/"
+   ],
+   [
+    "研修・教育制度",
+    "https://everygroup.co.jp/ef/recruit/recruitment/training/"
+   ],
+   [
+    "福利厚生",
+    "https://everygroup.co.jp/ef/recruit/recruitment/welfare/"
+   ],
+   [
+    "採用メッセージ",
+    "https://everygroup.co.jp/ef/recruit/recruitment/message/"
+   ],
+   [
+    "募集要項",
+    "https://everygroup.co.jp/ef/recruit/recruitment/application/"
+   ],
+   [
+    "よくある質問",
+    "https://everygroup.co.jp/ef/recruit/recruitment/faq/"
+   ],
+   [
+    "コーポレートサイト",
+    "https://everygroup.co.jp/ef/"
+   ],
+   [
+    "公式アカウントで 情報を発信中！",
+    "https://www.instagram.com/everyfood_official/"
+   ],
+   [
+    "個人情報保護方針",
+    "https://everygroup.co.jp/ef/privacy-policy/"
+   ],
+   [
+    "ソーシャルメディアポリシー",
+    "https://everygroup.co.jp/ef/socialmedia-policy/"
+   ],
+   [
+    "Job 仕事を知る",
+    "https://everygroup.co.jp/ef/recruit/job/"
+   ],
+   [
+    "Interview インタビュー",
+    "https://everygroup.co.jp/ef/recruit/interview/"
+   ],
+   [
+    "Recruit 採用について",
+    "https://everygroup.co.jp/ef/recruit/recruitment/"
+   ],
+   [
+    "新卒ENTRY",
+    "https://job.mynavi.jp/28/pc/search/corp235709/outline.html?from=every-shinsotsu"
+   ],
+   [
+    "中途ENTRY",
+    "https://everygroup-job.net?from=every-chuto"
+   ],
+   [
+    "調理師 2023年入社 Mさん 店舗経営を経験した私の「サラリーマン調理師」という働き方",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-2374/"
+   ],
+   [
+    "栄養士 2026年入社 Nさん 実習で憧れた笑顔の輪に今は私もいる",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-2328/"
+   ],
+   [
+    "栄養士 2026年入社 Hさん 利用者さんの笑顔は丁寧な確認の先にあった",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-2317/"
+   ],
+   [
+    "調理師 2011年入社 Mさん 料理人としての経験を活かし、家庭との両立を実現",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-2309/"
+   ],
+   [
+    "調理師 2016年入社 Sさん 全員で回す現場をコツコツと。社内のつながりが店長の支えに",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-2230/"
+   ],
+   [
+    "調理師 2026年入社 Yさん カウンター越しの「おいしそう！」が明日の力に",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-2217/"
+   ],
+   [
+    "調理師 2025年入社 Kさん この職場だから「上京してよかった」と思える",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1980/"
+   ],
+   [
+    "調理師 2020年入社 Hさん 子どものお迎えに間に合う—飲食店の頃は想像もしなかった働き方",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1973/"
+   ],
+   [
+    "調理師 2025年入社 Iさん 患者さんが口にするその瞬間を想像して作る—盛り付けも、味付けも、一切手を抜きたくない",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1836/"
+   ],
+   [
+    "調理師 2025年入社 Sさん 料理で人を笑顔にしたい—中学生の頃の夢を、社員食堂のカウンターで叶えている",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1828/"
+   ],
+   [
+    "work/project 2026.12.16 専門調理師とは？調理師が「次の一歩」に選ぶステップアップ資格",
+    "https://everygroup.co.jp/ef/recruit/post-2263/"
+   ],
+   [
+    "notice 2026.12.07 D&I AWARD 2026における『ベストワークプレイス』認定についてのお知らせ",
+    "https://everygroup.co.jp/ef/recruit/post-2341/"
+   ],
+   [
+    "notice 2026.11.25 PRIDE指標２０２６における『ゴールド』受賞についてのお知らせ",
+    "https://everygroup.co.jp/ef/recruit/post-2300/"
+   ],
+   [
+    "notice 2026.11.17 名古屋オルクス「EVERYFOOD冠試合」を開催しました",
+    "https://everygroup.co.jp/ef/recruit/post-2251/"
+   ],
+   [
+    "パートアルバイトはこちら",
+    "https://everygroup-job.net/jobfind-pc/?from=every-part"
+   ],
+   [
+    "採用活動におけるハラスメント防止方針",
+    "https://everygroup.co.jp/ef/recruit/anti-harassment-policy///"
+   ],
+   [
+    "個人情報保護方針",
+    "https://everygroup.co.jp/ef/recruit/privacy-policy/"
+   ],
+   [
+    "ソーシャルメディアポリシー",
+    "https://everygroup.co.jp/ef/recruit/socialmedia-policy/"
+   ],
+   [
+    "トップ",
+    "https://everygroup.co.jp/ef/recruit/"
+   ],
+   [
+    "個人情報保護方針",
+    "https://everygroup.co.jp/ef/recruit/job/privacy-policy/"
+   ],
+   [
+    "ソーシャルメディアポリシー",
+    "https://everygroup.co.jp/ef/recruit/job/socialmedia-policy/"
+   ],
+   [
+    "栄養士 2025年入社 Sさん 管理栄養士が自分に向いているかわからなかった。でも今、初めての行事食にワクワクしている",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1766/"
+   ],
+   [
+    "栄養士 2025年入社 Hさん 最初の配属先は、自分には合わなかった。でも「異動」という選択肢が、私を救ってくれた",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1577/"
+   ],
+   [
+    "栄養士 2024年入社 Iさん 「社会人、やっていけるのかな」不安だらけだった私が、後輩を支えられるようになるまで",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1533/"
+   ],
+   [
+    "栄養士 2025年入社 Mさん 友達の付き添いで参加した説明会が、私の転機になった",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1532/"
+   ],
+   [
+    "栄養士 2025年入社 Tさん 就活の軸が見つからなかった私。でも今は確信している「この仕事を選んで良かった」",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1424/"
+   ],
+   [
+    "栄養士 2025年入社 Tさん 料理が好きだから、ここを選んだ。200食を担う1年目栄養士の話",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1385/"
+   ],
+   [
+    "栄養士 2025年入社 Fさん 先輩の言葉に支えられた1年目栄養士の成長",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1343/"
+   ],
+   [
+    "栄養士 2022年入社 Fさん 「失敗するたびに知識が増えていく」現場でしか学べないことがある、入社4年目店長の成長記",
+    "https://everygroup.co.jp/ef/recruit/interview/interview-1047/"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "株式会社EVERYFOOD",
+  "site_url": "http://www.NGF-penguin.co.jp",
+  "site_checked": "2026-12-27"
  },
  "株式会社 アントール": {
   "employees": 111,
@@ -12998,7 +14430,7 @@
   "site_foreign_words": [],
   "site_title": "石川県・富山県の注文住宅なら住宅・ハウスメーカーの株式会社アントール",
   "site_url": "https://www.antol.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 アース": {
   "employees": 550,
@@ -13090,17 +14522,17 @@
   ],
   "site_title": "株式会社アース｜石川県｜北陸最大級フランチャイジー",
   "site_url": "https://www.aasg.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 七徳会": {
   "employees": 251,
   "founded": "1985",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 Zima": {
   "employees": 5,
   "founded": "2008",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "太閤産業 株式会社": {
   "employees": 38,
@@ -13112,7 +14544,7 @@
   "site_foreign_words": [],
   "site_title": "水と空気の快適空間を創造する太閤産業株式会社",
   "site_url": "https://taikoukk.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "有限会社 日の出屋クリーニング": {
   "employees": 30,
@@ -13124,7 +14556,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社MOVEON精機": {
   "employees": 68,
@@ -13193,12 +14625,12 @@
   "site_foreign_words": [],
   "site_title": "松村精型｜アルミ鋳造技術のグローバルカンパニー",
   "site_url": "https://www.matsump.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人周山会 老人保健施設なごみ苑": {
   "employees": 240,
   "founded": "1988",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "公益社団法人ONE ASIA": {
   "employees": 10,
@@ -13301,7 +14733,7 @@
   ],
   "site_title": "富山市の特定監理団体 公益社団法人ONEASIA 外国人労働者の法定講習,技能実習生受入",
   "site_url": "https://www.oneasia-japan.org/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "救急薬品工業株式会社": {
   "employees": 277,
@@ -13313,7 +14745,7 @@
   "site_foreign_words": [],
   "site_title": "救急薬品工業株式会社",
   "site_url": "https://www.qqp.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 クア・ソリューション": {
   "employees": 52,
@@ -13321,76 +14753,11 @@
   "website": "http://www.quasolution.jp/",
   "site_ok": true,
   "recruit_url": "https://en-gage.net/quasolution/",
-  "links": [
-   [
-    "https://quasolution.jp",
-    "https://quasolution.jp"
-   ],
-   [
-    "法人営業（富山本社） 月給 280,000円～ 富山県富山市 08:30～17:30 最終更新日：2026/10/15",
-    "https://en-gage.net/quasolution/work_582007/?via_recruit_page=1"
-   ],
-   [
-    "製缶工 月給 250,000円～ 兵庫県南あわじ市 08:30～17:30 最終更新日：2026/9/15",
-    "https://en-gage.net/quasolution/work_18196254/?via_recruit_page=1"
-   ],
-   [
-    "工事管理者 月給 280,000円～ 群馬県太田市 08:30～17:30 最終更新日：2026/9/15",
-    "https://en-gage.net/quasolution/work_12520696/?via_recruit_page=1"
-   ],
-   [
-    "工事管理者 月給 280,000円～ 富山県富山市 08:30～17:30 最終更新日：2026/9/15",
-    "https://en-gage.net/quasolution/work_8635005/?via_recruit_page=1"
-   ],
-   [
-    "製缶工 月給 250,000円～ 富山県富山市 08:30～17:30 最終更新日：2026/9/15",
-    "https://en-gage.net/quasolution/work_1870492/?via_recruit_page=1"
-   ],
-   [
-    "法人営業（豊橋） 月給 280,000円～ 愛知県豊橋市 08:30～17:30 最終更新日：2025/4/22",
-    "https://en-gage.net/quasolution/work_2927525/?via_recruit_page=1"
-   ],
-   [
-    "法人営業（大阪オフィス） 月給 280,000円～ 大阪府大阪市 08:30～17:30 最終更新日：2025/4/22",
-    "https://en-gage.net/quasolution/work_1205253/?via_recruit_page=1"
-   ],
-   [
-    "https://en-gage.net/",
-    "https://en-gage.net/"
-   ],
-   [
-    "株式会社クア・ソリューションの採用・求人",
-    "https://en-gage.net/quasolution/"
-   ],
-   [
-    "応募する",
-    "https://en-gage.net/user/apply/confirm/?work_id=582007&amp;aroute=1601&amp;foreign_flg=0"
-   ],
-   [
-    "会社について詳しく見る",
-    "https://en-gage.net/quasolution/?via_work_page=582007"
-   ],
-   [
-    "応募する",
-    "https://en-gage.net/user/apply/confirm/?work_id=18196254&amp;aroute=1601&amp;foreign_flg=0"
-   ],
-   [
-    "会社について詳しく見る",
-    "https://en-gage.net/quasolution/?via_work_page=18196254"
-   ],
-   [
-    "応募する",
-    "https://en-gage.net/user/apply/confirm/?work_id=12520696&amp;aroute=1601&amp;foreign_flg=0"
-   ],
-   [
-    "会社について詳しく見る",
-    "https://en-gage.net/quasolution/?via_work_page=12520696"
-   ]
-  ],
+  "links": [],
   "site_foreign_words": [],
   "site_title": "中古タンク販売　クア・ソリューション",
   "site_url": "https://www.quasolution.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 創和シーリング": {
   "employees": 17,
@@ -13439,36 +14806,65 @@
   ],
   "site_title": "株式会社創和シーリング",
   "site_url": "https://www.souwa-seal.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "アイディック株式会社": {
   "employees": 339,
   "founded": "1989",
   "website": "http://www.aidic.co.jp",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "https://www.aidic.co.jp/recruit.html",
+  "links": [
+   [
+    "gbv",
+    "https://www.aidic.co.jp/index.html"
+   ],
+   [
+    "ЊTv",
+    "https://www.aidic.co.jp/info.html"
+   ],
+   [
+    "rWlX",
+    "https://www.aidic.co.jp/business.html"
+   ],
+   [
+    "T[rX",
+    "https://www.aidic.co.jp/service.html"
+   ],
+   [
+    "r̗p",
+    "https://www.aidic.co.jp/recruit02.html"
+   ],
+   [
+    "p[gEAoCg",
+    "https://www.aidic.co.jp/recruit03.html"
+   ],
+   [
+    "V̗p",
+    "https://www.aidic.co.jp/recruit.html"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "ACfBbN",
+  "site_url": "https://www.aidic.co.jp",
+  "site_checked": "2026-12-27"
  },
  "福岡観光開発株式会社(花尾カントリークラブ)": {
   "employees": 40,
   "founded": "1977",
   "website": "http://www.hanao.co.jp/",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "花尾カントリークラブ",
+  "site_url": "http://www.hanao.co.jp/",
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 親和会 サービス付き高齢者向け住宅ラ・サンテ富 山西": {
   "employees": 470,
   "founded": "1992",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "富瀋国際事業協同組合": {
   "employees": 17,
@@ -13538,12 +14934,12 @@
   ],
   "site_title": "",
   "site_url": "https://www.tomishin.org/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 米澤製材所": {
   "employees": 19,
   "founded": "1985",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 三和製玉": {
   "employees": 78,
@@ -13555,7 +14951,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 宝来": {
   "employees": 98,
@@ -13567,7 +14963,7 @@
   "site_foreign_words": [],
   "site_title": "富山市で弁当、オードブル、仕出しの宅配なら宝来",
   "site_url": "https://www.h-rai.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "富山総合ビルセンター 株式会社": {
   "employees": 450,
@@ -13579,19 +14975,148 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "ナチ精工 株式会社": {
   "employees": 106,
   "founded": "1959",
   "website": "http://www.nachi-fujikoshi.co.jp/grp/nachi-seiko/",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "https://www.nachi-fujikoshi.co.jp/recruit.html",
+  "links": [
+   [
+    "languageEN",
+    "https://www.nachi-fujikoshi.co.jp/eng/"
+   ],
+   [
+    "企業情報",
+    "https://www.nachi-fujikoshi.co.jp/company/company.html"
+   ],
+   [
+    "NACHIトップページ",
+    "https://www.nachi-fujikoshi.co.jp/"
+   ],
+   [
+    "採用Top",
+    "https://www.nachi-fujikoshi.co.jp/recruit.html"
+   ],
+   [
+    "4事業紹介",
+    "https://www.nachi-fujikoshi.co.jp/recruit/business.html"
+   ],
+   [
+    "先輩社員紹介 トップ",
+    "https://www.nachi-fujikoshi.co.jp/recruit/voice.html"
+   ],
+   [
+    "機械工具事業",
+    "https://www.nachi-fujikoshi.co.jp/recruit/main1.html"
+   ],
+   [
+    "マテリアル事業",
+    "https://www.nachi-fujikoshi.co.jp/recruit/main2.html"
+   ],
+   [
+    "機能部品事業",
+    "https://www.nachi-fujikoshi.co.jp/recruit/main3.html"
+   ],
+   [
+    "営業職",
+    "https://www.nachi-fujikoshi.co.jp/recruit/main4.html"
+   ],
+   [
+    "事務職",
+    "https://www.nachi-fujikoshi.co.jp/recruit/main5.html"
+   ],
+   [
+    "新卒採用 トップ",
+    "https://www.nachi-fujikoshi.co.jp/recruit/newcomer.html"
+   ],
+   [
+    "募集要項・採用",
+    "https://www.nachi-fujikoshi.co.jp/recruit/newcomer/newcomer.html"
+   ],
+   [
+    "採用フロー",
+    "https://www.nachi-fujikoshi.co.jp/recruit/newcomer/flow01.html"
+   ],
+   [
+    "待遇と勤務",
+    "https://www.nachi-fujikoshi.co.jp/recruit/newcomer/benefits.html"
+   ],
+   [
+    "入社後3年の流れ",
+    "https://www.nachi-fujikoshi.co.jp/recruit/newcomer/re_iku.html"
+   ],
+   [
+    "キャリア採用",
+    "https://www.nachi-fujikoshi.co.jp/recruit/career.html"
+   ],
+   [
+    "人材育成 トップ",
+    "https://www.nachi-fujikoshi.co.jp/recruit/training.html"
+   ],
+   [
+    "研修プログラム・自己啓発支援",
+    "https://www.nachi-fujikoshi.co.jp/recruit/re_ken.html"
+   ],
+   [
+    "海外語学留学",
+    "https://www.nachi-fujikoshi.co.jp/recruit/study_abroad.html"
+   ],
+   [
+    "エントリーはこちら -->",
+    "https://nachi-fujikoshi-recruit.snar.jp/index.aspx"
+   ],
+   [
+    "お見積はこちら",
+    "https://www.nachi-fujikoshi.co.jp/estimate/"
+   ],
+   [
+    "相談窓口",
+    "https://www.nachi-fujikoshi.co.jp/inquiry/"
+   ],
+   [
+    "お知らせ",
+    "https://www.nachi-fujikoshi.co.jp/hoge.pdf"
+   ],
+   [
+    "お問い合わせ",
+    "https://www.nachi-fujikoshi.co.jp/contact.html"
+   ],
+   [
+    "サイトマップ",
+    "https://www.nachi-fujikoshi.co.jp/sitemap.html"
+   ],
+   [
+    "プライバシーポリシーについて",
+    "https://www.nachi-fujikoshi.co.jp/privacy.html"
+   ],
+   [
+    "HOME",
+    "https://www.nachi-fujikoshi.co.jp/index.html"
+   ],
+   [
+    "お知らせ",
+    "https://www.nachi-fujikoshi.co.jp/recruit/hoge.pdf"
+   ],
+   [
+    "先輩社員を見る",
+    "https://www.nachi-fujikoshi.co.jp/recruit/voice/23.html"
+   ],
+   [
+    "先輩社員を見る",
+    "https://www.nachi-fujikoshi.co.jp/recruit/voice/24.html"
+   ],
+   [
+    "先輩社員を見る",
+    "https://www.nachi-fujikoshi.co.jp/recruit/voice/25.html"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "ナチ精工(株)｜株式会社不二越",
+  "site_url": "https://www.nachi-fujikoshi.co.jp/grp/nachi-seiko/",
+  "site_checked": "2026-12-27"
  },
  "十全化学 株式会社": {
   "employees": 321,
@@ -13709,6 +15234,10 @@
     "https://www.juzen-job.jp/interview/ys"
    ],
    [
+    "採用ブログ 2026.12.25 研究開発部の廣清です。",
+    "https://www.juzen-job.jp/blog/?p=1318"
+   ],
+   [
     "採用ブログ 2026.11.26 製造部JPP-Ⅰの酒井です。",
     "https://www.juzen-job.jp/blog/?p=1311"
    ],
@@ -13743,10 +15272,6 @@
    [
     "採用ブログ 2026.03.27 製造部JPP-Ⅰの田畑です。",
     "https://www.juzen-job.jp/blog/?p=1233"
-   ],
-   [
-    "採用ブログ 2026.02.27 製造部JPP-Ⅱの吉岡です。",
-    "https://www.juzen-job.jp/blog/?p=1222"
    ],
    [
     "十全化学 採用メッセージ動画",
@@ -13796,7 +15321,7 @@
   "site_foreign_words": [],
   "site_title": "十全化学株式会社 | 医薬品・原薬の製造/研究受託（CDMO/CMC）",
   "site_url": "https://www.juzen-chem.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "栄産業株式会社 魚津工場": {
   "employees": 93,
@@ -13845,7 +15370,7 @@
   "site_foreign_words": [],
   "site_title": "栄産業｜時代のニーズに応え鉄と共に歩み続ける",
   "site_url": "https://sakae-sangyo.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "アイシン緑地 有限会社": {
   "employees": 7,
@@ -13853,30 +15378,91 @@
   "hw_checked": "2026-11-26",
   "website": "http://www.onyx.dti.ne.jp/~aishin-r",
   "website_source": "hellowork",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
   "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_url": "http://www.onyx.dti.ne.jp/~aishin-r",
+  "site_checked": "2026-12-27"
  },
  "宮田自動車工業 株式会社": {
   "employees": 20,
   "founded": "1973",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "富舗建設 株式会社": {
   "employees": 19,
   "founded": "1988",
   "website": "http://tomiho-c.co.jp/",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "http://tomiho-c.co.jp/recruit",
+  "links": [
+   [
+    "トップページHOME",
+    "http://tomiho-c.co.jp/"
+   ],
+   [
+    "代表ごあいさつGREETING",
+    "http://tomiho-c.co.jp/greeting"
+   ],
+   [
+    "会社概要COMPANY",
+    "http://tomiho-c.co.jp/company"
+   ],
+   [
+    "事業紹介BUSINESS",
+    "http://tomiho-c.co.jp/business"
+   ],
+   [
+    "リクルートムービー公開中RECRUIT",
+    "http://tomiho-c.co.jp/recruit"
+   ],
+   [
+    "お問い合わせCONTACT",
+    "http://tomiho-c.co.jp/contact"
+   ],
+   [
+    "HOME",
+    "http://tomiho-c.co.jp"
+   ],
+   [
+    "メールフォーム",
+    "http://tomiho-c.co.jp/contact/"
+   ],
+   [
+    "株式会社ＮＩＰＰＯ",
+    "https://www.nippo-c.co.jp/index.html"
+   ],
+   [
+    "株式会社グリーンテック",
+    "http://green-tc.co.jp/"
+   ],
+   [
+    "「元気とやま！子育て応援企業」登録",
+    "http://tomiho-c.co.jp/news/643"
+   ],
+   [
+    "創立記念日に伴うボランティア清掃活動を実施",
+    "http://tomiho-c.co.jp/news/586"
+   ],
+   [
+    "優良土木工事表彰 受賞報告",
+    "http://tomiho-c.co.jp/news/581"
+   ],
+   [
+    "全国労働衛生週間を終えて",
+    "http://tomiho-c.co.jp/news/574"
+   ],
+   [
+    "防災週間に伴う防災訓練を実施しました！",
+    "http://tomiho-c.co.jp/news/564"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "富舗建設株式会社 – 富山県射水市で土木工事、とび・土工工事、舗装工事、などの建設工事を行っております。",
+  "site_url": "http://tomiho-c.co.jp/",
+  "site_checked": "2026-12-27"
  },
  "呉羽油脂工業 株式会社": {
   "employees": 15,
@@ -13929,7 +15515,7 @@
   "site_foreign_words": [],
   "site_title": "HHƊ",
   "site_url": "https://www.kurehayushi.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 富山常備薬": {
   "employees": 179,
@@ -13979,56 +15565,48 @@
     "https://company.toyama-jobiyaku.co.jp/contact/"
    ],
    [
-    "WEB通販・CRMマーケティング担当／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601019970661&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+    "WEB通販・CRM担当（経験者）／富山市",
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025013761&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
    ],
    [
     "WEB通販・販促スタッフ／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601019971261&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025311461&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+   ],
+   [
+    "物流管理（業務改善・効率化）／富山市",
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025779061&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+   ],
+   [
+    "物流管理（リーダー候補）／富山市",
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025775761&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
    ],
    [
     "社内システム担当／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601019968961&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
-   ],
-   [
-    "物流オペレーション（出荷・在庫・改善担当）／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601014034761&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
-   ],
-   [
-    "物流オペレーション（返送・在庫管理）／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601014033461&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025012461&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
    ],
    [
     "薬剤師（相談業務中心）／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601019112061&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025008161&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
    ],
    [
     "一般事務（保険事務サポート）／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601019891461&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025014861&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
    ],
    [
     "通販会社の出荷センターでの梱包作業／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601019113361&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025009061&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
    ],
    [
     "薬剤師（相談業務中心）／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601015320661&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
-   ],
-   [
-    "一般事務（総務部門）／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601021385561&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601020992361&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
    ],
    [
     "通販会社の出荷センターでの倉庫作業／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601019116561&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025011561&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
    ],
    [
     "通販会社の出荷センターでの梱包作業／富山市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601019114661&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
-   ],
-   [
-    "登録販売者／大阪市",
-    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601014032561&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
+    "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025010261&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0"
    ],
    [
     "Company会社について",
@@ -14090,12 +15668,12 @@
   "site_foreign_words": [],
   "site_title": "富山常備薬コーポレートサイト | 医薬品の通信販売会社",
   "site_url": "https://company.toyama-jobiyaku.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "広浜建材 株式会社": {
   "employees": 100,
   "founded": "1969",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "社会福祉法人 富山聖マリア会 特別養護老人ホーム 常楽園": {
   "employees": 65,
@@ -14103,18 +15681,18 @@
   "hw_checked": "2026-11-26",
   "website": "http://www.seimaria.jp",
   "website_source": "hellowork",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "富山聖マリア教会 – 富山聖マリア教会は英国教会の流れをくむ、日本聖公会に属しています。",
+  "site_url": "http://www.seimaria.jp",
+  "site_checked": "2026-12-27"
  },
  "有限会社 田上興業": {
   "employees": 8,
   "founded": "1998",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 トラステイ": {
   "employees": 4,
@@ -14122,84 +15700,113 @@
   "hw_checked": "2026-11-26",
   "website": "http://www.ths-k.co.jp",
   "website_source": "hellowork",
-  "site_ok": false,
-  "recruit_url": "",
-  "links": [],
+  "site_ok": true,
+  "recruit_url": "http://www.ths-k.co.jp/recruit.html",
+  "links": [
+   [
+    "株式会社辻鉄工",
+    "http://www.ths-k.co.jp/index.html"
+   ],
+   [
+    "会社方針CONCEPT",
+    "http://www.ths-k.co.jp/concept.html"
+   ],
+   [
+    "製品／設備情報SERVICE&PRODUCTS",
+    "http://www.ths-k.co.jp/service.html"
+   ],
+   [
+    "会社概要COMPANY",
+    "http://www.ths-k.co.jp/company.html"
+   ],
+   [
+    "採用情報RECRUIT",
+    "http://www.ths-k.co.jp/recruit.html"
+   ],
+   [
+    "アクセス",
+    "http://www.ths-k.co.jp/access.html"
+   ],
+   [
+    "プライバシーポリシー",
+    "http://www.ths-k.co.jp/privacy.html"
+   ]
+  ],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "株式会社辻鉄工",
+  "site_url": "http://www.ths-k.co.jp",
+  "site_checked": "2026-12-27"
  },
  "株式会社 エムダイヤ": {
   "employees": 12,
   "founded": "1979",
   "website": "https://www.m-dia.jp",
   "site_ok": true,
-  "recruit_url": "https://www.m-dia.jp/recruit-new/",
+  "recruit_url": "https://www.m-dia.jp/recruit/",
   "links": [
    [
     "採用情報トップ",
-    "https://www.m-dia.jp/recruit-new/"
+    "https://www.m-dia.jp/recruit/"
    ],
    [
     "インターンシップ",
-    "https://www.m-dia.jp/recruit-new/intern.html"
+    "https://www.m-dia.jp/recruit/intern.html"
    ],
    [
     "メッセージ",
-    "https://www.m-dia.jp/recruit-new/message.html"
+    "https://www.m-dia.jp/recruit/message.html"
    ],
    [
     "会社を知る",
-    "https://www.m-dia.jp/recruit-new/company.html"
+    "https://www.m-dia.jp/recruit/company.html"
    ],
    [
     "業務内容",
-    "https://www.m-dia.jp/recruit-new/business-content.html"
+    "https://www.m-dia.jp/recruit/business-content.html"
    ],
    [
     "数字で見るエムダイヤ®",
-    "https://www.m-dia.jp/recruit-new/figure.html"
+    "https://www.m-dia.jp/recruit/figure.html"
    ],
    [
     "福利厚生",
-    "https://www.m-dia.jp/recruit-new/welfare.html"
+    "https://www.m-dia.jp/recruit/welfare.html"
    ],
    [
     "パンフレットを見る",
-    "https://www.m-dia.jp/recruit-new/pamphlet.html"
+    "https://www.m-dia.jp/recruit/pamphlet.html"
    ],
    [
     "人を知る",
-    "https://www.m-dia.jp/recruit-new/interview/"
+    "https://www.m-dia.jp/recruit/interview/"
    ],
    [
     "募集要項",
-    "https://www.m-dia.jp/recruit-new/requirements.html"
+    "https://www.m-dia.jp/recruit/requirements.html"
    ],
    [
     "ENTRY",
-    "https://www.m-dia.jp/recruit-new/application.html"
+    "https://www.m-dia.jp/recruit/application.html"
    ],
    [
     "2026/09/01夏のインターンシップを開催しました！ newM(2026,09,01)",
-    "https://www.m-dia.jp/recruit-new/news/post_25.html"
+    "https://www.m-dia.jp/recruit/news/post_25.html"
    ],
    [
     "2026/07/272026夏の５日間インターンシップのご案内（締切りました） newM(2026,07,27)",
-    "https://www.m-dia.jp/recruit-new/news/2026_2.html"
+    "https://www.m-dia.jp/recruit/news/2026_2.html"
    ],
    [
     "2026/07/088月10日（月）開催！富山で就職・合同企業説明会に参加します。 newM(2026,07,08)",
-    "https://www.m-dia.jp/recruit-new/news/810.html"
+    "https://www.m-dia.jp/recruit/news/810.html"
    ],
    [
     "2026/05/135/13 会社見学会を開催しました！ newM(2026,05,13)",
-    "https://www.m-dia.jp/recruit-new/news/513_1.html"
+    "https://www.m-dia.jp/recruit/news/513_1.html"
    ],
    [
     "READ MORE",
-    "https://www.m-dia.jp/recruit-new/news/"
+    "https://www.m-dia.jp/recruit/news/"
    ],
    [
     "Tweets by emudaiya_PR",
@@ -14215,39 +15822,35 @@
    ],
    [
     "Yuichi.T 工場長 ｜2010年入社",
-    "https://www.m-dia.jp/recruit-new/interview/staff01.html"
+    "https://www.m-dia.jp/recruit/interview/staff01.html"
    ],
    [
     "T.Andy.T 製造部 ｜2010年入社",
-    "https://www.m-dia.jp/recruit-new/interview/staff02.html"
+    "https://www.m-dia.jp/recruit/interview/staff02.html"
    ],
    [
     "Yasunori.K 製造部 ｜2019年入社",
-    "https://www.m-dia.jp/recruit-new/interview/staff03.html"
+    "https://www.m-dia.jp/recruit/interview/staff03.html"
    ],
    [
     "Hiroki.S 製造部 ｜2017年入社",
-    "https://www.m-dia.jp/recruit-new/interview/staff04.html"
+    "https://www.m-dia.jp/recruit/interview/staff04.html"
    ],
    [
     "Yuki.M 総務部長 ｜2014年入社",
-    "https://www.m-dia.jp/recruit-new/interview/staff06.html"
+    "https://www.m-dia.jp/recruit/interview/staff06.html"
    ],
    [
     "Haruna.A 営業部 ｜2018年入社",
-    "https://www.m-dia.jp/recruit-new/interview/staff05.html"
+    "https://www.m-dia.jp/recruit/interview/staff05.html"
    ],
    [
     "Tomoko.K 総務部 ｜2019年入社",
-    "https://www.m-dia.jp/recruit-new/interview/staff08.html"
+    "https://www.m-dia.jp/recruit/interview/staff08.html"
    ],
    [
     "Yuriko.O 総務部 ｜2017年入社",
-    "https://www.m-dia.jp/recruit-new/interview/staff07.html"
-   ],
-   [
-    "DOWNLOAD",
-    "https://www.m-dia.jp/recruit-new/assets/images/img_intern01.jpg"
+    "https://www.m-dia.jp/recruit/interview/staff07.html"
    ],
    [
     "エントリーはこちら",
@@ -14255,34 +15858,34 @@
    ],
    [
     "冬期インターンシップ モンゴル国立大学",
-    "https://www.m-dia.jp/recruit-new/assets/images/9a69a19ff8759bb13897c374704cca494cf00bd6.pdf"
+    "https://www.m-dia.jp/recruit/assets/images/9a69a19ff8759bb13897c374704cca494cf00bd6.pdf"
    ],
    [
     "夏季1dayインターンシップ 富山短期大学・富山県立大学",
-    "https://www.m-dia.jp/recruit-new/assets/images/20250809.pdf"
+    "https://www.m-dia.jp/recruit/assets/images/20250809.pdf"
    ]
   ],
   "site_foreign_words": [],
-  "site_title": "株式会社エムダイヤ® - 「もったいない！」をカタチに® -｜　富山県滑川市",
+  "site_title": "株式会社エムダイヤR - 「もったいない！」をカタチにR -｜　富山県滑川市",
   "site_url": "https://www.m-dia.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "神通コンクリート工業 株式会社": {
   "employees": 19,
   "founded": "1964",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 新栄製作所": {
   "employees": 7,
   "founded": "1980",
   "website": "https://youtu.be/sqJLWy1UC2c",
-  "site_ok": false,
+  "site_ok": true,
   "recruit_url": "",
   "links": [],
   "site_foreign_words": [],
-  "site_title": "",
-  "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_title": "富山市　㈱新栄製作所　正社員募集　【公式】 - YouTube",
+  "site_url": "https://youtu.be/sqJLWy1UC2c",
+  "site_checked": "2026-12-27"
  },
  "十方設備工業 株式会社": {
   "employees": 10,
@@ -14294,7 +15897,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 寺島コンサルタント": {
   "employees": 44,
@@ -14343,7 +15946,7 @@
   "site_foreign_words": [],
   "site_title": "寺島コンサルタント・寺島合同事務所 – 測量・設計・補償・調査・ICT。わたしたちは未来へ向けて挑戦し続けます。",
   "site_url": "https://terasima.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 富山育英センター": {
   "employees": 134,
@@ -14355,7 +15958,7 @@
   "site_foreign_words": [],
   "site_title": "Google ドライブ: ログイン",
   "site_url": "https://sites.google.com/ikuei.jp/saiyou",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人社団 長谷川病院": {
   "employees": 110,
@@ -14828,7 +16431,7 @@
   "site_foreign_words": [],
   "site_title": "長谷川病院",
   "site_url": "https://www.h-uro.com",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "神成 株式会社": {
   "employees": 17,
@@ -14937,12 +16540,12 @@
   "site_foreign_words": [],
   "site_title": "神成株式会社 – 電気・防災設備施工、映像制作・配信のご相談は神成株式会社へ",
   "site_url": "https://www.kannari.work/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 タテヤマ": {
   "employees": 8,
   "founded": "2008",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社ナカスミ": {
   "employees": 6,
@@ -14954,7 +16557,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社ナカスミ",
   "site_url": "https://r.goope.jp/nakasumi",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人 明心会 柴田病院": {
   "employees": 97,
@@ -14966,12 +16569,12 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "甲栄 株式会社": {
   "employees": 11,
   "founded": "1965",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "株式会社 渡辺板金工業": {
   "employees": 11,
@@ -14983,7 +16586,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 田村鉄工所": {
   "employees": 14,
@@ -14997,7 +16600,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "医療法人 深川病院": {
   "employees": 129,
@@ -15080,7 +16683,7 @@
   "site_foreign_words": [],
   "site_title": "医療法人 深川病院",
   "site_url": "https://www.fukagawa-hp.or.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "此川建設 株式会社": {
   "employees": 24,
@@ -15092,12 +16695,12 @@
   "site_foreign_words": [],
   "site_title": "ご挨拶 - 此川建設㈱ このかわけんせつ 富山県黒部市 建設業 除雪 民家屋根雪おろし 黒部川水系 アスファルト舗装 透水性舗装 カーポート",
   "site_url": "https://www.konokawa-group.com/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 エッセン (YKKグループ)": {
   "employees": 185,
   "founded": "1993",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "丸新志鷹建設 株式会社": {
   "employees": 48,
@@ -15109,7 +16712,7 @@
   "site_foreign_words": [],
   "site_title": "",
   "site_url": "",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "株式会社 伸和製作所": {
   "employees": 23,
@@ -15121,7 +16724,7 @@
   "site_foreign_words": [],
   "site_title": "株式会社伸和製作所－富山県　[設計・部品製作・組立]",
   "site_url": "https://www.sinwa-seisakusyo.co.jp/",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "レアテック株式会社": {
   "employees": 16,
@@ -15210,17 +16813,17 @@
   "site_foreign_words": [],
   "site_title": "大規模修繕・改修工事|建物調査診断|レアテック株式会社|ビル・マンション・住宅",
   "site_url": "https://www.reatec.co.jp",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "一般財団法人 射水市公園等管理業務公社 太閤山分室": {
   "employees": 36,
   "founded": "1983",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "有限会社 宮田鉄工所": {
   "employees": 19,
   "founded": "1968",
-  "hw_checked": "2026-11-26"
+  "hw_checked": "2026-12-27"
  },
  "西村工業 株式会社": {
   "employees": 25,
@@ -15281,7 +16884,7 @@
   ],
   "site_foreign_words": [],
   "site_title": "西村工業株式会社　土木・舗装工事でふるさと富山高岡の発展に貢献",
-  "site_checked": "2026-11-26"
+  "site_checked": "2026-12-27"
  },
  "社会福祉法人 早川福祉会『特別養護老人ホーム藤園苑』": {
   "employees": 250,

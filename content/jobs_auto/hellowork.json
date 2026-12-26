@@ -1,6 +1,6 @@
 {
  "source": "Hello Work Internet Service (ハローワークインターネットサービス)",
- "collected": "2026-12-26",
+ "collected": "2026-12-27",
  "jobs": [
   {
    "id": "hw-27060-37684261",
@@ -25,7 +25,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県富山市五福３２２４－１",
@@ -54,7 +54,7 @@
     "field": "会社の特長",
     "text": "技能実習生、日本人配偶者など多くの外国人が活躍しています"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市長江４６４－１",
@@ -83,7 +83,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県富山市五福３２２４－１０",
@@ -112,7 +112,7 @@
     "field": "会社の特長",
     "text": "技能実習生、日本人配偶者など多くの外国人が活躍しています"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市長江４６４－１",
@@ -141,7 +141,7 @@
     "field": "会社の特長",
     "text": "技能実習生、日本人配偶者など多くの外国人が活躍しています"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市長江４６４－１",
@@ -170,7 +170,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県富山市町村２丁目７０",
@@ -199,7 +199,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "https://www.leoc-j.com/careers/nn/",
    "place": "富山県高岡市鷲北新１７１番地",
@@ -228,7 +228,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市角５６１",
@@ -257,7 +257,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市鷲北新１７１番地",
@@ -2457,7 +2457,7 @@
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013948661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://www.newotani-takaoka.co.jp/recruit",
+   "official_url": "https://www.newotani.co.jp/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-13948661",
    "basis": {
     "kind": "jobsgo",
@@ -2689,7 +2689,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025779061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601014034761&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0",
+   "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-25779061",
    "basis": {
     "kind": "jobsgo",
@@ -2718,7 +2718,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025775761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601014033461&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0",
+   "official_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025775761&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-25775761",
    "basis": {
     "kind": "jobsgo",
@@ -3066,7 +3066,7 @@
    "hellowork_office": "品川公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1304069634262&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "https://www.care-partner.com/service/soerugarden",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/13040-69634262",
    "basis": {
     "kind": "jobsgo",
@@ -3099,7 +3099,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県富山市町村２丁目７０",
@@ -4863,7 +4863,7 @@
    "hellowork_no": "16020-13858061",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013858061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "https://takaoka-ss.com/buisness-summary/machining-department/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-13858061",
    "basis": {
@@ -6053,7 +6053,7 @@
    "hellowork_no": "16040-05265361",
    "hellowork_office": "魚津公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1604005265361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16040-05265361",
    "basis": {
@@ -6952,7 +6952,7 @@
    "hellowork_no": "24010-15017261",
    "hellowork_office": "四日市公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2401015017261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/24010-15017261",
    "basis": {
@@ -6981,7 +6981,7 @@
    "hellowork_no": "24010-15016661",
    "hellowork_office": "四日市公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2401015016661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/24010-15016661",
    "basis": {
@@ -7358,7 +7358,7 @@
    "hellowork_no": "16020-13778061",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013778061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-13778061",
    "basis": {
@@ -7852,7 +7852,7 @@
    "hellowork_no": "16010-25443961",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025443961&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-25443961",
    "basis": {
@@ -7968,7 +7968,7 @@
    "hellowork_no": "16010-25422261",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025422261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-25422261",
    "basis": {
@@ -7997,7 +7997,7 @@
    "hellowork_no": "16010-25421661",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025421661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-25421661",
    "basis": {
@@ -9389,7 +9389,7 @@
    "hellowork_no": "16070-03301661",
    "hellowork_office": "滑川公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1607003301661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16070-03301661",
    "basis": {
@@ -10817,7 +10817,7 @@
    "hellowork_no": "16020-13623561",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013623561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-13623561",
    "basis": {
@@ -10847,7 +10847,7 @@
    "hellowork_no": "16020-13622261",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013622261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-13622261",
    "basis": {
@@ -10907,7 +10907,7 @@
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013570861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "https://kijukai.or.jp/pages/63/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-13570861",
    "basis": {
     "kind": "jobsgo",
@@ -10965,7 +10965,7 @@
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013568261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "https://kijukai.or.jp/pages/108/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-13568261",
    "basis": {
     "kind": "jobsgo",
@@ -11777,7 +11777,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025011561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601019116561&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0",
+   "official_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601025011561&kJKbn=1&jGSHNo=9s7%2FstR%2BLCPp9OjXMXCUyw%3D%3D&fullPart=2&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=&tatZngy=1&shogaiKbn=0",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-25011561",
    "basis": {
     "kind": "jobsgo",
@@ -11980,7 +11980,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024948861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "http://asunaronosato.jp/?tid=100514",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-24948861",
    "basis": {
     "kind": "jobsgo",
@@ -12037,7 +12037,7 @@
    "hellowork_no": "16010-24924961",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024924961&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-24924961",
    "basis": {
@@ -12417,7 +12417,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024875761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "http://www.kimura-sangyou.com/service02.html",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-24875761",
    "basis": {
     "kind": "jobsgo",
@@ -13726,7 +13726,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県富山市杉谷２６３０番地",
@@ -13755,7 +13755,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県富山市杉谷２６３０番地",
@@ -13784,7 +13784,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "https://www.leoc-j.com/careers/nc/",
    "place": "富山県高岡市鷲北新１７１番地",
@@ -13813,7 +13813,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市鷲北新１７１番地",
@@ -13842,7 +13842,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市鷲北新１７１番地",
@@ -13871,7 +13871,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市角５６１",
@@ -13900,7 +13900,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市角５６１",
@@ -13929,7 +13929,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県富山市八尾町水口１６２４",
@@ -13958,7 +13958,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "https://www.leoc-j.com/careers/nc/",
    "place": "富山県高岡市鷲北新４８０",
@@ -13987,7 +13987,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市鷲北新４８０",
@@ -14016,7 +14016,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県高岡市鷲北新４８０",
@@ -14045,7 +14045,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県小矢部市論田８",
@@ -14074,7 +14074,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "https://www.leoc-j.com/careers/nn/",
    "place": "富山県小矢部市論田８",
@@ -14103,7 +14103,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-02-28",
    "official_url": "",
    "place": "富山県小矢部市論田８",
@@ -14132,7 +14132,7 @@
     "field": "求人に関する特記事項",
     "text": "外国籍の方は日本語能力試験Ｎ１以上"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-02-28",
    "place": "富山県射水市高木２７２ー１ 山森運輸有限会社内",
@@ -14161,7 +14161,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方のご応募も歓迎"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-02-28",
    "place": "富山県富山市針原中町１３５－２",
@@ -14422,7 +14422,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "https://www.leoc-j.com/careers/nn/",
    "place": "富山県富山市八尾町水口１６２４",
@@ -14451,7 +14451,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "https://www.leoc-j.com/careers/nn/",
    "place": "富山県高岡市鷲北新４８０",
@@ -14736,7 +14736,7 @@
    "hellowork_no": "21030-14642761",
    "hellowork_office": "多治見公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2103014642761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "https://valorholdings.co.jp/strength/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/21030-14642761",
    "basis": {
@@ -14766,7 +14766,7 @@
    "hellowork_no": "21030-14641461",
    "hellowork_office": "多治見公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2103014641461&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "https://valorholdings.co.jp/strength/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/21030-14641461",
    "basis": {
@@ -14796,7 +14796,7 @@
    "hellowork_no": "21030-14640561",
    "hellowork_office": "多治見公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2103014640561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "https://valorholdings.co.jp/strength/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/21030-14640561",
    "basis": {
@@ -14826,7 +14826,7 @@
    "hellowork_no": "21030-14639361",
    "hellowork_office": "多治見公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2103014639361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "https://valorholdings.co.jp/strength/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/21030-14639361",
    "basis": {
@@ -14972,7 +14972,7 @@
    "hellowork_no": "16010-24418661",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024418661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-24418661",
    "basis": {
@@ -15441,7 +15441,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "https://www.leoc-j.com/careers/people/%e7%a9%b4%e5%b1%b1%e3%80%80%e8%90%8c%e6%81%b5/",
    "place": "富山県富山市エリア",
@@ -15470,7 +15470,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "https://www.leoc-j.com/careers/nn/",
    "place": "富山県富山市・高岡市のいずれか",
@@ -15494,7 +15494,7 @@
    "hellowork_no": "24010-14419761",
    "hellowork_office": "四日市公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2401014419761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/24010-14419761",
    "basis": {
@@ -15581,7 +15581,7 @@
    "hellowork_no": "16020-13216161",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013216161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-13216161",
    "basis": {
@@ -15610,7 +15610,7 @@
    "hellowork_no": "16020-13215961",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602013215961&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-13215961",
    "basis": {
@@ -15726,7 +15726,7 @@
    "hellowork_no": "16010-24290261",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024290261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-24290261",
    "basis": {
@@ -15818,7 +15818,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "https://www.leoc-j.com/careers/nc/",
    "place": "富山県富山市・高岡市のいずれか",
@@ -16365,7 +16365,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024213061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html",
+   "official_url": "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html?2026121403",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-24213061",
    "basis": {
     "kind": "jobsgo",
@@ -16423,7 +16423,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024205061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html",
+   "official_url": "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html?2026121403",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-24205061",
    "basis": {
     "kind": "jobsgo",
@@ -16452,7 +16452,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024202861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html",
+   "official_url": "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html?2026121403",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-24202861",
    "basis": {
     "kind": "jobsgo",
@@ -16481,7 +16481,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601024201761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html",
+   "official_url": "https://www.youkou-fukushikai.or.jp/facility/k-youkouen.html?2026121403",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-24201761",
    "basis": {
     "kind": "jobsgo",
@@ -16862,7 +16862,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江２８４番地",
@@ -16891,7 +16891,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江２８４番地",
@@ -16920,7 +16920,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江２８４番地",
@@ -16949,7 +16949,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江２８４番地",
@@ -16978,7 +16978,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江１４０番地",
@@ -17007,7 +17007,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江２８４番地",
@@ -17036,7 +17036,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江２８４番地",
@@ -17065,7 +17065,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江２８４番地",
@@ -17094,7 +17094,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江２８４番地",
@@ -17297,7 +17297,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国人の方も応募可能（日本語での日常会話ができる程度）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市井口本江１４０番地",
@@ -17964,7 +17964,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "https://www.leoc-j.com/careers/nc/",
    "place": "富山県富山市五福３２２４－１",
@@ -17993,7 +17993,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "https://www.leoc-j.com/careers/nn/",
    "place": "富山県富山市五福３２２４－１",
@@ -18685,7 +18685,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601023970761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "http://www.kimura-sangyou.com/service02-2.html",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-23970761",
    "basis": {
     "kind": "jobsgo",
@@ -18829,7 +18829,7 @@
    "hellowork_no": "16010-23942661",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601023942661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-23942661",
    "basis": {
@@ -19003,7 +19003,7 @@
    "hellowork_no": "13120-23947061",
    "hellowork_office": "墨田公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1312023947061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/13120-23947061",
    "basis": {
@@ -21120,7 +21120,7 @@
    "hellowork_no": "16010-23666361",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601023666361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "https://sekitei-furuta.co.jp/?tid=100025",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-23666361",
    "basis": {
@@ -21295,7 +21295,7 @@
    "hellowork_no": "16010-23623161",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601023623161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-23623161",
    "basis": {
@@ -21904,7 +21904,7 @@
    "hellowork_no": "16020-12895161",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602012895161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-12895161",
    "basis": {
@@ -22805,7 +22805,7 @@
    "hellowork_office": "砺波公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1605005213561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "https://www.yk-kouki.jp/recruit-information/production-manager/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16050-05213561",
    "basis": {
     "kind": "jobsgo",
@@ -22834,7 +22834,7 @@
    "hellowork_office": "砺波公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1605005212261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "https://www.yk-kouki.jp/recruit-information/product-processing/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16050-05212261",
    "basis": {
     "kind": "jobsgo",
@@ -22863,7 +22863,7 @@
    "hellowork_office": "砺波公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1605005211661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "https://www.yk-kouki.jp/recruit-information/product-inspector/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16050-05211661",
    "basis": {
     "kind": "jobsgo",
@@ -22892,7 +22892,7 @@
    "hellowork_office": "砺波公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1605005210361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "https://www.yk-kouki.jp/recruit-information/manufacturing-manager/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16050-05210361",
    "basis": {
     "kind": "jobsgo",
@@ -23036,7 +23036,7 @@
    "hellowork_no": "16010-23413061",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601023413061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-23413061",
    "basis": {
@@ -23187,7 +23187,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "https://www.leoc-j.com/careers/nc/",
    "place": "富山県小矢部市論田８",
@@ -23328,7 +23328,7 @@
    "hellowork_office": "金沢公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1701028085761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://www.hokuryodenko.co.jp/recruit/interview/interviewee03/",
+   "official_url": "https://www.hokuryodenko.co.jp/recruit/cross-talk-toyama",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/17010-28085761",
    "basis": {
     "kind": "jobsgo",
@@ -23559,7 +23559,7 @@
    "hellowork_no": "16020-12737761",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602012737761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-12737761",
    "basis": {
@@ -23735,7 +23735,7 @@
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602012686361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "https://mpc-web.jp/recruit/business-department",
+   "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-12686361",
    "basis": {
     "kind": "jobsgo",
@@ -24000,7 +24000,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "https://www.leoc-j.com/careers/nc/",
    "place": "富山県富山市八尾町水口１６２４",
@@ -24029,7 +24029,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "",
    "place": "富山県富山市八尾町水口１６２４",
@@ -24140,7 +24140,7 @@
    "hellowork_no": "16050-05156261",
    "hellowork_office": "砺波公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1605005156261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16050-05156261",
    "basis": {
@@ -24170,7 +24170,7 @@
    "hellowork_no": "16050-05155661",
    "hellowork_office": "砺波公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1605005155661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16050-05155661",
    "basis": {
@@ -24843,7 +24843,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "",
    "place": "富山県小矢部市論田８",
@@ -24872,7 +24872,7 @@
     "field": "求人に関する特記事項",
     "text": "多国籍の社員が活躍する職場"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "",
    "place": "富山県小矢部市渋江２０２０",
@@ -24901,7 +24901,7 @@
     "field": "求人に関する特記事項",
     "text": "多国籍の社員が活躍する職場"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2027-01-31",
    "official_url": "",
    "place": "富山県小矢部市渋江２０２０",
@@ -27188,7 +27188,7 @@
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602012435661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-25",
-   "official_url": "",
+   "official_url": "https://kijukai.or.jp/pages/63/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-12435661",
    "basis": {
     "kind": "jobsgo",
@@ -29454,7 +29454,7 @@
     "field": "求人に関する特記事項",
     "text": "外国人の方も応募可能です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2027-01-31",
    "place": "富山県高岡市石瀬８９６",
@@ -29942,7 +29942,7 @@
    "hellowork_no": "16010-22301361",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601022301361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-22301361",
    "basis": {
@@ -30465,7 +30465,7 @@
    "hellowork_no": "16010-22224561",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601022224561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-22224561",
    "basis": {
@@ -30644,7 +30644,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2026-12-31",
    "official_url": "",
    "place": "富山県富山市才覚寺２５９",
@@ -30673,7 +30673,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2026-12-31",
    "official_url": "",
    "place": "富山県富山市西荒屋９９０",
@@ -30726,7 +30726,7 @@
    "hellowork_no": "16020-12027561",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602012027561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-12027561",
    "basis": {
@@ -30756,7 +30756,7 @@
    "hellowork_no": "16010-22179461",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601022179461&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-22179461",
    "basis": {
@@ -32237,7 +32237,7 @@
    "hellowork_no": "16010-21946661",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601021946661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-21946661",
    "basis": {
@@ -32556,7 +32556,7 @@
    "hellowork_no": "16060-01777261",
    "hellowork_office": "氷見公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1606001777261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16060-01777261",
    "basis": {
@@ -32586,7 +32586,7 @@
    "hellowork_no": "16060-01776661",
    "hellowork_office": "氷見公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1606001776661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16060-01776661",
    "basis": {
@@ -33254,7 +33254,7 @@
    "hellowork_no": "16020-11822561",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602011822561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-11822561",
    "basis": {
@@ -35169,7 +35169,7 @@
    "hellowork_no": "27010-46833261",
    "hellowork_office": "大阪東公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2701046833261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/27010-46833261",
    "basis": {
@@ -36011,7 +36011,7 @@
    "hellowork_no": "16020-11714361",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602011714361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-11714361",
    "basis": {
@@ -36041,7 +36041,7 @@
    "hellowork_no": "16020-11713061",
    "hellowork_office": "高岡公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1602011713061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16020-11713061",
    "basis": {
@@ -36303,7 +36303,7 @@
    "hellowork_no": "16010-21500061",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601021500061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-21500061",
    "basis": {
@@ -36332,7 +36332,7 @@
    "hellowork_no": "16010-21497661",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601021497661&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-21497661",
    "basis": {
@@ -36361,7 +36361,7 @@
    "hellowork_no": "16010-21496361",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601021496361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-21496361",
    "basis": {
@@ -36390,7 +36390,7 @@
    "hellowork_no": "16010-21493961",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601021493961&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-21493961",
    "basis": {
@@ -38595,7 +38595,7 @@
    "hellowork_no": "16040-04425261",
    "hellowork_office": "魚津公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1604004425261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16040-04425261",
    "basis": {
@@ -39177,7 +39177,7 @@
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601021087461&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-26",
-   "official_url": "https://en-gage.net/quasolution/work_12520696/?via_recruit_page=1",
+   "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-21087461",
    "basis": {
     "kind": "jobsgo",
@@ -39901,7 +39901,7 @@
    "hellowork_no": "16070-02825361",
    "hellowork_office": "滑川公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1607002825361&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16070-02825361",
    "basis": {
@@ -40312,7 +40312,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2026-12-31",
    "official_url": "",
    "place": "富山県富山市五福３２２４－１",
@@ -40341,7 +40341,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2026-12-31",
    "official_url": "",
    "place": "富山県富山市五福３２２４－１０",
@@ -40370,7 +40370,7 @@
     "field": "求人に関する特記事項",
     "text": "日本語能力試験Ｎ３相当以上が必要です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "valid_through": "2026-12-31",
    "official_url": "",
    "place": "富山県富山市杉谷２６３０番地",
@@ -40399,7 +40399,7 @@
     "field": "仕事の内容",
     "text": "外国人の応募可"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2026-12-31",
    "place": "富山県高岡市下関町４－６３",
@@ -40655,7 +40655,7 @@
    "hellowork_no": "24010-11898061",
    "hellowork_office": "四日市公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2401011898061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/24010-11898061",
    "basis": {
@@ -40684,7 +40684,7 @@
    "hellowork_no": "24010-11897161",
    "hellowork_office": "四日市公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=2401011897161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/24010-11897161",
    "basis": {
@@ -41845,7 +41845,7 @@
    "hellowork_office": "金沢公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1701024810261&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-26",
-   "official_url": "https://www.hokuryodenko.co.jp/recruit/interview/interviewee03/",
+   "official_url": "https://www.hokuryodenko.co.jp/recruit/cross-talk-toyama",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/17010-24810261",
    "basis": {
     "kind": "jobsgo",
@@ -41903,7 +41903,7 @@
    "hellowork_office": "金沢公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1701024679561&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
    "checked": "2026-12-26",
-   "official_url": "",
+   "official_url": "https://everygroup.co.jp/ef/recruit/job/cook/",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/17010-24679561",
    "basis": {
     "kind": "jobsgo",
@@ -45005,7 +45005,7 @@
    "hellowork_no": "16010-20393861",
    "hellowork_office": "富山公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1601020393861&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/16010-20393861",
    "basis": {
@@ -45470,7 +45470,7 @@
    "hellowork_no": "13080-92358061",
    "hellowork_office": "新宿公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1308092358061&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/13080-92358061",
    "basis": {
@@ -45500,7 +45500,7 @@
    "hellowork_no": "13080-92357161",
    "hellowork_office": "新宿公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1308092357161&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/13080-92357161",
    "basis": {
@@ -45530,7 +45530,7 @@
    "hellowork_no": "13080-92354761",
    "hellowork_office": "新宿公共職業安定所",
    "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1308092354761&kJKbn=1&jGSHNo=&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrival=&tatZngy=1&shogaiKbn=0",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "jobsgo_url": "https://www.jobs-go.jp/jobs/detail/13080-92354761",
    "basis": {
@@ -45825,7 +45825,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国籍の方の応募要件（日本の大学を卒業又はＮ１取得者）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2026-12-31",
    "place": "富山県砺波市東開発２７１",
@@ -45854,7 +45854,7 @@
     "field": "求人に関する特記事項",
     "text": "＊外国籍の方の応募要件（日本の大学を卒業又はＮ１取得者）"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2026-12-31",
    "place": "富山県魚津市東山８００",
@@ -45883,7 +45883,7 @@
     "field": "求人に関する特記事項",
     "text": "外国人の方も応募可能です"
    },
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "official_url": "",
    "valid_through": "2026-12-31",
    "place": "富山県南砺市岩武新８０－１",
