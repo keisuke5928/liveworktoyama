@@ -1116,7 +1116,10 @@ def holiday_box(lang):
             rows += (f'<li><a class="hol-name" href="/{lang}/news/{r["news"]}/" data-cta="home_holiday">{esc(r["name"][lang])}</a>'
                      f'<span>{esc(r["when"][lang])}</span>{tel}</li>')
         groups += f'<div class="hol-{"open" if is_open else "closed"}"><h3>{esc(t(lang, "hol_open" if is_open else "hol_closed"))}</h3><ul>{rows}</ul></div>'
-    return (f'<section class="holiday" aria-labelledby="h-holiday"><h2 class="sh" id="h-holiday">{esc(box["title"][lang])}</h2>'
+    n = box.get("notice")
+    notice = (f'<p class="hol-notice"><a href="/{lang}/news/{n["news"]}/" data-cta="home_holiday">{icon("snow")}{esc(n["text"][lang])}</a></p>'
+              if n and TODAY_JST.isoformat() <= n["until"] else "")
+    return (f'<section class="holiday" aria-labelledby="h-holiday"><h2 class="sh" id="h-holiday">{esc(box["title"][lang])}</h2>{notice}'
             f'<div class="hol-groups">{groups}</div><p class="note">{esc(t(lang, "last_checked"))}: {fmt_date(box["checked"], lang)}</p></section>')
 
 
