@@ -826,3 +826,15 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
   .biz-photo img{object-position:60% 35%}.biz-photo::after{background:linear-gradient(0deg,#00255f 0%,rgb(0 37 95 / 0) 55%)}}
 /* draw the parts below the first screens only when they come near: less work for phones (2026-12-23) */
 @supports(content-visibility:auto){main>.band:nth-child(n+4){content-visibility:auto;contain-intrinsic-size:auto 700px}}
+
+/* holiday open/closed table on the home page (2026-12-27, content/holiday-hours.json) */
+.hol-groups{display:grid;gap:12px;margin:12px 0 8px}
+.hol-groups>div{border:1px solid var(--line);border-left:5px solid var(--soft);border-radius:12px;background:var(--card);padding:10px 14px 8px}
+.hol-groups>.hol-open{border-left-color:var(--grn)}
+.hol-groups h3{margin:0;font-size:16px}
+.hol-groups ul{list-style:none;margin:0;padding:0}
+.hol-groups li{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:12px;padding:0 0 8px;border-top:1px solid var(--line);font-size:15px;line-height:1.5}
+.hol-groups li:first-child{border-top:0}
+.hol-groups li>span{order:3;flex:1 0 100%}
+.hol-name,.hol-tel{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+@media(min-width:821px){.hol-groups{grid-template-columns:1fr 1fr}}

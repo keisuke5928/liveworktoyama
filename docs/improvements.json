@@ -1454,5 +1454,35 @@
    "engaged_jp": 45,
    "views_jp": 5
   }
+ },
+ {
+  "id": "2026-12-27-1",
+  "date": "2026-12-27",
+  "kind": "reading",
+  "title": "トップに年末年始の「開いているところ・休みのところ」早見表（5言語、期間が過ぎると自動で消える）",
+  "why": "英語のトップは週20回で読まれた割合15%。年末年始の情報が記事3本に分かれ、トップの最初に出ていない → 早見表をヒーローのすぐ下に → トップの読まれた割合と home_holiday のクリック",
+  "pages": [
+   "/en/",
+   "/ja/",
+   "/easy/",
+   "/vi/",
+   "/id/"
+  ],
+  "metric": "engaged",
+  "undo": "content/holiday-hours.json の boxes を空にする",
+  "check_from": "2027-01-12",
+  "baseline": {
+   "clicks": 5,
+   "impressions": 13,
+   "views": 69,
+   "position": 1.1,
+   "engaged": 86,
+   "apply": 6,
+   "cta": 8,
+   "site_clicks": 14,
+   "site_impressions": 1239,
+   "engaged_jp": 42,
+   "views_jp": 45
+  }
  }
 ]
