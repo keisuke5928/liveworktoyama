@@ -1,5 +1,5 @@
 {
- "_how": "Holiday open/closed table under the hero of the home page (tools: build.py holiday_box). It shows only from 'from' to 'until' (Japan date) and disappears by itself on the next daily build. Every fact must already be in the linked news article, with its source. Reuse for Golden Week, Obon and the next New Year: change the dates, texts and links together.",
+ "_how": "Holiday open/closed table under the hero of the home page (tools: build.py holiday_box). It shows only from 'from' to 'until' (Japan date) and disappears by itself on the next daily build. Every fact must already be in the linked news article, with its source. Reuse for Golden Week, Obon and the next New Year: change the dates, texts and links together. 'notice' (optional) is one line with a link above the table, for snow or typhoon advice.",
  "boxes": [
   {
    "id": "newyear2027",
@@ -124,7 +124,18 @@
       "id": "Beroperasi pada 31 Des dan 1 Jan"
      }
     }
-   ]
+   ],
+   "notice": {
+    "news": "2026-12-28-new-year-trip-snow-roads-buses",
+    "until": "2027-01-03",
+    "text": {
+     "en": "Going away by car or bus? Snow is forecast. Check roads and buses first",
+     "easy": "くるまや バスで でかけますか？　ゆきの よほうです。みちと バスを かくにん",
+     "ja": "車やバスで出かける人へ：雪の予報です。先に道路とバスの確認を",
+     "vi": "Đi xa bằng ô tô hay xe buýt? Dự báo có tuyết. Kiểm tra đường và xe trước",
+     "id": "Bepergian naik mobil atau bus? Salju diperkirakan turun. Cek jalan dan bus dulu"
+    }
+   }
   }
  ]
 }

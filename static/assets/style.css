@@ -838,3 +838,6 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 .hol-groups li>span{order:3;flex:1 0 100%}
 .hol-name,.hol-tel{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 @media(min-width:821px){.hol-groups{grid-template-columns:1fr 1fr}}
+.hol-notice{margin:10px 0 0}
+.hol-notice a{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border-radius:12px;background:var(--warmf);color:var(--warm);font-weight:700}
+.hol-notice svg{flex:none;width:22px;height:22px}

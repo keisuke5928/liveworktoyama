@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-28",
+  "updated": "2026-12-28",
+  "category": "life",
+  "region": "toyama",
+  "image": "/img/news/2026-12-28-new-year-trip-snow-roads-buses.png",
+  "scene": "snow",
+  "og_title": [
+    "Leaving Toyama for New Year?",
+    "Check roads and buses first"
+  ],
+  "og_sub": "おでかけの まえに みちと バスを かくにん",
+  "easy_summary": "ねんまつねんしに くるまや こうそくバスで とやまを でる ひとは、でる まえに みちと バスを かくにん して ください。12がつ27にちは ゆきで こうそくどうろが とまり、バスも やすみに なりました。1がつ1にちから 3にちも ゆきの よほうです。",
+  "sources": [
+    {
+      "name": {
+        "en": "NEXCO Central Japan",
+        "ja": "NEXCO中日本",
+        "easy": "NEXCO なかにほん",
+        "vi": "NEXCO Trung Nhật Bản",
+        "id": "NEXCO Jepang Tengah"
+      },
+      "date": "2026-12-28",
+      "note": {
+        "en": "All snow closures lifted as of 1:30 on 28 Dec 2026; winter tires and chains requested",
+        "ja": "大雪による通行止めの解除（2026年12月28日午前1時30分現在）、冬用タイヤとチェーン携行のお願い",
+        "easy": "ゆきの つうこうどめの かいじょ（12がつ28にち）",
+        "vi": "Đã gỡ toàn bộ lệnh cấm đường do tuyết lúc 1:30 ngày 28/12/2026; đề nghị dùng lốp mùa đông và mang xích",
+        "id": "Semua penutupan karena salju dicabut per 28/12/2026 pukul 1.30; diminta memakai ban musim dingin dan membawa rantai"
+      },
+      "url": "https://www.c-nexco.co.jp/topics/2640.html"
+    },
+    {
+      "name": {
+        "en": "NEXCO Central Japan",
+        "ja": "NEXCO中日本",
+        "easy": "NEXCO なかにほん",
+        "vi": "NEXCO Trung Nhật Bản",
+        "id": "NEXCO Jepang Tengah"
+      },
+      "date": "2026-12-28",
+      "note": {
+        "en": "Why roads close before heavy snow (checked 28 Dec 2026)",
+        "ja": "予防的通行止めの説明（2026年12月28日確認）",
+        "easy": "おおゆきの まえに みちを とめる せつめい",
+        "vi": "Vì sao đường bị cấm trước khi tuyết lớn (kiểm tra 28/12/2026)",
+        "id": "Mengapa jalan ditutup sebelum salju lebat (dicek 28/12/2026)"
+      },
+      "url": "https://www.c-nexco.co.jp/special/yobouteki/"
+    },
+    {
+      "name": {
+        "en": "Toyama Chiho Railway",
+        "ja": "富山地方鉄道",
+        "easy": "とやま ちほう てつどう",
+        "vi": "Đường sắt Toyama Chiho",
+        "id": "Kereta Api Toyama Chiho"
+      },
+      "date": "2026-12-28",
+      "note": {
+        "en": "Highway bus status, as of 6:46 on 28 Dec 2026",
+        "ja": "高速バスの運行状況（2026年12月28日6:46現在）",
+        "easy": "こうそくバスの うんこう じょうきょう（12がつ28にち）",
+        "vi": "Tình hình xe buýt cao tốc, lúc 6:46 ngày 28/12/2026",
+        "id": "Status bus antarkota, per 28/12/2026 pukul 6.46"
+      },
+      "url": "https://www.chitetsu.co.jp/?page_id=38298"
+    },
+    {
+      "name": {
+        "en": "Japan Meteorological Agency",
+        "ja": "気象庁",
+        "easy": "きしょうちょう",
+        "vi": "Cơ quan Khí tượng Nhật Bản",
+        "id": "Badan Meteorologi Jepang"
+      },
+      "date": "2026-12-27",
+      "note": {
+        "en": "Weekly forecast for Toyama, issued 17:00 on 27 Dec 2026",
+        "ja": "富山県の週間天気予報（2026年12月27日17時発表）",
+        "easy": "とやまけんの 1しゅうかんの てんきよほう",
+        "vi": "Dự báo thời tiết tuần của Toyama, phát hành 17:00 ngày 27/12/2026",
+        "id": "Prakiraan mingguan Toyama, terbit 27/12/2026 pukul 17.00"
+      },
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=160000"
+    }
+  ],
+  "related": [
+    "driving-in-snow",
+    "heavy-snow-trains-buses-roads"
+  ]
+}
