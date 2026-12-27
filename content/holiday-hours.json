@@ -1,0 +1,130 @@
+{
+ "_how": "Holiday open/closed table under the hero of the home page (tools: build.py holiday_box). It shows only from 'from' to 'until' (Japan date) and disappears by itself on the next daily build. Every fact must already be in the linked news article, with its source. Reuse for Golden Week, Obon and the next New Year: change the dates, texts and links together.",
+ "boxes": [
+  {
+   "id": "newyear2027",
+   "from": "2026-12-27",
+   "until": "2027-01-03",
+   "checked": "2026-12-27",
+   "title": {
+    "en": "New Year in Toyama: what is open?",
+    "easy": "おしょうがつ、どこが あいていますか？",
+    "ja": "年末年始、開いているのはどこ？",
+    "vi": "Tết Dương lịch ở Toyama: nơi nào mở cửa?",
+    "id": "Tahun Baru di Toyama: apa yang buka?"
+   },
+   "rows": [
+    {
+     "open": false,
+     "news": "2026-12-07-new-year-holiday-closures",
+     "name": {
+      "en": "City offices, immigration",
+      "easy": "しやくしょ・にゅうかん",
+      "ja": "市役所・入管",
+      "vi": "Tòa thị chính, Cục xuất nhập cảnh",
+      "id": "Kantor kota, imigrasi"
+     },
+     "when": {
+      "en": "Dec 29 – Jan 3. Last open day: Mon, Dec 28",
+      "easy": "12がつ29にち〜1がつ3にち。12がつ28にち（げつ）は あいています",
+      "ja": "12月29日〜1月3日。年内は12月28日（月）まで",
+      "vi": "29/12 – 3/1. Ngày làm việc cuối: thứ Hai 28/12",
+      "id": "29 Des – 3 Jan. Hari buka terakhir: Senin 28 Des"
+     }
+    },
+    {
+     "open": false,
+     "news": "2026-12-07-new-year-holiday-closures",
+     "name": {
+      "en": "Bank counters",
+      "easy": "ぎんこうの まどぐち",
+      "ja": "銀行の窓口",
+      "vi": "Quầy ngân hàng",
+      "id": "Loket bank"
+     },
+     "when": {
+      "en": "Dec 31 – Jan 3. Many Yucho ATMs work",
+      "easy": "12がつ31にち〜1がつ3にち。ゆうちょの ATMは おおくが つかえます",
+      "ja": "12月31日〜1月3日。ゆうちょのATMは多くが使えます",
+      "vi": "31/12 – 3/1. Nhiều ATM Yucho vẫn dùng được",
+      "id": "31 Des – 3 Jan. Banyak ATM Yucho tetap bisa dipakai"
+     }
+    },
+    {
+     "open": false,
+     "news": "2026-12-09-toyama-city-new-year-garbage",
+     "name": {
+      "en": "Garbage collection (Toyama City)",
+      "easy": "ごみ（とやまし）",
+      "ja": "ごみ収集（富山市）",
+      "vi": "Thu gom rác (thành phố Toyama)",
+      "id": "Pengambilan sampah (Kota Toyama)"
+     },
+     "when": {
+      "en": "No collection Dec 31 and Jan 1. The last day depends on your district",
+      "easy": "12がつ31にちと 1がつ1にちは ありません。さいごの ひは ちくで ちがいます",
+      "ja": "12月31日と1月1日は収集なし。年内の最後の日は地区で違います",
+      "vi": "Không thu gom 31/12 và 1/1. Ngày cuối tùy khu vực",
+      "id": "Tidak ada pada 31 Des dan 1 Jan. Hari terakhir tergantung wilayah"
+     }
+    },
+    {
+     "open": true,
+     "news": "2026-12-22-toyama-new-year-clinics-trams-post",
+     "tel": "076-425-9999",
+     "name": {
+      "en": "Emergency clinic, Toyama City",
+      "easy": "きゅうかんセンター（とやまし）",
+      "ja": "急患センター（富山市）",
+      "vi": "Phòng khám cấp cứu, TP Toyama",
+      "id": "Klinik darurat, Kota Toyama"
+     },
+     "when": {
+      "en": "Dec 30 – Jan 3, 9:00–17:30 and 18:30–24:00",
+      "easy": "12がつ30にち〜1がつ3にち、9:00〜17:30と 18:30〜24:00",
+      "ja": "12月30日〜1月3日、9:00〜17:30と18:30〜24:00",
+      "vi": "30/12 – 3/1, 9:00–17:30 và 18:30–24:00",
+      "id": "30 Des – 3 Jan, 9.00–17.30 dan 18.30–24.00"
+     }
+    },
+    {
+     "open": true,
+     "news": "2026-12-22-toyama-new-year-clinics-trams-post",
+     "tel": "0766-25-7111",
+     "name": {
+      "en": "Emergency clinic, Takaoka",
+      "easy": "きゅうかんセンター（たかおか）",
+      "ja": "急患医療センター（高岡市）",
+      "vi": "Phòng khám cấp cứu, Takaoka",
+      "id": "Klinik darurat, Takaoka"
+     },
+     "when": {
+      "en": "Dec 30 – Jan 3, 9:00–17:00 and 18:00–22:30",
+      "easy": "12がつ30にち〜1がつ3にち、9:00〜17:00と 18:00〜22:30",
+      "ja": "12月30日〜1月3日、9:00〜17:00と18:00〜22:30",
+      "vi": "30/12 – 3/1, 9:00–17:00 và 18:00–22:30",
+      "id": "30 Des – 3 Jan, 9.00–17.00 dan 18.00–22.30"
+     }
+    },
+    {
+     "open": true,
+     "news": "2026-12-22-toyama-new-year-clinics-trams-post",
+     "name": {
+      "en": "City trams (Toyama)",
+      "easy": "しないでんしゃ（とやまし）",
+      "ja": "市内電車（富山市）",
+      "vi": "Tàu điện nội thành (Toyama)",
+      "id": "Trem kota (Toyama)"
+     },
+     "when": {
+      "en": "Run on Dec 31 and Jan 1",
+      "easy": "12がつ31にちも 1がつ1にちも はしります",
+      "ja": "12月31日も元日も運行",
+      "vi": "Chạy cả 31/12 và 1/1",
+      "id": "Beroperasi pada 31 Des dan 1 Jan"
+     }
+    }
+   ]
+  }
+ ]
+}

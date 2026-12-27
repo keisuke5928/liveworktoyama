@@ -1100,6 +1100,26 @@ def job_find_form(lang, total_link=True):
 JOB_CATS = ("care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other")
 
 
+HOLIDAY_BOXES = json.loads((C / "holiday-hours.json").read_text(encoding="utf-8"))["boxes"]
+
+
+def holiday_box(lang):
+    """What is open and closed over a long holiday. Shown only between its two dates (2026-12-27)."""
+    box = next((b for b in HOLIDAY_BOXES if b["from"] <= TODAY_JST.isoformat() <= b["until"]), None)
+    if not box:
+        return ""
+    groups = ""
+    for is_open in (False, True):
+        rows = ""
+        for r in (r for r in box["rows"] if r["open"] == is_open):
+            tel = f' <a class="hol-tel" href="tel:{r["tel"].replace("-", "")}">{esc(r["tel"])}</a>' if r.get("tel") else ""
+            rows += (f'<li><a class="hol-name" href="/{lang}/news/{r["news"]}/" data-cta="home_holiday">{esc(r["name"][lang])}</a>'
+                     f'<span>{esc(r["when"][lang])}</span>{tel}</li>')
+        groups += f'<div class="hol-{"open" if is_open else "closed"}"><h3>{esc(t(lang, "hol_open" if is_open else "hol_closed"))}</h3><ul>{rows}</ul></div>'
+    return (f'<section class="holiday" aria-labelledby="h-holiday"><h2 class="sh" id="h-holiday">{esc(box["title"][lang])}</h2>'
+            f'<div class="hol-groups">{groups}</div><p class="note">{esc(t(lang, "last_checked"))}: {fmt_date(box["checked"], lang)}</p></section>')
+
+
 def build_home(lang):
     """Top page (2026-12-18 owner brief): two pillars first (jobs, help), then one thing per section."""
     path = f"/{lang}/"
@@ -1118,6 +1138,9 @@ def build_home(lang):
         f'{hero_photo(lang)}</div>', cls="home-hero")
     # First visit from SNS or a poster QR: language and this season's guides, without covering the two hero buttons
     body += "\n" + band(lang_chips(lang, lambda l: f"/{l}/", "home_lang_") + now_guide_chips(lang, "home_now_"), cls="first-visit")
+    hol = holiday_box(lang)
+    if hol:
+        body += "\n" + band(hol)
     # 2. Help by problem
     body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "home_help_h"))}</h2><a href="/{lang}/help/">{esc(t(lang, "help_all"))} →</a></div>{help_nav(lang)}')
     # 3. Job search + 3 featured jobs
