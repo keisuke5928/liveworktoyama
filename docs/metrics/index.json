@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-28",
  "note": "Google index status. Sections ending in /* are samples.",
  "sitemaps": {
   "/sitemap.xml": {
@@ -11,7 +11,7 @@
    "contents": [
     {
      "type": "web",
-     "submitted": "8149",
+     "submitted": "5861",
      "indexed": "0"
     }
    ]
@@ -103,8 +103,8 @@
    "checked": 17,
    "indexed": 3,
    "states": {
-    "Discovered - currently not indexed": 13,
-    "URL is unknown to Google": 1,
+    "Discovered - currently not indexed": 10,
+    "URL is unknown to Google": 4,
     "Submitted and indexed": 3
    }
   },
@@ -123,12 +123,12 @@
    }
   },
   "/easy/employers/*": {
-   "checked": 20,
-   "indexed": 11,
+   "checked": 8,
+   "indexed": 5,
    "states": {
-    "Submitted and indexed": 11,
-    "Discovered - currently not indexed": 7,
-    "URL is unknown to Google": 2
+    "Submitted and indexed": 5,
+    "URL is unknown to Google": 2,
+    "Discovered - currently not indexed": 1
    }
   },
   "/easy/guides": {
@@ -136,8 +136,8 @@
    "indexed": 33,
    "states": {
     "Submitted and indexed": 33,
-    "URL is unknown to Google": 13,
-    "Discovered - currently not indexed": 21
+    "Discovered - currently not indexed": 22,
+    "URL is unknown to Google": 12
    }
   },
   "/easy/help": {
@@ -156,19 +156,19 @@
   },
   "/easy/jobs/*": {
    "checked": 20,
-   "indexed": 18,
+   "indexed": 19,
    "states": {
-    "Discovered - currently not indexed": 2,
-    "Submitted and indexed": 18
+    "URL is unknown to Google": 1,
+    "Submitted and indexed": 19
    }
   },
   "/easy/news": {
-   "checked": 40,
+   "checked": 41,
    "indexed": 27,
    "states": {
     "Submitted and indexed": 27,
     "URL is unknown to Google": 6,
-    "Discovered - currently not indexed": 7
+    "Discovered - currently not indexed": 8
    }
   },
   "/easy/paid-leave": {
@@ -196,7 +196,7 @@
    "checked": 1,
    "indexed": 0,
    "states": {
-    "URL is unknown to Google": 1
+    "Discovered - currently not indexed": 1
    }
   },
   "/easy/towns": {
@@ -221,11 +221,11 @@
    }
   },
   "/en/employers/*": {
-   "checked": 20,
-   "indexed": 19,
+   "checked": 8,
+   "indexed": 7,
    "states": {
-    "Submitted and indexed": 19,
-    "URL is unknown to Google": 1
+    "Submitted and indexed": 7,
+    "Discovered - currently not indexed": 1
    }
   },
   "/en/guides": {
@@ -233,8 +233,8 @@
    "indexed": 33,
    "states": {
     "Submitted and indexed": 33,
-    "URL is unknown to Google": 30,
-    "Discovered - currently not indexed": 4
+    "Discovered - currently not indexed": 20,
+    "URL is unknown to Google": 14
    }
   },
   "/en/help": {
@@ -253,17 +253,18 @@
   },
   "/en/jobs/*": {
    "checked": 20,
-   "indexed": 20,
+   "indexed": 19,
    "states": {
-    "Submitted and indexed": 20
+    "Submitted and indexed": 19,
+    "Discovered - currently not indexed": 1
    }
   },
   "/en/news": {
-   "checked": 40,
+   "checked": 41,
    "indexed": 32,
    "states": {
     "Submitted and indexed": 32,
-    "URL is unknown to Google": 4,
+    "URL is unknown to Google": 5,
     "Discovered - currently not indexed": 4
    }
   },
@@ -271,14 +272,14 @@
    "checked": 1,
    "indexed": 0,
    "states": {
-    "URL is unknown to Google": 1
+    "Discovered - currently not indexed": 1
    }
   },
   "/en/search": {
    "checked": 1,
    "indexed": 0,
    "states": {
-    "URL is unknown to Google": 1
+    "Discovered - currently not indexed": 1
    }
   },
   "/en/students": {
@@ -292,7 +293,7 @@
    "checked": 1,
    "indexed": 0,
    "states": {
-    "URL is unknown to Google": 1
+    "Discovered - currently not indexed": 1
    }
   },
   "/en/towns": {
@@ -317,12 +318,12 @@
    }
   },
   "/id/employers/*": {
-   "checked": 20,
-   "indexed": 10,
+   "checked": 8,
+   "indexed": 5,
    "states": {
-    "Submitted and indexed": 10,
-    "URL is unknown to Google": 5,
-    "Discovered - currently not indexed": 5
+    "Submitted and indexed": 5,
+    "URL is unknown to Google": 1,
+    "Discovered - currently not indexed": 2
    }
   },
   "/id/guides": {
@@ -330,8 +331,8 @@
    "indexed": 33,
    "states": {
     "Submitted and indexed": 33,
-    "Discovered - currently not indexed": 27,
-    "URL is unknown to Google": 7
+    "Discovered - currently not indexed": 25,
+    "URL is unknown to Google": 9
    }
   },
   "/id/help": {
@@ -350,27 +351,26 @@
   },
   "/id/jobs/*": {
    "checked": 20,
-   "indexed": 16,
+   "indexed": 18,
    "states": {
-    "URL is unknown to Google": 1,
-    "Discovered - currently not indexed": 3,
-    "Submitted and indexed": 16
+    "URL is unknown to Google": 2,
+    "Submitted and indexed": 18
    }
   },
   "/id/news": {
-   "checked": 40,
+   "checked": 41,
    "indexed": 36,
    "states": {
     "Submitted and indexed": 36,
-    "Discovered - currently not indexed": 3,
-    "URL is unknown to Google": 1
+    "URL is unknown to Google": 1,
+    "Discovered - currently not indexed": 4
    }
   },
   "/id/paid-leave": {
    "checked": 1,
    "indexed": 0,
    "states": {
-    "URL is unknown to Google": 1
+    "Discovered - currently not indexed": 1
    }
   },
   "/id/search": {
@@ -428,8 +428,8 @@
    "indexed": 33,
    "states": {
     "Submitted and indexed": 33,
-    "URL is unknown to Google": 10,
-    "Discovered - currently not indexed": 24
+    "Discovered - currently not indexed": 28,
+    "URL is unknown to Google": 6
    }
   },
   "/ja/help": {
@@ -454,10 +454,11 @@
    }
   },
   "/ja/news": {
-   "checked": 40,
+   "checked": 41,
    "indexed": 35,
    "states": {
     "Submitted and indexed": 35,
+    "URL is unknown to Google": 1,
     "Discovered - currently not indexed": 5
    }
   },
@@ -532,12 +533,12 @@
    }
   },
   "/vi/employers/*": {
-   "checked": 20,
-   "indexed": 9,
+   "checked": 8,
+   "indexed": 4,
    "states": {
-    "Submitted and indexed": 9,
-    "Discovered - currently not indexed": 8,
-    "URL is unknown to Google": 3
+    "Submitted and indexed": 4,
+    "Discovered - currently not indexed": 3,
+    "URL is unknown to Google": 1
    }
   },
   "/vi/guides": {
@@ -545,8 +546,8 @@
    "indexed": 33,
    "states": {
     "Submitted and indexed": 33,
-    "URL is unknown to Google": 12,
-    "Discovered - currently not indexed": 22
+    "URL is unknown to Google": 9,
+    "Discovered - currently not indexed": 25
    }
   },
   "/vi/help": {
@@ -567,25 +568,24 @@
    "checked": 20,
    "indexed": 19,
    "states": {
-    "Discovered - currently not indexed": 1,
+    "URL is unknown to Google": 1,
     "Submitted and indexed": 19
    }
   },
   "/vi/news": {
-   "checked": 40,
-   "indexed": 35,
+   "checked": 41,
+   "indexed": 36,
    "states": {
-    "Submitted and indexed": 35,
-    "Discovered - currently not indexed": 3,
+    "Submitted and indexed": 36,
     "URL is unknown to Google": 1,
-    "Crawled - currently not indexed": 1
+    "Discovered - currently not indexed": 4
    }
   },
   "/vi/paid-leave": {
    "checked": 1,
    "indexed": 0,
    "states": {
-    "URL is unknown to Google": 1
+    "Discovered - currently not indexed": 1
    }
   },
   "/vi/search": {
@@ -647,13 +647,13 @@
    "state": "Discovered - currently not indexed"
   },
   "/business/column/2026-12-22-multilingual-menu-pop-google-maps/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/business/column/2026-12-22-residence-renewal-change-company-docs/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/business/column/2026-12-22-workers-comp-disaster-preparedness-toyama/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/business/column/2026-12-22-year-end-tax-dependents-social-insurance-toyama/": {
    "state": "Discovered - currently not indexed"
@@ -667,38 +667,20 @@
   "/business/column/2026-12-23-toyama-subsidies-foreign-workers/": {
    "state": "Discovered - currently not indexed"
   },
-  "/easy/employers/c-148dfe448a/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/easy/employers/c-4cb047b2c7/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/easy/employers/c-718f80cb2e/": {
+  "/easy/employers/seikokai-shimada/": {
    "state": "URL is unknown to Google"
   },
-  "/easy/employers/c-92eefa5989/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/easy/employers/c-b9964eefd9/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/easy/employers/c-c96cee27d4/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/easy/employers/c-d65a76169f/": {
+  "/easy/employers/takaoka-seisakusho/": {
    "state": "URL is unknown to Google"
   },
-  "/easy/employers/c-e92edfa5c4/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/easy/employers/c-f8cd7f9389/": {
+  "/easy/employers/village-field/": {
    "state": "Discovered - currently not indexed"
   },
   "/easy/guides/bringing-family-to-japan/": {
    "state": "URL is unknown to Google"
   },
   "/easy/guides/dentist-and-pharmacy/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/easy/guides/getting-around-without-a-car/": {
    "state": "Discovered - currently not indexed"
@@ -707,7 +689,7 @@
    "state": "Discovered - currently not indexed"
   },
   "/easy/guides/health-checkups-and-vaccines/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/easy/guides/heavy-snow-trains-buses-roads/": {
    "state": "URL is unknown to Google"
@@ -722,7 +704,7 @@
    "state": "URL is unknown to Google"
   },
   "/easy/guides/marriage-and-divorce/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/easy/guides/minimum-wage-in-japan/": {
    "state": "Discovered - currently not indexed"
@@ -731,34 +713,34 @@
    "state": "Discovered - currently not indexed"
   },
   "/easy/guides/my-number-card/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/easy/guides/national-health-insurance/": {
    "state": "Discovered - currently not indexed"
   },
   "/easy/guides/national-pension/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/easy/guides/nursery-and-school/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/easy/guides/online-residence-application/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/easy/guides/overtime-pay-in-japan/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/easy/guides/owning-a-car/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/easy/guides/passport-renewal-loss/": {
    "state": "URL is unknown to Google"
   },
   "/easy/guides/pay-in-toyama/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/easy/guides/pension-lump-sum/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/easy/guides/permanent-residence/": {
    "state": "Discovered - currently not indexed"
@@ -767,7 +749,7 @@
    "state": "Discovered - currently not indexed"
   },
   "/easy/guides/public-holidays-in-japan/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/easy/guides/public-housing/": {
    "state": "URL is unknown to Google"
@@ -782,37 +764,34 @@
    "state": "Discovered - currently not indexed"
   },
   "/easy/guides/starting-utilities/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/easy/guides/study-in-toyama/": {
    "state": "Discovered - currently not indexed"
   },
   "/easy/guides/tet-2027-in-toyama/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/easy/guides/toyama-immigration-office/": {
    "state": "Discovered - currently not indexed"
   },
   "/easy/guides/unpaid-tax-and-visa/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/easy/jobs/asahi/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/easy/jobs/tonami/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/easy/news/2026-11-28-shinminato-uchikawa/": {
    "state": "Discovered - currently not indexed"
   },
   "/easy/news/2026-11-28-takaoka-daibutsu/": {
-   "state": "URL is unknown to Google"
-  },
-  "/easy/news/2026-11-28-toyama-minimum-wage-1119/": {
    "state": "Discovered - currently not indexed"
   },
-  "/easy/news/2026-11-29-bicycle-blue-tickets/": {
+  "/easy/news/2026-11-28-toyama-minimum-wage-1119/": {
    "state": "URL is unknown to Google"
+  },
+  "/easy/news/2026-11-29-bicycle-blue-tickets/": {
+   "state": "Discovered - currently not indexed"
   },
   "/easy/news/2026-11-29-disaster-alerts-in-your-language/": {
    "state": "URL is unknown to Google"
@@ -827,18 +806,21 @@
    "state": "Discovered - currently not indexed"
   },
   "/easy/news/2026-11-29-year-end-tax-family-abroad/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/easy/news/2026-12-21-applying-from-abroad/": {
    "state": "URL is unknown to Google"
   },
   "/easy/news/2026-12-22-toyama-new-year-clinics-trams-post/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/easy/news/2026-12-23-sim-card-id-check-2027/": {
    "state": "URL is unknown to Google"
   },
+  "/easy/news/2026-12-23-sim-card-id-check-2027/": {
+   "state": "Discovered - currently not indexed"
+  },
   "/easy/news/2026-12-25-takaoka-new-year-visit/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/easy/news/2026-12-28-new-year-trip-snow-roads-buses/": {
    "state": "URL is unknown to Google"
   },
   "/easy/paid-leave/": {
@@ -848,24 +830,24 @@
    "state": "Discovered - currently not indexed"
   },
   "/easy/take-home-pay/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/": {
    "state": "Duplicate, Google chose different canonical than user",
    "crawled": "2026-12-21",
    "canonical": "https://liveworktoyama.com/"
   },
-  "/en/employers/c-db604faffb/": {
-   "state": "URL is unknown to Google"
+  "/en/employers/takaoka-seisakusho/": {
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/bringing-family-to-japan/": {
    "state": "URL is unknown to Google"
   },
   "/en/guides/dentist-and-pharmacy/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/getting-around-without-a-car/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/halal-food-in-toyama/": {
    "state": "URL is unknown to Google"
@@ -883,13 +865,13 @@
    "state": "URL is unknown to Google"
   },
   "/en/guides/jlpt-in-japan/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/marriage-and-divorce/": {
    "state": "URL is unknown to Google"
   },
   "/en/guides/minimum-wage-in-japan/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/moving-out/": {
    "state": "Discovered - currently not indexed"
@@ -898,61 +880,61 @@
    "state": "URL is unknown to Google"
   },
   "/en/guides/national-health-insurance/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/national-pension/": {
    "state": "URL is unknown to Google"
   },
   "/en/guides/nursery-and-school/": {
-   "state": "URL is unknown to Google"
-  },
-  "/en/guides/online-residence-application/": {
-   "state": "URL is unknown to Google"
-  },
-  "/en/guides/overtime-pay-in-japan/": {
-   "state": "URL is unknown to Google"
-  },
-  "/en/guides/owning-a-car/": {
-   "state": "URL is unknown to Google"
-  },
-  "/en/guides/passport-renewal-loss/": {
    "state": "Discovered - currently not indexed"
   },
-  "/en/guides/pay-in-toyama/": {
+  "/en/guides/online-residence-application/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/overtime-pay-in-japan/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/owning-a-car/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/guides/passport-renewal-loss/": {
    "state": "URL is unknown to Google"
+  },
+  "/en/guides/pay-in-toyama/": {
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/pension-lump-sum/": {
    "state": "URL is unknown to Google"
   },
   "/en/guides/permanent-residence/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/pregnancy-and-birth/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/public-holidays-in-japan/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/public-housing/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/scams-and-illegal-jobs/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/sending-money-abroad/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/specified-skilled-worker-2/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/starting-utilities/": {
    "state": "URL is unknown to Google"
   },
   "/en/guides/study-in-toyama/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/guides/tet-2027-in-toyama/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/en/guides/toyama-immigration-office/": {
    "state": "URL is unknown to Google"
@@ -960,8 +942,11 @@
   "/en/guides/unpaid-tax-and-visa/": {
    "state": "URL is unknown to Google"
   },
-  "/en/news/2026-11-28-takaoka-daibutsu/": {
+  "/en/jobs/tateyama/care/": {
    "state": "Discovered - currently not indexed"
+  },
+  "/en/news/2026-11-28-takaoka-daibutsu/": {
+   "state": "URL is unknown to Google"
   },
   "/en/news/2026-11-29-year-end-tax-family-abroad/": {
    "state": "Discovered - currently not indexed"
@@ -970,79 +955,61 @@
    "state": "Discovered - currently not indexed"
   },
   "/en/news/2026-12-04-toyama-glass-art-museum/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/en/news/2026-12-21-applying-from-abroad/": {
    "state": "URL is unknown to Google"
   },
   "/en/news/2026-12-22-toyama-new-year-clinics-trams-post/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/news/2026-12-23-sim-card-id-check-2027/": {
    "state": "URL is unknown to Google"
   },
   "/en/news/2026-12-25-takaoka-new-year-visit/": {
+   "state": "Discovered - currently not indexed"
+  },
+  "/en/news/2026-12-28-new-year-trip-snow-roads-buses/": {
    "state": "URL is unknown to Google"
   },
   "/en/paid-leave/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/search/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/en/take-home-pay/": {
-   "state": "URL is unknown to Google"
-  },
-  "/id/employers/c-148dfe448a/": {
-   "state": "URL is unknown to Google"
-  },
-  "/id/employers/c-4cb047b2c7/": {
    "state": "Discovered - currently not indexed"
   },
-  "/id/employers/c-718f80cb2e/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/id/employers/c-78e9489a74/": {
+  "/id/employers/seikokai-shimada/": {
    "state": "URL is unknown to Google"
   },
-  "/id/employers/c-92eefa5989/": {
+  "/id/employers/takaoka-seisakusho/": {
    "state": "Discovered - currently not indexed"
   },
-  "/id/employers/c-a399d75579/": {
-   "state": "URL is unknown to Google"
-  },
-  "/id/employers/c-b9964eefd9/": {
-   "state": "URL is unknown to Google"
-  },
-  "/id/employers/c-c96cee27d4/": {
+  "/id/employers/village-field/": {
    "state": "Discovered - currently not indexed"
-  },
-  "/id/employers/c-e92edfa5c4/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/id/employers/c-f8cd7f9389/": {
-   "state": "URL is unknown to Google"
   },
   "/id/guides/bringing-family-to-japan/": {
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/dentist-and-pharmacy/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/id/guides/getting-around-without-a-car/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/id/guides/halal-food-in-toyama/": {
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/health-checkups-and-vaccines/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/id/guides/heavy-snow-trains-buses-roads/": {
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/high-medical-costs/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/id/guides/ikusei-shuro/": {
    "state": "Discovered - currently not indexed"
@@ -1051,13 +1018,13 @@
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/marriage-and-divorce/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/id/guides/minimum-wage-in-japan/": {
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/moving-out/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/id/guides/my-number-card/": {
    "state": "URL is unknown to Google"
@@ -1072,7 +1039,7 @@
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/online-residence-application/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/id/guides/overtime-pay-in-japan/": {
    "state": "Discovered - currently not indexed"
@@ -1081,7 +1048,7 @@
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/passport-renewal-loss/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/id/guides/pay-in-toyama/": {
    "state": "Discovered - currently not indexed"
@@ -1090,10 +1057,10 @@
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/permanent-residence/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/id/guides/pregnancy-and-birth/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/id/guides/public-holidays-in-japan/": {
    "state": "Discovered - currently not indexed"
@@ -1111,13 +1078,13 @@
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/starting-utilities/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/id/guides/study-in-toyama/": {
    "state": "Discovered - currently not indexed"
   },
   "/id/guides/tet-2027-in-toyama/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/id/guides/toyama-immigration-office/": {
    "state": "Discovered - currently not indexed"
@@ -1129,19 +1096,13 @@
    "state": "URL is unknown to Google"
   },
   "/id/jobs/himi/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/id/jobs/nanto/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/id/jobs/tateyama/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/id/news/2026-12-21-applying-from-abroad/": {
    "state": "Discovered - currently not indexed"
   },
   "/id/news/2026-12-22-toyama-new-year-clinics-trams-post/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/id/news/2026-12-23-sim-card-id-check-2027/": {
    "state": "Discovered - currently not indexed"
@@ -1149,23 +1110,26 @@
   "/id/news/2026-12-25-takaoka-new-year-visit/": {
    "state": "Discovered - currently not indexed"
   },
-  "/id/paid-leave/": {
+  "/id/news/2026-12-28-new-year-trip-snow-roads-buses/": {
    "state": "URL is unknown to Google"
+  },
+  "/id/paid-leave/": {
+   "state": "Discovered - currently not indexed"
   },
   "/id/take-home-pay/": {
    "state": "Discovered - currently not indexed"
   },
-  "/ja/employers/c-db604faffb/": {
+  "/ja/employers/c-4a9db1e752/": {
    "state": "URL is unknown to Google"
   },
-  "/ja/employers/c-e8357ab452/": {
+  "/ja/employers/c-5a1598060d/": {
    "state": "URL is unknown to Google"
   },
   "/ja/guides/bringing-family-to-japan/": {
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/dentist-and-pharmacy/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/ja/guides/getting-around-without-a-car/": {
    "state": "Discovered - currently not indexed"
@@ -1174,37 +1138,37 @@
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/health-checkups-and-vaccines/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/ja/guides/heavy-snow-trains-buses-roads/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/ja/guides/high-medical-costs/": {
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/ikusei-shuro/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/ja/guides/jlpt-in-japan/": {
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/marriage-and-divorce/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/ja/guides/minimum-wage-in-japan/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/ja/guides/moving-out/": {
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/my-number-card/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/ja/guides/national-health-insurance/": {
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/national-pension/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/ja/guides/nursery-and-school/": {
    "state": "Discovered - currently not indexed"
@@ -1216,13 +1180,13 @@
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/owning-a-car/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/ja/guides/passport-renewal-loss/": {
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/pay-in-toyama/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/ja/guides/pension-lump-sum/": {
    "state": "Discovered - currently not indexed"
@@ -1231,10 +1195,10 @@
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/pregnancy-and-birth/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/ja/guides/public-holidays-in-japan/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/ja/guides/public-housing/": {
    "state": "Discovered - currently not indexed"
@@ -1246,10 +1210,10 @@
    "state": "Discovered - currently not indexed"
   },
   "/ja/guides/specified-skilled-worker-2/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/ja/guides/starting-utilities/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/ja/guides/study-in-toyama/": {
    "state": "URL is unknown to Google"
@@ -1278,50 +1242,32 @@
   "/ja/news/2026-12-25-takaoka-new-year-visit/": {
    "state": "Discovered - currently not indexed"
   },
+  "/ja/news/2026-12-28-new-year-trip-snow-roads-buses/": {
+   "state": "URL is unknown to Google"
+  },
   "/ja/paid-leave/": {
    "state": "Discovered - currently not indexed"
   },
   "/ja/take-home-pay/": {
    "state": "Discovered - currently not indexed"
   },
-  "/vi/employers/c-148dfe448a/": {
+  "/vi/employers/greens/": {
    "state": "Discovered - currently not indexed"
   },
-  "/vi/employers/c-3f6d2a18ed/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/vi/employers/c-4cb047b2c7/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/vi/employers/c-718f80cb2e/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/vi/employers/c-78e9489a74/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/vi/employers/c-8bfe699b8f/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/vi/employers/c-92eefa5989/": {
-   "state": "Discovered - currently not indexed"
-  },
-  "/vi/employers/c-a399d75579/": {
+  "/vi/employers/seikokai-shimada/": {
    "state": "URL is unknown to Google"
   },
-  "/vi/employers/c-c96cee27d4/": {
-   "state": "URL is unknown to Google"
+  "/vi/employers/takaoka-seisakusho/": {
+   "state": "Discovered - currently not indexed"
   },
-  "/vi/employers/c-d65a76169f/": {
-   "state": "URL is unknown to Google"
-  },
-  "/vi/employers/c-f8cd7f9389/": {
+  "/vi/employers/village-field/": {
    "state": "Discovered - currently not indexed"
   },
   "/vi/guides/bringing-family-to-japan/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/guides/dentist-and-pharmacy/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/vi/guides/getting-around-without-a-car/": {
    "state": "Discovered - currently not indexed"
@@ -1336,25 +1282,25 @@
    "state": "Discovered - currently not indexed"
   },
   "/vi/guides/high-medical-costs/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/vi/guides/ikusei-shuro/": {
    "state": "Discovered - currently not indexed"
   },
   "/vi/guides/jlpt-in-japan/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/guides/marriage-and-divorce/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/guides/minimum-wage-in-japan/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/guides/moving-out/": {
    "state": "Discovered - currently not indexed"
   },
   "/vi/guides/my-number-card/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/vi/guides/national-health-insurance/": {
    "state": "Discovered - currently not indexed"
@@ -1366,7 +1312,7 @@
    "state": "Discovered - currently not indexed"
   },
   "/vi/guides/online-residence-application/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/vi/guides/overtime-pay-in-japan/": {
    "state": "Discovered - currently not indexed"
@@ -1378,31 +1324,31 @@
    "state": "Discovered - currently not indexed"
   },
   "/vi/guides/pay-in-toyama/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/vi/guides/pension-lump-sum/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/guides/permanent-residence/": {
    "state": "Discovered - currently not indexed"
   },
   "/vi/guides/pregnancy-and-birth/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/guides/public-holidays-in-japan/": {
    "state": "Discovered - currently not indexed"
   },
   "/vi/guides/public-housing/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/vi/guides/scams-and-illegal-jobs/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/guides/sending-money-abroad/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/guides/specified-skilled-worker-2/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/guides/starting-utilities/": {
    "state": "Discovered - currently not indexed"
@@ -1411,20 +1357,16 @@
    "state": "Discovered - currently not indexed"
   },
   "/vi/guides/tet-2027-in-toyama/": {
-   "state": "Discovered - currently not indexed"
+   "state": "URL is unknown to Google"
   },
   "/vi/guides/toyama-immigration-office/": {
    "state": "URL is unknown to Google"
   },
   "/vi/guides/unpaid-tax-and-visa/": {
-   "state": "URL is unknown to Google"
-  },
-  "/vi/jobs/asahi/": {
    "state": "Discovered - currently not indexed"
   },
-  "/vi/news/2026-12-16-foreign-truck-taxi-bus-drivers/": {
-   "state": "Crawled - currently not indexed",
-   "crawled": "2026-12-16"
+  "/vi/jobs/asahi/": {
+   "state": "URL is unknown to Google"
   },
   "/vi/news/2026-12-21-applying-from-abroad/": {
    "state": "Discovered - currently not indexed"
@@ -1433,13 +1375,16 @@
    "state": "Discovered - currently not indexed"
   },
   "/vi/news/2026-12-23-sim-card-id-check-2027/": {
-   "state": "URL is unknown to Google"
+   "state": "Discovered - currently not indexed"
   },
   "/vi/news/2026-12-25-takaoka-new-year-visit/": {
    "state": "Discovered - currently not indexed"
   },
-  "/vi/paid-leave/": {
+  "/vi/news/2026-12-28-new-year-trip-snow-roads-buses/": {
    "state": "URL is unknown to Google"
+  },
+  "/vi/paid-leave/": {
+   "state": "Discovered - currently not indexed"
   },
   "/vi/take-home-pay/": {
    "state": "Discovered - currently not indexed"

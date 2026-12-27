@@ -1,9 +1,39 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-28",
  "note": "Outside links in content/. gone = fix now, moved = the document is probably gone, unsure = open by hand",
- "checked": 533,
- "gone": {},
- "moved": {},
+ "checked": 614,
+ "gone": {
+  "https://tulipfair.or.jp/%e5%ad%a3%e7%af%80%e5%b1%95%e7%a4%ba%e3%80%8c%e5%86%ac%e3%81%ae%e5%ba%ad%ef%bd%9e%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%ef%bd%9e%e3%80%8d%e9%96%8b%e5%82%ac%e4%b8%ad%ef%bc%81-2/": {
+   "why": "404 ",
+   "files": [
+    "content/news/2026-12-11-tonami-tulip-winter-lights/meta.json"
+   ]
+  },
+  "https://www.pref.toyama.jp/102211/sushitoyamasns.html": {
+   "why": "404 ",
+   "files": [
+    "content/business-column/2026-12-22-multilingual-menu-pop-google-maps.html"
+   ]
+  },
+  "https://www.pref.toyama.jp/documents/45052/kyukyu.pdf": {
+   "why": "404 ",
+   "files": [
+    "content/guides/dentist-and-pharmacy/easy.md",
+    "content/guides/dentist-and-pharmacy/en.md",
+    "content/guides/dentist-and-pharmacy/id.md",
+    "content/guides/dentist-and-pharmacy/ja.md",
+    "content/guides/dentist-and-pharmacy/vi.md"
+   ]
+  }
+ },
+ "moved": {
+  "https://www.jobs-go.jp/jobs/detail/16010-24268561": {
+   "why": "-> https://www.jobs-go.jp/",
+   "files": [
+    "content/employers/village-field.json"
+   ]
+  }
+ },
  "unsure": {
   "https://ikusapotoyama.city.toyama.lg.jp/LGArticle/Index/3124": {
    "why": "403",
@@ -91,18 +121,6 @@
     "content/guides/tet-2027-in-toyama/vi.md"
    ]
   },
-  "https://www.pref.toyama.lg.jp/1602/tochikairyoukikaku/r8fuyunokyoukakikan.html": {
-   "why": "000 curl: (28) Connection timed out after 20002 milliseconds",
-   "files": [
-    "content/news/2026-11-30-toyama-winter-waterway-safety/meta.json"
-   ]
-  },
-  "https://www.pref.toyama.lg.jp/documents/58212/fuyunokyoukakikannnogaiyou.pdf": {
-   "why": "000 curl: (60) SSL: no alternative certificate subject name matches target hostname 'www.pref.toyama.lg.jp'",
-   "files": [
-    "content/news/2026-11-30-toyama-winter-waterway-safety/meta.json"
-   ]
-  },
   "https://www.pu-toyama.ac.jp/tpu/wp-content/uploads/2026/09/618b29a2e062b06d8f196a27a2f898c1.pdf": {
    "why": "403",
    "files": [
@@ -111,6 +129,18 @@
     "content/guides/study-in-toyama/id.md",
     "content/guides/study-in-toyama/ja.md",
     "content/guides/study-in-toyama/vi.md"
+   ]
+  },
+  "https://www.takagi-seiko.co.jp/": {
+   "why": "000 curl: (28) Connection timed out after 20002 milliseconds",
+   "files": [
+    "content/employers/takagi-seiko.json"
+   ]
+  },
+  "https://www.zuiryuji.jp/": {
+   "why": "000 curl: (28) Connection timed out after 20002 milliseconds",
+   "files": [
+    "content/news/2026-12-25-takaoka-new-year-visit/meta.json"
    ]
   }
  }

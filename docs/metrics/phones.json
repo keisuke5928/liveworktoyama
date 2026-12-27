@@ -1,0 +1,26 @@
+{
+ "generated": "2026-12-28",
+ "note": "Phone numbers in guides, help pages and columns that are on none of the linked official pages. Look at each one: a wrong number sends a reader in trouble to the wrong place",
+ "numbers": 114,
+ "pages": 488,
+ "not_opened": 11,
+ "look": {
+  "0120-922-229": [
+   "content/guides/driving-in-snow/easy.md",
+   "content/guides/driving-in-snow/ja.md"
+  ],
+  "03-3441-4201": [
+   "content/guides/passport-renewal-loss/easy.md",
+   "content/guides/passport-renewal-loss/ja.md"
+  ],
+  "050-3369-6616": [
+   "content/guides/driving-in-snow/easy.md",
+   "content/guides/driving-in-snow/en.md",
+   "content/guides/driving-in-snow/id.md",
+   "content/guides/driving-in-snow/ja.md",
+   "content/guides/driving-in-snow/vi.md",
+   "content/help/phones.json",
+   "content/help/topics.json"
+  ]
+ }
+}
