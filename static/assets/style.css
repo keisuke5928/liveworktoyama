@@ -160,6 +160,7 @@ details.lang .only{font-size:12.5px;color:var(--soft);padding:6px 12px 4px;margi
 #intro-kit,#print-kit{scroll-margin-top:90px}
 .btn.sm{min-height:44px;padding:0 16px;font-size:14.5px}
 button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
+.bizcol{margin-top:32px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font-size:14px}.bizcol p{margin:0}.bizcol b{display:block;font-size:13px;color:var(--soft)}.bizcol a{display:inline-block;padding:10px 0;min-height:44px}
 .bizlink{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
 .bizlink a{color:var(--soft)}
 .newslist{display:grid;gap:16px}

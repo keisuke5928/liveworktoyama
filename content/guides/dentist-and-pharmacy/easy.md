@@ -50,7 +50,7 @@ description: とやまで はいしゃと やっきょくの さがしかた、�
 +++ links
 - [やすみの ひの はいしゃ（とやまけん）](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
 - [とうばんの はいしゃ（とやまけん）](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5%E5%9C%A8%E5%AE%85%E5%BD%93%E7%95%AA%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
-- [きゅうきゅうの ハンドブック（とやまけん）](https://www.pref.toyama.jp/documents/45052/kyukyu.pdf)
+- [きゅうきゅうの ハンドブック（とやまけん）](https://www.pref.toyama.jp/1204/kurashi/kenkou/iryou/kj00012203.html)
 - [にちようび・しゅくじつの やっきょく（やくざいしかい）](https://www.tomiyaku.or.jp/holiday/)
 - [いりょう じょうほう ネット とやまの やっきょく](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2310/initializeYakk?pref=16)
 - [いりょう じょうほう ネット とやま](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2700/direct?prefCd=16)
