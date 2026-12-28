@@ -210,6 +210,12 @@ def plan(m, log, now):
     dates = due_dates(now)
     print("\n## 2. 期限が来た案内\n" + ("\n".join("- " + r for r in dates) or "なし"))
     links, phones = load(ROOT / "docs/metrics/links.json", {}), load(ROOT / "docs/metrics/phones.json", {})
+    # The checks run on Mondays: leave out what was fixed since (no longer in the files, or checked by hand)
+    texts = {p: p.read_text(encoding="utf-8") for p in {ROOT / w for g in (*links.get("gone", {}).values(), *links.get("moved", {}).values()) for w in g["files"]} if p.exists()}
+    for k in ("gone", "moved"):
+        links[k] = {u: v for u, v in links.get(k, {}).items() if any(u in texts.get(ROOT / w, "") for w in v["files"])}
+    done = (ROOT / "tools/phone_check.py").read_text(encoding="utf-8")
+    phones["look"] = {n: w for n, w in phones.get("look", {}).items() if f'"{n}":' not in done}
     broken = [f"- リンク切れ {u}（{len(v['files'])}ファイル）" for k in ("gone", "moved") for u, v in links.get(k, {}).items()]
     broken += [f"- 公式ページで見つからない電話番号 {n}（{w[0]} など{len(w)}ファイル）" for n, w in phones.get("look", {}).items()]
     print("\n## 2-2. リンク切れと電話番号（先に直す）\n" + ("\n".join(broken) or "なし"))

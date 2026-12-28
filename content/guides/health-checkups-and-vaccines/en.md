@@ -1,12 +1,12 @@
 title: Where can I get a health checkup or a vaccine in Toyama?
-description: Health checkups and vaccines in Toyama: company checkups, Toyama City specific health checks (until 28 December 2026, free), cancer screening, flu shots until 31 January 2027, and children’s routine vaccines. Official pages checked on 2026-12-22.
-og_description: Health checkups and vaccines in Toyama: company checkups, Toyama City specific health checks until 28 December 2026, cancer screening, and flu shots.
+description: Health checkups and vaccines in Toyama: company checkups, Toyama City specific health checks (free, the FY2026 period is over), cancer screening, flu shots until 31 January 2027, and children’s routine vaccines. Official pages checked on 2026-12-22.
+og_description: Health checkups and vaccines in Toyama: company checkups, Toyama City specific health checks, cancer screening, and flu shots.
 ---
 If you have a fever or pain, see [If you get sick or hurt](/en/guides/sick-or-hurt/). To join insurance, see [National Health Insurance](/en/guides/national-health-insurance/).
 
 ## Who is this for, and what should I do first?
 1. Who this is for: people who work in Toyama, people on Toyama City National Health Insurance, parents, and people thinking about a flu shot. First: check whether your company offers a checkup, and whether a city voucher has arrived.
-2. Toyama City specific health checks and cancer screening for FY2026 run until Monday 28 December 2026. Call a designated clinic before bookings fill up.
+2. Toyama City specific health checks and cancer screening for FY2026 closed on 28 December 2026. For the next fiscal year (from April 2027), wait for the city's notice, or ask the city office.
 3. Official pages were checked on 22 December 2026. If you live in another city, ask that city’s office.
 
 ## Do I have to take a company health checkup?
@@ -15,14 +15,14 @@ If you have a fever or pain, see [If you get sick or hurt](/en/guides/sick-or-hu
 3. The company keeps the result. If you do not understand it, ask your company or the checkup clinic.
 
 ## Who can take Toyama City’s specific health check?
-1. People aged 40 to 74 who are on Toyama City National Health Insurance. The FY2026 period is 15 May to 28 December. The checkup is free.
-2. Vouchers were sent in mid-May. If you joined NHI on or after 2 April 2026 and want the checkup, call the Insurance and Pension Division (076-443-2271).
+1. People aged 40 to 74 who are on Toyama City National Health Insurance. The FY2026 period was 15 May to 28 December 2026 and is now over. The checkup is free.
+2. Vouchers were sent in mid-May. If you do not know whether you can take it next year, call the Insurance and Pension Division (076-443-2271).
 3. Book first. Bring the voucher and proof of insurance, such as a Myna health insurance card or an eligibility certificate.
 4. If you already had a company checkup, you may send the result to the city and have it treated as the city checkup. Check the conditions on the city page.
 5. People aged 75 or older, and some people aged 65 or older with a disability, take the late-stage elderly health check.
 
 ## When does cancer screening end?
-1. Toyama City cancer and milestone screening for FY2026 also runs from 15 May to 28 December 2026. Eligible people include NHI members and dependents of people on company health insurance.
+1. Toyama City cancer and milestone screening for FY2026 also ran from 15 May to 28 December 2026 and is now over. Eligible people include NHI members and dependents of people on company health insurance.
 2. Stomach, lung and colon screening: age 40 and over. Cervical cancer: women aged 20 and over. Breast cancer: women aged 40 and over. Cervical and breast screening are once every 2 years. Age is the age you reach in that fiscal year.
 3. Copay depends on the screening. Check the amount on your voucher. Contact: Public Health Center, Community Health Division, 076-428-1153.
 4. If you are on company health insurance, also ask your insurer.

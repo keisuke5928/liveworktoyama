@@ -1,12 +1,12 @@
 title: Di mana pemeriksaan kesehatan dan vaksin di Toyama?
-description: Pemeriksaan kesehatan dan vaksin di Toyama: pemeriksaan perusahaan, pemeriksaan kesehatan khusus Kota Toyama (sampai 28 Desember 2026, gratis), skrining kanker, vaksin flu sampai 31 Januari 2027, dan vaksin rutin anak. Halaman resmi dicek pada 2026-12-22.
-og_description: Pemeriksaan kesehatan dan vaksin di Toyama: pemeriksaan perusahaan, pemeriksaan khusus Kota Toyama sampai 28 Desember 2026, skrining kanker, vaksin flu.
+description: Pemeriksaan kesehatan dan vaksin di Toyama: pemeriksaan perusahaan, pemeriksaan kesehatan khusus Kota Toyama (gratis, periode 2026 sudah selesai), skrining kanker, vaksin flu sampai 31 Januari 2027, dan vaksin rutin anak. Halaman resmi dicek pada 2026-12-22.
+og_description: Pemeriksaan kesehatan dan vaksin di Toyama: pemeriksaan perusahaan, pemeriksaan khusus Kota Toyama, skrining kanker, vaksin flu.
 ---
 Jika demam atau nyeri, lihat [Jika sakit atau terluka](/id/guides/sick-or-hurt/). Cara ikut asuransi: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
 
 ## Untuk siapa, dan langkah pertama?
 1. Untuk siapa: orang yang bekerja di Toyama, peserta Asuransi Kesehatan Nasional Kota Toyama, orang tua, dan orang yang mempertimbangkan vaksin flu. Langkah pertama: cek apakah perusahaan memberi pemeriksaan, dan apakah kupon kota sudah datang.
-2. Pemeriksaan kesehatan khusus dan skrining kanker tahun 2026 Kota Toyama sampai Senin 28 Desember 2026. Telepon klinik yang ditunjuk sebelum jadwal penuh.
+2. Pemeriksaan kesehatan khusus dan skrining kanker tahun 2026 Kota Toyama sudah selesai pada 28 Desember 2026. Untuk tahun fiskal berikutnya (mulai April 2027), tunggu pemberitahuan kota atau tanyakan ke loket kota.
 3. Halaman resmi dicek pada 22 Desember 2026. Jika tinggal di kota lain, tanyakan ke loket kota itu.
 
 ## Apakah pemeriksaan kesehatan perusahaan wajib?
@@ -15,14 +15,14 @@ Jika demam atau nyeri, lihat [Jika sakit atau terluka](/id/guides/sick-or-hurt/)
 3. Perusahaan menyimpan hasilnya. Jika tidak paham, tanyakan ke perusahaan atau tempat pemeriksaan.
 
 ## Siapa yang bisa ikut pemeriksaan kesehatan khusus Kota Toyama?
-1. Orang usia 40–74 tahun yang ikut Asuransi Kesehatan Nasional Kota Toyama. Periode tahun 2026: 15 Mei sampai 28 Desember. Pemeriksaan gratis.
-2. Kupon dikirim pertengahan Mei. Jika masuk NHI pada atau setelah 2 April 2026 dan ingin diperiksa, telepon Divisi Asuransi dan Pensiun (076-443-2271).
+1. Orang usia 40–74 tahun yang ikut Asuransi Kesehatan Nasional Kota Toyama. Periode tahun 2026 (15 Mei sampai 28 Desember) sudah selesai. Pemeriksaan gratis.
+2. Kupon dikirim pertengahan Mei. Jika tidak tahu apakah Anda bisa ikut tahun depan, telepon Divisi Asuransi dan Pensiun (076-443-2271).
 3. Buat janji dulu. Bawa kupon dan bukti asuransi, seperti kartu asuransi My Number atau surat konfirmasi keanggotaan.
 4. Jika sudah diperiksa di perusahaan, Anda bisa mengirim hasil ke kota dan dianggap sudah ikut pemeriksaan kota. Cek syarat di halaman kota.
 5. Orang usia 75 tahun ke atas, dan sebagian orang usia 65 tahun ke atas yang punya disabilitas, ikut pemeriksaan kesehatan lansia tahap akhir.
 
 ## Skrining kanker sampai kapan?
-1. Skrining kanker dan pemeriksaan usia tertentu tahun 2026 Kota Toyama juga dari 15 Mei sampai 28 Desember 2026. Yang berhak termasuk peserta NHI dan tanggungan peserta asuransi perusahaan.
+1. Skrining kanker dan pemeriksaan usia tertentu tahun 2026 Kota Toyama juga berlangsung dari 15 Mei sampai 28 Desember 2026 dan sudah selesai. Yang berhak termasuk peserta NHI dan tanggungan peserta asuransi perusahaan.
 2. Kanker lambung, paru, dan usus besar: usia 40 ke atas. Kanker serviks: perempuan usia 20 ke atas. Kanker payudara: perempuan usia 40 ke atas. Serviks dan payudara sekali setiap 2 tahun. Usia adalah usia yang dicapai pada tahun fiskal itu.
 3. Biaya sendiri berbeda menurut jenis skrining. Lihat jumlah di kupon. Kontak: Divisi Kesehatan Masyarakat, Pusat Kesehatan, 076-428-1153.
 4. Jika ikut asuransi perusahaan, tanyakan juga ke penyelenggara asuransi Anda.
