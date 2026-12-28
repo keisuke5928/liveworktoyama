@@ -1,12 +1,12 @@
 title: Khám sức khỏe và tiêm chủng ở Toyama ở đâu?
-description: Khám sức khỏe và tiêm chủng ở Toyama: khám của công ty, khám sức khỏe đặc định của TP. Toyama (đến 28/12/2026, miễn phí), tầm soát ung thư, tiêm cúm đến 31/1/2027, và tiêm định kỳ cho trẻ. Trang chính thức kiểm tra ngày 2026-12-22.
-og_description: Khám sức khỏe và tiêm chủng ở Toyama: khám của công ty, khám đặc định của TP. Toyama đến 28/12/2026, tầm soát ung thư, tiêm cúm đến 31/1/2027.
+description: Khám sức khỏe và tiêm chủng ở Toyama: khám của công ty, khám sức khỏe đặc định của TP. Toyama (miễn phí, đợt năm 2026 đã kết thúc), tầm soát ung thư, tiêm cúm đến 31/1/2027, và tiêm định kỳ cho trẻ. Trang chính thức kiểm tra ngày 2026-12-22.
+og_description: Khám sức khỏe và tiêm chủng ở Toyama: khám của công ty, khám đặc định của TP. Toyama, tầm soát ung thư, tiêm cúm đến 31/1/2027.
 ---
 Nếu sốt hoặc đau, xem [Khi bị ốm hoặc bị thương](/vi/guides/sick-or-hurt/). Cách tham gia bảo hiểm: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
 
 ## Dành cho ai, việc làm trước là gì?
 1. Dành cho: người làm việc ở Toyama, người tham gia Bảo hiểm Y tế Quốc dân TP. Toyama, người có con, và người đang nghĩ đến tiêm cúm. Việc làm trước: xem công ty có khám sức khỏe không, và phiếu khám của thành phố đã đến chưa.
-2. Khám sức khỏe đặc định và tầm soát ung thư năm 2026 của TP. Toyama đến thứ Hai 28/12/2026. Hãy gọi phòng khám chỉ định trước khi hết chỗ.
+2. Khám sức khỏe đặc định và tầm soát ung thư năm 2026 của TP. Toyama đã kết thúc ngày 28/12/2026. Với năm tài chính sau (từ tháng 4/2027), hãy chờ thông báo của thành phố hoặc hỏi quầy của thành phố.
 3. Các trang chính thức được kiểm tra ngày 22/12/2026. Nếu sống ở thành phố khác, hãy hỏi quầy của thành phố đó.
 
 ## Có bắt buộc khám sức khỏe của công ty không?
@@ -15,14 +15,14 @@ Nếu sốt hoặc đau, xem [Khi bị ốm hoặc bị thương](/vi/guides/sic
 3. Công ty lưu kết quả. Nếu không hiểu, hãy hỏi công ty hoặc nơi khám.
 
 ## Ai được khám sức khỏe đặc định của TP. Toyama?
-1. Người 40–74 tuổi tham gia Bảo hiểm Y tế Quốc dân TP. Toyama. Thời gian năm 2026: 15/5 đến 28/12. Khám miễn phí.
-2. Phiếu khám đã gửi giữa tháng 5. Nếu tham gia NHI từ 2/4/2026 trở đi và muốn khám, gọi Phòng Bảo hiểm và Lương hưu (076-443-2271).
+1. Người 40–74 tuổi tham gia Bảo hiểm Y tế Quốc dân TP. Toyama. Đợt năm 2026 (15/5 đến 28/12) đã kết thúc. Khám miễn phí.
+2. Phiếu khám đã gửi giữa tháng 5. Nếu không biết năm sau mình có được khám không, gọi Phòng Bảo hiểm và Lương hưu (076-443-2271).
 3. Đặt lịch trước. Mang phiếu khám và giấy tờ bảo hiểm, như thẻ bảo hiểm My Number hoặc giấy xác nhận tư cách.
 4. Nếu đã khám ở công ty, bạn có thể nộp kết quả cho thành phố và được xem như đã khám của thành phố. Xem điều kiện trên trang thành phố.
 5. Người từ 75 tuổi, và một số người từ 65 tuổi có khuyết tật, thuộc khám sức khỏe người cao tuổi giai đoạn sau.
 
 ## Tầm soát ung thư đến khi nào?
-1. Tầm soát ung thư và khám theo mốc tuổi năm 2026 của TP. Toyama cũng từ 15/5 đến 28/12/2026. Đối tượng gồm người tham gia NHI và người phụ thuộc của người có bảo hiểm công ty.
+1. Tầm soát ung thư và khám theo mốc tuổi năm 2026 của TP. Toyama cũng diễn ra từ 15/5 đến 28/12/2026 và đã kết thúc. Đối tượng gồm người tham gia NHI và người phụ thuộc của người có bảo hiểm công ty.
 2. Ung thư dạ dày, phổi, đại trực tràng: từ 40 tuổi. Ung thư cổ tử cung: nữ từ 20 tuổi. Ung thư vú: nữ từ 40 tuổi. Cổ tử cung và vú là 2 năm một lần. Tuổi là tuổi đạt trong năm tài chính đó.
 3. Phần tự trả tùy loại khám. Xem số tiền trên phiếu. Liên hệ: Phòng Sức khỏe cộng đồng, Trung tâm y tế, 076-428-1153.
 4. Nếu có bảo hiểm công ty, cũng hỏi tổ chức bảo hiểm của bạn.
