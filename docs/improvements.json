@@ -1484,5 +1484,32 @@
    "engaged_jp": 42,
    "views_jp": 45
   }
+ },
+ {
+  "id": "2026-12-28-1",
+  "date": "2026-12-28",
+  "kind": "business",
+  "title": "育成就労の企業向けコラムと、日本語ガイド39本から関連コラムへのリンク",
+  "why": "コラムは17本中3本しか Google に登録されず、日本からの閲覧もほぼない → 読まれている日本語ガイドの最後から同じ話題のコラムへつなぎ、4月開始の育成就労に答える → コラムの登録数と guide_column・column_biz のクリック",
+  "pages": [
+   "/business/column/2026-12-28-ikusei-shuro-company-preparation/",
+   "/business/"
+  ],
+  "metric": "cta",
+  "undo": "build.py の guide_column の行を外す",
+  "check_from": "2027-01-13",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 3,
+   "views": 5,
+   "position": 2.0,
+   "engaged": 81,
+   "apply": 9,
+   "cta": 19,
+   "site_clicks": 11,
+   "site_impressions": 968,
+   "engaged_jp": 41,
+   "views_jp": 5
+  }
  }
 ]

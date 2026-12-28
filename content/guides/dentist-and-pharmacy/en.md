@@ -51,7 +51,6 @@ The health ministry says medicine you can buy without a prescription is sold at 
 +++ links
 - [Holiday and night dental care (Toyama Prefectural Dental Health Center, Japanese)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
 - [On-duty holiday dentists (Toyama Prefectural Dental Health Center, Japanese)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5%E5%9C%A8%E5%AE%85%E5%BD%93%E7%95%AA%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
-- [Emergency handbook, 10th edition (Toyama Prefecture, Japanese PDF)](https://www.pref.toyama.jp/documents/45052/kyukyu.pdf)
 - [Emergency handbook page (Toyama Prefecture, Japanese)](https://www.pref.toyama.jp/1204/kurashi/kenkou/iryou/kj00012203.html)
 - [Sunday and holiday pharmacies (Toyama Pharmaceutical Association, Japanese)](https://www.tomiyaku.or.jp/holiday/)
 - [Medical Information Net, Toyama pharmacies (MHLW)](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2310/initializeYakk?pref=16)

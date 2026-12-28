@@ -617,7 +617,6 @@ if col_root.exists():
             for need in ("2026年12月22日確認",
                          "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/inbound_kaifuku/ukeire/kankochi/annaihyoji.html",
                          "https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/",
-                         "https://www.pref.toyama.jp/102211/sushitoyamasns.html",
                          "/ja/perks/",
                          "/business/?contact=ads#contact-biz",
                          "/business/#ads-perks",

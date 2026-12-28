@@ -50,7 +50,6 @@ Bộ Y tế nói thuốc mua không cần đơn được bán ở nhà thuốc v
 +++ links
 - [Khám răng ngày nghỉ và đêm (Trung tâm nha khoa tỉnh Toyama, tiếng Nhật)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
 - [Nha sĩ trực ngày nghỉ (tiếng Nhật)](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5%E5%9C%A8%E5%AE%85%E5%BD%93%E7%95%AA%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
-- [Sổ tay cấp cứu, bản 10 (tỉnh Toyama, PDF tiếng Nhật)](https://www.pref.toyama.jp/documents/45052/kyukyu.pdf)
 - [Trang sổ tay cấp cứu (tỉnh Toyama, tiếng Nhật)](https://www.pref.toyama.jp/1204/kurashi/kenkou/iryou/kj00012203.html)
 - [Nhà thuốc Chủ nhật và ngày lễ (Hội Dược sĩ tỉnh Toyama, tiếng Nhật)](https://www.tomiyaku.or.jp/holiday/)
 - [Medical Information Net, nhà thuốc tỉnh Toyama](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2310/initializeYakk?pref=16)

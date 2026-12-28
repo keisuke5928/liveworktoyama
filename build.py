@@ -818,6 +818,41 @@ def alts(fn):
     return {l: fn(l) for l in LANGS}
 
 
+# Japanese guides that a company's own staff also read -> the column for them (ends of the file names in content/business-column)
+COLUMN_BY_GUIDE = {
+    "ikusei-shuro": "ikusei-shuro-company-preparation",
+    "driving-license": "tokutei-ginou-truck-driver", "driving-in-snow": "tokutei-ginou-truck-driver", "owning-a-car": "tokutei-ginou-truck-driver",
+    "working-in-logistics": "tokutei-ginou-logistics-warehouse",
+    "working-in-factories": "easy-japanese-safety-instructions", "working-in-care": "easy-japanese-safety-instructions",
+    "working-in-construction": "workers-comp-disaster-preparedness-toyama", "earthquakes-and-heavy-snow": "workers-comp-disaster-preparedness-toyama",
+    "working-in-restaurants": "hiring-international-students-part-time", "working-in-hotels": "hiring-international-students-part-time",
+    "working-in-retail": "hiring-international-students-part-time", "study-in-toyama": "hiring-international-students-part-time",
+    "toyama-immigration-office": "residence-renewal-change-company-docs", "renewing-your-stay": "residence-renewal-change-company-docs",
+    "online-residence-application": "residence-renewal-change-company-docs", "unpaid-tax-and-visa": "residence-renewal-change-company-docs",
+    "changing-jobs": "foreign-staff-exit-checklist-toyama", "leaving-a-job": "foreign-staff-exit-checklist-toyama",
+    "leaving-japan": "foreign-staff-exit-checklist-toyama", "pension-lump-sum": "foreign-staff-exit-checklist-toyama",
+    "tax-return": "year-end-tax-dependents-social-insurance-toyama", "resident-tax": "year-end-tax-dependents-social-insurance-toyama",
+    "pay-slip": "year-end-tax-dependents-social-insurance-toyama", "national-health-insurance": "year-end-tax-dependents-social-insurance-toyama",
+    "overtime-pay-in-japan": "tokutei-ginou-overtime", "rights-at-work": "tokutei-ginou-overtime",
+    "minimum-wage-in-japan": "job-posting-for-foreign-workers", "pay-in-toyama": "job-posting-for-foreign-workers",
+    "renting-an-apartment": "company-housing-rental-management-toyama", "public-housing": "company-housing-rental-management-toyama",
+    "moving-out": "company-housing-rental-management-toyama", "starting-utilities": "company-housing-rental-management-toyama",
+    "first-steps-in-toyama": "onboarding-life-checklist-toyama", "garbage-sorting": "onboarding-life-checklist-toyama",
+    "moving-procedures": "onboarding-life-checklist-toyama", "bank-account": "onboarding-life-checklist-toyama",
+    "learning-japanese": "first-month-retention-multilingual-rules", "specified-skilled-worker-2": "tokutei-ginou-overtime",
+}
+
+
+def guide_column(slug):
+    """One quiet line at the end of a Japanese guide for the reader who hires: the column on the same subject (2026-12-28)."""
+    name = COLUMN_BY_GUIDE.get(slug)
+    f = name and next((C / "business-column").glob(f"*-{name}.html"), None)
+    if not f:
+        return ""
+    title = re.search(r"^title:\s*(.+)$", f.read_text(encoding="utf-8"), re.M)[1]
+    return (f'<aside class="bizcol" lang="ja"><p><b>会社のご担当者さまへ</b><a data-cta="guide_column" href="/business/column/{f.stem}/">{esc(title)}</a></p></aside>')
+
+
 def bizlink(lang):
     return f'<p class="bizlink"><a href="/business/" lang="ja">{esc(t(lang, "bizlink"))}</a></p>'
 
@@ -1681,6 +1716,8 @@ def build_guide(g, lang):
     parts.append(share_block(lang, f"/{lang}/guides/{g['slug']}/", d["title"], kind="guide"))
     parts.append(f'<section class="sect" aria-labelledby="h-rel"><h2 id="h-rel">{esc(t(lang, "more_guides"))}</h2><ul>{rel}</ul></section>')
     parts.append(next_help_block(lang, "guide_help"))
+    if lang == "ja":
+        parts.append(guide_column(g["slug"]))
     parts.append(bizlink(lang))
     body = band("\n".join(parts), narrow=True)
     url = BASE + path
@@ -2810,12 +2847,12 @@ def build_employers_list(lang):
 # Practical columns for the company's own staff, by the kind of work (ends of the file names in content/business-column)
 COLUMNS_BY_CAT = {
     "logistics": ("tokutei-ginou-logistics-warehouse", "job-posting-for-foreign-workers"),
-    "manufacturing": ("easy-japanese-safety-instructions", "tokutei-ginou-overtime"),
-    "care": ("easy-japanese-safety-instructions", "first-month-retention-multilingual-rules"),
+    "manufacturing": ("ikusei-shuro-company-preparation", "easy-japanese-safety-instructions", "tokutei-ginou-overtime"),
+    "care": ("ikusei-shuro-company-preparation", "easy-japanese-safety-instructions", "first-month-retention-multilingual-rules"),
     "food": ("hiring-international-students-part-time", "easy-japanese-safety-instructions"),
     "retail": ("hiring-international-students-part-time", "multilingual-menu-pop-google-maps"),
     "hotel": ("hiring-international-students-part-time", "first-month-retention-multilingual-rules"),
-    "construction": ("workers-comp-disaster-preparedness-toyama", "tokutei-ginou-overtime"),
+    "construction": ("ikusei-shuro-company-preparation", "workers-comp-disaster-preparedness-toyama", "tokutei-ginou-overtime"),
     "office": ("residence-renewal-change-company-docs", "year-end-tax-dependents-social-insurance-toyama"),
     "agriculture": ("company-housing-rental-management-toyama", "onboarding-life-checklist-toyama"),
     "other": ("onboarding-life-checklist-toyama", "foreign-staff-exit-checklist-toyama"),

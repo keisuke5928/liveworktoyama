@@ -7,6 +7,7 @@ The source text in content/ stays as it is. When a page is built:
 4. "3 Japanese words" -> its own card, after "What this means for you"
 5. outings with a facts box at the top (at_a_glance): the same facts are not repeated in the text
 """
+import html
 import re
 
 LABEL_JA = re.compile(r"^([^:：。！？!?\[\]<>*]{1,30})：(?=\S)")
@@ -126,7 +127,7 @@ def column(body):
     toc = []
 
     def head(h):
-        toc.append((f"c{len(toc) + 1}", re.sub(r"<[^>]+>", "", h.group(1))))
+        toc.append((f"c{len(toc) + 1}", html.unescape(re.sub(r"<[^>]+>", "", h.group(1)))))
         return f'<h2 id="{toc[-1][0]}" tabindex="-1">{h.group(1)}</h2>'
     main = re.sub(r"<h2>(.*?)</h2>", head, main)
     if faq:

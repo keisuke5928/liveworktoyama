@@ -50,7 +50,6 @@ description: 富山で歯科と薬局の探し方、休日・夜間の救急歯�
 +++ links
 - [休日等歯科診療・休日夜間歯科診療（富山県歯科保健医療総合センター）](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5-%E4%BC%91%E6%97%A5%E5%A4%9C%E9%96%93%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
 - [休日在宅当番歯科診療（富山県歯科保健医療総合センター）](https://www.tdhc8020.com/%E4%BC%91%E6%97%A5%E5%9C%A8%E5%AE%85%E5%BD%93%E7%95%AA%E6%AD%AF%E7%A7%91%E8%A8%BA%E7%99%82/)
-- [救急受診ハンドブック 改訂第10版（富山県PDF）](https://www.pref.toyama.jp/documents/45052/kyukyu.pdf)
 - [救急受診ハンドブックのページ（富山県）](https://www.pref.toyama.jp/1204/kurashi/kenkou/iryou/kj00012203.html)
 - [日曜・祝日当番薬局一覧（富山県薬剤師会）](https://www.tomiyaku.or.jp/holiday/)
 - [医療情報ネット 富山県の薬局（厚生労働省）](https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2310/initializeYakk?pref=16)

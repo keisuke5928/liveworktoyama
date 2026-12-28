@@ -28,6 +28,9 @@ EXTRA = {
     "https://www.otit.go.jp/upload/docs/9ed29e4c92cc14fd3f8796de0a04b93a442f7d4a.pdf",  # OTIT phone lines by language
 }
 CHECKED = {
+    "03-3441-4201": "2026-12-28 kemlu.go.id/tokyo (page needs a browser): Embassy of Indonesia",
+    "050-3369-6616": "2026-12-28 MLIT road list 2026 (mlit.go.jp road_db/pdf/2026/15-6.pdf): JARTIC Toyama",
+    "0120-922-229": "2026-12-28 NEXCO Central page c-nexco.co.jp/topics/2640.html",
     "076-444-4099": "2026-12-23 Toyama Prefecture leaflet (same line as #7119)",
 }
 UA = {"User-Agent": "Mozilla/5.0 (compatible; phone check for a public information site)"}
