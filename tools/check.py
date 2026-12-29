@@ -697,7 +697,7 @@ if reels_dir.exists():
             if cfg.get("ai") or cfg.get("video"):
                 problems.append(f"reels/{f.name}: a reel with scenes must not have ai or video")
             for s in cfg["scenes"]:
-                if s.get("type") not in ("flip", "grid", "amount", "rows"):
+                if s.get("type") not in ("flip", "grid", "amount", "rows", "art"):
                     problems.append(f"reels/{f.name}: unknown scene type {s.get('type')}")
             for key in ("hook_easy", "cta"):
                 if not str(cfg.get(key) or "").strip():

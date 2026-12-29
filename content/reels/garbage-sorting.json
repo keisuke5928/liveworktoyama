@@ -1,13 +1,5 @@
 {
  "guide": "garbage-sorting",
- "images": [
-  "Tied clear garbage bags under a green net at a neighborhood collection spot in Japan, early morning, light snow",
-  "A kitchen wall with a plain blank calendar grid and a small plant beside it",
-  "Hands carrying a tied clear garbage bag along a quiet Japanese street at sunrise",
-  "Used batteries and plain unlabeled spray cans in a separate clear box on a kitchen floor",
-  "Neatly separated bins of plastic bottles, cans and paper in a small Japanese kitchen"
- ],
- "ai": true,
  "emoji": "♻️",
  "hook": [
   "Garbage rules",
@@ -28,5 +20,54 @@
    "easy": "でんちや スプレーは もえる ごみに いれません。"
   }
  ],
- "cta": "Full guide: bags, large items, guides in your language"
+ "cta": "Full guide: bags, large items, guides in your language",
+ "cta_lines": [
+  "Full guide:",
+  "bags, *big items*,",
+  "all 15 towns"
+ ],
+ "end_art": "bins",
+ "scenes": [
+  {
+   "type": "art",
+   "art": "street",
+   "title": [
+    "Garbage rules",
+    "in *Toyama*"
+   ],
+   "easy": "ごみの だしかた 3つの ポイント",
+   "sec": 3.75
+  },
+  {
+   "type": "art",
+   "art": "calendar",
+   "num": "1",
+   "title": [
+    "Get the *calendar*",
+    "at your city office"
+   ],
+   "easy": "しやくしょで ごみの カレンダーを もらいます。"
+  },
+  {
+   "type": "art",
+   "art": "clock",
+   "num": "2",
+   "title": [
+    "Toyama City:",
+    "out by *8:00* a.m."
+   ],
+   "easy": "とやまし：あつめる ひの あさ 8じまでに だします。"
+  },
+  {
+   "type": "art",
+   "art": "danger",
+   "num": "3",
+   "title": [
+    "No batteries or",
+    "spray cans in",
+    "*burnable garbage*"
+   ],
+   "easy": "でんちや スプレーは もえる ごみに いれません。"
+  }
+ ]
 }

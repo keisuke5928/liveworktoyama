@@ -8,7 +8,9 @@
 //           paycalc:{pay, resident}}                                               optional: numbers must match tools/paycalc.py
 //          An amount scene that starts where the last one ended keeps the number and the bar on screen across the cut.
 //   rows   {title, easy, rows:[{label, tag, chips:[..]}]}                          a list, up to 5 rows (the tagged row is yellow)
-// title is a list of 1-2 lines; *word* is yellow and ^word^ is orange. Optional on every scene: sec (seconds), note.
+//   art    {art:"street", title, easy, num}                                        a different animated illustration in every scene
+//          (names in tools/reel_art.mjs; "end_art" next to "scenes" puts one on the closing card)
+// title is a list of 1-2 lines (art: up to 3); *word* is yellow and ^word^ is orange. Optional on every scene: sec (seconds), note.
 // Every word stays inside the Instagram Reels safe area (y 269-1248, x 65-1015); a word outside it stops the render.
 // Sounds come from the HyperFrames npm package (Pixabay licence: fine inside a video, never commit the files).
 // A closing card (cta, site address, follow) is added at the end. Weekdays and counts come from the dates.
@@ -17,12 +19,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { writeMusic } from './reel_music.mjs';
+import { ART } from './reel_art.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const HF = 'hyperframes@0.10.60', GSAP = 'gsap@3.15.0';
 const ENV = { ...process.env, DO_NOT_TRACK: '1', HYPERFRAMES_NO_TELEMETRY: '1' };
 const B = 0.625;  // one beat of the music (96 BPM); scene changes land on beats
-const DEF = { flip: 3.75, amount: 5, rows: 3.75 };
+const DEF = { flip: 3.75, amount: 5, rows: 3.75, art: 3.75 };
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // one span per word, so a title can arrive word by word
 const words = (line) => {
@@ -153,10 +156,24 @@ function compose(cfg) {
       off(`#${id}t`, t + D);
       js += `tl.to("#${id}l,#${id}e",{x:-200,opacity:0,duration:.2,ease:"power2.in"},${r3(t + D - 0.2)});`;
       t += D;
+    } else if (s.type === 'art') {
+      if (!ART[s.art]) throw new Error(`unknown picture ${s.art}: see tools/reel_art.mjs`);
+      const D = beats(s.sec || DEF.art), a = ART[s.art](id, t, D), next = cfg.scenes[k + 1];
+      // the picture stays under the next one while that slides in from the right
+      const T2 = T.replace('class="hd"', 'class="hd" data-layout-allow-overlap');
+      clip(id, t, D + (next && next.type === 'art' ? 0.5 : 0.2), `<div class="full ${a.light ? 'lt' : ''}" id="${id}w"><svg class="art" viewBox="0 0 1080 1920" aria-hidden="true" data-layout-allow-overflow>${a.svg}</svg>${T2}<p class="ez" id="${id}e" data-layout-allow-overlap style="position:absolute;left:70px;width:890px;top:${top - 8}px">${esc(s.easy)}</p>${s.num ? `<p class="no" data-layout-allow-overlap>${esc(s.num)}</p>` : ''}</div>`, 'pic');
+      if (!first) {
+        js += `tl.fromTo("#${id}w",{x:1080},{x:0,duration:.42,ease:"power3.out"},${r3(t)});`;
+        say(`#${id}t`, t + 0.12);
+      }
+      js += `tl.set("#logo",{opacity:${a.light ? 0 : 1}},${r3(t + (first ? 0 : 0.12))}).set("#logo2",{opacity:${a.light ? 1 : 0}},${r3(t + (first ? 0 : 0.12))});${a.js}`;
+      sfx.push(...a.sfx);
+      t += D;
     } else throw new Error(`unknown scene type ${s.type}`);
   });
-  const E = beats(3.1);
-  clip('end', t, E, `${title('endt', cfg.cta_lines || [cfg.cta])}<p class="url" id="endu">liveworktoyama.com</p><p class="ez" id="ende">くわしくは プロフィールの リンクから</p><p class="fol" id="endf">Follow for Toyama tips</p>`);
+  const E = beats(3.1), ea = cfg.end_art ? ART[cfg.end_art]('ea', t + 0.3, E) : null;
+  if (ea) { js += ea.js; sfx.push(...ea.sfx); }
+  clip('end', t, E, `${ea ? `<svg class="art" viewBox="0 0 1080 1920" aria-hidden="true" data-layout-allow-overflow>${ea.svg}</svg>` : ''}${title('endt', cfg.cta_lines || [cfg.cta])}<p class="url" id="endu">liveworktoyama.com</p><p class="ez" id="ende">くわしくは プロフィールの リンクから</p><p class="fol" id="endf">Follow for Toyama tips</p>`);
   js += `tl.fromTo("#flood",{scale:0},{scale:1,duration:.5,ease:"power2.inOut"},${r3(t - 0.3)}).set("#logo",{opacity:0},${r3(t - 0.06)}).set("#logo2",{opacity:1},${r3(t - 0.06)});`;
   sfx.push(['whoosh', t - 0.2, 0.4], ['pop', t + B, 0.5]);
   say('#endt', t + 0.12); up('#endu', t + 0.45); up('#ende', t + 0.55);
@@ -168,6 +185,8 @@ function compose(cfg) {
 #bg{position:absolute;inset:0;background:linear-gradient(170deg,#0a3f86 0%,#00255f 45%,#001a45 100%)}
 #sun{position:absolute;width:1100px;height:1100px;border-radius:50%;left:-10px;top:420px;background:#0b478f;opacity:.55}
 #logo,#logo2{position:absolute;left:70px;top:166px;height:70px}#logo2{opacity:0}#hills{position:absolute;left:0;bottom:0;width:1080px;height:600px}#flood{position:absolute;left:-760px;top:-400px;width:2600px;height:2600px;border-radius:50%;background:#fffdf7;transform:scale(0)}#end{color:#00255f}#end .y{color:#037a50}#end .ez{color:#037a50}.w{display:inline-block}.sc{position:absolute;inset:0}
+.pic{z-index:1}.pic~#end{z-index:3}.full,.art{position:absolute;inset:0;width:1080px;height:1920px}.has-art #flood{z-index:2}.has-art #logo,.has-art #logo2{z-index:4}
+.lt{color:#00255f}.lt .y,.lt .ez{color:#037a50}.lt .o{color:#b3261e}.no{position:absolute;left:934px;top:290px;width:76px;height:76px;border-radius:50%;background:#ffd84d;color:#00255f;font-size:50px;line-height:76px;text-align:center}
 .hd{position:absolute;left:70px;top:296px;width:940px;line-height:1.02;letter-spacing:-.024em;font-weight:900;white-space:nowrap}.y{color:#ffd84d}.o{color:#ff9a4d}
 .pad{position:absolute;left:215px;width:600px;height:440px;perspective:1700px}
 .ring{position:absolute;z-index:95;top:-26px;left:0;right:0;display:flex;justify-content:space-between;padding:0 130px}.ring s{width:26px;height:64px;border-radius:13px;background:#8fb4dd}
@@ -198,7 +217,7 @@ const upd=()=>ticks.forEach(([i,f])=>{document.getElementById(i).textContent=f(t
   // the first strong part of each sound lands one frame after the picture
   const LEAD = { pop: 0.11, whoosh: 0.065, chime: 0.41 };
   const sounds = sfx.map(([f, x, v], i) => `<audio id="fx${i}" src="assets/${f}.mp3" data-start="${r3(Math.max(0, x + 0.033 - LEAD[f]))}" data-duration="${{ pop: 0.6, whoosh: 0.5, chime: 1.6 }[f]}" data-track-index="${91 + (i % 4)}" data-volume="${v}"></audio>`).join('');
-  const html = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>reel</title><script src="assets/gsap.min.js"></script><style>${css}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${t}" data-width="1080" data-height="1920">
+  const html = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>reel</title><script src="assets/gsap.min.js"></script><style>${css}</style></head><body><div id="root" class="${cfg.scenes.some((s) => s.type === 'art') ? 'has-art' : ''}" data-composition-id="main" data-start="0" data-duration="${t}" data-width="1080" data-height="1920">
 <div id="bg"></div><div id="sun" data-layout-allow-overflow></div><div id="flood" data-layout-allow-overflow></div><svg id="hills" viewBox="0 0 1080 600" aria-hidden="true"><path fill="#1d62b3" d="M0 330 110 210 190 270 330 90 420 170 510 60 640 215 720 150 850 30 960 190 1080 110V600H0z"/><path fill="#cfe0f7" d="M330 90 262 178 300 168 332 196 366 158 398 190 420 170zM510 60 440 144 482 132 514 168 552 134 600 168zM850 30 759 114 812 104 846 146 884 104 922 134z"/><path fill="#0f4a92" d="M0 420 170 320 320 400 470 300 660 410 830 320 1080 430V600H0z"/><path fill="#037a50" d="M0 520C180 430 330 440 520 500S880 440 1080 490V600H0z"/></svg><img id="logo" src="assets/wordmark-dark.png" alt="" data-layout-allow-overlap><img id="logo2" src="assets/wordmark.png" alt="" data-layout-allow-overlap>
 ${body}<audio id="au" src="assets/music.wav" data-start="0" data-duration="${t}" data-track-index="90" data-volume="1"></audio>${sounds}</div><script>${script}</script></body></html>`;
   return { html, body, dur: t, clicks };
@@ -256,7 +275,7 @@ export async function renderMotion(cfg, mp4) {
   try { rep = hf('check', '--safe-zone', 'reels'); } catch (e) { throw new Error(`HyperFrames check failed:\n${String(e.stdout).split('\n').filter((l) => /✗|error/.test(l)).slice(0, 20).join('\n')}`); }
   const hidden = rep.split('\n').filter((l) => /outside_safe_zone/.test(l));
   if (hidden.length) throw new Error(`text can be hidden by the Instagram buttons:\n${hidden.join('\n')}`);
-  rep.split('\n').filter((l) => /⚠/.test(l) && !/nested_structure|track_too_dense/.test(l)).forEach((l) => console.log(l.trim()));
+  rep.split('\n').filter((l) => /⚠/.test(l) && !/nested_structure|track_too_dense|duplicate_audio_track/.test(l)).forEach((l) => console.log(l.trim()));
   const raw = path.join(dir, 'raw.mp4');
   hf('render', '-f', '30', '--crf', '20', '-o', raw, '--quiet');
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', raw, '-c:v', 'copy', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', mp4]);
