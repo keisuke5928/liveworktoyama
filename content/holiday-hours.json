@@ -25,11 +25,11 @@
       "id": "Kantor kota, imigrasi"
      },
      "when": {
-      "en": "Dec 29 – Jan 3. Last open day: Mon, Dec 28",
-      "easy": "12がつ29にち〜1がつ3にち。12がつ28にち（げつ）は あいています",
-      "ja": "12月29日〜1月3日。年内は12月28日（月）まで",
-      "vi": "29/12 – 3/1. Ngày làm việc cuối: thứ Hai 28/12",
-      "id": "29 Des – 3 Jan. Hari buka terakhir: Senin 28 Des"
+      "en": "Closed until Jan 3. Open again: Mon, Jan 4",
+      "easy": "1がつ3にちまで やすみ。1がつ4にち（げつ）に あきます",
+      "ja": "1月3日まで休み。1月4日（月）に開きます",
+      "vi": "Nghỉ đến 3/1. Mở lại: thứ Hai 4/1",
+      "id": "Tutup sampai 3 Jan. Buka lagi: Senin 4 Jan"
      }
     },
     {

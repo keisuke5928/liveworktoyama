@@ -4,7 +4,8 @@ description: Khi nào và ở đâu nộp đơn gia hạn thời gian lưu trú 
 ## Khi nào có thể nộp đơn?
 1. Nếu thời gian lưu trú từ 6 tháng trở lên, bạn có thể nộp đơn từ 3 tháng trước khi hết hạn.
 2. Hãy nộp đơn trước ngày hết hạn. Xem ngày hết hạn ở mặt trước thẻ lưu trú.
-3. Trong trường hợp đặc biệt (ví dụ du học, công tác nước ngoài dài ngày, sinh con), Cục Xuất nhập cảnh có thể nhận đơn sớm hơn. Hãy hỏi trước.
+3. Nếu ngày cuối là thứ Bảy, Chủ nhật, ngày lễ hoặc từ 29/12 đến 3/1, bạn có thể nộp đơn tại quầy vào ngày mở cửa tiếp theo.
+4. Trong trường hợp đặc biệt (ví dụ du học, công tác nước ngoài dài ngày, sinh con), Cục Xuất nhập cảnh có thể nhận đơn sớm hơn. Hãy hỏi trước.
 
 ## Ở Toyama nộp đơn ở đâu?
 1. Văn phòng chi nhánh Toyama, Cục Quản lý Xuất nhập cảnh khu vực Nagoya: tầng 1 nhà ga quốc nội Sân bay Toyama, 30 Akigashima, TP. Toyama. Điện thoại 076-495-1580.

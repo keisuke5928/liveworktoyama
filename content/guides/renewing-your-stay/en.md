@@ -5,7 +5,8 @@ og_description: Toyama immigration office at the airport: when to apply to exten
 ## When can I apply?
 1. If your period of stay is 6 months or longer, you can apply from 3 months before it ends.
 2. Apply before your period of stay ends. Check the date on the front of your residence card.
-3. In special cases (for example study abroad, a long business trip or childbirth), immigration may accept an application earlier. Ask the office first.
+3. If the last day is a Saturday, Sunday, holiday or December 29 to January 3, you can apply at the counter on the next open day.
+4. In special cases (for example study abroad, a long business trip or childbirth), immigration may accept an application earlier. Ask the office first.
 
 ## Where is Toyama immigration, and where do I apply?
 1. Toyama Branch Office, Nagoya Regional Immigration Services Bureau: Toyama Airport domestic terminal building 1F, 30 Akigashima, Toyama City. Phone 076-495-1580.

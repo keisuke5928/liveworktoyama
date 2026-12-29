@@ -5,7 +5,8 @@ og_description: Kapan dan di mana mengajukan perpanjangan masa tinggal di Toyama
 ## Kapan bisa mengajukan?
 1. Jika masa tinggal Anda 6 bulan atau lebih, Anda bisa mengajukan mulai 3 bulan sebelum berakhir.
 2. Ajukan sebelum masa tinggal berakhir. Lihat tanggalnya di bagian depan kartu izin tinggal.
-3. Dalam kasus khusus (misalnya studi ke luar negeri, dinas luar negeri yang lama, atau melahirkan), imigrasi bisa menerima pengajuan lebih awal. Tanyakan dulu ke kantor imigrasi.
+3. Jika hari terakhir jatuh pada Sabtu, Minggu, hari libur, atau 29 Desember–3 Januari, Anda bisa mengajukan di loket pada hari buka berikutnya.
+4. Dalam kasus khusus (misalnya studi ke luar negeri, dinas luar negeri yang lama, atau melahirkan), imigrasi bisa menerima pengajuan lebih awal. Tanyakan dulu ke kantor imigrasi.
 
 ## Di mana mengajukan di Toyama?
 1. Kantor Cabang Toyama, Biro Imigrasi Regional Nagoya: lantai 1 gedung terminal domestik Bandara Toyama, 30 Akigashima, Kota Toyama. Telepon 076-495-1580.
