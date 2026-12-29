@@ -1566,5 +1566,35 @@
    "engaged_jp": 35,
    "views_jp": 3
   }
+ },
+ {
+  "id": "2026-12-29-3",
+  "date": "2026-12-29",
+  "kind": "search",
+  "title": "未登録の生活ガイド34本への道を増やし、求人の更新日を正しくした",
+  "why": "34本×5言語の170ページをGoogleが一度も読んでいない。求人など約2,200ページは毎日更新と伝えていた",
+  "pages": [
+   "/ja/guides/",
+   "/en/guides/",
+   "/vi/guides/",
+   "/id/guides/",
+   "/easy/guides/"
+  ],
+  "metric": "search",
+  "undo": "build.py の allguides・job_guides・news_more_guide を外し、lastmod を checked に戻す",
+  "check_from": "2027-01-14",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 5,
+   "views": 2,
+   "position": 29.4,
+   "engaged": 77,
+   "apply": 9,
+   "cta": 17,
+   "site_clicks": 9,
+   "site_impressions": 769,
+   "engaged_jp": 35,
+   "views_jp": 2
+  }
  }
 ]

@@ -842,3 +842,10 @@ html[lang=ja] .hero3 h1{word-break:keep-all;overflow-wrap:anywhere}
 .hol-notice{margin:10px 0 0}
 .hol-notice a{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border-radius:12px;background:var(--warmf);color:var(--warm);font-weight:700}
 .hol-notice svg{flex:none;width:22px;height:22px}
+/* every guide, one tap from the home page (2026-12-29) */
+.allguides{margin-top:16px}
+.allguides>summary{color:var(--bay)}
+.allguides>ul{list-style:none;margin:0;padding:4px 18px 16px;columns:2 320px;column-gap:32px}
+.allguides>ul>li{break-inside:avoid;margin:0 0 14px}
+.allguides>ul>li>ul{list-style:none;margin:0;padding:0}
+.allguides>ul>li a{display:block;padding:10px 0;min-height:44px;line-height:1.5;box-sizing:border-box}
