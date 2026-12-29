@@ -74,10 +74,14 @@
    3. よく読まれる記事から、関連するガイド・困ったときページへのリンクを増やす
    4. 外国人住民に接する団体からの紹介・リンク（docs/外部への紹介文.md。送るのはオーナー）
    5. SNS：ニュースは週3回のまま、投稿文から生活ガイド・困ったときページへ案内する。2026-12-20 オーナー指示（ガイドの動画を毎日）：記事のない日（火・木・土・日）は、生活ガイドを1つ紹介する縦長動画を Facebook と Instagram に1本投稿する
-      1. 設定は content/reels/<ガイド>.json（prompt、hook、要点3つ（en・easy）、cta）。要点はガイドに書いてある事実だけ。"posted" がないものから、季節に合うものを選ぶ。なければ新しく作る（季節・検索語・よく読まれるガイドから）
-      2. `python3 tools/fal_clip.py content/reels/<ガイド>.json` で fal.ai（MiniMax、9:16、6秒、約0.48ドル）の背景動画を作る（鍵は mcp.fal.ai 向けに環境に保存済み）→ 必ずコマを目で見て、文字・看板・ロゴ・顔が目立つもの、ガイドの内容と食い違う場面は作り直す → `node tools/make_guide_reel.mjs content/reels/<ガイド>.json` → `python3 tools/post_guide_reel.py --stage <ガイド>` → 公開 → `python3 tools/post_guide_reel.py <ガイド>` → json に "posted": 日付 → 記録と動画の削除を公開
-      2-2. 図で動く動画（2026-12-22 オーナー指示「投稿して取り入れる」）：日付・お金・手順など数字が主役のガイドは、fal.ai を使わず HyperFrames（無料、Apache-2.0）で作る。content/reels/<ガイド>.json に "scenes" を書くと、同じ `node tools/make_guide_reel.mjs` が tools/motion_reel.mjs で作る（fal_clip.py は実行しない。video・ai・prompt は書かない）。場面の型は flip（日めくり）、grid（カレンダー）、amount（お金の引き算。paycalc を書くと手取り計算と同じ数字か確かめる）、rows（一覧）。書き方は tools/motion_reel.mjs の先頭、見本は public-holidays-in-japan と pay-slip。2026-12-22 に HyperFrames の公式スキル4つを .claude/skills に入れた（オーナー指示）。型や動きを直すときは先に hyperframes スキルを読む。利用状況の送信はしない（決まりは .claude/skills/README.md）。文字は Instagram の表示に隠れない範囲（上14%・下35%を空ける）に置き、はみ出すと作成が止まる。季節・暮らしのガイドは今までどおり fal.ai の映像にし、2種類を混ぜて同じ見た目を続けない
-      3. AI で作った動画であることを、動画の中と投稿文に必ず書く。fal.ai の料金は1本約0.48ドル。1日1本まで
+      1. 設定は content/reels/<ガイド>.json（images（5つ）、hook、要点3つ（en・easy）、cta）。要点はガイドに書いてある事実だけ。"posted" がないものから、季節に合うものを選ぶ。なければ新しく作る（季節・検索語・よく読まれるガイドから）
+      2-0. 動画は1場面ごとに画像を変える（2026-12-29 オーナー指示「動画は一場面ごとに画像が変わるようにして」。ニュースの動画も同じ）。1本の映像や1枚の写真を使い回さない
+         1. ガイド：content/reels/<ガイド>.json の "images" に、場面ごとの指示文を英語で5つ書く（見出し、要点1〜3、最後）。それぞれの場面の文字の内容に合う絵にする
+         2. ニュース：meta.json の "reel_images" に、要点3つに合う指示文を3つ書く。最初は記事の写真、最後は富山の本物の写真。make_reel.mjs が自動で画像を作り、AIの画像には画面と投稿文にそう書く。ニュースの出来事そのもの（事故・工事・会場・人物）に見える絵は作らず、手元・持ち物・室内などの一般的な場面にする
+         3. 1枚約0.07ドル、ガイドは5枚で約0.33ドル。場面の一部だけ作り直すときは `--only 2,4`
+      2. `python3 tools/fal_clip.py content/reels/<ガイド>.json` で fal.ai（nano-banana-3、9:16、2K）の画像を5枚作る（鍵は mcp.fal.ai 向けに環境に保存済み）→ 必ず1枚ずつ目で見て、文字・看板・ロゴ・顔が目立つもの、内容と食い違う場面は作り直す → `node tools/make_guide_reel.mjs content/reels/<ガイド>.json` → `python3 tools/post_guide_reel.py --stage <ガイド>` → 公開 → `python3 tools/post_guide_reel.py <ガイド>` → json に "posted": 日付 → 記録と動画の削除を公開
+      2-2. 図で動く動画（2026-12-22 オーナー指示「投稿して取り入れる」）：日付・お金・手順など数字が主役のガイドは、fal.ai を使わず HyperFrames（無料、Apache-2.0）で作る。content/reels/<ガイド>.json に "scenes" を書くと、同じ `node tools/make_guide_reel.mjs` が tools/motion_reel.mjs で作る（fal_clip.py は実行しない。images・ai は書かない）。場面の型は flip（日めくり）、grid（カレンダー）、amount（お金の引き算。paycalc を書くと手取り計算と同じ数字か確かめる）、rows（一覧）。書き方は tools/motion_reel.mjs の先頭、見本は public-holidays-in-japan と pay-slip。2026-12-22 に HyperFrames の公式スキル4つを .claude/skills に入れた（オーナー指示）。型や動きを直すときは先に hyperframes スキルを読む。利用状況の送信はしない（決まりは .claude/skills/README.md）。文字は Instagram の表示に隠れない範囲（上14%・下35%を空ける）に置き、はみ出すと作成が止まる。季節・暮らしのガイドは今までどおり fal.ai の画像にし、2種類を混ぜて同じ見た目を続けない
+      3. AI で作った動画であることを、動画の中と投稿文に必ず書く。1日1本まで
 
 1. 生活（約4割）：雪道、ゴミ、病院、銀行、スーパー、季節の注意など
 2. 仕事（約3割）：給与明細、有給、富山で多い仕事（製造、介護、ホテル、農業）、留学生のアルバイトのルール、働く人の声

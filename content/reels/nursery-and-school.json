@@ -1,9 +1,14 @@
 {
  "guide": "nursery-and-school",
- "video": "_reels/fal/nursery-and-school.mp4",
+ "images": [
+  "Small colorful indoor shoes on a wooden shelf at a Japanese nursery, morning light",
+  "A hand holding a smartphone with a dark blank screen at a dining table with crayons",
+  "Hands filling in a blank form at a wooden desk with a pen, a small toy beside",
+  "Children's hands stacking wooden blocks on a nursery floor",
+  "A small backpack on a hook by a sunny window with snowy mountains outside"
+ ],
  "ai": true,
  "emoji": "🏫",
- "prompt": "A small closed backpack and a pair of indoor shoes by a window in a quiet Japanese apartment, winter daylight, distant snowy rooftops, no people, no readable writing, no logos",
  "hook": [
   "Nursery in Toyama?",
   "April 2027 places"

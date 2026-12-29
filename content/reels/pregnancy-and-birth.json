@@ -1,9 +1,14 @@
 {
  "guide": "pregnancy-and-birth",
- "video": "_reels/fal/pregnancy-and-birth.mp4",
+ "images": [
+  "A pair of tiny baby socks on a wooden table by a sunny window",
+  "Hands of a pregnant woman resting on her belly, wearing a soft sweater, sitting by a window",
+  "Hands holding a blank form and a pen at a public office counter",
+  "A sleeping baby's feet under a soft white blanket",
+  "A stroller by the entrance of a small Japanese apartment, soft winter light"
+ ],
  "ai": true,
  "emoji": "🍼",
- "prompt": "A closed pale booklet and a small pair of unused baby socks on a wooden table by a window in a small Japanese apartment, winter daylight, no people, no readable writing, no logos",
  "hook": [
   "Pregnant in Japan?",
   "What to file first"

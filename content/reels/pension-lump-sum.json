@@ -1,9 +1,14 @@
 {
  "guide": "pension-lump-sum",
- "video": "_reels/fal/pension-lump-sum.mp4",
+ "images": [
+  "A packed suitcase beside a plain envelope on a wooden table, winter light in a small Japanese apartment",
+  "A person seen from behind at a public office counter in Japan",
+  "A blank wall calendar grid and a stack of coins on a desk",
+  "Hands counting plain coins into small stacks beside a calculator with a blank display",
+  "An airplane wing above clouds at sunrise seen from the window"
+ ],
  "ai": true,
  "emoji": "💴",
- "prompt": "A closed envelope and a blank bank passbook on a wooden table in a small Japanese apartment, winter light from the window, a packed suitcase softly out of focus in the background, no people, no readable writing, no logos",
  "hook": [
   "Leaving Japan?",
   "Pension money back?"

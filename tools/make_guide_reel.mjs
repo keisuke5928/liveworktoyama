@@ -1,18 +1,17 @@
-// Make a vertical reel (1080x1920 MP4, about 15 s, with background music) that introduces a life guide,
-// using a background video clip (for example one made with fal.ai) and text cards on top.
-//   node tools/make_guide_reel.mjs content/reels/<slug>.json
-// The JSON gives: guide (slug), video (path to the clip), ai (true when the clip is AI-made),
+// Make a vertical reel (1080x1920 MP4, about 15 s, with background music) that introduces a life guide.
+// Every scene has its own background picture (owner 2026-12-29), made first with tools/fal_clip.py.
+//   python3 tools/fal_clip.py content/reels/<slug>.json && node tools/make_guide_reel.mjs content/reels/<slug>.json
+// The JSON gives: guide (slug), images (one prompt per scene: hook, each point, end), ai (true),
 // hook (1-2 lines), hook_easy, points [{en, easy}] x3 (facts from the guide only), cta.
 // Output (not committed): _reels/guide-<slug>.mp4 and _reels/guide-<slug>.txt (caption).
 // When the JSON has "scenes" (dates, money, steps), the reel is motion graphics made by tools/motion_reel.mjs:
-// no fal.ai clip, no cost, no AI footage.
-// The text says "AI-generated video" on every card when ai is true.
+// no pictures, no cost. The text says the pictures are AI-made on every card.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
-import { writeMusic } from './reel_music.mjs';
+import { renderSlides } from './reel_render.mjs';
 import { renderMotion } from './motion_reel.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -60,7 +59,7 @@ const pts = cfg.points.slice(0, 3);
 const total = pts.length + 2;
 const doc = (inner) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${inner}</body></html>`;
 const prog = (n) => `<div class="prog">${Array.from({ length: total }, (_, i) => `<i class="${i < n ? 'on' : ''}"></i>`).join('')}</div>`;
-const ai = cfg.ai ? '<p class="ai">AI-generated video · AIで つくった えいぞう</p>' : '';
+const ai = cfg.ai ? '<p class="ai">AI-generated images · AIで つくった しゃしん</p>' : '';
 const layer = (n, body) => doc(`<div class="shade"></div><div class="layer">${prog(n)}<div class="top"><img src="${logoDark}"><span class="tag">GUIDE</span></div><div class="fill"></div>${body}${ai}<div class="fill" style="flex:.12"></div></div>`);
 const ptSize = (t) => t.length > 110 ? 56 : 68;
 const url = `${SITE}/en${cfg.link || `/guides/${slug}/`}`;
@@ -76,6 +75,9 @@ const slides = [
   { txt: layer(total, `<div class="panel"><span class="follow">Follow for Toyama tips</span><p class="pt" style="font-size:54px">${esc(cfg.cta || 'Full guide in 5 languages')}</p><div class="bar"></div><p class="url" style="margin-top:30px">${SITE}</p><p class="ez">ぜんぶの ガイドは プロフィールの リンクから</p></div>`), dur: 3.2 },
 ];
 
+const pics = slides.map((_, i) => path.join(OUT, 'fal', `${slug}-${i + 1}.jpg`));
+const missing = pics.filter((f) => !fs.existsSync(f));
+if (missing.length) { console.error(`no picture for ${missing.length} scenes: run python3 tools/fal_clip.py ${process.argv[2]}`); process.exit(1); }
 fs.mkdirSync(OUT, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(OUT, 'tmp-'));
 const b = await chromium.launch();
@@ -86,37 +88,7 @@ for (const [i, s] of slides.entries()) {
   await p.screenshot({ path: path.join(tmp, `t${i}.png`), omitBackground: true });
 }
 await b.close();
-
-// Background: the clip fills the whole reel. It is slowed a little and played again from the start at a
-// slide change (where the text changes too), so the jump is not noticed.
-const FPS = 30, XF = 0.4;
-totalDur = slides.reduce((a, s) => a + s.dur, 0) - XF * (slides.length - 1);
-const clip = path.resolve(ROOT, cfg.video);
-const clipDur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', clip]).toString());
-const cut = slides[0].dur + slides[1].dur + slides[2].dur - 2 * XF;  // second pass starts at slide 4
-const slow1 = Math.max(1, cut / clipDur);
-const rest = totalDur - cut + 0.2;
-const slow2 = Math.max(1, rest / clipDur);
-const wav = path.join(tmp, 'music.wav');
-writeMusic(wav, totalDur + 0.5, slug.length);
-const args = ['-y', '-i', clip, '-i', clip];
-slides.forEach((s) => args.push('-loop', '1', '-framerate', String(FPS), '-t', s.dur.toFixed(2), '-i', path.join(tmp, `t${slides.indexOf(s)}.png`)));
-args.push('-i', wav);
-const fit = 'scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1';
-let fc = `[0:v]${fit},setpts=${slow1.toFixed(3)}*PTS,fps=${FPS},trim=0:${cut.toFixed(2)},setpts=PTS-STARTPTS[a];`
-  + `[1:v]${fit},setpts=${slow2.toFixed(3)}*PTS,fps=${FPS},trim=0:${rest.toFixed(2)},setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1[bg];`;
-// text cards: each fades in and out, joined with short crossfades
-let t = 0, last = '';
-slides.forEach((s, i) => {
-  fc += `[${i + 2}:v]format=rgba,fade=t=in:st=0:d=0.35:alpha=1,fade=t=out:st=${(s.dur - 0.35).toFixed(2)}:d=0.35:alpha=1,setpts=PTS-STARTPTS+${t.toFixed(2)}/TB[t${i}];`;
-  t += s.dur - XF;
-});
-last = 'bg';
-slides.forEach((s, i) => { fc += `[${last}][t${i}]overlay=0:0:eof_action=pass[o${i}];`; last = `o${i}`; });
-fc = fc.replace(/;$/, '');
-args.push('-filter_complex', fc, '-map', `[${last}]`, '-map', `${slides.length + 2}:a`, '-t', totalDur.toFixed(2),
-  '-c:v', 'libx264', '-preset', 'slow', '-crf', '28', '-pix_fmt', 'yuv420p', '-r', String(FPS), '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', mp4);
-execFileSync('ffmpeg', args, { stdio: 'ignore' });
+totalDur = renderSlides({ slides: slides.map((s, i) => ({ bg: pics[i], text: path.join(tmp, `t${i}.png`), dur: s.dur })), tmp, mp4, seed: slug.length });
 fs.rmSync(tmp, { recursive: true, force: true });
 }
 
@@ -128,7 +100,7 @@ const caption = [
   '🔖 Save this. 📤 Send it to a friend in Toyama.',
   '➕ Follow @liveworktoyama for tips on life and work in Toyama.', '',
   title('vi') ? `🇻🇳 ${title('vi')}` : '', title('id') ? `🇮🇩 ${title('id')}` : '', title('easy') ? `🇯🇵 ${title('easy')}` : '', '',
-  cfg.ai ? '🎞️ The video is AI-generated (made with fal.ai). The tips come from our guide.' : '',
+  cfg.ai ? '🎞️ The pictures are AI-generated (made with fal.ai). The tips come from our guide.' : '',
   'Private information site, not a public office.', '',
   '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama',
 ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');

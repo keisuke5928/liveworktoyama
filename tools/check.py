@@ -672,6 +672,13 @@ if archive_file.exists():
             if not page.exists():
                 problems.append(f"ended company page missing: /{lang}/employers/{slug}/")
 
+# news reels: a different picture for every point (owner 2026-12-29)
+for f in sorted((ROOT / "content" / "news").glob("*/meta.json")):
+    if f.parent.name >= "2026-12-29":
+        images = json.loads(f.read_text(encoding="utf-8")).get("reel_images") or []
+        if len(images) != 3 or len(set(images)) != 3:
+            problems.append(f"news/{f.parent.name}: meta.json needs reel_images, 3 different picture prompts (one per point)")
+
 # guide reel settings: facts-only JSON used by tools/make_guide_reel.mjs
 reels_dir = ROOT / "content" / "reels"
 if reels_dir.exists():
@@ -696,33 +703,15 @@ if reels_dir.exists():
                 if not str(cfg.get(key) or "").strip():
                     problems.append(f"reels/{f.name}: missing '{key}'")
             continue
-        for key in ("video", "prompt", "hook_easy", "cta"):
+        for key in ("hook_easy", "cta"):
             if not str(cfg.get(key) or "").strip():
                 problems.append(f"reels/{f.name}: missing '{key}'")
         if cfg.get("ai") is not True:
-            problems.append(f"reels/{f.name}: ai must be true for fal.ai background clips")
-        if slug and cfg.get("video") != f"_reels/fal/{slug}.mp4":
-            problems.append(f"reels/{f.name}: video must be _reels/fal/{slug}.mp4")
-        prompt = str(cfg.get("prompt") or "")
-        prompt_l = prompt.lower()
-        if slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
-                    "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy",
-                    "permanent-residence", "sending-money-abroad"):
-            if "no people" not in prompt_l:
-                problems.append(f"reels/{f.name}: AI prompt must say no people")
-            if "no readable" not in prompt_l and "no text" not in prompt_l:
-                problems.append(f"reels/{f.name}: AI prompt must say no readable writing or no text")
-            if "no logo" not in prompt_l:
-                problems.append(f"reels/{f.name}: AI prompt must say no logos")
-        if slug in ("permanent-residence", "sending-money-abroad"):
-            if "no hands" not in prompt_l:
-                problems.append(f"reels/{f.name}: AI prompt must say no hands")
-            if "no sign" not in prompt_l:
-                problems.append(f"reels/{f.name}: AI prompt must say no signs")
-            if "no document" not in prompt_l:
-                problems.append(f"reels/{f.name}: AI prompt must say no documents")
-            if slug == "sending-money-abroad" and "no banknote" not in prompt_l:
-                problems.append(f"reels/{f.name}: AI prompt must say no banknotes")
+            problems.append(f"reels/{f.name}: ai must be true for fal.ai pictures")
+        if not cfg.get("posted"):  # one picture per scene (owner 2026-12-29); older reels used one clip
+            images = cfg.get("images") or []
+            if len(images) != len(cfg.get("points") or []) + 2 or len(set(images)) != len(images):
+                problems.append(f"reels/{f.name}: images needs one different prompt for every scene (hook, each point, end)")
         hook = cfg.get("hook")
         if not isinstance(hook, list) or not (1 <= len(hook) <= 2) or not all(isinstance(x, str) and x.strip() for x in hook):
             problems.append(f"reels/{f.name}: hook must be 1 or 2 non-empty lines")

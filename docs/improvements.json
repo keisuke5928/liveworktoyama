@@ -1511,5 +1511,30 @@
    "engaged_jp": 41,
    "views_jp": 5
   }
+ },
+ {
+  "id": "2026-12-29-1",
+  "date": "2026-12-29",
+  "kind": "social",
+  "title": "動画の1場面ごとに画像を変える",
+  "why": "オーナー指摘：同じ映像が最後まで続いて変化がない → 場面ごとに内容に合う画像 → 再生と視聴時間、SNS からの読まれた訪問",
+  "pages": [
+   "/en/guides/sick-or-hurt/"
+  ],
+  "metric": "engaged",
+  "undo": "tools/reel_render.mjs と fal_clip.py を前の版に戻す",
+  "check_from": "2027-01-14",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 2,
+   "engaged": 77,
+   "apply": 9,
+   "cta": 17,
+   "site_clicks": 9,
+   "site_impressions": 769,
+   "engaged_jp": 35,
+   "views_jp": 0
+  }
  }
 ]

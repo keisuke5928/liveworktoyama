@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Make a short vertical background clip for a guide reel with fal.ai (owner 2026-12-20: daily guide videos).
+"""Make the background pictures of a reel with fal.ai: one picture for every scene (owner 2026-12-29).
 
-  python3 tools/fal_clip.py content/reels/<slug>.json      # writes the clip to the "video" path in the JSON
-  python3 tools/fal_clip.py content/reels/<slug>.json --estimate
+  python3 tools/fal_clip.py content/reels/<slug>.json   # guide reel: "images" has one prompt per scene (hook, 3 points, end)
+  python3 tools/fal_clip.py <news id>                   # news reel: "reel_images" in meta.json, one prompt per point
+  add --only 2,4 to make some of them again (after a look), --estimate to see the price
 
+Writes _reels/fal/<slug or id>-<scene number>.jpg. Pictures that exist are kept, so a second run costs nothing.
 Uses the fal MCP relay (https://mcp.fal.ai/mcp-relay). The fal API key is never stored here: the network
-proxy adds it to requests to mcp.fal.ai. Model: MiniMax text-to-video, 9:16, 768P, 6 s (about 0.48 USD).
-The prompt is the JSON "prompt" plus a fixed style line (no text, no logos, no faces).
+proxy adds it to requests to mcp.fal.ai. Model: google/nano-banana-3, 9:16, 2K (about 0.07 USD a picture).
+Each prompt gets a fixed style line (no text, no logos, no faces). Always look at the pictures before posting.
 """
 import json
+import re
 import sys
 import time
 import urllib.request
@@ -16,9 +19,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 URL = "https://mcp.fal.ai/mcp-relay"
-ENDPOINT = "minimax/h3-max/text-to-video"
-STYLE = ("Vertical 9:16, cinematic, soft natural light, shallow depth of field, calm and warm mood, slow smooth camera "
-         "movement, realistic, no text, no letters, no logos, no signs, no readable writing, no faces visible")
+ENDPOINT = "google/nano-banana-3"
+STYLE = ("Photorealistic editorial photograph, vertical 9:16, everyday life in Japan, soft natural light, shallow depth of "
+         "field, calm and warm mood, 35mm. The main subject is in the upper half of the picture, the lower half is a simple surface or blurred. No faces "
+         "visible, no text, no letters, no numbers, no logos, no signs, no readable writing, no flags")
 HDR = {"content-type": "application/json", "accept": "application/json, text/event-stream",
        "Authorization": "Key proxy-injected"}  # replaced by the network proxy
 SID = None
@@ -53,40 +57,61 @@ def tool(name, args):
         return {"text": text}
 
 
+def scenes(arg):
+    """(name, {scene number: prompt}) of a guide reel or a news article."""
+    if arg.endswith(".json"):
+        cfg = json.loads(Path(arg).read_text(encoding="utf-8"))
+        if cfg.get("scenes"):
+            raise SystemExit("this reel is motion graphics (scenes): no pictures needed, run tools/make_guide_reel.mjs")
+        if not cfg.get("images"):
+            raise SystemExit('write "images" in the JSON first: one prompt for every scene (hook, each point, end)')
+        return cfg["guide"], dict(enumerate(cfg["images"], 1))
+    meta = json.loads((ROOT / "content/news" / arg / "meta.json").read_text(encoding="utf-8"))
+    # scene 1 is the article's own photo and the last one a real Toyama photo, so the points start at 2
+    return arg, dict(enumerate(meta.get("reel_images") or [], 2))
+
+
 def main():
-    cfg_path = Path(sys.argv[1])
-    cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
-    if cfg.get("scenes"):
-        raise SystemExit("this reel is motion graphics (scenes): no clip needed, run tools/make_guide_reel.mjs")
-    inp = {"prompt": f"{cfg['prompt'].rstrip('. ')}. {STYLE}", "duration": 6, "resolution": "768P", "aspect_ratio": "9:16"}
-    rpc("initialize", {"protocolVersion": "2025-03-26", "capabilities": {}, "clientInfo": {"name": "lwt", "version": "1"}})
-    if "--estimate" in sys.argv:
-        print(json.dumps(tool("estimate_cost", {"endpoint_id": ENDPOINT, "input": inp}), indent=1)[:600])
+    args = sys.argv[1:]
+    only = args[args.index("--only") + 1] if "--only" in args else ""
+    name, todo = scenes(args[0])
+    out = {n: ROOT / f"_reels/fal/{name}-{n}.jpg" for n in todo}
+    again = {int(x) for x in only.split(",") if x}
+    todo = {n: p for n, p in todo.items() if (n in again if again else not out[n].exists())}
+    if not todo:
+        print("all pictures are there")
         return 0
-    sub = tool("submit_jobs", {"requests": [{"index": 0, "endpoint_id": ENDPOINT, "input": inp}]})
-    jobs = sub.get("jobs") or []
-    if not jobs or not jobs[0].get("request_id"):
-        raise SystemExit(f"fal did not accept the job: {json.dumps(sub)[:600]}")
-    rid = jobs[0]["request_id"]
-    print(f"submitted {rid}")
-    video = None
-    for _ in range(12):
-        out = tool("wait_for_jobs", {"jobs": [{"endpoint_id": ENDPOINT, "request_id": rid}], "timeout_seconds": 55})
-        s = json.dumps(out)
-        import re
-        m = re.search(r'https://[^"\s]+\.mp4', s)
-        if m:
-            video = m.group(0)
-            break
-        if '"failed"' in s or '"error"' in s.lower() and '"completed"' not in s:
-            raise SystemExit(f"fal job failed: {s[:600]}")
-        time.sleep(5)
-    if not video:
-        raise SystemExit("fal job did not finish in time")
-    dest = ROOT / cfg["video"]
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    urllib.request.urlretrieve(video, dest)
-    print(f"saved {dest.relative_to(ROOT)} ({dest.stat().st_size / 1e6:.1f} MB)")
+    reqs = [{"index": k, "endpoint_id": ENDPOINT, "input": {"prompt": f"{p.rstrip('. ')}. {STYLE}", "aspect_ratio": "9:16",
+             "resolution": "2K", "output_format": "jpeg", "num_images": 1}} for k, p in enumerate(todo.values())]
+    rpc("initialize", {"protocolVersion": "2025-03-26", "capabilities": {}, "clientInfo": {"name": "lwt", "version": "1"}})
+    if "--estimate" in args:
+        cost = tool("estimate_cost", {"endpoint_id": ENDPOINT, "input": reqs[0]["input"]}).get("estimated_cost_usd")
+        print(f"{len(reqs)} pictures, about {float(cost or 0) * len(reqs):.2f} USD")
+        return 0
+    jobs = tool("submit_jobs", {"requests": reqs}).get("jobs") or []
+    if len(jobs) != len(reqs) or not all(j.get("request_id") for j in jobs):
+        raise SystemExit(f"fal did not accept the jobs: {json.dumps(jobs)[:600]}")
+    failed = []
+    for n, job in zip(todo, sorted(jobs, key=lambda j: j["index"])):
+        url = None
+        for _ in range(8):
+            got = json.dumps(tool("wait_for_jobs", {"jobs": [{"index": 0, "endpoint_id": ENDPOINT, "request_id": job["request_id"]}],
+                                                    "timeout_seconds": 55}))
+            m = re.search(r'https://[^"\\\s]+\.(?:jpe?g|png|webp)', got)
+            if m:
+                url = m.group(0)
+                break
+            if '"failed"' in got:
+                break
+            time.sleep(3)
+        if not url:
+            failed.append(n)
+            continue
+        out[n].parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(url, out[n])
+        print(f"saved {out[n].relative_to(ROOT)}")
+    if failed:
+        raise SystemExit(f"no picture for scene {failed}: run again")
     return 0
 
 

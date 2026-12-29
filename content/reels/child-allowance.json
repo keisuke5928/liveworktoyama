@@ -1,9 +1,14 @@
 {
  "guide": "child-allowance",
- "video": "_reels/fal/child-allowance.mp4",
+ "images": [
+  "A parent seen from behind holding a small child's hand on a quiet Japanese street in early winter",
+  "A baby's tiny hand holding an adult's finger on a soft white blanket",
+  "Children's school shoes and a small backpack in the entrance of a Japanese home",
+  "Hands holding a plain blank envelope at a public office counter",
+  "A small Japanese park with a slide and swings, snowy mountains in the distance, golden light"
+ ],
  "ai": true,
  "emoji": "👶",
- "prompt": "A parent seen from behind holding a small child's hand, walking slowly along a quiet Japanese residential street in early winter, low snowy mountains in the distance, gentle golden afternoon light",
  "hook": [
   "Child allowance",
   "for foreigners in Japan"

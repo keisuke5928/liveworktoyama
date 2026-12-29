@@ -1,9 +1,14 @@
 {
  "guide": "resident-tax",
- "video": "_reels/fal/resident-tax.mp4",
+ "images": [
+  "Hands opening a plain white envelope at a small wooden table, a cup of green tea beside",
+  "Stacks of coins getting smaller in a row on a wooden desk",
+  "A worker in plain work clothes seen from behind walking to a factory at sunrise in Japan",
+  "A suitcase beside a plain envelope in the entrance of a small Japanese apartment",
+  "A hand using a calculator with a blank display beside a notebook"
+ ],
  "ai": true,
  "emoji": "💴",
- "prompt": "Close-up of hands opening a white envelope at a small wooden table in a cozy Japanese apartment, a calculator and a pay slip beside it, a cup of green tea steaming, soft winter light from the window",
  "hook": [
   "Why does my pay",
   "drop in year 2?"

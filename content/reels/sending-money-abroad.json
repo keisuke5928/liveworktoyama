@@ -1,9 +1,14 @@
 {
  "guide": "sending-money-abroad",
- "video": "_reels/fal/sending-money-abroad.mp4",
+ "images": [
+  "A hand holding a smartphone with a dark blank screen by a window at dusk, warm lamp light",
+  "A hand with a pen ticking a plain blank checklist on a wooden desk",
+  "A quiet modern bank lobby with empty chairs and plants, daylight",
+  "A closed leather wallet held tightly in both hands",
+  "A family dinner table with home-cooked Southeast Asian food seen from above, only hands visible"
+ ],
  "ai": true,
  "emoji": "💴",
- "prompt": "A closed unused cloth pouch and a ceramic cup on a wooden table by a window in a small Japanese apartment, winter daylight, distant snowy rooftops, no people, no hands, no readable writing, no logos, no signs, no banknotes, no documents, no screens",
  "hook": [
   "Send money home",
   "safely?"

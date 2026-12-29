@@ -1,9 +1,14 @@
 {
  "guide": "tet-2027-in-toyama",
- "video": "_reels/fal/tet-2027-in-toyama.mp4",
+ "images": [
+  "Yellow apricot blossom branches in a vase by a window with snow falling outside",
+  "A blank wall calendar grid with a small red envelope beside it, warm light",
+  "Two people in plain work clothes seen from behind talking in a factory corridor",
+  "A plain dark travel pouch and folded winter clothes in an open suitcase",
+  "Banh chung wrapped in green leaves and tea on a table, hands sharing food, snow outside the window"
+ ],
  "ai": true,
  "emoji": "🧧",
- "prompt": "Quiet small Japanese apartment in early February, light snow falling outside the window, a warm cup of tea on a wooden table, distant snowy mountains, calm evening light, no people",
  "hook": [
   "Tet 2027 in",
   "Toyama?"
