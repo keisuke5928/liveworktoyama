@@ -3,6 +3,8 @@ description: Extending your stay by 1 year costs 33,000 yen at the office but 27
 ---
 Who this is for: people aged 15 or over with a residence card for more than 3 months. First: check that you have your My Number Card and its PINs, a computer and a smartphone.
 
+Applications sent through Mynaportal have been stopped since December 19, 2026 (checked December 30). Use the immigration online system explained on this page, or go to the office.
+
 ## How much cheaper is it to apply online?
 For applications since October 1, 2026, online is cheaper if you are granted more than 3 months. For 1 year you pay 5,670 yen less. For 5 years you pay 9,450 yen less.
 
@@ -54,6 +56,7 @@ For applications since October 1, 2026, online is cheaper if you are granted mor
 2. Documents and status: Immigration Information Center, 0570-013904 (weekdays).
 3. We do not judge individual cases. If you are not sure, ask immigration or a gyoseishoshi.
 +++ links
+- [Notice: applications through Mynaportal are stopped (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/11_00129.html)
 - [Online fees and how to pay (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/11_00107.html)
 - [Online application by the person themselves, with an English manual (Immigration Services Agency)](https://www.moj.go.jp/isa/applications/online/10_00112.html)
 - [Online application Q&A (Japanese)](https://www.moj.go.jp/isa/applications/online/online-QA.html)

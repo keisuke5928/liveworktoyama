@@ -3,6 +3,8 @@ description: Perpanjangan 1 tahun di loket 33.000 yen, lewat online 27.330 yen (
 ---
 Untuk siapa: orang berusia 15 tahun ke atas yang punya kartu izin tinggal dengan masa lebih dari 3 bulan. Langkah pertama: cek apakah Anda punya Kartu My Number dan PIN-nya, komputer, dan ponsel pintar.
 
+Pengajuan lewat Mynaportal dihentikan sejak 19 Desember 2026 (dicek 30 Desember). Gunakan sistem online imigrasi yang dijelaskan di halaman ini, atau ajukan di loket.
+
 ## Berapa lebih murahnya jika online?
 Untuk pengajuan sejak 1 Oktober 2026, online lebih murah jika Anda mendapat masa lebih dari 3 bulan. Untuk 1 tahun lebih murah 5.670 yen, untuk 5 tahun 9.450 yen.
 
@@ -54,6 +56,7 @@ Untuk pengajuan sejak 1 Oktober 2026, online lebih murah jika Anda mendapat masa
 2. Dokumen dan status: Pusat Informasi Tinggal Warga Asing 0570-013904 (hari kerja).
 3. Situs ini tidak menilai kasus pribadi. Jika ragu, tanyakan ke imigrasi atau gyoseishoshi.
 +++ links
+- [Pemberitahuan: pengajuan lewat Mynaportal dihentikan (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/11_00129.html)
 - [Biaya dan cara bayar online (bahasa Jepang)](https://www.moj.go.jp/isa/11_00107.html)
 - [Pengajuan online oleh diri sendiri (Badan Layanan Imigrasi, ada panduan bahasa Inggris)](https://www.moj.go.jp/isa/applications/online/10_00112.html)
 - [Tanya jawab pengajuan online (bahasa Jepang)](https://www.moj.go.jp/isa/applications/online/online-QA.html)
