@@ -275,9 +275,18 @@ def main():
     posts = []
     fb = json.loads((C / "social/facebook.json").read_text(encoding="utf-8"))
     ig = json.loads((C / "social/instagram.json").read_text(encoding="utf-8"))
+    def label(art):  # news ids start with the date; guide reels and the weekly news reel do not
+        if art[:4].isdigit():
+            return {"article": art[11:], "date": art[:10]}
+        if art.startswith("week-"):
+            return {"article": "今週のニュース3つ（動画）", "date": art[5:]}
+        f = C / "reels" / f"{art.removeprefix('guide-')}.json"
+        posted = json.loads(f.read_text(encoding="utf-8")).get("posted") if f.exists() else ""
+        return {"article": f"{art.removeprefix('guide-')}（ガイド動画）", "date": str(posted or "")}
+
     for art, pid in fb.items():
         if not str(pid).startswith("skipped"):
-            posts.append({"article": art[11:], "date": art[:10], "platform": "Facebook", "url": f"https://www.facebook.com/{pid}"})
+            posts.append({**label(art), "platform": "Facebook", "url": f"https://www.facebook.com/{pid}"})
     for art, mid in ig.items():
         if str(mid).startswith("skipped"):
             continue
@@ -287,7 +296,7 @@ def main():
             url = json.loads(urllib.request.urlopen(req, timeout=30).read()).get("permalink", "")
         except Exception:
             pass
-        posts.append({"article": art[11:], "date": art[:10], "platform": "Instagram", "url": url})
+        posts.append({**label(art), "platform": "Instagram", "url": url})
     save("social", sorted(posts, key=lambda p: (p["date"], p["platform"]), reverse=True), "content/social/ (posted by the site's tools)")
     # 9. verdict for the first page: good or bad this week, and why
     save("status", status_rows(m, snaps, news, posts), "Worked out by status_rows() in tools/dashboard_data.py from latest.json, the Monday snapshot about a week earlier, content/news and content/jobs_auto")
