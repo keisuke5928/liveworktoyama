@@ -3,6 +3,8 @@ description: Gia hạn 1 năm tại quầy là 33.000 yên, nộp trực tuyến
 ---
 Dành cho: người từ 15 tuổi có thẻ lưu trú với thời hạn trên 3 tháng. Việc làm trước: kiểm tra bạn có thẻ My Number và mã PIN, máy tính và điện thoại thông minh.
 
+Việc nộp đơn qua Mynaportal đang tạm ngừng từ ngày 19/12/2026 (kiểm tra ngày 30/12). Hãy dùng hệ thống trực tuyến của Cục Xuất nhập cảnh nêu trong trang này, hoặc nộp tại quầy.
+
 ## Nộp trực tuyến rẻ hơn bao nhiêu?
 Với đơn nộp từ ngày 1/10/2026, nộp trực tuyến rẻ hơn nếu bạn được cấp thời hạn trên 3 tháng. Thời hạn 1 năm rẻ hơn 5.670 yên, 5 năm rẻ hơn 9.450 yên.
 
@@ -54,6 +56,7 @@ Với đơn nộp từ ngày 1/10/2026, nộp trực tuyến rẻ hơn nếu b�
 2. Giấy tờ và tư cách lưu trú: Trung tâm thông tin lưu trú người nước ngoài 0570-013904 (ngày thường).
 3. Trang này không đánh giá trường hợp cá nhân. Nếu không chắc, hãy hỏi Cục Xuất nhập cảnh hoặc gyoseishoshi.
 +++ links
+- [Thông báo: tạm ngừng nộp đơn qua Mynaportal (Cục Quản lý xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/11_00129.html)
 - [Lệ phí và cách trả khi nộp trực tuyến (tiếng Nhật)](https://www.moj.go.jp/isa/11_00107.html)
 - [Tự nộp đơn trực tuyến (Cục Quản lý Xuất nhập cảnh, có hướng dẫn tiếng Anh)](https://www.moj.go.jp/isa/applications/online/10_00112.html)
 - [Hỏi đáp về nộp đơn trực tuyến (tiếng Nhật)](https://www.moj.go.jp/isa/applications/online/online-QA.html)

@@ -1,6 +1,6 @@
 {
  "note": "Ended Hello Work listings and company pages. Live open jobs stay in hellowork.json.",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "companies": {
   "c-0070171544": {
    "name": "金原開発 株式会社",
@@ -198,7 +198,7 @@
     "employees": 170,
     "founded": "1989"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-064b8ff8f7": {
    "name": "株式会社 新川マリン",
@@ -417,7 +417,7 @@
     "recruit_url": "https://takaoka-ss.com/recruitpage/",
     "site_url": "https://takaoka-ss.com"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-0bb290f6d5": {
    "name": "社会福祉法人 新湊福祉会",
@@ -705,7 +705,7 @@
     "recruit_url": "https://www.route-inn.co.jp/company/recruit/",
     "site_url": "https://www.route-inn.co.jp/"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-151302662b": {
    "name": "株式会社 富山ゴルフ",
@@ -788,7 +788,7 @@
     "site_ok": true,
     "site_url": "https://www.toyama-hiyori.jp/"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-173566ba63": {
    "name": "医療法人 明心会 柴田病院",
@@ -814,7 +814,7 @@
     "recruit_url": "https://www.dkt-r.com/",
     "site_url": "https://www.e-dkt.co.jp/"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-17c4b48cad": {
    "name": "株式会社 オオツカ",
@@ -975,7 +975,7 @@
     "employees": 40,
     "founded": "2010"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-1e5365c6d3": {
    "name": "株式会社 高田製作所",
@@ -1155,7 +1155,7 @@
     "recruit_url": "https://gourmet-f.jp/recruit/",
     "site_url": "https://gourmet-f.jp/"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-2437b04759": {
    "name": "アイティオ 株式会社",
@@ -1365,7 +1365,7 @@
      "外国人"
     ]
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-2ab12757bc": {
    "name": "株式会社 山崎組",
@@ -1585,7 +1585,7 @@
     "recruit_url": "https://www.the0123.com/company/recruit/",
     "site_url": "https://www.the0123.com"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-30e023879b": {
    "name": "株式会社 創和シーリング",
@@ -1730,7 +1730,7 @@
     "recruit_url": "https://sekitei-furuta.co.jp/?tid=100007",
     "site_url": "https://sekitei-furuta.co.jp/"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-3573f4be9c": {
    "name": "S・TEC 株式会社",
@@ -1910,7 +1910,7 @@
     "employees": 4,
     "founded": "2006"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-3d0b876ce1": {
    "name": "医療法人社団 基伸会 栗山病院",
@@ -1975,7 +1975,7 @@
     "website": "http://www.kanaya-gihan.co.jp",
     "site_ok": false
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-3de26157fe": {
    "name": "株式会社 塗元",
@@ -2335,7 +2335,7 @@
    "name": "株式会社 ＬＥＯＣ 東海北陸関西中四国カンパニー",
    "region": "toyama_city",
    "category": "food",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "info": {
     "employees": 27158,
     "founded": "1983",
@@ -2366,7 +2366,7 @@
     "site_ok": true,
     "site_url": "https://youtu.be/0MpxkwASTkw"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-48d2168149": {
    "name": "株式会社 富士技研",
@@ -2456,7 +2456,7 @@
     "recruit_url": "https://valorholdings.co.jp/recruit/",
     "site_url": "https://valorholdings.co.jp"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-4b2148f876": {
    "name": "山本塗装 株式会社",
@@ -3329,7 +3329,7 @@
     "recruit_url": "https://www.urayama.ac.jp/recruit/",
     "site_url": "https://www.urayama.ac.jp"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-639a2916a5": {
    "name": "社会福祉法人 白寿会 「ほのぼの苑」",
@@ -3373,7 +3373,7 @@
     "employees": 20,
     "founded": "2014"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-643f56747e": {
    "name": "十方設備工業 株式会社",
@@ -3430,7 +3430,7 @@
     "recruit_url": "https://aivick.co.jp/lp/recruit/",
     "site_url": "https://www.aivick.co.jp"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-6737f7d7a5": {
    "name": "なかじま建設 有限会社",
@@ -3525,7 +3525,7 @@
     "recruit_url": "https://recruit.witc.co.jp/",
     "site_url": "https://www.witc.co.jp/"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-6a19206d77": {
    "name": "神通コンクリート工業 株式会社",
@@ -3607,7 +3607,7 @@
     "recruit_url": "https://www.kk-greens.jp/recruit/",
     "site_url": "https://www.kk-greens.jp/"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-6cf841efb9": {
    "name": "TSK 株式会社(旧社名 ティ・エス・ケイ株式会社)",
@@ -3987,7 +3987,7 @@
     "website": "http://www.edkt.co.jp/",
     "site_ok": false
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-78e9489a74": {
    "name": "春日温泉観光開発 株式会社 (施設名:富の環)",
@@ -4132,7 +4132,7 @@
     "recruit_url": "https://www.watari-ss.co.jp/recruit",
     "site_url": "https://www.watari-ss.co.jp/"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-7d71104f13": {
    "name": "アキタ 株式会社",
@@ -4217,7 +4217,7 @@
     "recruit_url": "https://www.maruwa-home.jp/co_navi/1062b619d81e0aa808ef3c4f2860a78c-249.html",
     "site_url": "https://www.maruwa-home.jp"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-7ff592442a": {
    "name": "株式会社 富山合板",
@@ -4268,7 +4268,7 @@
     "employees": 6,
     "founded": "1985"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-81330008ce": {
    "name": "三愛オブリ北陸 株式会社",
@@ -4298,7 +4298,7 @@
      "インドネシア"
     ]
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-8182af4924": {
    "name": "株式会社 アース",
@@ -4834,7 +4834,7 @@
     "site_ok": true,
     "site_url": "https://www.joliekids.jp"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-97eeab3c16": {
    "name": "株式会社 ハセ川自動車",
@@ -5274,7 +5274,7 @@
      "インドネシア"
     ]
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-a8145447df": {
    "name": "とわ 合同会社",
@@ -5380,7 +5380,7 @@
     "employees": 30,
     "founded": "1958"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-ac02bc4867": {
    "name": "株式会社 笹倉製作所",
@@ -5478,7 +5478,7 @@
      "外国人"
     ]
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-ae92cdff3e": {
    "name": "やきとりの扇屋 小杉店(株式会社 扇屋西日本)",
@@ -6658,7 +6658,7 @@
      "外国籍"
     ]
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-d1d166475a": {
    "name": "株式会社 三喜",
@@ -6994,7 +6994,7 @@
     "employees": 68,
     "founded": "1995"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-d92c0ad7e3": {
    "name": "株式会社 西日本宇佐美 北陸支店",
@@ -7037,7 +7037,7 @@
     "recruit_url": "http://www.oyabe-seiki.co.jp/recruit.html",
     "site_url": "http://www.oyabe-seiki.co.jp"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-da771bf2bb": {
    "name": "琥双建設株式会社",
@@ -7125,7 +7125,7 @@
     "employees": 3,
     "founded": "1968"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-dc9ec05963": {
    "name": "協同組合ひびき",
@@ -7144,7 +7144,7 @@
      "特定技能"
     ]
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-dcba61a107": {
    "name": "株式会社ナカスミ",
@@ -7185,7 +7185,7 @@
     "recruit_url": "https://www.m-dia.jp/recruit/",
     "site_url": "https://www.m-dia.jp"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-ddc8436636": {
    "name": "株式会社 アイペック",
@@ -7263,7 +7263,7 @@
     "website": "https://kuwa8ara.bsi.jp",
     "site_ok": false
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-e144179a6e": {
    "name": "広浜建材 株式会社",
@@ -7324,7 +7324,7 @@
     "employees": 15,
     "founded": "2020"
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-e289993e37": {
    "name": "株式会社 ミレニアム",
@@ -7336,7 +7336,7 @@
     "website": "http://www.wille-care.co.jp",
     "site_ok": false
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-e2a4c0aab9": {
    "name": "株式会社 大村翠光園",
@@ -7658,7 +7658,7 @@
     "website": "http://www.rentashopkaneko.com/",
     "site_ok": false
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-ec658db727": {
    "name": "株式会社高清組",
@@ -8301,7 +8301,7 @@
     "website": "http://www.enraku.com",
     "site_ok": false
    },
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "c-fe81b7e3e1": {
    "name": "安達建設 株式会社",
