@@ -95,3 +95,15 @@ ${[...Array(16)].map((_, k) => `<circle class="${i}sn" cx="${(k * 197) % 1080}" 
     };
   },
 };
+
+// a real photo with a slow camera move (a different one for each scene) and, if asked, falling snow in three depths
+export function photo(i, t, D, s, k) {
+  const len = r(D + 0.2), m = [[1.04, 1.2, 0, 0], [1.2, 1.2, -70, 70], [1.22, 1.05, 0, 0], [1.2, 1.2, 70, -70]][k % 4];
+  const flakes = s.fx === 'snow' ? [0, 1, 2].map((d) => `<g id="${i}f${d}" fill="#fff" opacity="${[0.55, 0.75, 0.9][d]}">${[...Array(26)].map((_, n) => `<circle cx="${(n * 211 + d * 97) % 1120 - 20}" cy="${(n * 337 + d * 151) % 2300 - 380}" r="${[4, 7, 12][d] + (n % 3)}"/>`).join('')}</g>`).join('') : '';
+  return {
+    light: false, sfx: [],
+    svg: `<defs><linearGradient id="${i}sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#001a45" stop-opacity=".82"/><stop offset=".34" stop-color="#001a45" stop-opacity=".62"/><stop offset=".5" stop-color="#001a45" stop-opacity=".08"/><stop offset="1" stop-color="#001a45" stop-opacity=".25"/></linearGradient></defs><image id="${i}im" href="assets/${s.photo}.jpg" width="1080" height="1920" preserveAspectRatio="xMidYMid slice"/>${flakes}<rect width="1080" height="1920" fill="url(#${i}sh)"/>`,
+    js: `tl.fromTo("#${i}im",{scale:${m[0]},x:${m[2]},svgOrigin:"540 1100"},{scale:${m[1]},x:${m[3]},duration:${len},ease:"none"},${r(t)});`
+      + (flakes ? [0, 1, 2].map((d) => `tl.fromTo("#${i}f${d}",{y:0,x:0},{y:${[170, 270, 380][d]},x:${[-20, -45, -80][d]},duration:${len},ease:"none"},${r(t)});`).join('') : ''),
+  };
+}

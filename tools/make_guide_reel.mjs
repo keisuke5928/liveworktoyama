@@ -5,7 +5,10 @@
 // hook (1-2 lines), hook_easy, points [{en, easy}] x3 (facts from the guide only), cta.
 // Output (not committed): _reels/guide-<slug>.mp4 and _reels/guide-<slug>.txt (caption).
 // When the JSON has "scenes" (dates, money, steps), the reel is motion graphics made by tools/motion_reel.mjs:
-// no pictures, no cost. The text says the pictures are AI-made on every card.
+// no pictures, no cost.
+// Weekly news (owner 2026-12-29, every Sunday): content/reels/weekly/<YYYY-MM-DD>.json has "week", "open_photo" and 3 "items"
+// [{news (article id), title, easy, en, photo, fx}]. Real photos of Toyama, no cost. Output: _reels/week-<date>.mp4 and .txt.
+// The text says the pictures are AI-made on every card.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,8 +22,17 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, '_reels');
 const SITE = 'liveworktoyama.com';
 const cfg = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+if (cfg.week) {
+  const day = new Date(`${cfg.week}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+  Object.assign(cfg, {
+    guide: `week-${cfg.week}`, emoji: '📰', hook: ['This week: 3 news stories', 'for foreign residents in Toyama'], cta: 'Full stories in 5 languages',
+    cta_lines: ['Full stories', 'in *5 languages*'], points: cfg.items,
+    scenes: [{ type: 'photo', photo: cfg.open_photo, fx: cfg.open_fx, title: ['3 news stories', 'for *foreign*', '*residents*'], easy: `こんしゅうの ニュース 3つ（${day}）` },
+      ...cfg.items.map((x, i) => ({ type: 'photo', num: String(i + 1), sec: 4.4, ...x }))],
+  });
+}
 const slug = cfg.guide;
-const id = `guide-${slug}`;
+const id = cfg.week ? slug : `guide-${slug}`;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const b64 = (f, t) => `data:${t};base64,${fs.readFileSync(f).toString('base64')}`;
 const logoDark = b64(path.join(ROOT, 'static/img/brand/wordmark-dark.png'), 'image/png');
@@ -104,5 +116,17 @@ const caption = [
   'Private information site, not a public office.', '',
   '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama',
 ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');
-fs.writeFileSync(path.join(OUT, `${id}.txt`), caption + '\n');
+const photos = cfg.week ? JSON.parse(fs.readFileSync(path.join(ROOT, 'content/photos.json'), 'utf8')) : {};
+const credit = [...new Set([cfg.open_photo, ...(cfg.items || []).map((x) => x.photo)])].map((k) => (photos.photos || photos)[k]).filter((p) => p && !p.own)
+  .map((p) => `${p.author} (${p.license})`);
+const weekly = cfg.week ? [
+  cfg.hook.join(' '), `Week of ${cfg.week}`, '',
+  ...cfg.items.flatMap((x, i) => [`${i + 1}. ${x.en}`, x.easy, `https://${SITE}/en/news/${x.news}/`, '']),
+  '🌐 English, やさしいにほんご, 日本語, Tiếng Việt, Bahasa Indonesia: link in bio',
+  '➕ Follow @liveworktoyama for news every Sunday.', '',
+  '📷 The photos show places in Toyama, not the news itself.', credit.length ? `Photos: ${[...new Set(credit)].join(', ')}, via Wikimedia Commons, cropped` : '',
+  'Private information site, not a public office.', '',
+  '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama',
+].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n') : '';
+fs.writeFileSync(path.join(OUT, `${id}.txt`), `${weekly || caption}\n`);
 console.log(`made _reels/${id}.mp4 (${totalDur.toFixed(1)} s, ${(fs.statSync(mp4).size / 1e6).toFixed(1)} MB) and _reels/${id}.txt`);
