@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "category": "life",
   "region": "japan",
   "image": "/img/news/2026-12-07-new-year-holiday-closures.png",
@@ -10,7 +10,7 @@
     "offices close Dec 29 to Jan 3"
   ],
   "og_sub": "やくしょは 12/29〜1/3 やすみ",
-  "easy_summary": "やくしょや にゅうかんは 2026ねん 12がつ 29にちから 2027ねん 1がつ 3にちまで やすみです。ぎんこうは 12がつ 31にちから 1がつ 3にちまで やすみです。てつづきは 12がつ 28にち（げつ）までに しましょう。",
+  "easy_summary": "やくしょと にゅうかんは 1がつ 3にちまで やすみです。1がつ 4にち（げつ）に あきます。ぎんこうの まどぐちは 12がつ 30にちまでです。やすみの あいだに ざいりゅうきかんが おわる ひとは、1がつ 4にちに にゅうかんで しんせい できます。",
   "sources": [
     {
       "name": {
@@ -22,13 +22,49 @@
       },
       "date": "2026-12-07",
       "note": {
-        "en": "Act on Holidays of Administrative Organs, Article 1 (Dec 29 to Jan 3), checked 7 Dec 2026",
-        "ja": "行政機関の休日に関する法律 第1条（12月29日〜1月3日）、2026年12月7日確認",
-        "easy": "やくしょの やすみの ほうりつ",
-        "vi": "Luật về ngày nghỉ của cơ quan hành chính, Điều 1 (29/12–3/1), kiểm tra 7/12/2026",
-        "id": "UU Hari Libur Lembaga Administrasi, Pasal 1 (29 Des–3 Jan), dicek 7 Des 2026"
+        "en": "Act on Holidays of Administrative Organs, Articles 1 and 2 (closed Dec 29 to Jan 3; deadlines on closed days move to the next open day), checked 29 Dec 2026",
+        "ja": "行政機関の休日に関する法律 第1条・第2条（12月29日〜1月3日は休み、休みの日の期限は次の開く日になる）、2026年12月29日確認",
+        "easy": "やくしょの やすみと きげんの ほうりつ",
+        "vi": "Luật về ngày nghỉ của cơ quan hành chính, Điều 1 và 2 (nghỉ 29/12–3/1; hạn rơi vào ngày nghỉ chuyển sang ngày mở cửa tiếp theo), kiểm tra 29/12/2026",
+        "id": "UU Hari Libur Lembaga Administrasi, Pasal 1 dan 2 (tutup 29 Des–3 Jan; batas waktu di hari libur pindah ke hari buka berikutnya), dicek 29 Des 2026"
       },
       "url": "https://laws.e-gov.go.jp/law/363AC0000000091"
+    },
+    {
+      "name": {
+        "en": "Immigration Services Agency",
+        "ja": "出入国在留管理庁",
+        "easy": "にゅうかん",
+        "vi": "Cục Quản lý Xuất nhập cảnh",
+        "id": "Badan Imigrasi Jepang"
+      },
+      "date": "2026-12-29",
+      "note": {
+        "en": "Online applications Q&A: 24 hours a day, not on the last day of your stay, checked 29 Dec 2026",
+        "ja": "在留申請のオンライン手続Q&A（24時間受付、在留期間の最終日は不可）、2026年12月29日確認",
+        "easy": "オンラインの しんせいの しつもん",
+        "vi": "Hỏi đáp nộp đơn online: 24 giờ, không nhận vào ngày cuối thời hạn, kiểm tra 29/12/2026",
+        "id": "Tanya jawab pengajuan online: 24 jam, tidak bisa di hari terakhir masa tinggal, dicek 29 Des 2026"
+      },
+      "url": "https://www.moj.go.jp/isa/applications/online/online-QA.html"
+    },
+    {
+      "name": {
+        "en": "Toyama City",
+        "ja": "富山市",
+        "easy": "とやまし",
+        "vi": "Thành phố Toyama",
+        "id": "Kota Toyama"
+      },
+      "date": "2026-12-29",
+      "note": {
+        "en": "Certificates at convenience stores stop Dec 29 to Jan 3, checked 29 Dec 2026",
+        "ja": "コンビニ交付サービス（12月29日〜1月3日は停止）、2026年12月29日確認",
+        "easy": "コンビニの じゅうみんひょうの やすみ",
+        "vi": "Dịch vụ in giấy tờ ở cửa hàng tiện lợi ngừng 29/12–3/1, kiểm tra 29/12/2026",
+        "id": "Layanan surat di minimarket berhenti 29 Des–3 Jan, dicek 29 Des 2026"
+      },
+      "url": "https://www.city.toyama.lg.jp/kurashi/koseki/1010194/1004758.html"
     },
     {
       "name": {

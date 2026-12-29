@@ -1536,5 +1536,35 @@
    "engaged_jp": 35,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2026-12-29-2",
+  "date": "2026-12-29",
+  "kind": "content",
+  "title": "年末年始の休みの記事を「休み中に今できること」に作り直し（5言語）。在留期限が休み中に来る人の申請日を追加",
+  "why": "7日間で検索の表示がいちばん多い記事（id 73・vi 48・en 22回）なのに、先頭の案内が12/28までの準備のままだった",
+  "pages": [
+   "/id/news/2026-12-07-new-year-holiday-closures/",
+   "/vi/news/2026-12-07-new-year-holiday-closures/",
+   "/en/news/2026-12-07-new-year-holiday-closures/",
+   "/ja/news/2026-12-07-new-year-holiday-closures/",
+   "/en/guides/renewing-your-stay/"
+  ],
+  "metric": "search",
+  "undo": "この日の PR を戻す",
+  "check_from": "2027-01-14",
+  "baseline": {
+   "clicks": 1,
+   "impressions": 143,
+   "views": 5,
+   "position": 5.3,
+   "engaged": 77,
+   "apply": 9,
+   "cta": 17,
+   "site_clicks": 9,
+   "site_impressions": 769,
+   "engaged_jp": 35,
+   "views_jp": 3
+  }
  }
 ]
