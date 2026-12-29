@@ -4,6 +4,7 @@
   python3 tools/post_guide_reel.py --stage <slug>   # copy _reels/guide-<slug>.mp4 to static/reels/ (then build, commit, merge)
   python3 tools/post_guide_reel.py <slug>           # once live: post to Facebook (video) and Instagram (reel),
                                                     # record in content/social/*.json and remove the staged video
+The weekly news reel (Sunday) works the same way with week-<YYYY-MM-DD> as the slug.
 Facebook first, then Instagram, as for news. Tokens are added by the network proxy (never stored here).
 """
 import json
@@ -28,7 +29,11 @@ def log_set(path, key, val):
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    rid = f"guide-{args[0]}"
+    rid = args[0] if args[0].startswith("week-") else f"guide-{args[0]}"
+    if rid.startswith("week-"):
+        cfg = json.loads((ROOT / f"content/reels/weekly/{rid[5:]}.json").read_text(encoding="utf-8"))
+        if cfg.get("draft"):
+            raise SystemExit("this week's news reel is still a draft: update the items, then remove \"draft\"")
     src, txt = ig.REELS / f"{rid}.mp4", ig.REELS / f"{rid}.txt"
     staged = ig.STAGE / f"{rid}.mp4"
     if "--stage" in sys.argv:

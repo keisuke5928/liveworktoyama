@@ -1,0 +1,41 @@
+{
+ "week": "2027-01-03",
+ "draft": true,
+ "open_photo": "uchikawa-tateyama-owner",
+ "items": [
+  {
+   "news": "2026-12-07-new-year-holiday-closures",
+   "title": [
+    "City offices and",
+    "immigration open",
+    "*Monday, Jan 4*"
+   ],
+   "easy": "しやくしょと にゅうかんは 1がつ 4にち（げつ）に あきます。",
+   "en": "City offices and immigration open again on Monday, January 4. If your stay ended during the holidays (Dec 29 to Jan 3), you can apply at the counter on January 4.",
+   "photo": "auto-2026-12-18-toyama-castle"
+  },
+  {
+   "news": "2026-12-28-new-year-trip-snow-roads-buses",
+   "title": [
+    "Driving home?",
+    "Check *snow and*",
+    "*road closures*"
+   ],
+   "easy": "かえる まえに ゆきと みちを みましょう。",
+   "en": "Coming back to Toyama by car or bus? Check the road and bus pages the night before and just before you leave.",
+   "photo": "kansui-park-tenmon-bridge-snow",
+   "fx": "snow"
+  },
+  {
+   "news": "2026-12-23-sim-card-id-check-2027",
+   "title": [
+    "Phone or SIM?",
+    "*ID chip check*",
+    "from April 2027"
+   ],
+   "easy": "4がつから、みせで カードの ICチップを よみます。",
+   "en": "From April 2027, shops will read the IC chip in your ID card for phone and SIM contracts. Check that your card shows your address now.",
+   "photo": "auto-2026-12-16-toyama-station"
+  }
+ ]
+}

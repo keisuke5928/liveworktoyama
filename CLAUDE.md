@@ -82,6 +82,11 @@
       2. `python3 tools/fal_clip.py content/reels/<ガイド>.json` で fal.ai（nano-banana-3、9:16、2K）の画像を5枚作る（鍵は mcp.fal.ai 向けに環境に保存済み）→ 必ず1枚ずつ目で見て、文字・看板・ロゴ・顔が目立つもの、内容と食い違う場面は作り直す → `node tools/make_guide_reel.mjs content/reels/<ガイド>.json` → `python3 tools/post_guide_reel.py --stage <ガイド>` → 公開 → `python3 tools/post_guide_reel.py <ガイド>` → json に "posted": 日付 → 記録と動画の削除を公開
       2-2. 図で動く動画（2026-12-22 オーナー指示「投稿して取り入れる」）：日付・お金・手順など数字が主役のガイドは、fal.ai を使わず HyperFrames（無料、Apache-2.0）で作る。content/reels/<ガイド>.json に "scenes" を書くと、同じ `node tools/make_guide_reel.mjs` が tools/motion_reel.mjs で作る（fal_clip.py は実行しない。images・ai は書かない）。場面の型は flip（日めくり）、grid（カレンダー）、amount（お金の引き算。paycalc を書くと手取り計算と同じ数字か確かめる）、rows（一覧）。書き方は tools/motion_reel.mjs の先頭、見本は public-holidays-in-japan と pay-slip。2026-12-22 に HyperFrames の公式スキル4つを .claude/skills に入れた（オーナー指示）。型や動きを直すときは先に hyperframes スキルを読む。利用状況の送信はしない（決まりは .claude/skills/README.md）。文字は Instagram の表示に隠れない範囲（上14%・下35%を空ける）に置き、はみ出すと作成が止まる。
       2-3. 無料で作る（2026-12-29 オーナー「無料で動画作れない？」）：生活ガイドの動画は、場面ごとに違うイラストが動く形を基本にする（HyperFrames、0円、AI画像なし）。"scenes" の型 art に絵の名前（art）、題名（title、3行まで）、easy、num を書き、最後のカードには "end_art"。絵は tools/reel_art.mjs に関数で描く。見本は garbage-sorting。新しいガイドは、ある部品（袋・家・山・時計・人など）を使い回して場面に合う絵を描き足し、同じ絵を続けて使わない。"scenes" を書いたら images と ai は消す。数字が主役なら 2-2 の型と混ぜてよい。fal.ai の画像は、イラストで伝わらないときだけ使う
+      2-4. 日曜は「今週のニュース3つ」の動画（2026-12-29 オーナー指示「始めて」。1本目は 2027-01-03）：日曜のガイド動画の代わりに出す（1日1本のまま、0円）。
+         1. 設定は content/reels/weekly/<日曜の日付>.json（week、open_photo、items 3つ：news（記事ID）、title（3行まで）、easy、en、photo、雪の話題なら fx:"snow"）。選ぶのはサイトの記事だけ。その週の記事を優先し、足りなければ4週間以内の、まだ役に立つもの。富山の生活・手続き・お金に関わる話題を先にする。もう終わった話は入れない。前の週と同じ記事は使わない
+         2. 写真は本物だけ（content/photos/tall。4場面とも別、できれば前の週と別）。ニュースそのものを写したように見せない。CC BY-SA よりオーナーの写真・CC0・CC BY を選ぶ
+         3. `node tools/make_guide_reel.mjs content/reels/weekly/<日付>.json` → 目で見る → "draft" を消す → `python3 tools/post_guide_reel.py --stage week-<日付>` → 公開 → `python3 tools/post_guide_reel.py week-<日付>` → "posted" を書く。"draft": true の間は投稿できない
+      2-5. リアルな見た目を無料で（2026-12-29 オーナー「動画をリアルな感じにするのは無料でできない？」）："scenes" の型 photo で、本物の写真をゆっくり動かす。ガイドでも合う写真があれば使う。実写の動画は Pexels（無料・商用可）の鍵をオーナーが取れたら使う。顔・ロゴが主役のもの、富山と間違える外国の風景は使わない
       3. AI で作った動画であることを、動画の中と投稿文に必ず書く。1日1本まで
 
 1. 生活（約4割）：雪道、ゴミ、病院、銀行、スーパー、季節の注意など

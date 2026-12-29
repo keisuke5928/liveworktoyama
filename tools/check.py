@@ -697,7 +697,7 @@ if reels_dir.exists():
             if cfg.get("ai") or cfg.get("video"):
                 problems.append(f"reels/{f.name}: a reel with scenes must not have ai or video")
             for s in cfg["scenes"]:
-                if s.get("type") not in ("flip", "grid", "amount", "rows", "art"):
+                if s.get("type") not in ("flip", "grid", "amount", "rows", "art", "photo"):
                     problems.append(f"reels/{f.name}: unknown scene type {s.get('type')}")
             for key in ("hook_easy", "cta"):
                 if not str(cfg.get(key) or "").strip():
@@ -726,6 +726,26 @@ if reels_dir.exists():
                     problems.append(f"reels/{f.name}: point {i} needs en and easy")
                 elif len(str(p.get("en"))) > 110:
                     problems.append(f"reels/{f.name}: point {i} en is too long for the reel card")
+
+# weekly news reel (Sunday): three of our own articles from the last 4 weeks, each with its own real photo
+for f in sorted((reels_dir / "weekly").glob("*.json")):
+    cfg = json.loads(f.read_text(encoding="utf-8"))
+    items = cfg.get("items") or []
+    if cfg.get("week") != f.stem or len(items) != 3:
+        problems.append(f"reels/weekly/{f.name}: week must match the file name and there must be 3 items")
+    if len({x.get("news") for x in items}) != len(items):
+        problems.append(f"reels/weekly/{f.name}: the same article is used twice")
+    pics = [cfg.get("open_photo")] + [x.get("photo") for x in items]
+    if len(set(pics)) != len(pics) or not all(p and (ROOT / "content/photos/tall" / f"{p}.jpg").exists() for p in pics):
+        problems.append(f"reels/weekly/{f.name}: every scene needs a different photo from content/photos/tall")
+    for x in items:
+        nid = str(x.get("news") or "")
+        if not (ROOT / "content/news" / nid / "meta.json").exists():
+            problems.append(f"reels/weekly/{f.name}: news article {nid} is missing")
+        elif not 0 <= (datetime.date.fromisoformat(f.stem) - datetime.date.fromisoformat(nid[:10])).days <= 28:
+            problems.append(f"reels/weekly/{f.name}: {nid} is too old for this week's news")
+        if not (x.get("title") and x.get("easy") and x.get("en")):
+            problems.append(f"reels/weekly/{f.name}: {nid} needs title, easy and en")
 
 for slug in ("pension-lump-sum", "moving-out", "nursery-and-school", "pregnancy-and-birth",
              "owning-a-car", "my-number-card", "bringing-family-to-japan", "dentist-and-pharmacy",
