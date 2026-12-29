@@ -18,7 +18,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { writeMusic } from './reel_music.mjs';
+import { renderSlides } from './reel_render.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -99,11 +99,32 @@ const fallback = pool.length ? pool[Math.max(order, 0) % pool.length] : null;
 const ph = (meta.photo && photos[meta.photo]) || (fallback && photos[fallback]);
 const photoFile = ph ? (ph.tall && fs.existsSync(path.join(ROOT, ph.tall)) ? path.join(ROOT, ph.tall) : path.join(ROOT, 'static', ph.src)) : null;
 const photo = photoFile ? b64(photoFile, 'image/jpeg') : '';
-const credit = ph ? `Photo: ${ph.author}${ph.license ? ' / ' + ph.license : ''}` : '';
+const creditOf = (x) => x ? `Photo: ${x.author}${x.license ? ' / ' + x.license : ''}` : '';
+const credit = creditOf(ph);
 const date = meta.date.replace(/^(\d+)-(\d+)-(\d+)$/, (_, y, m, d) => LANG ? `${+d}/${+m}/${y}` : `${+m}/${+d}/${y}`);
 const tag = T.tags[meta.category] || T.news;
 const pts = L.points.slice(0, 3);
 const total = pts.length + 2;
+// Every scene has its own picture (owner 2026-12-29): the first one is the article's photo, the points use pictures made from
+// meta.json "reel_images" (one prompt per point, tools/fal_clip.py), the last one is a real photo of Toyama.
+// When fal.ai does not answer, the points use real Toyama photos, a different one each.
+const AI_NOTE = 'AI-generated image · AIで つくった しゃしん';
+const fileOf = (x) => x.tall && fs.existsSync(path.join(ROOT, x.tall)) ? path.join(ROOT, x.tall) : path.join(ROOT, 'static', x.src);
+const spare = [...new Set([...pool, ...SCENE_PHOTO.default])].filter((k) => photos[k] && photos[k] !== ph && fs.existsSync(path.join(ROOT, 'static', photos[k].src)));
+const real = (i) => { const x = photos[spare[(Math.max(order, 0) + i) % spare.length]]; return { file: fileOf(x), credit: creditOf(x) }; };
+if (!argv.includes('--text-only')) {
+  if ((meta.reel_images || []).length < pts.length) console.warn(`${id}: write "reel_images" in meta.json (one prompt per point); using Toyama photos`);
+  else try {
+    execFileSync('python3', [path.join(ROOT, 'tools/fal_clip.py'), id], { stdio: 'inherit', timeout: 10 * 60 * 1000 });
+  } catch (e) { console.warn(`fal.ai did not make every picture (${e.message.split('\n')[0]}); using Toyama photos`); }
+}
+const pics = Array.from({ length: total }, (_, i) => {
+  const made = path.join(OUT, 'fal', `${id}-${i + 1}.jpg`);
+  if (i === 0) return { file: photoFile, credit };
+  if (i <= pts.length && fs.existsSync(made)) return { file: made, credit: AI_NOTE, ai: true };
+  return real(i);
+});
+const anyAi = pics.some((x) => x.ai);
 
 const css = `
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=block');
@@ -113,9 +134,8 @@ body{font-family:Nunito,'Zen Kaku Gothic New',sans-serif;color:#0f2433}
 .bg{position:absolute;inset:0;background:#fff}
 .bg img.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bg .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,20,45,.55) 0%,rgba(0,20,45,0) 22%,rgba(0,20,45,0) 45%,rgba(0,20,45,.82) 100%)}
-.bg .dim{position:absolute;inset:0;background:rgba(0,20,45,.35)}
+.bg .dim{position:absolute;inset:0;background:rgba(0,20,45,.5)}
 .bg.navy{background:#00255f}
-.bg.navy img.cover{filter:blur(28px) brightness(.5);transform:scale(1.15)}
 .layer{position:absolute;inset:0;padding:110px 80px 120px;display:flex;flex-direction:column}
 .layer.safe{padding:110px 150px 430px 70px}
 .prog{position:absolute;top:56px;left:80px;right:80px;display:flex;gap:10px}
@@ -164,16 +184,15 @@ const scene = `<svg class="scene" viewBox="0 0 1080 520" preserveAspectRatio="xM
 const doc = (inner) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${inner}</body></html>`;
 const light = !photo;
 // backgrounds (moved by ffmpeg) and text layers (transparent, animated by ffmpeg)
-const bgPhoto = (cls = '') => doc(`<div class="bg ${cls}"><img class="cover" src="${photo}"><div class="${cls ? '' : 'shade'}"></div></div>`);
+const bgPhoto = (n, cls = '') => doc(`<div class="bg"><img class="cover" src="${b64(pics[n].file, 'image/jpeg')}"><div class="shade"></div>${cls ? `<div class="${cls}"></div>` : ''}</div>`);
 const bgLight = doc(`<div class="bg">${scene}</div>`);
-const bgCta = photo ? bgPhoto('navy') : doc('<div class="bg navy"></div>');
+const bgCta = photo ? bgPhoto(total - 1, 'dim') : doc('<div class="bg navy"></div>');
 const prog = (n) => `<div class="prog">${Array.from({ length: total }, (_, i) => `<i class="${i < n ? 'on' : ''}"></i>`).join('')}</div>`;
 const head = (dark) => `<div class="top"><img src="${dark ? logoDark : logo}"><span class="tag">${tag}</span></div>`;
-const foot = (n) => `<div class="foot"><span>${SITE}</span><span>${credit && n < total ? `<span class="credit">${esc(credit)}</span>` : `${n}/${total}`}</span></div>`;
 const layer = (n, body, forceDark = false) => {
   const isLight = light && !forceDark;  // white design: text in the middle, above the illustrated mountains
   // Text sits in the upper-middle "safe zone": Instagram and Facebook cover the bottom and the right edge with buttons and the caption.
-  const cr = credit && n < total ? `<p class="cr2">${esc(credit)}</p>` : '';
+  const cr = photo ? `<p class="cr2">${esc(pics[n - 1].credit)}</p>` : '';
   return doc(`<div class="layer safe ${isLight ? 'light' : ''}">${prog(n)}${head(!isLight)}<div class="fill"></div>${body}${cr}<div class="fill" style="flex:.12"></div></div>`);
 };
 // Short card text: the action ("First: ...") of the who/first point, otherwise the first sentence; long text is cut at a word.
@@ -201,8 +220,8 @@ const hookLines = LANG ? splitTitle(L.title) : (meta.og_title && meta.og_title.l
 
 const slides = [
   // 1. Hook: the headline in very large type, readable in the first second (it is also the first frame).
-  { bg: light ? bgLight : bgPhoto(), txt: layer(1, `<div><p class="hook" style="font-size:${hookSize(hookLines)}px">${esc(hookLines[0])}${hookLines[1] ? `<span class="b">${esc(hookLines[1])}</span>` : ''}</p>${meta.og_sub ? `<p class="hk-ez">${esc(meta.og_sub)}</p>` : ''}</div>`), dur: 3.0, delay: 0 },
-  ...pts.map((p, i) => ({ bg: light ? bgLight : bgPhoto(), txt: layer(i + 2, `<div class="panel"><span class="num">${i + 1}</span><p class="pt" style="font-size:${ptSize(shortPoint(p))}px">${esc(shortPoint(p))}</p><div class="bar"></div><p class="ez">${esc(shortEz(easy && easy.points[i]))}</p></div>`), dur: 3.4 })),
+  { bg: light ? bgLight : bgPhoto(0), txt: layer(1, `<div><p class="hook" style="font-size:${hookSize(hookLines)}px">${esc(hookLines[0])}${hookLines[1] ? `<span class="b">${esc(hookLines[1])}</span>` : ''}</p>${meta.og_sub ? `<p class="hk-ez">${esc(meta.og_sub)}</p>` : ''}</div>`), dur: 3.0, delay: 0 },
+  ...pts.map((p, i) => ({ bg: light ? bgLight : bgPhoto(i + 1), txt: layer(i + 2, `<div class="panel"><span class="num">${i + 1}</span><p class="pt" style="font-size:${ptSize(shortPoint(p))}px">${esc(shortPoint(p))}</p><div class="bar"></div><p class="ez">${esc(shortEz(easy && easy.points[i]))}</p></div>`), dur: 3.4 })),
   { bg: bgCta, txt: layer(total, `<div><span class="follow">${esc(T.follow)}</span><p class="pt" style="color:#fff">${esc(T.save)}</p><div class="langs"><span>English</span><span>やさしいにほんご</span><span>日本語</span><span>Tiếng Việt</span><span>Bahasa Indonesia</span></div><p class="url">${SITE}</p><p class="ez">フォロー してね・プロフィールの リンクから よめます</p><p class="note">${esc(T.note)}</p></div>`, true), dur: 3.2 },
 ];
 
@@ -222,7 +241,7 @@ const captionEn = () => [
   guideTitle ? `📘 Guide on our site: ${guideTitle}` : '',
   vi ? `🇻🇳 ${vi.title}` : '', idn ? `🇮🇩 ${idn.title}` : '', easy ? `🇯🇵 ${easy.title}` : '', '',
   `Full article in 5 languages: link in bio / ${SITE}`,
-  credit ? credit : '',
+  credit ? credit : '', anyAi ? '🎞️ Some pictures in the video are AI-generated (fal.ai).' : '',
   'Private information site, not a public office. For your own visa, ask immigration or a gyoseishoshi.', '',
   '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #cuocsongnhatban #orangindonesiadijepang #kerjadijepang #liveworktoyama',
 ];
@@ -237,7 +256,7 @@ const captionLang = () => {
     T.save2, T.follow2, '',
     gt ? `${T.guide}: ${gt}` : '',
     `${T.full} / https://${SITE}/${LANG}/news/${meta.slug || id}/`,
-    credit ? credit : '',
+    credit ? credit : '', anyAi ? '🎞️ Some pictures in the video are AI-generated (fal.ai).' : '',
     T.disclaimer, '',
     T.tags2,
   ];
@@ -295,48 +314,11 @@ if (photo) {
 }
 await b.close();
 
-// Each slide: background with a slow zoom (photo slides drift sideways too), text fades and slides up.
-const FPS = 30, XF = 0.5;
-const args = ['-y'];
-// Owner's video clips (meta.json "reel_videos", paths under content/videos/) move behind the text slides instead of the still photo.
+// Owner's video clips (meta.json "reel_videos", paths under content/videos/) move behind the text slides instead of the pictures.
 const vids = (meta.reel_videos || []).map(v => path.join(ROOT, v)).filter(v => fs.existsSync(v));
-const vidFor = (i) => (vids.length && i < slides.length - 1) ? vids[i % vids.length] : null;
-slides.forEach((s, i) => vidFor(i)
-  ? args.push('-stream_loop', '-1', '-t', s.dur.toFixed(2), '-i', vidFor(i))
-  : args.push('-i', path.join(tmp, `b${i}.png`)));
-slides.forEach((s, i) => args.push('-loop', '1', '-framerate', String(FPS), '-t', s.dur.toFixed(2), '-i', path.join(tmp, `t${i}.png`)));
-const totalDur = slides.reduce((a, s) => a + s.dur, 0) - XF * (slides.length - 1);
-// Background music (made in tools/reel_music.mjs). Silent reels are shown to fewer people.
-const wav = path.join(tmp, 'music.wav');
-writeMusic(wav, totalDur + 0.5, order);
-args.push('-i', wav);
-const n = slides.length;
-let fc = '';
-slides.forEach((s, i) => {
-  const d = Math.round(s.dur * FPS);
-  const drift = !light && i < n - 1 ? (i % 2 ? `(iw-iw/zoom)*(1-on/${d})` : `(iw-iw/zoom)*(on/${d})`) : `iw/2-(iw/zoom/2)`;
-  if (vidFor(i)) {
-    fc += `[${i}:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=${FPS},eq=brightness=-0.06,trim=duration=${s.dur.toFixed(2)},setpts=PTS-STARTPTS,format=yuv420p,setsar=1[bg${i}];`;
-  } else {
-    fc += `[${i}:v]scale=1296:2304,zoompan=z='1+0.10*on/${d}':d=${d}:x='${drift}':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=${FPS},format=yuv420p,setsar=1[bg${i}];`;
-  }
-  if (s.delay === 0) {  // shown at once, so the first frame (the thumbnail) already has the title
-    fc += `[${n + i}:v]format=rgba[tx${i}];[bg${i}][tx${i}]overlay=x=0:y=0:shortest=1,format=yuv420p[v${i}];`;
-    return;
-  }
-  fc += `[${n + i}:v]format=rgba,fade=in:st=${(s.delay || 0.15).toFixed(2)}:d=0.55:alpha=1[tx${i}];`;
-  fc += `[bg${i}][tx${i}]overlay=x=0:y='if(lt(t,${((s.delay || 0.15) + 0.55).toFixed(2)}),70*max(0,1-(t-${(s.delay || 0.15).toFixed(2)})/0.55),0)':shortest=1,format=yuv420p[v${i}];`;
-});
-let last = 'v0', t = slides[0].dur;
-for (let i = 1; i < n; i++) {
-  fc += `[${last}][v${i}]xfade=transition=${i === n - 1 ? 'fade' : 'smoothleft'}:duration=${XF}:offset=${(t - XF).toFixed(2)}[x${i}];`;
-  last = `x${i}`; t = t - XF + slides[i].dur;
-}
-fc = fc.replace(/;$/, '');
 const mp4 = path.join(OUT, `${id}${SUF}.mp4`);
-args.push('-filter_complex', fc, '-map', `[${last}]`, '-map', `${2 * n}:a`, '-shortest', '-c:v', 'libx264', '-preset', 'slow', '-crf', '30',
-  '-pix_fmt', 'yuv420p', '-r', String(FPS), '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', mp4);
-execFileSync('ffmpeg', args, { stdio: 'ignore' });
+renderSlides({ slides: slides.map((s, i) => ({ bg: path.join(tmp, `b${i}.png`), text: path.join(tmp, `t${i}.png`), dur: s.dur,
+  video: vids.length && i < slides.length - 1 ? vids[i % vids.length] : null })), tmp, mp4, seed: order, still: light });
 fs.rmSync(tmp, { recursive: true, force: true });
 
 

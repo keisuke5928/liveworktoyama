@@ -1,9 +1,14 @@
 {
  "guide": "passport-renewal-loss",
- "video": "_reels/fal/passport-renewal-loss.mp4",
+ "images": [
+  "A plain dark travel pouch and a scarf on a wooden table by a window",
+  "Shinkansen seats by a large window with blurred Japanese countryside passing by",
+  "A person seen from behind searching inside an open backpack on a bench at a station",
+  "A hand holding a blank pale plastic card above an open wallet",
+  "A person seen from behind walking with a suitcase through a bright quiet airport hall"
+ ],
  "ai": true,
  "emoji": "🛂",
- "prompt": "A closed dark travel pouch and a blank plastic card sleeve on a wooden table by a window in a small Japanese apartment, winter light, no readable writing, no people",
  "hook": [
   "Passport expiring",
   "or lost in Toyama?"

@@ -1,9 +1,14 @@
 {
  "guide": "my-number-card",
- "video": "_reels/fal/my-number-card.mp4",
+ "images": [
+  "A blank pale plastic card and a small notebook on a wooden table by a window",
+  "A hand holding a blank pale plastic card up to the light",
+  "A person seen from behind sitting in a public office waiting area in Japan",
+  "A hand holding a smartphone with a dark blank screen in a cafe, an open bag on the seat",
+  "A hand putting a blank pale card into a leather wallet"
+ ],
  "ai": true,
  "emoji": "🪪",
- "prompt": "A closed light-blue envelope and a small unused notebook on a wooden table by a window in a small Japanese apartment, winter daylight, no people, no hands, no readable writing, no logos, no signs",
  "hook": [
   "My Number Card",
   "expiry date?"

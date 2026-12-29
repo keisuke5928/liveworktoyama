@@ -1,9 +1,14 @@
 {
  "guide": "dentist-and-pharmacy",
- "video": "_reels/fal/dentist-and-pharmacy.mp4",
+ "images": [
+  "A person seen from behind on a sofa at home holding their cheek, evening lamp light",
+  "A hand holding a smartphone with a dark blank screen beside a cup of tea",
+  "A quiet clean dental treatment room with an empty chair, soft daylight",
+  "A wallet with a blank pale card and Japanese coins on a wooden table",
+  "A pharmacist's gloved hands placing a plain white paper bag on a counter"
+ ],
  "ai": true,
  "emoji": "🦷",
- "prompt": "A closed unused toothbrush cup and a folded clean towel on a wooden bathroom shelf by a window in a small Japanese apartment, winter daylight, no people, no hands, no readable writing, no logos, no signs, no medicine packets",
  "hook": [
   "Toothache in",
   "Toyama?"

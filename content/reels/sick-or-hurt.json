@@ -1,9 +1,14 @@
 {
  "guide": "sick-or-hurt",
- "video": "_reels/fal/sick-or-hurt.mp4",
+ "images": [
+  "A thermometer and a glass of water on a bedside table at night, warm lamp light, snow outside the window",
+  "An adult's hand holding a smartphone with a dark blank screen in a dim room, blanket over the knees",
+  "A parent's hand on the forehead of a small child lying in bed, seen from behind, night lamp",
+  "A wallet with a blank pale card and some Japanese coins beside a small bag on a wooden table",
+  "The lit entrance of a small Japanese clinic at night with light snow falling"
+ ],
  "ai": true,
  "emoji": "🏥",
- "prompt": "Close-up of a hand holding a smartphone near a window at night, warm lamp light in a small Japanese room, a thermometer and a glass of water on a wooden table, calm reassuring mood",
  "hook": [
   "Sick at night",
   "in Toyama?"
@@ -19,8 +24,8 @@
    "easy": "こども：よるは #8000 に でんわ します。"
   },
   {
-   "en": "Bring your residence card, insurance card and cash.",
-   "easy": "ざいりゅうカード、ほけんしょう、おかねを もって いきます。"
+   "en": "Bring your residence card, My Number health insurance card and cash.",
+   "easy": "ざいりゅうカード、マイナほけんしょう、おかねを もって いきます。"
   }
  ],
  "cta": "Full guide: night clinics in Toyama and Takaoka, hospitals in your language"

@@ -1,9 +1,14 @@
 {
  "guide": "bringing-family-to-japan",
- "video": "_reels/fal/bringing-family-to-japan.mp4",
+ "images": [
+  "Two suitcases and a pair of house keys by the window of a small Japanese apartment, snowy rooftops outside",
+  "A hand taking a blank pale plastic card out of a wallet at a wooden desk",
+  "A worker in plain work clothes seen from behind, looking at a snowy mountain view from a factory town street",
+  "An empty city office waiting area in Japan with rows of chairs and a plant, morning light",
+  "A family of three seen from behind walking hand in hand on a quiet Japanese street in winter"
+ ],
  "ai": true,
  "emoji": "🏠",
- "prompt": "Two closed suitcases and a pair of unused house keys on a wooden table by a window in a small Japanese apartment, winter daylight, distant snowy rooftops, no people, no hands, no readable writing, no logos, no signs",
  "hook": [
   "Bring family",
   "to Japan?"

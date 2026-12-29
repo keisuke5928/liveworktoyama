@@ -1,9 +1,14 @@
 {
  "guide": "garbage-sorting",
- "video": "_reels/fal/garbage-sorting.mp4",
+ "images": [
+  "Tied clear garbage bags under a green net at a neighborhood collection spot in Japan, early morning, light snow",
+  "A kitchen wall with a plain blank calendar grid and a small plant beside it",
+  "Hands carrying a tied clear garbage bag along a quiet Japanese street at sunrise",
+  "Used batteries and plain unlabeled spray cans in a separate clear box on a kitchen floor",
+  "Neatly separated bins of plastic bottles, cans and paper in a small Japanese kitchen"
+ ],
  "ai": true,
  "emoji": "♻️",
- "prompt": "Hands placing a tied clear garbage bag at a small neighborhood garbage collection spot covered with a green net, early morning in a quiet Japanese residential street, light snow on the ground",
  "hook": [
   "Garbage rules",
   "in Toyama"

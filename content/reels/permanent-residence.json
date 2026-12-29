@@ -1,9 +1,14 @@
 {
  "guide": "permanent-residence",
- "video": "_reels/fal/permanent-residence.mp4",
+ "images": [
+  "A house with lights on in a quiet snowy Japanese neighborhood at dusk",
+  "A hand holding a blank pale plastic card at a wooden desk",
+  "A person in work clothes seen from behind riding a bicycle past rice fields and snowy mountains",
+  "A plain wallet and a small stack of coins on a wooden table, soft daylight",
+  "A person seen from behind on a bridge looking at a Japanese river town with snowy mountains"
+ ],
  "ai": true,
  "emoji": "🪪",
- "prompt": "A closed blank pale card sleeve and a small unused notebook on a wooden table by a window in a small Japanese apartment, winter daylight, distant snowy mountains, no people, no hands, no readable writing, no logos, no signs, no documents, no screens",
  "hook": [
   "Permanent stay",
   "in Japan?"

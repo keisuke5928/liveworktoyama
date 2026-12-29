@@ -1,9 +1,14 @@
 {
  "guide": "moving-out",
- "video": "_reels/fal/moving-out.mp4",
+ "images": [
+  "An empty small Japanese apartment room with cardboard boxes, winter daylight",
+  "Hands turning the pages of a blank paper contract on a wooden table with a pen",
+  "An empty public office counter in Japan with a chair in front, daylight",
+  "A hand closing the tap of a clean kitchen sink",
+  "A set of keys in an open palm in front of a plain apartment door"
+ ],
  "ai": true,
  "emoji": "📦",
- "prompt": "Empty small Japanese apartment room with a closed cardboard box and a set of keys on the wooden floor, winter daylight from a window, distant snowy rooftops, no people, no readable writing, no logos",
  "hook": [
   "Moving out",
   "in Toyama?"
