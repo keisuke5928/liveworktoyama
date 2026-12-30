@@ -29,6 +29,13 @@ IWASHI = dict(
     wid=[(0,.003),(.05,.022),(.15,.04),(.35,.05),(.55,.044),(.75,.026),(.88,.012),(1,.004)],
     back=(.012,.05,.10), flank=(.62,.70,.74), belly=(.88,.9,.9), stripe=None, fin=(.35,.42,.45), eye=(.075,.016,.016), scale=70, amp=.09)
 
+ANCHOVY = dict(IWASHI, bot=[(0,.004),(.05,.02),(.15,.05),(.35,.072),(.55,.066),(.75,.04),(.88,.02),(1,.022)], back=(.015,.06,.10), flank=(.66,.72,.74), eye=(.055,.02,.017), dots=False)
+AJI = dict(
+    top=[(0,.005),(.03,.034),(.1,.085),(.2,.125),(.36,.146),(.55,.115),(.72,.060),(.86,.022),(.94,.018),(1,.02)],
+    bot=[(0,.005),(.03,.03),(.1,.078),(.2,.115),(.36,.138),(.55,.112),(.72,.057),(.86,.02),(.94,.017),(1,.02)],
+    wid=[(0,.004),(.03,.02),(.1,.042),(.2,.058),(.36,.064),(.55,.05),(.72,.03),(.86,.02),(.94,.012),(1,.004)],
+    back=(.05,.075,.045), flank=(.62,.60,.46), belly=(.87,.87,.84), stripe=None, fin=(.42,.38,.18), eye=(.10,.028,.024), scale=110, amp=.08, dots=False, scute=True)
+
 def skin(name, k, W=2048, H=1024):
     """painted skin: u = nose to tail, v = belly (0) to back (1); returns colour and height images"""
     v, u = np.mgrid[0:H, 0:W]; v = v / (H-1); u = u / (W-1); n = noise(H, W, 14, 6, 3); n2 = noise(H, W, 90, 40, 4, 3)
@@ -38,9 +45,11 @@ def skin(name, k, W=2048, H=1024):
     b = sm(line-.02, line+.13, v+.05*(n-.5))[...,None]; c = c*(1-b) + np.array(k['back'])[None,None]*(.75+.6*n[...,None])*b
     if k['stripe']:
         st = np.exp(-((v-line+.005)/.028)**2) * sm(.02,.12,u); c = c*(1-.7*st[...,None]) + np.array(k['stripe'])[None,None]*.7*st[...,None]
-    else:                                                       # sardine: a row of dark spots
+    elif k.get('dots', True):                                   # sardine: a row of dark spots
         for i in range(8):
             c *= 1 - .75*np.exp(-(((u-.27-i*.062)/.009)**2 + ((v-.52)/.028)**2))[...,None]
+    if k.get('scute'):                                          # horse mackerel: a row of hard plates along the side, a dark spot behind the gill
+        ln = .56+.07*(1-sm(.38,.55,u))-.0*u; q = np.exp(-((v-ln)/.022)**2)*sm(.24,.3,u); c = c*(1-.5*(q*(.5+.5*np.sin(u*900)))[...,None])+np.array([.75,.74,.62])*.25*q[...,None]; c *= 1-.8*np.exp(-(((u-.245)/.012)**2+((v-.62)/.035)**2))[...,None]
     N = k['scale']; row = v*N*.42; off = (np.floor(row) % 2)*.5; fx = (u*N+off) % 1 - .5; fy = row % 1 - .5
     sc = np.clip(1-(fx**2+fy**2)*2.6, 0, 1); body = sm(.23,.27,u); c *= (1 - .16*(1-sc)*body)[...,None]; c *= (.9+.2*n2)[...,None]
     height = .5 + .22*sc*body + .12*n2

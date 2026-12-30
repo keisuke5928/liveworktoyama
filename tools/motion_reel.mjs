@@ -265,8 +265,8 @@ export async function renderMotion(cfg, mp4) {
   fs.copyFileSync(path.join(ROOT, 'static/img/brand/wordmark-dark.png'), path.join(as, 'wordmark-dark.png'));
   fs.copyFileSync(path.join(ROOT, 'static/img/brand/wordmark.png'), path.join(as, 'wordmark.png'));
   for (const s of cfg.scenes || []) if (s.photo) fs.copyFileSync(path.join(ROOT, 'content/photos/tall', `${s.photo}.jpg`), path.join(as, `${s.photo}.jpg`));
+  for (const [a, b] of c.files || []) fs.copyFileSync(a, path.join(as, b));
   if (c.scene) {  // the 3D reels
-    for (const [a, b] of c.files) fs.copyFileSync(a, path.join(as, b));
     if (!fs.existsSync(path.join(work, 'node_modules/three')) || !fs.existsSync(path.join(work, 'node_modules/.bin/esbuild'))) execFileSync('npm', ['i', '--no-audit', '--no-fund', ...THREE], { cwd: work, env: ENV, stdio: 'ignore' });
 // three.js as a library file of its own (it has an unused clock and random ids inside), our scene as plain code the check reads
     execFileSync(path.join(work, 'node_modules/.bin/esbuild'), [path.join(work, 'node_modules/three/build/three.module.js'), '--bundle', '--format=iife', '--global-name=THREE', '--minify', `--outfile=${path.join(as, 'three.min.js')}`], { env: ENV, stdio: 'pipe' });
@@ -289,7 +289,7 @@ export async function renderMotion(cfg, mp4) {
   rep.split('\n').filter((l) => /⚠/.test(l) && !/nested_structure|track_too_dense|duplicate_audio_track/.test(l)).forEach((l) => console.log(l.trim()));
   const raw = path.join(dir, 'raw.mp4');
   if (process.env.REEL_CHECK_ONLY) return c.dur;
-  hf('render', '-f', '30', '--crf', '20', '-o', raw, '--quiet');
+  hf('render', '-f', String(c.fps || 30), '--crf', '20', '-o', raw, '--quiet');
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', raw, '-c:v', 'copy', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', mp4]);
   return c.dur;
 }
