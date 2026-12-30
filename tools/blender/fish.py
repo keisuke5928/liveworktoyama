@@ -133,7 +133,7 @@ class PhotoFish(Fish):
     def __init__(s, name, k, info, mats, nu=150, nv=56, fin=16):
         s.k = k; V = []; F = []; UV = []; M = []; uv = lambda x, z: ((60+1600*x)/1840, 1-(380-1600*z)/760)
         T, B = np.array(info['top']), np.array(info['bot']); x0 = max(T[0, 0], B[0, 0]); x1 = min(T[-1, 0], B[-1, 0]); u = x0+(x1-x0)*np.linspace(0, 1, nu)**1.25
-        t, b = np.interp(u, T[:, 0], T[:, 1]), np.interp(u, B[:, 0], B[:, 1]); w = .85*curve(k['wid'], np.clip(u, 0, 1)); a = np.linspace(0, 2*np.pi, nv, endpoint=False); e = np.clip((u-x0)/.012, 0, 1)**.5; mid = (t+b)/2; h = (t-b)/2*(.35+.65*e)
+        t, b = np.interp(u, T[:, 0], T[:, 1]), np.interp(u, B[:, 0], B[:, 1]); w = .85*curve(k['wid'], np.clip(u, 0, 1)); w = w*np.clip((x1-u)/.16, .02, 1)**.8; a = np.linspace(0, 2*np.pi, nv, endpoint=False); e = np.clip((u-x0)/.012, 0, 1)**.5; mid = (t+b)/2; h = (t-b)/2*(.35+.65*e)
         for i in range(nu):
             z = mid[i]+h[i]*np.sin(a); y = np.sign(np.cos(a))*w[i]*np.abs(np.cos(a))**.86; V += [(u[i], y[j], z[j]) for j in range(nv)]; UV += [uv(u[i], mid[i]+(z[j]-mid[i])*.985) for j in range(nv)]
         F += grid_faces(nu, nv, 0, True); M += [0]*len(F); n0 = len(V); X = np.linspace(-.02, 1.10, nu); Z = np.linspace(-.2, .2, 14)

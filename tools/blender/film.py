@@ -19,7 +19,8 @@ for k, n in need.items():
     raw = work/k; cmd = [PY, HERE/'shots.py', k, str(math.ceil(n/FPS*10)/10), '0', str(n), '1', raw]; raw.mkdir(exist_ok=True)
     if k in PIC: subprocess.run([PY, HERE/'living.py', k, ROOT/PIC[k], str(n), raw], check=True)   # a still picture brought to life
     elif len(list(raw.glob('*.png'))) < n: print('render', k, n, flush=True); subprocess.run(list(map(str, cmd)), check=True, env=env if k not in SEA else {**env, 'W': '1080', 'H': '1920', 'S': '8'}, stdout=subprocess.DEVNULL)
+    if k == 'mountain': (work/(k+'_p')).mkdir(exist_ok=True); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw/'%04d.png', '-start_number', '0', '-vf', 'eq=contrast=1.16:saturation=1.25', work/(k+'_p')/'%04d.png'], check=True)      # clear winter air
     if k in SEA: subprocess.run([PY, HERE/'post.py', raw, work/(k+'_p')], check=True)
-lst = work/'list.txt'; lst.write_text(''.join(f"file '{work/(k+'_p' if k in SEA else k)}/{i:04d}.png'\nduration {1/FPS:.6f}\n" for k, i in frames))
+lst = work/'list.txt'; lst.write_text(''.join(f"file '{work/(k+'_p' if k in SEA or k == 'mountain' else k)}/{i:04d}.png'\nduration {1/FPS:.6f}\n" for k, i in frames))
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-r', str(FPS), '-f', 'concat', '-safe', '0', '-i', lst, '-vf', f'scale=1080:1920:flags=lanczos,fps={FPS}', '-frames:v', str(total), '-c:v', 'libx264', '-crf', '15', '-g', '24', '-pix_fmt', 'yuv420p', work/'bg.mp4'], check=True)
 (work/'bg.json').write_text(txt); print('made', work/'bg.mp4', total, 'frames')
