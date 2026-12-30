@@ -117,16 +117,17 @@ function draw(t) {
   scene.fog = scene.fog || new T.Fog(0xffffff, 26, 78); scene.fog.color.set(warm ? 0xffc79a : 0xcfe6f7);
   tram.position.x = -46 + ((t * 4.2 + 20) % 92);
   who.forEach((o, n) => {
-    const talk = s.talk === n && t < s.t + s.d - 0.35, win = s.win === n, lose = s.win === 1 - n, x = t - s.t;
+    const vo = D.voices.find((q) => q.side === n && t >= q.t && t < q.t + q.mouth.length / 30), open = vo ? vo.mouth[Math.floor((t - vo.t) * 30)] || 0 : 0,
+      talk = D.voices.length ? open > 0.12 : s.talk === n && t < s.t + s.d - 0.35, win = s.win === n, lose = s.win === 1 - n, x = t - s.t;
     let y = 0, sq = 1 + 0.012 * Math.sin(t * 3.1 + n);
     if (win) { y = Math.abs(Math.sin(Math.min(x, 1.25) / 0.625 * Math.PI)) * 0.5 * Math.exp(-x * 0.7); sq += 0.05 * Math.sin(x * 10) * Math.exp(-x * 2); }
     if (lose) sq -= 0.07 * out(x / 0.4);
-    if (talk) sq += 0.025 * Math.sin(x * 17);
+    if (talk) sq += vo ? 0.035 * open : 0.025 * Math.sin(x * 17);
     const hit = life[n].filter((l) => t > l.on && t < l.on + 0.12).length; sq -= Math.min(0.035, hit * 0.012);
     o.g.scale.set(1 + (1 - sq) * 0.6, sq, 1 + (1 - sq) * 0.6); o.g.position.y = y;
     const blink = ((t + n * 1.3) % 2.7) < 0.12 ? 0.12 : 1;
     o.f.eyes.forEach((e, j) => { e.scale.set(1, lose ? 0.45 : blink, 1); e.rotation.z = lose ? (j ? -0.35 : 0.35) : 0; });
-    o.f.mouth.scale.set(lose ? 0.7 : 1, talk ? 0.35 + 0.55 * Math.abs(Math.sin(x * 11)) : win ? 0.75 : lose ? 0.18 : 0.28, 0.3);
+    o.f.mouth.scale.set(lose ? 0.7 : 1, talk ? (vo ? 0.3 + 0.75 * open : 0.35 + 0.55 * Math.abs(Math.sin(x * 11))) : win ? 0.75 : lose ? 0.18 : 0.28, 0.3);
     const st = stacks[n], base = 0.16 + o.top * sq + y, tz = o.z || 0, ry = o.w.rotation.y, bx = o.w.position.x + Math.sin(ry) * tz;
     const sway = 0.02 * Math.sin(t * 2.3 + n * 2);
     life[n].forEach((l, j) => {

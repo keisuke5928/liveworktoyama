@@ -114,6 +114,7 @@ const caption = [
   '➕ Follow @liveworktoyama for tips on life and work in Toyama.', '',
   title('vi') ? `🇻🇳 ${title('vi')}` : '', title('id') ? `🇮🇩 ${title('id')}` : '', title('easy') ? `🇯🇵 ${title('easy')}` : '', '',
   cfg.ai ? '🎞️ The pictures are AI-generated (made with fal.ai). The tips come from our guide.' : '',
+  cfg.versus?.shots.some((x) => x.voice) ? '🔊 The voices are AI-generated. AIの こえです。' : '',
   'Private information site, not a public office.', '',
   '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama',
 ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');

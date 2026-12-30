@@ -8,9 +8,13 @@
 //          {type:"round", title:[..], easy, amounts:[a, b], sky}   the notes land and the prices count
 //          {type:"result", win:0|1, title:[..], easy}              the winner jumps; the difference is checked if "diff" is given
 //          {type:"list", side, title:[..], items:[{en, easy}]}     up to 3 things to remember
-//          every shot: sec (seconds), sky:"dusk"
+//          every shot: sec (seconds, at least), sky:"dusk", voice (owner 2026-12-30: "read it aloud"): the words to read, a string or a
+//          list. The last two lines of a round start with the two amounts; line 2, 3 ... of a list start with item 1, 2 ...
+//   narrator, sides[].voice   Kokoro voices (tools/voice.py, $0): af_ / am_ American, bf_ / bm_ British. end_voice: the closing card
+// Write numbers in words ("ten thousand yen"). The shot grows to fit its words and the mouth follows the sound.
 // title lines: *word* yellow, ^word^ orange (left), ~word~ blue (right). Text stays in the Instagram safe area.
 import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
 import path from 'node:path';
 
 const B = 0.625, WIDE = 900;
@@ -25,6 +29,23 @@ const beats = (s) => Math.max(2, Math.round(s / B)) * B;
 export function composeVersus(cfg, root) {
   const v = cfg.versus, note = v.note || 1000, shots = [], moves = [], sfx = [], clicks = [];
   const fees = v.fees ? JSON.parse(execFileSync('python3', ['-c', 'import sys,json;sys.path.insert(0,"tools");import onlinefee;print(json.dumps(onlinefee.FEES))'], { cwd: root })) : null;
+  // the voices: made first, because their length sets the length of each shot
+  const texts = [], say = [...v.shots, { voice: v.end_voice }].map((s) => [].concat(s.voice || []).map((text) => texts.push({ text, voice: (s.side === undefined ? v.narrator : v.sides[s.side].voice) || 'af_heart', speed: v.speed || 1.08 }) - 1));
+  let spoken = [];
+  const vdir = path.join(root, '_reels/.tts/out', cfg.guide);
+  if (texts.length) {
+    fs.mkdirSync(vdir, { recursive: true });
+    fs.writeFileSync(path.join(vdir, 'lines.json'), JSON.stringify(texts));
+    spoken = JSON.parse(execFileSync('python3', ['tools/voice.py', path.join(vdir, 'lines.json'), vdir], { cwd: root, maxBuffer: 1e8, stdio: ['ignore', 'pipe', 'inherit'] }));
+  }
+  const voices = [];
+  // puts the lines of a shot one after another; returns when each starts and how long the shot has to be
+  const speak = (k, at, lead) => {
+    let x = at + lead;
+    const starts = say[k].map((n) => { const a = r3(x); voices.push({ n, t: a, sec: spoken[n].sec, side: k < v.shots.length ? v.shots[k].side ?? -1 : -1, mouth: spoken[n].mouth }); x += spoken[n].sec + 0.14; return a; });
+    return { starts, need: starts.length ? x - at + 0.18 : 0 };
+  };
+  const fit = (need) => Math.ceil(need / (B / 2) - 0.001) * (B / 2);
   let t = 0, body = '', js = '', now = [0, 0], trk = 1;
   const clip = (id, at, d, inner) => { body += `<section class="clip sc" id="${id}" data-start="${r3(at)}" data-duration="${r3(d)}" data-track-index="${trk++}">${inner}</section>\n`; };
   const pop = (sel, at, y = 50) => { js += `tl.fromTo(${JSON.stringify(sel)},{y:${y},opacity:0,scale:.9},{y:0,opacity:1,scale:1,duration:.32,ease:"back.out(1.7)"},${r3(at)});`; };
@@ -34,7 +55,7 @@ export function composeVersus(cfg, root) {
   };
   const labels = (id, badge) => v.sides.map((s, n) => `<div class="fw" id="${id}w${n}" style="left:${n ? 775 : 305}px"><div class="ft" >${badge ? `<span class="bd ${badge.win === n ? 'w' : ''}">${badge.win === n ? 'CHEAPER' : 'MORE'}</span>` : ''}<span class="nm ${n ? 'c' : 'o'}">${esc(s.name)} <i>${esc(s.ja)}</i></span><span class="pr" id="${id}p${n}"></span></div></div>`).join('');
   v.shots.forEach((s, k) => {
-    const id = `s${k}`, d = beats(s.sec || SEC[s.type]);
+    const id = `s${k}`, sp = speak(k, t, k ? 0.22 : 0.12), d = Math.max(beats(s.sec || SEC[s.type]), fit(sp.need));
     const o = { t, d, sky: s.sky || '', cam: 'near' };
     if (k) sfx.push(['whoosh', t, 0.25]);
     if (s.type === 'say') {
@@ -47,8 +68,9 @@ export function composeVersus(cfg, root) {
       o.cam = Math.max(...s.amounts) > 45 * note ? 'tall' : 'near'; o.labels = 1;
       clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id)}`);
       const f = [];
+      const cue = sp.starts.length > 2 ? sp.starts.slice(-2) : null;
       s.amounts.forEach((a, n) => {
-        const at = k ? r3(t0 + n * (len + 0.3)) : r3(n * 0.35 - 1.6 + n * 1.45);  // first frame (the thumbnail): the left pile is already there
+        const at = cue && k ? cue[n] : k ? r3(t0 + n * (len + 0.3)) : r3(n * 0.35 - 1.6 + n * 1.45);  // first frame (the thumbnail): the left pile is already there
         moves.push({ t: at, side: n, from: now[n], to: a, dur: len });
         f.push([at, now[n], a]);
         const c = Math.min(14, Math.abs(Math.floor(a / note) - Math.floor(now[n] / note)));
@@ -71,15 +93,15 @@ export function composeVersus(cfg, root) {
       Object.assign(o, { cam: `s${s.side}`, talk: s.side });
       clip(id, t, d, `<div class="bub ${s.side ? 'r' : 'l'} li" id="${id}b"><p>${s.title.map(rich).join('<br>')}</p>${s.items.map((x, i) => `<div class="it" id="${id}i${i}"><u>${i + 1}</u><span>${esc(x.en)}<em>${esc(x.easy)}</em></span></div>`).join('')}<i></i></div>`);
       pop(`#${id}b`, t + 0.1);
-      s.items.forEach((_, i) => { js += `tl.fromTo("#${id}i${i}",{x:-40,opacity:0},{x:0,opacity:1,duration:.3,ease:"power3.out"},${r3(t + 0.5 + i * B)});`; sfx.push(['pop', t + 0.5 + i * B, 0.55]); });
+      s.items.forEach((_, i) => { const at = sp.starts[i + 1] ?? t + 0.5 + i * B; js += `tl.fromTo("#${id}i${i}",{x:-40,opacity:0},{x:0,opacity:1,duration:.3,ease:"power3.out"},${r3(at)});`; sfx.push(['pop', at, 0.55]); });
     } else throw new Error(`unknown versus shot ${s.type}`);
     if (s.type === 'say' || s.type === 'list') js += `tl.to("#${id}b",{opacity:0,y:-20,duration:.14},${r3(t + d - 0.16)});`;
     shots.push(o); t = r3(t + d);
   });
-  const E = beats(3.75);
+  const es = speak(v.shots.length, t, 0.3), E = Math.max(beats(3.75), fit(es.need));
   shots.push({ t, d: E, sky: '', cam: 'near', win: v.end_win, labels: 0 });
   sfx.push(['whoosh', t, 0.3], ['pop', t + B, 0.5]);
-  clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p></div>`);
+  clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p>${texts.length ? '<p class="aiv">AI voice · AIの こえ</p>' : ''}</div>`);
   pop('#endh', t + 0.1); pop('#ende', t + 0.5);
   t = r3(t + E);
   const dusk = shots.filter((s) => s.sky === 'dusk');
@@ -101,16 +123,17 @@ export function composeVersus(cfg, root) {
 .bub>i{position:absolute;left:430px;bottom:-46px;width:0;height:0;border:26px solid transparent;border-top:46px solid #ffad5c;border-bottom:0}.bub.r>i{border-top-color:#4fc6ea}
 .be{font-family:Zen;font-size:42px;line-height:1.35;color:#036644;margin-top:14px;letter-spacing:0;word-break:keep-all}.bub .o{color:#b04a00}.bub .c{color:#00658a}.bub .y{color:#b3261e}
 .li{font-size:64px;padding:30px 40px 26px}.it{display:flex;align-items:center;gap:24px;text-align:left;font-size:50px;line-height:1.08;margin-top:18px;letter-spacing:-.5px}.it u{flex:none;width:64px;height:64px;border-radius:50%;background:#00255f;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;font-size:38px}.it em{display:block;font-family:Zen;font-style:normal;font-size:34px;line-height:1.3;color:#036644;letter-spacing:0;word-break:keep-all}
-.ecard{position:absolute;left:140px;width:800px;top:1000px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}`;
+.aiv{font-size:30px;margin-top:14px;${edge(9)}}.ecard{position:absolute;left:140px;width:800px;top:940px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}`;
   const LEAD = { pop: 0.11, whoosh: 0.065, chime: 0.41 };
-  const sounds = sfx.map(([f, x, a], i) => `<audio id="fx${i}" src="assets/${f}.mp3" data-start="${r3(Math.max(0, x + 0.033 - LEAD[f]))}" data-duration="${{ pop: 0.6, whoosh: 0.5, chime: 1.6 }[f]}" data-track-index="${191 + (i % 4)}" data-volume="${a}"></audio>`).join('');
+  const sounds = sfx.map(([f, x, a], i) => `<audio id="fx${i}" src="assets/${f}.mp3" data-start="${r3(Math.max(0, x + 0.033 - LEAD[f]))}" data-duration="${{ pop: 0.6, whoosh: 0.5, chime: 1.6 }[f]}" data-track-index="${191 + (i % 4)}" data-volume="${texts.length ? r3(a * 0.55) : a}"></audio>`).join('')
+    + voices.map((x) => `<audio id="vo${x.n}" src="assets/vo${x.n}.wav" data-start="${x.t}" data-duration="${r3(x.sec)}" data-track-index="${200 + (x.n % 2)}" data-volume="1"></audio>`).join('');
   const html = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>reel</title><script src="assets/gsap.min.js"></script><style>${css}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="${t}">
 <div class="sky"></div><div class="sky" id="dusk"></div><canvas id="gl" width="1080" height="1920" aria-hidden="true"></canvas><div id="bar"></div><img id="logo" src="assets/wordmark-dark.png" alt="">
-${body}<audio id="au" src="assets/music.wav" data-start="0" data-duration="${t}" data-track-index="190" data-volume="1"></audio>${sounds}</div>
-<script>window.LWT_DATA=${JSON.stringify({ shots, moves, note, dur: t, sides: v.sides })};window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true}),ticks=[];
+${body}<audio id="au" src="assets/music.wav" data-start="0" data-duration="${t}" data-track-index="190" data-volume="${texts.length ? 0.3 : 1}"></audio>${sounds}</div>
+<script>window.LWT_DATA=${JSON.stringify({ shots, moves, note, dur: t, sides: v.sides, voices: voices.filter((x) => x.side >= 0).map(({ t: a, side, mouth }) => ({ t: a, side, mouth })) })};window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true}),ticks=[];
 tl.fromTo("#bar",{scaleX:0},{scaleX:1,duration:${r3(t - 0.02)},ease:"none"},0);
 ${js}
 const upd=()=>ticks.forEach(f=>f(tl.time()));tl.eventCallback("onUpdate",upd);tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);upd();</script><script src="assets/three.min.js"></script><script src="assets/scene.js"></script></body></html>`;
-  return { html, body: `${body} CHEAPERMORE`, dur: t, clicks, scene: path.join(root, 'tools/versus_scene.js') };
+  return { html, body: `${body} CHEAPERMORE`, dur: t, clicks, files: voices.map((x) => [path.join(vdir, `${x.n}.wav`), `vo${x.n}.wav`]), scene: path.join(root, 'tools/versus_scene.js') };
 }
