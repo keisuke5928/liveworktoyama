@@ -22,6 +22,7 @@ import { execFileSync } from 'node:child_process';
 import { writeMusic } from './reel_music.mjs';
 import { ART, photo } from './reel_art.mjs';
 import { composeVersus } from './versus_reel.mjs';
+import { composeMap } from './map_reel.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const HF = 'hyperframes@0.10.60', GSAP = 'gsap@3.15.0', THREE = ['three@0.188.0', 'esbuild@0.25'];
@@ -253,8 +254,8 @@ function addClicks(file, clicks) {
 }
 
 export async function renderMotion(cfg, mp4) {
-  const work = path.join(ROOT, '_reels', '.hf'), dir = path.join(work, cfg.guide), as = path.join(dir, 'assets');
-  const c = cfg.versus ? composeVersus(cfg, ROOT) : compose(cfg);
+  const work = path.join(ROOT, '_reels', '.hf'), dir = path.join(work, cfg.id || cfg.guide), as = path.join(dir, 'assets');
+  const c = cfg.versus ? composeVersus(cfg, ROOT) : cfg.map ? composeMap(cfg, ROOT) : compose(cfg);
   fs.mkdirSync(as, { recursive: true });
   if (!fs.existsSync(path.join(work, 'node_modules/hyperframes'))) {
     fs.writeFileSync(path.join(work, 'package.json'), '{"private":true}');
@@ -287,6 +288,7 @@ export async function renderMotion(cfg, mp4) {
   if (hidden.length) throw new Error(`text can be hidden by the Instagram buttons:\n${hidden.join('\n')}`);
   rep.split('\n').filter((l) => /⚠/.test(l) && !/nested_structure|track_too_dense|duplicate_audio_track/.test(l)).forEach((l) => console.log(l.trim()));
   const raw = path.join(dir, 'raw.mp4');
+  if (process.env.REEL_CHECK_ONLY) return c.dur;
   hf('render', '-f', '30', '--crf', '20', '-o', raw, '--quiet');
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', raw, '-c:v', 'copy', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', mp4]);
   return c.dur;
