@@ -198,8 +198,8 @@
      {
       "voice": "At the shop, look for this word: sashimi yo. You can eat it raw.",
       "title": [
-       "*刺身用*",
-       "= OK to eat raw"
+       "OK to eat raw:",
+       "*刺身用*"
       ],
       "easy": "「さしみよう」は なまで たべられます"
      },
