@@ -140,7 +140,9 @@ function draw(t) {
     if (sh !== s) continue;
     if (s.map === 'cut') P.set(l.at[0] / 10, cy(l.at[1]), 0.05); else P.copy(pos(MAPS[s.map], ...l.at));
     P.project(cam);
-    e.style.transform = `translate(${Math.round((P.x + 1) * W / 2 + l.dx)}px,${Math.round((1 - P.y) * H / 2 + l.dy)}px)`;
+    // labels stay where the Instagram buttons and caption do not cover them
+    const b = e.firstElementChild, hw = b.offsetWidth / 2, hh = b.offsetHeight / 2, clamp = (v, a, z) => Math.round(Math.min(z, Math.max(a, v)));
+    e.style.transform = `translate(${clamp((P.x + 1) * W / 2 + l.dx, 72 + hw, 1004 - hw)}px,${clamp((1 - P.y) * H / 2 + l.dy, 276 + hh, 1236 - hh)}px)`;
   }
   r.render(scene, cam);
 }
