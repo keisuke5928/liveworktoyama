@@ -1,0 +1,269 @@
+{
+ "id": "mountain-to-sashimi-real",
+ "guide": "first-steps-in-toyama",
+ "emoji": "🏔️",
+ "hook": [
+  "How a mountain feeds a fish:",
+  "from Tateyama to sashimi"
+ ],
+ "hook_easy": "やまの えいようが、ぶりに なるまで",
+ "points": [
+  {
+   "en": "Melting snow, rivers and springs carry nutrients to Toyama Bay. Tiny plants (plankton) grow, and tiny animals eat them.",
+   "easy": "ゆきどけの みずや かわが、うみに えいようを はこびます。プランクトンが そだちます。"
+  },
+  {
+   "en": "Anchovies eat the tiny animals. Horse mackerel (aji) eat anchovies. Buri (yellowtail) eat aji and anchovies.",
+   "easy": "イワシが プランクトンを たべ、アジが イワシを たべ、ぶりが アジや イワシを たべます。"
+  },
+  {
+   "en": "At the shop: 刺身用 (sashimi-yō) means you can eat the fish raw. If the pack does not say so, cook it first.",
+   "easy": "「刺身用」と かいて ある さかなは、なまで たべられます。かいて いない ときは、やいたり にたり して ください。"
+  }
+ ],
+ "cta": "Life guides in 5 languages",
+ "cta_lines": [
+  "Living in Toyama?",
+  "Guides in *5 languages*"
+ ],
+ "map": {
+  "film": true,
+  "narrator": "af_heart",
+  "end_scene": "hero",
+  "end_voice": "Find life guides in five languages at Live and Work Toyama.",
+  "credit": "Not real footage. Fish: photos by りなべる (iNaturalist, CC BY 4.0), edited, on 3D bodies · Boat, sashimi: AI pictures · Land: GSI Japan (Landsat 8), Terrain Tiles",
+  "shots": [
+   {
+    "scene": "hero",
+    "lines": [
+     {
+      "voice": "This is buri, the winter fish of Toyama.",
+      "title": [
+       "This is *buri*,",
+       "Toyama's winter fish"
+      ],
+      "easy": "とやまの ふゆの さかな「ぶり」"
+     }
+    ]
+   },
+   {
+    "scene": "tateyama",
+    "lines": [
+     {
+      "voice": "Its story starts in the mountains.",
+      "title": [
+       "Its story starts",
+       "in the *mountains*"
+      ],
+      "easy": "はじまりは、やまです"
+     }
+    ]
+   },
+   {
+    "scene": "mountain",
+    "hold": 0.5,
+    "lines": [
+     {
+      "voice": "Snow melts on Tateyama, and rivers carry nutrients",
+      "title": [
+       "Rivers carry",
+       "*nutrients*"
+      ],
+      "easy": "かわが やまの えいようを"
+     },
+     {
+      "voice": "all the way down to Toyama Bay.",
+      "title": [
+       "down to",
+       "*Toyama Bay*"
+      ],
+      "easy": "とやまわんまで はこびます"
+     }
+    ]
+   },
+   {
+    "scene": "plankton",
+    "lines": [
+     {
+      "voice": "In the sea, tiny plants grow.",
+      "title": [
+       "*Tiny plants*",
+       "grow"
+      ],
+      "easy": "ちいさな しょくぶつが ふえます"
+     },
+     {
+      "voice": "Tiny animals eat the plants.",
+      "title": [
+       "*Tiny animals*",
+       "eat them"
+      ],
+      "easy": "ちいさな いきものが たべます"
+     }
+    ]
+   },
+   {
+    "scene": "anchovy",
+    "hold": 0.75,
+    "lines": [
+     {
+      "voice": "Small fish eat the tiny animals.",
+      "title": [
+       "*Small fish*",
+       "eat those"
+      ],
+      "easy": "ちいさな さかなが たべます"
+     }
+    ],
+    "labels": [
+     {
+      "xy": [
+       540,
+       1130
+      ],
+      "text": "Anchovy",
+      "sub": "カタクチイワシ"
+     }
+    ]
+   },
+   {
+    "scene": "aji",
+    "hold": 0.8,
+    "lines": [
+     {
+      "voice": "Bigger fish eat the small fish.",
+      "title": [
+       "*Bigger fish*",
+       "eat the small fish"
+      ],
+      "easy": "もっと おおきい さかなが たべます"
+     }
+    ],
+    "labels": [
+     {
+      "xy": [
+       540,
+       1130
+      ],
+      "text": "Horse mackerel",
+      "sub": "アジ (aji)"
+     }
+    ]
+   },
+   {
+    "scene": "buri",
+    "hold": 1.5,
+    "lines": [
+     {
+      "voice": "And buri eat both.",
+      "title": [
+       "And *buri*",
+       "eat both"
+      ],
+      "easy": "そして、ぶりが たべます"
+     }
+    ],
+    "labels": [
+     {
+      "xy": [
+       540,
+       1130
+      ],
+      "text": "Yellowtail",
+      "sub": "ブリ (buri)",
+      "kind": "yl"
+     }
+    ]
+   },
+   {
+    "scene": "boat",
+    "lines": [
+     {
+      "voice": "In Himi, the nets are only about twenty minutes from the port.",
+      "title": [
+       "Nets: *20 min*",
+       "from Himi port"
+      ],
+      "easy": "ひみの みなとから やく 20ぷん"
+     },
+     {
+      "voice": "So the fish is very fresh.",
+      "title": [
+       "So it is",
+       "*very fresh*"
+      ],
+      "easy": "だから とても しんせんです"
+     }
+    ],
+    "labels": [
+     {
+      "xy": [
+       540,
+       1222
+      ],
+      "text": "AI picture · AIの え",
+      "kind": "sm"
+     }
+    ]
+   },
+   {
+    "scene": "sashimi",
+    "hold": 1.0,
+    "lines": [
+     {
+      "voice": "At the shop, look for this word: sashimi yo. You can eat it raw.",
+      "title": [
+       "OK to eat raw:",
+       "*刺身用*"
+      ],
+      "easy": "「さしみよう」は なまで たべられます"
+     },
+     {
+      "voice": "No such word? Cook it first.",
+      "title": [
+       "No 刺身用?",
+       "*Cook it first*"
+      ],
+      "easy": "かいて いない ときは やいて たべます"
+     }
+    ],
+    "labels": [
+     {
+      "xy": [
+       540,
+       1130
+      ],
+      "text": "刺身用",
+      "sub": "sashimi-yō",
+      "kind": "big"
+     },
+     {
+      "xy": [
+       540,
+       1222
+      ],
+      "text": "AI picture · AIの え",
+      "kind": "sm"
+     }
+    ]
+   }
+  ],
+  "pictures": {
+   "tateyama": "content/photos/tall/uchikawa-tateyama-owner.jpg",
+   "boat": "content/reels/pictures/mountain-to-sashimi-boat.jpg",
+   "sashimi": "content/reels/pictures/mountain-to-sashimi-sashimi.jpg"
+  }
+ },
+ "sources": [
+  "http://www3.u-toyama.ac.jp/geochem/JP/youshi/2006/OHIKE_YUKI.pdf",
+  "https://www.erca.go.jp/suishinhi/seika/db/pdf/end_houkoku/2-2101.pdf",
+  "https://fra.repo.nii.ac.jp/record/2006395/files/tnf_l_10-2.pdf",
+  "https://www.pref.kyoto.jp/kaiyo2/73-katakuchiiwashi-06.html",
+  "https://www.hro.or.jp/upload/56002/dayori106-01.pdf",
+  "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-10.pdf",
+  "https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/shinsennamono.html",
+  "https://www.inaturalist.org/observations/413273375",
+  "https://www.inaturalist.org/observations/67896750",
+  "https://www.inaturalist.org/observations/69132005"
+ ]
+}
