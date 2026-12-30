@@ -691,7 +691,7 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: invalid JSON ({e})")
             continue
         slug = cfg.get("guide")
-        if slug != f.stem:
+        if not cfg.get("map") and slug != f.stem:
             problems.append(f"reels/{f.name}: guide must match the file name")
         if not slug or not (ROOT / "content" / "guides" / slug).is_dir():
             problems.append(f"reels/{f.name}: guide folder content/guides/{slug} is missing")
