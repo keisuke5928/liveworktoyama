@@ -5,7 +5,7 @@
 //   map.shots [{map:"wide"|"near"|"cut", cam:[from, to], lines:[{voice, title:[..], easy}], labels:[..], fx:[..], snow:[a, b]}]
 //     cam     wide / near: [lon, lat, distance, pitch, heading (0 = looking north)];  cut: [km from the left, height m, distance]
 //     labels  {at:[lon, lat, height m] or [km, height m] (cut), text, sub, kind:"pin"|"big"|"y"|"r", line: shown from this line, dx, dy (px)}
-//     fx      wind, clouds, columns, towers, rise, fall (drawn in tools/map_scene.js); snow = how white the land is, from -> to
+//     fx      wind, clouds, columns, towers, rise, fall (snow), current / bay / deep (fish; add low on the end card), melt (snow water), boat (drawn in tools/map_scene.js); snow = how white the land is, from -> to
 //   map.credit   the sources, shown small on the last card
 // Every number on the screen must be in the guide or an official page (write them in "sources").
 import { execFileSync } from 'node:child_process';
@@ -58,7 +58,7 @@ export function composeMap(cfg, root) {
   });
   const E = r3(Math.max(3.75, spoken[last].sec + 0.9)), z = v.shots.at(-1);
   voices.push([last, r3(t + 0.3)]);
-  shots.push({ t, d: E, map: z.map, cam: v.end_cam || [z.cam[1], z.cam[1]], fx: ['fall'], snow: [z.snow?.[1] || 0, z.snow?.[1] || 0], st: [] });
+  shots.push({ t, d: E, map: z.map, cam: v.end_cam || [z.cam[1], z.cam[1]], fx: v.end_fx || ['fall'], snow: [z.snow?.[1] || 0, z.snow?.[1] || 0], st: [] });
   clip('end', t, E, `${head('endh', { title: cfg.cta_lines, easy: 'くわしくは プロフィールの リンクから' })}<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p><p class="aiv">AI voice · AIの こえ</p><p class="aiv cr">${esc(v.credit)}</p></div>`);
   pop('#endh', t + 0.1); pop('#ende', t + 0.4); sfx.push(['whoosh', t, 0.3], ['chime', t + 0.4, 0.4]);
   t = r3(t + E);

@@ -93,6 +93,21 @@ const wind = inst(90, new T.MeshBasicMaterial({ color: 0xffffff, transparent: tr
 const puffs = inst(170, new T.MeshBasicMaterial({ map: blob, color: 0xf6fafd, transparent: true, opacity: 0.62, depthWrite: false })); puffs.renderOrder = 6;
 const flakes = inst(260, new T.MeshBasicMaterial({ map: blob, color: 0xffffff, transparent: true, depthWrite: false, depthTest: false }), cam); flakes.renderOrder = 7;
 const drops = inst(320, new T.MeshBasicMaterial({ map: blob, color: 0xffffff, transparent: true, depthWrite: false, depthTest: false }), world.cut); drops.renderOrder = 6;
+// fish (our own drawing, three colours) and a small boat
+const paint = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d')); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; return t; };
+const fishTex = [['#2f5f9e', '#eaf2f8', '#ffd84d'], ['#d8483a', '#ffe3d6', '#b3261e'], ['#4b7f86', '#f4f8f6', '#2c5660']].map(([back, belly, mark]) => paint(256, 128, (x) => {
+  const body = () => { x.beginPath(); x.moveTo(246, 66); x.bezierCurveTo(212, 16, 118, 8, 58, 58); x.lineTo(12, 18); x.quadraticCurveTo(34, 64, 12, 110); x.lineTo(58, 72); x.bezierCurveTo(118, 122, 212, 114, 246, 66); x.closePath(); };
+  body(); x.lineJoin = 'round'; x.lineWidth = 14; x.strokeStyle = '#fff'; x.stroke(); x.save(); x.clip(); x.fillStyle = back; x.fillRect(0, 0, 256, 128); x.fillStyle = belly; x.beginPath(); x.ellipse(150, 112, 120, 44, 0, 0, 7); x.fill(); x.fillStyle = mark; x.fillRect(50, 60, 156, 8); x.restore();
+  x.fillStyle = back; x.beginPath(); x.moveTo(120, 24); x.lineTo(152, 4); x.lineTo(176, 22); x.fill(); x.fillStyle = '#fff'; x.beginPath(); x.arc(212, 54, 11, 0, 7); x.fill(); x.fillStyle = '#0b2447'; x.beginPath(); x.arc(214, 54, 6, 0, 7); x.fill(); x.strokeStyle = back; x.lineWidth = 4; x.beginPath(); x.arc(182, 64, 24, -1, 1); x.stroke();
+}));
+const FISH = 14, fish = fishTex.map((map) => { const m = inst(FISH, new T.MeshBasicMaterial({ map, transparent: true, depthWrite: false, depthTest: false, side: T.DoubleSide })); m.renderOrder = 5; return m; });
+const boat = new T.Mesh(new T.PlaneGeometry(1, 0.75), new T.MeshBasicMaterial({ transparent: true, depthTest: false, side: T.DoubleSide, map: paint(256, 192, (x) => {
+  x.lineJoin = 'round'; const hull = () => { x.beginPath(); x.moveTo(14, 104); x.lineTo(242, 88); x.lineTo(206, 158); x.lineTo(44, 158); x.closePath(); }, cab = () => { x.beginPath(); x.rect(84, 44, 74, 58); };
+  x.strokeStyle = '#0b2447'; x.lineWidth = 14; hull(); x.stroke(); cab(); x.stroke(); x.fillStyle = '#fff'; hull(); x.fill(); cab(); x.fill(); x.fillStyle = '#037a50'; x.beginPath(); x.moveTo(30, 132); x.lineTo(220, 130); x.lineTo(206, 158); x.lineTo(44, 158); x.fill(); x.fillStyle = '#7be0ff'; x.fillRect(96, 56, 22, 22); x.fillRect(126, 56, 22, 22); x.strokeStyle = '#0b2447'; x.lineWidth = 7; x.beginPath(); x.moveTo(182, 94); x.lineTo(182, 22); x.lineTo(222, 56); x.stroke(); }) }));
+boat.renderOrder = 6; scene.add(boat);
+const RIDE = new T.CatmullRomCurve3([[129.6, 34.2], [132.4, 35.9], [135.2, 36.5], [136.3, 37.6], [137.35, 37.85], [137.75, 37.35], [137.3, 36.98]].map((a) => pos(MAPS.wide, a[0], a[1], 0)));
+const trail = [[136.995, 36.862], [137.05, 36.875], [137.1, 36.9]];  // Himi port to a net off the coast (drawn, not a real position)
+const wake = inst(40, new T.MeshBasicMaterial({ color: 0xffd84d, transparent: true, depthTest: false, side: T.DoubleSide })); wake.renderOrder = 4;
 const M = new T.Matrix4(), P = new T.Vector3(), Q = new T.Quaternion(), S = new T.Vector3(), NONE = new T.Matrix4().makeScale(0, 0, 0), I = new T.Quaternion();
 const lane = (i) => { const f = hash(i + 200); return [[113 + f * 22 + hash(i) * 3, 43 + f * 9 + hash(i + 7) * 5], [131.5 + f * 9, 34.8 + f * 6 + hash(i + 3) * 0.8]]; };  // from the continent to the west coast of Japan
 const fill = (m, n, f) => { for (let i = 0; i < n; i++) m.setMatrixAt(i, f(i) || NONE); m.instanceMatrix.needsUpdate = true; };
@@ -130,6 +145,28 @@ function draw(t) {
   if (on('rise')) fill(puffs, 170, (i) => { const f = (t * 0.1 + hash(i + 9)) % 1, z = cx(f); P.set(z / 10, cy(ch(z) + (hash(i + 70) - 0.5) * 800), 0.1 - hash(i + 71) * 1.2); return M.compose(P, cam.quaternion, S.setScalar(Math.max(0.001, 1.25 * Math.min(1, f * 6) * Math.min(1, (1 - f) * 6) * (0.6 + hash(i + 77) * 0.7)))); });
   drops.visible = on('rise');
   if (on('rise')) { const from = s.st.at(-1) - 0.1; fill(drops, 320, (i) => { if (t < from + hash(i + 5) * 0.8) return null; const z = 21 + hash(i) * 37, top = ch(z) - 300, low = Math.max(0, hAt(G.near, ...cutLL(z, 0))), f = (t * 0.55 + hash(i + 9)) % 1; if (top < low) return null; P.set(z / 10 + 0.06 * Math.sin(t * 3 + i), cy(top + (low - top) * f), 0.15); return M.compose(P, cam.quaternion, S.setScalar(0.09)); }); }
+  // fish: along the current (wide), round the bay (near), in the deep water (cut)
+  const swim = on('current') || on('bay') || on('deep'), flatten = (z) => Q.setFromEuler(new T.Euler(-Math.PI / 2, 0, z));
+  fish.forEach((m, k) => { m.visible = swim; if (swim) fill(m, FISH, (i) => {
+    const n = i * 3 + k, a = hash(n + 5);
+    if (on('current')) {
+      const f = (t * 0.075 + n / (FISH * 3)) % 1; RIDE.getPoint(f, P); RIDE.getTangent(f, S); const z = Math.atan2(-S.z, S.x), o = (a - 0.5) * 0.75 * (1 - f * 0.6);
+      P.x += -S.z * o; P.z += S.x * o; P.y = 0.4; flatten(z + 0.12 * Math.sin(t * 9 + n)); const g = 0.62 * Math.min(1, f * 10, (1 - f) * 12); return M.compose(P, Q, S.set(g, g * 0.5 * (Math.cos(z) < 0 ? -1 : 1), 1));
+    }
+    if (on('bay')) {
+      const w = n * 2.4 + t * (0.22 + a * 0.12), R = 0.35 + 0.95 * hash(n + 8), c = pos(MAPS.near, 137.2, on('low') ? 37.08 : 36.93); P.set(c.x + Math.cos(w) * R * 1.05, 0.12, c.z + Math.sin(w) * R);
+      const z = Math.atan2(-Math.cos(w) * R, -Math.sin(w) * R * 1.05); flatten(z + 0.1 * Math.sin(t * 9 + n)); return M.compose(P, Q, S.set(0.42, 0.21, 1));
+    }
+    const d = n % 2 ? 1 : -1, z = -6 + ((hash(n) * 32 + d * t * (1.0 + a) + 640) % 32), low = -hAt(G.near, ...cutLL(z, 0)), dep = 70 + hash(n + 3) * 880; if (dep > low - 60) return null;
+    P.set(z / 10, cy(-dep), 0.06); Q.setFromEuler(new T.Euler(0, 0, 0.07 * Math.sin(t * 6 + n))); const g = (0.2 + a * 0.16) * ease((x - a * 0.7) / 0.4); return M.compose(P, Q, S.set(g * d, g * 0.5, 1));
+  }); });
+  if (on('melt')) { drops.visible = true; drops.material.color.set(0x5cc8ff); fill(drops, 320, (i) => { const f = (t * 0.16 + hash(i + 9)) % 1, z = 59 - f * 41, h = hAt(G.near, ...cutLL(z, 0)); P.set(z / 10, cy(Math.max(h, -240 * hash(i + 4))) + 0.05, 0.12); return M.compose(P, cam.quaternion, S.setScalar(0.15)); }); } else drops.material.color.set(0xffffff);
+  boat.visible = wake.visible = on('boat');
+  if (on('boat')) {
+    const at = (f) => { const g = f * 2, i = Math.min(1, Math.floor(g)), [a, b] = [trail[i], trail[i + 1]]; return pos(MAPS.near, a[0] + (b[0] - a[0]) * (g - i), a[1] + (b[1] - a[1]) * (g - i), 60); }, f = ease((x - 0.3) / (s.d - 0.9));
+    boat.position.copy(at(f)); boat.position.y += 0.2; boat.quaternion.copy(cam.quaternion); boat.scale.setScalar(0.62); 
+    fill(wake, 40, (i) => { const g = i / 40; if (g > f) return null; const p = at(g), q2 = at(Math.min(1, g + 0.01)); flatten(Math.atan2(-(q2.z - p.z), q2.x - p.x)); p.y = 0.03; return M.compose(p, Q, S.set(0.02, 0.035, 1)); });
+  }
   flakes.visible = on('fall');
   if (on('fall')) fill(flakes, 260, (i) => { const d = 3 + hash(i + 2) * 6, hh = d * 0.95, f = (t * (0.14 + 0.1 * hash(i + 6)) * 5 / d + hash(i + 9)) % 1; P.set((hash(i) - 0.5) * d * 0.5 + 0.12 * Math.sin(t * 1.3 + i), hh * (0.5 - f), -d); return M.compose(P, I, S.setScalar(0.035 + hash(i + 4) * 0.045)); });
   const tw = on('towers');

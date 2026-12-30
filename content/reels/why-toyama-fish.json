@@ -1,0 +1,53 @@
+{
+ "id": "why-toyama-fish",
+ "guide": "first-steps-in-toyama",
+ "emoji": "🐟",
+ "hook": ["Why is the fish in Toyama", "so good?"],
+ "hook_easy": "とやまの さかなは どうして おいしい？",
+ "points": [
+  {"en": "Noto and Sado close the sea like a natural net. About 500 of the 800 kinds of fish in the Sea of Japan live in Toyama Bay.", "easy": "のとと さどが あみの ように なって、とやまわんに 500しゅるいの さかなが います。"},
+  {"en": "Water from the Tateyama mountains brings nutrients into the bay.", "easy": "たてやまの みずが、うみに えいようを はこびます。"},
+  {"en": "The nets are close to the ports (about 20 minutes by boat in Himi), so the fish is fresh. On the pack, look for 富山湾 (Toyama Bay).", "easy": "あみが みなとに ちかいので、さかなが しんせんです。スーパーで「富山湾」を さがしましょう。"}
+ ],
+ "cta": "Life guides in 5 languages",
+ "cta_lines": ["Living in Toyama?", "Guides in *5 languages*"],
+ "map": {
+  "narrator": "af_heart",
+  "end_voice": "New in Toyama? See our life guides in five languages, at Live and Work Toyama.",
+  "end_fx": ["bay", "low"],
+  "credit": "Maps: GSI Japan (Landsat 8), NASA, Terrain Tiles (GSI, ETOPO1) · Facts: Toyama Prefecture, MAFF",
+  "shots": [
+   {"map": "near", "cam": [[137.27, 36.80, 11.5, 36, 158], [137.28, 36.78, 10.2, 34, 150]], "fx": ["bay"], "snow": [0.55, 0.55],
+    "lines": [
+     {"voice": "Why is the fish in Toyama so good?", "title": ["Why is Toyama's", "fish *so good?*"], "easy": "とやまの さかなは どうして おいしい？"},
+     {"voice": "The map shows four reasons.", "title": ["*4 reasons*", "on the map"], "easy": "ちずで わかる 4つの りゆう"}],
+    "labels": [{"at": [137.2137, 36.7012, 0], "dy": -30, "dx": -40, "text": "Toyama City"}]},
+   {"map": "wide", "cam": [[135.0, 36.7, 20, 54, 0], [137.0, 37.1, 11.5, 52, 0]], "fx": ["current"],
+    "lines": [
+     {"voice": "One. Fish ride the current along the Sea of Japan,", "title": ["1. Fish ride", "the *current*"], "easy": "さかなは うみの ながれで きます"},
+     {"voice": "and Noto and Sado catch them, like a giant net.", "title": ["Noto + Sado =", "a *giant net*"], "easy": "のとと さどが おおきな あみに なります"}],
+    "labels": [{"at": [136.75, 37.25, 0], "line": 1, "dx": -110, "dy": 0, "text": "Noto"}, {"at": [138.4, 38.05, 0], "line": 1, "dy": -30, "text": "Sado"}, {"at": [137.2, 36.72, 0], "line": 1, "dy": 50, "text": "Toyama Bay", "kind": "yl"}]},
+   {"map": "cut", "cam": [[14.5, -420, 7.8], [13.5, -470, 7.0]], "fx": ["deep"],
+    "lines": [
+     {"voice": "Two. The bay is over one thousand meters deep.", "title": ["2. The bay is", "*1,000 m* deep"], "easy": "うみの ふかさは 1,000メートルより ふかい"},
+     {"voice": "Five hundred of the Sea of Japan's eight hundred kinds of fish live here.", "title": ["*500* of 800", "kinds of fish"], "easy": "にほんかいの 800しゅるいの うち 500しゅるい"}],
+    "labels": [{"at": [24, -640], "text": "Height ×12", "kind": "sm"}, {"at": [4, -1000], "dy": 50, "text": "1,000 m", "kind": "yl"}]},
+   {"map": "cut", "cam": [[34, 1750, 18.8], [31, 1650, 18.0]], "fx": ["melt"], "snow": [0.9, 0.9],
+    "lines": [
+     {"voice": "Three. Water from the snowy mountains", "title": ["3. *Mountain*", "*water*"], "easy": "ゆきの やまの みずが"},
+     {"voice": "carries nutrients down to the sea.", "title": ["brings *nutrients*", "to the sea"], "easy": "うみに えいようを はこびます"}],
+    "labels": [{"at": [60, 3000], "dy": -24, "dx": -50, "text": "Tateyama"}, {"at": [8, -500], "text": "Toyama Bay", "kind": "sm"}, {"at": [54, -650], "text": "Height ×12", "kind": "sm"}]},
+   {"map": "near", "cam": [[137.06, 36.87, 7.2, 46, 215], [137.06, 36.86, 6.4, 42, 225]], "fx": ["boat"], "snow": [0, 0], "hold": 0.3,
+    "lines": [
+     {"voice": "Four. The nets are close. In Himi, about twenty minutes by boat.", "title": ["4. Nets are close:", "*20 min* by boat"], "easy": "ひみでは ふねで やく 20ぷん"},
+     {"voice": "So the fish is very fresh.", "title": ["So the fish is", "*very fresh*"], "easy": "だから とても しんせんです"}],
+    "labels": [{"at": [136.985, 36.856, 0], "dx": 110, "dy": -20, "text": "Himi", "sub": "ひみ"}, {"at": [137.1, 36.9, 0], "dy": 70, "text": "Net", "sub": "あみ", "kind": "yl"}]},
+   {"map": "near", "cam": [[137.25, 36.80, 10.2, 38, 165], [137.25, 36.79, 9.4, 36, 158]], "fx": ["bay"], "snow": [0.55, 0.55],
+    "lines": [
+     {"voice": "At the supermarket, look for these three characters.", "title": ["At the supermarket,", "look for *富山湾*"], "easy": "スーパーで この かんじを さがそう"},
+     {"voice": "They mean Toyama Bay.", "title": ["*富山湾*", "= Toyama Bay"], "easy": "とやまわん"}],
+    "labels": [{"at": [137.22, 36.80, 0], "dy": 0, "text": "富山湾", "sub": "Toyama-wan = Toyama Bay", "kind": "big"}]}
+  ]
+ },
+ "sources": ["https://www.pref.toyama.jp/sushitoyama/", "https://www.pref.toyama.jp/sushitoyama/contents/20240514.html", "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-10.pdf", "https://www.caa.go.jp/policies/policy/food_labeling/information/qa/perishables_01/"]
+}
