@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; BL = ROOT/'_reels/.bl'; HERE = Path(__file__).parent; PY = BL/'venv/bin/python'; FPS = 24
 if not PY.exists(): subprocess.run(['uv', 'venv', '-q', '-p', 'python3.13', BL/'venv'], check=True); subprocess.run(['uv', 'pip', 'install', '-q', '-p', PY, 'bpy', 'numpy', 'scipy', 'pillow'], check=True)
 if not (BL/'land.jpg').exists(): subprocess.run([PY, HERE/'peaks.py', BL], check=True)
-work = BL/sys.argv[1]; txt = (work/'plan.json').read_text(); plan = json.loads(txt); env = {**os.environ, 'DATA': str(BL)}; SEA = {'hero', 'anchovy', 'aji', 'buri'}; seen = []; need = {}
+work = BL/sys.argv[1]; txt = (work/'plan.json').read_text(); plan = json.loads(txt); env = {'W': '720', 'H': '1280', 'S': '14', **os.environ, 'DATA': str(BL)}; SEA = {'hero', 'anchovy', 'aji', 'buri'}; seen = []; need = {}
 total = round(plan['dur']*FPS); cuts = [round(s['t']*FPS) for s in plan['shots']]+[total]; frames = []
 for s, a, b in zip(plan['shots'], cuts, cuts[1:]): need[s['scene']] = max(need.get(s['scene'], 0), b-a); frames += [(s['scene'], i) for i in range(b-a)]
 for k, n in need.items():
