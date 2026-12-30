@@ -7,4 +7,4 @@ def heights(z, box, step):
     a = np.asarray(m.mosaic(m.DEM, z, box), np.float32); h = a[..., 0]*256+a[..., 1]+a[..., 2]/256-32768; b = median_filter(h, 5); return np.where(np.abs(h-b) > 150, b, h)[::step, ::step].astype(np.int16)
 out = sys.argv[1]; b1, b2 = (137.40, 36.30, 137.90, 36.95), (136.90, 36.38, 137.90, 37.05)
 if not os.path.exists(out+'/peaks.npz'): np.savez_compressed(out+'/peaks.npz', h=heights(12, b1, 2), box=b1)
-h = heights(11, b2, 1); np.savez_compressed(out+'/land.npz', h=h, box=b2); m.mosaic(m.GSI, 13, b2).save(out+'/land.jpg', quality=92); print(h.shape)
+h = heights(12, b2, 1); np.savez_compressed(out+'/land.npz', h=h, box=b2); m.mosaic(m.GSI, 13, b2).save(out+'/land.jpg', quality=92); print(h.shape)

@@ -44,12 +44,12 @@ def ice_meshes(k=9, seed=2):
 def flesh():
     """one slice: pale pink with fine white lines; dark red meat along one edge"""
     H, W = 256, 640; y, x = np.mgrid[0:H, 0:W]; u, v = x/W, 1-y/H; n = noise(H, W, 8, 4, 5); n2 = noise(H, W, 60, 24, 6, 3)
-    c = np.array([.90,.66,.60])[None,None]*(.88+.2*n[...,None]); w = (u*7.5 + 1.3*np.abs(v-.45)**1.3*2 + .35*n) % 1; ln = np.exp(-((w-.5)/.055)**2)*(.45+.5*n2); c = c+(np.array([.97,.86,.80])-c)*np.clip(ln,0,1)[...,None]*.8
-    e = v+.10*(n-.5)+.03*np.sin(u*9); d = 1/(1+np.exp(-(e-.80)/.025)); red = np.array([.42,.055,.06])[None,None]*(.75+.5*n2[...,None]); c = c*(1-d[...,None])+red*d[...,None]
+    c = np.array([.93,.74,.68])[None,None]*(.88+.2*n[...,None]); w = (u*7.5 + 1.3*np.abs(v-.45)**1.3*2 + .35*n) % 1; ln = np.exp(-((w-.5)/.055)**2)*(.45+.5*n2); c = c+(np.array([.97,.86,.80])-c)*np.clip(ln,0,1)[...,None]*.8
+    e = v+.10*(n-.5)+.03*np.sin(u*9); d = 1/(1+np.exp(-(e-.83)/.035)); red = np.array([.46,.060,.055])[None,None]*(.75+.5*n2[...,None]); c = c*(1-d[...,None])+red*d[...,None]
     k = 1/(1+np.exp(-(v-.965)/.008)); c = c*(1-k[...,None])+np.array([.78,.80,.82])*k[...,None]; im = image('flesh', np.clip(c,0,1)); hi = image('fleshh', np.repeat((.5+.3*n2-.25*ln)[...,None],3,2), False)
     def b(n):
         uv = n('ShaderNodeTexCoord').outputs['UV']; t = n('ShaderNodeTexImage', {0: uv}, image=im).outputs[0]; bp = n('ShaderNodeBump', {'Height': n('ShaderNodeTexImage', {0: uv}, image=hi).outputs[0], 'Strength': .25, 'Distance': .002}).outputs[0]
-        return t, {'Roughness': .26, 'Normal': bp, 'Coat Weight': .5, 'Coat Roughness': .12, 'Subsurface Weight': .25, 'Subsurface Radius': (.012,.005,.003), 'Subsurface Scale': .3}
+        return t, {'Roughness': .26, 'Normal': bp, 'Coat Weight': .5, 'Coat Roughness': .12, 'Subsurface Weight': .25, 'Subsurface Radius': (.008,.005,.004), 'Subsurface Scale': .3}
     return dry('flesh', b)
 def slice_mesh(mat, seed=0, L=.062, Wd=.030, T=.0065, bend=.010):
     """a soft slab: x = length, y = width"""
@@ -74,13 +74,13 @@ def shiso(name='shiso', seed=0, size=.05):
     return mesh(name, V, grid_faces(nu, nv, 0), [mat], UV)
 def daikon(n, spread, height, seed=3):
     """a heap of thin white strips"""
-    cu = bpy.data.curves.new('tsuma', 'CURVE'); cu.dimensions = '3D'; cu.bevel_depth = .0007; cu.bevel_resolution = 1; r = np.random.default_rng(seed)
+    cu = bpy.data.curves.new('tsuma', 'CURVE'); cu.dimensions = '3D'; cu.bevel_depth = .00048; cu.bevel_resolution = 1; r = np.random.default_rng(seed)
     for _ in range(n):
         s = cu.splines.new('NURBS'); s.points.add(6); p = r.normal(0, .42, 2)*spread; a = r.random()*7; z0 = height*max(0, 1-np.hypot(*p)/spread*.8)*r.random()
         for k, q in enumerate(s.points):
             a += r.normal(0, .6); p = p+np.array([math.cos(a), math.sin(a)])*.009; q.co = (p[0], p[1], max(.001, z0+r.normal(0, .003)), 1)
         s.use_endpoint_u = True
-    cu.materials.append(plain('daikon', (.90,.92,.90), .25, **{'Subsurface Weight': .4, 'Subsurface Scale': .01})); return cu
+    cu.materials.append(plain('daikon', (.93,.94,.92), .18, **{'Transmission Weight': .45, 'IOR': 1.34, 'Coat Weight': .4})); return cu
 def wood(name='wood', base=(.30,.155,.07), scale=1.):
     H, W = 1024, 1024; y, x = np.mgrid[0:H, 0:W]; u, v = x/W, y/H; n = noise(H, W, 3, 7, 12); f = noise(H, W, 6, 220, 13, 2); g = .5+.5*np.sin((v*15+2.2*n)*6.28); c = np.array(base)[None,None]*(.65+.35*g[...,None]*.7+.5*f[...,None]); pl = (v*4) % 1; c *= (1-.75*np.exp(-((np.minimum(pl,1-pl))/.004)**2))[...,None]
     im = image(name, np.clip(c,0,1)**(1/2.2)); hi = image(name+'h', np.repeat((.5*f+.2*g)[...,None],3,2), False)
@@ -88,3 +88,10 @@ def wood(name='wood', base=(.30,.155,.07), scale=1.):
         uv = n('ShaderNodeTexCoord').outputs['UV']; return n('ShaderNodeTexImage', {0: uv}, image=im).outputs[0], {'Roughness': .36, 'Normal': n('ShaderNodeBump', {'Height': n('ShaderNodeTexImage', {0: uv}, image=hi).outputs[0], 'Strength': .25, 'Distance': .001}).outputs[0]}
     return dry(name, b)
 def plane(name, w, h, mat, loc=(0,0,0), rot=(0,0,0), rep=1): return obj(name, mesh(name, [(-w/2,-h/2,0),(w/2,-h/2,0),(w/2,h/2,0),(-w/2,h/2,0)], [(0,1,2,3)], [mat], [(0,0),(rep,0),(rep,rep*h/w),(0,rep*h/w)]), loc, rot)
+
+def photo_mat(name, base, dark=1.):
+    """a photographed surface (Poly Haven, CC0): <base>_diff / _nor_gl / _rough .jpg"""
+    def b(n):
+        uv = n('ShaderNodeTexCoord').outputs['UV']; im = [bpy.data.images.load(os.path.abspath(f'{base}_{k}.jpg')) for k in ('diff', 'nor_gl', 'rough')]; im[1].colorspace_settings.name = im[2].colorspace_settings.name = 'Non-Color'; t = [n('ShaderNodeTexImage', {0: uv}, image=i).outputs[0] for i in im]
+        return n('ShaderNodeHueSaturation', {'Color': t[0], 'Value': dark}).outputs[0], {'Normal': n('ShaderNodeNormalMap', {'Color': t[1]}).outputs[0], 'Roughness': t[2]}
+    return dry(name, b)
