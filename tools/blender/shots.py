@@ -31,7 +31,7 @@ def aji(dur):
 def buri(dur):
     R = [(1.35, .30, -.02, 1.0), (2.5, 1.0, .55, .95), (2.3, .95, -.62, .92), (3.6, 1.7, .12, .95), (3.5, .7, .38, .9)]
     path = lambda x, y, z, s: (lambda t: (x-1.75*t, y-.05*t+.05*math.sin(t*1.3+x), z+.05*t+.05*math.sin(t+x)))
-    return chase(dur, 'aji', 300, .30, [('buri', s, path(x, y, z, s), 1.7) for x, y, z, s in R], lambda t: ((1.05-1.52*t, -1.75, -.25), (.92-1.52*t, .6, .06)), (4.8, 1.3, 1.45), (-3.0, 1.3, .05), speed=.85, beat=3.)
+    return chase(dur, 'aji', 420, .30, [('buri', s, path(x, y, z, s), 1.7) for x, y, z, s in R], lambda t: ((1.05-1.52*t, -1.75, -.25), (.92-1.52*t, .6, .06)), (4.0, 1.2, 1.35), (-1.3, 1.25, .0), speed=1.0, beat=3.)
 
 def plankton(dur):
     """seen as under a dark-field microscope: diatoms (tiny plants), then a copepod (tiny animal)"""
