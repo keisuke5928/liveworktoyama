@@ -12,21 +12,23 @@
  "cta_lines": ["Fee table & steps", "in *5 languages*"],
  "versus": {
   "note": 1000,
+  "narrator": "af_heart",
+  "end_voice": "See the full fee table in five languages, at Live and Work Toyama.",
   "fees": "online-fee",
   "end_win": 1,
-  "sides": [{"model": "office", "name": "Office", "ja": "窓口"}, {"model": "laptop", "name": "Online", "ja": "オンライン"}],
+  "sides": [{"model": "office", "name": "Office", "ja": "窓口", "voice": "bm_george"}, {"model": "laptop", "name": "Online", "ja": "オンライン", "voice": "af_bella"}],
   "shots": [
-   {"type": "round", "title": ["Visa renewal:", "^office^ or ~online~?"], "easy": "どっちが やすい？", "amounts": [33000, 27330], "sec": 3.125},
-   {"type": "say", "side": 0, "text": ["Just come to", "my window!"], "easy": "わたしの まどぐちに きて！"},
-   {"type": "result", "win": 1, "diff": 5670, "title": ["1 year: online is", "*¥5,670* cheaper"], "easy": "1ねん：オンラインが やすい", "sec": 3.125},
-   {"type": "say", "side": 1, "text": ["And if you get", "*5 years*?"], "easy": "5ねんを もらったら？"},
-   {"type": "round", "title": ["5 years"], "easy": "5ねんの とき", "amounts": [75000, 65550], "sec": 4.375},
-   {"type": "result", "win": 1, "diff": 9450, "title": ["Online is", "*¥9,450* cheaper"], "easy": "もっと やすい！"},
-   {"type": "say", "side": 0, "sky": "dusk", "text": ["But what if you get", "only *3 months*?"], "easy": "3かげつ だけ だったら？"},
-   {"type": "round", "sky": "dusk", "title": ["3 months or less"], "easy": "3かげつ まで", "amounts": [10000, 10330], "sec": 3.75},
-   {"type": "result", "sky": "dusk", "win": 0, "diff": 330, "title": ["Office wins", "by *¥330*!"], "easy": "ぎゃくてん！ まどぐちが やすい"},
-   {"type": "list", "side": 1, "title": ["To use me, you need:"], "items": [{"en": "My Number Card + PINs", "easy": "マイナンバーカードと あんしょうばんごう"}, {"en": "A computer", "easy": "パソコン"}, {"en": "A smartphone", "easy": "スマートフォン"}], "sec": 5},
-   {"type": "list", "side": 0, "title": ["Come to me if:"], "items": [{"en": "Today is your last day", "easy": "きょうが ざいりゅうきかんの さいごの日"}, {"en": "You have no My Number Card", "easy": "マイナンバーカードが ない"}], "sec": 4.375}
+   {"type": "round", "title": ["Visa renewal:", "^office^ or ~online~?"], "voice": "Visa renewal. Office, or online? Which is cheaper?", "easy": "どっちが やすい？", "amounts": [33000, 27330], "sec": 3.125},
+   {"type": "say", "side": 0, "text": ["Just come to", "my window!"], "voice": "Just come to my window!", "easy": "わたしの まどぐちに きて！"},
+   {"type": "result", "win": 1, "diff": 5670, "voice": "For one year, online is five thousand, six hundred and seventy yen cheaper!", "title": ["1 year: online is", "*¥5,670* cheaper"], "easy": "1ねん：オンラインが やすい", "sec": 3.125},
+   {"type": "say", "side": 1, "text": ["And if you get", "*5 years*?"], "voice": "And if you get five years?", "easy": "5ねんを もらったら？"},
+   {"type": "round", "title": ["5 years"], "voice": ["Five years.", "Seventy-five thousand yen at the office.", "Sixty-five thousand, five hundred and fifty online."], "easy": "5ねんの とき", "amounts": [75000, 65550], "sec": 4.375},
+   {"type": "result", "win": 1, "diff": 9450, "voice": "Online is nine thousand, four hundred and fifty yen cheaper!", "title": ["Online is", "*¥9,450* cheaper"], "easy": "もっと やすい！"},
+   {"type": "say", "side": 0, "sky": "dusk", "voice": "But what if you get only three months?", "text": ["But what if you get", "only *3 months*?"], "easy": "3かげつ だけ だったら？"},
+   {"type": "round", "sky": "dusk", "voice": ["Three months or less.", "Ten thousand yen at the office.", "Ten thousand, three hundred and thirty online."], "title": ["3 months or less"], "easy": "3かげつ まで", "amounts": [10000, 10330], "sec": 3.75},
+   {"type": "result", "sky": "dusk", "win": 0, "diff": 330, "voice": "The office wins, by three hundred and thirty yen!", "title": ["Office wins", "by *¥330*!"], "easy": "ぎゃくてん！ まどぐちが やすい"},
+   {"type": "list", "side": 1, "voice": ["To use me, you need", "your My Number Card and its PINs,", "a computer,", "and a smartphone."], "title": ["To use me, you need:"], "items": [{"en": "My Number Card + PINs", "easy": "マイナンバーカードと あんしょうばんごう"}, {"en": "A computer", "easy": "パソコン"}, {"en": "A smartphone", "easy": "スマートフォン"}], "sec": 5},
+   {"type": "list", "side": 0, "voice": ["Come to me if", "today is your last day,", "or you have no My Number Card."], "title": ["Come to me if:"], "items": [{"en": "Today is your last day", "easy": "きょうが ざいりゅうきかんの さいごの日"}, {"en": "You have no My Number Card", "easy": "マイナンバーカードが ない"}], "sec": 4.375}
   ]
  }
 }

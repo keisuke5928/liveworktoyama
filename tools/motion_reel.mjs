@@ -265,6 +265,7 @@ export async function renderMotion(cfg, mp4) {
   fs.copyFileSync(path.join(ROOT, 'static/img/brand/wordmark.png'), path.join(as, 'wordmark.png'));
   for (const s of cfg.scenes || []) if (s.photo) fs.copyFileSync(path.join(ROOT, 'content/photos/tall', `${s.photo}.jpg`), path.join(as, `${s.photo}.jpg`));
   if (c.scene) {  // the 3D reels
+    for (const [a, b] of c.files) fs.copyFileSync(a, path.join(as, b));
     if (!fs.existsSync(path.join(work, 'node_modules/three')) || !fs.existsSync(path.join(work, 'node_modules/.bin/esbuild'))) execFileSync('npm', ['i', '--no-audit', '--no-fund', ...THREE], { cwd: work, env: ENV, stdio: 'ignore' });
 // three.js as a library file of its own (it has an unused clock and random ids inside), our scene as plain code the check reads
     execFileSync(path.join(work, 'node_modules/.bin/esbuild'), [path.join(work, 'node_modules/three/build/three.module.js'), '--bundle', '--format=iife', '--global-name=THREE', '--minify', `--outfile=${path.join(as, 'three.min.js')}`], { env: ENV, stdio: 'pipe' });
