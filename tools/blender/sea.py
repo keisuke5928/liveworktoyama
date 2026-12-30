@@ -34,9 +34,9 @@ def world(strength=1.0):
     w = bpy.data.worlds.new('w'); bpy.context.scene.world = w; w.use_nodes = True; w.node_tree.nodes.clear(); n = N(w.node_tree)
     g = n('ShaderNodeSeparateXYZ', {0: n('ShaderNodeTexCoord').outputs['Generated']}); d = g.outputs[2]; tm = n('ShaderNodeValue', label='time'); up = n.math('MAXIMUM', d, .03)
     xy = n('ShaderNodeCombineXYZ', {0: n.math('DIVIDE', g.outputs[0], up), 1: n.math('DIVIDE', g.outputs[1], up)}).outputs[0]
-    wv = lambda sc, det, sp: n('ShaderNodeTexNoise', {'Vector': n('ShaderNodeVectorMath', {0: xy, 1: (1.6, 1.0, 1.)}, operation='MULTIPLY').outputs[0], 'W': n.math('MULTIPLY', tm.outputs[0], sp), 'Scale': sc, 'Detail': det, 'Roughness': .55, 'Distortion': .6}, noise_dimensions='4D').outputs[0]
-    lean = n.math('ADD', n.math('MULTIPLY', n.math('SUBTRACT', wv(.9, 2., .9), .5), 1.9), n.math('MULTIPLY', n.math('SUBTRACT', wv(4.2, 6., 1.8), .5), 2.5)); e = n.math('ADD', d, lean)
-    win = n('ShaderNodeMapRange', {0: e, 1: .38, 2: 1.05}, interpolation_type='SMOOTHERSTEP').outputs[0]; far = n.math('EXPONENT', n.math('DIVIDE', -.34, up)); near = n('ShaderNodeMapRange', {0: d, 1: .10, 2: .34}).outputs[0]
+    wv = lambda sc, det, sp: n('ShaderNodeTexNoise', {'Vector': n('ShaderNodeVectorMath', {0: xy, 1: (1.0, 2.1, 1.)}, operation='MULTIPLY').outputs[0], 'W': n.math('MULTIPLY', tm.outputs[0], sp), 'Scale': sc, 'Detail': det, 'Roughness': .55, 'Distortion': .25}, noise_dimensions='4D').outputs[0]
+    lean = n.math('ADD', n.math('MULTIPLY', n.math('SUBTRACT', wv(1.5, 2., .9), .5), 1.7), n.math('ADD', n.math('MULTIPLY', n.math('SUBTRACT', wv(5.5, 3., 1.8), .5), 2.0), n.math('MULTIPLY', n.math('SUBTRACT', wv(17., 3., 3.), .5), 1.3))); e = n.math('ADD', d, lean)
+    win = n('ShaderNodeMapRange', {0: e, 1: .42, 2: 1.35}, interpolation_type='SMOOTHERSTEP').outputs[0]; far = n.math('EXPONENT', n.math('DIVIDE', -.34, up)); near = n('ShaderNodeMapRange', {0: d, 1: .10, 2: .34}).outputs[0]
     gl = n.math('MULTIPLY', n.math('MULTIPLY', n.math('ADD', win, n.math('MULTIPLY', n.math('POWER', win, 6.), .8)), far), near)
     c = n.mix(1., water_colour(n, d), n('ShaderNodeCombineColor', {0: n.math('MULTIPLY', gl, 1.0), 1: n.math('MULTIPLY', gl, 2.5), 2: n.math('MULTIPLY', gl, 2.9)}).outputs[0], 'ADD')
     n('ShaderNodeOutputWorld', {0: n('ShaderNodeBackground', {0: c, 1: strength}).outputs[0]})
@@ -83,6 +83,25 @@ def fish_mats(name, imgs, fin):
         e[0].position, e[0].color = .56, (.002,.003,.004,1); e[1].position, e[1].color = .64, (.17,.155,.085,1); x = e.new(.80); x.color = (.10,.11,.10,1); x = e.new(.92); x.color = (.02,.035,.045,1)
         return q.outputs[0], {'Roughness': .04, 'Coat Weight': 1.}
     return [material(name+'_body', body), material(name+'_fin', fins), material(name+'_eye', eye, glow=.1)]
+def photo_mats(name, folder, info, gain=.55, gamma=1.8, dark=(.17,.29,.36), sat=1.3):
+    """skin and fins of a real fish (photofish.py)"""
+    im = bpy.data.images.load(folder+'/%s.png' % name); al = bpy.data.images.load(folder+'/%s_a.png' % name); al.colorspace_settings.name = 'Non-Color'
+    T = info['top']; ramp = T[::max(1, len(T)//14)]
+    def colour(n, uv):
+        """the photo was taken on land in flat light: more contrast and colour, and the back dark as it looks in the sea"""
+        c = n('ShaderNodeTexImage', {0: uv}, image=im).outputs[0]; c = n('ShaderNodeHueSaturation', {'Saturation': sat, 'Color': c}).outputs[0]; x = n('ShaderNodeSeparateXYZ', {0: uv})
+        q = n('ShaderNodeValToRGB', {0: x.outputs[0]}); e = q.color_ramp.elements; e[0].position, e[0].color = (60+1600*T[0][0])/1840, (max(0, T[0][1])*4,)*3+(1,); e[1].position, e[1].color = 1., (.06, .06, .06, 1)
+        for X, Z in ramp[1:]: k = e.new((60+1600*X)/1840); k.color = (max(0, Z)*4,)*3+(1,)
+        up = n.math('MULTIPLY', n.math('SUBTRACT', x.outputs[1], .5), .475*4); rel = n.math('DIVIDE', up, n.math('MAXIMUM', n('ShaderNodeSeparateColor', {0: q.outputs[0]}).outputs[0], .05))   # 0 = middle, 1 = top of the back
+        back = n('ShaderNodeMapRange', {0: rel, 1: .30, 2: .82}, interpolation_type='SMOOTHSTEP').outputs[0]; return n.mix(1., n('ShaderNodeGamma', {0: c, 1: gamma}).outputs[0], n.mix(back, (gain,)*3, tuple(gain*v for v in dark)), 'MULTIPLY')
+    def body(n):
+        uv = n('ShaderNodeTexCoord').outputs['UV']; c = colour(n, uv); lum = n('ShaderNodeRGBToBW', {0: c}).outputs[0]; bump = n('ShaderNodeBump', {'Height': lum, 'Strength': .12, 'Distance': .003}).outputs[0]
+        x = n('ShaderNodeSeparateXYZ', {0: uv}); ex, ez, er = info['eye']; d = n.math('SQRT', n.math('ADD', n.math('POWER', n.math('MULTIPLY', n.math('SUBTRACT', x.outputs[0], (60+1600*ex)/1840), 1.15), 2.), n.math('POWER', n.math('MULTIPLY', n.math('SUBTRACT', x.outputs[1], .5+ez/.475), .475), 2.)))
+        eye = n.math('LESS_THAN', d, er*.9); fl = n('ShaderNodeTexNoise', {'Vector': uv, 'Scale': 60., 'Detail': 3.}).outputs[0]
+        return c, {'Roughness': n.math('MULTIPLY', n.math('MULTIPLY_ADD', fl, .35, .36), n.math('SUBTRACT', 1., n.math('MULTIPLY', eye, .85))), 'Metallic': n.math('MULTIPLY', n('ShaderNodeMapRange', {0: lum, 1: .08, 2: .4}).outputs[0], .15), 'Specular IOR Level': .35, 'Normal': bump, 'Coat Weight': eye, 'Coat Roughness': .06}
+    def fins(n):
+        uv = n('ShaderNodeTexCoord').outputs['UV']; return colour(n, uv), {'Roughness': .45, 'Alpha': n.math('MULTIPLY', n('ShaderNodeTexImage', {0: uv}, image=al).outputs[0], .93)}
+    return [material(name+'_body', body), material(name+'_fin', fins)]
 def look(cam, at):
     from mathutils import Vector; cam.rotation_euler = (Vector(at)-cam.location).to_track_quat('-Z', 'Y').to_euler()
 def sun(energy=8., rot=(.75,.15,0), col=(.75,.95,1.)):

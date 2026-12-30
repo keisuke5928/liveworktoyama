@@ -1,19 +1,21 @@
 """Shots of the realistic reels. usage: python shots.py <shot> <seconds> <first> <end> <step> <out dir>   (W, H, S = size and samples; DATA = folder made by peaks.py)"""
-import sys, os, time, math; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sys, os, time, math, json; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bpy, numpy as np, fish, sea, shoal, food as fd
 from mathutils import Vector
-W, H, SMP = int(os.environ.get('W', 720)), int(os.environ.get('H', 1280)), int(os.environ.get('S', 14)); DATA = os.environ.get('DATA', '.'); FPS = 24
+W, H, SMP = int(os.environ.get('W', 720)), int(os.environ.get('H', 1280)), int(os.environ.get('S', 14)); DATA = os.environ.get('DATA', '.'); FPS = 24; FST = float(os.environ.get('FST', 4)); SHUT = float(os.environ.get('SHUT', .25))
 ease = lambda x: (lambda t: t*t*(3-2*t))(min(1, max(0, x)))
 KIND = dict(buri=fish.BURI, aji=fish.AJI, anchovy=fish.ANCHOVY, iwashi=fish.IWASHI)
 def aim(o, v, roll=0.): o.rotation_euler = (roll, math.atan2(v[2], math.hypot(v[0], v[1])), math.atan2(-v[1], -v[0]))
 
 def chase(dur, small, n, sscale, hunters, cam, box, centre, speed=.55, haze=8., K=12, seed=1, beat=3.6, focus=2.2):
     """a shoal and the bigger fish that hunt it. hunters: [(kind, scale, path(t), beat)], cam(t) -> (place, look at)"""
-    sea.reset(W, H, SMP); sea.world(); sea.sun(); FR = int(dur*FPS)+4; mats = {}
-    for k in {small, *(h[0] for h in hunters)}: mats[k] = sea.fish_mats(k, fish.skin(k, KIND[k], *((2048, 1024) if k == 'buri' else (1024, 512))), KIND[k]['fin'])
-    big = [(fish.Fish('b%d' % i, KIND[k], mats[k], 110, 40), p, b, s) for i, (k, s, p, b) in enumerate(hunters)]; bo = [sea.obj('bo%d' % i, f.mesh, scale=s) for i, (f, p, b, s) in enumerate(big)]
+    sea.reset(W, H, SMP); sea.world(); sea.sun(); sea.sun(1.1, (math.pi-.5, .2, 0), (.45, .8, .9)); FR = int(dur*FPS)+4; mats = {}
+    FD = DATA+'/fishphoto'; info = json.load(open(FD+'/photofish.json'))
+    for k in {small, *(h[0] for h in hunters)}: mats[k] = sea.photo_mats(k, FD, info[k], sat=dict(buri=1.35, aji=.85, anchovy=.55)[k])
+    make = lambda nm, k, *a: fish.PhotoFish(nm, KIND[k], info[k], mats[k], *a)
+    big = [(make('b%d' % i, k, 130, 48), p, b, s) for i, (k, s, p, b) in enumerate(hunters)]; bo = [sea.obj('bo%d' % i, f.mesh, scale=s) for i, (f, p, b, s) in enumerate(big)]
     P, V, ph = shoal.simulate(n, FR, FPS, lambda t: [h[2](t) for h in hunters], box=box, centre=centre, speed=speed, seed=seed); r = np.random.default_rng(seed)
-    I = [fish.Fish('i%d' % k, KIND[small], mats[small], 44, 20, 5) for k in range(K)]; io = [sea.obj('io%d' % i, I[int(ph[i]*K)].mesh, scale=sscale*(.85+.3*r.random())) for i in range(n)]; c = sea.camera((0, -2, 0), (0, 0, 0), 32, focus, 1.7)
+    I = [make('i%d' % k, small, 44, 20) for k in range(K)]; io = [sea.obj('io%d' % i, I[int(ph[i]*K)].mesh, scale=sscale*(.85+.3*r.random())) for i in range(n)]; c = sea.camera((0, -2, 0), (0, 0, 0), 32, focus, FST)
     def go(f, t):
         for i, (F, p, b, s) in enumerate(big):
             F.swim(t*b+i*.37, .12*math.sin(t*1.1+i*2)); a = np.array(p(t)); bo[i].location = a; aim(bo[i], np.array(p(t+.05))-a, .06*math.sin(t+i))
@@ -38,7 +40,7 @@ def hero(dur):
     """the opening: one buri close to the camera, two behind it, through a shoal of sardines"""
     R = [(0, 1.9, .25, -.12), (-.25, 3.1, 1.5, .50), (.1, 2.9, 1.15, -.62)]; path = lambda o, x, y, z: (lambda t: (x-1.2*(t+o), y-.10*(t+o)+.06*math.sin(t*1.1+x), z+.10*(t+o)+.05*math.sin(t*.9+x)))
     def cam(t): x = (1.9-1.2*t)*.86-.12; return (x-.25+.12*t, -1.95+.05*t, -.22+.03*math.sin(t)), (x+.02, .25, .02+.01*t)
-    return chase(dur, 'iwashi', 850, .175, [('buri', 1-.06*i, path(*r), 1.55) for i, r in enumerate(R)], cam, (5.2, 1.35, 1.5), (-2.6, 1.75, .1), beat=3.6)
+    return chase(dur, 'anchovy', 850, .175, [('buri', 1-.06*i, path(*r), 1.55) for i, r in enumerate(R)], cam, (5.2, 1.35, 1.5), (-2.6, 1.75, .1), beat=3.6)
 
 def plankton(dur):
     """seen as under a dark-field microscope: diatoms (tiny plants), then a copepod (tiny animal)"""
@@ -106,15 +108,15 @@ def new(name): m = bpy.data.materials.new(name); m.use_nodes = True; m.node_tree
 
 def mountain(dur):
     """fly over the real Tateyama mountains, down the river valley, to Toyama Bay (1 unit = 1 km, true heights)"""
-    s = sea.reset(W, H, SMP); haze = (.42, .49, .57); sea.hdri(DATA+'/ph/kloofendal_48d_partly_cloudy_puresky.hdr', .595, math.radians(215), 1., haze); s.cycles.max_bounces = 2; m, n = new('land'); img = bpy.data.images.load(os.path.abspath(DATA+'/land.jpg'))
+    s = sea.reset(W, H, SMP); haze = (.36, .47, .62); sea.hdri(DATA+'/ph/kloofendal_48d_partly_cloudy_puresky.hdr', .595, math.radians(215), 1., haze); s.cycles.max_bounces = 2; m, n = new('land'); img = bpy.data.images.load(os.path.abspath(DATA+'/land.jpg'))
     c = n('ShaderNodeTexImage', {0: n('ShaderNodeTexCoord').outputs['UV']}, image=img, interpolation='Cubic').outputs[0]; g = n('ShaderNodeNewGeometry'); hz = n('ShaderNodeSeparateXYZ', {0: g.outputs['Position']}).outputs[2]; up = n('ShaderNodeSeparateXYZ', {0: g.outputs['Normal']}).outputs[2]
-    nz = n('ShaderNodeTexNoise', {'Vector': g.outputs['Position'], 'Scale': 5., 'Detail': 9., 'Roughness': .75}).outputs[0]; k = n.math('ADD', n.math('MULTIPLY', n('ShaderNodeTexNoise', {'Vector': n('ShaderNodeVectorMath', {0: g.outputs['Position'], 1: (1., 1., .25)}, operation='MULTIPLY').outputs[0], 'Scale': 9., 'Detail': 14., 'Roughness': .80}).outputs[0], 1.15), up)
-    sn = n.math('MULTIPLY', n('ShaderNodeMapRange', {0: n.math('ADD', hz, n.math('MULTIPLY', nz, .8)), 1: .95, 2: 1.35}).outputs[0], n('ShaderNodeMapRange', {0: k, 1: 1.22, 2: 1.42}).outputs[0]); rock = n('ShaderNodeMapRange', {0: hz, 1: 1.3, 2: 2.0}).outputs[0]
-    c = n('ShaderNodeHueSaturation', {'Color': c, 'Saturation': .9, 'Value': .62, 'Hue': .47}).outputs[0]; tree = n('ShaderNodeTexNoise', {'Vector': g.outputs['Position'], 'Scale': 55., 'Detail': 4.}).outputs[0]; c = n.mix(n('ShaderNodeMapRange', {0: hz, 1: .35, 2: .8}).outputs[0], c, n.mix(n('ShaderNodeMapRange', {0: tree, 1: .52, 2: .66}).outputs[0], (.018, .028, .020), (.50, .55, .60))); c = n.mix(rock, c, n.mix(nz, (.035, .034, .038), (.17, .16, .155))); col = n.mix(sn, c, (.84, .88, .93)); wat = n.math('LESS_THAN', hz, .0015)
-    fine = n('ShaderNodeBump', {'Height': n('ShaderNodeTexNoise', {'Vector': g.outputs['Position'], 'Scale': 6., 'Detail': 12., 'Roughness': .72}).outputs[0], 'Strength': 1., 'Distance': .22}).outputs[0]; land = n('ShaderNodeBsdfPrincipled', {'Base Color': col, 'Roughness': .85, 'Normal': fine, 'Specular IOR Level': .15})
-    wn = n('ShaderNodeBump', {'Height': n('ShaderNodeTexNoise', {'Vector': g.outputs['Position'], 'Scale': 9., 'Detail': 6.}).outputs[0], 'Strength': .12, 'Distance': .02}).outputs[0]; w = n('ShaderNodeBsdfPrincipled', {'Base Color': (.006, .055, .12, 1), 'Roughness': .22, 'Normal': wn}); mx = n('ShaderNodeMixShader', {0: wat, 1: land.outputs[0], 2: w.outputs[0]}); hazed(m, n, mx, haze, 115.)
+    nz = n('ShaderNodeTexNoise', {'Vector': g.outputs['Position'], 'Scale': 5., 'Detail': 9., 'Roughness': .75}).outputs[0]; k = n.math('ADD', n.math('MULTIPLY', n('ShaderNodeTexNoise', {'Vector': n('ShaderNodeVectorMath', {0: g.outputs['Position'], 1: (1., 1., .12)}, operation='MULTIPLY').outputs[0], 'Scale': 7., 'Detail': 14., 'Roughness': .72}).outputs[0], .30), n.math('MULTIPLY', up, 1.))
+    sn = n.math('MULTIPLY', n('ShaderNodeMapRange', {0: n.math('ADD', hz, n.math('MULTIPLY', nz, .8)), 1: .95, 2: 1.35}).outputs[0], n('ShaderNodeMapRange', {0: k, 1: .60, 2: .60+.26}).outputs[0]); rock = n('ShaderNodeMapRange', {0: hz, 1: 1.3, 2: 2.0}).outputs[0]
+    c = n('ShaderNodeHueSaturation', {'Color': c, 'Saturation': .9, 'Value': .62, 'Hue': .47}).outputs[0]; tree = n('ShaderNodeTexNoise', {'Vector': g.outputs['Position'], 'Scale': 55., 'Detail': 4.}).outputs[0]; c = n.mix(n('ShaderNodeMapRange', {0: hz, 1: .35, 2: .8}).outputs[0], c, n.mix(n('ShaderNodeMapRange', {0: tree, 1: .52, 2: .66}).outputs[0], (.018, .028, .020), (.13, .15, .16))); c = n.mix(rock, c, n.mix(nz, (.10, .11, .135), (.26, .27, .30))); col = n.mix(sn, c, (.74, .79, .86)); wat = n.math('LESS_THAN', hz, .0015)
+    fine = n('ShaderNodeBump', {'Height': n('ShaderNodeTexNoise', {'Vector': n('ShaderNodeVectorMath', {0: g.outputs['Position'], 1: (1., 1., .15)}, operation='MULTIPLY').outputs[0], 'Scale': 6., 'Detail': 12., 'Roughness': .72}).outputs[0], 'Strength': 1., 'Distance': .5}).outputs[0]; land = n('ShaderNodeBsdfPrincipled', {'Base Color': col, 'Roughness': .85, 'Normal': fine, 'Specular IOR Level': .15})
+    wn = n('ShaderNodeBump', {'Height': n('ShaderNodeTexNoise', {'Vector': g.outputs['Position'], 'Scale': 9., 'Detail': 6.}).outputs[0], 'Strength': .12, 'Distance': .02}).outputs[0]; w = n('ShaderNodeBsdfPrincipled', {'Base Color': (.006, .055, .12, 1), 'Roughness': .22, 'Normal': wn}); mx = n('ShaderNodeMixShader', {0: wat, 1: land.outputs[0], 2: w.outputs[0]}); hazed(m, n, mx, haze, 190.)
     o = terrain(DATA+'/land.npz', 'land', m, 1., (137.3, 36.7)); me = o.data; v = np.zeros(len(me.vertices)*3, np.float32); me.vertices.foreach_get('co', v); v[2::3] = np.where(v[2::3] < -.0009, 0, np.maximum(v[2::3], .004)); me.vertices.foreach_set('co', v); me.update()
-    sm, sn2 = new('far sea'); hazed(sm, sn2, sn2('ShaderNodeBsdfPrincipled', {'Base Color': (.006, .055, .12, 1), 'Roughness': .3}), haze, 115.); fd.plane('sea', 900, 900, sm, (0, 465+(37.05-36.7)*110.95-15, -.004)); sea.sun(6., (math.radians(62), 0, math.radians(305)), (1., .90, .78)); cam = sea.camera((0, 0, 5), (0, 0, 0), 27); bpy.data.cameras['cam'].clip_end = 900
+    sm, sn2 = new('far sea'); hazed(sm, sn2, sn2('ShaderNodeBsdfPrincipled', {'Base Color': (.006, .055, .12, 1), 'Roughness': .3}), haze, 190.); fd.plane('sea', 900, 900, sm, (0, 465+(37.05-36.7)*110.95-15, -.004)); sea.sun(9., (math.radians(71), 0, math.radians(325)), (1., .84, .66)); cam = sea.camera((0, 0, 5), (0, 0, 0), 27); bpy.data.cameras['cam'].clip_end = 900
     ll = lambda lo, la, z: Vector(((lo-137.3)*111.32*math.cos(math.radians(36.7)), (la-36.7)*110.95, z))
     P = [ll(137.690, 36.545, 3.9), ll(137.665, 36.580, 3.75), ll(137.60, 36.615, 3.7), ll(137.50, 36.65, 3.5), ll(137.40, 36.68, 3.3)]; A = [ll(137.617, 36.623, 2.35), ll(137.590, 36.645, 2.0), ll(137.52, 36.69, 1.2), ll(137.41, 36.735, .3), ll(137.30, 36.80, 0.)]
     def cr(Q, u): u = min(max(u, 0), .9999)*(len(Q)-1); i = int(u); f = u-i; p = [Q[max(0, min(len(Q)-1, i+k))] for k in (-1, 0, 1, 2)]; return .5*((2*p[1])+(p[2]-p[0])*f+(2*p[0]-5*p[1]+4*p[2]-p[3])*f*f+(3*p[1]-p[0]-3*p[2]+p[3])*f**3)
@@ -179,7 +181,7 @@ def sashimi(dur):
 if __name__ == '__main__':
     name, dur, a, b, st, out = sys.argv[1], float(sys.argv[2]), *map(int, sys.argv[3:6]), sys.argv[6]; os.makedirs(out, exist_ok=True); go = globals()[name](dur)
     if name not in ('plankton', 'mountain'):                       # motion blur: Cycles asks for the moments around the frame, and the handler moves everything there
-        r = bpy.context.scene.render; r.use_motion_blur = True; r.motion_blur_shutter = .45; bpy.context.scene.render.fps = FPS
+        r = bpy.context.scene.render; r.use_motion_blur = True; r.motion_blur_shutter = SHUT; bpy.context.scene.render.fps = FPS
     sc = bpy.context.scene; FC = lambda s, *_: go(int(s.frame_current), max(0., (s.frame_current+s.frame_subframe)/FPS)); bpy.app.handlers.frame_change_pre.append(FC)
     for f in range(a, b, st):
         p = os.path.abspath('%s/%04d.png' % (out, f))

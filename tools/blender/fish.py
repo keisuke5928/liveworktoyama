@@ -127,3 +127,20 @@ class Fish:
         y -= np.interp(.3, q, y); x = np.cumsum(np.r_[0, np.sqrt(np.maximum(1e-9, np.diff(q)**2-np.diff(y)**2))]); dx, dy = np.gradient(x), np.gradient(y); L = np.hypot(dx, dy); nx, ny = -dy/L, dx/L
         S, Y, Z = s.V.T; f = lambda a: np.interp(S, q, a); P = np.stack([f(x)-.4+Y*f(nx), f(y)+Y*f(ny), Z], 1)
         s.mesh.vertices.foreach_set('co', P.astype(np.float32).ravel()); s.mesh.update()
+
+class PhotoFish(Fish):
+    """a real fish (photofish.py) on a body: the side view is the photo, the thickness comes from the coded fish"""
+    def __init__(s, name, k, info, mats, nu=150, nv=56, fin=16):
+        s.k = k; V = []; F = []; UV = []; M = []; uv = lambda x, z: ((60+1600*x)/1840, 1-(380-1600*z)/760)
+        T, B = np.array(info['top']), np.array(info['bot']); x0 = max(T[0, 0], B[0, 0]); x1 = min(T[-1, 0], B[-1, 0]); u = x0+(x1-x0)*np.linspace(0, 1, nu)**1.25
+        t, b = np.interp(u, T[:, 0], T[:, 1]), np.interp(u, B[:, 0], B[:, 1]); w = .85*curve(k['wid'], np.clip(u, 0, 1)); w = w*np.clip((x1-u)/.16, .02, 1)**.8; a = np.linspace(0, 2*np.pi, nv, endpoint=False); e = np.clip((u-x0)/.012, 0, 1)**.5; mid = (t+b)/2; h = (t-b)/2*(.35+.65*e)
+        for i in range(nu):
+            z = mid[i]+h[i]*np.sin(a); y = np.sign(np.cos(a))*w[i]*np.abs(np.cos(a))**.86; V += [(u[i], y[j], z[j]) for j in range(nv)]; UV += [uv(u[i], mid[i]+(z[j]-mid[i])*.985) for j in range(nv)]
+        F += grid_faces(nu, nv, 0, True); M += [0]*len(F); n0 = len(V); X = np.linspace(-.02, 1.10, nu); Z = np.linspace(-.2, .2, 14)
+        for x in X:
+            for z in Z: V.append((x, 0, z)); UV.append(uv(x, z))
+        f = grid_faces(nu, 14, n0); F += f; M += [1]*len(f)                                                     # fins and tail: a flat sheet with the cut-out
+        s.V = np.array(V, float); s.mesh = bpy.data.meshes.new(name); s.mesh.from_pydata(s.V.tolist(), [], F)
+        for m in mats: s.mesh.materials.append(m)
+        s.mesh.polygons.foreach_set('material_index', M); s.mesh.polygons.foreach_set('use_smooth', [True]*len(F)); l = s.mesh.uv_layers.new(name='UVMap'); idx = np.zeros(len(s.mesh.loops), int); s.mesh.loops.foreach_get('vertex_index', idx)
+        l.data.foreach_set('uv', np.array(UV, np.float32)[idx].ravel()); s.swim(0, 0)
