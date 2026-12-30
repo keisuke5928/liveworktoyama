@@ -72,7 +72,7 @@ export function composeMap(cfg, root) {
 #gl{position:absolute;inset:0;width:1080px;height:1920px}#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,28,60,.62) 0%,rgba(6,28,60,.42) 24%,rgba(6,28,60,0) 36%)}
 #fl{position:absolute;inset:0;background:#f3f9fe;opacity:0}
 #logo{position:absolute;left:70px;top:176px;height:64px;filter:brightness(0) invert(1)}#bar{position:absolute;left:0;top:0;width:1080px;height:12px;background:#ffd84d;transform-origin:0 50%}
-.hd{position:absolute;left:90px;top:290px;width:900px;text-align:center}.tt{line-height:1.03;letter-spacing:-.02em;white-space:nowrap;${edge(20)}}.y{color:#ffd84d;font-weight:900}
+.hd{position:absolute;left:90px;top:300px;width:900px;text-align:center}.tt{line-height:1.03;letter-spacing:-.02em;white-space:nowrap;${edge(20)}}.y{color:#ffd84d;font-weight:900}
 .ez{font-family:Zen;font-size:42px;line-height:1.3;margin-top:12px;word-break:keep-all;${edge(12)}}
 .lb{position:absolute;left:0;top:0;width:0;height:0;display:flex;align-items:center;justify-content:center}.lb span{flex:none;white-space:nowrap;text-align:center;border-radius:40px;padding:10px 26px;font-size:42px;line-height:1.1;background:#0b2447;border:4px solid #fff}
 .lb i{display:block;font-family:Zen;font-style:normal;font-size:32px;line-height:1.25}.lb .big{border-radius:26px;font-size:92px;line-height:1;padding:16px 32px 14px;color:#ffd84d}.lb .big i{color:#fff;font-family:Nun,Zen;font-size:38px}
