@@ -82,6 +82,7 @@ const mp4 = path.join(OUT, `${id}.mp4`);
 if (cfg.scenes || cfg.versus || cfg.map) {
   fs.mkdirSync(OUT, { recursive: true });
   totalDur = await renderMotion(cfg, mp4);
+  if (process.env.REEL_CHECK_ONLY) { console.log(`text checked (${totalDur.toFixed(1)} s), no video made`); process.exit(0); }
 } else {
 const slides = [
   { txt: layer(1, `<div><p class="hook">${esc(cfg.hook[0])}${cfg.hook[1] ? `<span class="b">${esc(cfg.hook[1])}</span>` : ''}</p><p class="hk-ez">${esc(cfg.hook_easy || '')}</p></div>`), dur: 3.0 },
