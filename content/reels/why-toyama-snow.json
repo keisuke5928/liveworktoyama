@@ -1,0 +1,60 @@
+{
+ "id": "why-toyama-snow",
+ "guide": "driving-in-snow",
+ "emoji": "❄️",
+ "hook": ["Why does Toyama get", "so much snow?"],
+ "hook_easy": "とやまは どうして ゆきが おおい？",
+ "points": [
+  {"en": "Toyama City gets 253 cm of new snow in a year. Tokyo gets 8 cm (average, 1991-2020).", "easy": "とやましは 1ねんに 253センチ、とうきょうは 8センチ。"},
+  {"en": "Cold wind crosses the warm sea, makes snow clouds, and hits the 3,000 m Tateyama mountains.", "easy": "つめたい かぜが うみで くもに なって、たてやまに ぶつかります。"},
+  {"en": "Driving here? Summer tires on snow or ice: ¥6,000 fine for a car.", "easy": "ゆきの みちで なつの タイヤは、はんそくきん 6,000えん。"}
+ ],
+ "cta": "Snow driving tips in 5 languages",
+ "cta_lines": ["Snow driving tips", "in *5 languages*"],
+ "map": {
+  "narrator": "af_heart",
+  "end_voice": "See our snow driving guide in five languages, at Live and Work Toyama.",
+  "credit": "Maps: GSI Japan (Landsat 8), NASA, Terrain Tiles (GSI, ETOPO1) · Snow: JMA 1991–2020",
+  "shots": [
+   {"map": "wide", "cam": [[138.4, 35.9, 17, 40, 0], [138.4, 36.1, 15.5, 40, 6]], "fx": ["columns"],
+    "lines": [
+     {"voice": "Why does Toyama get so much snow?", "title": ["Why does Toyama", "get *so much snow?*"], "easy": "とやまは どうして ゆきが おおい？"},
+     {"voice": "Toyama City gets two hundred and fifty-three centimeters a year.", "title": ["*253 cm* a year"], "easy": "1ねんに ふる ゆき 253センチ"},
+     {"voice": "Tokyo? Only eight.", "title": ["Tokyo: only *8 cm*"], "easy": "とうきょうは 8センチだけ"}],
+    "labels": [{"at": [137.21, 36.7, 0], "dy": 62, "text": "253 cm", "sub": "Toyama City", "kind": "big"}, {"at": [139.75, 35.69, 0], "dy": 78, "dx": 20, "text": "8 cm", "sub": "Tokyo", "kind": "big"}]},
+   {"map": "wide", "cam": [[134.5, 40.5, 40, 58, 0], [133.5, 41.2, 43, 60, 0]], "fx": ["wind"],
+    "lines": [{"voice": "In winter, cold, dry wind blows from the continent.", "title": ["Cold, dry wind", "from the *continent*"], "easy": "たいりくから つめたい かぜが きます"}],
+    "labels": [{"at": [137.21, 36.7, 0], "dy": 70, "text": "Toyama"}, {"at": [129.5, 44.6, 0], "text": "Cold air", "sub": "つめたい くうき", "kind": "pin"}]},
+   {"map": "wide", "cam": [[133.5, 41.2, 43, 60, 0], [136.0, 38.4, 25, 54, 8]], "fx": ["wind", "clouds"],
+    "lines": [
+     {"voice": "Over the warm sea, it picks up water,", "title": ["The warm sea", "gives it *water*"], "easy": "あたたかい うみで みずを もらいます"},
+     {"voice": "and makes snow clouds.", "title": ["It makes", "*snow clouds*"], "easy": "ゆきの くもが できます"}],
+    "labels": [{"at": [137.21, 36.7, 0], "dy": 66, "text": "Toyama"}]},
+   {"map": "near", "cam": [[137.42, 36.66, 13, 36, 150], [137.47, 36.6, 11, 27, 140]], "fx": ["clouds"], "snow": [0, 0],
+    "lines": [
+     {"voice": "Then they hit a wall:", "title": ["Then they hit", "a *wall*"], "easy": "そして かべに ぶつかります"},
+     {"voice": "the Tateyama mountains, three thousand meters high.", "title": ["Tateyama mountains", "*3,000 m*"], "easy": "たてやま れんぽう 3,000メートル"}],
+    "labels": [{"at": [137.6197, 36.5758, 3000], "dy": 85, "line": 1, "text": "Tateyama", "sub": "たてやま", "kind": "yl"}, {"at": [137.2137, 36.7012, 0], "dy": -30, "dx": -50, "text": "Toyama City"}]},
+   {"map": "cut", "cam": [[33, 1150, 19.5], [33, 1150, 18.8]], "fx": ["towers"], "hold": 1.0,
+    "lines": [
+     {"voice": "Cut Toyama from the side.", "title": ["Toyama, cut", "from the side"], "easy": "よこから みると"},
+     {"voice": "From the sea floor to the peaks: four thousand meters.", "title": ["Sea floor to peaks:", "*4,000 m*"], "easy": "うみの そこから やままで 4,000メートル"},
+     {"voice": "That is twelve Tokyo Towers.", "title": ["= *12* Tokyo Towers"], "easy": "とうきょうタワー 12こぶん"}],
+    "labels": [{"at": [60, 3000], "dy": -24, "dx": -50, "text": "Tateyama"}, {"at": [33, 0], "dy": 60, "text": "Toyama plain", "kind": "sm"}, {"at": [14, -1000], "dy": 60, "text": "Toyama Bay", "kind": "sm"}, {"at": [26, 1500], "line": 1, "text": "4,000 m", "kind": "big"}, {"at": [54, -1500], "text": "Height ×12", "kind": "sm"}]},
+   {"map": "cut", "cam": [[33, 1350, 18.8], [35, 1450, 18.0]], "fx": ["rise"], "snow": [0, 0.95],
+    "lines": [
+     {"voice": "The clouds hit the mountains and climb,", "title": ["The clouds", "*climb*"], "easy": "くもが やまを のぼります"},
+     {"voice": "and drop their snow on Toyama.", "title": ["and drop snow", "on *Toyama*"], "easy": "そして とやまに ゆきが ふります"}],
+    "labels": [{"at": [60, 3000], "dy": -24, "dx": -60, "text": "Tateyama"}, {"at": [33, 0], "dy": 60, "text": "Toyama plain", "kind": "sm"}, {"at": [54, -1300], "text": "Height ×12", "kind": "sm"}]},
+   {"map": "wide", "cam": [[137.2, 37.0, 21, 50, 6], [138.0, 36.6, 18, 46, 0]], "fx": ["clouds", "dry"],
+    "lines": [{"voice": "The snow clouds can't cross the mountains, so Tokyo is often sunny.", "title": ["Tokyo's side:", "often *sunny*"], "easy": "とうきょうの ほうは はれの ひが おおい"}],
+    "labels": [{"at": [137.21, 36.7, 0], "dy": -40, "dx": -60, "text": "Toyama: snow", "sub": "ゆき"}, {"at": [139.75, 35.69, 0], "dy": 60, "dx": -10, "text": "Tokyo: sun", "sub": "はれ", "kind": "yl"}]},
+   {"map": "near", "cam": [[137.34, 36.62, 10, 34, 160], [137.38, 36.58, 8.2, 28, 148]], "fx": ["fall"], "snow": [0.95, 0.95],
+    "lines": [
+     {"voice": "So if you drive in Toyama, change to winter tires.", "title": ["Driving here? Use", "*winter tires*"], "easy": "くるまは ふゆの タイヤに"},
+     {"voice": "Summer tires on snow: a six thousand yen fine.", "title": ["Summer tires on snow:", "*¥6,000* fine"], "easy": "なつの タイヤは はんそくきん 6,000えん"}],
+    "labels": [{"at": [137.2137, 36.7012, 0], "dy": -20, "dx": -40, "text": "Toyama City"}]}
+  ]
+ },
+ "sources": ["https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=55&block_no=47607", "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47662", "https://www.data.jma.go.jp/cpd/j_climate/tohoku/winter.html", "https://www.pref.toyama.jp/1021/kensei/kenseiunei/kensei/gaiyou/profile/tokusyoku1.html", "content/guides/driving-in-snow"]
+}

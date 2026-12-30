@@ -7,6 +7,7 @@
 // When the JSON has "scenes" (dates, money, steps), the reel is motion graphics made by tools/motion_reel.mjs:
 // no pictures, no cost.
 // When it has "versus", two 3D characters compare prices (tools/versus_reel.mjs, no cost).
+// When it has "map", a camera flies over the real terrain of Toyama (tools/map_reel.mjs, no cost). "id" = the file name, guide = where it leads.
 // Weekly news (owner 2026-12-29, every Sunday): content/reels/weekly/<YYYY-MM-DD>.json has "week", "open_photo" and 3 "items"
 // [{news (article id), title, easy, en, photo, fx}]. Real photos of Toyama, no cost. Output: _reels/week-<date>.mp4 and .txt.
 // The text says the pictures are AI-made on every card.
@@ -33,7 +34,7 @@ if (cfg.week) {
   });
 }
 const slug = cfg.guide;
-const id = cfg.week ? slug : `guide-${slug}`;
+const id = cfg.week ? slug : `guide-${cfg.id || slug}`;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const b64 = (f, t) => `data:${t};base64,${fs.readFileSync(f).toString('base64')}`;
 const logoDark = b64(path.join(ROOT, 'static/img/brand/wordmark-dark.png'), 'image/png');
@@ -78,7 +79,7 @@ const ptSize = (t) => t.length > 110 ? 56 : 68;
 const url = `${SITE}/en${cfg.link || `/guides/${slug}/`}`;
 let totalDur;
 const mp4 = path.join(OUT, `${id}.mp4`);
-if (cfg.scenes || cfg.versus) {
+if (cfg.scenes || cfg.versus || cfg.map) {
   fs.mkdirSync(OUT, { recursive: true });
   totalDur = await renderMotion(cfg, mp4);
 } else {
@@ -114,7 +115,8 @@ const caption = [
   '➕ Follow @liveworktoyama for tips on life and work in Toyama.', '',
   title('vi') ? `🇻🇳 ${title('vi')}` : '', title('id') ? `🇮🇩 ${title('id')}` : '', title('easy') ? `🇯🇵 ${title('easy')}` : '', '',
   cfg.ai ? '🎞️ The pictures are AI-generated (made with fal.ai). The tips come from our guide.' : '',
-  cfg.versus?.shots.some((x) => x.voice) ? '🔊 The voices are AI-generated. AIの こえです。' : '',
+  cfg.map || cfg.versus?.shots.some((x) => x.voice) ? '🔊 The voices are AI-generated. AIの こえです。' : '',
+  cfg.map ? `🗺️ ${cfg.map.credit}` : '',
   'Private information site, not a public office.', '',
   '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama',
 ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');
