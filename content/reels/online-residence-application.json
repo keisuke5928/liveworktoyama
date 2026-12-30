@@ -1,0 +1,32 @@
+{
+ "guide": "online-residence-application",
+ "emoji": "🏢💻",
+ "hook": ["Renewing your status of residence:", "office or online?"],
+ "hook_easy": "まどぐち と オンライン、どっちが やすい？",
+ "points": [
+  {"en": "1 year: ¥33,000 at the office, ¥27,330 online. 5 years: ¥75,000 or ¥65,550. Online prices include the payment fee.", "easy": "オンラインの ほうが やすいです。"},
+  {"en": "3 months or less: the office is ¥330 cheaper. Immigration decides the period, and you pay after the review.", "easy": "3かげつ までは まどぐちが 330えん やすいです。"},
+  {"en": "To apply online you need a My Number Card with its PINs, a computer and a smartphone. On the last day of your stay, go to the office.", "easy": "オンラインは マイナンバーカード、パソコン、スマホが いります。"}
+ ],
+ "cta": "Fee table and steps in 5 languages",
+ "cta_lines": ["Fee table & steps", "in *5 languages*"],
+ "versus": {
+  "note": 1000,
+  "fees": "online-fee",
+  "end_win": 1,
+  "sides": [{"model": "office", "name": "Office", "ja": "窓口"}, {"model": "laptop", "name": "Online", "ja": "オンライン"}],
+  "shots": [
+   {"type": "round", "title": ["Visa renewal:", "^office^ or ~online~?"], "easy": "どっちが やすい？", "amounts": [33000, 27330], "sec": 3.125},
+   {"type": "say", "side": 0, "text": ["Just come to", "my window!"], "easy": "わたしの まどぐちに きて！"},
+   {"type": "result", "win": 1, "diff": 5670, "title": ["1 year: online is", "*¥5,670* cheaper"], "easy": "1ねん：オンラインが やすい", "sec": 3.125},
+   {"type": "say", "side": 1, "text": ["And if you get", "*5 years*?"], "easy": "5ねんを もらったら？"},
+   {"type": "round", "title": ["5 years"], "easy": "5ねんの とき", "amounts": [75000, 65550], "sec": 4.375},
+   {"type": "result", "win": 1, "diff": 9450, "title": ["Online is", "*¥9,450* cheaper"], "easy": "もっと やすい！"},
+   {"type": "say", "side": 0, "sky": "dusk", "text": ["But what if you get", "only *3 months*?"], "easy": "3かげつ だけ だったら？"},
+   {"type": "round", "sky": "dusk", "title": ["3 months or less"], "easy": "3かげつ まで", "amounts": [10000, 10330], "sec": 3.75},
+   {"type": "result", "sky": "dusk", "win": 0, "diff": 330, "title": ["Office wins", "by *¥330*!"], "easy": "ぎゃくてん！ まどぐちが やすい"},
+   {"type": "list", "side": 1, "title": ["To use me, you need:"], "items": [{"en": "My Number Card + PINs", "easy": "マイナンバーカードと あんしょうばんごう"}, {"en": "A computer", "easy": "パソコン"}, {"en": "A smartphone", "easy": "スマートフォン"}], "sec": 5},
+   {"type": "list", "side": 0, "title": ["Come to me if:"], "items": [{"en": "Today is your last day", "easy": "きょうが ざいりゅうきかんの さいごの日"}, {"en": "You have no My Number Card", "easy": "マイナンバーカードが ない"}], "sec": 4.375}
+  ]
+ }
+}

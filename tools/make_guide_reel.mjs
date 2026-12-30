@@ -6,6 +6,7 @@
 // Output (not committed): _reels/guide-<slug>.mp4 and _reels/guide-<slug>.txt (caption).
 // When the JSON has "scenes" (dates, money, steps), the reel is motion graphics made by tools/motion_reel.mjs:
 // no pictures, no cost.
+// When it has "versus", two 3D characters compare prices (tools/versus_reel.mjs, no cost).
 // Weekly news (owner 2026-12-29, every Sunday): content/reels/weekly/<YYYY-MM-DD>.json has "week", "open_photo" and 3 "items"
 // [{news (article id), title, easy, en, photo, fx}]. Real photos of Toyama, no cost. Output: _reels/week-<date>.mp4 and .txt.
 // The text says the pictures are AI-made on every card.
@@ -77,7 +78,7 @@ const ptSize = (t) => t.length > 110 ? 56 : 68;
 const url = `${SITE}/en${cfg.link || `/guides/${slug}/`}`;
 let totalDur;
 const mp4 = path.join(OUT, `${id}.mp4`);
-if (cfg.scenes) {
+if (cfg.scenes || cfg.versus) {
   fs.mkdirSync(OUT, { recursive: true });
   totalDur = await renderMotion(cfg, mp4);
 } else {

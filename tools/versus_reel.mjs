@@ -1,0 +1,116 @@
+// "Versus" reels (owner 2026-12-30: "a video like this, but useful for foreign residents"): two 3D characters compare what
+// something costs. Notes land on their heads, they talk in speech bubbles, and the winner changes. three.js + HyperFrames, $0.
+// Used by tools/make_guide_reel.mjs when content/reels/<slug>.json has "versus":
+//   sides  [{model:"office"|"laptop", name, ja}]   left (orange) and right (blue). New models go in tools/versus_scene.js.
+//   note   1000                                    yen per note
+//   fees   "online-fee"                            every pair of amounts must be in the table of tools/onlinefee.py
+//   shots  {type:"say", side, text:[..], easy}                     one of them talks
+//          {type:"round", title:[..], easy, amounts:[a, b], sky}   the notes land and the prices count
+//          {type:"result", win:0|1, title:[..], easy}              the winner jumps; the difference is checked if "diff" is given
+//          {type:"list", side, title:[..], items:[{en, easy}]}     up to 3 things to remember
+//          every shot: sec (seconds), sky:"dusk"
+// title lines: *word* yellow, ^word^ orange (left), ~word~ blue (right). Text stays in the Instagram safe area.
+import { execFileSync } from 'node:child_process';
+import path from 'node:path';
+
+const B = 0.625, WIDE = 900;
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const plain = (s) => String(s).replace(/[*^~]/g, '');
+const rich = (s) => esc(s).replace(/\*([^*]+)\*/g, '<b class="y">$1</b>').replace(/\^([^^]+)\^/g, '<b class="o">$1</b>').replace(/~([^~]+)~/g, '<b class="c">$1</b>');
+const r3 = (x) => Math.round(x * 1000) / 1000;
+const yen = (n) => `¥${n.toLocaleString('en-US')}`;
+const SEC = { say: 2.5, round: 4.375, result: 2.5, list: 4.375 };
+const beats = (s) => Math.max(2, Math.round(s / B)) * B;
+
+export function composeVersus(cfg, root) {
+  const v = cfg.versus, note = v.note || 1000, shots = [], moves = [], sfx = [], clicks = [];
+  const fees = v.fees ? JSON.parse(execFileSync('python3', ['-c', 'import sys,json;sys.path.insert(0,"tools");import onlinefee;print(json.dumps(onlinefee.FEES))'], { cwd: root })) : null;
+  let t = 0, body = '', js = '', now = [0, 0], trk = 1;
+  const clip = (id, at, d, inner) => { body += `<section class="clip sc" id="${id}" data-start="${r3(at)}" data-duration="${r3(d)}" data-track-index="${trk++}">${inner}</section>\n`; };
+  const pop = (sel, at, y = 50) => { js += `tl.fromTo(${JSON.stringify(sel)},{y:${y},opacity:0,scale:.9},{y:0,opacity:1,scale:1,duration:.32,ease:"back.out(1.7)"},${r3(at)});`; };
+  const head = (id, lines, easy, max = 112) => {
+    const big = Math.min(max, Math.floor(WIDE / (Math.max(...lines.map((l) => plain(l).length)) * 0.56)));
+    return `<div class="hd" id="${id}"><p class="tt" style="font-size:${big}px">${lines.map(rich).join('<br>')}</p>${easy ? `<p class="ez">${esc(easy)}</p>` : ''}</div>`;
+  };
+  const labels = (id, badge) => v.sides.map((s, n) => `<div class="fw" id="${id}w${n}" style="left:${n ? 775 : 305}px"><div class="ft" >${badge ? `<span class="bd ${badge.win === n ? 'w' : ''}">${badge.win === n ? 'CHEAPER' : 'MORE'}</span>` : ''}<span class="nm ${n ? 'c' : 'o'}">${esc(s.name)} <i>${esc(s.ja)}</i></span><span class="pr" id="${id}p${n}"></span></div></div>`).join('');
+  v.shots.forEach((s, k) => {
+    const id = `s${k}`, d = beats(s.sec || SEC[s.type]);
+    const o = { t, d, sky: s.sky || '', cam: 'near' };
+    if (k) sfx.push(['whoosh', t, 0.25]);
+    if (s.type === 'say') {
+      Object.assign(o, { cam: `s${s.side}`, talk: s.side });
+      clip(id, t, d, `<div class="bub ${s.side ? 'r' : 'l'}" id="${id}b"><p>${s.text.map(rich).join('<br>')}</p><p class="be">${esc(s.easy)}</p><i></i></div>`);
+      pop(`#${id}b`, t + 0.12); sfx.push(['pop', t + 0.12, 0.6]);
+    } else if (s.type === 'round') {
+      if (fees && !fees.some(([a, b]) => a === s.amounts[0] && b === s.amounts[1])) throw new Error(`${s.amounts} is not in the fee table`);
+      const drop = s.amounts.some((a, n) => a < now[n]), t0 = k ? t + 0.75 : t + 0.05, len = k ? 1.05 : 0.8;
+      o.cam = Math.max(...s.amounts) > 45 * note ? 'tall' : 'near'; o.labels = 1;
+      clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id)}`);
+      const f = [];
+      s.amounts.forEach((a, n) => {
+        const at = k ? r3(t0 + n * (len + 0.3)) : r3(n * 0.35 - 1.6 + n * 1.45);  // first frame (the thumbnail): the left pile is already there
+        moves.push({ t: at, side: n, from: now[n], to: a, dur: len });
+        f.push([at, now[n], a]);
+        const c = Math.min(14, Math.abs(Math.floor(a / note) - Math.floor(now[n] / note)));
+        if (at < 0) return; if (a > now[n]) for (let i = 0; i < c; i++) clicks.push([at + 0.12 + (i / c) * len, 0.16]); else sfx.push(['whoosh', at, 0.5]);
+        sfx.push(['pop', at + len + 0.2, 0.5]);
+        js += `tl.fromTo("#${id}p${n}",{scale:1},{scale:1.16,duration:.13,yoyo:true,repeat:1,ease:"power2.out"},${r3(at + len + 0.18)});`;
+      });
+      js += `ticks.push(x=>{${JSON.stringify(f)}.forEach(([a,p,q],n)=>{const u=Math.min(1,Math.max(0,(x-a-.1)/${len}));const e=document.getElementById("${id}p"+n);e.textContent="¥"+(u===1?q:Math.round((p+(q-p)*u)/${note})*${note}).toLocaleString("en-US")})});`;
+      if (k) pop(`#${id}h`, t + 0.1);
+      now = [...s.amounts]; void drop;
+    } else if (s.type === 'result') {
+      const diff = Math.abs(now[0] - now[1]);
+      if ((now[0] < now[1] ? 0 : 1) !== s.win) throw new Error('the winner is not the cheaper one');
+      if (s.diff !== diff) throw new Error(`the difference is ${diff}, the JSON says ${s.diff}`);
+      Object.assign(o, { win: s.win, labels: 1, cam: Math.max(...now) > 45 * note ? 'tall' : 'near' });
+      clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id, { win: s.win })}`);
+      js += `ticks.push(()=>{${JSON.stringify(now.map(yen))}.forEach((x,n)=>{document.getElementById("${id}p"+n).textContent=x})});`;
+      pop(`#${id}h`, t + 0.08, 20); pop(`#${id} .bd`, t + 0.3, 20); sfx.push(['chime', t + 0.12, 0.5]);
+    } else if (s.type === 'list') {
+      Object.assign(o, { cam: `s${s.side}`, talk: s.side });
+      clip(id, t, d, `<div class="bub ${s.side ? 'r' : 'l'} li" id="${id}b"><p>${s.title.map(rich).join('<br>')}</p>${s.items.map((x, i) => `<div class="it" id="${id}i${i}"><u>${i + 1}</u><span>${esc(x.en)}<em>${esc(x.easy)}</em></span></div>`).join('')}<i></i></div>`);
+      pop(`#${id}b`, t + 0.1);
+      s.items.forEach((_, i) => { js += `tl.fromTo("#${id}i${i}",{x:-40,opacity:0},{x:0,opacity:1,duration:.3,ease:"power3.out"},${r3(t + 0.5 + i * B)});`; sfx.push(['pop', t + 0.5 + i * B, 0.55]); });
+    } else throw new Error(`unknown versus shot ${s.type}`);
+    if (s.type === 'say' || s.type === 'list') js += `tl.to("#${id}b",{opacity:0,y:-20,duration:.14},${r3(t + d - 0.16)});`;
+    shots.push(o); t = r3(t + d);
+  });
+  const E = beats(3.75);
+  shots.push({ t, d: E, sky: '', cam: 'near', win: v.end_win, labels: 0 });
+  sfx.push(['whoosh', t, 0.3], ['pop', t + B, 0.5]);
+  clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p></div>`);
+  pop('#endh', t + 0.1); pop('#ende', t + 0.5);
+  t = r3(t + E);
+  const dusk = shots.filter((s) => s.sky === 'dusk');
+  dusk.forEach((s) => { js += `tl.set("#dusk",{opacity:1},${s.t}).set("#dusk",{opacity:0},${r3(s.t + s.d)});`; });
+  const edge = (w) => `-webkit-text-stroke:${w}px #0b2447;paint-order:stroke fill`;
+  const css = `@font-face{font-family:Nun;src:url(assets/nun.woff2);font-weight:900}@font-face{font-family:Zen;src:url(assets/zen.woff2);font-weight:900}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#3f8fd6}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Nun,Zen,sans-serif;font-weight:900;color:#fff}
+.sky{position:absolute;inset:0;background:linear-gradient(180deg,#2f7ecb 0%,#7dbdec 34%,#d3e9f8 52%)}#dusk{opacity:0;background:linear-gradient(180deg,#6f4a86 0%,#e9815c 30%,#ffd0a0 52%)}
+#gl{position:absolute;inset:0;width:1080px;height:1920px}
+#logo{position:absolute;left:70px;top:176px;height:64px;filter:brightness(0) invert(1)}#bar{position:absolute;left:0;top:0;width:1080px;height:12px;background:#ffd84d;transform-origin:0 50%}
+.hd{position:absolute;left:90px;top:304px;width:900px;text-align:center}.tt{line-height:1.03;letter-spacing:-.02em;white-space:nowrap;${edge(20)}}.tt b{font-weight:900}
+.ez{font-family:Zen;font-size:44px;line-height:1.3;margin-top:12px;word-break:keep-all;${edge(12)}}
+.y{color:#ffd84d}.o{color:#ffad5c}.c{color:#7be0ff}
+.fw{position:absolute;top:1046px;width:0}.ft{position:absolute;left:-220px;bottom:-164px;width:440px;display:flex;flex-direction:column;align-items:center;white-space:nowrap}
+.nm{font-size:46px;line-height:1.1;${edge(12)}}.nm i{font-family:Zen;font-style:normal;font-size:36px}.pr{font-size:88px;line-height:1.05;letter-spacing:-2px;font-variant-numeric:tabular-nums;${edge(18)}}
+.bd{font-size:38px;line-height:1;padding:12px 26px;border-radius:40px;background:#fff;color:#0b2447;border:5px solid #0b2447;margin-bottom:8px}.bd.w{background:#ffd84d}
+.bub{position:absolute;left:80px;width:920px;top:296px;background:#fffdf7;color:#0b2447;border:8px solid #ffad5c;border-radius:44px;padding:36px 40px 34px;text-align:center;font-size:76px;line-height:1.08;letter-spacing:-1px}.bub.r{border-color:#4fc6ea}
+.bub>i{position:absolute;left:430px;bottom:-46px;width:0;height:0;border:26px solid transparent;border-top:46px solid #ffad5c;border-bottom:0}.bub.r>i{border-top-color:#4fc6ea}
+.be{font-family:Zen;font-size:42px;line-height:1.35;color:#036644;margin-top:14px;letter-spacing:0;word-break:keep-all}.bub .o{color:#b04a00}.bub .c{color:#00658a}.bub .y{color:#b3261e}
+.li{font-size:64px;padding:30px 40px 26px}.it{display:flex;align-items:center;gap:24px;text-align:left;font-size:50px;line-height:1.08;margin-top:18px;letter-spacing:-.5px}.it u{flex:none;width:64px;height:64px;border-radius:50%;background:#00255f;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;font-size:38px}.it em{display:block;font-family:Zen;font-style:normal;font-size:34px;line-height:1.3;color:#036644;letter-spacing:0;word-break:keep-all}
+.ecard{position:absolute;left:140px;width:800px;top:1000px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}`;
+  const LEAD = { pop: 0.11, whoosh: 0.065, chime: 0.41 };
+  const sounds = sfx.map(([f, x, a], i) => `<audio id="fx${i}" src="assets/${f}.mp3" data-start="${r3(Math.max(0, x + 0.033 - LEAD[f]))}" data-duration="${{ pop: 0.6, whoosh: 0.5, chime: 1.6 }[f]}" data-track-index="${191 + (i % 4)}" data-volume="${a}"></audio>`).join('');
+  const html = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>reel</title><script src="assets/gsap.min.js"></script><style>${css}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="${t}">
+<div class="sky"></div><div class="sky" id="dusk"></div><canvas id="gl" width="1080" height="1920" aria-hidden="true"></canvas><div id="bar"></div><img id="logo" src="assets/wordmark-dark.png" alt="">
+${body}<audio id="au" src="assets/music.wav" data-start="0" data-duration="${t}" data-track-index="190" data-volume="1"></audio>${sounds}</div>
+<script>window.LWT_DATA=${JSON.stringify({ shots, moves, note, dur: t, sides: v.sides })};window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true}),ticks=[];
+tl.fromTo("#bar",{scaleX:0},{scaleX:1,duration:${r3(t - 0.02)},ease:"none"},0);
+${js}
+const upd=()=>ticks.forEach(f=>f(tl.time()));tl.eventCallback("onUpdate",upd);tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);upd();</script><script src="assets/three.min.js"></script><script src="assets/scene.js"></script></body></html>`;
+  return { html, body: `${body} CHEAPERMORE`, dur: t, clicks, scene: path.join(root, 'tools/versus_scene.js') };
+}

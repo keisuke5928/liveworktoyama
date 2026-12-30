@@ -16,6 +16,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
+import onlinefee
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
 _postal_file = ROOT / "content" / "jobs_auto" / "postal_toyama.json"
@@ -693,6 +695,22 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: guide must match the file name")
         if not slug or not (ROOT / "content" / "guides" / slug).is_dir():
             problems.append(f"reels/{f.name}: guide folder content/guides/{slug} is missing")
+        if cfg.get("versus"):  # 3D comparison (tools/versus_reel.mjs): no AI pictures, prices from the guide's own table
+            v = cfg["versus"]
+            if cfg.get("ai") or cfg.get("images") or cfg.get("scenes"):
+                problems.append(f"reels/{f.name}: a versus reel must not have ai, images or scenes")
+            for key in ("hook_easy", "cta", "points"):
+                if not cfg.get(key):
+                    problems.append(f"reels/{f.name}: missing '{key}'")
+            now = None
+            for s in v.get("shots") or []:
+                if s.get("type") == "round":
+                    now = s["amounts"]
+                    if v.get("fees") == "online-fee" and tuple(now) not in onlinefee.FEES:
+                        problems.append(f"reels/{f.name}: {now} is not in tools/onlinefee.py")
+                elif s.get("type") == "result" and (not now or s.get("diff") != abs(now[0] - now[1]) or now[s["win"]] != min(now)):
+                    problems.append(f"reels/{f.name}: result does not match {now}")
+            continue
         if cfg.get("scenes"):  # motion graphics (tools/motion_reel.mjs): no AI footage
             if cfg.get("ai") or cfg.get("video"):
                 problems.append(f"reels/{f.name}: a reel with scenes must not have ai or video")
