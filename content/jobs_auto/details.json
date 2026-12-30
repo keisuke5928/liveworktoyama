@@ -395,7 +395,7 @@
 ],
 "age": "〜40歳",
 "holidays": 120,
-"weekly2": "その他",
+"weekly2": "毎週",
 "overtime": 10,
 "bonus": 3.5,
 "raise": true,
@@ -414,7 +414,7 @@
 ],
 "age": "18歳〜35歳",
 "holidays": 120,
-"weekly2": "その他",
+"weekly2": "毎週",
 "overtime": 10,
 "bonus": 3.37,
 "raise": true,
@@ -433,7 +433,7 @@
 ],
 "age": "18歳〜35歳",
 "holidays": 120,
-"weekly2": "その他",
+"weekly2": "毎週",
 "overtime": 10,
 "bonus": 3.37,
 "raise": true,
@@ -3456,7 +3456,7 @@
 "jlpt": "",
 "employees": 13,
 "founded": "1990",
-"website": ""
+"website": "https://sanzekikai.com/"
 },
 "jg-16010-23691361": {
 "quals": [],
@@ -3473,7 +3473,7 @@
 "jlpt": "",
 "employees": 13,
 "founded": "1990",
-"website": ""
+"website": "https://sanzekikai.com/"
 },
 "jg-16010-23693261": {
 "quals": [],
@@ -3490,7 +3490,7 @@
 "jlpt": "",
 "employees": 13,
 "founded": "1990",
-"website": ""
+"website": "https://sanzekikai.com/"
 },
 "jg-16020-12914461": {
 "quals": [],
@@ -3643,23 +3643,6 @@
 "employees": 174,
 "founded": "1975",
 "website": "http://www.nbs-net.jp"
-},
-"jg-13170-43789661": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "N4",
-"employees": 32320,
-"founded": "1962",
-"website": "https://crewrecruiting.skylark.co.jp/"
 },
 "jg-16010-23542961": {
 "quals": [
@@ -6469,7 +6452,7 @@
 ],
 "age": "〜59歳",
 "holidays": 120,
-"weekly2": "毎週",
+"weekly2": "その他",
 "overtime": 1,
 "bonus": 4.1,
 "raise": true,
@@ -6488,7 +6471,7 @@
 ],
 "age": "〜59歳",
 "holidays": 120,
-"weekly2": "毎週",
+"weekly2": "その他",
 "overtime": 1,
 "bonus": 4.1,
 "raise": true,
@@ -6505,7 +6488,7 @@
 "quals": [],
 "age": "〜59歳",
 "holidays": 120,
-"weekly2": "毎週",
+"weekly2": "その他",
 "overtime": 1,
 "bonus": 4.1,
 "raise": true,
@@ -6522,7 +6505,7 @@
 "quals": [],
 "age": "〜59歳",
 "holidays": 120,
-"weekly2": "毎週",
+"weekly2": "その他",
 "overtime": 1,
 "bonus": 4.1,
 "raise": true,
@@ -6542,7 +6525,7 @@
 ],
 "age": "〜59歳",
 "holidays": 120,
-"weekly2": "毎週",
+"weekly2": "その他",
 "overtime": 2,
 "bonus": 4.1,
 "raise": true,
@@ -6559,7 +6542,7 @@
 "quals": [],
 "age": "〜59歳",
 "holidays": 120,
-"weekly2": "毎週",
+"weekly2": "その他",
 "overtime": 1,
 "bonus": 4.1,
 "raise": true,
@@ -6571,27 +6554,6 @@
 "employees": 113,
 "founded": "2003",
 "website": "https://asunaronosato.jp"
-},
-"jg-16010-22812761": {
-"quals": [
-"care_worker",
-"care_training",
-"nurse"
-],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "",
-"employees": 19,
-"founded": "2002",
-"website": "https://www.uscare.jp/"
 },
 "jg-16010-22837761": {
 "quals": [],
@@ -8794,26 +8756,6 @@
 "founded": "1981",
 "website": "http://www.koufuukai.jp"
 },
-"jg-16010-24818761": {
-"quals": [
-"license_car",
-"childcare"
-],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": 1.9,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 299,
-"founded": "1981",
-"website": "http://www.koufuukai.jp"
-},
 "jg-16010-24819861": {
 "quals": [],
 "age": "",
@@ -9303,7 +9245,7 @@
 ],
 "age": "〜59歳",
 "holidays": 120,
-"weekly2": "毎週",
+"weekly2": "その他",
 "overtime": 1,
 "bonus": 4.1,
 "raise": true,
@@ -10178,25 +10120,6 @@
 "founded": "1966",
 "website": "http://www.konokawa-group.com/"
 },
-"jg-16040-05161261": {
-"quals": [
-"nurse"
-],
-"age": "〜59歳",
-"holidays": 110,
-"weekly2": "毎週",
-"overtime": 2,
-"bonus": null,
-"raise": false,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 75,
-"founded": "1987",
-"website": "http://bando-hp.jp"
-},
 "jg-16040-05170561": {
 "quals": [
 "pc"
@@ -10724,26 +10647,6 @@
 "founded": "1977",
 "website": "http://www.hanao.co.jp/"
 },
-"jg-16050-05517161": {
-"quals": [
-"license_car",
-"pc"
-],
-"age": "〜40歳",
-"holidays": 120,
-"weekly2": "週休二日制(土日休)",
-"overtime": 2,
-"bonus": 3.0,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 64,
-"founded": "1959",
-"website": "http://www.kachiboshi.net"
-},
 "jg-16070-03261961": {
 "quals": [
 "license_car"
@@ -10885,23 +10788,6 @@
 "website": "https://crewrecruiting.skylark.co.jp/"
 },
 "jg-13170-47096561": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "N4",
-"employees": 32320,
-"founded": "1962",
-"website": "https://crewrecruiting.skylark.co.jp/"
-},
-"jg-13170-47185461": {
 "quals": [],
 "age": "",
 "holidays": null,
@@ -11485,27 +11371,6 @@
 "founded": "1994",
 "website": "https://www.idom-inc.com/"
 },
-"jg-16010-25412361": {
-"quals": [
-"care_worker",
-"care_training",
-"nurse"
-],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "",
-"employees": 19,
-"founded": "2002",
-"website": "https://www.uscare.jp/"
-},
 "jg-16010-25414261": {
 "quals": [
 "license_car",
@@ -11525,29 +11390,6 @@
 "employees": 180,
 "founded": "1994",
 "website": "https://www.takamatsu-p.co.jp/"
-},
-"jg-16010-25415561": {
-"quals": [
-"license_car",
-"care_worker",
-"care_training",
-"nurse",
-"pc"
-],
-"age": "〜64歳",
-"holidays": 108,
-"weekly2": "毎週",
-"overtime": 6,
-"bonus": 3.45,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 19,
-"founded": "2002",
-"website": "https://www.uscare.jp/"
 },
 "jg-16010-25421661": {
 "quals": [
@@ -12039,7 +11881,7 @@
 "foreign_text": false,
 "jlpt": "",
 "employees": 8147,
-"founded": "2000",
+"founded": "1994",
 "website": "http://www.axa.co.jp/"
 },
 "jg-16050-05598761": {
@@ -12249,25 +12091,6 @@
 "founded": "1968",
 "website": "http://www.baron-jp.com"
 },
-"jg-16010-25338861": {
-"quals": [
-"license_car"
-],
-"age": "〜59歳",
-"holidays": 123,
-"weekly2": "毎週",
-"overtime": 1,
-"bonus": 3.5,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 322,
-"founded": "1988",
-"website": "https://izumikai.mutsumi-gr.jp/"
-},
 "jg-16010-25353761": {
 "quals": [],
 "age": "〜59歳",
@@ -12284,29 +12107,6 @@
 "employees": 408,
 "founded": "1962",
 "website": "http://www.toyama-hcoop.com/"
-},
-"jg-16010-25363961": {
-"quals": [
-"license_car",
-"care_worker",
-"care_training",
-"nurse",
-"pc"
-],
-"age": "〜64歳",
-"holidays": 108,
-"weekly2": "毎週",
-"overtime": 6,
-"bonus": 3.45,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 19,
-"founded": "2002",
-"website": "https://www.uscare.jp/"
 },
 "jg-16020-13617761": {
 "quals": [
@@ -21946,23 +21746,6 @@
 "founded": "2012",
 "website": "https://eustylelab.co.jp/"
 },
-"jg-13170-47266961": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "N4",
-"employees": 32320,
-"founded": "1962",
-"website": "https://crewrecruiting.skylark.co.jp/"
-},
 "jg-13170-47379961": {
 "quals": [],
 "age": "",
@@ -22899,23 +22682,6 @@
 "founded": "2009",
 "website": "http://www.chimney.co.jp/"
 },
-"jg-13170-47981561": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "N4",
-"employees": 32320,
-"founded": "1962",
-"website": "https://crewrecruiting.skylark.co.jp/"
-},
 "jg-16010-25649161": {
 "quals": [],
 "age": "〜59歳",
@@ -23458,23 +23224,6 @@
 "founded": "1965",
 "website": "https://www.ishikuro.co.jp"
 },
-"jg-13170-48466761": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "N4",
-"employees": 32320,
-"founded": "1962",
-"website": "https://crewrecruiting.skylark.co.jp/"
-},
 "jg-13170-48844861": {
 "quals": [],
 "age": "",
@@ -23830,23 +23579,6 @@
 "employees": 4723,
 "founded": "1999",
 "website": "http://www.care-partner.com/"
-},
-"jg-13170-48362061": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "N4",
-"employees": 32320,
-"founded": "1962",
-"website": "https://crewrecruiting.skylark.co.jp/"
 },
 "jg-16010-25740561": {
 "quals": [
@@ -25256,23 +24988,6 @@
 "employees": 60,
 "founded": "2008",
 "website": "http://www.haruhi-shokai.com"
-},
-"jg-21030-14297861": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": true,
-"foreign_text": false,
-"jlpt": "",
-"employees": 4000,
-"founded": "1985",
-"website": "https://chubufoods.co.jp"
 },
 "jg-20060-08072761": {
 "quals": [
@@ -27118,23 +26833,6 @@
 "founded": "1969",
 "website": "https://www.aderans.co.jp/corporate/"
 },
-"jg-13170-50134361": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "N4",
-"employees": 32320,
-"founded": "1962",
-"website": "https://crewrecruiting.skylark.co.jp/"
-},
 "jg-13170-50194261": {
 "quals": [],
 "age": "",
@@ -27153,40 +26851,6 @@
 "website": "https://crewrecruiting.skylark.co.jp/"
 },
 "jg-13170-50514261": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "N4",
-"employees": 32320,
-"founded": "1962",
-"website": "https://crewrecruiting.skylark.co.jp/"
-},
-"jg-13170-50550861": {
-"quals": [],
-"age": "",
-"holidays": null,
-"weekly2": "毎週",
-"overtime": 0,
-"bonus": null,
-"raise": true,
-"commute": true,
-"housing": "なし",
-"social_ins": false,
-"foreign_text": false,
-"jlpt": "N4",
-"employees": 32320,
-"founded": "1962",
-"website": "https://crewrecruiting.skylark.co.jp/"
-},
-"jg-13170-50592761": {
 "quals": [],
 "age": "",
 "holidays": null,
@@ -27686,7 +27350,7 @@
 "quals": [],
 "age": "〜59歳",
 "holidays": 120,
-"weekly2": "その他",
+"weekly2": "毎週",
 "overtime": 2,
 "bonus": null,
 "raise": false,
