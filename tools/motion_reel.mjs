@@ -21,9 +21,10 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { writeMusic } from './reel_music.mjs';
 import { ART, photo } from './reel_art.mjs';
+import { composeVersus } from './versus_reel.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const HF = 'hyperframes@0.10.60', GSAP = 'gsap@3.15.0';
+const HF = 'hyperframes@0.10.60', GSAP = 'gsap@3.15.0', THREE = ['three@0.188.0', 'esbuild@0.25'];
 const ENV = { ...process.env, DO_NOT_TRACK: '1', HYPERFRAMES_NO_TELEMETRY: '1' };
 const B = 0.625;  // one beat of the music (96 BPM); scene changes land on beats
 const DEF = { flip: 3.75, amount: 5, rows: 3.75, art: 3.75, photo: 3.75 };
@@ -253,7 +254,7 @@ function addClicks(file, clicks) {
 
 export async function renderMotion(cfg, mp4) {
   const work = path.join(ROOT, '_reels', '.hf'), dir = path.join(work, cfg.guide), as = path.join(dir, 'assets');
-  const c = compose(cfg);
+  const c = cfg.versus ? composeVersus(cfg, ROOT) : compose(cfg);
   fs.mkdirSync(as, { recursive: true });
   if (!fs.existsSync(path.join(work, 'node_modules/hyperframes'))) {
     fs.writeFileSync(path.join(work, 'package.json'), '{"private":true}');
@@ -262,7 +263,13 @@ export async function renderMotion(cfg, mp4) {
   fs.copyFileSync(path.join(work, 'node_modules/gsap/dist/gsap.min.js'), path.join(as, 'gsap.min.js'));
   fs.copyFileSync(path.join(ROOT, 'static/img/brand/wordmark-dark.png'), path.join(as, 'wordmark-dark.png'));
   fs.copyFileSync(path.join(ROOT, 'static/img/brand/wordmark.png'), path.join(as, 'wordmark.png'));
-  for (const s of cfg.scenes) if (s.photo) fs.copyFileSync(path.join(ROOT, 'content/photos/tall', `${s.photo}.jpg`), path.join(as, `${s.photo}.jpg`));
+  for (const s of cfg.scenes || []) if (s.photo) fs.copyFileSync(path.join(ROOT, 'content/photos/tall', `${s.photo}.jpg`), path.join(as, `${s.photo}.jpg`));
+  if (c.scene) {  // the 3D reels
+    if (!fs.existsSync(path.join(work, 'node_modules/three')) || !fs.existsSync(path.join(work, 'node_modules/.bin/esbuild'))) execFileSync('npm', ['i', '--no-audit', '--no-fund', ...THREE], { cwd: work, env: ENV, stdio: 'ignore' });
+// three.js as a library file of its own (it has an unused clock and random ids inside), our scene as plain code the check reads
+    execFileSync(path.join(work, 'node_modules/.bin/esbuild'), [path.join(work, 'node_modules/three/build/three.module.js'), '--bundle', '--format=iife', '--global-name=THREE', '--minify', `--outfile=${path.join(as, 'three.min.js')}`], { env: ENV, stdio: 'pipe' });
+    fs.copyFileSync(c.scene, path.join(as, 'scene.js'));
+  }
   const lib = path.join(work, 'node_modules/hyperframes/dist/skills/media-use/audio/assets/sfx');
   for (const [a, b] of [['pop', 'pop'], ['whoosh-short', 'whoosh'], ['chime', 'chime']]) fs.copyFileSync(path.join(lib, `${a}.mp3`), path.join(as, `${b}.mp3`));
   const chars = [...new Set(`${c.body.replace(/<[^>]+>/g, '')}0123456789¥,−&`)].sort().join('');
