@@ -1596,5 +1596,35 @@
    "engaged_jp": 35,
    "views_jp": 2
   }
+ },
+ {
+  "id": "2026-12-30-1",
+  "date": "2026-12-30",
+  "kind": "search",
+  "title": "noindexにした自動ページをGoogleに読み直してもらい、日本語の求人1件ごとのページも検索から外す",
+  "why": "12/22に全部の種類のページが同時に検索から消えた。自動ページが手作りの約8倍あり、12/26のnoindexは12/28時点でほとんど読まれていない",
+  "pages": [
+   "/ja/jobs/",
+   "/en/guides/",
+   "/ja/guides/",
+   "/en/news/",
+   "/ja/news/"
+  ],
+  "metric": "search",
+  "undo": "build.py の JOB_PAGES_IN_SEARCH を True、HIDDEN_UNTIL を過去の日付にする",
+  "check_from": "2027-01-15",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 3,
+   "views": 5,
+   "position": 8.0,
+   "engaged": 65,
+   "apply": 12,
+   "cta": 16,
+   "site_clicks": 8,
+   "site_impressions": 462,
+   "engaged_jp": 26,
+   "views_jp": 4
+  }
  }
 ]

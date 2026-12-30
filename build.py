@@ -361,6 +361,11 @@ CONTENT_SEARCH_V = hashlib.md5((ROOT / "static/assets/contentsearch.js").read_by
 SEARCH_ALIASES = json.loads((C / "search-aliases.json").read_text(encoding="utf-8"))
 HELP_FIRST_STEPS = json.loads((C / "help-first-steps.json").read_text(encoding="utf-8"))
 PAGES = []  # collected for the sitemap
+HIDDEN = []  # automatic pages with noindex: sitemap-hidden.xml asks Google to read them again and drop them
+# Google had 6,931 pages of ours on 21 Dec and every section vanished from search the next day. noindex (26 Dec) only works once
+# Google reads the page again, and on 28 Dec it still had nearly all of them. The list is no longer written after HIDDEN_UNTIL.
+HIDDEN_SINCE, HIDDEN_UNTIL = "2026-12-30", "2027-03-01"
+AUTO_PAGE = re.compile(r"^/[a-z]+/(jobs/.|employers/.)")
 
 
 def org_ld():
@@ -803,6 +808,8 @@ def page(lang, path, title, desc, body, *, section=None, alternates=None, og_ima
     doc += f'<main id="main" tabindex="-1">\n{body}\n</main>\n\n' + footer(lang)
     doc += f'<script src="/assets/site.js?v={JS_V}" defer></script>\n</body>\n</html>\n'
     write(path, doc)
+    if AUTO_PAGE.match(path) and (noindex or 'content="noindex"' in extra):
+        HIDDEN.append({"path": path, "alternates": {}, "lastmod": HIDDEN_SINCE})
     if sitemap and not noindex:
         PAGES.append({"path": path, "alternates": hreflang if len(hreflang) > 1 else {}, "lastmod": lastmod or SITE["updated"],
                       "xdefault": xdefault})
@@ -2253,6 +2260,9 @@ def auto_card(j, lang, linked=True, opened=False):
             f'{job_checked(j, job_source_name(j, lang), lang)}</article>')
 
 
+# Single Hello Work listings in Google. Off since 2026-12-30: 0 clicks from 327 views in 3 weeks, and the same listing is on many
+# other sites. Town, job-type and employer pages stay in search. True brings back the pages and their JobPosting data.
+JOB_PAGES_IN_SEARCH = False
 JOB_PAGE_LANGS = ("ja", "en")  # one page per listing (Google job search); other languages show the card only
 EMP_SCHEMA = {"full_time": "FULL_TIME", "part_time": "PART_TIME", "contract": "TEMPORARY", "dispatch": "TEMPORARY"}
 PER_SCHEMA = {"month": "MONTH", "hour": "HOUR", "day": "DAY", "year": "YEAR"}
@@ -2423,8 +2433,8 @@ def build_auto_job_page(j, lang):
     body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>', narrow=True)
     body += "\n" + band(job_guides(j, lang) + share_block(lang, path, h1, kind="page"), narrow=True)
     page(lang, path, title, desc, body, section="jobs", alternates={l: job_path(j, l) for l in JOB_PAGE_LANGS},
-         hreflang={lang: path}, jsonld=([job_posting_ld(j, lang)] if lang == "ja" else []) + [crumbs_ld(crumbs)], slim=True, lastmod=job_changed(j),
-         noindex=lang != "ja")  # same listing twice: the English copies had 0 clicks in 12 days; English town pages stay in search (2026-12-26)
+         hreflang={lang: path}, jsonld=([job_posting_ld(j, lang)] if lang == "ja" and JOB_PAGES_IN_SEARCH else []) + [crumbs_ld(crumbs)], slim=True, lastmod=job_changed(j),
+         noindex=lang != "ja" or not JOB_PAGES_IN_SEARCH)  # same listing twice: the English copies had 0 clicks in 12 days; English town pages stay in search (2026-12-26)
 
 
 def all_jobs_in(region):
@@ -3707,10 +3717,12 @@ def build_sitemap():
     """Per language: sitemap-<lang>.xml has the pages we write (guides, news, help, towns) and sitemap-jobs-<lang>.xml the
     automatic job and employer pages, so search engines can read the small lists first (2026-12-23; 9 of 10 URLs were automatic).
     sitemap-other.xml has the Japanese-only and Myanmar pages; sitemap.xml is the index."""
-    auto = re.compile(r"^/[a-z]+/(jobs/.|employers/.)")
+    auto = AUTO_PAGE
     groups = {l: [p for p in PAGES if p["path"].startswith(f"/{l}/") and not auto.match(p["path"])] for l in LANGS}
     groups["other"] = [p for p in PAGES if not any(p["path"].startswith(f"/{l}/") for l in LANGS)]
     groups.update({f"jobs-{l}": [p for p in PAGES if p["path"].startswith(f"/{l}/") and auto.match(p["path"])] for l in LANGS})
+    if datetime.date.today().isoformat() < HIDDEN_UNTIL:
+        groups["hidden"] = HIDDEN
     idx = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for name, pages in groups.items():
         if not pages:
