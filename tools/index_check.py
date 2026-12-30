@@ -24,6 +24,7 @@ from zoneinfo import ZoneInfo
 from fetch_metrics import LANGS, OUT, session
 
 BASE = "https://liveworktoyama.com"
+HIDDEN_SAMPLE = 100  # noindex pages checked: how many Google still has (they should go down to 0)
 SAMPLE = 20  # automatic pages checked per language and kind
 BUDGET = 420  # seconds; pages not reached by then are left out
 AUTO = re.compile(r"^/[a-z]+/(jobs|employers)/")
@@ -42,7 +43,9 @@ def sitemap_paths():
     def get(u):
         with urllib.request.urlopen(u, timeout=60) as r:
             return re.findall(r"<loc>([^<]+)</loc>", r.read().decode())
-    return [u[len(BASE):] for m in get(BASE + "/sitemap.xml") for u in get(m)]
+    maps = get(BASE + "/sitemap.xml")
+    hidden = sorted(u[len(BASE):] for m in maps if "sitemap-hidden" in m for u in get(m))
+    return [u[len(BASE):] for m in maps if "sitemap-hidden" not in m for u in get(m)], hidden[::max(1, len(hidden) // HIDDEN_SAMPLE)][:HIDDEN_SAMPLE]
 
 
 def choose(paths):
@@ -90,12 +93,14 @@ def main():
         return 0
     today = datetime.datetime.now(ZoneInfo("Asia/Tokyo")).date()
     site = os.environ.get("GSC_SITE", "sc-domain:liveworktoyama.com")
-    paths = choose(sitemap_paths())
+    shown, hidden = sitemap_paths()
+    paths = choose(shown)
     first = inspect(paths[0], site)[1]
     if "error" in first:  # no permission: say so once instead of 1,000 times
         print("URL inspection failed:", first["error"])
         return 1
     with concurrent.futures.ThreadPoolExecutor(16) as ex:
+        gone = [r for _, r in ex.map(lambda p: inspect(p, site), hidden) if r and "error" not in r]
         res = {p: r for p, r in ex.map(lambda p: inspect(p, site), paths) if r}
     secs, left = {}, {}
     for p, r in res.items():
@@ -109,6 +114,9 @@ def main():
             if left[p].get("canonical") == BASE + p:
                 del left[p]["canonical"]
     out = {"generated": today.isoformat(), "note": "Google index status. Sections ending in /* are samples.",
+           "hidden_pages": {"checked": len(gone), "still_in_google": sum(r.get("verdict") == "PASS" for r in gone),
+                            "states": collections.Counter(r.get("state") or "unknown" for r in gone),
+                            "read_since_noindex": sum((r.get("crawled") or "") >= "2026-12-27" for r in gone)},
            "sitemaps": sitemaps(site),
            "hubs": {p: res[p].get("crawled") for p in sorted(res) if p.count("/") <= 3 and "error" not in res[p]},
            "by_section": dict(sorted(secs.items())), "not_indexed": dict(sorted(left.items()))}

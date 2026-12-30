@@ -25,7 +25,7 @@ def main():
 
     xml = get(f"https://{HOST}/sitemap.xml")
     if "<sitemapindex" in xml:  # 2026-12-18: sitemap.xml lists one sitemap per language
-        xml = "".join(get(u) for u in re.findall(r"<sitemap><loc>([^<]+)</loc>", xml))
+        xml = "".join(get(u) for u in re.findall(r"<sitemap><loc>([^<]+)</loc>", xml) if "sitemap-hidden" not in u)  # noindex pages
     since = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
     urls = [u for u, d in re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", xml) if "--all" in sys.argv or d >= since]
     print(f"{len(urls)} URLs to submit")
