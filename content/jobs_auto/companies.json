@@ -6661,7 +6661,48 @@
  "サンゼキカイ 株式会社": {
   "employees": 11,
   "founded": "1990",
-  "hw_checked": "2026-12-27"
+  "hw_checked": "2026-12-27",
+  "website": "https://sanzekikai.com/",
+  "site_ok": true,
+  "site_url": "https://sanzekikai.com/",
+  "recruit_url": "https://sanzekikai.com/recruit.html",
+  "links": [
+   [
+    "取り扱い業務・製品SERVICES",
+    "https://sanzekikai.com/services.html"
+   ],
+   [
+    "サービスの流れWORKFLOW",
+    "https://sanzekikai.com/workflow.html"
+   ],
+   [
+    "実績RESULTS",
+    "https://sanzekikai.com/results.html"
+   ],
+   [
+    "お知らせNEWS",
+    "https://sanzekikai.com/news.php"
+   ],
+   [
+    "会社案内COMPANY",
+    "https://sanzekikai.com/company.html"
+   ],
+   [
+    "お問い合わせCONTACT",
+    "https://sanzekikai.com/contact.php"
+   ],
+   [
+    "採用情報RECRUIT",
+    "https://sanzekikai.com/recruit.html"
+   ],
+   [
+    "HOME / 採用情報",
+    "https://sanzekikai.com/index.html"
+   ]
+  ],
+  "site_foreign_words": [],
+  "site_title": "サンゼキカイ株式会社｜生産設備・自動化システム",
+  "site_checked": "2026-12-31"
  },
  "株式会社 上田合金所": {
   "employees": 19,
@@ -11983,71 +12024,6 @@
   "site_url": "http://asunaronosato.jp",
   "site_checked": "2026-12-27"
  },
- "有限会社 エーアン・ティ": {
-  "employees": 20,
-  "founded": "2002",
-  "website": "https://www.uscare.jp/",
-  "site_ok": true,
-  "recruit_url": "https://www.uscare.jp/recruit/",
-  "links": [
-   [
-    "資料請求",
-    "https://www.uscare.jp/material/"
-   ],
-   [
-    "お問い合わせ",
-    "https://www.uscare.jp/contact/"
-   ],
-   [
-    "HOME",
-    "https://www.uscare.jp/"
-   ],
-   [
-    "当住宅について",
-    "https://www.uscare.jp/service/"
-   ],
-   [
-    "施設のご案内",
-    "https://www.uscare.jp/facility/"
-   ],
-   [
-    "ご入居までの流れ",
-    "https://www.uscare.jp/flow/"
-   ],
-   [
-    "よくあるご質問",
-    "https://www.uscare.jp/faq/"
-   ],
-   [
-    "採用情報",
-    "https://www.uscare.jp/recruit/"
-   ],
-   [
-    "【パート社員】介護スタッフ",
-    "https://www.uscare.jp/recruit/%e3%80%90%e3%83%91%e3%83%bc%e3%83%88%e7%a4%be%e5%93%a1%e3%80%91%e4%bb%8b%e8%ad%b7%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95%ef%bc%88%e6%97%a5%e5%8b%a4%ef%bc%89/"
-   ],
-   [
-    "【パート社員】夜勤介護スタッフ",
-    "https://www.uscare.jp/recruit/%e3%80%90%e3%83%91%e3%83%bc%e3%83%88%e7%a4%be%e5%93%a1%e3%80%91%e4%bb%8b%e8%ad%b7%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95%ef%bc%88%e5%a4%9c%e5%8b%a4%e5%b0%82%e5%be%93%ef%bc%89/"
-   ],
-   [
-    "個人情報保護方針",
-    "https://www.uscare.jp/policy/"
-   ],
-   [
-    "googleマップ",
-    "https://maps.app.goo.gl/8yYSSELE8MtBxzmx5"
-   ],
-   [
-    "googleマップ",
-    "https://maps.app.goo.gl/8BeyaPxCTwkE1U8Q9"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "あすケア五福【公式サイト】サービス付き高齢者向け住宅（サ高住）[富山市五福]｜サービス案内",
-  "site_url": "https://www.uscare.jp/",
-  "site_checked": "2026-12-27"
- },
  "株式会社 ディライフ": {
   "employees": 130,
   "founded": "2006",
@@ -17126,20 +17102,6 @@
   "employees": 20,
   "founded": "1982",
   "hw_checked": "2026-12-02"
- },
- "勝星産業株式会社": {
-  "employees": 64,
-  "founded": "1959",
-  "website": "http://www.kachiboshi.net",
-  "site_ok": true,
-  "site_url": "https://www.kachiboshi.net",
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [
-   "ベトナム"
-  ],
-  "site_title": "勝星産業株式会社 | すべり止め付き軍手のパイオニア",
-  "site_checked": "2026-12-02"
  },
  "株式会社 カズミワークス": {
   "employees": 15,
@@ -33100,51 +33062,6 @@
   ],
   "site_foreign_words": [],
   "site_title": "株式会社 春日商会 | 愛知・富山・滋賀・一宮・名古屋・射水・福井・石川でスクラップ買取",
-  "site_checked": "2026-12-10"
- },
- "中部フーズ 株式会社": {
-  "employees": 3800,
-  "founded": "1985",
-  "website": "http://chubufoods.co.jp",
-  "site_ok": true,
-  "site_url": "https://chubufoods.co.jp",
-  "recruit_url": "https://chubufoods.co.jp/recruit/",
-  "links": [
-   [
-    "トップ",
-    "https://chubufoods.co.jp/"
-   ],
-   [
-    "ニュース",
-    "https://chubufoods.co.jp/news/"
-   ],
-   [
-    "会社案内",
-    "https://chubufoods.co.jp/company/"
-   ],
-   [
-    "事業紹介",
-    "https://chubufoods.co.jp/business/"
-   ],
-   [
-    "採用情報",
-    "https://chubufoods.co.jp/recruit/"
-   ],
-   [
-    "求人サイト",
-    "https://chubufoods-job.net/jobfind-pc/"
-   ],
-   [
-    "採用 2026.09.30 採用活動におけるハラスメント防止方針について",
-    "https://chubufoods.co.jp/_wp/wp-content/uploads/2026/09/a63693be60146c659d83babb8af83f96.pdf"
-   ],
-   [
-    "お知らせの一覧はこちら",
-    "https://chubufoods.co.jp/category/%E6%8E%A1%E7%94%A8/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "中部フーズ株式会社 〜バローグループ各店の惣菜部門を全店運営～",
   "site_checked": "2026-12-10"
  },
  "有限会社 泰和工業": {
