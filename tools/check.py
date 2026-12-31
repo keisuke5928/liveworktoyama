@@ -708,7 +708,7 @@ if reels_dir.exists():
                     now = s["amounts"]
                     if v.get("fees") == "online-fee" and tuple(now) not in onlinefee.FEES:
                         problems.append(f"reels/{f.name}: {now} is not in tools/onlinefee.py")
-                elif s.get("type") == "result" and (not now or s.get("diff") != abs(now[0] - now[1]) or now[s["win"]] != (max if s.get("more") else min)(now)):
+                elif s.get("type") == "result" and (not now or abs(s.get("diff", -1) - abs(now[0] - now[1])) > 1e-6 or now[s["win"]] != (max if s.get("more") else min)(now)):
                     problems.append(f"reels/{f.name}: result does not match {now}")
             continue
         if cfg.get("places"):  # satellite map, photos and a table of towns (tools/places_reel.mjs)

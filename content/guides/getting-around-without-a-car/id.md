@@ -44,6 +44,10 @@ Di Toyama, setiap jalur menerima kartu yang berbeda.
 2. Ainokaze Toyama Railway: informasi operasi di situs resminya
 3. Saat salju lebat: lihat [ketika salju menghentikan kereta dan bus](/id/guides/heavy-snow-trains-buses-roads/).
 
+## Ke mana naik kereta pada hari libur?
+1. [Pantai Amaharashi](/id/news/2027-01-01-amaharashi-coast-by-train/): gunung salju di atas laut. Gratis, 5 menit jalan kaki dari Stasiun Amaharashi.
+2. [Takaoka Daibutsu](/id/news/2026-11-28-takaoka-daibutsu/): sekitar 10 menit jalan kaki dari Stasiun Takaoka.
+
 ## Bertanya ke mana?
 1. Kereta dan bus Chitetsu: 076-432-3456 (hari kerja 8.30–17.30, bahasa Jepang)
 2. Manyosen: 0766-25-4139 (hari kerja 8.30–17.30, bahasa Jepang)

@@ -44,6 +44,10 @@ Bài này dành cho người sống ở Toyama mà không có ô tô. Việc đ�
 2. Ainokaze Toyama Railway: xem thông tin vận hành trên trang chính thức
 3. Ngày tuyết lớn: xem [khi tuyết làm tàu và xe buýt ngừng chạy](/vi/guides/heavy-snow-trains-buses-roads/).
 
+## Ngày nghỉ đi tàu đến đâu chơi?
+1. [Bờ biển Amaharashi](/vi/news/2027-01-01-amaharashi-coast-by-train/): núi tuyết trên biển. Miễn phí, đi bộ 5 phút từ ga Amaharashi.
+2. [Tượng Phật lớn Takaoka](/vi/news/2026-11-28-takaoka-daibutsu/): đi bộ khoảng 10 phút từ ga Takaoka.
+
 ## Hỏi ở đâu?
 1. Tàu và xe buýt Chitetsu: 076-432-3456 (ngày thường 8:30–17:30, tiếng Nhật)
 2. Manyosen: 0766-25-4139 (ngày thường 8:30–17:30, tiếng Nhật)
