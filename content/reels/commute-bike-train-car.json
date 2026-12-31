@@ -1,0 +1,46 @@
+{
+ "id": "commute-bike-train-car",
+ "draft": true,
+ "guide": "getting-around-without-a-car",
+ "emoji": "🚲🚃🚗",
+ "hook": ["Bike, train or car:", "what is the cheapest way to work?"],
+ "hook_easy": "しごとに いく。じてんしゃ、でんしゃ、くるま、どれが いちばん やすい？",
+ "points": [
+  {"en": "First month: train pass ¥7,070, kei car about ¥10,000, bike ¥61,945 (new bike and helmet).", "easy": "はじめの 1かげつは でんしゃが いちばん やすいです。"},
+  {"en": "After 1 year: bike ¥61,945, train ¥67,880, kei car about ¥120,000. The bike wins.", "easy": "1ねんでは じてんしゃが いちばん やすいです。"},
+  {"en": "After 3 years, with the train in 3 snowy months a year: bike ¥122,395, train ¥203,640, kei car about ¥361,000.", "easy": "ゆきの 3かげつは でんしゃに のっても、3ねんで じてんしゃが いちばん やすいです。"}
+ ],
+ "cta": "Fares, passes and IC cards, in 5 languages",
+ "cta_lines": ["Bike, train or car?", "Which is *yours*?"],
+ "cover_ms": 700,
+ "sources": [
+  "https://ainokaze.co.jp/faretable/toyama",
+  "https://www.e-stat.go.jp/dbview?sid=0003421913",
+  "https://www.city.toyama.lg.jp/kurashi/zei/1010219/1003348.html",
+  "https://www.mlit.go.jp/jidosha/jibaiseki/common/data/ryouritsuhyo.pdf",
+  "https://www.mlit.go.jp/jidosha/content/001999427.pdf"
+ ],
+ "race": {
+  "note": 5000,
+  "narrator": "af_heart",
+  "credit": "Example: 6.6 km each way, 20 days a month. Prices: Toyama City, Nov 2026 (Statistics Bureau), Ainokaze Railway, MLIT, Toyama City",
+  "end_voice": "Bike, train, or car? Which one is yours?",
+  "sides": [
+   {"model": "bike", "name": "Bike", "ja": "じてんしゃ", "voice": "am_puck"},
+   {"model": "train", "name": "Train", "ja": "でんしゃ", "voice": "bf_emma"},
+   {"model": "kei", "name": "Car", "ja": "くるま", "voice": "bm_george", "about": 1000}
+  ],
+  "shots": [
+   {"type": "count", "title": ["Same trip to work.", "*¥122,000* or *¥361,000*?"], "easy": "3ねんの つうきん、いくら ちがう？", "voice": "The same trip to work, for three years. One of these costs almost three times more!", "fact": ["56450+5495+20150*3", "33940*6", "(10800+18660/2+6600/2+5833*12+6.6*2*20*12/20*169)*3"], "amounts": [122395, 203640, 360587], "sec": 4},
+   {"type": "info", "title": ["Higashi-Toyama", "→ Toyama: *6.6 km*"], "easy": "ひがしとやまから とやままで、つき 20にち", "cam": "side", "voice": "Six point six kilometers, twenty days a month."},
+   {"type": "count", "fresh": true, "title": ["The *first month*"], "easy": "はじめの 1かげつ", "sad": 0, "voice": ["The first month.", "Bike and helmet: about sixty-two thousand yen.", "Train pass: about seven thousand.", "Small car: about ten thousand."], "fact": ["56450+5495", "7070", "(10800+18660/2+6600/2)/12+5833+6.6*2*20/20*169"], "amounts": [61945, 7070, 10016]},
+   {"type": "say", "side": 0, "text": ["I'm the most", "*expensive*?!"], "easy": "わたしが いちばん たかいの？！", "voice": "I'm the most expensive?!"},
+   {"type": "count", "sky": "dusk", "title": ["After *1 year*"], "easy": "1ねんで", "sad": 2, "voice": ["After one year?", "The bike is still sixty-two thousand.", "The train, sixty-eight thousand.", "The car, one hundred and twenty thousand!"], "fact": ["56450+5495", "33940*2", "10800+18660/2+6600/2+5833*12+6.6*2*20*12/20*169"], "amounts": [61945, 67880, 120196]},
+   {"type": "say", "side": 0, "sky": "dusk", "text": ["Now I'm", "*number one*!"], "easy": "ぎゃくてん！ わたしが 1ばん！", "voice": "Now I'm number one!"},
+   {"type": "say", "side": 2, "sky": "snow", "text": ["But here comes", "the *snow*…"], "easy": "でも、ゆきが ふるよ…", "voice": "But here comes the snow!"},
+   {"type": "count", "sky": "snow", "title": ["3 years. Bike takes the", "*train in 3 snowy months*"], "easy": "ゆきの 3かげつは でんしゃに のる", "sad": 2, "voice": ["In the three snowy months, the bike rider takes the train. After three years:", "Bike, one hundred and twenty-two thousand.", "Train, two hundred and four thousand.", "Car, three hundred and sixty-one thousand!"], "fact": ["56450+5495+20150*3", "33940*6", "(10800+18660/2+6600/2+5833*12+6.6*2*20*12/20*169)*3"], "amounts": [122395, 203640, 360587]},
+   {"type": "list", "side": 2, "sky": "night", "title": ["*Not* in my price"], "items": [{"en": "The car itself", "easy": "くるまの ねだん"}, {"en": "Voluntary insurance", "easy": "にんい ほけん"}, {"en": "Inspection, repairs, winter tires", "easy": "しゃけん、しゅうり、ふゆの タイヤ"}], "voice": ["And my price does not include:", "The car itself.", "Voluntary insurance.", "Inspection, repairs, and winter tires."]},
+   {"type": "list", "side": 1, "title": ["Before you *choose*"], "items": [{"en": "Does your company pay the train pass?", "easy": "かいしゃが ていきだいを はらう？"}, {"en": "Is there a station near work? If not, you may need a car.", "easy": "しごとの ちかくに えきが ある？"}, {"en": "Night shift? Check the last train.", "easy": "よるの しごと？ さいごの でんしゃを みる"}], "voice": ["Before you choose:", "Ask if your company pays for the train pass.", "Is there a station near work? If not, you may need a car.", "Night shift? Check the last train."]}
+  ]
+ }
+}
