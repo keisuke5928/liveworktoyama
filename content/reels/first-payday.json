@@ -1,0 +1,28 @@
+{
+ "id": "first-payday",
+ "guide": "pay-slip",
+ "emoji": "💴",
+ "hook": ["Your first pay in Japan", "can take 54 days"],
+ "hook_easy": "はじめての きゅうりょうは 54にち あと？",
+ "points": [
+  {"en": "Example: you start on April 1. The company closes the month on April 30 and pays on the 25th of the next month.", "easy": "れい：4がつ1にちに はじめる。しめびは 4がつ30にち。"},
+  {"en": "Your first pay comes on May 25. That is 54 days after you start.", "easy": "さいしょの きゅうりょうは 5がつ25にち。54にち あとです。"},
+  {"en": "Other companies are faster. Ask two dates before you come: the closing day (shimebi) and the payday (shiharaibi).", "easy": "「しめび」と「しはらいび」を ききましょう。"},
+  {"en": "The company must give you both dates in writing when it hires you. Save enough money until then.", "easy": "かいしゃは かみに かいて おしえなければ なりません。"}
+ ],
+ "cta": "How pay works in Japan, in 5 languages",
+ "cta_lines": ["Send this to a friend", "*coming to Japan*"],
+ "cover_ms": 700,
+ "sources": ["https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/roudoukijun/chingin/", "https://www.mhlw.go.jp/bunya/roudoukijun/faq_kijyunhou_4.html"],
+ "talk": {
+  "end_set": "raicho", "end_who": "am_puck", "end_voice": "Send this to a friend who is coming to Japan.",
+  "shots": [
+   {"set": "raicho", "who": "am_puck", "tag": ["Raicho, Toyama's bird", "らいちょう"], "lines": [
+    {"voice": "Your first pay in Japan can take fifty-four days!", "title": ["First pay in Japan", "can take *54 days*"], "easy": "はじめての きゅうりょうは 54にち あと？", "mood": 0.8},
+    {"voice": "Say you start on April first. The company closes the month on April thirtieth.", "title": ["Start: *April 1*", "Month closes: *April 30*"], "easy": "れい：4がつ1にち から。しめびは 30にち", "mood": 0.1},
+    {"voice": "And payday? May twenty-fifth!", "title": ["Payday:", "*May 25*"], "easy": "きゅうりょうは 5がつ25にち", "mood": 0.8},
+    {"voice": "So ask two dates before you come. The closing day, and the payday.", "title": ["Ask 2 dates: *closing*", "*day* and *payday*"], "easy": "「しめび」と「しはらいび」を きこう", "mood": -0.2},
+    {"voice": "The company must tell you in writing.", "title": ["They must tell you", "*in writing*"], "easy": "かいしゃは かみに かいて おしえます", "mood": -0.4}]}
+  ]
+ }
+}

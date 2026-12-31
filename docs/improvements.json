@@ -1626,5 +1626,30 @@
    "engaged_jp": 26,
    "views_jp": 4
   }
+ },
+ {
+  "id": "2026-12-31-1",
+  "date": "2026-12-31",
+  "kind": "content",
+  "title": "給与明細ガイドに「初めての給料はいつ？」を追加",
+  "why": "Muse の調査で、最初の給料まで約2か月という事実の動画が大きく伸びていた。サイトに答えがなかった",
+  "pages": [
+   "/en/guides/pay-slip/"
+  ],
+  "metric": "search",
+  "undo": "5言語の最初の見出しを消す",
+  "check_from": "2027-01-16",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 54,
+   "apply": 13,
+   "cta": 14,
+   "site_clicks": 2,
+   "site_impressions": 186,
+   "engaged_jp": 19,
+   "views_jp": 0
+  }
  }
 ]
