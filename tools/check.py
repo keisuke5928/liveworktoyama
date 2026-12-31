@@ -691,7 +691,7 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: invalid JSON ({e})")
             continue
         slug = cfg.get("guide")
-        if not cfg.get("map") and slug != f.stem and not (cfg.get("versus") and cfg.get("id") == f.stem):  # a versus or map reel can have its own id
+        if not cfg.get("map") and slug != f.stem and not ((cfg.get("versus") or cfg.get("talk")) and cfg.get("id") == f.stem):  # versus, talk and map reels can have their own id
             problems.append(f"reels/{f.name}: guide must match the file name")
         if not slug or not (ROOT / "content" / "guides" / slug).is_dir():
             problems.append(f"reels/{f.name}: guide folder content/guides/{slug} is missing")
@@ -710,6 +710,16 @@ if reels_dir.exists():
                         problems.append(f"reels/{f.name}: {now} is not in tools/onlinefee.py")
                 elif s.get("type") == "result" and (not now or s.get("diff") != abs(now[0] - now[1]) or now[s["win"]] != (max if s.get("more") else min)(now)):
                     problems.append(f"reels/{f.name}: result does not match {now}")
+            continue
+        if cfg.get("talk"):  # things that talk (tools/talk_reel.mjs): own 3D models, facts from the guide
+            if cfg.get("ai") or cfg.get("images") or cfg.get("scenes"):
+                problems.append(f"reels/{f.name}: a talk reel must not have ai, images or scenes")
+            for key in ("hook_easy", "cta", "cta_lines", "points", "sources"):
+                if not cfg.get(key):
+                    problems.append(f"reels/{f.name}: missing '{key}'")
+            for s in cfg["talk"].get("shots") or []:
+                if any(not x.get(k) for x in s.get("lines") or [{}] for k in ("voice", "title", "easy")):
+                    problems.append(f"reels/{f.name}: every line needs voice, title and easy")
             continue
         if cfg.get("map"):  # real terrain (tools/map_reel.mjs): no AI pictures, credit and sources needed
             if cfg.get("id") != f.stem:
