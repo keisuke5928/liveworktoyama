@@ -151,7 +151,7 @@ export function composeVersus(cfg, root) {
   shots.push({ t, d: E, sky: '', cam: tall(unit, now, note) ? 'tall' : 'near', win: v.end_win, labels: 0 });
   sfx.push(['whoosh', t, 0.3], ['pop', t + B, 0.5]);
   clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard${v.credit ? ' tight' : ''}" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p>${texts.length ? '<p class="aiv">AI voice · AIの こえ</p>' : ''}${v.credit ? `<p class="crd">${esc(v.credit)}</p>` : ''}</div>`);
-  pop('#endh', t + 0.1); pop('#ende', t + 0.5);
+  pop('#endh', t + 0.1); js += `tl.fromTo("#ende",{y:-50,opacity:0,scale:.9},{y:0,opacity:1,scale:1,duration:.32,ease:"power3.out"},${r3(t + 0.5)});`;  // comes from above: from below its last line would pass behind the Instagram buttons
   t = r3(t + E);
   const dusk = shots.filter((s) => s.sky === 'dusk');
   dusk.forEach((s) => { js += `tl.set("#dusk",{opacity:1},${s.t}).set("#dusk",{opacity:0},${r3(s.t + s.d)});`; });
