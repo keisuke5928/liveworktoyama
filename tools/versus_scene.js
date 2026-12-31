@@ -48,10 +48,48 @@ for (let i = 0; i < 26; i++) {
   g.position.set(x, 0, z); g.scale.setScalar(k); scene.add(g);
 }
 // snow banks, bushes and snowmen beside the road, in front of the two
+const BANKS = [];
 for (let i = 0; i < 18; i++) {
   const s = i % 2 ? 1 : -1, z = 2.6 + (i >> 1) * 1.25, m = new T.Mesh(new T.IcosahedronGeometry(0.36 + hash(i + 3) * 0.26, 1), mat(0xf4f9fd));
   m.position.set(s * (1.05 + hash(i) * 0.2), 0, z); m.scale.y = 0.5; m.castShadow = m.receiveShadow = true; scene.add(m);
+  BANKS.push(m);
   if (i % 3 === 0) { const b = new T.Mesh(new T.IcosahedronGeometry(0.42, 1), mat(0x3f8a68)), c = new T.Mesh(new T.IcosahedronGeometry(0.34, 1), mat(0xf4f9fd)); b.position.set(s * (2.6 + hash(i + 8)), 0.3, z); c.position.set(b.position.x, 0.56, z); c.scale.y = 0.45; b.castShadow = true; scene.add(b, c); }
+}
+// things to look at in front of the two, for the shots with "props" (2026-12-31): a shopping bag, meat and vegetables, milk and eggs, bills, a home
+const PROPS = {};
+{
+  const sm = (c) => mat(c, { flatShading: false });
+  const put = (g, geo, m, x, y, z, rot = [0, 0, 0], s = [1, 1, 1]) => { const o = new T.Mesh(geo, m); o.position.set(x, y, z); o.rotation.set(...rot); o.scale.set(...s); o.castShadow = o.receiveShadow = true; g.add(o); return o; };
+  const ball = (r) => new T.SphereGeometry(r, 28, 20), cyl = (a, b, h, n = 28) => new T.CylinderGeometry(a, b, h, n);
+  const sub = (g, x, y, z, ry = 0, s = 1) => { const o = new T.Group(); o.position.set(x, y, z); o.rotation.y = ry; o.scale.setScalar(s); g.add(o); return o; };
+  const milk = (g, ...p) => { const o = sub(g, ...p), roof = new T.Shape(); roof.moveTo(-0.24, 0); roof.lineTo(0.24, 0); roof.lineTo(0, 0.24); roof.closePath();
+    put(o, new T.BoxGeometry(0.48, 0.8, 0.48), sm(0xffffff), 0, 0.4, 0); put(o, new T.ExtrudeGeometry(roof, { depth: 0.48, bevelEnabled: false }), sm(0xe8f3fb), 0, 0.8, -0.24);
+    put(o, new T.BoxGeometry(0.05, 0.12, 0.48), sm(0xffffff), 0, 1.08, 0); put(o, new T.BoxGeometry(0.49, 0.3, 0.49), sm(0x3c8fd0), 0, 0.3, 0); put(o, cyl(0.11, 0.11, 0.02), sm(0xffffff), 0, 0.3, 0.25, [Math.PI / 2, 0, 0]); };
+  const eggs = (g, ...p) => { const o = sub(g, ...p); put(o, new T.BoxGeometry(1.5, 0.2, 0.62), sm(0xb9c3cc), 0, 0.1, 0);
+    for (let i = 0; i < 10; i++) put(o, ball(0.135), sm(0xfffaf0), -0.58 + (i % 5) * 0.29, 0.27, i < 5 ? 0.15 : -0.15, [0, 0, 0], [1, 1.28, 1]); };
+  const cabbage = (g, ...p) => { const o = sub(g, ...p); put(o, ball(0.42), sm(0xa9d67c), 0, 0.4, 0, [0, 0, 0], [1, 0.9, 1]);
+    for (let i = 0; i < 5; i++) { const a = i * 1.257 + 0.3; put(o, new T.SphereGeometry(0.44, 20, 14, 0, 1.7, 0.5, 1.5), sm(i % 2 ? 0x6fb457 : 0x86c566), 0, 0.38, 0, [0.12, a, 0.1], [1.05, 0.95, 1.05]); } };
+  const carrot = (g, x, y, z, rot) => { const o = sub(g, x, y, z); o.rotation.set(...rot); put(o, new T.ConeGeometry(0.15, 0.95, 20), sm(0xf5862e), 0, 0, 0, [Math.PI, 0, 0]); for (let i = 0; i < 4; i++) put(o, new T.ConeGeometry(0.04, 0.4, 8), sm(0x4f9d4a), 0.05 * Math.cos(i * 1.6), 0.62, 0.05 * Math.sin(i * 1.6), [0.25 * Math.sin(i * 1.6), 0, -0.25 * Math.cos(i * 1.6)]); };
+  const onion = (g, x, y, z) => { put(g, ball(0.27), sm(0xe0a458), x, y + 0.24, z, [0, 0, 0], [1, 0.88, 1]); put(g, new T.ConeGeometry(0.07, 0.2, 10), sm(0xc98b3f), x, y + 0.54, z); };
+  const meat = (g, ...p) => { const o = sub(g, ...p); put(o, new T.BoxGeometry(1.25, 0.1, 0.8), sm(0xffffff), 0, 0.05, 0); for (let i = 0; i < 4; i++) { put(o, cyl(0.3, 0.3, 0.07), sm(0xe8726e), -0.36 + i * 0.24, 0.15 + i * 0.03, 0, [0, 0, 0.18], [0.75, 1, 1.05]); put(o, cyl(0.3, 0.3, 0.06), sm(0xffe3dc), -0.42 + i * 0.24, 0.14 + i * 0.03, 0, [0, 0, 0.18], [0.75, 1, 1.1]); } };
+  const oil = (g, ...p) => { const o = sub(g, ...p); put(o, cyl(0.2, 0.22, 0.75), sm(0xf4c63d), 0, 0.38, 0); put(o, cyl(0.08, 0.2, 0.2), sm(0xf4c63d), 0, 0.85, 0); put(o, cyl(0.09, 0.09, 0.12), sm(0x3f8a4f), 0, 1.0, 0); put(o, cyl(0.225, 0.225, 0.3), sm(0xfff6dc), 0, 0.4, 0); };
+  let g = PROPS.bag = new T.Group();
+  put(g, new T.BoxGeometry(1.25, 1.15, 0.75), sm(0xc99a63), 0, 0.58, 0, [0, 0.12, 0]); put(g, new T.BoxGeometry(1.15, 0.02, 0.65), sm(0x7d5a35), 0, 1.16, 0, [0, 0.12, 0]);
+  put(g, new T.CapsuleGeometry(0.15, 0.8, 8, 16), sm(0xe2ad63), -0.35, 1.35, 0.05, [0, 0, 0.25]); oil(g, 0.36, 0.75, 0, 0, 0.95);
+  carrot(g, 0.02, 1.35, 0.1, [0, 0, -0.1]); milk(g, -1.05, 0, 0.25, 0.25); cabbage(g, 1.05, 0, 0.3); eggs(g, 0.1, 0, 0.95, 0.06, 0.8);
+  g = PROPS.veg = new T.Group();
+  meat(g, -0.75, 0, 0.35, 0.18, 1.1); cabbage(g, 0.5, 0, -0.1, 0.4, 1.15); carrot(g, 1.0, 0.17, 0.75, [0, 0.35, 1.5]); carrot(g, 0.75, 0.17, 1.05, [0, 0.2, 1.62]); onion(g, 1.25, 0, 0.1); onion(g, -0.2, 0, -0.2);
+  g = PROPS.milk = new T.Group();
+  milk(g, -0.85, 0, 0, 0.3, 1.25); eggs(g, 0.35, 0, 0.55, -0.1, 1.05); oil(g, 0.95, 0, -0.25, 0, 1.15);
+  g = PROPS.bills = new T.Group();
+  { const b = sub(g, -1.05, 0, 0, 0, 1.15); put(b, ball(0.4), new T.MeshLambertMaterial({ color: 0xffe27a, emissive: 0xffc637, emissiveIntensity: 0.55 }), 0, 0.98, 0); put(b, cyl(0.24, 0.17, 0.26), new T.MeshLambertMaterial({ color: 0xffe27a, emissive: 0xffc637, emissiveIntensity: 0.4 }), 0, 0.56, 0); for (let i = 0; i < 3; i++) put(b, cyl(0.17, 0.17, 0.09), sm(i % 2 ? 0x8b98a5 : 0xb9c3cc), 0, 0.38 - i * 0.11, 0); put(b, cyl(0.3, 0.34, 0.1), sm(0x3b4c60), 0, 0.05, 0); }
+  { const b = sub(g, 0, 0, 0.2, 0, 1.1); put(b, new T.BoxGeometry(1.0, 0.28, 0.8), sm(0x44566b), 0, 0.14, 0); put(b, cyl(0.28, 0.3, 0.12), sm(0x24303d), 0, 0.34, 0); g.flames = []; for (let i = 0; i < 9; i++) { const a = i * 0.698; g.flames.push(put(b, new T.ConeGeometry(0.085, 0.42, 12), new T.MeshBasicMaterial({ color: i % 2 ? 0x4aa8ff : 0x7cc7ff }), 0.23 * Math.cos(a), 0.58, 0.23 * Math.sin(a))); } }
+  { const b = sub(g, 1.1, 0, 0, 0, 1.1), st = sm(0xaebac5); put(b, cyl(0.1, 0.1, 1.15), st, 0.15, 0.58, 0); put(b, cyl(0.1, 0.1, 0.55), st, -0.08, 1.12, 0, [0, 0, Math.PI / 2]); put(b, cyl(0.1, 0.1, 0.22), st, -0.33, 1.03, 0); put(b, new T.BoxGeometry(0.42, 0.08, 0.1), sm(0x3c8fd0), 0.12, 1.32, 0); g.drops = [0, 1, 2].map(() => put(b, ball(0.09), sm(0x4db4f0), -0.33, 0.6, 0, [0, 0, 0], [1, 1.35, 1])); }
+  g = PROPS.home = new T.Group();
+  put(g, new T.BoxGeometry(1.5, 1.05, 1.0), sm(0xfff3dd), 0, 0.53, 0); { const s = new T.Shape(); s.moveTo(-0.95, 0); s.lineTo(0.95, 0); s.lineTo(0, 0.75); s.closePath(); put(g, new T.ExtrudeGeometry(s, { depth: 1.2, bevelEnabled: false }), sm(0x037a50), 0, 1.03, -0.6); }
+  put(g, new T.BoxGeometry(0.34, 0.66, 0.04), sm(0x8a5a3a), 0, 0.33, 0.51); [-0.47, 0.47].forEach((x) => put(g, new T.BoxGeometry(0.32, 0.32, 0.04), new T.MeshLambertMaterial({ color: 0xffd97a, emissive: 0xffb93c, emissiveIntensity: 0.6 }), x, 0.62, 0.51));
+  { const k = sub(g, 1.25, 0.5, 0.35), y = sm(0xffc93c); put(k, new T.TorusGeometry(0.2, 0.065, 12, 28), y, 0, 0.32, 0); put(k, cyl(0.055, 0.055, 0.62), y, 0, -0.18, 0); [-0.3, -0.42].forEach((h) => put(k, new T.BoxGeometry(0.17, 0.07, 0.07), y, 0.1, h, 0)); g.key = k; }
+  for (const o of Object.values(PROPS)) { o.visible = false; scene.add(o); }
 }
 // a small tram runs behind them
 const tram = new T.Group();
@@ -171,6 +209,15 @@ function draw(t) {
   sun.color.set(warm ? 0xffc08a : 0xfff1d6); hemi.color.set(warm ? 0xffe3cf : 0xffffff); hemi.groundColor.set(warm ? 0xc9b0be : 0xc3d3e2);
   scene.fog = scene.fog || new T.Fog(0xffffff, 26, 78); scene.fog.color.set(warm ? 0xffc79a : 0xcfe6f7);
   tram.position.x = -46 + ((t * 4.2 + 20) % 92);
+  BANKS.forEach((m) => { m.visible = !s.props || m.position.z < 3.5; });
+  for (const [k, g] of Object.entries(PROPS)) {
+    if (!(g.visible = s.props === k)) continue;
+    const x = t - s.t, side = s.cam === 's0' ? -1 : s.cam === 's1' ? 1 : 0, first = !i || D.shots[i - 1].props !== k, up = first && i ? out(x / 0.45) : 1;
+    g.position.set(side ? side * 1.72 : s.cam === 'tall' ? 0.1 : 0.02, (1 - up) * 1.2, side ? 6 : s.cam === 'tall' ? 13 : 10.3); g.scale.setScalar((side ? (k === 'home' ? 0.56 : 0.7) : 0.62) * (0.6 + 0.4 * up)); g.rotation.y = 0.16 * Math.sin(t * 0.9);
+    if (g.flames) g.flames.forEach((f, j) => { f.scale.y = 1 + 0.25 * Math.sin(t * 13 + j * 2.1); });
+    if (g.drops) g.drops.forEach((f, j) => { const p = (t * 1.1 + j / 3) % 1; f.position.y = 0.86 - 0.8 * p * p; });
+    if (g.key) g.key.rotation.y = 0.5 * Math.sin(t * 2.2);
+  }
   who.forEach((o, n) => {
     const vo = D.voices.find((q) => q.side === n && t >= q.t && t < q.t + q.mouth.length / 30), open = vo ? vo.mouth[Math.floor((t - vo.t) * 30)] || 0 : 0,
       talk = D.voices.length ? open > 0.12 : s.talk === n && t < s.t + s.d - 0.35, win = s.win === n, lose = s.win === 1 - n, x = t - s.t;

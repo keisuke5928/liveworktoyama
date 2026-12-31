@@ -14,6 +14,7 @@
 //          result: more:true, badge:[win, lose]     the bigger one wins ("BIGGER"/"SMALLER" by default)
 //          round: size:80                            the biggest letters of the title (short enough for the pin mark on the profile grid)
 //          round, result: names:[[name, ja], [name, ja]]   other labels for this shot
+//          every shot: props "bag"|"veg"|"milk"|"bills"|"home" puts these things in front of the two (PROPS in tools/versus_scene.js)
 //          every shot: sec (seconds, at least), sky:"dusk", voice (owner 2026-12-30: "read it aloud"): the words to read, a string or a
 //          list. The last two lines of a round start with the two amounts; line 2, 3 ... of a list start with item 1, 2 ...
 //   narrator, sides[].voice   Kokoro voices (tools/voice.py, $0): af_ / am_ American, bf_ / bm_ British. end_voice: the closing card
@@ -71,7 +72,7 @@ export function composeVersus(cfg, root) {
   const labels = (id, badge, names) => (names ? names.map(([name, ja]) => ({ name, ja })) : v.sides).map((s, n) => `<div class="fw" id="${id}w${n}" style="left:${n ? 775 : 305}px"><div class="ft" >${badge ? `<span class="bd ${badge.win === n ? 'w' : ''}">${badge.words[badge.win === n ? 0 : 1]}</span>` : ''}<span class="nm ${n ? 'c' : 'o'}">${esc(s.name)} <i>${esc(s.ja)}</i></span><span class="pr" id="${id}p${n}"></span></div></div>`).join('');
   v.shots.forEach((s, k) => {
     const id = `s${k}`, sp = speak(k, t, k ? 0.22 : 0.12), d = Math.max(beats(s.sec || SEC[s.type]), fit(sp.need));
-    const o = { t, d, sky: s.sky || '', cam: 'near' };
+    const o = { t, d, sky: s.sky || '', cam: 'near', props: s.props || '' };
     if (k) sfx.push(['whoosh', t, 0.25]);
     if (s.type === 'say') {
       Object.assign(o, { cam: `s${s.side}`, talk: s.side });

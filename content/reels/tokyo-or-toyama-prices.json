@@ -1,0 +1,60 @@
+{
+ "id": "tokyo-or-toyama-prices",
+ "draft": true,
+ "guide": "starting-utilities",
+ "emoji": "🗼🏔️",
+ "hook": ["Tokyo or Toyama:", "is Toyama really cheaper?"],
+ "hook_easy": "とやまは ほんとうに やすい？",
+ "points": [
+  {"en": "The same bag of 14 foods: ¥9,852 in Tokyo's 23 wards, ¥9,639 in Toyama City. Only ¥213 less.", "easy": "おなじ たべもの 14こ：とやまは 213えん だけ やすいです。"},
+  {"en": "Electricity, gas and water for the same use, 1 month: ¥27,158 in Tokyo's 23 wards, ¥30,586 in Toyama City.", "easy": "でんき・ガス・すいどうは、とやまが 3,428えん たかいです。"},
+  {"en": "Average rent: ¥94,802 in Tokyo, ¥50,620 in Toyama Prefecture. This is the big difference.", "easy": "やちんは、とやまが 44,182えん やすいです。"}
+ ],
+ "cta": "How to start electricity, gas and water, in 5 languages",
+ "cta_lines": ["Start *electricity*,", "*gas* and *water*"],
+ "cover_ms": 3000,
+ "sources": [
+  "https://www.e-stat.go.jp/dbview?sid=0003421913",
+  "https://www.stat.go.jp/data/kouri/doukou/zuhyou/202611.xlsx",
+  "https://www.stat.go.jp/data/kouri/kouzou/pdf/g_2025.pdf",
+  "https://www.e-stat.go.jp/dbview?sid=0004021479"
+ ],
+ "caption": {
+  "ig": "🗼🏔️ Tokyo or Toyama: is Toyama really cheaper?\n\n🛒 The same bag of food: ¥9,852 in Tokyo's 23 wards, ¥9,639 in Toyama City. Only ¥213 less!\nMilk, eggs, tofu and cooking oil cost more in Toyama. Meat and vegetables cost less.\n💡 Electricity, gas and water, 1 month, for the same use: ¥27,158 in Tokyo, ¥30,586 in Toyama City. Toyama pays ¥3,428 more.\n🏠 Average rent: ¥94,802 in Tokyo, ¥50,620 in Toyama Prefecture. ¥44,182 less. This is the big one!\n\n💬 Moving to Toyama? Check first:\n1. City gas or LP gas? The bill can be very different.\n2. What is the rent, with all monthly fees?\n3. Do you need a car?\n\nWhat costs more than you expected in your town? Tell us 👇\n\n🇻🇳 Đồ ăn ở Toyama chỉ rẻ hơn 213 yên. Điện, ga, nước đắt hơn. Nhưng tiền thuê nhà rẻ hơn 44.182 yên.\n🇮🇩 Makanan di Toyama hanya 213 yen lebih murah. Listrik, gas, air lebih mahal. Tetapi sewa 44.182 yen lebih murah.\n🇯🇵 とやまは たべものの ねだんが ほとんど おなじです。でんき・ガス・すいどうは たかいです。でも、やちんは ずっと やすいです。\n\n🔖 Save this\n📤 Send it to a friend in Tokyo\n➕ Follow @liveworktoyama\n\n📘 How to start electricity, gas and water (5 languages): link in bio → liveworktoyama.com\n📊 Retail Price Survey, November 2026. The bag: rice 5 kg, bread, pork 500 g, chicken 500 g, milk 1 L, 10 eggs, tofu, cooking oil, cabbage, bean sprouts, potatoes, carrots, onions, bananas (1 kg each if no size is given; oil 900 g). Bills: 402 kWh of electricity, 1,465 MJ of city gas, 20 m³ of water with sewer (family size). Rent: 2023 Housing Survey.\n🎞️ Animation made by us. The voices are made with AI. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #tokyo #lifeinjapan #costofliving #movingtojapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama",
+  "fb": "🗼🏔️ Tokyo or Toyama: is Toyama really cheaper?\n\n🛒 The same bag of 14 foods: ¥9,852 in Tokyo's 23 wards, ¥9,639 in Toyama City. Only ¥213 less!\n💡 Electricity, gas and water for the same use, 1 month: ¥27,158 in Tokyo, ¥30,586 in Toyama City.\n🏠 Average rent: ¥94,802 in Tokyo, ¥50,620 in Toyama. This is the big one!\n\n📘 How to start electricity, gas and water: https://liveworktoyama.com/en/guides/starting-utilities/\n\n🇯🇵 たべものは ほとんど おなじ。でんき・ガス・すいどうは とやまが たかい。やちんは とやまが ずっと やすいです。\n\n📊 Retail Price Survey, Nov 2026 · Housing Survey 2023\n🎞️ Animation made by us. AI voices. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #lifeinjapan #costofliving #liveworktoyama"
+ },
+ "versus": {
+  "note": 1000,
+  "narrator": "af_heart",
+  "end_voice": "How to start electricity, gas and water: see Live and Work Toyama.",
+  "credit": "Food, bills: Retail Price Survey, Nov 2026 (family-size use) · Rent: 2023 Housing Survey",
+  "sides": [
+   {"model": "tokyo", "name": "Tokyo", "ja": "東京", "voice": "bm_george"},
+   {"model": "toyama", "name": "Toyama", "ja": "富山", "voice": "af_bella"}
+  ],
+  "shots": [
+   {"type": "round", "props": "bag", "title": ["Is ~Toyama~", "really *cheaper*?"], "easy": "おなじ たべもの 14この ねだん", "size": 92, "sec": 4.375,
+    "voice": "Is Toyama really cheaper than Tokyo? Here is the same bag of food.",
+    "names": [["Tokyo 23 wards", "23区"], ["Toyama City", "富山市"]],
+    "fact": ["3544+574+260+324+303*5+167*5+264+182+476+474+301+297+364+442", "3570+584+293+344+283*5+157*5+223+155+409+387+295+322+354+503"], "amounts": [9852, 9639]},
+   {"type": "result", "props": "bag", "win": 1, "diff": 213, "title": ["Food: only", "*¥213* less!"], "easy": "213えん しか ちがわない！", "voice": "Only two hundred and thirteen yen less!",
+    "names": [["Tokyo 23 wards", "23区"], ["Toyama City", "富山市"]]},
+   {"type": "say", "props": "veg", "side": 1, "text": ["My *meat* and", "*vegetables* cost less!"], "easy": "にくと やさいは やすいよ！", "voice": "My meat and vegetables cost less!"},
+   {"type": "say", "props": "milk", "side": 0, "text": ["But *milk* and *eggs*", "cost more there!"], "easy": "ぎゅうにゅうと たまごは たかいね！", "voice": "But milk and eggs cost more there!"},
+   {"type": "round", "props": "bills", "title": ["Electricity, gas", "and *water*, 1 month"], "easy": "でんき・ガス・すいどう 1かげつ",
+    "voice": ["Now electricity, gas and water, for the same use.", "About twenty-seven thousand yen in Tokyo.", "Over thirty thousand in Toyama!"],
+    "names": [["Tokyo 23 wards", "23区"], ["Toyama City", "富山市"]],
+    "fact": ["15775+6840+2475+2068", "14381+9987+2761+3457"], "amounts": [27158, 30586]},
+   {"type": "result", "props": "bills", "win": 0, "diff": 3428, "title": ["Toyama pays", "*¥3,428* more"], "easy": "とやまの ほうが たかい", "voice": "Toyama pays over three thousand yen more!",
+    "names": [["Tokyo 23 wards", "23区"], ["Toyama City", "富山市"]]},
+   {"type": "say", "props": "bills", "side": 0, "text": ["So... do I *win*?"], "easy": "じゃあ、わたしの かち？", "voice": "So, do I win?"},
+   {"type": "say", "props": "home", "side": 1, "text": ["Wait. Show me", "your *rent*!"], "easy": "まって。やちんは いくら？", "voice": "Wait. Show me your rent!"},
+   {"type": "round", "props": "home", "sky": "dusk", "title": ["Average *rent*,", "1 month"], "easy": "1かげつの やちん",
+    "voice": ["The average rent?", "About ninety-five thousand yen in Tokyo.", "About fifty-one thousand in Toyama!"], "amounts": [94802, 50620]},
+   {"type": "result", "props": "home", "win": 1, "diff": 44182, "title": ["*¥44,182* less.", "Rent is the big one!"], "easy": "いちばん ちがうのは やちん", "voice": "Forty-four thousand yen less, every month. Rent is the big one!"},
+   {"type": "list", "sec": 7.5, "props": "home", "side": 1, "title": ["Moving to Toyama?", "Check first:"],
+    "voice": ["Moving to Toyama? Check first.", "City gas, or L P gas?", "The rent, with all the fees?", "And do you need a car?"],
+    "items": [{"en": "City gas or LP gas?", "easy": "ガスは どっち？"}, {"en": "Rent with all monthly fees?", "easy": "やちんと まいつきの おかねは？"}, {"en": "Do you need a car?", "easy": "くるまは いる？"}]}
+  ]
+ }
+}
