@@ -1678,5 +1678,30 @@
    "engaged_jp": 19,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2026-12-31-3",
+  "date": "2026-12-31",
+  "kind": "content",
+  "title": "アパートのガイドに「引っ越すとお金がもらえる市町村」を追加",
+  "why": "オーナーの指示。富山の市町村の支援と在留資格の条件を外国語でまとめたページがサイトになかった",
+  "pages": [
+   "/guides/renting-an-apartment/"
+  ],
+  "metric": "search",
+  "undo": "見出し2つと公式リンク6本を消す",
+  "check_from": "2027-01-16",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 54,
+   "apply": 13,
+   "cta": 14,
+   "site_clicks": 2,
+   "site_impressions": 186,
+   "engaged_jp": 19,
+   "views_jp": 0
+  }
  }
 ]

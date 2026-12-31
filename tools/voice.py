@@ -3,9 +3,11 @@
 
   python3 tools/voice.py lines.json outdir     lines.json: [{"text", "voice", "speed"}] -> outdir/0.wav, 1.wav ... and lengths on stdout
 Model and packages are downloaded once to _reels/.tts (not committed). Every line is kept by its text, so only new lines are made.
+A Japanese name that is read wrong can carry its sound: "[Kurobe](/kˈuːɹoʊbˌeɪ/) City" (IPA, the way espeak writes it).
 """
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -46,7 +48,11 @@ def speak(lines, out):
             if k is None:
                 from kokoro_onnx import Kokoro
                 k = Kokoro(str(HOME / FILES[0]), str(HOME / FILES[1]))
-            a, sr = k.create(x["text"], voice=x["voice"], speed=x["speed"], lang="en-gb" if x["voice"][0] == "b" else "en-us")
+            lang, text, own = "en-gb" if x["voice"][0] == "b" else "en-us", x["text"], "](/" in x["text"]
+            if own:
+                text = "".join(p if j % 2 else (" " if p[:1] == " " else "") + k.tokenizer.phonemize(p, lang).strip() + (" " if p[-1:] == " " else "")
+                               for j, p in enumerate(re.split(r"\[[^\]]+\]\(/([^/]+)/\)", text)) if p)
+            a, sr = k.create(text, voice=x["voice"], speed=x["speed"], lang=lang, is_phonemes=own)
             loud = np.flatnonzero(np.abs(a) > 0.01)  # cut the silence around the words
             a = a[max(0, loud[0] - sr // 50): loud[-1] + sr // 12]
             rms = np.sqrt(np.mean(a[np.abs(a) > 0.02] ** 2))

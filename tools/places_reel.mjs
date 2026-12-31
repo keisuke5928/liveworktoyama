@@ -3,7 +3,7 @@
 // Used by tools/make_guide_reel.mjs when content/reels/<name>.json has "places" (see towns-that-pay-you.json):
 //   places.shots [{type:"map"|"photo"|"table", tag, title:[..], easy, lines:[{voice, add:[{num|txt|warn}]}], ...}]
 //     map     focus: ["朝日町", ..] or "all" (the camera), towns: [{name, text, sub, color:"y"|"o", line: lights up with this line}]
-//     photo   photos: names in content/photos/tall, one after the other (only real photos of that place; no faces, no logos)
+//     photo   photos: names in content/photos/tall, one after the other (only real photos of that place; no faces, no logos); zoom: 1.3 moves the subject down, under the text
 //     table   rows: [{group}] or [{a, b, c}] over the dark map
 //     add     num = a big yellow line, txt = a white line, warn = a white line with a red mark; each comes with its spoken line
 //   places.credit   the sources, shown small on the last card and in the caption
@@ -34,9 +34,9 @@ export function composePlaces(cfg, root) {
   const fit = (ns) => {  // map position that shows these towns in the middle of the screen
     const b = ns.map((n) => { if (!map.towns[n]) throw new Error(`no town ${n}`); return map.towns[n].box; });
     const x0 = Math.min(...b.map((q) => q[0])), y0 = Math.min(...b.map((q) => q[1])), x1 = Math.max(...b.map((q) => q[2])), y1 = Math.max(...b.map((q) => q[3]));
-    return { x: (x0 + x1) / 2, y: (y0 + y1) / 2, s: Math.min(980 / (x1 - x0), 700 / (y1 - y0), 1.45) };
+    return { x: (x0 + x1) / 2, y: (y0 + y1) / 2, s: Math.min(980 / (x1 - x0), 700 / (y1 - y0), 1.45), cy: ns.length < all.length ? 1050 : 950, top: ns.length < all.length ? 900 : 0 };
   };
-  const at = (c, k) => { const s = c.s * k; return `x:${r3(540 - c.x * s)},y:${r3(Math.max(1920 - map.h * s, Math.min(0, (c.cy || 950) - c.y * s)))},scale:${r3(s)}`; };
+  const at = (c, k) => { const s = c.s * k; return `x:${r3(540 - c.x * s)},y:${r3(Math.max(1920 - map.h * s, Math.min(c.top, c.cy - c.y * s)))},scale:${r3(s)}`; };
   v.shots.forEach((s, k) => {
     let x = t + (k ? 0.22 : 0.1);
     const st = say[k].map((n) => { const a = r3(x); voices.push([n, a]); x += spoken[n].sec + 0.14; return a; }), d = r3(x - t + (s.hold || 0.14)), id = `s${k}`;
@@ -45,15 +45,15 @@ export function composePlaces(cfg, root) {
       const n = s.photos.length, each = d / n;
       s.photos.forEach((p, i) => {
         files.push([path.join(root, 'content/photos/tall', `${p}.jpg`), `${p}.jpg`]);
-        clip(`${id}p${i}`, t + i * each, each + (i + 1 < n ? 0.3 : over), `<div class="full" id="${id}q${i}"><img class="ph" id="${id}i${i}" src="assets/${p}.jpg" alt=""></div>`);
+        clip(`${id}p${i}`, t + i * each, each + (i + 1 < n ? 0.3 : over), `<div class="full" id="${id}q${i}"><img class="ph"${s.zoom ? ' style="transform-origin:50% 0"' : ''} id="${id}i${i}" src="assets/${p}.jpg" alt=""></div>`);
         js += `tl.fromTo("#${id}q${i}",{opacity:0},{opacity:1,duration:.24,ease:"none"},${r3(t + i * each)});`
-          + `tl.fromTo("#${id}i${i}",{scale:${i % 2 ? 1.12 : 1.02}},{scale:${i % 2 ? 1.02 : 1.12},duration:${r3(each + 0.3)},ease:"none"},${r3(t + i * each)});`;
+          + `tl.fromTo("#${id}i${i}",{scale:${r3((s.zoom || 1) * (i % 2 ? 1.12 : 1.02))}},{scale:${r3((s.zoom || 1) * (i % 2 ? 1.02 : 1.12))},duration:${r3(each + 0.3)},ease:"none"},${r3(t + i * each)});`;
       });
       clip(`${id}sh`, t, d + over, '<div class="shade"></div>');
     } else {
       const c = fit(s.focus && s.focus !== 'all' ? s.focus : all), towns = s.towns || [];
       const lit = Object.fromEntries(towns.map((q) => [q.name, q]));
-      const shapes = all.map((n) => { const q = lit[n]; return `<path d="${map.towns[n].d}" fill="rgba(10,30,60,.25)" stroke="#fff" stroke-opacity=".75" stroke-width="${r3(3 / c.s)}"/>${q ? `<path id="${id}t${all.indexOf(n)}" d="${map.towns[n].d}" fill="${COL[q.color || 'y']}" fill-opacity=".62" stroke="#fff" stroke-width="${r3(6 / c.s)}"/>` : ''}`; }).join('');
+      const shapes = all.map((n) => { const q = lit[n]; return `<path d="${map.towns[n].d}" fill="rgba(10,30,60,.25)" stroke="#fff" stroke-opacity=".75" stroke-width="${r3(3 / c.s)}"/>${q ? `<path id="${id}t${all.indexOf(n)}" d="${map.towns[n].d}" fill="${COL[q.color || 'y']}" fill-opacity=".74" stroke="#fff" stroke-width="${r3(6 / c.s)}"/>` : ''}`; }).join('');
       clip(`${id}m`, t, d + over, `<div class="full" id="${id}f"><div class="mp" id="${id}c" style="width:${map.w}px;height:${map.h}px"><img src="assets/places.jpg" alt="" style="width:${map.w}px;height:${map.h}px"><svg viewBox="0 0 ${map.w} ${map.h}" width="${map.w}" height="${map.h}" aria-hidden="true">${shapes}</svg></div><div class="shade ${s.type === 'table' ? 'dk' : ''}"></div></div>`);
       if (k) js += `tl.fromTo("#${id}f",{opacity:0},{opacity:1,duration:.24,ease:"none"},${t});`;
       js += `tl.fromTo("#${id}c",{${at(c, s.focus && s.focus !== 'all' ? 0.72 : 0.94)}},{${at(c, 1)},duration:${s.focus && s.focus !== 'all' ? 1.5 : r3(d)},ease:"${s.focus && s.focus !== 'all' ? 'power3.out' : 'none'}"},${t});`;
@@ -61,7 +61,7 @@ export function composePlaces(cfg, root) {
         const a = q.line == null ? t + (k ? 0.35 : 0) : st[q.line], sel = `#${id}t${all.indexOf(q.name)}`;
         if (k || q.line) js += `tl.fromTo("${sel}",{opacity:0},{opacity:1,duration:.3},${r3(a)});`;
         if (!q.text) return;
-        const s1 = c.s, X = 540 - c.x * s1 + map.towns[q.name].c[0] * s1 + (q.dx || 0), Y = Math.max(1920 - map.h * s1, Math.min(0, 950 - c.y * s1)) + map.towns[q.name].c[1] * s1 + (q.dy || 0), b = r3(Math.max(a, t + 0.05) + (s.focus && s.focus !== 'all' ? 0.9 : 0.15));
+        const s1 = c.s, X = 540 - c.x * s1 + map.towns[q.name].c[0] * s1 + (q.dx || 0), Y = Math.max(1920 - map.h * s1, Math.min(c.top, c.cy - c.y * s1)) + map.towns[q.name].c[1] * s1 + (q.dy || 0), b = r3(Math.max(a, t + 0.05) + (s.focus && s.focus !== 'all' ? 0.9 : 0.15));
         clip(`${id}l${all.indexOf(q.name)}`, b, t + d - b, `<div class="lb" style="left:${Math.round(X)}px;top:${Math.round(Y)}px"><span class="${q.color || 'y'}" id="${id}b${all.indexOf(q.name)}">${esc(q.text)}${q.sub ? `<i>${esc(q.sub)}</i>` : ''}</span></div>`);
         pop(`#${id}b${all.indexOf(q.name)}`, b + 0.02, 16);
       });
@@ -73,11 +73,11 @@ export function composePlaces(cfg, root) {
       return `<p class="${kind}" id="${e}">${rich(q[kind])}</p>`;
     })).join('');
     const rows = (s.rows || []).map((q, i) => { const e = `${id}r${i}`; pop(`#${e}`, t + 0.25 + i * 0.13, 14); return q.group ? `<p class="gr ${q.color || 'y'}" id="${e}">${esc(q.group)}</p>` : `<p class="rw" id="${e}"><span>${esc(q.a)}</span><b class="y">${esc(q.b)}</b><i>${esc(q.c)}</i></p>`; }).join('');
-    clip(id, t, d, `<div class="st">${s.tag ? `<p class="tag" id="${id}g"><span>${esc(s.tag)}</span></p>` : ''}<p class="tt" id="${id}h" style="font-size:${size}px">${s.title.map(rich).join('<br>')}</p>${s.easy ? `<p class="ez" id="${id}e">${esc(s.easy)}</p>` : ''}${extra}${rows ? `<div class="tb">${rows}</div>` : ''}</div>${s.note ? `<p class="nt">${esc(s.note)}</p>` : ''}`);
+    clip(id, t, d, `<div class="st">${s.tag ? `<p class="tag" id="${id}g"><span>${esc(s.tag)}</span></p>` : ''}<p class="tt" id="${id}h" style="font-size:${size}px">${s.title.map(rich).join('<br>')}</p>${s.easy ? `<p class="ez" id="${id}e">${esc(s.easy)}</p>` : ''}${extra}${rows ? `<div class="tb">${rows}</div>` : ''}</div>${s.note ? `<p class="nt"><span>${esc(s.note)}</span></p>` : ''}`);
     if (k) { if (s.tag) pop(`#${id}g`, t + 0.08); pop(`#${id}h`, t + 0.12); if (s.easy) pop(`#${id}e`, t + 0.2); sfx.push(['whoosh', t, 0.4]); }
     t = r3(t + d);
   });
-  const E = r3(Math.max(4.2, spoken[last].sec + 0.9)), c = fit(all);
+  const E = r3(Math.max(5.2, spoken[last].sec + 0.9)), c = fit(all);
   voices.push([last, r3(t + 0.3)]);
   clip('endm', t, E, `<div class="full" id="endf"><div class="mp" id="endc" style="width:${map.w}px;height:${map.h}px"><img src="assets/places.jpg" alt="" style="width:${map.w}px;height:${map.h}px"></div><div class="shade dk"></div></div>`);
   js += `tl.fromTo("#endf",{opacity:0},{opacity:1,duration:.24,ease:"none"},${t});tl.fromTo("#endc",{${at(c, 1)}},{${at(c, 1.06)},duration:${E},ease:"none"},${t});`;
@@ -98,8 +98,8 @@ export function composePlaces(cfg, root) {
 .ez{font-family:Zen;font-size:40px;line-height:1.3;margin-top:10px;${edge(10)}}
 .num{font-size:100px;line-height:1.05;margin-top:14px;color:#ffd84d;${edge(18)}}.txt{font-size:50px;line-height:1.2;margin-top:12px;${edge(12)}}
 .warn{font-size:44px;line-height:1.2;margin:22px auto 0;width:max-content;background:rgba(8,26,53,.88);border-left:12px solid #ff6b57;border-radius:14px;padding:16px 26px}
-.nt{white-space:normal;text-wrap:balance;position:absolute;left:90px;top:1150px;width:900px;text-align:center;font-size:30px;line-height:1.25;${edge(8)}}
-.lb{position:absolute;width:0;height:0;display:flex;align-items:center;justify-content:center}.lb span{flex:none;white-space:nowrap;text-align:center;border-radius:20px;padding:8px 18px;font-size:38px;line-height:1.05;color:#0b2447;border:4px solid #0b2447}.lb .y{background:#ffd84d}.lb .o{background:#ffb48a}.lb i{display:block;font-family:Zen;font-style:normal;font-size:27px;line-height:1.2}
+.nt{position:absolute;left:90px;top:1146px;width:900px;text-align:center}.nt span{display:inline-block;text-wrap:balance;background:rgba(6,22,48,.82);border-radius:14px;padding:8px 20px;font-size:30px;line-height:1.25}
+.lb{position:absolute;width:0;height:0;display:flex;align-items:center;justify-content:center}.lb span{flex:none;white-space:nowrap;text-align:center;border-radius:20px;padding:8px 18px;font-size:38px;line-height:1.05;color:#0b2447;border:4px solid #0b2447}.lb .y{background:#ffd84d}.lb .o{background:#ffb48a}.lb i{display:block;font-family:Zen;font-style:normal;font-size:28px;line-height:1.2}
 .tb{margin-top:22px}.gr{font-size:36px;line-height:1.2;text-align:left;margin-top:18px;padding:6px 18px;border-radius:10px;color:#0b2447;width:max-content}.gr.y{background:#ffd84d;color:#0b2447}.gr.o{background:#ffb48a}
 .rw{display:flex;align-items:center;border-bottom:3px solid rgba(255,255,255,.35);padding:12px 6px;font-size:50px;line-height:1.1;text-align:left}.rw span{width:250px}.rw b{width:270px}.rw i{flex:1;font-style:normal;font-size:33px}
 .ecard{position:absolute;left:90px;width:900px;top:640px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:24px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}

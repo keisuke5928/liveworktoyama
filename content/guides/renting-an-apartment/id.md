@@ -17,6 +17,19 @@ Jika sewa 50.000 yen per bulan, totalnya sekitar 200.000–350.000 yen. Tergantu
 3. Tanyakan ke perusahaan apakah ada asrama atau kamar untuk karyawan.
 4. Bandingkan total biaya di 2–3 agen.
 
+## Adakah kota di Toyama yang memberi uang kepada orang yang pindah ke sana?
+Ada. Syarat status izin tinggal berbeda di tiap kota. Ini isi halaman resmi mereka pada 31 Desember 2026. Tanyakan ke balai kota sebelum menandatangani kontrak.
+1. Kota kecil Asahi (朝日町): hingga 800.000 yen jika Anda pindah dari luar dalam 6 bulan sejak mulai bekerja sebagai pegawai tetap di sana pada usia 29 tahun ke bawah (di atas 29 tahun: 600.000 yen). Setengah dibayar setelah 1 tahun dan setengah setelah 3 tahun. Laporkan bersama perusahaan segera setelah mulai bekerja. Untuk pekerjaan yang dimulai paling lambat 31 Maret 2027.
+2. Kota kecil Nyuzen (入善町): pasangan baru menikah, hingga 600.000 yen untuk sewa dan pindahan jika keduanya berusia 29 tahun ke bawah. Lainnya hingga 300.000 yen. Ada syarat penghasilan dan tanggal.
+3. Kota Kurobe (黒部市): 150.000 yen jika Anda menjadi pegawai tetap di kota ini dan pindah dalam 1 tahun sebelum atau sesudahnya. Ajukan setelah bekerja 6 bulan dan dalam 1 tahun sejak mulai bekerja. Beberapa perusahaan besar tidak termasuk.
+4. Kota Imizu (射水市): setengah sewa, hingga 10.000 atau 20.000 yen per bulan selama 2 tahun, untuk pasangan muda dan keluarga dengan anak. Hanya untuk penduduk tetap dan pasangan dari orang Jepang atau penduduk tetap.
+5. Kota Takaoka (高岡市, pasangan baru menikah dari luar Toyama, hingga 25.000 yen per bulan selama 2 tahun) dan Tonami (砺波市, hingga 10.000 yen per bulan): perlu izin tinggal permanen.
+
+## Apa yang perlu dicek sebelum pindah?
+1. Pegawai tetap: kontrak tanpa tanggal berakhir. Kontrak dengan tanggal berakhir tidak dihitung di Asahi dan Kurobe.
+2. Status izin tinggal: halaman Asahi, Nyuzen, dan Kurobe tidak menulis syaratnya, tetapi balai kota yang memutuskan. Bawa kartu izin tinggal saat bertanya.
+3. Jika pindah lebih cepat: ada kota yang meminta uangnya dikembalikan.
+
 ## Apakah perlu penjamin?
 1. Kebanyakan kamar memerlukan perusahaan penjamin (hoshō gaisha) atau orang yang menjamin.
 2. Perusahaan penjamin bukan asuransi. Jika Anda tidak membayar, mereka membayar dulu ke pemilik lalu menagih Anda.
@@ -75,3 +88,9 @@ Makin lama tinggal, makin kecil bagian Anda untuk hal seperti kertas dinding.
 - [Pedoman biaya saat keluar (kementerian yang sama, bahasa Jepang)](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000020.html)
 - [Batas komisi agen (kementerian yang sama, PDF, bahasa Jepang)](https://www.mlit.go.jp/totikensangyo/const/content/001750229.pdf)
 - [Buku Panduan Hidup dan Bekerja, Bab 11 Tempat Tinggal (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Bantuan pindah: Asahi (bahasa Jepang)](https://www.town.asahi.toyama.jp/soshiki/shokokanko/syoukou/2833.html)
+- [Bantuan pindah: Nyuzen (bahasa Jepang)](https://www.town.nyuzen.toyama.jp/gyosei/soshiki/kekkon_kosodate/2/2/755.html)
+- [Bantuan pindah: Kurobe (bahasa Jepang)](https://www.city.kurobe.toyama.jp/category/page.aspx?servno=7106)
+- [Bantuan pindah: Imizu (bahasa Jepang)](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=18555)
+- [Bantuan pindah: Takaoka (bahasa Jepang)](https://www.city.takaoka.toyama.jp/soshiki/kikakuka/2/2/13848.html)
+- [Bantuan pindah: Tonami (bahasa Jepang)](https://www.city.tonami.lg.jp/service/34904p/)
