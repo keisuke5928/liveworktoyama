@@ -90,6 +90,14 @@ def get(url, data=None):
             time.sleep(5 * (attempt + 1))
 
 
+def past_term(published, today):
+    """True when the usual term of a listing (to the end of the second month after it was accepted) is over."""
+    if not published:
+        return False
+    (y, m), (ty, tm) = (map(int, d.split("-")[:2]) for d in (published, today))
+    return (ty * 12 + tm) - (y * 12 + m) > 2
+
+
 def plain(s):
     s = re.sub(r"<br\s*/?>", "\n", s or "")
     s = html.unescape(re.sub(r"<[^>]+>", "", s))
@@ -474,6 +482,11 @@ def main():
     if any(j.get("basis", {}).get("kind") in OWN_TEXT for j in jobs.values()):
         due += [j for j in jobs.values() if j.get("basis", {}).get("kind") in OWN_TEXT and j["hellowork_no"] in seen_in_search
                 and j.get("checked") != today][:200]
+    # A Hello Work listing ends on the last day of the second month after its month (October -> 31 December), so many
+    # disappear at once on the 1st. Check those today too, even if they were confirmed only a day or two ago.
+    picked = {j["hellowork_no"] for j in due}
+    due += [j for j in jobs.values() if j["hellowork_no"] not in picked and j["hellowork_no"] not in seen_in_search
+            and past_term(j.get("published"), today) and j.get("checked", "")[:7] < today[:7]]
     print(f"listings to re-check: {len(due)}", file=sys.stderr)
     for i, j in enumerate(due):
         no = j["hellowork_no"]
