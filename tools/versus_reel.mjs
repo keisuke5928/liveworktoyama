@@ -119,7 +119,7 @@ export function composeVersus(cfg, root) {
   const es = speak(v.shots.length, t, 0.3), E = Math.max(beats(3.75), fit(es.need));
   shots.push({ t, d: E, sky: '', cam: Math.max(...now) / (UNITS[unit].per || note) > 38 ? 'tall' : 'near', win: v.end_win, labels: 0 });
   sfx.push(['whoosh', t, 0.3], ['pop', t + B, 0.5]);
-  clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p>${texts.length ? '<p class="aiv">AI voice · AIの こえ</p>' : ''}${v.credit ? `<p class="crd">${esc(v.credit)}</p>` : ''}</div>`);
+  clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard${v.credit ? ' tight' : ''}" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p>${texts.length ? '<p class="aiv">AI voice · AIの こえ</p>' : ''}${v.credit ? `<p class="crd">${esc(v.credit)}</p>` : ''}</div>`);
   pop('#endh', t + 0.1); pop('#ende', t + 0.5);
   t = r3(t + E);
   const dusk = shots.filter((s) => s.sky === 'dusk');
@@ -141,7 +141,7 @@ export function composeVersus(cfg, root) {
 .bub>i{position:absolute;left:430px;bottom:-46px;width:0;height:0;border:26px solid transparent;border-top:46px solid #ffad5c;border-bottom:0}.bub.r>i{border-top-color:#4fc6ea}
 .be{font-family:Zen;font-size:42px;line-height:1.35;color:#036644;margin-top:14px;letter-spacing:0;word-break:keep-all}.bub .o{color:#b04a00}.bub .c{color:#00658a}.bub .y{color:#b3261e}
 .li{font-size:64px;padding:30px 40px 26px}.it{display:flex;align-items:center;gap:24px;text-align:left;font-size:50px;line-height:1.08;margin-top:18px;letter-spacing:-.5px}.it u{flex:none;width:64px;height:64px;border-radius:50%;background:#00255f;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;font-size:38px}.it em{display:block;font-family:Zen;font-style:normal;font-size:34px;line-height:1.3;color:#036644;letter-spacing:0;word-break:keep-all}
-.aiv{font-size:30px;margin-top:14px;${edge(9)}}.crd{font-size:28px;line-height:1.3;margin-top:10px;${edge(9)}}.ecard{position:absolute;left:140px;width:800px;top:940px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}`;
+.aiv{font-size:30px;margin-top:14px;${edge(9)}}.crd{font-size:28px;line-height:1.3;margin-top:10px;${edge(9)}}.ecard{position:absolute;left:140px;width:800px;top:940px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}.tight{left:100px;width:880px;top:905px}.tight .url{font-size:68px}.tight .fol{font-size:44px;margin-top:12px;padding:12px 40px}.tight .aiv{font-size:28px;margin-top:10px}`;
   const LEAD = { pop: 0.11, whoosh: 0.065, chime: 0.41 };
   const sounds = sfx.map(([f, x, a], i) => `<audio id="fx${i}" src="assets/${f}.mp3" data-start="${r3(Math.max(0, x + 0.033 - LEAD[f]))}" data-duration="${{ pop: 0.6, whoosh: 0.5, chime: 1.6 }[f]}" data-track-index="${191 + (i % 4)}" data-volume="${texts.length ? r3(a * 0.55) : a}"></audio>`).join('')
     + voices.map((x) => `<audio id="vo${x.n}" src="assets/vo${x.n}.wav" data-start="${x.t}" data-duration="${r3(x.sec)}" data-track-index="${200 + (x.n % 2)}" data-volume="1"></audio>`).join('');
