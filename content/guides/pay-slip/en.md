@@ -5,6 +5,13 @@ Your pay slip (kyuyo meisaisho) shows what you earned and what was taken out. Ke
 
 [Calculate your take-home pay for 2027](/en/take-home-pay/) (free, 5 languages).
 
+## When do I get my first pay in Japan?
+1. Pay comes at least once a month, on a fixed day. But the first pay can come almost two months after you start.
+2. Two dates decide it: the closing day (shimebi), when the company stops counting your work, and the payday (shiharaibi).
+3. Example A: start on April 1, closing day at the end of the month, payday on the 25th of the next month. Your first pay comes on May 25. That is 54 days later.
+4. Example B: start on April 1, closing day on the 15th, payday on the 25th of the same month. You are paid on April 25, but only for April 1 to 15.
+5. Before you come: ask for both dates. The company must give them to you in writing when it hires you. Then save enough money for the days before your first pay.
+
 ## What did I earn (shikyu)?
 1. Kihonkyu: basic pay.
 2. Zangyo teate: overtime pay. Overtime is paid at least 25% more than normal pay.
@@ -39,3 +46,4 @@ Your pay slip (kyuyo meisaisho) shows what you earned and what was taken out. Ke
 - [Guidebook on Living and Working, Chapters 3, 6 and 7 (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Toyama minimum wage (Toyama Labour Bureau)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/news_topics/oshirase/_120032/R8saichin_toushin_00012.html)
 - [Ordinary and special collection of resident tax (Toyama City, Japanese)](https://www.city.toyama.lg.jp/faq/1008447/1009953/1009429.html)
+- [What a company must tell you when it hires you, with the closing day and payday (MHLW, Japanese)](https://www.mhlw.go.jp/bunya/roudoukijun/faq_kijyunhou_4.html)

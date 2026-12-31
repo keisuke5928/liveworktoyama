@@ -5,6 +5,13 @@ Slip gaji (kyuyo meisaisho) menunjukkan berapa yang Anda dapat dan apa saja yang
 
 [Hitung gaji bersih Anda tahun 2027](/id/take-home-pay/) (gratis, 5 bahasa).
 
+## Kapan saya menerima gaji pertama di Jepang?
+1. Gaji dibayar paling sedikit sebulan sekali, pada tanggal tetap. Tetapi gaji pertama bisa datang hampir dua bulan setelah Anda mulai bekerja.
+2. Ada dua tanggal penting: tanggal tutup buku (shimebi), saat perusahaan berhenti menghitung kerja Anda, dan tanggal gajian (shiharaibi).
+3. Contoh A: mulai 1 April, tutup buku akhir bulan, gajian tanggal 25 bulan berikutnya. Gaji pertama datang 25 Mei, yaitu 54 hari kemudian.
+4. Contoh B: mulai 1 April, tutup buku tanggal 15, gajian tanggal 25 bulan yang sama. Anda digaji 25 April, tetapi hanya untuk 1 sampai 15 April.
+5. Sebelum datang, tanyakan kedua tanggal ini. Perusahaan wajib memberitahukannya secara tertulis saat menerima Anda bekerja. Siapkan uang yang cukup sampai gaji pertama.
+
 ## Apa saja yang saya terima (shikyu)?
 1. Kihonkyu: gaji pokok.
 2. Zangyo teate: upah lembur. Lembur dibayar setidaknya 25% lebih tinggi dari upah biasa.
@@ -41,3 +48,4 @@ Slip gaji (kyuyo meisaisho) menunjukkan berapa yang Anda dapat dan apa saja yang
 - [Buku panduan hidup dan bekerja, Bab 3, 6, dan 7 (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Upah minimum Toyama (Biro Tenaga Kerja Toyama)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/news_topics/oshirase/_120032/R8saichin_toushin_00012.html)
 - [Penagihan biasa dan khusus pajak penduduk (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/faq/1008447/1009953/1009429.html)
+- [Hal yang wajib diberitahukan perusahaan saat menerima pekerja, termasuk tanggal tutup buku dan gajian (Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, bahasa Jepang)](https://www.mhlw.go.jp/bunya/roudoukijun/faq_kijyunhou_4.html)

@@ -5,6 +5,13 @@ Phiếu lương (kyuyo meisaisho) cho biết bạn được trả bao nhiêu và
 
 [Tính lương về tay năm 2027](/vi/take-home-pay/) (miễn phí, 5 ngôn ngữ).
 
+## Khi nào tôi nhận lương lần đầu ở Nhật?
+1. Lương được trả ít nhất mỗi tháng một lần, vào ngày cố định. Nhưng lương đầu tiên có thể đến sau gần hai tháng kể từ ngày bắt đầu làm.
+2. Có hai ngày quan trọng: ngày chốt công (shimebi) là ngày công ty ngừng tính công, và ngày trả lương (shiharaibi).
+3. Ví dụ A: bắt đầu làm ngày 1/4, chốt công cuối tháng, trả lương ngày 25 tháng sau. Lương đầu tiên là ngày 25/5, tức 54 ngày sau.
+4. Ví dụ B: bắt đầu làm ngày 1/4, chốt công ngày 15, trả lương ngày 25 cùng tháng. Bạn nhận lương ngày 25/4, nhưng chỉ cho thời gian từ 1/4 đến 15/4.
+5. Trước khi sang Nhật, hãy hỏi công ty cả hai ngày này. Khi tuyển bạn, công ty phải cho bạn biết bằng văn bản. Hãy chuẩn bị đủ tiền sống đến ngày nhận lương đầu tiên.
+
 ## Phần tiền được nhận (shikyu) gồm những gì?
 1. Kihonkyu: lương cơ bản.
 2. Zangyo teate: tiền làm thêm giờ. Làm thêm giờ được trả cao hơn lương thường ít nhất 25%.
@@ -39,3 +46,4 @@ Phiếu lương (kyuyo meisaisho) cho biết bạn được trả bao nhiêu và
 - [Sổ tay sinh hoạt và làm việc, Chương 3, 6 và 7 (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Lương tối thiểu tỉnh Toyama (Cục Lao động Toyama)](https://jsite.mhlw.go.jp/toyama-roudoukyoku/news_topics/oshirase/_120032/R8saichin_toushin_00012.html)
 - [Thu thuế cư trú thông thường và đặc biệt (TP. Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008447/1009953/1009429.html)
+- [Những điều công ty phải cho biết khi tuyển dụng, gồm ngày chốt công và ngày trả lương (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)](https://www.mhlw.go.jp/bunya/roudoukijun/faq_kijyunhou_4.html)

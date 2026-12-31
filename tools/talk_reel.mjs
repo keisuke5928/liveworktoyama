@@ -1,7 +1,7 @@
 // "Things that talk to you" guide reels (2026-12-31, the owner asked for videos in the style that spreads now: an everyday thing with a
 // face that complains and warns you). Free: own 3D models, voices made here. Used by tools/make_guide_reel.mjs when the JSON has "talk".
 // content/reels/<id>.json: {"id": <file name>, "guide", "hook", "hook_easy", "points", "cta", "sources": [...], "cover_ms",
-//   "talk": {"end_voice", "end_set", "end_who", "shots": [{"set": "pipe"|"tap"|"heater"|"car", "who": voice, "tag": [en, ja],
+//   "talk": {"end_voice", "end_set", "end_who", "shots": [{"set": "pipe"|"tap"|"heater"|"car"|"raicho" (our fixed character, with an April-May calendar), "who": voice, "tag": [en, ja],
 //     "lines": [{"voice", "title": [one or two lines], "easy", "mood": -1 angry .. 1 sad}]}]}}
 // The things only say what the guide says. The second line's start is given to the scene as cue2 (a window opens, a shovel digs).
 // title: *word* yellow. Text stays in the Instagram safe area.

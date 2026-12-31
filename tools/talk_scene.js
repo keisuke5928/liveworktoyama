@@ -83,7 +83,7 @@ const SETS = {
     const sp = mesh(new T.TorusGeometry(0.62, 0.23, 24, 40, PI), chrome, 1.52, -0.1, 0.1); g.add(sp, cyl(0.24, 0.24, 0.5, chrome, 2.14, -0.32, 0.1), cyl(0.3, 0.3, 0.16, M(0x9fb0bb, 0.3, 1), 2.14, -0.58, 0.1));
     g.add(icicle(2.14, -0.62, 0.1, 1.15, 0.2), icicle(1.98, -0.6, 0.2, 0.5, 0.07), icicle(2.27, -0.6, 0.18, 0.62, 0.08)); s.add(g);
     [-0.8, -0.3, 0.4, 0.85].forEach((x, i) => g.add(icicle(x, -0.02 - 0.05 * i, 0.98 - Math.abs(x) * 0.5, 0.001, 0.001)));
-    const f = face(g, { y: 0.42, z: 0.86, s: 1.02, gap: 0.42, skin: M(0xc3d0d9, 0.25, 0.85), iris: 0x3a9a7c, mouthZ: 0.34, bend: 0.2 });
+    const f = face(g, { y: 0.42, z: 0.86, s: 1.02, gap: 0.42, skin: M(0xc3d0d9, 0.25, 0.85), iris: 0x3a9a7c, mouthZ: 0.34, bend: 0.16 });
     const k = new T.Group(), red = M(0xd23b30, 0.25, 0, { clearcoat: 1 }); k.add(ball(0.78, red, 0, 0, 0), cyl(0.42, 0.5, 0.14, M(0x2b2b33, 0.5), 0, 0.72, 0), ball(0.12, M(0x2b2b33, 0.4), 0, 0.86, 0)); const sv = cyl(0.11, 0.2, 0.95, red, 0.92, 0.2, 0); sv.rotation.z = -0.95; const hd = mesh(new T.TorusGeometry(0.62, 0.08, 14, 40, PI), M(0x2b2b33, 0.5), 0, 0.5, 0); k.add(sv, hd); k.scale.setScalar(0.95); s.add(k);
     const st = Array.from({ length: 14 }, () => { const m = new T.Mesh(new T.SphereGeometry(0.16, 14, 10), new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.4, depthWrite: false })); s.add(m); return m; });
     return { s, g, f, sad: -0.4, look: [0.25, 0.35], tick: (t, x) => { const a = ease(x / 0.5) - ease((x - 2.3) / 0.45); k.position.set(-4.2 + 2.05 * a, 1.25 + 0.08 * Math.sin(t * 5), 1.35); k.rotation.z = -0.42 * a; const px = k.position.x + 1.3, py = k.position.y + 0.1; st.forEach((m, i) => { const u = (t * 0.9 + i / 14) % 1; m.position.set(px + 0.18 * Math.sin(i * 3 + t * 3) * u + u * 0.2, py + u * 1.3, 1.35); m.scale.setScalar(0.35 + u * 1.3); m.material.opacity = 0.42 * (1 - u) * a; }); } };
@@ -117,6 +117,41 @@ const SETS = {
     const f = face(g, { y: 0.62, z: 0.46, s: 1.05, gap: 0.5, skin: paint, iris: 0x7a4b22, mouthY: -1.34, mouthZ: 0.3 }), sn = flakes(s, 200);
     return { s, g, f, sad: -0.2, look: [0, 0.75], tick: (t, x, q) => { sn(t); const a = q.cue2 !== undefined ? clamp((x - q.cue2) / 1.5) : 0, w = Math.sin(clamp(a * 2, 0, 2) * PI); pile.scale.setScalar(1 - 0.8 * ease(a)); pile.position.y = -2.1 - 0.35 * ease(a); sh.position.set(2.6 - 1.35 * ease(a * 3), -1.2 - 0.5 * Math.abs(w), 1.9); sh.rotation.set(-0.25, -0.4, -0.35 + 0.35 * w); sh.visible = a > 0; } };
   },
+  raicho() {  // Raicho, the prefectural bird of Toyama in its white winter feathers: our fixed character, with a calendar of days
+    const s = new T.Scene(), g = new T.Group(), fe = M(0xfbfcff, 0.9, 0, { sheen: 0.6, sheenColor: new T.Color(0xcfe0ff) }), dk = M(0x23262e, 0.55); s.background = new T.Color(0x8fc4ea); s.fog = new T.Fog(0xb9dcf3, 13, 36); s.environment = envOf(0xffffff, 0xd8ecff, 0x9fb6c9); s.environmentIntensity = 0.4;
+    light(s, { key: 0xfff0d8, keyPos: [-4, 6, 7], k: 2.3, hemi: 0xdcecff, ground: 0x93a6b8, hk: 0.55 });
+    const gr = mesh(new T.PlaneGeometry(60, 40), SNOW(), 0, -1.4, -8); gr.rotation.x = -PI / 2; s.add(gr);
+    for (let i = 0; i < 9; i++) { const h = 6 + hash(i + 2) * 5, m = mesh(new T.ConeGeometry(4, h, 6), M(i % 2 ? 0xeaf3fb : 0xc9dcee, 0.9, 0, { flatShading: true }), (i - 4) * 4, -2.8 + h / 2, -20 - hash(i + 3) * 5); m.castShadow = false; s.add(m); }
+    const bird = new T.Group(), bd = ball(1.35, fe, 0, -1.05, 0); bd.scale.set(1.02, 0.98, 0.95); bird.add(bd, ball(1.02, fe, 0, 0.42, 0.12));
+    const wing = [-1, 1].map((d) => { const w = new T.Group(), m = ball(0.62, fe, 0, -0.55, 0); m.scale.set(0.34, 1.25, 0.8); w.add(m); w.position.set(d * 1.3, -0.45, 0.1); bird.add(w); return w; });
+    [-0.62, 0.62].forEach((x) => { const a = ball(0.33, fe, x, -2.3, 0.45); a.scale.set(1, 0.7, 1.35); bird.add(a); });
+    [-0.35, 0, 0.35].forEach((x) => { const a = ball(0.3, dk, x, -1.5, -1.35); a.scale.set(0.5, 0.35, 1.3); bird.add(a); });
+    bird.scale.setScalar(0.6); bird.position.y = 0.02; g.add(bird); s.add(g, lump(1.9, 0.35, 0.9, 0, -1.5, 1.7, 4));
+    const f = face(bird, { y: 0.62, z: 0.93, s: 0.86, gap: 0.45, skin: fe, iris: 0x4a2f1c, brow: 0xd8342a, mouthY: -0.74, mouthZ: 0.2, bend: 0.12 });
+    const bk = mesh(new T.ConeGeometry(0.2, 0.46, 24), dk, 0, 0.36, 1.26); bk.rotation.x = PI / 2 + 0.55; bk.scale.x = 1.25; bird.add(bk);
+    [-1, 1].forEach((d) => { const a = ball(0.17, dk, d * 0.24, 0.5, 1.0); a.scale.set(1.25, 0.6, 0.5); a.rotation.z = d * 0.35; bird.add(a); });  // the black line to the beak
+    // the calendar: April and May, days fill up from the start to the payday (54 days later)
+    const c = document.createElement('canvas'); c.width = 1100; c.height = 560; const q = c.getContext('2d'), tx = new T.CanvasTexture(c); tx.colorSpace = T.SRGBColorSpace; tx.anisotropy = 8;
+    const cal = new T.Group(); cal.add(rbox(4.0, 2.1, 0.1, 0.08, M(0xffffff, 0.6), 0, 0, 0)); const pg = new T.Mesh(new T.PlaneGeometry(3.86, 1.965), new T.MeshBasicMaterial({ map: tx, toneMapped: false })); pg.position.z = 0.07; cal.add(pg); cal.scale.setScalar(0.55); cal.position.set(0, -0.72, 1.95); cal.rotation.x = -0.06; s.add(cal);
+    const N = [['April', 30, 4], ['May', 31, 6]];  // 2027: 1 April is a Thursday, 1 May a Saturday
+    const paint = (n, close, pay) => {
+      q.fillStyle = '#fff'; q.fillRect(0, 0, 1100, 560); q.textAlign = 'center'; q.textBaseline = 'middle';
+      N.forEach(([nm, len, wd], k) => {
+        const x0 = 30 + k * 540; q.fillStyle = '#00255f'; q.beginPath(); q.roundRect(x0, 18, 500, 66, 14); q.fill(); q.fillStyle = '#fff'; q.font = '900 44px Nun'; q.fillText(nm, x0 + 250, 53);
+        for (let d = 1; d <= len; d++) {
+          const i = d - 1 + wd, x = x0 + 36 + (i % 7) * 71, y = 126 + Math.floor(i / 7) * 74, z = k * 30 + d, st = z === 1, cl = z === 30 && close, pd = z === 55 && pay;
+          q.fillStyle = st ? '#037a50' : pd ? '#e5721b' : cl ? '#00255f' : z <= n ? '#ffd84d' : '#eef2f6'; q.beginPath(); q.roundRect(x - 32, y - 32, 64, 64, 12); q.fill();
+          q.fillStyle = st || pd || cl ? '#fff' : '#22344c'; q.font = '900 34px Nun'; q.fillText(d, x, y + 2);
+        }
+      }); tx.needsUpdate = true;
+    };
+    return { s, g, f, sad: 0, look: [0, 0], steady: 1, tick: (t, x, sh) => {
+      const L = sh.lines.map((l) => l - sh.t), end = !!sh.end, n = end ? 55 : x < L[1] ? 1 + 54 * ease(x / 1.7) : x < L[2] ? 1 + 29 * ease((x - L[1] - 1.2) / 1.6) : 30 + 25 * ease((x - L[2]) / 1.1);
+      cal.visible = !end;
+      paint(Math.floor(n + 0.001), end || x >= L[1] + 2.4 || (x < L[1] && n >= 30), n >= 54.99);
+      wing.forEach((w, i) => { w.rotation.z = (i ? 1 : -1) * (0.3 + 0.3 * Math.exp(-(t % 2.9) * 3) * Math.abs(Math.sin(t * 16))); });
+    } };
+  },
 };
 const sets = {}; D.shots.forEach((q) => { sets[q.set] = sets[q.set] || SETS[q.set](); });
 
@@ -137,7 +172,7 @@ function draw(t) {
     e.bw.position.set(0, 0.06 + 0.12 * wide - 0.14 * an + 0.03 * open, 0); e.bw.rotation.z = e.d * (0.34 * an - 0.34 * sad);
   });
   o.f.mouth(open, q.end ? 0.8 : -0.35 - 0.3 * Math.abs(mood)); o.tick(t, x, q);
-  const near = q.end ? 0 : L % 2, z = (near ? 9.2 : 10.7) - 0.35 * ease(y / 2.5), a = (i % 2 ? 1 : -1) * (0.5 - 0.25 * ease(x / q.d)) * (near ? -0.7 : 1), shake = 0.05 * Math.exp(-y * 9);
+  const near = q.end || o.steady ? 0 : L % 2, z = (near ? 9.2 : 10.7) - 0.35 * ease(y / 2.5), a = (i % 2 ? 1 : -1) * (0.5 - 0.25 * ease(x / q.d)) * (near ? -0.7 : 1) * (o.steady ? 0.3 : 1), shake = 0.05 * Math.exp(-y * 9);
   cam.position.set(o.look[0] + a + shake * Math.sin(t * 90), o.look[1] + 0.5 + shake * Math.cos(t * 77), z); cam.lookAt(o.look[0], o.look[1] - (near ? 0.3 : 0.45), 0);
   r.render(o.s, cam);
 }

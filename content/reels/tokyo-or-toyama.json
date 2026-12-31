@@ -1,4 +1,5 @@
 {
+ "posted": "2026-12-31",
  "id": "tokyo-or-toyama",
  "guide": "pay-in-toyama",
  "emoji": "🗼🏔️",
@@ -9,6 +10,7 @@
  "hook_easy": "とうきょうと とやま、どっちが おかねが のこる？",
  "points": [
   {
+ "posted": "2026-12-31",
    "en": "Average rent (private rentals, 2023): ¥94,802 in Tokyo, ¥50,620 in Toyama.",
    "easy": "やちんは とやまが やすいです。"
   },
