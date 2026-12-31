@@ -1,6 +1,5 @@
 {
  "id": "send-money-home",
- "draft": true,
  "guide": "sending-money-abroad",
  "emoji": "💸🌏",
  "hook": ["Send ¥100,000 home:", "how much is the fee?"],
@@ -42,7 +41,7 @@
    {"type": "board", "side": 1, "props": "globe", "title": ["Online fee for *¥100,000*"], "voice": ["My fee for one hundred thousand yen.", "Indonesia, nine hundred and seventy-six.", "The Philippines, one thousand and seventy-eight.", "Vietnam, one thousand, two hundred and forty-four.", "Brazil, one thousand, four hundred and thirty-three.", "And China, one thousand, eight hundred and forty-seven!"],
     "items": [{"flag": "id", "en": "Indonesia", "easy": "とやまに 3,297人", "yen": 976}, {"flag": "ph", "en": "Philippines", "easy": "とやまに 2,983人", "yen": 1078}, {"flag": "vn", "en": "Vietnam", "easy": "とやまに 5,836人", "yen": 1244}, {"flag": "br", "en": "Brazil", "easy": "とやまに 2,567人", "yen": 1433}, {"flag": "cn", "en": "China", "easy": "とやまに 4,339人", "yen": 1847}]},
    {"type": "say", "side": 0, "props": "zero", "text": ["Another shop says", "*fee ¥0*. Better?"], "easy": "てすうりょう 0えんの みせは？", "voice": "Another shop says, fee zero. Is that better?"},
-   {"type": "round", "sky": "dusk", "props": "zero", "title": ["Example: *fee ¥0*,", "but a 3% worse rate"], "easy": "れい：レートが 3% わるい", "voice": ["Look at the rate! If it is three percent worse,", "you lose three thousand yen.", "A one thousand yen fee with the real rate is better."], "names": [["Fee ¥0", "わるいレート"], ["Fee ¥1,000", "いいレート"]], "fact": ["100000*3/100", "1000"], "amounts": [3000, 1000]},
+   {"type": "round", "fresh": true, "sky": "dusk", "props": "zero", "title": ["Example: *fee ¥0*,", "but a 3% worse rate"], "easy": "れい：レートが 3% わるい", "voice": ["Look at the rate! If it is three percent worse,", "you lose three thousand yen.", "A one thousand yen fee with the real rate is better."], "names": [["Fee ¥0", "わるいレート"], ["Fee ¥1,000", "いいレート"]], "fact": ["100000*3/100", "1000"], "amounts": [3000, 1000]},
    {"type": "result", "sky": "dusk", "props": "zero", "win": 1, "diff": 2000, "title": ["Fee ¥0 costs", "*¥2,000* more!"], "easy": "0えんの ほうが そん！", "voice": "Fee zero costs two thousand yen more!", "names": [["Fee ¥0", "わるいレート"], ["Fee ¥1,000", "いいレート"]], "badge": ["BETTER", "WORSE"]},
    {"type": "list", "side": 1, "props": "globe", "sec": 7.5, "title": ["Before you send:"], "voice": ["Before you send:", "Ask, how much will arrive?", "Use only a registered company.", "And keep the receipt for tax."], "items": [{"en": "\"How much will arrive?\"", "easy": "「いくら とどきますか」"}, {"en": "Registered company only", "easy": "とうろくした かいしゃ だけ"}, {"en": "Keep the receipt for tax", "easy": "レシートを とっておく（ぜいきん）"}]}
   ]
