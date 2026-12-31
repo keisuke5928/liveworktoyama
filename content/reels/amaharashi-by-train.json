@@ -1,0 +1,191 @@
+{
+ "id": "amaharashi-by-train",
+ "guide": "getting-around-without-a-car",
+ "emoji": "🌊",
+ "hook": [
+  "Snow mountains over the sea:",
+  "Amaharashi Coast, Toyama"
+ ],
+ "hook_easy": "うみの うえに ゆきの やま：あまはらし",
+ "points": [
+  {
+   "en": "Toyama Station → Takaoka (Ainokaze Toyama Railway, 19 min) → Amaharashi (JR Himi Line, 19 min). Then walk 5 minutes.",
+   "easy": "とやまえき → たかおか（19ぷん）→ あまはらし（19ぷん）。えきから あるいて 5ふん。"
+  },
+  {
+   "en": "You see the mountains best on clear days from November to March. In the afternoon the sun lights the mountains.",
+   "easy": "11がつから 3がつの はれた ひが いちばん きれいです。ごごは やまに ひが あたります。"
+  },
+  {
+   "en": "The roadside station (Michi-no-Eki Amaharashi) has a free deck, open 24 hours.",
+   "easy": "みちのえき あまはらしの デッキは むりょう、24じかん。"
+  }
+ ],
+ "cta": "More ways to go out without a car",
+ "cta_lines": [
+  "*Save* this for",
+  "your Toyama trip"
+ ],
+ "follow": "Follow @liveworktoyama",
+ "sources": [
+  "https://www.takaoka.or.jp/viewpoint/detail_3129.html",
+  "https://www.info-toyama.com/attractions/80440",
+  "https://timetable.jr-odekake.net/station-timetable/2671033001",
+  "https://timetable.jr-odekake.net/station-timetable/2671080001",
+  "https://ainokaze.co.jp/faretable/toyama",
+  "https://www.takaoka.or.jp/photo/detail_16.html"
+ ],
+ "caption": {
+  "ig": "🌊🏔️ Snow mountains over the sea: Amaharashi Coast, Toyama\n\nNo car? OK. You can go by train.\n\n✅ Toyama Station → Takaoka: Ainokaze Toyama Railway, 19 minutes (¥390)\n✅ Takaoka → Amaharashi: JR Himi Line, 19 minutes. Only 17 trains a day, so check the time first\n✅ Amaharashi Station → the coast: 5 minutes on foot. Free\n✅ Best view: clear days from November to March. In the afternoon the sun lights the mountains. Early morning is good for sunrise\n✅ Rainy or cloudy day: you usually can't see the mountains. Check the weather first\n✅ Cold? Michi-no-Eki Amaharashi, a roadside station with a café, is about 5 minutes on foot from the station. The deck is free, 24 hours\n⚠️ Heavy snow can stop trains. Check before you leave\n\n🇻🇳 Bờ biển Amaharashi: đi tàu từ ga Toyama, đổi tàu ở Takaoka. Đẹp nhất vào ngày nắng, tháng 11 đến tháng 3.\n🇮🇩 Pantai Amaharashi: naik kereta dari Stasiun Toyama, ganti di Takaoka. Paling bagus saat hari cerah, November–Maret.\n🇯🇵 あまはらし かいがん：とやまえきから でんしゃで いけます。たかおかで のりかえます。11がつから 3がつの はれた ひが きれいです。\n\n🔖 Save this\n📤 Send it to a friend you want to go with\n➕ Follow @liveworktoyama\n\n📘 Going out without a car (5 languages): link in bio → liveworktoyama.com\n📷 Photos: （C）高岡観光ナビ · the city view is from Mt. Futagami, the last photo is our own (Uchikawa, Imizu)\n🎞️ The train window and the cup are AI pictures. AIの えです。\nPrivate information site, not a public office.\n\n#amaharashi #雨晴海岸 #高岡 #takaoka #toyama #富山 #立山連峰 #himiline #lifeinjapan #liveworktoyama",
+  "fb": "🌊🏔️ Snow mountains over the sea: Amaharashi Coast, Toyama. No car? OK.\n👉 https://liveworktoyama.com/en/guides/getting-around-without-a-car/?utm_source=facebook&utm_medium=social\n\n✅ Toyama Station → Takaoka 19 min → Amaharashi 19 min (JR Himi Line, 17 trains a day). Then walk 5 minutes\n✅ Best on clear days, November to March. Afternoon sun lights the mountains\n✅ Roadside station: free deck, 24 hours\n\n🇻🇳 Đi tàu từ ga Toyama, đổi ở Takaoka. Đẹp nhất ngày nắng, tháng 11–3.\n🇮🇩 Naik kereta dari Toyama, ganti di Takaoka. Terbaik saat cerah, Nov–Maret.\n🇯🇵 とやまえきから でんしゃで いけます。はれた ひが きれいです。\n\n🔖 Save 📤 Send to a friend ➕ Follow Live & Work Toyama\n📷 Photos: （C）高岡観光ナビ · the city view is from Mt. Futagami, the last photo is our own (Uchikawa, Imizu)\n🎞️ The train window and the cup are AI pictures. AIの えです。\nPrivate information site, not a public office.\n#amaharashi #takaoka #toyama"
+ },
+ "cover_ms": 1200,
+ "draft": true,
+ "map": {
+  "film": true,
+  "silent": true,
+  "end_sec": 3.6,
+  "_photos": "The three Takaoka photos are not in this public repository (their rules forbid passing them on). Download them again from https://www.takaoka.or.jp/photo/ (IDs 16, 17, 38) and always show （C）高岡観光ナビ.",
+  "picture_prompts": {
+   "window": "Inside a small local train, a very tall window filling the upper half with clear pale sky, a calm blue winter sea low on the horizon, and one traveler in a knit hat and winter coat seen from behind sitting low in the frame, head well below the middle, no mountains",
+   "cup": "A warm cup of coffee with steam on a wooden counter in front of a very large window, a calm blue winter sea and clear sky outside, only sea and sky, no mountains, cozy café"
+  },
+  "pictures": {
+   "coast": "_reels/amaharashi/coast.jpg",
+   "cards": "_reels/amaharashi/cards.jpg",
+   "waves": "_reels/amaharashi/waves.jpg",
+   "window": "content/reels/pictures/amaharashi-by-train-window.jpg",
+   "cup": "content/reels/pictures/amaharashi-by-train-cup.jpg",
+   "tateyama": "content/photos/tall/uchikawa-tateyama-owner.jpg"
+  },
+  "end_scene": "tateyama",
+  "credit": "Photos: （C）高岡観光ナビ · Last photo: our own (Uchikawa, Imizu) · Train times: JR West, Dec 2026",
+  "shots": [
+   {
+    "scene": "coast",
+    "labels": [
+     {
+      "xy": [
+       540,
+       1200
+      ],
+      "text": "（C）高岡観光ナビ",
+      "kind": "sm"
+     }
+    ],
+    "lines": [
+     {
+      "sec": 3.2,
+      "title": [
+       "Mountains",
+       "*over the sea?*"
+      ],
+      "easy": "とやまけん たかおかし"
+     }
+    ]
+   },
+   {
+    "scene": "cards",
+    "labels": [
+     {
+      "xy": [
+       540,
+       1200
+      ],
+      "text": "（C）高岡観光ナビ",
+      "kind": "sm"
+     }
+    ],
+    "lines": [
+     {
+      "sec": 3.6,
+      "title": [
+       "*Amaharashi*",
+       "Coast, Toyama"
+      ],
+      "easy": "雨晴海岸（あまはらし かいがん）"
+     }
+    ]
+   },
+   {
+    "scene": "window",
+    "labels": [
+     {
+      "xy": [
+       290,
+       1110
+      ],
+      "text": "AI picture · AIの え",
+      "kind": "sm"
+     }
+    ],
+    "lines": [
+     {
+      "sec": 2.2,
+      "title": [
+       "No car?",
+       "*OK.*"
+      ],
+      "easy": "くるまが なくても いけます"
+     },
+     {
+      "sec": 4.2,
+      "title": [
+       "Toyama Station",
+       "→ Takaoka *19 min*",
+       "→ Amaharashi *19 min*"
+      ],
+      "easy": "でんしゃ 2ほん、あるいて 5ふん"
+     }
+    ]
+   },
+   {
+    "scene": "waves",
+    "labels": [
+     {
+      "xy": [
+       540,
+       1200
+      ],
+      "text": "（C）高岡観光ナビ",
+      "kind": "sm"
+     }
+    ],
+    "lines": [
+     {
+      "sec": 4.0,
+      "title": [
+       "Best on a *clear day,*",
+       "November to March"
+      ],
+      "easy": "11がつ〜3がつの はれた ひ"
+     }
+    ]
+   },
+   {
+    "scene": "cup",
+    "labels": [
+     {
+      "xy": [
+       540,
+       1200
+      ],
+      "text": "AI picture · AIの え",
+      "kind": "sm"
+     }
+    ],
+    "lines": [
+     {
+      "sec": 4.0,
+      "title": [
+       "Cold? Roadside station",
+       "with a *free deck,*",
+       "open *24 hours*"
+      ],
+      "easy": "みちのえきの デッキは むりょう"
+     }
+    ]
+   }
+  ]
+ }
+}

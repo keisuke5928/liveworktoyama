@@ -134,5 +134,8 @@ const weekly = cfg.week ? [
   'Private information site, not a public office.', '',
   '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama',
 ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n') : '';
-fs.writeFileSync(path.join(OUT, `${id}.txt`), `${weekly || caption}\n`);
+// "caption": {ig, fb} in the JSON = our own two texts (Instagram 2,200 letters, Facebook 1,024)
+for (const [k, n] of [['ig', 2200], ['fb', 1024]]) if (cfg.caption && cfg.caption[k].length > n) { console.error(`caption.${k} is too long`); process.exit(1); }
+fs.writeFileSync(path.join(OUT, `${id}.txt`), `${weekly || cfg.caption?.ig || caption}\n`);
+if (cfg.caption) fs.writeFileSync(path.join(OUT, `${id}.fb.txt`), `${cfg.caption.fb}\n`);
 console.log(`made _reels/${id}.mp4 (${totalDur.toFixed(1)} s, ${(fs.statSync(mp4).size / 1e6).toFixed(1)} MB) and _reels/${id}.txt`);

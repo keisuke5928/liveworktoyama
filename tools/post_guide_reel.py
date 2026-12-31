@@ -32,6 +32,8 @@ def main():
     rid = args[0] if args[0].startswith("week-") else f"guide-{args[0]}"
     conf = ROOT / f"content/reels/{args[0]}.json"
     cover_ms = json.loads(conf.read_text(encoding="utf-8")).get("cover_ms") if conf.exists() else None  # which frame is the grid thumbnail
+    if conf.exists() and json.loads(conf.read_text(encoding="utf-8")).get("draft"):
+        raise SystemExit("this reel waits for the owner's OK: remove \"draft\" after a yes")
     if rid.startswith("week-"):
         cfg = json.loads((ROOT / f"content/reels/weekly/{rid[5:]}.json").read_text(encoding="utf-8"))
         if cfg.get("draft"):
@@ -49,8 +51,10 @@ def main():
     caption = txt.read_text(encoding="utf-8").strip()
     fb = json.loads(FB_LOG.read_text(encoding="utf-8")) if FB_LOG.exists() else {}
     if rid not in fb:
-        title = caption.split("\n", 1)[0]
-        res = ig.call("me/videos", {"file_url": url, "description": caption, "title": title[:250]})
+        fbtxt = src.with_suffix(".fb.txt")  # a shorter text for Facebook, when the JSON has "caption"
+        text = fbtxt.read_text(encoding="utf-8").strip() if fbtxt.exists() else caption
+        title = text.split("\n", 1)[0]
+        res = ig.call("me/videos", {"file_url": url, "description": text, "title": title[:250]})
         log_set(FB_LOG, rid, res.get("id"))
         print(f"facebook: {res.get('id')}")
     if rid not in ig.load_log():

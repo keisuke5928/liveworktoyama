@@ -33,6 +33,9 @@ def frame(a):
     elif shot == 'tateyama':                                                                # the owner's own photo of Uchikawa and Tateyama
         hz = .735; X, Y = zoom(X, Y, 1.16+.55*ease(j*.9+.05), .54, .60); D = np.clip((Y-hz)/(1-hz), 0, 1); edge = np.clip((X-(.30-.27*D))*14, 0, 1)*np.clip((.80+.25*D-X)*14, 0, 1); A = D**.7*edge*(Y > hz)
         wy = waves(X, D, t, 5); X, Y = X+A*.006*waves(X, D, t, 9, 1.3), Y+A*.006*wy; gain = 1+A*.07*np.clip(wy, -1, 1)
+    else:                                                                                   # any other picture: a slow push in with a hand-held drift
+        k = sum(map(ord, shot)); d = 1 if k % 2 else -1; X, Y = zoom(X, Y, 1.05+.10*ease(j), .5+.12*d, .42) if shot != 'cards' else zoom(X, Y, 1.0+.03*j, .5, .5);  # cards = whole photos in frames, nothing may be cut
+        X = X+d*.010*(j-.5)+.0016*math.sin(t*1.1+k); Y = Y+.0013*math.sin(t*1.5+k*2)
     o = cv2.remap(im, ((X-.5)*wx+X0)*w-.5, Y*h-.5, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
     if not np.isscalar(gain): o = o*gain[..., None]
     o += np.random.default_rng(f).normal(0, 2.2, (H, W, 1)); cv2.imwrite(p, np.clip(o, 0, 255).astype(np.uint8))

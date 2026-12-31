@@ -1651,5 +1651,32 @@
    "engaged_jp": 19,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2026-12-31-2",
+  "date": "2026-12-31",
+  "kind": "content",
+  "title": "脱退一時金ガイドに具体的な金額",
+  "why": "いくらもらえるか（約80%、例52万5千円、国民年金の表）を公式の支給率で5言語に追加。動画の案内先にもなる",
+  "pages": [
+   "/en/guides/pension-lump-sum/",
+   "/vi/guides/pension-lump-sum/",
+   "/id/guides/pension-lump-sum/"
+  ],
+  "metric": "search",
+  "undo": "金額の見出し1つを消す",
+  "check_from": "2027-01-16",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 54,
+   "apply": 13,
+   "cta": 14,
+   "site_clicks": 2,
+   "site_impressions": 186,
+   "engaged_jp": 19,
+   "views_jp": 0
+  }
  }
 ]

@@ -26,6 +26,13 @@ Japan Pension Service menyatakan Anda hanya bisa klaim jika semua syarat ini ter
 2. Jika membayar lebih dari 60 bulan, Anda tetap hanya menerima paling banyak 60 bulan, dan semua masa pensiun Jepang sebelumnya dihapus.
 3. Jika Anda akan kembali ke Jepang, misalnya setelah pemagangan lalu Specified Skilled Worker, Japan Pension Service mengatakan Anda mungkin perlu klaim setelah setiap masa tinggal jika ingin pembayaran untuk setiap periode.
 
+## Berapa jumlah uangnya?
+1. Pensiun karyawan (Kosei Nenkin): sekitar 80% dari uang yang dipotong dari gaji Anda sendiri, paling banyak 5 tahun, setelah pajak 20,42%. Pajak ini mungkin bisa dikembalikan nanti.
+2. Contoh: gaji rata-rata 200.000 yen per bulan (termasuk bonus) selama 36 bulan. Tarifnya 3,3, jadi jumlahnya 660.000 yen. Setelah pajak sekitar 525.000 yen.
+3. Pensiun nasional (Kokumin Nenkin): sekitar setengah dari yang Anda bayar. Jika bulan pembayaran terakhir antara April 2026 dan Maret 2027: 12 bulan 107.520 yen, 36 bulan 322.560 yen, 60 bulan atau lebih 537.600 yen.
+4. Jika tidak mengajukan dalam 2 tahun, Anda tidak menerima uang ini.
+5. Setelah Anda mengajukan, tahun-tahun itu tidak lagi dihitung untuk pensiun Jepang.
+
 ## Dokumen apa yang diperlukan?
 1. Formulir klaim pembayaran sekaligus. Ada formulir bahasa Inggris, Vietnam, Indonesia, dan bahasa lain di situs Japan Pension Service.
 2. Salinan halaman paspor yang menunjukkan nama, tanggal lahir, kewarganegaraan, tanda tangan, dan status tinggal.
@@ -69,3 +76,4 @@ Japan Pension Service menyatakan Anda hanya bisa klaim jika semua syarat ini ter
 - [Kantor pajak di Toyama (Badan Pajak Nasional, bahasa Jepang)](https://www.nta.go.jp/about/organization/kanazawa/location/toyama.htm)
 - [Pemberitahuan pindah keluar saat meninggalkan Kota Toyama ke luar negeri (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008506.html)
 - [Pusat Konsultasi Satu Pintu Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Cara menghitung jumlahnya (Layanan Pensiun Jepang, bahasa Jepang)](https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html)
