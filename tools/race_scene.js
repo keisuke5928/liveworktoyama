@@ -117,7 +117,7 @@ function draw(t) {
   let i = D.shots.findIndex((s) => t < s.t + s.d); if (i < 0) i = D.shots.length - 1;
   const s = D.shots[i], x = t - s.t, u = x / s.d, sky = s.sky || 'day', C = SKY[sky], close = s.cam.startsWith('s') ? +s.cam[1] : -1;
   const V = close >= 0 ? [[who[close].x + (1 - close) * 1.1 + 0.7, 2.7, 12.6], [who[close].x + (1 - close) * 0.8 - 0.5, 2.5, 11.7], [who[close].x, s.low ? 2.35 : 0.95, 0]]
-    : { race: [[0.95, 4.3, 19.4], [-0.65, 4.0, 18.9], [0.15, 0.95, 0]], end: [[0.8, 4.3, 19.2], [-0.8, 4.0, 18.4], [0, 0.0, 0]], side: [[-5.5, 5.2, 18.0], [-3.6, 4.6, 18.2], [0, 1.1, -1]] }[s.cam];
+    : { race: [[0.95, 4.3, 19.4], [-0.65, 4.0, 18.9], [0.15, 0.95, 0]], end: [[0.8, 4.3, 19.4], [-0.8, 4.0, 18.8], [0, -0.45, 0]], side: [[-5.5, 5.2, 18.0], [-3.6, 4.6, 18.2], [0, 1.1, -1]] }[s.cam];
   cam.position.lerpVectors(va.set(...V[0]), vb.set(...V[1]), ease(u)); cam.lookAt(...V[2]);
   scene.fog.color.set(C.fog); grass.material.color.set(C.grass); sun.color.set(C.sun); hemi.color.set(C.top); hemi.groundColor.set(C.low); sun.intensity = 2.1 * C.k; hemi.intensity = 2.1 * C.k;
   leaf.forEach((c) => c.color.set(sky === 'snow' ? 0x4c8b72 : 0x3f8a68)); cap.forEach((c) => c.color.set(sky === 'snow' ? 0xf4f9fc : 0x4a9a75)); lamps.forEach((c) => c.color.set(sky === 'night' ? 0xffe9a0 : 0xffffff));
