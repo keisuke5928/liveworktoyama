@@ -8,7 +8,7 @@
  "hook_easy": "ひっこすと おかねが もらえる まち（とやまけん）",
  "points": [
   {"en": "Asahi Town: up to ¥800,000 if you move in and start a permanent job in town (29 or under; ¥600,000 if older).", "easy": "あさひまち：ひっこして まちの せいしゃいんに なると さいだい 80まんえん。"},
-  {"en": "Nyuzen Town: newlyweds, up to ¥600,000. Kurobe City: ¥150,000 for a permanent job.", "easy": "にゅうぜんまち：しんこん さいだい 60まんえん。くろべし：せいしゃいん 15まんえん。"},
+  {"en": "Nyuzen Town: newlyweds, up to ¥600,000. Kurobe City: ¥150,000 for a permanent job. These three pages list no visa rule, but ask the town hall first.", "easy": "にゅうぜんまち：しんこん さいだい 60まんえん。くろべし：せいしゃいん 15まんえん。"},
   {"en": "Imizu, Takaoka and Tonami also help with rent, but ask for permanent residence (Imizu: or a spouse visa).", "easy": "いみず・たかおか・となみは えいじゅうの ひとなど。"}
  ],
  "cta": "Renting guide in 5 languages",
@@ -26,38 +26,38 @@
    {"type": "map", "title": ["But check", "your *visa*"], "easy": "ざいりゅうしかくで ちがいます",
     "towns": [
      {"name": "朝日町", "line": 1, "text": "Asahi", "dy": -30}, {"name": "入善町", "line": 1, "text": "Nyuzen", "dx": -90, "dy": -40}, {"name": "黒部市", "line": 1, "text": "Kurobe", "dy": 30},
-     {"name": "射水市", "line": 2, "color": "o", "text": "Imizu", "dx": 50, "dy": -20}, {"name": "高岡市", "line": 2, "color": "o", "text": "Takaoka", "dx": -40}, {"name": "砺波市", "line": 2, "color": "o", "text": "Tonami", "dy": 20}],
+     {"name": "射水市", "line": 2, "color": "o", "text": "Imizu", "dx": 50, "dy": -20}, {"name": "高岡市", "line": 2, "color": "o", "text": "Takaoka", "dx": -40}, {"name": "砺波市", "line": 2, "color": "o", "text": "Tonami", "dy": -60}],
     "lines": [
      {"voice": "But check your visa."},
      {"voice": "These three pages list no visa rule.", "add": [{"txt": "Yellow: no visa rule on the page"}]},
-     {"voice": "These want permanent residence, or in Imizu, a spouse visa.", "add": [{"txt": "Orange: permanent residents"}]}]},
-   {"type": "map", "focus": ["朝日町", "入善町"], "tag": "1 · Asahi Town　あさひまち", "title": ["Move in +", "a permanent job"], "easy": "ひっこして まちの せいしゃいんに なる",
+     {"voice": "These want permanent residence, or in [Imizu](/ˈiːmiːzˌuː/), a spouse visa.", "add": [{"txt": "Orange: permanent residents"}]}]},
+   {"type": "map", "focus": ["朝日町"], "tag": "1 · Asahi Town　あさひまち", "title": ["Move in +", "a permanent job"], "easy": "ひっこして まちの せいしゃいんに なる",
     "towns": [{"name": "朝日町", "text": "Asahi", "sub": "あさひまち"}], "note": "Move within 6 months of starting work · job start by Mar 31, 2027",
     "lines": [
      {"voice": "Asahi Town. Move in, start a permanent job there,", "add": []},
      {"voice": "and get eight hundred thousand yen if you are under thirty.", "add": [{"num": "¥800,000"}, {"txt": "29 or under  (30+: ¥600,000)"}]},
      {"voice": "Half comes after one year, and half after three.", "add": [{"txt": "Half after 1 year, half after 3"}]}]},
-   {"type": "map", "focus": ["入善町", "黒部市"], "tag": "2 · Nyuzen Town　にゅうぜんまち", "title": ["*Just married?*"], "easy": "けっこんした ばかりの ふうふ",
+   {"type": "map", "focus": ["入善町"], "tag": "2 · Nyuzen Town　にゅうぜんまち", "title": ["*Just married?*"], "easy": "けっこんした ばかりの ふうふ",
     "towns": [{"name": "入善町", "text": "Nyuzen", "sub": "にゅうぜんまち"}], "note": "Married Jan 1, 2026 – Mar 31, 2027 · couple's income under ¥5 million",
     "lines": [
-     {"voice": "Nyuzen. Just married?"},
+     {"voice": "[Nyuzen](/njˈuːzˌɛn/) Town. Just married?"},
      {"voice": "Up to six hundred thousand yen for rent and moving,", "add": [{"num": "Up to ¥600,000"}]},
      {"voice": "if you are both under thirty.", "add": [{"txt": "Both 29 or under"}]}]},
    {"type": "photo", "photos": ["kurobe-gorge-autumn-owner"], "tag": "3 · Kurobe City　くろべし", "title": ["Move in +", "a permanent job"], "easy": "ひっこして しないの せいしゃいんに なる",
     "note": "Move within 1 year before or after the job starts · some big companies are not included",
     "lines": [
-     {"voice": "Kurobe. Move in with a permanent job:"},
+     {"voice": "[Kurobe](/kˈuːɹoʊbˌeɪ/) City. Move in with a permanent job:"},
      {"voice": "one hundred and fifty thousand yen, after six months at work.", "add": [{"num": "¥150,000"}, {"txt": "After 6 months at work"}]}]},
    {"type": "photo", "photos": ["uchikawa-tateyama-owner", "kaiwomaru-night-owner"], "tag": "Imizu City　いみずし", "title": ["*Rent help*", "for 2 years"], "easy": "やちんの はんぶん（2ねんかん）",
     "note": "Couples (one of you 39 or under) and young families · ¥20,000 a month only if all are 29 or under, others ¥10,000",
     "lines": [
-     {"voice": "Permanent residents and spouses: Imizu pays half your rent,"},
+     {"voice": "Permanent residents and spouses: [Imizu](/ˈiːmiːzˌuː/) City pays half your rent,"},
      {"voice": "up to four hundred and eighty thousand yen in two years.", "add": [{"num": "Up to ¥480,000"}, {"txt": "Permanent or spouse visa"}]}]},
-   {"type": "photo", "photos": ["takaoka-daibutsu-night-owner"], "tag": "Takaoka City　たかおかし", "title": ["*Newlyweds* from", "outside Toyama"], "easy": "けんがいから くる しんこんの ふうふ",
+   {"type": "photo", "photos": ["takaoka-daibutsu-night-owner"], "zoom": 1.2, "tag": "Takaoka City　たかおかし", "title": ["*Newlyweds* from", "outside Toyama"], "easy": "けんがいから くる しんこんの ふうふ",
     "note": "Half of the rent, up to ¥25,000 × 24 months · one of you under 40",
     "lines": [
-     {"voice": "Takaoka: newlyweds from outside Toyama,"},
-     {"voice": "up to six hundred thousand yen, with permanent residence.", "add": [{"num": "Up to ¥600,000"}, {"txt": "Permanent residence"}]}]},
+     {"voice": "[Takaoka](/tˌɑːkɑːˈoʊkə/) City: newlyweds from outside Toyama,"},
+     {"voice": "up to six hundred thousand yen, with permanent residence.", "add": [{"num": "Up to ¥600,000"}, {"txt": "Needs permanent residence"}]}]},
    {"type": "photo", "photos": ["auto-2026-12-16-toyama-station"], "title": ["Before you", "*move in*"], "easy": "ひっこす まえに",
     "lines": [
      {"voice": "A contract with an end date is not a permanent job.", "add": [{"warn": "End date in the contract? Not permanent"}]},

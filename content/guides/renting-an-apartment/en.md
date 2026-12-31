@@ -17,6 +17,19 @@ For a room at 50,000 yen a month, that is about 200,000 to 350,000 yen. It depen
 3. Ask your company about a dormitory or a room it rents for staff.
 4. Compare the total amount at 2 or 3 agents.
 
+## Do towns in Toyama give money to people who move in?
+Yes, some do. The rules on visas are different in each town. This is what their pages said on December 31, 2026. Always ask the town hall before you sign a contract.
+1. Asahi Town: up to ¥800,000 if you move in from outside within 6 months of starting a permanent job in town at age 29 or under (¥600,000 if older). Half is paid after 1 year and half after 3 years. Report it with your employer soon after you start. For jobs that start by March 31, 2027.
+2. Nyuzen Town: newlyweds, up to ¥600,000 for rent and moving if you are both 29 or under. Up to ¥300,000 for others. There are income and date rules.
+3. Kurobe City: ¥150,000 if you move in within 1 year before or after starting a permanent job in the city. Apply after 6 months at work and within 1 year of starting. Some big companies are not included.
+4. Imizu City: half of the rent, up to ¥10,000 or ¥20,000 a month for 2 years, for young couples and families. For permanent residents and spouses of Japanese people or permanent residents.
+5. Takaoka City (newlyweds from outside Toyama, up to ¥25,000 a month for 2 years) and Tonami City (up to ¥10,000 a month): permanent residence is needed.
+
+## What should I check before I move for the money?
+1. Permanent job: a contract with no end date. A contract with an end date does not count in Asahi or Kurobe.
+2. No visa rule: the pages of Asahi, Nyuzen and Kurobe do not list one, but the town decides. Ask with your residence card in your hand.
+3. If you leave early: some towns ask you to pay the money back.
+
 ## Do I need a guarantor?
 1. Most rooms need a guarantor company (hoshō gaisha) or a person who guarantees your rent.
 2. A guarantor company is not insurance. If you do not pay, it pays the landlord first and then asks you for the money.
@@ -75,3 +88,9 @@ The longer you live there, the smaller your share for things like wallpaper.
 - [Guideline on the cost of moving out (same ministry, Japanese)](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000020.html)
 - [Limit on agent fees (same ministry, PDF, Japanese)](https://www.mlit.go.jp/totikensangyo/const/content/001750229.pdf)
 - [Guidebook on Living and Working, Chapter 11 Housing (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Move-in support: Asahi Town (Japanese)](https://www.town.asahi.toyama.jp/soshiki/shokokanko/syoukou/2833.html)
+- [Move-in support: Nyuzen Town (Japanese)](https://www.town.nyuzen.toyama.jp/gyosei/soshiki/kekkon_kosodate/2/2/755.html)
+- [Move-in support: Kurobe City (Japanese)](https://www.city.kurobe.toyama.jp/category/page.aspx?servno=7106)
+- [Move-in support: Imizu City (Japanese)](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=18555)
+- [Move-in support: Takaoka City (Japanese)](https://www.city.takaoka.toyama.jp/soshiki/kikakuka/2/2/13848.html)
+- [Move-in support: Tonami City (Japanese)](https://www.city.tonami.lg.jp/service/34904p/)

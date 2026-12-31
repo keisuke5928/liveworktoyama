@@ -17,6 +17,19 @@ Nếu tiền nhà 50.000 yên/tháng thì tổng khoảng 200.000–350.000 yên
 3. Hỏi công ty có ký túc xá hoặc phòng thuê cho nhân viên không.
 4. So sánh tổng số tiền ở 2–3 công ty môi giới.
 
+## Ở Toyama có nơi nào cho tiền khi chuyển đến không?
+Có. Điều kiện về tư cách lưu trú khác nhau ở mỗi nơi. Đây là nội dung trên trang của các thành phố, thị trấn ngày 31/12/2026. Hãy hỏi tòa thị chính trước khi ký hợp đồng.
+1. Thị trấn Asahi (朝日町): tối đa 800.000 yên nếu bạn chuyển đến từ nơi khác trong vòng 6 tháng kể từ khi vào làm nhân viên chính thức tại thị trấn, lúc 29 tuổi trở xuống (trên 29 tuổi: 600.000 yên). Trả một nửa sau 1 năm và một nửa sau 3 năm. Nộp giấy báo cùng công ty ngay sau khi vào làm. Dành cho người bắt đầu làm trước hoặc trong ngày 31/3/2027.
+2. Thị trấn Nyuzen (入善町): vợ chồng mới cưới, tối đa 600.000 yên cho tiền nhà và chuyển nhà nếu cả hai từ 29 tuổi trở xuống. Trường hợp khác tối đa 300.000 yên. Có điều kiện về thu nhập và ngày tháng.
+3. Thành phố Kurobe (黒部市): 150.000 yên nếu bạn vào làm nhân viên chính thức trong thành phố và chuyển đến trong vòng 1 năm trước hoặc sau đó. Nộp đơn sau 6 tháng làm việc và trong vòng 1 năm từ khi vào làm. Một số công ty lớn không được tính.
+4. Thành phố Imizu (射水市): một nửa tiền nhà, tối đa 10.000 hoặc 20.000 yên mỗi tháng trong 2 năm, cho vợ chồng trẻ và gia đình có con. Chỉ dành cho người vĩnh trú và vợ/chồng của người Nhật hoặc người vĩnh trú.
+5. Thành phố Takaoka (高岡市, vợ chồng mới cưới đến từ ngoài tỉnh, tối đa 25.000 yên mỗi tháng trong 2 năm) và Tonami (砺波市, tối đa 10.000 yên mỗi tháng): cần có vĩnh trú.
+
+## Trước khi chuyển đến để nhận tiền, cần kiểm tra gì?
+1. Nhân viên chính thức: hợp đồng không có ngày kết thúc. Hợp đồng có thời hạn không được tính ở Asahi và Kurobe.
+2. Tư cách lưu trú: trang của Asahi, Nyuzen và Kurobe không ghi điều kiện, nhưng tòa thị chính là nơi quyết định. Hãy mang thẻ lưu trú đến hỏi.
+3. Nếu chuyển đi sớm: có nơi yêu cầu trả lại tiền.
+
 ## Có cần người bảo lãnh không?
 1. Phần lớn phòng cần công ty bảo lãnh (hoshō gaisha) hoặc người bảo lãnh.
 2. Công ty bảo lãnh không phải bảo hiểm. Nếu bạn không trả tiền nhà, họ trả trước cho chủ nhà rồi đòi lại bạn.
@@ -75,3 +88,9 @@ Theo hướng dẫn của nhà nước, hao mòn do sinh hoạt bình thường 
 - [Hướng dẫn về chi phí khi trả nhà (cùng bộ, tiếng Nhật)](https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000020.html)
 - [Mức tối đa của phí môi giới (cùng bộ, PDF, tiếng Nhật)](https://www.mlit.go.jp/totikensangyo/const/content/001750229.pdf)
 - [Sách hướng dẫn sinh sống và làm việc, chương 11 Nhà ở (Cục Quản lý xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
+- [Hỗ trợ chuyển đến: Asahi (tiếng Nhật)](https://www.town.asahi.toyama.jp/soshiki/shokokanko/syoukou/2833.html)
+- [Hỗ trợ chuyển đến: Nyuzen (tiếng Nhật)](https://www.town.nyuzen.toyama.jp/gyosei/soshiki/kekkon_kosodate/2/2/755.html)
+- [Hỗ trợ chuyển đến: Kurobe (tiếng Nhật)](https://www.city.kurobe.toyama.jp/category/page.aspx?servno=7106)
+- [Hỗ trợ chuyển đến: Imizu (tiếng Nhật)](https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=18555)
+- [Hỗ trợ chuyển đến: Takaoka (tiếng Nhật)](https://www.city.takaoka.toyama.jp/soshiki/kikakuka/2/2/13848.html)
+- [Hỗ trợ chuyển đến: Tonami (tiếng Nhật)](https://www.city.tonami.lg.jp/service/34904p/)
