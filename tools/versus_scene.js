@@ -126,8 +126,25 @@ k3.fillStyle = '#b9cf86'; k3.fillRect(0, 0, 256, 128); k3.strokeStyle = 'rgba(90
 const tex3 = new T.CanvasTexture(c3); tex3.colorSpace = T.SRGBColorSpace;
 const mt = new T.MeshLambertMaterial({ map: tex3 }), ms = mat(0xa9c274), me = mat(0x93b05c), sn = mat(0xffffff, { flatShading: false }), sb = mat(0xdbe9f6);
 const PILES = { note: [NG, [side, side, top, top, side, side]], mat: [new T.BoxGeometry(1.75, NOTE_H * 0.8, 0.9), [ms, ms, mt, mt, me, me]], snow: [new T.CylinderGeometry(0.9, 0.94, NOTE_H * 0.9, 24), [sb, sn, sn]] };
-const MAXN = 400, stacks = who.map((o) => { const ms = {}; for (const [k, [ge, ma]] of Object.entries(PILES)) { if (!D.moves.some((x) => (x.pile || 'note') === k)) continue; const m = new T.InstancedMesh(ge, ma, MAXN); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; scene.add(m); ms[k] = m; }
-  const coin = new T.Mesh(new T.CylinderGeometry(0.27, 0.27, 0.09, 28), mat(0xffc93c, { flatShading: false })); coin.castShadow = true; scene.add(coin); return { ms, coin }; });
+// clocks (discs, with a big alarm clock on top) and small cars: a pile can have several parts, and pieces higher than a note (PH)
+const PH = { clock: 3.6, car: 14.5 };
+PILES.clock = [new T.CylinderGeometry(0.72, 0.72, NOTE_H * 3.2, 32), [mat(0xf26b4e, { flatShading: false }), mat(0xfffdf5), mat(0xfffdf5)]];
+const CS = 0.72;  // size of a car
+const carShape = new T.Shape([[-0.78, 0.1], [0.78, 0.1], [0.8, 0.3], [0.5, 0.36], [0.3, 0.6], [-0.42, 0.6], [-0.58, 0.36], [-0.8, 0.32]].map(([x, y]) => new T.Vector2(x, y)));
+const winShape = new T.Shape([[-0.46, 0.37], [0.38, 0.37], [0.24, 0.55], [-0.37, 0.55]].map(([x, y]) => new T.Vector2(x, y)));
+const ext = (sh, d) => { const g = new T.ExtrudeGeometry(sh, { depth: d, bevelEnabled: false }); g.translate(0, -0.31, -d / 2); g.scale(CS, CS, CS); return g; };
+const wheels = (x) => { const g = new T.CylinderGeometry(0.13, 0.13, 0.76, 16); g.rotateX(Math.PI / 2); g.translate(x, -0.2, 0); g.scale(CS, CS, CS); return g; };
+PILES.car = [ext(carShape, 0.7), mat(0xef5b4c), [[ext(winShape, 0.73), mat(0xd8f1ff)], [wheels(-0.46), mat(0x23324a)], [wheels(0.46), mat(0x23324a)]]];
+const alarm = () => {
+  const g = new T.Group(), face = new T.Mesh(new T.CylinderGeometry(0.5, 0.5, 0.26, 40), [mat(0xf26b4e, { flatShading: false }), mat(0xfffdf5, { flatShading: false }), mat(0xf26b4e)]); face.rotation.x = Math.PI / 2; face.position.y = 0.62; face.castShadow = true; g.add(face);
+  [-1, 1].forEach((d) => { const b = new T.Mesh(new T.SphereGeometry(0.17, 18, 12), mat(0xffc93c, { flatShading: false })); b.position.set(d * 0.34, 1.1, 0); b.castShadow = true; const f = box(0.09, 0.26, 0.12, 0x23324a, d * 0.3, 0.13, 0); f.rotation.z = d * 0.4; g.add(b, f); });
+  for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; g.add(box(0.035, 0.035, 0.02, 0x23324a, Math.sin(a) * 0.41, 0.62 + Math.cos(a) * 0.41, 0.14)); }
+  const hand = (l, w) => { const h = new T.Group(), m = box(w, l, 0.03, 0x0b2447, 0, l / 2 - 0.03, 0); h.add(m); h.position.set(0, 0.62, 0.16); g.add(h); return h; };
+  const o = { g, min: hand(0.38, 0.045), hr: hand(0.25, 0.065) }; g.visible = false; g.scale.setScalar(0.68); scene.add(g); return o;
+};
+const MAXN = 400, stacks = who.map((o) => { const ms = {}; for (const [k, [ge, ma, more]] of Object.entries(PILES)) { if (!D.moves.some((x) => (x.pile || 'note') === k)) continue; const m = new T.InstancedMesh(ge, ma, MAXN); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; scene.add(m); ms[k] = m;
+    m.more = (more || []).map(([g2, m2]) => { const x = new T.InstancedMesh(g2, m2, MAXN); x.instanceMatrix = m.instanceMatrix; x.frustumCulled = false; x.castShadow = true; scene.add(x); return x; }); }
+  const coin = new T.Mesh(new T.CylinderGeometry(0.27, 0.27, 0.09, 28), mat(0xffc93c, { flatShading: false })); coin.castShadow = true; scene.add(coin); return { ms, coin, alarm: ms.clock ? alarm() : null }; });
 const Q = new T.Quaternion(), Eu = new T.Euler(), P = new T.Vector3(), S = new T.Vector3(), M = new T.Matrix4();
 
 // every note's life: it lands at a time and may fly away at a later one. Filled from D.moves: [{t, side, from, to, dur}]
@@ -171,7 +188,7 @@ function draw(t) {
     const sway = 0.02 * Math.sin(t * 2.3 + n * 2);
     life[n].forEach((l, j) => {
       if (j >= MAXN) return; const im = st.ms[l.pile];
-      const yy = base + (l.i + 0.5) * NOTE_H, jx = (hash(l.i * 3 + n) - 0.5) * 0.09 + sway * l.i * 0.03, jz = (hash(l.i * 5 + n) - 0.5) * 0.07, jr = (hash(l.i * 7 + n) - 0.5) * 0.12;
+      const ph = PH[l.pile] || 1, yy = base + (l.i + 0.5) * NOTE_H * ph, jx = (hash(l.i * 3 + n) - 0.5) * 0.09 + sway * l.i * 0.03, jz = (hash(l.i * 5 + n) - 0.5) * 0.07, jr = (hash(l.i * 7 + n) - 0.5) * 0.12;
       const f = t - (l.on - 0.55);
       if (f < 0 || t > l.off + 1.1) return;
       if (t > l.off) { const z = t - l.off, d = n ? 1 : -1; P.set(bx + jx + d * z * (3 + hash(l.i) * 4), yy + z * 3.4 - z * z * 1.5 + hash(l.i + 9), tz + (hash(l.i + 4) - 0.2) * 4 * z); Eu.set(z * 7 * (hash(l.i + 1) - 0.5), z * 6, z * 8 * (hash(l.i + 2) - 0.5)); }
@@ -182,6 +199,10 @@ function draw(t) {
     const c = coins[n].find((l) => t >= l.on - 0.4 && t < l.off);
     st.coin.visible = !!c;
     if (c) { const g = 1 - Math.min(1, (t - c.on + 0.4) / 0.4); st.coin.position.set(bx, base + c.n * NOTE_H + 0.05 + g * g * 5, tz + 0.1); st.coin.rotation.set(g * 9, 0, 0); }
+    if (st.alarm) {  // stands on the last clock; its hands turn while the hours are counted
+      const L = life[n].filter((l) => l.pile === 'clock' && t >= l.on && t < l.off), nn = L.length, last = nn ? Math.max(...L.map((l) => l.on)) : 0, g = st.alarm;
+      g.g.visible = nn > 0; if (nn) { g.g.position.set(bx, base + nn * NOTE_H * PH.clock, tz); g.g.rotation.set(0, ry * 0.5, 0.05 * Math.sin(t * 40) * Math.max(0, 1 - (t - last) / 0.5)); const a = -(t * 5 + nn * 0.7); g.min.rotation.z = a; g.hr.rotation.z = a / 12 - 1; }
+    }
     // the labels follow the feet
     const e = document.getElementById(`foot${n}`);
     P.set(o.w.position.x, 0, 1.1).project(cam);

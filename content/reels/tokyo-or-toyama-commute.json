@@ -1,0 +1,246 @@
+{
+ "draft": true,
+ "id": "tokyo-or-toyama-commute",
+ "guide": "getting-around-without-a-car",
+ "emoji": "🗼🏔️",
+ "hook": [
+  "Tokyo or Toyama:",
+  "who loses more time?"
+ ],
+ "hook_easy": "とうきょうと とやま、つうきんは どっちが ながい？",
+ "points": [
+  {
+   "en": "Average commute, both ways, on a weekday: 95 minutes in Tokyo, 64 minutes in Toyama.",
+   "easy": "つうきんは とうきょうが 95ふん、とやまが 64ぷんです。"
+  },
+  {
+   "en": "Private cars per 100 homes: 40 in Tokyo, 160 in Toyama.",
+   "easy": "くるまは とうきょうが 40だい、とやまが 160だいです。"
+  },
+  {
+   "en": "A rented parking space per month: ¥27,789 in central Tokyo, ¥5,833 in Toyama City.",
+   "easy": "ちゅうしゃじょうは とやまが やすいです。"
+  }
+ ],
+ "cta": "Living in Toyama without a car, in 5 languages",
+ "cta_lines": [
+  "Toyama",
+  "*without a car*"
+ ],
+ "cover_ms": 3000,
+ "sources": [
+  "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032224179&fileKind=0",
+  "https://www.airia.or.jp/publish/file/kenbetsu_2026.pdf",
+  "https://www.e-stat.go.jp/dbview?sid=0003421913"
+ ],
+ "caption": {
+  "ig": "🗼🏔️ Tokyo or Toyama: who loses more time going to work?\n\n✅ Commute, there and back, on a weekday: 95 minutes in Tokyo, 64 minutes in Toyama. With 240 days a year that is 380 hours and 256 hours. The difference: 124 hours, or 5 full days!\n✅ Private cars per 100 homes: 40 in Tokyo, 160 in Toyama. In Tokyo, trains are often enough. In many parts of Toyama you may need a car.\n✅ A rented parking space per month: ¥27,789 in central Tokyo (23 wards), ¥5,833 in Toyama City.\n\n💬 Moving to Toyama? Ask first:\n1. Is there a station near work?\n2. Does the company pay for the trip?\n3. Do you need a car?\n\nHow long is YOUR trip to work? Tell us in the comments 👇\n\n🇻🇳 Đi làm và về mỗi ngày: Tokyo 95 phút, Toyama 64 phút. Nhưng ở Toyama nhiều nơi cần có ô tô.\n🇮🇩 Pergi-pulang kerja per hari: Tokyo 95 menit, Toyama 64 menit. Tetapi di Toyama banyak tempat perlu mobil.\n🇯🇵 つうきんは いきと かえりで、とうきょう 95ふん、とやま 64ぷんです。でも、とやまは くるまが いる ところが おおいです。\n\n🔖 Save this\n📤 Send it to a friend in Tokyo\n➕ Follow @liveworktoyama\n\n📘 Living in Toyama without a car (5 languages): link in bio → liveworktoyama.com\n📊 Commute (to work or school, average of people who went): Survey on Time Use and Leisure Activities 2021. Cars: AIRIA, March 2026. Parking: Retail Price Survey, November 2026.\n🎞️ Animation made by us. The voices are made with AI. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #tokyo #lifeinjapan #workinjapan #commute #movingtojapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama",
+  "fb": "🗼🏔️ Tokyo or Toyama: who loses more time going to work?\n\n✅ There and back, on a weekday: 95 minutes in Tokyo, 64 in Toyama. In 240 days: 380 and 256 hours. That is 5 full days!\n✅ Private cars per 100 homes: 40 in Tokyo, 160 in Toyama. In many parts of Toyama you may need a car.\n✅ Parking per month: ¥27,789 in Tokyo's 23 wards, ¥5,833 in Toyama City.\n\n📘 Living in Toyama without a car: https://liveworktoyama.com/en/guides/getting-around-without-a-car/\n\n🇯🇵 とやまは つうきんが みじかいです。でも、くるまが いる ところが おおいです。\n\n📊 Time Use Survey 2021 (work or school) · AIRIA, March 2026 · Retail Price Survey, November 2026\n🎞️ Animation made by us. AI voices. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #lifeinjapan #workinjapan #liveworktoyama"
+ },
+ "versus": {
+  "note": 1000,
+  "narrator": "af_heart",
+  "end_voice": "How to live in Toyama without a car: see Live and Work Toyama.",
+  "credit": "Commute: 2021 Time Use Survey, 240 days · Cars: AIRIA, Mar 2026 · Parking: Retail Price Survey, Nov 2026",
+  "sides": [
+   {
+    "model": "tokyo",
+    "name": "Tokyo",
+    "ja": "東京",
+    "voice": "bm_george"
+   },
+   {
+    "model": "toyama",
+    "name": "Toyama",
+    "ja": "富山",
+    "voice": "af_bella"
+   }
+  ],
+  "shots": [
+   {
+    "type": "round",
+    "unit": "hour",
+    "title": [
+     "^Tokyo^ or ~Toyama~?",
+     "Commute, *1 year*"
+    ],
+    "easy": "1ねんの つうきん じかん",
+    "voice": "Tokyo, or Toyama? This is one year of going to work.",
+    "fact": [
+     "95*240/60",
+     "64*240/60"
+    ],
+    "amounts": [
+     380,
+     256
+    ],
+    "size": 82,
+    "sec": 3.75
+   },
+   {
+    "type": "result",
+    "win": 1,
+    "diff": 124,
+    "badge": [
+     "LESS",
+     "MORE"
+    ],
+    "title": [
+     "*124 hours* less",
+     "= 5 full days!"
+    ],
+    "easy": "とやまは 124じかん みじかい",
+    "voice": "In Toyama, you get back one hundred and twenty-four hours. That is five full days!"
+   },
+   {
+    "type": "say",
+    "side": 0,
+    "text": [
+     "*95 minutes* a day,",
+     "there and back..."
+    ],
+    "easy": "いきと かえりで 95ふん…",
+    "voice": "Ninety-five minutes a day, there and back."
+   },
+   {
+    "type": "say",
+    "side": 1,
+    "text": [
+     "Only *64* here!"
+    ],
+    "easy": "とやまは 64ぷん！",
+    "voice": "Only sixty-four here!"
+   },
+   {
+    "type": "say",
+    "side": 0,
+    "text": [
+     "But you need",
+     "a *car*!"
+    ],
+    "easy": "でも、くるまが いるでしょ！",
+    "voice": "But you need a car!"
+   },
+   {
+    "type": "round",
+    "unit": "car",
+    "title": [
+     "Cars per",
+     "*100 homes*"
+    ],
+    "easy": "100の いえに くるまは なんだい？",
+    "voice": [
+     "Cars for every one hundred homes?",
+     "Forty in Tokyo.",
+     "One hundred and sixty in Toyama!"
+    ],
+    "amounts": [
+     40,
+     160
+    ]
+   },
+   {
+    "type": "result",
+    "win": 0,
+    "diff": 120,
+    "badge": [
+     "FEWER",
+     "MORE"
+    ],
+    "title": [
+     "In ^Tokyo^, trains",
+     "are often *enough*"
+    ],
+    "easy": "とうきょうは でんしゃが べんり",
+    "voice": "In Tokyo, trains are often enough."
+   },
+   {
+    "type": "say",
+    "side": 1,
+    "text": [
+     "And where do",
+     "you *park*?"
+    ],
+    "easy": "じゃあ、どこに とめるの？",
+    "voice": "And where do you park?"
+   },
+   {
+    "type": "round",
+    "sky": "dusk",
+    "title": [
+     "Parking,",
+     "*1 month*"
+    ],
+    "easy": "ちゅうしゃじょう 1かげつ",
+    "names": [
+     [
+      "Tokyo 23 wards",
+      "23区"
+     ],
+     [
+      "Toyama City",
+      "富山市"
+     ]
+    ],
+    "voice": [
+     "One month of parking?",
+     "About twenty-eight thousand yen in Tokyo.",
+     "Under six thousand in Toyama City!"
+    ],
+    "amounts": [
+     27789,
+     5833
+    ]
+   },
+   {
+    "type": "result",
+    "win": 1,
+    "diff": 21956,
+    "title": [
+     "*¥21,956* less",
+     "every month"
+    ],
+    "easy": "まいつき こんなに ちがう",
+    "voice": "That is about twenty-two thousand yen less, every month!",
+    "names": [
+     [
+      "Tokyo 23 wards",
+      "23区"
+     ],
+     [
+      "Toyama City",
+      "富山市"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "side": 1,
+    "title": [
+     "Moving to Toyama?",
+     "Ask first:"
+    ],
+    "voice": [
+     "Moving to Toyama? Ask first.",
+     "Is there a station near work?",
+     "Does the company pay for the trip?",
+     "And do you need a car?"
+    ],
+    "items": [
+     {
+      "en": "A station near work?",
+      "easy": "しごとの ちかくに えきが ある？"
+     },
+     {
+      "en": "Does the company pay for the trip?",
+      "easy": "つうきんの おかねは でる？"
+     },
+     {
+      "en": "Do you need a car?",
+      "easy": "くるまは いる？"
+     }
+    ]
+   }
+  ]
+ }
+}

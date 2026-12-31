@@ -9,10 +9,11 @@
 //          {type:"round", title:[..], easy, amounts:[a, b], sky}   the notes land and the prices count
 //          {type:"result", win:0|1, title:[..], easy}              the winner jumps; the difference is checked if "diff" is given
 //          {type:"list", side, title:[..], items:[{en, easy}]}     up to 3 things to remember
-//          round: unit:"m2"|"cm"|"hour"            piles of tatami mats or snow instead of notes (UNITS); a new pile starts from nothing
+//          round: unit:"m2"|"cm"|"hour"|"car"      piles of tatami mats, snow, clocks or cars instead of notes (UNITS); a new pile starts from nothing
 //          round: fact:[a, b]                       where the amounts come from, checked: numbers, or sums such as "1280*160-94802"
 //          result: more:true, badge:[win, lose]     the bigger one wins ("BIGGER"/"SMALLER" by default)
-//          round: names:[[name, ja], [name, ja]]   other labels for this shot
+//          round: size:80                            the biggest letters of the title (short enough for the pin mark on the profile grid)
+//          round, result: names:[[name, ja], [name, ja]]   other labels for this shot
 //          every shot: sec (seconds, at least), sky:"dusk", voice (owner 2026-12-30: "read it aloud"): the words to read, a string or a
 //          list. The last two lines of a round start with the two amounts; line 2, 3 ... of a list start with item 1, 2 ...
 //   narrator, sides[].voice   Kokoro voices (tools/voice.py, $0): af_ / am_ American, bf_ / bm_ British. end_voice: the closing card
@@ -29,8 +30,11 @@ const rich = (s) => esc(s).replace(/\*([^*]+)\*/g, '<b class="y">$1</b>').replac
 const r3 = (x) => Math.round(x * 1000) / 1000;
 const yen = (n) => `¥${n.toLocaleString('en-US')}`;
 // how other things than yen are piled up: pile = what the 3D world draws, per = how much one piece is, post = what is written after the number
-const UNITS = { yen: { pile: 'note' }, m2: { pile: 'mat', per: 2, post: ' m²' }, cm: { pile: 'snow', per: 5, post: ' cm' } };
-const calc = (x) => { if (!/^[\d+*\s-]+$/.test(String(x))) throw new Error(`not a sum: ${x}`); return Function(`return ${x}`)(); };
+const UNITS = { yen: { pile: 'note' }, m2: { pile: 'mat', per: 2, post: ' m²' }, cm: { pile: 'snow', per: 5, post: ' cm' },
+  hour: { pile: 'clock', per: 40, h: 4.6, post: ' hours' }, car: { pile: 'car', per: 40, h: 14.5, post: ' cars' } };
+// is a pile too high for the near camera? (h = how many notes high one piece is)
+const tall = (un, amounts, note) => Math.max(...amounts) / (UNITS[un].per || note) * (UNITS[un].h || 1) > 38;
+const calc = (x) => { if (!/^[\d+*/\s-]+$/.test(String(x))) throw new Error(`not a sum: ${x}`); return Function(`return ${x}`)(); };
 const SEC = { say: 2.5, round: 4.375, result: 2.5, list: 4.375 };
 const beats = (s) => Math.max(2, Math.round(s / B)) * B;
 
@@ -83,8 +87,8 @@ export function composeVersus(cfg, root) {
       unit = un;
       const fmt = U.per ? { pre: '', post: U.post, step: 1 } : { pre: '¥', post: '', step: note };
       const drop = s.amounts.some((a, n) => a < now[n]), t0 = k ? t + 0.75 : t + 0.05, len = k ? 1.05 : 0.8;
-      o.cam = Math.max(...s.amounts.map(piece)) > 38 * note ? 'tall' : 'near'; o.labels = 1;
-      clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id, null, s.names)}`);
+      o.cam = tall(un, s.amounts, note) ? 'tall' : 'near'; o.labels = 1;
+      clip(id, t, d, `${head(`${id}h`, s.title, s.easy, s.size)}${labels(id, null, s.names)}`);
       const f = [];
       const cue = sp.starts.length > 2 ? sp.starts.slice(-2) : null;
       s.amounts.forEach((a, n) => {
@@ -103,8 +107,8 @@ export function composeVersus(cfg, root) {
       const diff = Math.abs(now[0] - now[1]);
       if ((now[0] < now[1] ? 0 : 1) !== (s.more ? 1 - s.win : s.win)) throw new Error(`the winner is not the ${s.more ? 'bigger' : 'cheaper'} one`);
       if (s.diff !== diff) throw new Error(`the difference is ${diff}, the JSON says ${s.diff}`);
-      Object.assign(o, { win: s.win, labels: 1, cam: Math.max(...now) / (UNITS[unit].per || note) > 38 ? 'tall' : 'near' });
-      clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id, { win: s.win, words: s.badge || (s.more ? ['MORE', 'LESS'] : ['CHEAPER', 'MORE']) })}`);
+      Object.assign(o, { win: s.win, labels: 1, cam: tall(unit, now, note) ? 'tall' : 'near' });
+      clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id, { win: s.win, words: s.badge || (s.more ? ['MORE', 'LESS'] : ['CHEAPER', 'MORE']) }, s.names)}`);
       js += `ticks.push(()=>{${JSON.stringify(now.map((a) => (UNITS[unit].per ? a + UNITS[unit].post : yen(a))))}.forEach((x,n)=>{document.getElementById("${id}p"+n).textContent=x})});`;
       pop(`#${id}h`, t + 0.08, 20); pop(`#${id} .bd`, t + 0.3, 20); sfx.push(['chime', t + 0.12, 0.5]);
     } else if (s.type === 'list') {
@@ -117,7 +121,7 @@ export function composeVersus(cfg, root) {
     shots.push(o); t = r3(t + d);
   });
   const es = speak(v.shots.length, t, 0.3), E = Math.max(beats(3.75), fit(es.need));
-  shots.push({ t, d: E, sky: '', cam: Math.max(...now) / (UNITS[unit].per || note) > 38 ? 'tall' : 'near', win: v.end_win, labels: 0 });
+  shots.push({ t, d: E, sky: '', cam: tall(unit, now, note) ? 'tall' : 'near', win: v.end_win, labels: 0 });
   sfx.push(['whoosh', t, 0.3], ['pop', t + B, 0.5]);
   clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard${v.credit ? ' tight' : ''}" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p>${texts.length ? '<p class="aiv">AI voice · AIの こえ</p>' : ''}${v.credit ? `<p class="crd">${esc(v.credit)}</p>` : ''}</div>`);
   pop('#endh', t + 0.1); pop('#ende', t + 0.5);
