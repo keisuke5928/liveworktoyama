@@ -7,7 +7,7 @@ description: Kerja pabrik di Jepang: gaji dari lowongan di Toyama, jenis pekerja
 3. Memeriksa produk dan mengemas.
 4. Pabrik makanan: bento, roti, olahan ikan.
 
-Toyama punya banyak pabrik logam, aluminium, obat, kimia dan makanan. Lowongan terbaru ada di bagian bawah halaman ini.
+Toyama punya banyak pabrik logam, aluminium, obat, kimia dan makanan. Pabrik menghasilkan sekitar 30% ekonomi Toyama (tahun fiskal 2023). Lowongan terbaru ada di bagian bawah halaman ini.
 
 ## Bisakah bekerja di pabrik dengan visa Tokutei Ginou?
 Bisa. Ada bidang "manufaktur produk industri" dan "manufaktur makanan dan minuman".
@@ -38,3 +38,4 @@ Lowongan pabrik terbaru di Toyama ada di bagian bawah halaman ini. Situs ini tid
 +++ links
 - [Tokutei Ginou bidang manufaktur produk industri (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/policies/ssw/manufacturing.html)
 - [Tokutei Ginou (Badan Imigrasi)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
+- [Ekonomi Toyama tahun fiskal 2023 (Prefektur Toyama, PDF bahasa Jepang)](https://www.pref.toyama.jp/documents/53839/r5gaiyouban.pdf)

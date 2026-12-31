@@ -7,7 +7,7 @@ description: 外国人が日本の工場で働くための情報。仕事の種�
 3. 製品の検査、梱包
 4. 食品工場：弁当、パン、水産加工など
 
-富山には金属・アルミ、医薬品、化学、食品の工場が多くあります。最新の求人はこのページの下にあります。
+富山には金属・アルミ、医薬品、化学、食品の工場が多くあります。製造業は富山県の経済の約30%を占めています（2023年度）。最新の求人はこのページの下にあります。
 
 ## 特定技能で工場で働ける？
 働けます。「工業製品製造業」と「飲食料品製造業」の分野があります。
@@ -35,3 +35,4 @@ description: 外国人が日本の工場で働くための情報。仕事の種�
 +++ links
 - [特定技能「工業製品製造業分野」（出入国在留管理庁）](https://www.moj.go.jp/isa/policies/ssw/manufacturing.html)
 - [在留資格「特定技能」（出入国在留管理庁）](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
+- [令和5年度 県民経済計算（富山県、PDF）](https://www.pref.toyama.jp/documents/53839/r5gaiyouban.pdf)

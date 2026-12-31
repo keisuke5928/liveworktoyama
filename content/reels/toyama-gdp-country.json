@@ -1,0 +1,230 @@
+{
+ "id": "toyama-gdp-country",
+ "draft": true,
+ "guide": "working-in-factories",
+ "emoji": "🏔️🌍",
+ "hook": [
+  "Toyama's economy",
+  "= which country?"
+ ],
+ "hook_easy": "とやまと おなじ けいざいの くには？",
+ "points": [
+  {
+   "en": "Toyama's economy (GDP) is about $36 billion, almost the same as Senegal ($35.1 billion).",
+   "easy": "とやまの けいざいは セネガルと ほとんど おなじです。"
+  },
+  {
+   "en": "Toyama has 1 million people. Senegal has 18 million.",
+   "easy": "とやまは 100まんにん、セネガルは 1,800まんにんです。"
+  },
+  {
+   "en": "Factories make 30% of Toyama's economy.",
+   "easy": "とやまの けいざいの 30%は こうじょうです。"
+  }
+ ],
+ "cta": "Factory jobs in Toyama, in 5 languages",
+ "cta_lines": [
+  "*Factory* jobs",
+  "in *Toyama*"
+ ],
+ "cover_ms": 5600,
+ "sources": [
+  "https://www.pref.toyama.jp/documents/53839/r5gaiyouban.pdf",
+  "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD",
+  "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL",
+  "https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.KD.ZG",
+  "https://api.worldbank.org/v2/country/JPN/indicator/PA.NUS.FCRF"
+ ],
+ "caption": {
+  "ig": "🏔️🌍 Toyama's economy is as big as a whole country's!\n\n💴 Toyama Prefecture: ¥5.06 trillion = about $36 billion (GDP, 2023)\nAlmost the same size:\n🇸🇳 Senegal $35.1 billion\n🇨🇾 Cyprus $35.8 billion\nA little bigger: 🇳🇵 Nepal $41.0 billion · 🇰🇭 Cambodia $42.3 billion\n\n👥 But the people? Toyama has 1 million. Senegal has 18 million!\n📈 And Senegal grew faster: 3.7% in 2023. Toyama: 0.7%.\n\n🏭 Toyama's secret: factories. They make 30% of its economy: metal, medicine, machines, food.\n\nYour country = how many Toyamas?\n🇻🇳 Vietnam × 12\n🇵🇭 Philippines × 12\n🇮🇩 Indonesia × 38\n🇧🇷 Brazil × 61\n🇨🇳 China × 507\n\n💬 Where are you from? Tell us, and we will tell you how many Toyamas your country is 👇\n\n🇻🇳 Kinh tế tỉnh Toyama lớn bằng cả nước Senegal. Việt Nam bằng 12 Toyama!\n🇮🇩 Ekonomi Toyama sebesar negara Senegal. Indonesia = 38 Toyama!\n🇯🇵 とやまけんの けいざいは、セネガルと ほとんど おなじ おおきさです。\n\n🔖 Save this\n📤 Send it to a friend who asks \"Where is Toyama?\"\n➕ Follow @liveworktoyama\n\n📘 Factory jobs in Toyama (5 languages): link in bio → liveworktoyama.com\n📊 Toyama Prefecture, prefectural accounts for fiscal 2023 (April 2023 to March 2024), changed to dollars at the World Bank's 2023 average rate (¥140.49). Countries: World Bank, 2023. GDP is the size of an economy, not how good a place is. Only some countries are shown.\n🎞️ Animation made by us. AI voices. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #japan #senegal #lifeinjapan #workinjapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama",
+  "fb": "🏔️🌍 Toyama's economy is as big as a whole country's!\n\n💴 Toyama Prefecture: about $36 billion (2023) · 🇸🇳 Senegal $35.1 billion · 🇨🇾 Cyprus $35.8 billion\n👥 But Toyama has 1 million people. Senegal has 18 million, and it grows faster.\n🏭 Factories make 30% of Toyama's economy.\n\nYour country = how many Toyamas? 🇻🇳 × 12 · 🇵🇭 × 12 · 🇮🇩 × 38 · 🇧🇷 × 61 · 🇨🇳 × 507\n\n📘 Factory jobs in Toyama: https://liveworktoyama.com/en/guides/working-in-factories/\n\n🇯🇵 とやまけんの けいざいは、セネガルと ほとんど おなじ おおきさです。\n\n📊 Toyama Prefecture (fiscal 2023), World Bank (2023)\n🎞️ Animation made by us. AI voices. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #japan #lifeinjapan #liveworktoyama"
+ },
+ "versus": {
+  "note": 1,
+  "narrator": "af_heart",
+  "end_voice": "Factory jobs in Toyama: see Live and Work Toyama.",
+  "credit": "GDP, people: Toyama Prefecture (fiscal 2023), World Bank (2023). $1 = ¥140.49",
+  "sides": [
+   {
+    "model": "toyama",
+    "name": "Toyama",
+    "ja": "富山",
+    "voice": "af_bella"
+   },
+   {
+    "model": "country",
+    "name": "Senegal",
+    "ja": "セネガル",
+    "voice": "bm_george"
+   }
+  ],
+  "shots": [
+   {
+    "type": "round",
+    "unit": "usd",
+    "title": [
+     "Toyama's *economy* =",
+     "which country?"
+    ],
+    "easy": "とやまと おなじ けいざいの くには？",
+    "size": 84,
+    "sec": 6.25,
+    "voice": [
+     "Toyama's economy is thirty-six billion dollars. Which country is the same size?",
+     "Senegal! In West Africa."
+    ],
+    "amounts": [
+     36,
+     35
+    ]
+   },
+   {
+    "type": "board",
+    "side": 0,
+    "title": [
+     "Economy (GDP), 2023"
+    ],
+    "voice": [
+     "Look at my neighbours on the list.",
+     "Senegal, thirty-five point one.",
+     "Cyprus, thirty-five point eight.",
+     "Me, Toyama! Thirty-six billion dollars.",
+     "Nepal, forty-one.",
+     "And Cambodia, forty-two point three."
+    ],
+    "items": [
+     {
+      "flag": "sn",
+      "en": "Senegal",
+      "easy": "セネガル",
+      "yen": 351,
+      "show": "$35.1B"
+     },
+     {
+      "flag": "cy",
+      "en": "Cyprus",
+      "easy": "キプロス",
+      "yen": 358,
+      "show": "$35.8B"
+     },
+     {
+      "flag": "toyama",
+      "en": "Toyama",
+      "easy": "とやまけん",
+      "yen": 360,
+      "show": "$36.0B",
+      "us": true
+     },
+     {
+      "flag": "np",
+      "en": "Nepal",
+      "easy": "ネパール",
+      "yen": 410,
+      "show": "$41.0B"
+     },
+     {
+      "flag": "kh",
+      "en": "Cambodia",
+      "easy": "カンボジア",
+      "yen": 423,
+      "show": "$42.3B"
+     }
+    ]
+   },
+   {
+    "type": "round",
+    "unit": "people",
+    "title": [
+     "But how many",
+     "*people*?"
+    ],
+    "easy": "ひとの かずは？",
+    "voice": [
+     "But how many people?",
+     "Toyama has one million.",
+     "Senegal has eighteen million!"
+    ],
+    "amounts": [
+     1,
+     18
+    ]
+   },
+   {
+    "type": "say",
+    "side": 1,
+    "text": [
+     "And I *grow* faster:",
+     "*3.7%* in one year!"
+    ],
+    "easy": "わたしは はやく おおきく なるよ！",
+    "voice": "And I grow faster! Three point seven percent in one year. Toyama? Zero point seven!"
+   },
+   {
+    "type": "say",
+    "side": 0,
+    "props": "factory",
+    "text": [
+     "My secret: *factories*.",
+     "*30%* of my economy!"
+    ],
+    "easy": "けいざいの 30%は こうじょう",
+    "voice": "My secret? Factories! They make thirty percent of my economy."
+   },
+   {
+    "type": "board",
+    "side": 0,
+    "flat": true,
+    "props": "globe",
+    "title": [
+     "Your country =",
+     "how many *Toyamas*?"
+    ],
+    "voice": [
+     "And your country? How many Toyamas is it?",
+     "Vietnam, twelve.",
+     "The Philippines, twelve.",
+     "Indonesia, thirty-eight.",
+     "Brazil, sixty-one.",
+     "And China, five hundred and seven!"
+    ],
+    "items": [
+     {
+      "flag": "vn",
+      "en": "Vietnam",
+      "easy": "ベトナム",
+      "yen": 1203,
+      "show": "× 12"
+     },
+     {
+      "flag": "ph",
+      "en": "Philippines",
+      "easy": "フィリピン",
+      "yen": 1212,
+      "show": "× 12"
+     },
+     {
+      "flag": "id",
+      "en": "Indonesia",
+      "easy": "インドネシア",
+      "yen": 3804,
+      "show": "× 38"
+     },
+     {
+      "flag": "br",
+      "en": "Brazil",
+      "easy": "ブラジル",
+      "yen": 6078,
+      "show": "× 61"
+     },
+     {
+      "flag": "cn",
+      "en": "China",
+      "easy": "ちゅうごく",
+      "yen": 50683,
+      "show": "× 507"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -8,7 +8,7 @@ og_description: Thông tin cho người nước ngoài muốn làm việc ở nh
 3. Kiểm tra sản phẩm, đóng gói.
 4. Nhà máy thực phẩm: cơm hộp, bánh mì, chế biến thủy sản.
 
-Toyama có nhiều nhà máy kim loại, nhôm, dược phẩm, hóa chất và thực phẩm. Tin tuyển dụng mới nhất ở cuối trang.
+Toyama có nhiều nhà máy kim loại, nhôm, dược phẩm, hóa chất và thực phẩm. Ngành sản xuất chiếm khoảng 30% kinh tế tỉnh Toyama (năm tài khóa 2023). Tin tuyển dụng mới nhất ở cuối trang.
 
 ## Có thể làm ở nhà máy với visa kỹ năng đặc định không?
 Có. Có ngành "sản xuất sản phẩm công nghiệp" và "sản xuất thực phẩm, đồ uống".
@@ -39,3 +39,4 @@ Tin tuyển dụng nhà máy mới nhất ở Toyama ở cuối trang này. Tran
 +++ links
 - [Kỹ năng đặc định ngành sản xuất sản phẩm công nghiệp (Cục Quản lý XNC, tiếng Nhật)](https://www.moj.go.jp/isa/policies/ssw/manufacturing.html)
 - [Kỹ năng đặc định (Cục Quản lý XNC)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
+- [Kinh tế tỉnh Toyama năm 2023 (tỉnh Toyama, PDF tiếng Nhật)](https://www.pref.toyama.jp/documents/53839/r5gaiyouban.pdf)
