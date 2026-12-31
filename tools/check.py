@@ -691,7 +691,7 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: invalid JSON ({e})")
             continue
         slug = cfg.get("guide")
-        if not cfg.get("map") and slug != f.stem and not ((cfg.get("versus") or cfg.get("talk")) and cfg.get("id") == f.stem):  # versus, talk and map reels can have their own id
+        if not cfg.get("map") and slug != f.stem and not ((cfg.get("versus") or cfg.get("talk") or cfg.get("explain")) and cfg.get("id") == f.stem):  # versus, talk and map reels can have their own id
             problems.append(f"reels/{f.name}: guide must match the file name")
         if not slug or not (ROOT / "content" / "guides" / slug).is_dir():
             problems.append(f"reels/{f.name}: guide folder content/guides/{slug} is missing")
@@ -710,6 +710,12 @@ if reels_dir.exists():
                         problems.append(f"reels/{f.name}: {now} is not in tools/onlinefee.py")
                 elif s.get("type") == "result" and (not now or s.get("diff") != abs(now[0] - now[1]) or now[s["win"]] != (max if s.get("more") else min)(now)):
                     problems.append(f"reels/{f.name}: result does not match {now}")
+            continue
+        if cfg.get("explain"):  # our worker and glowing drawings explain numbers (tools/explain_reel.mjs)
+            if not cfg.get("sources"):
+                problems.append(f"reels/{f.name}: an explain reel needs its official sources")
+            if not cfg["explain"].get("shots") or any(not x.get("easy") for q in cfg["explain"]["shots"] for x in q.get("lines") or [{}]):
+                problems.append(f"reels/{f.name}: every line of an explain reel needs its words and easy text")
             continue
         if cfg.get("talk"):  # things that talk (tools/talk_reel.mjs): own 3D models, facts from the guide
             if cfg.get("ai") or cfg.get("images") or cfg.get("scenes"):
