@@ -96,6 +96,13 @@ const PROPS = {};
     put(g, cyl(0.42, 0.5, 0.12), sm(0x3b4c60), 0, 0.06, 0); put(g, cyl(0.09, 0.09, 0.3), sm(0x8b98a5), 0, 0.22, 0);
     const p = g.plane = new T.Group(), geo = new T.BufferGeometry(); geo.setAttribute('position', new T.Float32BufferAttribute([0, 0, 0.42, -0.3, 0.05, -0.3, -0.04, 0, -0.3, 0, 0, 0.42, 0.04, 0, -0.3, 0.3, 0.05, -0.3, 0, 0, 0.42, -0.04, 0, -0.3, 0, -0.15, -0.3, 0, 0, 0.42, 0, -0.15, -0.3, 0.04, 0, -0.3], 3)); geo.computeVertexNormals();
     const m = new T.Mesh(geo, new T.MeshLambertMaterial({ color: 0xffffff, side: T.DoubleSide, flatShading: true })); m.castShadow = true; p.add(m); p.scale.setScalar(1.25); g.add(p); }
+  // a factory with a saw-tooth roof, two chimneys with smoke and a gear
+  g = PROPS.factory = new T.Group();
+  { put(g, new T.BoxGeometry(2.3, 0.95, 1.1), sm(0xe9eef3), 0, 0.48, 0); const s = new T.Shape(); s.moveTo(0, 0); s.lineTo(0.76, 0); s.lineTo(0, 0.42); s.closePath();
+    [0, 1, 2].forEach((i) => { put(g, new T.ExtrudeGeometry(s, { depth: 1.1, bevelEnabled: false }), sm(0x2f86b0), -1.15 + i * 0.767, 0.95, -0.55); put(g, new T.BoxGeometry(0.42, 0.34, 0.04), new T.MeshLambertMaterial({ color: 0xffd97a, emissive: 0xffb93c, emissiveIntensity: 0.5 }), -0.77 + i * 0.767, 0.55, 0.56); });
+    [0.55, 0.95].forEach((x) => { put(g, cyl(0.1, 0.13, 1.1), sm(0xe8833a), x, 1.5, -0.25); put(g, cyl(0.115, 0.115, 0.12), sm(0xffffff), x, 1.9, -0.25); });
+    g.smoke = [0, 1, 2, 3, 4, 5].map((i) => put(g, ball(0.16), sm(0xffffff), i % 2 ? 0.95 : 0.55, 2.1, -0.25));
+    const w = g.gear = sub(g, -1.15, 0.42, 0.95); put(w, cyl(0.32, 0.32, 0.16), sm(0xffc93c), 0, 0, 0, [Math.PI / 2, 0, 0]); for (let i = 0; i < 8; i++) put(w, new T.BoxGeometry(0.15, 0.15, 0.16), sm(0xffc93c), 0.37 * Math.cos(i * 0.785), 0.37 * Math.sin(i * 0.785), 0, [0, 0, i * 0.785]); put(w, cyl(0.12, 0.12, 0.17), sm(0x3b4c60), 0, 0, 0.005, [Math.PI / 2, 0, 0]); }
   // a price tag that says "fee 0 yen"
   g = PROPS.zero = new T.Group();
   { const cv = document.createElement('canvas'); cv.width = 512; cv.height = 320; const q = cv.getContext('2d'); q.fillStyle = '#ffd84d'; q.fillRect(0, 0, 512, 320); q.fillStyle = '#0b2447'; q.textAlign = 'center'; q.font = '900 86px Nun, sans-serif'; q.fillText('FEE', 256, 100); q.font = '900 190px Nun, sans-serif'; q.fillText('¥0?', 256, 275);
@@ -115,6 +122,17 @@ const face = (g, y, z, s = 1) => {
   return { eyes, mouth };
 };
 const MODELS = {
+  country() {  // a country: a globe with a face and a small flag beside it (Senegal; add the others when needed)
+    const g = new T.Group(), sm = (c) => mat(c, { flatShading: false }), R = 1.12, cy = 1.2;
+    const add = (geo, m, x, y, z) => { const o = new T.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; g.add(o); return o; };
+    add(new T.SphereGeometry(R, 36, 26), sm(0x5fb8ea), 0, cy, 0); add(new T.CylinderGeometry(0.62, 0.78, 0.16, 32), sm(0x3b4c60), 0, 0.08, 0); add(new T.CylinderGeometry(0.8, 0.86, 0.12, 32), sm(0xf4fcff), 0, 2.24, 0);
+    [[-0.85, 0.5, 0.5, 0.3], [0.86, 0.55, 0.42, 0.3], [-0.55, -0.72, 0.62, 0.26], [0.62, -0.62, 0.64, 0.28], [0.05, 0.86, 0.66, 0.24], [-1.05, -0.2, 0.2, 0.26], [1.06, -0.12, 0.2, 0.24]].forEach(([x, y, z, s]) => { const l = Math.hypot(x, y, z), o = add(new T.SphereGeometry(s, 20, 14), sm(0x6cbf73), x / l * R * 0.98, cy + y / l * R * 0.98, z / l * R * 0.98); o.lookAt(o.position.x * 2, cy + (o.position.y - cy) * 2, o.position.z * 2); o.scale.set(1.15, 0.85, 0.2); });
+    const cv = document.createElement('canvas'); cv.width = 300; cv.height = 200; const q = cv.getContext('2d'); ['#00853f', '#fdef42', '#e31b23'].forEach((c, i) => { q.fillStyle = c; q.fillRect(i * 100, 0, 100, 200); });
+    q.fillStyle = '#00853f'; q.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, k = (i % 2 ? 0.382 : 1) * 36; q.lineTo(150 + k * Math.cos(a), 104 + k * Math.sin(a)); } q.fill();
+    const tx = new T.CanvasTexture(cv); tx.colorSpace = T.SRGBColorSpace; add(new T.CylinderGeometry(0.035, 0.035, 1.9, 12), sm(0x8b98a5), 1.2, 0.95, 0.75);
+    const fl = new T.Mesh(new T.PlaneGeometry(0.84, 0.56), new T.MeshLambertMaterial({ map: tx, side: T.DoubleSide })); fl.position.set(1.62, 1.6, 0.75); g.add(fl);
+    return { g, top: 2.3, f: face(g, 1.42, 1.1, 0.92) };
+  },
   office() {  // a public office: columns, a clock, a roof
     const g = new T.Group(), wall = 0xfff3dc;
     g.add(box(2.5, 1.9, 1.5, wall, 0, 0.95, 0), box(2.8, 0.22, 1.8, 0xe8833a, 0, 2.0, 0), box(2.5, 0.18, 1.5, 0xf6a964, 0, 2.2, 0), box(2.8, 0.14, 1.9, 0xd9c6a4, 0, 0.07, 0.05));
@@ -176,8 +194,9 @@ const tex3 = new T.CanvasTexture(c3); tex3.colorSpace = T.SRGBColorSpace;
 const mt = new T.MeshLambertMaterial({ map: tex3 }), ms = mat(0xa9c274), me = mat(0x93b05c), sn = mat(0xffffff, { flatShading: false }), sb = mat(0xdbe9f6);
 const PILES = { note: [NG, [side, side, top, top, side, side]], mat: [new T.BoxGeometry(1.75, NOTE_H * 0.8, 0.9), [ms, ms, mt, mt, me, me]], snow: [new T.CylinderGeometry(0.9, 0.94, NOTE_H * 0.9, 24), [sb, sn, sn]] };
 // clocks (discs, with a big alarm clock on top) and small cars: a pile can have several parts, and pieces higher than a note (PH)
-const PH = { clock: 3.6, car: 14.5 };
+const PH = { clock: 3.6, car: 14.5, person: 7 };
 PILES.clock = [new T.CylinderGeometry(0.72, 0.72, NOTE_H * 3.2, 32), [mat(0xf26b4e, { flatShading: false }), mat(0xfffdf5), mat(0xfffdf5)]];
+PILES.person = [new T.CapsuleGeometry(0.17, 0.02, 8, 18).scale(1.25, 0.55, 1).translate(0, -0.03, 0), mat(0xffad5c, { flatShading: false }), [[new T.SphereGeometry(0.105, 16, 12).translate(0, 0.1, 0.03), mat(0xffe0bd, { flatShading: false })]]];
 const CS = 0.72;  // size of a car
 const carShape = new T.Shape([[-0.78, 0.1], [0.78, 0.1], [0.8, 0.3], [0.5, 0.36], [0.3, 0.6], [-0.42, 0.6], [-0.58, 0.36], [-0.8, 0.32]].map(([x, y]) => new T.Vector2(x, y)));
 const winShape = new T.Shape([[-0.46, 0.37], [0.38, 0.37], [0.24, 0.55], [-0.37, 0.55]].map(([x, y]) => new T.Vector2(x, y)));
@@ -228,6 +247,7 @@ function draw(t) {
     if (g.flames) g.flames.forEach((f, j) => { f.scale.y = 1 + 0.25 * Math.sin(t * 13 + j * 2.1); });
     if (g.drops) g.drops.forEach((f, j) => { const p = (t * 1.1 + j / 3) % 1; f.position.y = 0.86 - 0.8 * p * p; });
     if (g.ball) { g.ball.rotation.y = -t * 0.5; const a = t * 1.7; g.plane.position.set(1.18 * Math.sin(a), 1.1 + 0.32 * Math.sin(a * 0.5 + 1), 1.18 * Math.cos(a)); g.plane.rotation.set(0, a + Math.PI / 2, -0.35, 'YXZ'); }
+    if (g.gear) { g.gear.rotation.z = t * 1.4; g.smoke.forEach((o, j) => { const p = (t * 0.35 + j / 6) % 1; o.position.y = 2.0 + p * 1.1; o.position.x = (j % 2 ? 0.95 : 0.55) + p * 0.35; o.scale.setScalar(0.5 + p * 1.1 - Math.max(0, p - 0.8) * 7); }); }
     if (g.tag) g.tag.rotation.z = 0.05 * Math.sin(t * 3);
     if (g.key) g.key.rotation.y = 0.5 * Math.sin(t * 2.2);
   }

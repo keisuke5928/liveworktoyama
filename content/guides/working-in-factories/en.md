@@ -8,7 +8,7 @@ og_description: Factory jobs for foreign workers in Japan: types of work, the Sp
 3. Checking products (inspection) and packing.
 4. Food factories: making bento, bread, fish and other food.
 
-Toyama has many factories for metal, aluminium, medicine, chemicals and food. The newest listings are at the bottom of this page.
+Toyama has many factories for metal, aluminium, medicine, chemicals and food. Factories make about 30% of Toyama's economy (fiscal 2023). The newest listings are at the bottom of this page.
 
 ## Can I work at a factory as a Specified Skilled Worker?
 Yes. The fields are "industrial products manufacturing" and "food and beverage manufacturing".
@@ -36,3 +36,4 @@ Many factories have day and night shifts (交代勤務). Night work and overtime
 +++ links
 - [Specified Skilled Worker: industrial products manufacturing (Immigration Services Agency, Japanese)](https://www.moj.go.jp/isa/policies/ssw/manufacturing.html)
 - [Specified Skilled Worker (Immigration Services Agency)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
+- [Toyama's economy, fiscal 2023 (Toyama Prefecture, Japanese PDF)](https://www.pref.toyama.jp/documents/53839/r5gaiyouban.pdf)
