@@ -1,0 +1,134 @@
+{
+  "date": "2027-01-01",
+  "updated": "2027-01-01",
+  "category": "outings",
+  "region": "toyama",
+  "image": "/img/news/2027-01-01-amaharashi-coast-by-train.png",
+  "scene": "snow",
+  "og_title": [
+    "Amaharashi Coast:",
+    "sea, snow and a train"
+  ],
+  "og_sub": "でんしゃで いく あまはらし",
+  "easy_summary": "あまはらしは、うみの うえに ゆきの やまが みえる ところです。むりょうです。とやまえきから たかおかえきへ いって、ひみせんに のります。あまはらしえきから あるいて 5ふん。はれた ひに、カメラを みてから いきましょう。",
+  "sources": [
+    {
+      "name": {
+        "en": "Takaoka Tourism Navi: Amaharashi Coast",
+        "ja": "高岡観光ナビ：雨晴海岸",
+        "easy": "たかおか かんこう ナビ",
+        "vi": "Takaoka Tourism Navi: bờ biển Amaharashi",
+        "id": "Takaoka Tourism Navi: Pantai Amaharashi"
+      },
+      "date": "2027-01-01",
+      "note": {
+        "en": "Season, time of day, access, parking (checked 2027-01-01)",
+        "ja": "見える季節・時間、行き方、駐車場（2027年1月1日確認）",
+        "easy": "いつ みえるか、いきかた",
+        "vi": "Mùa, giờ, đường đi (kiểm tra 1/1/2027)",
+        "id": "Musim, waktu, akses (dicek 1/1/2027)"
+      },
+      "url": "https://www.takaoka.or.jp/viewpoint/detail_3129.html"
+    },
+    {
+      "name": {
+        "en": "Takaoka Tourism Navi: photo spots",
+        "ja": "高岡観光ナビ：絶景フォトスポット",
+        "easy": "しゃしんの ばしょ",
+        "vi": "Takaoka Tourism Navi: điểm chụp ảnh",
+        "id": "Takaoka Tourism Navi: tempat foto"
+      },
+      "date": "2027-01-01",
+      "note": {
+        "en": "Three photo spots, winter sea mist (checked 2027-01-01)",
+        "ja": "写真の場所3つ、気嵐（2027年1月1日確認）",
+        "easy": "しゃしんの ばしょ 3つ",
+        "vi": "3 điểm chụp ảnh (kiểm tra 1/1/2027)",
+        "id": "3 tempat foto (dicek 1/1/2027)"
+      },
+      "url": "https://www.takaoka.or.jp/feature/detail_68.html"
+    },
+    {
+      "name": {
+        "en": "JR West timetable: Himi Line",
+        "ja": "JRおでかけネット：氷見線の時刻表",
+        "easy": "JRの じこくひょう",
+        "vi": "Giờ tàu JR West: tuyến Himi",
+        "id": "Jadwal JR West: Jalur Himi"
+      },
+      "date": "2027-01-01",
+      "note": {
+        "en": "Trains from Takaoka (January 2027 timetable, checked 2027-01-01)",
+        "ja": "高岡駅からの時刻（2027年1月号、1月1日確認）",
+        "easy": "でんしゃの じかん",
+        "vi": "Giờ tàu từ Takaoka (kiểm tra 1/1/2027)",
+        "id": "Jadwal dari Takaoka (dicek 1/1/2027)"
+      },
+      "url": "https://timetable.jr-odekake.net/station-timetable/2671033001"
+    },
+    {
+      "name": {
+        "en": "Toyama Tourism Navi: Michi-no-Eki Amaharashi",
+        "ja": "とやま観光ナビ：道の駅 雨晴",
+        "easy": "みちのえき あまはらし",
+        "vi": "Toyama Tourism Navi: Michi-no-Eki Amaharashi",
+        "id": "Toyama Tourism Navi: Michi-no-Eki Amaharashi"
+      },
+      "date": "2027-01-01",
+      "note": {
+        "en": "Hours, open deck, café (checked 2027-01-01)",
+        "ja": "営業時間、展望デッキ、カフェ（2027年1月1日確認）",
+        "easy": "じかん、デッキ、カフェ",
+        "vi": "Giờ mở, sân ngắm cảnh, quán cà phê (kiểm tra 1/1/2027)",
+        "id": "Jam buka, dek, kafe (dicek 1/1/2027)"
+      },
+      "url": "https://www.info-toyama.com/attractions/80440"
+    },
+    {
+      "name": {
+        "en": "Toyama City: Tateyama live camera",
+        "ja": "富山市：立山映像ライブカメラ",
+        "easy": "とやまし：たてやまの カメラ",
+        "vi": "Thành phố Toyama: camera trực tiếp núi Tateyama",
+        "id": "Kota Toyama: kamera langsung Tateyama"
+      },
+      "date": "2027-01-01",
+      "note": {
+        "en": "Live camera and the weather you need to see the mountains (checked 2027-01-01)",
+        "ja": "ライブ映像と、山が見える条件（2027年1月1日確認）",
+        "easy": "やまの カメラ",
+        "vi": "Camera trực tiếp và điều kiện nhìn thấy núi (kiểm tra 1/1/2027)",
+        "id": "Kamera langsung dan syarat melihat gunung (dicek 1/1/2027)"
+      },
+      "url": "https://www.city.toyama.lg.jp/bunka/kanko/1010540/1005763.html"
+    },
+    {
+      "name": {
+        "en": "Impress Watch: ICOCA on the Himi Line",
+        "ja": "Impress Watch：氷見線がICOCAに対応",
+        "easy": "ICOCAの ニュース",
+        "vi": "Impress Watch: dùng ICOCA trên tuyến Himi",
+        "id": "Impress Watch: ICOCA di Jalur Himi"
+      },
+      "date": "2027-01-01",
+      "note": {
+        "en": "IC cards since 14 March 2026, stations with charge machines",
+        "ja": "2026年3月14日からICカード対応、チャージ機のある駅",
+        "easy": "ICカードが つかえます",
+        "vi": "Thẻ IC từ 14/3/2026",
+        "id": "Kartu IC sejak 14/3/2026"
+      },
+      "url": "https://www.watch.impress.co.jp/docs/news/2070997.html"
+    }
+  ],
+  "related": [
+    "getting-around-without-a-car",
+    "winter-clothes-and-heating"
+  ],
+  "reel_images": [
+    "Gloved hands holding a small plain camera toward a calm blue winter sea, seen from behind the hands, clear cold sky, small waves, realistic photo, no mountains, no faces, no text, no logos",
+    "Empty seats of a small old local train in Japan by a wide window, soft winter daylight, pale sky and sea outside the window, realistic photo, no people, no text, no signs, no logos",
+    "A hand holding a warm drink beside a window at home in the morning, looking out at a pale winter sky with thin clouds, a coat and a knit hat on a chair ready to go out, realistic photo, no faces, no text, no logos"
+  ],
+  "photo": "toyama-city-tateyama"
+}
