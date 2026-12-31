@@ -89,6 +89,17 @@ const PROPS = {};
   put(g, new T.BoxGeometry(1.5, 1.05, 1.0), sm(0xfff3dd), 0, 0.53, 0); { const s = new T.Shape(); s.moveTo(-0.95, 0); s.lineTo(0.95, 0); s.lineTo(0, 0.75); s.closePath(); put(g, new T.ExtrudeGeometry(s, { depth: 1.2, bevelEnabled: false }), sm(0x037a50), 0, 1.03, -0.6); }
   put(g, new T.BoxGeometry(0.34, 0.66, 0.04), sm(0x8a5a3a), 0, 0.33, 0.51); [-0.47, 0.47].forEach((x) => put(g, new T.BoxGeometry(0.32, 0.32, 0.04), new T.MeshLambertMaterial({ color: 0xffd97a, emissive: 0xffb93c, emissiveIntensity: 0.6 }), x, 0.62, 0.51));
   { const k = sub(g, 1.25, 0.5, 0.35), y = sm(0xffc93c); put(k, new T.TorusGeometry(0.2, 0.065, 12, 28), y, 0, 0.32, 0); put(k, cyl(0.055, 0.055, 0.62), y, 0, -0.18, 0); [-0.3, -0.42].forEach((h) => put(k, new T.BoxGeometry(0.17, 0.07, 0.07), y, 0.1, h, 0)); g.key = k; }
+  // a globe with a paper plane flying around it: money going home
+  g = PROPS.globe = new T.Group();
+  { const b = sub(g, 0, 1.05, 0); put(b, ball(0.82), sm(0x4aa8e0), 0, 0, 0); g.ball = b;
+    for (let i = 0; i < 16; i++) { const la = (hash(i + 3) - 0.45) * 2, lo = i * 0.9 + hash(i) * 0.8, k = 0.8; put(b, ball(0.2 + hash(i + 7) * 0.13), sm(i % 3 ? 0x63b567 : 0x7cc777), k * Math.cos(la) * Math.sin(lo), k * Math.sin(la), k * Math.cos(la) * Math.cos(lo), [0, lo, 0], [1, 1, 0.22]); }
+    put(g, cyl(0.42, 0.5, 0.12), sm(0x3b4c60), 0, 0.06, 0); put(g, cyl(0.09, 0.09, 0.3), sm(0x8b98a5), 0, 0.22, 0);
+    const p = g.plane = new T.Group(), geo = new T.BufferGeometry(); geo.setAttribute('position', new T.Float32BufferAttribute([0, 0, 0.42, -0.3, 0.05, -0.3, -0.04, 0, -0.3, 0, 0, 0.42, 0.04, 0, -0.3, 0.3, 0.05, -0.3, 0, 0, 0.42, -0.04, 0, -0.3, 0, -0.15, -0.3, 0, 0, 0.42, 0, -0.15, -0.3, 0.04, 0, -0.3], 3)); geo.computeVertexNormals();
+    const m = new T.Mesh(geo, new T.MeshLambertMaterial({ color: 0xffffff, side: T.DoubleSide, flatShading: true })); m.castShadow = true; p.add(m); p.scale.setScalar(1.25); g.add(p); }
+  // a price tag that says "fee 0 yen"
+  g = PROPS.zero = new T.Group();
+  { const cv = document.createElement('canvas'); cv.width = 512; cv.height = 320; const q = cv.getContext('2d'); q.fillStyle = '#ffd84d'; q.fillRect(0, 0, 512, 320); q.fillStyle = '#0b2447'; q.textAlign = 'center'; q.font = '900 86px Nun, sans-serif'; q.fillText('FEE', 256, 100); q.font = '900 190px Nun, sans-serif'; q.fillText('¥0?', 256, 275);
+    const tx = new T.CanvasTexture(cv); tx.colorSpace = T.SRGBColorSpace; const b = sub(g, 0, 1.0, 0); put(b, new T.BoxGeometry(2.1, 1.35, 0.14), sm(0xffd84d), 0, 0, 0); const s = new T.Mesh(new T.PlaneGeometry(2.0, 1.25), new T.MeshLambertMaterial({ map: tx })); s.position.z = 0.075; b.add(s); put(b, cyl(0.06, 0.06, 0.75), sm(0x8b98a5), 0, -0.95, -0.05); g.tag = b; }
   for (const o of Object.values(PROPS)) { o.visible = false; scene.add(o); }
 }
 // a small tram runs behind them
@@ -216,6 +227,8 @@ function draw(t) {
     g.position.set(side ? side * 1.72 : s.cam === 'tall' ? 0.1 : 0.02, (1 - up) * 1.2, side ? 6 : s.cam === 'tall' ? 13 : 10.3); g.scale.setScalar((side ? (k === 'home' ? 0.56 : 0.7) : 0.62) * (0.6 + 0.4 * up)); g.rotation.y = 0.16 * Math.sin(t * 0.9);
     if (g.flames) g.flames.forEach((f, j) => { f.scale.y = 1 + 0.25 * Math.sin(t * 13 + j * 2.1); });
     if (g.drops) g.drops.forEach((f, j) => { const p = (t * 1.1 + j / 3) % 1; f.position.y = 0.86 - 0.8 * p * p; });
+    if (g.ball) { g.ball.rotation.y = -t * 0.5; const a = t * 1.7; g.plane.position.set(1.18 * Math.sin(a), 1.1 + 0.32 * Math.sin(a * 0.5 + 1), 1.18 * Math.cos(a)); g.plane.rotation.set(0, a + Math.PI / 2, -0.35, 'YXZ'); }
+    if (g.tag) g.tag.rotation.z = 0.05 * Math.sin(t * 3);
     if (g.key) g.key.rotation.y = 0.5 * Math.sin(t * 2.2);
   }
   who.forEach((o, n) => {

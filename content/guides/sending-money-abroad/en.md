@@ -15,9 +15,20 @@ Many people in Toyama send money home for family living costs. The Financial Ser
 3. You may need papers that show the purpose and details of the transfer. The money may take time to arrive.
 4. Japan Post Bank and local banks such as Hokuriku Bank have branches in Toyama. Ask the branch whether it can send money to your country.
 
+## How much does it cost to send ¥100,000?
+1. Bank counter: ¥7,500 for one transfer at Hokuriku Bank (for example, in US dollars). The exchange cost is extra. The bank does not send Vietnamese dong or Chinese yuan for individuals.
+2. Japan Post Bank, applied for on the web: ¥3,000 for one transfer. Banks on the way may take a fee from the money you send.
+3. One registered online service (Wise), 31 December 2026: Indonesia ¥976, Philippines ¥1,078, Vietnam ¥1,244, Brazil ¥1,433, China ¥1,847.
+4. These are examples, not advertising. Fees and exchange rates change every day. Compare a few registered companies on the day you send.
+
+## Is a “¥0 fee” really cheaper?
+1. Not always. Some of the cost can be inside the exchange rate. If the rate is 3% worse, you lose ¥3,000 when you send ¥100,000.
+2. Ask every company the same question: “If I pay ¥100,000 today, how much will arrive?” Choose with that number.
+3. A fee of ¥7,500 is the same for a small amount. Sending ¥20,000 five times costs ¥37,500 at that counter. Sending ¥100,000 once costs ¥7,500.
+
 ## How do I check that a company is registered?
 1. Search the Financial Services Agency list of licensed and registered businesses. The funds transfer service provider list is on that page.
-2. As of 30 September 2026, the agency’s funds transfer list showed 84 registered providers. The list changes. Check the latest file before you send.
+2. As of 30 November 2026, the agency’s funds transfer list showed 85 registered providers. The list changes. Check the latest file before you send.
 3. A bank is also on the agency’s list of deposit-taking institutions.
 4. If a shop or a person cannot show registration, do not use them.
 
@@ -47,6 +58,9 @@ Many people in Toyama send money home for family living costs. The Financial Ser
 - [Indonesian pamphlet PDF (Financial Services Agency)](https://www.fsa.go.jp/user/09.indonesian_2024.pdf)
 - [Licensed and registered businesses (Financial Services Agency, Japanese)](https://www.fsa.go.jp/menkyo/menkyo.html)
 - [Funds transfer service providers list (Financial Services Agency, Japanese PDF)](https://www.fsa.go.jp/menkyo/menkyoj/shikin_idou.pdf)
+- [Foreign remittance fees (Hokuriku Bank, Japanese)](https://www.hokugin.co.jp/kinri/tesuryo.html?topic=8)
+- [International remittance on the web (Japan Post Bank, Japanese)](https://www.jp-bank.japanpost.jp/kojin/sokin/kokusou/kj_sk_ks_websvik.html)
+- [Price list (Wise)](https://wise.com/jp/pricing/send-money)
 - [Pamphlet for employers and schools (Financial Services Agency, Japanese PDF)](https://www.fsa.go.jp/user/01_2024.pdf)
 - [Dependent deduction, including relatives abroad (National Tax Agency, Japanese)](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm)
 - [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)
