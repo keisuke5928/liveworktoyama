@@ -81,7 +81,7 @@ const ptSize = (t) => t.length > 110 ? 56 : 68;
 const url = `${SITE}/en${cfg.link || `/guides/${slug}/`}`;
 let totalDur;
 const mp4 = path.join(OUT, `${id}.mp4`);
-if (cfg.scenes || cfg.versus || cfg.race || cfg.map || cfg.talk || cfg.explain) {
+if (cfg.scenes || cfg.versus || cfg.race || cfg.map || cfg.talk || cfg.explain || cfg.places) {
   fs.mkdirSync(OUT, { recursive: true });
   totalDur = await renderMotion(cfg, mp4);
   if (process.env.REEL_CHECK_ONLY) { console.log(`text checked (${totalDur.toFixed(1)} s), no video made`); process.exit(0); }
@@ -118,8 +118,8 @@ const caption = [
   '➕ Follow @liveworktoyama for tips on life and work in Toyama.', '',
   title('vi') ? `🇻🇳 ${title('vi')}` : '', title('id') ? `🇮🇩 ${title('id')}` : '', title('easy') ? `🇯🇵 ${title('easy')}` : '', '',
   cfg.ai ? '🎞️ The pictures are AI-generated (made with fal.ai). The tips come from our guide.' : '',
-  cfg.map || cfg.talk || cfg.explain || cfg.race || cfg.versus?.shots.some((x) => x.voice) ? '🔊 The voices are AI-generated. AIの こえです。' : '',
-  cfg.map ? `🗺️ ${cfg.map.credit}` : '',
+  cfg.map || cfg.places || cfg.talk || cfg.explain || cfg.race || cfg.versus?.shots.some((x) => x.voice) ? '🔊 The voices are AI-generated. AIの こえです。' : '',
+  cfg.map || cfg.places ? `🗺️ ${(cfg.map || cfg.places).credit}` : '',
   cfg.versus?.credit || cfg.race?.credit ? `📊 ${(cfg.versus || cfg.race).credit}` : '',
   'Private information site, not a public office.', '',
   '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama',

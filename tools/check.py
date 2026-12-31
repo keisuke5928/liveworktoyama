@@ -691,7 +691,7 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: invalid JSON ({e})")
             continue
         slug = cfg.get("guide")
-        if not cfg.get("map") and slug != f.stem and not ((cfg.get("versus") or cfg.get("talk") or cfg.get("explain") or cfg.get("race")) and cfg.get("id") == f.stem):  # versus, talk and map reels can have their own id
+        if not cfg.get("map") and slug != f.stem and not ((cfg.get("versus") or cfg.get("talk") or cfg.get("explain") or cfg.get("race") or cfg.get("places")) and cfg.get("id") == f.stem):  # versus, talk and map reels can have their own id
             problems.append(f"reels/{f.name}: guide must match the file name")
         if not slug or not (ROOT / "content" / "guides" / slug).is_dir():
             problems.append(f"reels/{f.name}: guide folder content/guides/{slug} is missing")
@@ -710,6 +710,13 @@ if reels_dir.exists():
                         problems.append(f"reels/{f.name}: {now} is not in tools/onlinefee.py")
                 elif s.get("type") == "result" and (not now or s.get("diff") != abs(now[0] - now[1]) or now[s["win"]] != (max if s.get("more") else min)(now)):
                     problems.append(f"reels/{f.name}: result does not match {now}")
+            continue
+        if cfg.get("places"):  # satellite map, photos and a table of towns (tools/places_reel.mjs)
+            for key in ("hook_easy", "cta", "cta_lines", "points", "sources"):
+                if not cfg.get(key):
+                    problems.append(f"reels/{f.name}: missing '{key}'")
+            if not cfg["places"].get("credit") or any(not s.get("easy") or not s.get("lines") for s in cfg["places"].get("shots") or [{}]):
+                problems.append(f"reels/{f.name}: a places reel needs its credit, and every shot its easy text and lines")
             continue
         if cfg.get("race"):  # three vehicles and their costs (tools/race_reel.mjs): sums are checked there, sources needed
             for key in ("hook_easy", "cta", "cta_lines", "points", "sources"):
