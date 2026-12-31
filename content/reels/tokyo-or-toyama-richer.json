@@ -1,0 +1,241 @@
+{
+ "id": "tokyo-or-toyama-richer",
+ "draft": true,
+ "guide": "pay-in-toyama",
+ "emoji": "🗼🏔️",
+ "hook": [
+  "Is Tokyo",
+  "really richer?"
+ ],
+ "hook_easy": "とうきょうは ほんとうに おかねもち？",
+ "points": [
+  {
+   "en": "One home's income: ¥6.82 million in Tokyo, ¥6.42 million in Toyama (No. 4 in Japan).",
+   "easy": "1けんの しゅうにゅうは とやまが ぜんこく 4い。"
+  },
+  {
+   "en": "More people live in one home in Toyama: 2.4, Tokyo 1.9.",
+   "easy": "とやまは 1けんに すむ ひとが おおい。"
+  },
+  {
+   "en": "The rent gap is bigger than the income gap.",
+   "easy": "しゅうにゅうの さより やちんの さが おおきい。"
+  }
+ ],
+ "cta": "Pay in Toyama by job, in 5 languages",
+ "cta_lines": [
+  "*Pay* in Toyama",
+  "by job"
+ ],
+ "cover_ms": 4500,
+ "sources": [
+  "https://www.metro.tokyo.lg.jp/information/press/2026/03/2026032607",
+  "https://www.pref.toyama.jp/documents/53839/r5gaiyouban.pdf",
+  "https://www.stat.go.jp/data/zenkokukakei/2024/pdf/gaiyou0828.pdf",
+  "https://www.pref.toyama.jp/sections/1015/lib/kokucyo/r7soku/hp_gaiyou.pdf",
+  "https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline.pdf",
+  "https://www.e-stat.go.jp/dbview?sid=0004021479"
+ ],
+ "caption": {
+  "ig": "🗼🏔️ Is Tokyo really richer than Toyama?\n\n💴 The economy (GDP): Tokyo ¥125 trillion, Toyama ¥5 trillion. Tokyo = 25 Toyamas!\n\n🏠 But look inside one home (average, 2024):\nIncome in 1 year: Tokyo ¥6.82 million, Toyama ¥6.42 million. Toyama is No. 4 of 47 prefectures!\nSavings and stocks: Tokyo ¥18.65 million, Toyama ¥17.76 million (No. 5)\n\n⚠️ Be careful:\n1. More people live in one home in Toyama: 2.4 people, Tokyo 1.9. So for one person, Tokyo is higher.\n2. With homes and land, Tokyo is much higher: ¥54.1 million, Toyama ¥29.4 million.\n3. These are averages of all homes, before tax. Your pay can be very different.\n\n🔑 Average rent for 1 year: Tokyo ¥1.14 million, Toyama ¥0.61 million. The rent gap (¥0.53 million) is bigger than the income gap (¥0.4 million).\n\n💬 What do you compare first: pay, rent or something else? 👇\n\n🇻🇳 Thu nhập một gia đình ở Toyama đứng thứ 4 Nhật Bản, chỉ kém Tokyo khoảng 400.000 yên một năm.\n🇮🇩 Pendapatan satu rumah di Toyama nomor 4 di Jepang, hanya sekitar 400.000 yen setahun di bawah Tokyo.\n🇯🇵 とやまの 1けんの しゅうにゅうは ぜんこく 4い。とうきょうとの ちがいより、やちんの ちがいの ほうが おおきいです。\n\n🔖 Save this 📤 Send it to a friend in Tokyo ➕ Follow @liveworktoyama\n\n📘 Pay in Toyama by job (5 languages): link in bio → liveworktoyama.com\n📊 GDP: Tokyo and Toyama prefectural accounts, fiscal 2023. Income, savings: 2024 family survey (Statistics Bureau). People per home: 2025 Census (first results). Rent: 2023 Housing Survey.\n🎞️ Animation made by us. AI voices. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #tokyo #lifeinjapan #workinjapan #movingtojapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama",
+  "fb": "🗼🏔️ Is Tokyo really richer than Toyama?\n\n💴 Economy (GDP): ¥125 trillion and ¥5 trillion. Tokyo = 25 Toyamas!\n🏠 Income of one home, 1 year: Tokyo ¥6.82 million, Toyama ¥6.42 million (No. 4 in Japan)\n⚠️ More people live in one home in Toyama (2.4, Tokyo 1.9), and Tokyo's homes and land are worth more.\n🔑 Rent for 1 year: Tokyo ¥1.14 million, Toyama ¥0.61 million. The rent gap is bigger than the income gap.\n\n📘 Pay in Toyama by job: https://liveworktoyama.com/en/guides/pay-in-toyama/\n\n🇯🇵 しゅうにゅうの ちがいより、やちんの ちがいの ほうが おおきいです。\n\n📊 Prefectural accounts FY2023 · 2024 family survey · 2025 Census · 2023 Housing Survey. Averages, before tax.\n🎞️ Animation made by us. AI voices. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #lifeinjapan #liveworktoyama"
+ },
+ "versus": {
+  "note": 1,
+  "narrator": "af_heart",
+  "end_voice": "Pay in Toyama, by job: see Live and Work Toyama.",
+  "credit": "GDP: prefectures, fiscal 2023 · Income, savings: 2024 family survey · Rent: 2023 Housing Survey",
+  "sides": [
+   {
+    "model": "tokyo",
+    "name": "Tokyo",
+    "ja": "東京",
+    "voice": "bm_george"
+   },
+   {
+    "model": "toyama",
+    "name": "Toyama",
+    "ja": "富山",
+    "voice": "af_bella"
+   }
+  ],
+  "shots": [
+   {
+    "type": "round",
+    "unit": "tril",
+    "title": [
+     "Is ^Tokyo^",
+     "really *richer*?"
+    ],
+    "easy": "けいざい（GDP）は とうきょうが 25ばい",
+    "size": 92,
+    "sec": 5.625,
+    "voice": "Is Tokyo richer than Toyama? The economy: one hundred and twenty-five trillion yen, and five trillion.",
+    "amounts": [
+     125,
+     5
+    ]
+   },
+   {
+    "type": "say",
+    "side": 0,
+    "text": [
+     "I am",
+     "*25 Toyamas*!"
+    ],
+    "easy": "わたしは とやま 25こぶん！",
+    "voice": "I am twenty-five Toyamas!"
+   },
+   {
+    "type": "say",
+    "side": 1,
+    "props": "home",
+    "text": [
+     "Now look inside",
+     "*one home*."
+    ],
+    "easy": "じゃあ、いえを ひとつ みてみよう",
+    "voice": "OK. Now look inside one home."
+   },
+   {
+    "type": "round",
+    "unit": "mil",
+    "props": "home",
+    "title": [
+     "*Income* of one home,",
+     "1 year"
+    ],
+    "easy": "1けんの 1ねんの しゅうにゅう",
+    "voice": [
+     "The average income of one home, in one year.",
+     "Six point eight million yen in Tokyo.",
+     "Six point four million in Toyama!"
+    ],
+    "amounts": [
+     6.82,
+     6.42
+    ]
+   },
+   {
+    "type": "result",
+    "more": true,
+    "win": 0,
+    "diff": 0.4,
+    "props": "home",
+    "title": [
+     "Only *¥0.4M* less!",
+     "No. 4 in Japan"
+    ],
+    "easy": "40まんえんの ちがい。とやまは ぜんこく 4い",
+    "voice": "Only four hundred thousand yen less. Toyama is number four in Japan!"
+   },
+   {
+    "type": "round",
+    "unit": "mil",
+    "per": 0.2,
+    "fresh": true,
+    "props": "piggy",
+    "title": [
+     "*Savings* and stocks",
+     "of one home"
+    ],
+    "easy": "1けんの ちょきん・かぶ など",
+    "voice": [
+     "And savings?",
+     "Eighteen point seven million yen in Tokyo.",
+     "Seventeen point eight million in Toyama!"
+    ],
+    "amounts": [
+     18.65,
+     17.76
+    ]
+   },
+   {
+    "type": "say",
+    "side": 1,
+    "props": "piggy",
+    "text": [
+     "But *more people*",
+     "live in my homes:",
+     "*2.4*, Tokyo *1.9*"
+    ],
+    "easy": "とやまは 1けんに すむ ひとが おおい",
+    "voice": "But be careful. More people live in one home here. Two point four, and one point nine in Tokyo."
+   },
+   {
+    "type": "say",
+    "side": 0,
+    "props": "home",
+    "text": [
+     "And my homes and",
+     "land cost *much more*!"
+    ],
+    "easy": "いえと とちは わたしの ほうが たかい！",
+    "voice": "And my homes and land are worth much more!"
+   },
+   {
+    "type": "round",
+    "unit": "mil",
+    "per": 0.02,
+    "fresh": true,
+    "props": "home",
+    "sky": "dusk",
+    "title": [
+     "Average *rent*,",
+     "1 year"
+    ],
+    "easy": "1ねんの やちん",
+    "voice": [
+     "So look at the average rent, for one year.",
+     "One point one million yen in Tokyo.",
+     "Six hundred thousand in Toyama!"
+    ],
+    "amounts": [
+     1.14,
+     0.61
+    ]
+   },
+   {
+    "type": "result",
+    "win": 1,
+    "diff": 0.53,
+    "props": "home",
+    "title": [
+     "*¥0.53M* less rent.",
+     "Income: ¥0.4M less"
+    ],
+    "easy": "やちんの さの ほうが おおきい！",
+    "voice": "The rent gap is bigger than the income gap!"
+   },
+   {
+    "type": "list",
+    "side": 1,
+    "props": "home",
+    "title": [
+     "Tokyo job or Toyama job?",
+     "Compare:"
+    ],
+    "voice": [
+     "A job in Tokyo, or in Toyama? Compare these.",
+     "Your take-home pay.",
+     "Rent, or a company home.",
+     "And the cost of a car."
+    ],
+    "items": [
+     {
+      "en": "Take-home pay",
+      "easy": "てどりの きゅうりょう"
+     },
+     {
+      "en": "Rent, or a company home",
+      "easy": "やちん、かいしゃの いえ"
+     },
+     {
+      "en": "The cost of a car",
+      "easy": "くるまの おかね"
+     }
+    ]
+   }
+  ]
+ }
+}

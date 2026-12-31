@@ -103,6 +103,12 @@ const PROPS = {};
     [0.55, 0.95].forEach((x) => { put(g, cyl(0.1, 0.13, 1.1), sm(0xe8833a), x, 1.5, -0.25); put(g, cyl(0.115, 0.115, 0.12), sm(0xffffff), x, 1.9, -0.25); });
     g.smoke = [0, 1, 2, 3, 4, 5].map((i) => put(g, ball(0.16), sm(0xffffff), i % 2 ? 0.95 : 0.55, 2.1, -0.25));
     const w = g.gear = sub(g, -1.15, 0.42, 0.95); put(w, cyl(0.32, 0.32, 0.16), sm(0xffc93c), 0, 0, 0, [Math.PI / 2, 0, 0]); for (let i = 0; i < 8; i++) put(w, new T.BoxGeometry(0.15, 0.15, 0.16), sm(0xffc93c), 0.37 * Math.cos(i * 0.785), 0.37 * Math.sin(i * 0.785), 0, [0, 0, i * 0.785]); put(w, cyl(0.12, 0.12, 0.17), sm(0x3b4c60), 0, 0, 0.005, [Math.PI / 2, 0, 0]); }
+  // a piggy bank with a coin that drops in
+  g = PROPS.piggy = new T.Group();
+  { const pk = sm(0xff9eb5), dk = sm(0xf07f9b), b = put(g, ball(0.78), pk, 0, 0.92, 0); b.scale.set(1.2, 0.95, 0.95);
+    [[-0.5, 0.35], [0.5, 0.35], [-0.5, -0.35], [0.5, -0.35]].forEach(([x, z]) => put(g, cyl(0.15, 0.15, 0.4), dk, x, 0.2, z)); put(g, cyl(0.25, 0.27, 0.22), dk, -0.92, 0.95, 0.12, [0, 0, Math.PI / 2]);
+    [-0.05, 0.18].forEach((z) => put(g, ball(0.045), sm(0x9c4560), -1.03, 0.97, z + 0.05)); [0.42].forEach((z) => { put(g, ball(0.075), sm(0x1d2740), -0.66, 1.2, z + 0.08); }); [0.36, -0.36].forEach((z) => put(g, new T.ConeGeometry(0.17, 0.34, 4), dk, -0.42, 1.66, z)); put(g, new T.TorusGeometry(0.13, 0.04, 8, 20), dk, 0.98, 1.05, 0);
+    put(g, new T.BoxGeometry(0.5, 0.03, 0.09), sm(0x9c4560), 0.1, 1.655, 0); g.coin = put(g, cyl(0.24, 0.24, 0.06), sm(0xffc93c), 0.1, 2.2, 0, [Math.PI / 2, 0, Math.PI / 2 * 0]); }
   // a price tag that says "fee 0 yen"
   g = PROPS.zero = new T.Group();
   { const cv = document.createElement('canvas'); cv.width = 512; cv.height = 320; const q = cv.getContext('2d'); q.fillStyle = '#ffd84d'; q.fillRect(0, 0, 512, 320); q.fillStyle = '#0b2447'; q.textAlign = 'center'; q.font = '900 86px Nun, sans-serif'; q.fillText('FEE', 256, 100); q.font = '900 190px Nun, sans-serif'; q.fillText('¥0?', 256, 275);
@@ -247,6 +253,7 @@ function draw(t) {
     if (g.flames) g.flames.forEach((f, j) => { f.scale.y = 1 + 0.25 * Math.sin(t * 13 + j * 2.1); });
     if (g.drops) g.drops.forEach((f, j) => { const p = (t * 1.1 + j / 3) % 1; f.position.y = 0.86 - 0.8 * p * p; });
     if (g.ball) { g.ball.rotation.y = -t * 0.5; const a = t * 1.7; g.plane.position.set(1.18 * Math.sin(a), 1.1 + 0.32 * Math.sin(a * 0.5 + 1), 1.18 * Math.cos(a)); g.plane.rotation.set(0, a + Math.PI / 2, -0.35, 'YXZ'); }
+    if (g.coin) { const p = (t * 0.7) % 1; g.coin.position.y = 2.6 - 1.05 * p * p; g.coin.visible = p < 0.95; }
     if (g.gear) { g.gear.rotation.z = t * 1.4; g.smoke.forEach((o, j) => { const p = (t * 0.35 + j / 6) % 1; o.position.y = 2.0 + p * 1.1; o.position.x = (j % 2 ? 0.95 : 0.55) + p * 0.35; o.scale.setScalar(0.5 + p * 1.1 - Math.max(0, p - 0.8) * 7); }); }
     if (g.tag) g.tag.rotation.z = 0.05 * Math.sin(t * 3);
     if (g.key) g.key.rotation.y = 0.5 * Math.sin(t * 2.2);
