@@ -118,6 +118,7 @@ const caption = [
   cfg.ai ? '🎞️ The pictures are AI-generated (made with fal.ai). The tips come from our guide.' : '',
   cfg.map || cfg.versus?.shots.some((x) => x.voice) ? '🔊 The voices are AI-generated. AIの こえです。' : '',
   cfg.map ? `🗺️ ${cfg.map.credit}` : '',
+  cfg.versus?.credit ? `📊 ${cfg.versus.credit}` : '',
   'Private information site, not a public office.', '',
   '#toyama #富山 #富山県 #toyamajapan #lifeinjapan #workinjapan #foreignersinjapan #nguoiviettainhat #orangindonesiadijepang #liveworktoyama',
 ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');

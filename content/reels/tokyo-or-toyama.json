@@ -1,0 +1,241 @@
+{
+ "id": "tokyo-or-toyama",
+ "guide": "pay-in-toyama",
+ "emoji": "🗼🏔️",
+ "hook": [
+  "Tokyo or Toyama:",
+  "where do you keep more money?"
+ ],
+ "hook_easy": "とうきょうと とやま、どっちが おかねが のこる？",
+ "points": [
+  {
+   "en": "Average rent (private rentals, 2023): ¥94,802 in Tokyo, ¥50,620 in Toyama.",
+   "easy": "やちんは とやまが やすいです。"
+  },
+  {
+   "en": "Minimum wage: ¥1,280 in Tokyo, ¥1,119 in Toyama. For 160 hours, minus the average rent: ¥109,998 in Tokyo, ¥128,420 in Toyama (before tax and insurance).",
+   "easy": "きゅうりょうは とうきょうが たかいです。でも やちんを はらうと、とやまの ほうが のこります。"
+  },
+  {
+   "en": "Average home: 64 m² in Tokyo, 139 m² in Toyama. New snow in a year: 8 cm and 253 cm. In Toyama you may need a car and winter tires.",
+   "easy": "とやまは いえが ひろいです。でも ゆきが おおいです。"
+  }
+ ],
+ "cta": "Pay in Toyama by job type, in 5 languages",
+ "cta_lines": [
+  "Pay in Toyama",
+  "by *job type*"
+ ],
+ "cover_ms": 2600,
+ "sources": [
+  "https://www.e-stat.go.jp/dbview?sid=0004021479",
+  "https://saiteichingin.mhlw.go.jp/table/page_list_nationallist.html",
+  "https://www.pref.toyama.jp/sections/1015/lib/jutaku/r5_rep/report_toyama/report3.pdf",
+  "https://www.toukei.metro.tokyo.lg.jp/jyutaku/2023/jt23tf0006.pdf",
+  "https://www.data.jma.go.jp/"
+ ],
+ "versus": {
+  "note": 5000,
+  "narrator": "af_heart",
+  "end_win": 1,
+  "end_voice": "See pay in Toyama by job type, at Live and Work Toyama.",
+  "credit": "Rent, homes: 2023 Housing Survey · Pay: minimum wage from Oct 2026 · Snow: JMA 1991–2020",
+  "sides": [
+   {
+    "model": "tokyo",
+    "name": "Tokyo",
+    "ja": "東京",
+    "voice": "bm_george"
+   },
+   {
+    "model": "toyama",
+    "name": "Toyama",
+    "ja": "富山",
+    "voice": "af_bella"
+   }
+  ],
+  "shots": [
+   {
+    "type": "round",
+    "title": [
+     "^Tokyo^ or ~Toyama~?",
+     "Average *rent*"
+    ],
+    "easy": "1かげつの やちん",
+    "voice": "Tokyo, or Toyama? First, the average rent.",
+    "amounts": [
+     94802,
+     50620
+    ],
+    "sec": 3.125
+   },
+   {
+    "type": "result",
+    "win": 1,
+    "diff": 44182,
+    "title": [
+     "Toyama rent is",
+     "*¥44,182* lower"
+    ],
+    "easy": "とやまの ほうが やすい",
+    "voice": "In Toyama, rent is about forty-four thousand yen lower!",
+    "sec": 2.5
+   },
+   {
+    "type": "say",
+    "side": 0,
+    "text": [
+     "But I pay",
+     "*more*!"
+    ],
+    "easy": "でも、きゅうりょうは わたしが たかい！",
+    "voice": "But I pay more!"
+   },
+   {
+    "type": "round",
+    "fresh": true,
+    "title": [
+     "*Minimum wage*",
+     "× 160 hours"
+    ],
+    "easy": "さいてい ちんぎん × 160じかん",
+    "voice": [
+     "Minimum wage, one hundred and sixty hours.",
+     "About two hundred and five thousand yen in Tokyo.",
+     "About one hundred and seventy-nine thousand in Toyama."
+    ],
+    "fact": [
+     "1280*160",
+     "1119*160"
+    ],
+    "amounts": [
+     204800,
+     179040
+    ],
+    "sec": 4.375
+   },
+   {
+    "type": "say",
+    "side": 1,
+    "text": [
+     "Now pay",
+     "the *rent*!"
+    ],
+    "easy": "じゃあ、やちんを はらって！",
+    "voice": "Now, pay the rent!"
+   },
+   {
+    "type": "round",
+    "title": [
+     "Left *after rent*",
+     "(before tax)"
+    ],
+    "easy": "やちんの あとに のこる おかね",
+    "voice": [
+     "What is left?",
+     "One hundred and ten thousand yen in Tokyo.",
+     "One hundred and twenty-eight thousand in Toyama!"
+    ],
+    "fact": [
+     "1280*160-94802",
+     "1119*160-50620"
+    ],
+    "amounts": [
+     109998,
+     128420
+    ],
+    "sec": 4.375
+   },
+   {
+    "type": "result",
+    "more": true,
+    "win": 1,
+    "diff": 18422,
+    "title": [
+     "You keep",
+     "*¥18,422* more"
+    ],
+    "easy": "ぎゃくてん！ とやまの ほうが のこる",
+    "voice": "You keep about eighteen thousand yen more!"
+   },
+   {
+    "type": "round",
+    "unit": "m2",
+    "title": [
+     "Average",
+     "*home size*"
+    ],
+    "easy": "いえの ひろさ",
+    "voice": [
+     "The average home?",
+     "Sixty-four square meters in Tokyo.",
+     "One hundred and thirty-nine in Toyama!"
+    ],
+    "amounts": [
+     64,
+     139
+    ],
+    "sec": 4.375
+   },
+   {
+    "type": "round",
+    "unit": "cm",
+    "sky": "dusk",
+    "title": [
+     "But... *snow*",
+     "in a year"
+    ],
+    "easy": "でも、1ねんに ふる ゆきは…",
+    "voice": [
+     "But the snow!",
+     "Eight centimeters in Tokyo.",
+     "Two hundred and fifty-three in Toyama City!"
+    ],
+    "names": [
+     [
+      "Tokyo",
+      "東京"
+     ],
+     [
+      "Toyama City",
+      "富山市"
+     ]
+    ],
+    "amounts": [
+     8,
+     253
+    ],
+    "sec": 4.375
+   },
+   {
+    "type": "list",
+    "side": 1,
+    "title": [
+     "Coming to me?",
+     "Check first:"
+    ],
+    "voice": [
+     "Coming to me? Check first.",
+     "Do you need a car?",
+     "Do you have winter tires?",
+     "And what does your job pay?"
+    ],
+    "items": [
+     {
+      "en": "Do you need a car?",
+      "easy": "くるまは いる？"
+     },
+     {
+      "en": "Winter tires",
+      "easy": "ふゆの タイヤ"
+     },
+     {
+      "en": "Pay for your job",
+      "easy": "じぶんの しごとの きゅうりょう"
+     }
+    ],
+    "sec": 4.375
+   }
+  ]
+ }
+}

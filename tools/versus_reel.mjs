@@ -1,13 +1,18 @@
 // "Versus" reels (owner 2026-12-30: "a video like this, but useful for foreign residents"): two 3D characters compare what
 // something costs. Notes land on their heads, they talk in speech bubbles, and the winner changes. three.js + HyperFrames, $0.
 // Used by tools/make_guide_reel.mjs when content/reels/<slug>.json has "versus":
-//   sides  [{model:"office"|"laptop", name, ja}]   left (orange) and right (blue). New models go in tools/versus_scene.js.
+//   sides  [{model:"office"|"laptop"|"hospital"|"card"|"tokyo"|"toyama", name, ja}]   left (orange) and right (blue). New models go in tools/versus_scene.js.
 //   note   1000                                    yen per note
 //   fees   "online-fee"                            every pair of amounts must be in the table of tools/onlinefee.py
+//          "medical-cap"                           a hospital bill ("cost") at 30% and with the monthly cap (MEDICAL_CAP, from August 2026)
 //   shots  {type:"say", side, text:[..], easy}                     one of them talks
 //          {type:"round", title:[..], easy, amounts:[a, b], sky}   the notes land and the prices count
 //          {type:"result", win:0|1, title:[..], easy}              the winner jumps; the difference is checked if "diff" is given
 //          {type:"list", side, title:[..], items:[{en, easy}]}     up to 3 things to remember
+//          round: unit:"m2"|"cm"|"hour"            piles of tatami mats or snow instead of notes (UNITS); a new pile starts from nothing
+//          round: fact:[a, b]                       where the amounts come from, checked: numbers, or sums such as "1280*160-94802"
+//          result: more:true, badge:[win, lose]     the bigger one wins ("BIGGER"/"SMALLER" by default)
+//          round: names:[[name, ja], [name, ja]]   other labels for this shot
 //          every shot: sec (seconds, at least), sky:"dusk", voice (owner 2026-12-30: "read it aloud"): the words to read, a string or a
 //          list. The last two lines of a round start with the two amounts; line 2, 3 ... of a list start with item 1, 2 ...
 //   narrator, sides[].voice   Kokoro voices (tools/voice.py, $0): af_ / am_ American, bf_ / bm_ British. end_voice: the closing card
@@ -23,16 +28,22 @@ const plain = (s) => String(s).replace(/[*^~]/g, '');
 const rich = (s) => esc(s).replace(/\*([^*]+)\*/g, '<b class="y">$1</b>').replace(/\^([^^]+)\^/g, '<b class="o">$1</b>').replace(/~([^~]+)~/g, '<b class="c">$1</b>');
 const r3 = (x) => Math.round(x * 1000) / 1000;
 const yen = (n) => `¥${n.toLocaleString('en-US')}`;
+// how other things than yen are piled up: pile = what the 3D world draws, per = how much one piece is, post = what is written after the number
+const UNITS = { yen: { pile: 'note' }, m2: { pile: 'mat', per: 2, post: ' m²' }, cm: { pile: 'snow', per: 5, post: ' cm' } };
+const calc = (x) => { if (!/^[\d+*\s-]+$/.test(String(x))) throw new Error(`not a sum: ${x}`); return Function(`return ${x}`)(); };
 const SEC = { say: 2.5, round: 4.375, result: 2.5, list: 4.375 };
 const beats = (s) => Math.max(2, Math.round(s / B)) * B;
 
 export function composeVersus(cfg, root) {
   const v = cfg.versus, note = v.note || 1000, shots = [], moves = [], sfx = [], clicks = [];
-  const fees = v.fees ? JSON.parse(execFileSync('python3', ['-c', 'import sys,json;sys.path.insert(0,"tools");import onlinefee;print(json.dumps(onlinefee.FEES))'], { cwd: root })) : null;
+  // [30% of the bill, the cap] for standard monthly pay 280,000-500,000 and 260,000 or less, and both sides at the cap (up to age 69,
+  // August 2026 to July 2027: kyoukaikenpo.or.jp). Check every August, together with the guide high-medical-costs.
+  const cap = v.cost ? [85800 + Math.round((v.cost - 286000) * 0.01), 61500] : [];
+  const fees = v.fees === 'medical-cap' ? cap.flatMap((c) => [[v.cost * 0.3, c], [c, c]]) : v.fees ? JSON.parse(execFileSync('python3', ['-c', 'import sys,json;sys.path.insert(0,"tools");import onlinefee;print(json.dumps(onlinefee.FEES))'], { cwd: root })) : null;
   // the voices: made first, because their length sets the length of each shot
   const texts = [], say = [...v.shots, { voice: v.end_voice }].map((s) => [].concat(s.voice || []).map((text) => texts.push({ text, voice: (s.side === undefined ? v.narrator : v.sides[s.side].voice) || 'af_heart', speed: v.speed || 1.08 }) - 1));
   let spoken = [];
-  const vdir = path.join(root, '_reels/.tts/out', cfg.guide);
+  const vdir = path.join(root, '_reels/.tts/out', cfg.id || cfg.guide);
   if (texts.length) {
     fs.mkdirSync(vdir, { recursive: true });
     fs.writeFileSync(path.join(vdir, 'lines.json'), JSON.stringify(texts));
@@ -46,14 +57,14 @@ export function composeVersus(cfg, root) {
     return { starts, need: starts.length ? x - at + 0.18 : 0 };
   };
   const fit = (need) => Math.ceil(need / (B / 2) - 0.001) * (B / 2);
-  let t = 0, body = '', js = '', now = [0, 0], trk = 1;
+  let t = 0, body = '', js = '', now = [0, 0], unit = 'yen', trk = 1;
   const clip = (id, at, d, inner) => { body += `<section class="clip sc" id="${id}" data-start="${r3(at)}" data-duration="${r3(d)}" data-track-index="${trk++}">${inner}</section>\n`; };
   const pop = (sel, at, y = 50) => { js += `tl.fromTo(${JSON.stringify(sel)},{y:${y},opacity:0,scale:.9},{y:0,opacity:1,scale:1,duration:.32,ease:"back.out(1.7)"},${r3(at)});`; };
   const head = (id, lines, easy, max = 112) => {
     const big = Math.min(max, Math.floor(WIDE / (Math.max(...lines.map((l) => plain(l).length)) * 0.56)));
     return `<div class="hd" id="${id}"><p class="tt" style="font-size:${big}px">${lines.map(rich).join('<br>')}</p>${easy ? `<p class="ez">${esc(easy)}</p>` : ''}</div>`;
   };
-  const labels = (id, badge) => v.sides.map((s, n) => `<div class="fw" id="${id}w${n}" style="left:${n ? 775 : 305}px"><div class="ft" >${badge ? `<span class="bd ${badge.win === n ? 'w' : ''}">${badge.win === n ? 'CHEAPER' : 'MORE'}</span>` : ''}<span class="nm ${n ? 'c' : 'o'}">${esc(s.name)} <i>${esc(s.ja)}</i></span><span class="pr" id="${id}p${n}"></span></div></div>`).join('');
+  const labels = (id, badge, names) => (names ? names.map(([name, ja]) => ({ name, ja })) : v.sides).map((s, n) => `<div class="fw" id="${id}w${n}" style="left:${n ? 775 : 305}px"><div class="ft" >${badge ? `<span class="bd ${badge.win === n ? 'w' : ''}">${badge.words[badge.win === n ? 0 : 1]}</span>` : ''}<span class="nm ${n ? 'c' : 'o'}">${esc(s.name)} <i>${esc(s.ja)}</i></span><span class="pr" id="${id}p${n}"></span></div></div>`).join('');
   v.shots.forEach((s, k) => {
     const id = `s${k}`, sp = speak(k, t, k ? 0.22 : 0.12), d = Math.max(beats(s.sec || SEC[s.type]), fit(sp.need));
     const o = { t, d, sky: s.sky || '', cam: 'near' };
@@ -64,30 +75,37 @@ export function composeVersus(cfg, root) {
       pop(`#${id}b`, t + 0.12); sfx.push(['pop', t + 0.12, 0.6]);
     } else if (s.type === 'round') {
       if (fees && !fees.some(([a, b]) => a === s.amounts[0] && b === s.amounts[1])) throw new Error(`${s.amounts} is not in the fee table`);
+      if (s.fact) s.fact.forEach((x, n) => { if (calc(x) !== s.amounts[n]) throw new Error(`${x} is ${calc(x)}, not ${s.amounts[n]}`); });
+      const un = s.unit || 'yen', U = UNITS[un], per = U.per || note, swap = un !== unit || !!s.fresh;
+      const piece = (a) => (U.per ? Math.max(1, Math.round(a / per)) * note : a);  // the 3D world counts in notes
+      const was = now.map((a) => (UNITS[unit].per ? Math.max(1, Math.round(a / UNITS[unit].per)) * note : a));
+      if (swap && k) { now.forEach((a, n) => moves.push({ t: r3(t + 0.05), side: n, from: was[n], to: 0, dur: 0.3, pile: UNITS[unit].pile })); now = [0, 0]; sfx.push(['whoosh', t + 0.05, 0.5]); }
+      unit = un;
+      const fmt = U.per ? { pre: '', post: U.post, step: 1 } : { pre: '¥', post: '', step: note };
       const drop = s.amounts.some((a, n) => a < now[n]), t0 = k ? t + 0.75 : t + 0.05, len = k ? 1.05 : 0.8;
-      o.cam = Math.max(...s.amounts) > 45 * note ? 'tall' : 'near'; o.labels = 1;
-      clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id)}`);
+      o.cam = Math.max(...s.amounts.map(piece)) > 38 * note ? 'tall' : 'near'; o.labels = 1;
+      clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id, null, s.names)}`);
       const f = [];
       const cue = sp.starts.length > 2 ? sp.starts.slice(-2) : null;
       s.amounts.forEach((a, n) => {
         const at = cue && k ? cue[n] : k ? r3(t0 + n * (len + 0.3)) : r3(n * 0.35 - 1.6 + n * 1.45);  // first frame (the thumbnail): the left pile is already there
-        moves.push({ t: at, side: n, from: now[n], to: a, dur: len });
+        moves.push({ t: at, side: n, from: swap ? 0 : was[n], to: piece(a), dur: len, pile: U.pile });
         f.push([at, now[n], a]);
-        const c = Math.min(14, Math.abs(Math.floor(a / note) - Math.floor(now[n] / note)));
+        const c = Math.min(14, Math.abs(Math.floor(piece(a) / note) - Math.floor((swap ? 0 : was[n]) / note)));
         if (at < 0) return; if (a > now[n]) for (let i = 0; i < c; i++) clicks.push([at + 0.12 + (i / c) * len, 0.16]); else sfx.push(['whoosh', at, 0.5]);
         sfx.push(['pop', at + len + 0.2, 0.5]);
         js += `tl.fromTo("#${id}p${n}",{scale:1},{scale:1.16,duration:.13,yoyo:true,repeat:1,ease:"power2.out"},${r3(at + len + 0.18)});`;
       });
-      js += `ticks.push(x=>{${JSON.stringify(f)}.forEach(([a,p,q],n)=>{const u=Math.min(1,Math.max(0,(x-a-.1)/${len}));const e=document.getElementById("${id}p"+n);e.textContent="¥"+(u===1?q:Math.round((p+(q-p)*u)/${note})*${note}).toLocaleString("en-US")})});`;
+      js += `ticks.push(x=>{${JSON.stringify(f)}.forEach(([a,p,q],n)=>{const u=Math.min(1,Math.max(0,(x-a-.1)/${len}));const e=document.getElementById("${id}p"+n);e.textContent="${fmt.pre}"+(u===1?q:Math.round((p+(q-p)*u)/${fmt.step})*${fmt.step}).toLocaleString("en-US")+"${fmt.post}"})});`;
       if (k) pop(`#${id}h`, t + 0.1);
       now = [...s.amounts]; void drop;
     } else if (s.type === 'result') {
       const diff = Math.abs(now[0] - now[1]);
-      if ((now[0] < now[1] ? 0 : 1) !== s.win) throw new Error('the winner is not the cheaper one');
+      if ((now[0] < now[1] ? 0 : 1) !== (s.more ? 1 - s.win : s.win)) throw new Error(`the winner is not the ${s.more ? 'bigger' : 'cheaper'} one`);
       if (s.diff !== diff) throw new Error(`the difference is ${diff}, the JSON says ${s.diff}`);
-      Object.assign(o, { win: s.win, labels: 1, cam: Math.max(...now) > 45 * note ? 'tall' : 'near' });
-      clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id, { win: s.win })}`);
-      js += `ticks.push(()=>{${JSON.stringify(now.map(yen))}.forEach((x,n)=>{document.getElementById("${id}p"+n).textContent=x})});`;
+      Object.assign(o, { win: s.win, labels: 1, cam: Math.max(...now) / (UNITS[unit].per || note) > 38 ? 'tall' : 'near' });
+      clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id, { win: s.win, words: s.badge || (s.more ? ['MORE', 'LESS'] : ['CHEAPER', 'MORE']) })}`);
+      js += `ticks.push(()=>{${JSON.stringify(now.map((a) => (UNITS[unit].per ? a + UNITS[unit].post : yen(a))))}.forEach((x,n)=>{document.getElementById("${id}p"+n).textContent=x})});`;
       pop(`#${id}h`, t + 0.08, 20); pop(`#${id} .bd`, t + 0.3, 20); sfx.push(['chime', t + 0.12, 0.5]);
     } else if (s.type === 'list') {
       Object.assign(o, { cam: `s${s.side}`, talk: s.side });
@@ -99,9 +117,9 @@ export function composeVersus(cfg, root) {
     shots.push(o); t = r3(t + d);
   });
   const es = speak(v.shots.length, t, 0.3), E = Math.max(beats(3.75), fit(es.need));
-  shots.push({ t, d: E, sky: '', cam: 'near', win: v.end_win, labels: 0 });
+  shots.push({ t, d: E, sky: '', cam: Math.max(...now) / (UNITS[unit].per || note) > 38 ? 'tall' : 'near', win: v.end_win, labels: 0 });
   sfx.push(['whoosh', t, 0.3], ['pop', t + B, 0.5]);
-  clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p>${texts.length ? '<p class="aiv">AI voice · AIの こえ</p>' : ''}</div>`);
+  clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard${v.credit ? ' tight' : ''}" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p>${texts.length ? '<p class="aiv">AI voice · AIの こえ</p>' : ''}${v.credit ? `<p class="crd">${esc(v.credit)}</p>` : ''}</div>`);
   pop('#endh', t + 0.1); pop('#ende', t + 0.5);
   t = r3(t + E);
   const dusk = shots.filter((s) => s.sky === 'dusk');
@@ -123,7 +141,7 @@ export function composeVersus(cfg, root) {
 .bub>i{position:absolute;left:430px;bottom:-46px;width:0;height:0;border:26px solid transparent;border-top:46px solid #ffad5c;border-bottom:0}.bub.r>i{border-top-color:#4fc6ea}
 .be{font-family:Zen;font-size:42px;line-height:1.35;color:#036644;margin-top:14px;letter-spacing:0;word-break:keep-all}.bub .o{color:#b04a00}.bub .c{color:#00658a}.bub .y{color:#b3261e}
 .li{font-size:64px;padding:30px 40px 26px}.it{display:flex;align-items:center;gap:24px;text-align:left;font-size:50px;line-height:1.08;margin-top:18px;letter-spacing:-.5px}.it u{flex:none;width:64px;height:64px;border-radius:50%;background:#00255f;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;font-size:38px}.it em{display:block;font-family:Zen;font-style:normal;font-size:34px;line-height:1.3;color:#036644;letter-spacing:0;word-break:keep-all}
-.aiv{font-size:30px;margin-top:14px;${edge(9)}}.ecard{position:absolute;left:140px;width:800px;top:940px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}`;
+.aiv{font-size:30px;margin-top:14px;${edge(9)}}.crd{font-size:28px;line-height:1.3;margin-top:10px;${edge(9)}}.ecard{position:absolute;left:140px;width:800px;top:940px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}.tight{left:100px;width:880px;top:905px}.tight .url{font-size:68px}.tight .fol{font-size:44px;margin-top:12px;padding:12px 40px}.tight .aiv{font-size:28px;margin-top:10px}`;
   const LEAD = { pop: 0.11, whoosh: 0.065, chime: 0.41 };
   const sounds = sfx.map(([f, x, a], i) => `<audio id="fx${i}" src="assets/${f}.mp3" data-start="${r3(Math.max(0, x + 0.033 - LEAD[f]))}" data-duration="${{ pop: 0.6, whoosh: 0.5, chime: 1.6 }[f]}" data-track-index="${191 + (i % 4)}" data-volume="${texts.length ? r3(a * 0.55) : a}"></audio>`).join('')
     + voices.map((x) => `<audio id="vo${x.n}" src="assets/vo${x.n}.wav" data-start="${x.t}" data-duration="${r3(x.sec)}" data-track-index="${200 + (x.n % 2)}" data-volume="1"></audio>`).join('');
@@ -135,5 +153,5 @@ ${body}<audio id="au" src="assets/music.wav" data-start="0" data-duration="${t}"
 tl.fromTo("#bar",{scaleX:0},{scaleX:1,duration:${r3(t - 0.02)},ease:"none"},0);
 ${js}
 const upd=()=>ticks.forEach(f=>f(tl.time()));tl.eventCallback("onUpdate",upd);tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);upd();</script><script src="assets/three.min.js"></script><script src="assets/scene.js"></script></body></html>`;
-  return { html, body: `${body} CHEAPERMORE`, dur: t, clicks, files: voices.map((x) => [path.join(vdir, `${x.n}.wav`), `vo${x.n}.wav`]), scene: path.join(root, 'tools/versus_scene.js') };
+  return { html, body: `${body} CHEAPERMORELESS${v.shots.flatMap((s) => s.badge || []).join('')}`, dur: t, clicks, files: voices.map((x) => [path.join(vdir, `${x.n}.wav`), `vo${x.n}.wav`]), scene: path.join(root, 'tools/versus_scene.js') };
 }

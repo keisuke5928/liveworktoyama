@@ -1,0 +1,212 @@
+{
+ "guide": "high-medical-costs",
+ "emoji": "🏥💴",
+ "hook": [
+  "A ¥1,000,000 hospital bill:",
+  "how much do you pay?"
+ ],
+ "hook_easy": "いりょうひが 100まんえん。いくら はらう？",
+ "points": [
+  {
+   "en": "Japan's health insurance has a monthly cap. For a ¥1,000,000 bill (age 69 or under), the usual 30% is ¥300,000. With the cap it is ¥92,940 if your monthly pay level is ¥280,000–500,000, and ¥61,500 if it is ¥260,000 or less.",
+   "easy": "1かげつに はらう おかねには じょうげんが あります。"
+  },
+  {
+   "en": "At the hospital, show your My Number health insurance card. No card? Get a cap certificate (限度額適用認定証) from your insurance office before you go in.",
+   "easy": "マイナほけんしょうを みせます。ない ときは「げんどがく てきよう にんていしょ」を もらいます。"
+  },
+  {
+   "en": "Already paid? Apply to your insurance office and the part above the cap comes back. Meals and a private room you asked for are not covered.",
+   "easy": "もう はらった ひとは、もうしこむと おかねが もどります。"
+  }
+ ],
+ "cover_ms": 2600,
+ "cta": "All the caps, and sick pay, in 5 languages",
+ "cta_lines": [
+  "Find your cap",
+  "in *5 languages*"
+ ],
+ "sources": [
+  "https://www.kyoukaikenpo.or.jp/benefit/high_cost_medical_expenses/002/index.html",
+  "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
+  "https://www.city.toyama.lg.jp/kurashi/kokuho/1010198/1010201/1003847.html"
+ ],
+ "versus": {
+  "note": 5000,
+  "cost": 1000000,
+  "fees": "medical-cap",
+  "narrator": "af_heart",
+  "end_win": 1,
+  "end_voice": "Find your own cap, at Live and Work Toyama.",
+  "sides": [
+   {
+    "model": "hospital",
+    "name": "30%",
+    "ja": "3わり",
+    "voice": "bm_george"
+   },
+   {
+    "model": "card",
+    "name": "With the cap",
+    "ja": "上限",
+    "voice": "af_bella"
+   }
+  ],
+  "shots": [
+   {
+    "type": "round",
+    "title": [
+     "*¥1,000,000*",
+     "hospital bill!"
+    ],
+    "easy": "いくら はらう？",
+    "voice": "A one million yen hospital bill! How much do you pay?",
+    "amounts": [
+     300000,
+     92940
+    ],
+    "sec": 3.125
+   },
+   {
+    "type": "say",
+    "side": 0,
+    "text": [
+     "With insurance,",
+     "you pay *30%*."
+    ],
+    "easy": "ほけんが あると 3わり はらいます",
+    "voice": "With insurance, you pay thirty percent."
+   },
+   {
+    "type": "say",
+    "side": 1,
+    "text": [
+     "Wait! Japan has",
+     "a *monthly cap*!"
+    ],
+    "easy": "1かげつの じょうげんが あります",
+    "voice": "Wait! Show me at the desk. Japan has a monthly cap!"
+   },
+   {
+    "type": "result",
+    "win": 1,
+    "diff": 207060,
+    "title": [
+     "Pay ¥280,000–500,000:",
+     "*¥207,060* less"
+    ],
+    "easy": "きゅうりょうが 28〜50まんえんの とき",
+    "voice": "On mid-level pay, that saves you more than two hundred thousand yen!"
+   },
+   {
+    "type": "round",
+    "title": [
+     "Pay ¥260,000",
+     "or less?"
+    ],
+    "easy": "きゅうりょうが 26まんえん までの とき",
+    "voice": [
+     "On lower pay?",
+     "Not three hundred thousand yen,",
+     "but sixty-one thousand, five hundred!"
+    ],
+    "amounts": [
+     300000,
+     61500
+    ],
+    "sec": 4.375
+   },
+   {
+    "type": "say",
+    "side": 0,
+    "sky": "dusk",
+    "text": [
+     "No *My Number*",
+     "insurance card?"
+    ],
+    "easy": "マイナほけんしょうが なかったら？",
+    "voice": "But what if you have no My Number insurance card?"
+   },
+   {
+    "type": "round",
+    "sky": "dusk",
+    "title": [
+     "Get a *cap certificate*",
+     "before you go in"
+    ],
+    "easy": "げんどがく てきよう にんていしょ",
+    "voice": [
+     "Get a cap certificate first.",
+     "Sixty-one thousand, five hundred yen.",
+     "The same!"
+    ],
+    "amounts": [
+     61500,
+     61500
+    ],
+    "sec": 4.375,
+    "names": [
+     [
+      "Certificate",
+      "認定証"
+     ],
+     [
+      "My Number",
+      "マイナ"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "side": 1,
+    "title": [
+     "At the hospital:"
+    ],
+    "voice": [
+     "At the hospital, show",
+     "your My Number insurance card,",
+     "or your cap certificate.",
+     "Already paid? Apply, and money comes back."
+    ],
+    "items": [
+     {
+      "en": "My Number insurance card",
+      "easy": "マイナほけんしょうを みせる"
+     },
+     {
+      "en": "or a cap certificate",
+      "easy": "限度額適用認定証"
+     },
+     {
+      "en": "Already paid? Apply",
+      "easy": "もうしこむと おかねが もどる"
+     }
+    ],
+    "sec": 5
+   },
+   {
+    "type": "list",
+    "side": 0,
+    "title": [
+     "The cap does ^not^ cover:"
+    ],
+    "voice": [
+     "The cap does not cover",
+     "hospital meals,",
+     "or a private room you asked for."
+    ],
+    "items": [
+     {
+      "en": "Hospital meals",
+      "easy": "びょういんの ごはん"
+     },
+     {
+      "en": "A private room you asked for",
+      "easy": "じぶんで たのんだ こしつ"
+     }
+    ],
+    "sec": 4.375
+   }
+  ]
+ }
+}
