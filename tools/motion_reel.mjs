@@ -21,6 +21,7 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { writeMusic } from './reel_music.mjs';
 import { ART, photo } from './reel_art.mjs';
+import { composeTalk } from './talk_reel.mjs';
 import { composeVersus } from './versus_reel.mjs';
 import { composeMap } from './map_reel.mjs';
 
@@ -255,7 +256,7 @@ function addClicks(file, clicks) {
 
 export async function renderMotion(cfg, mp4) {
   const work = path.join(ROOT, '_reels', '.hf'), dir = path.join(work, cfg.id || cfg.guide), as = path.join(dir, 'assets');
-  const c = cfg.versus ? composeVersus(cfg, ROOT) : cfg.map ? composeMap(cfg, ROOT) : compose(cfg);
+  const c = cfg.talk ? composeTalk(cfg, ROOT) : cfg.versus ? composeVersus(cfg, ROOT) : cfg.map ? composeMap(cfg, ROOT) : compose(cfg);
   fs.mkdirSync(as, { recursive: true });
   if (!fs.existsSync(path.join(work, 'node_modules/hyperframes'))) {
     fs.writeFileSync(path.join(work, 'package.json'), '{"private":true}');

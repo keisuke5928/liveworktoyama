@@ -1,0 +1,34 @@
+{
+ "id": "angry-winter-home",
+ "guide": "winter-clothes-and-heating",
+ "emoji": "🥶",
+ "hook": ["Your water pipe", "is angry with you"],
+ "hook_easy": "ふゆの いえの ものが おこっています",
+ "points": [
+  {"en": "Water pipes can freeze at minus 3°C or colder (Toyama City). On those nights, leave a tap running in a thin line.", "easy": "マイナス3どより さむい よるは、みずを ほそく だします。"},
+  {"en": "Frozen tap? Put a towel on it and pour lukewarm water slowly. Never boiling water.", "easy": "こおったら、ぬるい みずを ゆっくり かけます。あつい おゆは だめ。"},
+  {"en": "Kerosene or gas heater: open a window for a few minutes once an hour. Carbon monoxide has no smell and can kill.", "easy": "ストーブは 1じかんに 1かい、まどを あけます。"},
+  {"en": "Car: clear the snow around the exhaust pipe before you start the engine.", "easy": "くるまは エンジンの まえに、マフラーの ゆきを どけます。"}
+ ],
+ "cta": "Winter home tips in 5 languages",
+ "cta_lines": ["Send this to a friend", "in their *first winter*"],
+ "cover_ms": 700,
+ "sources": ["https://www.city.toyama.lg.jp/kurashi/suido/1018440/1018458/1007713.html", "https://www.pref.toyama.jp/1731/kurashi/seikatsu/shouhiseikatsu/1731/anshin/ansin-063.html", "https://jsite.mhlw.go.jp/akita-roudoukyoku/var/rev0/0113/0182/isankatanso210924.pdf"],
+ "talk": {
+  "end_set": "pipe", "end_who": "am_puck", "end_voice": "Send this to a friend in their first snowy winter. Please. I'm cold.",
+  "shots": [
+   {"set": "pipe", "who": "am_puck", "tag": ["Water pipe", "すいどうかん"], "lines": [
+    {"voice": "Hey! You! It's minus three tonight, and I'm out here with no clothes on!", "title": ["*−3°C* tonight.", "I'm *naked* out here!"], "easy": "マイナス3ど。さむい！", "mood": 0.8},
+    {"voice": "Leave a tap running. Just a thin line. Or I freeze, and I burst!", "title": ["Leave a tap running,", "*a thin line*"], "easy": "みずを ほそく だしてね", "mood": -0.6}]},
+   {"set": "tap", "who": "bf_emma", "tag": ["Frozen tap", "こおった じゃぐち"], "lines": [
+    {"voice": "Boiling water? On me? Are you crazy? I'll crack!", "title": ["*Boiling* water?", "I'll *crack!*"], "easy": "あつい おゆは だめ！", "mood": -1},
+    {"voice": "A towel, and lukewarm water. Slowly.", "title": ["Towel + *lukewarm*", "water, slowly"], "easy": "タオルと ぬるい みず、ゆっくり", "mood": -0.2}]},
+   {"set": "heater", "who": "am_onyx", "tag": ["Kerosene heater", "せきゆ ストーブ"], "lines": [
+    {"voice": "One hour, and you still haven't opened a window? My gas has no smell. And it can kill you.", "title": ["My gas has *no smell.*", "It can *kill* you."], "easy": "においが ない ガス。しぬ ことも あります", "mood": -0.9},
+    {"voice": "Every hour, open it. A few minutes.", "title": ["*Every hour:*", "open a window"], "easy": "1じかんに 1かい、まどを あける", "mood": -0.4}]},
+   {"set": "car", "who": "af_nova", "tag": ["Your car", "くるま"], "lines": [
+    {"voice": "Stop! Don't start me! My exhaust pipe is under the snow!", "title": ["*Stop!* My exhaust", "is under the snow!"], "easy": "マフラーが ゆきの した！", "mood": 0.7},
+    {"voice": "Dig it out first. Then we go.", "title": ["*Dig it out* first.", "Then we go."], "easy": "さきに ゆきを どけてね", "mood": -0.2}]}
+  ]
+ }
+}
