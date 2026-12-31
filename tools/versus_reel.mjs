@@ -14,8 +14,8 @@
 //          result: more:true, badge:[win, lose]     the bigger one wins ("BIGGER"/"SMALLER" by default)
 //          round: size:80                            the biggest letters of the title (short enough for the pin mark on the profile grid)
 //          round, result: names:[[name, ja], [name, ja]]   other labels for this shot
-//          every shot: props "bag"|"veg"|"milk"|"bills"|"home" puts these things in front of the two (PROPS in tools/versus_scene.js; also "globe", "zero", "factory")
-//          units "usd" (billions of dollars) and "people" (millions). Side model "country": a globe with a face and a flag (tools/versus_scene.js)
+//          every shot: props "bag"|"veg"|"milk"|"bills"|"home" puts these things in front of the two (PROPS in tools/versus_scene.js; also "globe", "zero", "factory", "piggy")
+//          units "usd" (billions of dollars) and "people" (millions); "tril" and "mil" (trillions and millions of yen). Side model "country": a globe with a face and a flag (tools/versus_scene.js)
 //          board: a ranking of countries {side, title, items[{flag vn|cn|id|ph|br, en, easy, yen}] lowest first, voice [title, one per row], show: the text of the amount, us:true marks our row, flat:true = bars of one length}
 //          every shot: sec (seconds, at least), sky:"dusk", voice (owner 2026-12-30: "read it aloud"): the words to read, a string or a
 //          list. The last two lines of a round start with the two amounts; line 2, 3 ... of a list start with item 1, 2 ...
@@ -35,7 +35,8 @@ const yen = (n) => `¥${n.toLocaleString('en-US')}`;
 // how other things than yen are piled up: pile = what the 3D world draws, per = how much one piece is, post = what is written after the number
 const UNITS = { yen: { pile: 'note' }, m2: { pile: 'mat', per: 2, post: ' m²' }, cm: { pile: 'snow', per: 5, post: ' cm' },
   hour: { pile: 'clock', per: 40, h: 4.6, post: ' hours' }, car: { pile: 'car', per: 40, h: 14.5, post: ' cars' },
-  usd: { pile: 'note', per: 1, pre: '$', post: 'B' }, people: { pile: 'person', per: 1, h: 7, post: 'M' } };  // billions of dollars, millions of people
+  usd: { pile: 'note', per: 1, pre: '$', post: 'B' }, people: { pile: 'person', per: 1, h: 7, post: 'M' },
+  tril: { pile: 'note', per: 1.4, pre: '¥', post: 'T' }, mil: { pile: 'note', per: 0.1, pre: '¥', post: 'M', step: 0.01 } };  // trillions and millions of yen (a round's own "per" makes the pile higher or lower)  // billions of dollars, millions of people
 // is a pile too high for the near camera? (h = how many notes high one piece is)
 const tall = (un, amounts, note) => Math.max(...amounts) / (UNITS[un].per || note) * (UNITS[un].h || 1) > 38;
 const calc = (x) => { if (!/^[\d+*/\s-]+$/.test(String(x))) throw new Error(`not a sum: ${x}`); return Function(`return ${x}`)(); };
@@ -80,6 +81,7 @@ export function composeVersus(cfg, root) {
   };
   const fit = (need) => Math.ceil(need / (B / 2) - 0.001) * (B / 2);
   let t = 0, body = '', js = '', now = [0, 0], unit = 'yen', trk = 1;
+  let nowPer = 1;
   const clip = (id, at, d, inner) => { body += `<section class="clip sc" id="${id}" data-start="${r3(at)}" data-duration="${r3(d)}" data-track-index="${trk++}">${inner}</section>\n`; };
   const pop = (sel, at, y = 50) => { js += `tl.fromTo(${JSON.stringify(sel)},{y:${y},opacity:0,scale:.9},{y:0,opacity:1,scale:1,duration:.32,ease:"back.out(1.7)"},${r3(at)});`; };
   const head = (id, lines, easy, max = 112) => {
@@ -98,12 +100,12 @@ export function composeVersus(cfg, root) {
     } else if (s.type === 'round') {
       if (fees && !fees.some(([a, b]) => a === s.amounts[0] && b === s.amounts[1])) throw new Error(`${s.amounts} is not in the fee table`);
       if (s.fact) s.fact.forEach((x, n) => { if (calc(x) !== s.amounts[n]) throw new Error(`${x} is ${calc(x)}, not ${s.amounts[n]}`); });
-      const un = s.unit || 'yen', U = UNITS[un], per = U.per || note, swap = un !== unit || !!s.fresh;
+      const un = s.unit || 'yen', U = UNITS[un], per = s.per || U.per || note, swap = un !== unit || !!s.fresh;
       const piece = (a) => (U.per ? Math.max(1, Math.round(a / per)) * note : a);  // the 3D world counts in notes
-      const was = now.map((a) => (UNITS[unit].per ? Math.max(1, Math.round(a / UNITS[unit].per)) * note : a));
+      const was = now.map((a) => (UNITS[unit].per ? Math.max(1, Math.round(a / nowPer)) * note : a));
       if (swap && k) { now.forEach((a, n) => moves.push({ t: r3(t + 0.05), side: n, from: was[n], to: 0, dur: 0.3, pile: UNITS[unit].pile })); now = [0, 0]; sfx.push(['whoosh', t + 0.05, 0.5]); }
-      unit = un;
-      const fmt = U.per ? { pre: U.pre || '', post: U.post, step: 1 } : { pre: '¥', post: '', step: note };
+      unit = un; nowPer = per;
+      const fmt = U.per ? { pre: U.pre || '', post: U.post, step: U.step || 1 } : { pre: '¥', post: '', step: note };
       const drop = s.amounts.some((a, n) => a < now[n]), t0 = k ? t + 0.75 : t + 0.05, len = k ? 1.05 : 0.8;
       o.cam = tall(un, s.amounts, note) ? 'tall' : 'near'; o.labels = 1;
       clip(id, t, d, `${head(`${id}h`, s.title, s.easy, s.size)}${labels(id, null, s.names)}`);
@@ -118,16 +120,16 @@ export function composeVersus(cfg, root) {
         sfx.push(['pop', at + len + 0.2, 0.5]);
         js += `tl.fromTo("#${id}p${n}",{scale:1},{scale:1.16,duration:.13,yoyo:true,repeat:1,ease:"power2.out"},${r3(at + len + 0.18)});`;
       });
-      js += `ticks.push(x=>{${JSON.stringify(f)}.forEach(([a,p,q],n)=>{const u=Math.min(1,Math.max(0,(x-a-.1)/${len}));const e=document.getElementById("${id}p"+n);e.textContent="${fmt.pre}"+(u===1?q:Math.round((p+(q-p)*u)/${fmt.step})*${fmt.step}).toLocaleString("en-US")+"${fmt.post}"})});`;
+      js += `ticks.push(x=>{${JSON.stringify(f)}.forEach(([a,p,q],n)=>{const u=Math.min(1,Math.max(0,(x-a-.1)/${len}));const e=document.getElementById("${id}p"+n);e.textContent="${fmt.pre}"+(u===1?q:Math.round((p+(q-p)*u)/${fmt.step})*${fmt.step}).toLocaleString("en-US",{maximumFractionDigits:2,minimumFractionDigits:${fmt.step<1?2:0}})+"${fmt.post}"})});`;
       if (k) pop(`#${id}h`, t + 0.1);
       now = [...s.amounts]; void drop;
     } else if (s.type === 'result') {
-      const diff = Math.abs(now[0] - now[1]);
+      const diff = Math.round(Math.abs(now[0] - now[1]) * 100) / 100;
       if ((now[0] < now[1] ? 0 : 1) !== (s.more ? 1 - s.win : s.win)) throw new Error(`the winner is not the ${s.more ? 'bigger' : 'cheaper'} one`);
       if (s.diff !== diff) throw new Error(`the difference is ${diff}, the JSON says ${s.diff}`);
       Object.assign(o, { win: s.win, labels: 1, cam: tall(unit, now, note) ? 'tall' : 'near' });
       clip(id, t, d, `${head(`${id}h`, s.title, s.easy)}${labels(id, { win: s.win, words: s.badge || (s.more ? ['MORE', 'LESS'] : ['CHEAPER', 'MORE']) }, s.names)}`);
-      js += `ticks.push(()=>{${JSON.stringify(now.map((a) => (UNITS[unit].per ? (UNITS[unit].pre || '') + a + UNITS[unit].post : yen(a))))}.forEach((x,n)=>{document.getElementById("${id}p"+n).textContent=x})});`;
+      js += `ticks.push(()=>{${JSON.stringify(now.map((a) => (UNITS[unit].per ? (UNITS[unit].pre || '') + (UNITS[unit].step ? a.toFixed(2) : a) + UNITS[unit].post : yen(a))))}.forEach((x,n)=>{document.getElementById("${id}p"+n).textContent=x})});`;
       pop(`#${id}h`, t + 0.08, 20); pop(`#${id} .bd`, t + 0.3, 20); sfx.push(['chime', t + 0.12, 0.5]);
     } else if (s.type === 'list') {
       Object.assign(o, { cam: `s${s.side}`, talk: s.side });
@@ -149,7 +151,7 @@ export function composeVersus(cfg, root) {
   shots.push({ t, d: E, sky: '', cam: tall(unit, now, note) ? 'tall' : 'near', win: v.end_win, labels: 0 });
   sfx.push(['whoosh', t, 0.3], ['pop', t + B, 0.5]);
   clip('end', t, E, `${head('endh', cfg.cta_lines || [cfg.cta], 'くわしくは プロフィールの リンクから')}<div class="ecard${v.credit ? ' tight' : ''}" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p>${texts.length ? '<p class="aiv">AI voice · AIの こえ</p>' : ''}${v.credit ? `<p class="crd">${esc(v.credit)}</p>` : ''}</div>`);
-  pop('#endh', t + 0.1); pop('#ende', t + 0.5);
+  pop('#endh', t + 0.1); js += `tl.fromTo("#ende",{y:-50,opacity:0,scale:.9},{y:0,opacity:1,scale:1,duration:.32,ease:"power3.out"},${r3(t + 0.5)});`;  // comes from above: from below its last line would pass behind the Instagram buttons
   t = r3(t + E);
   const dusk = shots.filter((s) => s.sky === 'dusk');
   dusk.forEach((s) => { js += `tl.set("#dusk",{opacity:1},${s.t}).set("#dusk",{opacity:0},${r3(s.t + s.d)});`; });

@@ -1305,6 +1305,13 @@ def build_news_list(lang):
 
 
 def photo_credit(ph, lang):
+    # "place" in photos.json: say where the picture was taken when readers could take it for another place
+    place = (ph.get("place") or {}).get(lang)
+    cap = _photo_credit(ph, lang)
+    return cap.replace('<figcaption class="credit">', f'<figcaption class="credit">{esc(place)}<br>', 1) if place else cap
+
+
+def _photo_credit(ph, lang):
     if ph.get("own"):  # taken by the site's own team
         return f'<figcaption class="credit">{esc(t(lang, "photo_credit"))}: {esc(ph["author"])}</figcaption>'
     lic = web_link(ph.get("license_url"), esc(ph["license"]), ' rel="noopener license"')

@@ -45,6 +45,10 @@ In Toyama, different lines take different cards.
 2. Ainokaze Toyama Railway: service information on its website
 3. Heavy snow: see [when snow stops trains and buses](/en/guides/heavy-snow-trains-buses-roads/).
 
+## Where can I go by train on a day off?
+1. [Amaharashi Coast](/en/news/2027-01-01-amaharashi-coast-by-train/): snow mountains over the sea. Free, 5 minutes on foot from Amaharashi Station.
+2. [Takaoka Daibutsu](/en/news/2026-11-28-takaoka-daibutsu/): a big bronze Buddha, about 10 minutes on foot from Takaoka Station.
+
 ## Who can I ask?
 1. Chitetsu trains and buses: 076-432-3456 (weekdays 8:30–17:30, Japanese)
 2. Manyosen: 0766-25-4139 (weekdays 8:30–17:30, Japanese)

@@ -99,7 +99,7 @@ const fallback = pool.length ? pool[Math.max(order, 0) % pool.length] : null;
 const ph = (meta.photo && photos[meta.photo]) || (fallback && photos[fallback]);
 const photoFile = ph ? (ph.tall && fs.existsSync(path.join(ROOT, ph.tall)) ? path.join(ROOT, ph.tall) : path.join(ROOT, 'static', ph.src)) : null;
 const photo = photoFile ? b64(photoFile, 'image/jpeg') : '';
-const creditOf = (x) => x ? `Photo: ${x.author}${x.license ? ' / ' + x.license : ''}` : '';
+const creditOf = (x) => x ? `Photo: ${x.place ? x.place.en + ' / ' : ''}${x.author}${x.license ? ' / ' + x.license : ''}` : '';
 const credit = creditOf(ph);
 const date = meta.date.replace(/^(\d+)-(\d+)-(\d+)$/, (_, y, m, d) => LANG ? `${+d}/${+m}/${y}` : `${+m}/${+d}/${y}`);
 const tag = T.tags[meta.category] || T.news;

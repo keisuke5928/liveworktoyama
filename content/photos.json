@@ -75,7 +75,14 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Toyamaken-top.JPG",
   "site": "Wikimedia Commons",
-  "tall": "content/photos/tall/toyama-city-tateyama.jpg"
+  "tall": "content/photos/tall/toyama-city-tateyama.jpg",
+  "place": {
+   "en": "Tateyama mountains seen from Toyama City",
+   "easy": "とやましから みた たてやま",
+   "ja": "富山市から見た立山連峰",
+   "vi": "Núi Tateyama nhìn từ thành phố Toyama",
+   "id": "Pegunungan Tateyama dari Kota Toyama"
+  }
  },
  "toyama-tram-snow": {
   "src": "/img/photos/toyama-tram-snow.jpg",
