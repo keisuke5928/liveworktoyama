@@ -33,6 +33,12 @@ Cơ quan Hưu trí Nhật nói bạn chỉ xin được khi đủ tất cả đi
 4. Nếu không yêu cầu trong vòng 2 năm, bạn sẽ không nhận được khoản này.
 5. Sau khi yêu cầu, những năm đó không còn được tính vào thời gian tham gia lương hưu Nhật Bản.
 
+## Mức tối đa có đổi từ 5 năm lên 8 năm không?
+1. Chưa. Tính đến ngày 31/12/2026, trang của Cơ quan Lương hưu Nhật Bản vẫn ghi 60 tháng (5 năm).
+2. Sắp thay đổi: mức tối đa sẽ tăng lên 8 năm. Bộ Y tế, Lao động và Phúc lợi Nhật Bản cho biết sẽ bắt đầu chậm nhất vào tháng 6/2029. Chúng tôi chưa tìm thấy ngày bắt đầu chính thức.
+3. Thay đổi khác cùng lúc: nếu bạn rời Nhật với giấy phép tái nhập cảnh, bạn sẽ không nhận được tiền trong thời gian giấy phép còn hiệu lực.
+4. Trước khi xin, hãy hỏi quy định mới nhất ở Cơ quan Lương hưu Nhật Bản: 0570-05-1165.
+
 ## Cần giấy tờ gì?
 1. Đơn xin tiền rút một lần. Có mẫu tiếng Anh, tiếng Việt, tiếng Indonesia và ngôn ngữ khác trên trang Cơ quan Hưu trí.
 2. Bản sao hộ chiếu các trang có họ tên, ngày sinh, quốc tịch, chữ ký và tư cách lưu trú.
@@ -77,3 +83,4 @@ Cơ quan Hưu trí Nhật nói bạn chỉ xin được khi đủ tất cả đi
 - [Thông báo chuyển đi khi rời thành phố Toyama ra nước ngoài (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008506.html)
 - [Trung tâm hỗ trợ người nước ngoài Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
 - [Cách tính số tiền (Cơ quan Hưu trí Nhật Bản, tiếng Nhật)](https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html)
+- [Sửa đổi chế độ lương hưu: thay đổi về tiền rút một lần (Bộ Y tế, Lao động và Phúc lợi, PDF tiếng Nhật)](https://www.mhlw.go.jp/content/12500000/001537487.pdf)

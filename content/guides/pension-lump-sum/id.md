@@ -33,6 +33,12 @@ Japan Pension Service menyatakan Anda hanya bisa klaim jika semua syarat ini ter
 4. Jika tidak mengajukan dalam 2 tahun, Anda tidak menerima uang ini.
 5. Setelah Anda mengajukan, tahun-tahun itu tidak lagi dihitung untuk pensiun Jepang.
 
+## Apakah batas 5 tahun akan menjadi 8 tahun?
+1. Belum. Per 31 Desember 2026, halaman Japan Pension Service masih menulis 60 bulan (5 tahun).
+2. Yang akan berubah: batasnya naik menjadi 8 tahun. Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan Jepang menyatakan perubahan ini mulai paling lambat Juni 2029. Kami belum menemukan tanggal mulai resminya.
+3. Perubahan lain pada saat yang sama: jika Anda keluar dari Jepang dengan izin masuk kembali, uang ini tidak dibayarkan selama izin itu masih berlaku.
+4. Sebelum klaim, tanyakan aturan terbaru ke Japan Pension Service: 0570-05-1165.
+
 ## Dokumen apa yang diperlukan?
 1. Formulir klaim pembayaran sekaligus. Ada formulir bahasa Inggris, Vietnam, Indonesia, dan bahasa lain di situs Japan Pension Service.
 2. Salinan halaman paspor yang menunjukkan nama, tanggal lahir, kewarganegaraan, tanda tangan, dan status tinggal.
@@ -77,3 +83,4 @@ Japan Pension Service menyatakan Anda hanya bisa klaim jika semua syarat ini ter
 - [Pemberitahuan pindah keluar saat meninggalkan Kota Toyama ke luar negeri (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008506.html)
 - [Pusat Konsultasi Satu Pintu Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
 - [Cara menghitung jumlahnya (Layanan Pensiun Jepang, bahasa Jepang)](https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html)
+- [Reformasi pensiun: perubahan pembayaran sekaligus (Kementerian Kesehatan, Tenaga Kerja dan Kesejahteraan, PDF bahasa Jepang)](https://www.mhlw.go.jp/content/12500000/001537487.pdf)

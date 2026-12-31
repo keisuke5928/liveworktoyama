@@ -34,6 +34,12 @@ The Japan Pension Service says you can claim only if all of these are true:
 4. If you do not claim within 2 years, you get no lump-sum payment.
 5. After you claim, those years no longer count for a Japanese pension.
 
+## Will the limit change from 5 years to 8 years?
+1. Not yet. As of 31 December 2026, the Japan Pension Service page still says 60 months (5 years).
+2. What will change: the limit will go up to 8 years. The Ministry of Health, Labour and Welfare says it will start by June 2029. We could not find an official start date.
+3. Another change on the same day: if you leave Japan with a re-entry permit, you will not get the payment while that permit is valid.
+4. Before you claim, check the newest rule with the Japan Pension Service: 0570-05-1165.
+
 ## What papers do I need?
 1. The Lump-sum Withdrawal Payment Claim Form. Forms are in English, Vietnamese, Indonesian and other languages on the Japan Pension Service site.
 2. A copy of your passport pages that show your name, date of birth, nationality, signature and status of residence.
@@ -78,3 +84,4 @@ The Japan Pension Service says you can claim only if all of these are true:
 - [Move-out notice when leaving Toyama City for overseas (Toyama City, Japanese)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008506.html)
 - [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)
 - [Rates and amounts (Japan Pension Service, Japanese)](https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html)
+- [Pension reform: lump-sum payment changes (Ministry of Health, Labour and Welfare, Japanese PDF)](https://www.mhlw.go.jp/content/12500000/001537487.pdf)
