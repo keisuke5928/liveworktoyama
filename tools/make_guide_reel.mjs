@@ -7,6 +7,7 @@
 // When the JSON has "scenes" (dates, money, steps), the reel is motion graphics made by tools/motion_reel.mjs:
 // no pictures, no cost.
 // When it has "versus", two 3D characters compare prices (tools/versus_reel.mjs, no cost).
+// When it has "explain", our small worker and glowing drawings explain numbers on a dark stage (tools/explain_reel.mjs, no cost).
 // When it has "map", a camera flies over the real terrain of Toyama (tools/map_reel.mjs, no cost). "id" = the file name, guide = where it leads.
 // Weekly news (owner 2026-12-29, every Sunday): content/reels/weekly/<YYYY-MM-DD>.json has "week", "open_photo" and 3 "items"
 // [{news (article id), title, easy, en, photo, fx}]. Real photos of Toyama, no cost. Output: _reels/week-<date>.mp4 and .txt.
@@ -69,7 +70,7 @@ body{font-family:Nunito,'Zen Kaku Gothic New',sans-serif;color:#fff}
 .url{font-size:64px;font-weight:900}
 .ai{position:relative;font-size:26px;font-weight:800;color:rgba(255,255,255,.85);margin-top:18px;text-shadow:0 1px 8px rgba(0,0,0,.7)}
 `;
-const pts = cfg.points.slice(0, cfg.talk ? 4 : 3);
+const pts = cfg.points.slice(0, cfg.talk || cfg.explain ? 4 : 3);
 const total = pts.length + 2;
 const doc = (inner) => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${inner}</body></html>`;
 const prog = (n) => `<div class="prog">${Array.from({ length: total }, (_, i) => `<i class="${i < n ? 'on' : ''}"></i>`).join('')}</div>`;
@@ -79,7 +80,7 @@ const ptSize = (t) => t.length > 110 ? 56 : 68;
 const url = `${SITE}/en${cfg.link || `/guides/${slug}/`}`;
 let totalDur;
 const mp4 = path.join(OUT, `${id}.mp4`);
-if (cfg.scenes || cfg.versus || cfg.map || cfg.talk) {
+if (cfg.scenes || cfg.versus || cfg.map || cfg.talk || cfg.explain) {
   fs.mkdirSync(OUT, { recursive: true });
   totalDur = await renderMotion(cfg, mp4);
   if (process.env.REEL_CHECK_ONLY) { console.log(`text checked (${totalDur.toFixed(1)} s), no video made`); process.exit(0); }
@@ -116,7 +117,7 @@ const caption = [
   '➕ Follow @liveworktoyama for tips on life and work in Toyama.', '',
   title('vi') ? `🇻🇳 ${title('vi')}` : '', title('id') ? `🇮🇩 ${title('id')}` : '', title('easy') ? `🇯🇵 ${title('easy')}` : '', '',
   cfg.ai ? '🎞️ The pictures are AI-generated (made with fal.ai). The tips come from our guide.' : '',
-  cfg.map || cfg.talk || cfg.versus?.shots.some((x) => x.voice) ? '🔊 The voices are AI-generated. AIの こえです。' : '',
+  cfg.map || cfg.talk || cfg.explain || cfg.versus?.shots.some((x) => x.voice) ? '🔊 The voices are AI-generated. AIの こえです。' : '',
   cfg.map ? `🗺️ ${cfg.map.credit}` : '',
   cfg.versus?.credit ? `📊 ${cfg.versus.credit}` : '',
   'Private information site, not a public office.', '',

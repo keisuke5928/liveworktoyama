@@ -2,7 +2,7 @@
  "id": "salary-model-case",
  "guide": "pay-in-toyama",
  "draft": true,
- "cover_ms": 900,
+ "cover_ms": 5300,
  "emoji": "💴",
  "follow": "Follow @liveworktoyama",
  "hook": [
@@ -25,283 +25,807 @@
   }
  ],
  "cta": "Take-home pay calculator",
- "cta_lines": [
-  "What about *you?*",
-  "Check *your* pay."
- ],
  "sources": [
   "https://liveworktoyama.com/en/guides/pay-in-toyama/",
   "https://liveworktoyama.com/en/take-home-pay/",
   "https://www.e-stat.go.jp/ (住宅・土地統計調査 表112-2-2)",
   "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf"
  ],
- "map": {
-  "film": true,
-  "narrator": "af_heart",
-  "pictures": {
-   "card-work": "content/reels/pictures/salary-model-case-card-work.jpg",
-   "card-money": "content/reels/pictures/salary-model-case-card-money.jpg",
-   "card-home": "content/reels/pictures/salary-model-case-card-home.jpg",
-   "card-food": "content/reels/pictures/salary-model-case-card-food.jpg",
-   "card-bills": "content/reels/pictures/salary-model-case-card-bills.jpg",
-   "card-tax": "content/reels/pictures/salary-model-case-card-tax.jpg",
-   "lights": "content/photos/tall/kansui-park-lights-owner.jpg",
-   "iwase": "content/photos/tall/iwase-street-owner.jpg"
-  },
-  "end_scene": "iwase",
-  "end_voice": "What about you? Check your own pay. Follow Live and Work Toyama.",
-  "credit": "Model case, not a real person · Pictures: AI · Last photos: our own · Pay: 293 job listings on our site · Costs: official averages",
+ "caption": {
+  "ig": "💴 SALARY REVEAL: a factory job in Toyama, Japan\n\nHow much do you really keep? This is a MODEL CASE, not a real person.\n\n✅ Base pay ¥207,000 + 10 hours of overtime = about ¥222,500\n✅ Take-home (first year): about ¥186,600\n✅ Rent ¥50,600 / Food ¥49,300 / Power and water ¥13,300 / Phone and travel ¥19,300\n✅ Left: about ¥54,000, before clothes, fun and money sent home\n⚠️ From the second year, resident tax makes your take-home smaller\n\nYour number will be different. Type your pay in our free calculator and see your take-home pay.\n\n🇻🇳 Lương nhà máy ở Toyama: thực nhận khoảng 186.600 yên/tháng (ví dụ mẫu).\n🇮🇩 Gaji pabrik di Toyama: diterima bersih sekitar 186.600 yen/bulan (contoh).\n🇯🇵 とやまの こうじょうの れい：てどりは やく 186,600えんです。ほんとうの ひとでは ありません。\n\n💬 Is your take-home higher or lower?\n🔖 Save this\n📤 Send it to a friend who wants to work in Japan\n➕ Follow @liveworktoyama\n\n📘 Take-home pay calculator (5 languages): link in bio → liveworktoyama.com\nNumbers: middle of 293 factory job listings on our site, average rent in Toyama, national averages for one person (2025). Private information site, not a public office.\n🎞️ Animation made by us (free tools). The voice is made with AI. AIの こえです。\n\n#toyama #富山 #lifeinjapan #workinjapan #salaryinjapan #factoryjobs #nguoiviettainhat #orangindonesiadijepang #liveworktoyama",
+  "fb": "💴 A factory job in Toyama: how much do you really keep? (MODEL CASE, not a real person)\n👉 https://liveworktoyama.com/en/take-home-pay/?utm_source=facebook&utm_medium=social\n\n✅ Pay with 10 hours of overtime: about ¥222,500\n✅ Take-home (first year): about ¥186,600\n✅ Rent, food, power, phone and travel: about ¥132,500\n✅ Left: about ¥54,000, before clothes, fun and money sent home\n⚠️ From the second year, resident tax makes it smaller\n\n🇻🇳 Thực nhận khoảng 186.600 yên/tháng (ví dụ mẫu).\n🇮🇩 Diterima bersih sekitar 186.600 yen/bulan (contoh).\n🇯🇵 てどりは やく 186,600えん（れい）です。\n\n💬 Is yours higher or lower?\n🔖 Save 📤 Send to a friend ➕ Follow Live & Work Toyama\nNumbers: job listings on our site and official averages. Private information site.\n🎞️ Animation made by us (free tools). The voice is made with AI. AIの こえです。\n#lifeinjapan #workinjapan #toyama"
+ },
+ "explain": {
+  "voice": "af_heart",
+  "speed": 1.12,
+  "note": "MODEL CASE · これは れいです",
+  "full": 222500,
+  "credit": "Pay: middle of 293 job listings on our site. Costs: official averages. First year in Japan, one person.",
   "shots": [
    {
-    "scene": "card-work",
-    "labels": [
+    "people": [
      {
-      "xy": [
-       540,
-       1205
-      ],
-      "text": "MODEL CASE · AI picture · れいです",
-      "kind": "sm"
+      "x": 250,
+      "s": 140,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "stand"
+       ],
+       [
+        "1.0",
+        "think"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "k": "icon",
+      "n": "factory",
+      "x": 730,
+      "y": 800,
+      "w": 370,
+      "at": "0.0"
+     },
+     {
+      "k": "chip",
+      "t": "Factory job in Toyama",
+      "x": 540,
+      "y": 378,
+      "at": "0.0"
+     },
+     {
+      "k": "big",
+      "t": "¥207,000",
+      "x": 540,
+      "y": 508,
+      "at": "0.0",
+      "size": 170
+     },
+     {
+      "k": "chip",
+      "t": "a month",
+      "x": 540,
+      "y": 632,
+      "at": "0.0",
+      "size": 40
+     },
+     {
+      "k": "big",
+      "t": "?",
+      "x": 470,
+      "y": 770,
+      "at": "1.0",
+      "c": "gold",
+      "size": 170
      }
     ],
     "lines": [
      {
-      "voice": "A factory job in Toyama. About two hundred seven thousand yen a month. How much is left?",
-      "title": [
-       "Factory job, Toyama:",
-       "*¥207,000* a month.",
-       "How much is *left?*"
+      "say": [
+       [
+        "A factory job in Toyama.",
+        "A factory job in Toyama"
+       ],
+       [
+        "About two hundred seven thousand yen a month.",
+        "*¥207,000* a month"
+       ]
       ],
-      "easy": "とやまの こうじょう。いくら のこる？"
+      "easy": "とやまの こうじょうの しごと"
      },
      {
-      "voice": "This is a model case, not a real person.",
-      "title": [
-       "A *model case.*",
-       "Not a real person."
+      "say": [
+       [
+        "How much is left?",
+        "How much is *left?*"
+       ]
       ],
-      "easy": "れいです。ほんとうの ひとでは ありません"
+      "easy": "いくら のこる？"
      }
     ]
    },
    {
-    "scene": "card-money",
-    "labels": [
+    "money": {
+     "label": "Pay",
+     "from": 207000,
+     "to": 222500,
+     "at": "1.0"
+    },
+    "people": [
      {
-      "xy": [
-       540,
-       1205
+      "x": 270,
+      "s": 140,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "stand"
+       ],
+       [
+        "1.0",
+        "point"
+       ]
       ],
-      "text": "MODEL CASE · AI picture · れいです",
-      "kind": "sm"
+      "ghost": true
+     }
+    ],
+    "items": [
+     {
+      "k": "chip",
+      "t": "Model case",
+      "x": 230,
+      "y": 560,
+      "at": "0.0"
      },
      {
-      "xy": [
-       540,
-       1115
-      ],
-      "text": "Left: ¥186,600",
-      "kind": "yl",
-      "line": 1
+      "k": "icon",
+      "n": "clock",
+      "x": 730,
+      "y": 790,
+      "w": 330,
+      "at": "1.0"
+     },
+     {
+      "k": "chip",
+      "t": "+ 10 hours overtime",
+      "x": 700,
+      "y": 520,
+      "at": "1.0"
      }
     ],
     "lines": [
      {
-      "voice": "Add ten hours of overtime. That makes about two hundred twenty-two thousand, five hundred yen.",
-      "title": [
-       "+ *10 hours* overtime",
-       "= about *¥222,500*"
+      "say": [
+       [
+        "This is a model case,",
+        "This is a model case,"
+       ],
+       [
+        "not a real person.",
+        "not a real person"
+       ]
       ],
-      "easy": "ざんぎょう 10じかんで やく 222,500えん"
+      "easy": "れいです。ほんとうの ひとでは ありません"
      },
      {
-      "voice": "After insurance and tax, you take home about one hundred eighty-six thousand, six hundred.",
-      "title": [
-       "Take-home pay:",
-       "about *¥186,600*"
+      "say": [
+       [
+        "Add ten hours of overtime.",
+        "Add *10 hours* overtime"
+       ],
+       [
+        "That makes about two hundred twenty-two thousand, five hundred yen.",
+        "About *¥222,500*"
+       ]
+      ],
+      "easy": "ざんぎょう 10じかんで やく 222,500えん"
+     }
+    ]
+   },
+   {
+    "money": {
+     "label": "Pay",
+     "label2": "Take-home",
+     "from": 222500,
+     "to": 186600,
+     "at": "0.0",
+     "to_xy": [
+      300,
+      740
+     ]
+    },
+    "people": [
+     {
+      "x": 930,
+      "s": 92,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "shock"
+       ],
+       [
+        "1.0",
+        "stand"
+       ]
+      ],
+      "turn": -0.3
+     }
+    ],
+    "items": [
+     {
+      "k": "icon",
+      "n": "slip",
+      "x": 290,
+      "y": 740,
+      "w": 440,
+      "at": "0.0"
+     },
+     {
+      "k": "chip",
+      "t": "Pension",
+      "x": 690,
+      "y": 500,
+      "at": "0.0",
+      "c": "red",
+      "size": 42
+     },
+     {
+      "k": "chip",
+      "t": "Health insurance",
+      "x": 690,
+      "y": 582,
+      "at": "0.0",
+      "c": "red",
+      "size": 42
+     },
+     {
+      "k": "chip",
+      "t": "Income tax",
+      "x": 690,
+      "y": 664,
+      "at": "0.1",
+      "c": "red",
+      "size": 42
+     },
+     {
+      "k": "chip",
+      "t": "Job insurance",
+      "x": 690,
+      "y": 746,
+      "at": "0.1",
+      "c": "red",
+      "size": 42
+     }
+    ],
+    "lines": [
+     {
+      "say": [
+       [
+        "After insurance",
+        "After insurance"
+       ],
+       [
+        "and tax,",
+        "and *tax*"
+       ]
+      ],
+      "easy": "ほけんと ぜいきんを ひくと"
+     },
+     {
+      "say": [
+       [
+        "you take home about",
+        "you take home"
+       ],
+       [
+        "one hundred eighty-six thousand, six hundred.",
+        "about *¥186,600*"
+       ]
       ],
       "easy": "てどりは やく 186,600えん（1ねんめ）"
      }
     ]
    },
    {
-    "scene": "card-home",
-    "labels": [
+    "money": {
+     "label": "Left",
+     "from": 186600,
+     "to": 136000,
+     "at": "0.0",
+     "to_xy": [
+      660,
+      790
+     ]
+    },
+    "people": [
      {
-      "xy": [
-       540,
-       1205
+      "x": 250,
+      "s": 130,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "point"
+       ]
       ],
-      "text": "MODEL CASE · AI picture · れいです",
-      "kind": "sm"
+      "from": -80,
+      "walk": 0.8
+     }
+    ],
+    "items": [
+     {
+      "k": "icon",
+      "n": "house",
+      "x": 660,
+      "y": 780,
+      "w": 400,
+      "at": "0.0"
      },
      {
-      "xy": [
-       540,
-       1025
-      ],
-      "text": "−¥50,600",
-      "kind": "r"
-     },
-     {
-      "xy": [
-       540,
-       1115
-      ],
-      "text": "Left: ¥136,000",
-      "kind": "yl"
+      "k": "big",
+      "t": "−¥50,600",
+      "x": 660,
+      "y": 535,
+      "at": "0.1",
+      "c": "red",
+      "size": 110
      }
     ],
     "lines": [
      {
-      "voice": "Rent. The Toyama average is about fifty thousand, six hundred yen.",
-      "title": [
-       "Rent:",
-       "about *¥50,600*"
+      "say": [
+       [
+        "Rent.",
+        "Rent"
+       ],
+       [
+        "About fifty thousand, six hundred.",
+        "about *¥50,600*"
+       ]
       ],
       "easy": "やちん（とやまの へいきん）"
      }
     ]
    },
    {
-    "scene": "card-food",
-    "labels": [
+    "money": {
+     "label": "Left",
+     "from": 136000,
+     "to": 86700,
+     "at": "0.0",
+     "to_xy": [
+      400,
+      800
+     ]
+    },
+    "people": [
      {
-      "xy": [
-       540,
-       1205
-      ],
-      "text": "MODEL CASE · AI picture · れいです",
-      "kind": "sm"
+      "x": 840,
+      "s": 130,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "stand"
+       ],
+       [
+        "0.1",
+        "happy"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "k": "icon",
+      "n": "bowl",
+      "x": 380,
+      "y": 800,
+      "w": 360,
+      "at": "0.0"
      },
      {
-      "xy": [
-       540,
-       1025
-      ],
-      "text": "−¥49,300",
-      "kind": "r"
-     },
-     {
-      "xy": [
-       540,
-       1115
-      ],
-      "text": "Left: ¥86,700",
-      "kind": "yl"
+      "k": "big",
+      "t": "−¥49,300",
+      "x": 400,
+      "y": 530,
+      "at": "0.1",
+      "c": "red",
+      "size": 110
      }
     ],
     "lines": [
      {
-      "voice": "Food. About forty-nine thousand, three hundred, for one person.",
-      "title": [
-       "Food:",
-       "about *¥49,300*"
+      "say": [
+       [
+        "Food.",
+        "Food"
+       ],
+       [
+        "About forty-nine thousand, three hundred.",
+        "about *¥49,300*"
+       ]
       ],
       "easy": "しょくひ（ひとりぐらしの へいきん）"
      }
     ]
    },
    {
-    "scene": "card-bills",
-    "labels": [
+    "money": {
+     "label": "Left",
+     "from": 86700,
+     "to": 54100,
+     "at": "0.4",
+     "to_xy": [
+      540,
+      560
+     ]
+    },
+    "people": [
      {
-      "xy": [
-       540,
-       1205
-      ],
-      "text": "MODEL CASE · AI picture · れいです",
-      "kind": "sm"
+      "x": 540,
+      "s": 95,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "stand"
+       ],
+       [
+        "0.4",
+        "shrug"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "k": "icon",
+      "n": "bulb",
+      "x": 190,
+      "y": 650,
+      "w": 190,
+      "at": "0.0"
      },
      {
-      "xy": [
-       540,
-       1025
-      ],
-      "text": "−¥32,600",
-      "kind": "r"
+      "k": "icon",
+      "n": "drop",
+      "x": 190,
+      "y": 870,
+      "w": 180,
+      "at": "0.1"
      },
      {
-      "xy": [
-       540,
-       1115
-      ],
-      "text": "Left: ¥54,100",
-      "kind": "yl"
+      "k": "icon",
+      "n": "phone",
+      "x": 890,
+      "y": 650,
+      "w": 190,
+      "at": "0.2"
+     },
+     {
+      "k": "icon",
+      "n": "train",
+      "x": 890,
+      "y": 870,
+      "w": 185,
+      "at": "0.3"
+     },
+     {
+      "k": "big",
+      "t": "−¥32,600",
+      "x": 540,
+      "y": 535,
+      "at": "0.4",
+      "c": "red",
+      "size": 100
      }
     ],
     "lines": [
      {
-      "voice": "Power, gas, water, phone and travel. About thirty-two thousand, six hundred.",
-      "title": [
-       "Power, water, phone,",
-       "travel: *¥32,600*"
+      "say": [
+       [
+        "Power,",
+        "Power,"
+       ],
+       [
+        "water,",
+        "water,"
+       ],
+       [
+        "phone,",
+        "phone,"
+       ],
+       [
+        "travel.",
+        "travel"
+       ],
+       [
+        "About thirty-two thousand, six hundred.",
+        "about *¥32,600*"
+       ]
       ],
-      "easy": "でんき、すいどう、でんわ、こうつう"
+      "easy": "でんき・ガス・すいどう・でんわ・こうつう"
      }
     ]
    },
    {
-    "scene": "lights",
-    "labels": [
+    "people": [
      {
-      "xy": [
-       540,
-       1205
-      ],
-      "text": "MODEL CASE · not a real person",
-      "kind": "sm"
+      "x": 540,
+      "s": 80,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "think"
+       ],
+       [
+        "0.1",
+        "happy"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "k": "split",
+      "x": 540,
+      "y": 365,
+      "at": "0.0",
+      "total": 186600,
+      "parts": [
+       [
+        "Rent",
+        50600,
+        "#4d86d6"
+       ],
+       [
+        "Food",
+        49300,
+        "#7fb0ee"
+       ],
+       [
+        "Bills",
+        32600,
+        "#b4d1f5"
+       ],
+       [
+        "Left",
+        54100,
+        "#ffc93c"
+       ]
+      ]
+     },
+     {
+      "k": "big",
+      "t": "¥54,000",
+      "x": 540,
+      "y": 640,
+      "at": "0.1",
+      "c": "gold",
+      "size": 170
      }
     ],
     "lines": [
      {
-      "voice": "What's left? About fifty-four thousand yen a month.",
-      "title": [
-       "What's left?",
-       "About *¥54,000*",
-       "a month."
+      "say": [
+       [
+        "What's left?",
+        "What's left?"
+       ],
+       [
+        "About fifty-four thousand yen a month.",
+        "About *¥54,000* a month"
+       ]
       ],
       "easy": "のこりは やく 54,000えん"
-     },
-     {
-      "voice": "That's before clothes, fun, and money for your family.",
-      "title": [
-       "Before clothes, fun,",
-       "and money for",
-       "your *family.*"
-      ],
-      "easy": "ふく、あそび、しおくりの まえです"
      }
     ]
    },
    {
-    "scene": "card-tax",
-    "labels": [
+    "people": [
      {
-      "xy": [
-       540,
-       1205
-      ],
-      "text": "MODEL CASE · AI picture · れいです",
-      "kind": "sm"
+      "x": 540,
+      "s": 100,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "shrug"
+       ],
+       [
+        "0.2",
+        "stand"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "k": "icon",
+      "n": "shirt",
+      "x": 190,
+      "y": 700,
+      "w": 210,
+      "at": "0.0"
+     },
+     {
+      "k": "chip",
+      "t": "Clothes",
+      "x": 190,
+      "y": 850,
+      "at": "0.0"
+     },
+     {
+      "k": "icon",
+      "n": "ticket",
+      "x": 540,
+      "y": 470,
+      "w": 210,
+      "at": "0.1"
+     },
+     {
+      "k": "chip",
+      "t": "Fun",
+      "x": 540,
+      "y": 610,
+      "at": "0.1"
+     },
+     {
+      "k": "icon",
+      "n": "heart",
+      "x": 890,
+      "y": 700,
+      "w": 210,
+      "at": "0.2",
+      "c": "gold"
+     },
+     {
+      "k": "chip",
+      "t": "Family",
+      "x": 890,
+      "y": 850,
+      "at": "0.2",
+      "c": "gold"
      }
     ],
     "lines": [
      {
-      "voice": "And from your second year, resident tax makes it smaller.",
-      "title": [
-       "From your *2nd year,*",
-       "resident tax",
-       "makes it smaller."
+      "say": [
+       [
+        "That's before clothes,",
+        "Before clothes,"
+       ],
+       [
+        "fun,",
+        "fun,"
+       ],
+       [
+        "and money for your family.",
+        "and money for *family*"
+       ]
       ],
-      "easy": "2ねんめから じゅうみんぜいが あります"
+      "easy": "ふく・あそび・しおくりの まえです"
+     }
+    ]
+   },
+   {
+    "people": [
+     {
+      "x": 230,
+      "s": 130,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "stand"
+       ],
+       [
+        "0.1",
+        "sad"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "k": "icon",
+      "n": "calendar",
+      "x": 650,
+      "y": 560,
+      "w": 290,
+      "at": "0.0"
+     },
+     {
+      "k": "big",
+      "t": "Year 2",
+      "x": 650,
+      "y": 590,
+      "at": "0.0",
+      "size": 60
+     },
+     {
+      "k": "icon",
+      "n": "envelope",
+      "x": 650,
+      "y": 868,
+      "w": 200,
+      "at": "0.1",
+      "c": "red"
+     },
+     {
+      "k": "chip",
+      "t": "Resident tax",
+      "x": 650,
+      "y": 735,
+      "at": "0.1",
+      "c": "red"
+     }
+    ],
+    "lines": [
+     {
+      "say": [
+       [
+        "From your second year,",
+        "From your *second year*"
+       ],
+       [
+        "resident tax makes it smaller.",
+        "*resident tax* cuts it"
+       ]
+      ],
+      "easy": "2ねんめから じゅうみんぜいで へります"
+     }
+    ]
+   },
+   {
+    "people": [
+     {
+      "x": 300,
+      "s": 98,
+      "hat": true,
+      "poses": [
+       [
+        "0.0",
+        "point"
+       ],
+       [
+        "0.2",
+        "wave"
+       ]
+      ]
+     }
+    ],
+    "items": [
+     {
+      "k": "big",
+      "t": "What about you?",
+      "x": 540,
+      "y": 500,
+      "at": "0.0",
+      "c": "gold",
+      "size": 100
+     },
+     {
+      "k": "icon",
+      "n": "slip",
+      "x": 740,
+      "y": 830,
+      "w": 260,
+      "at": "0.1"
+     },
+     {
+      "k": "follow",
+      "x": 540,
+      "y": 625,
+      "at": "0.2"
+     }
+    ],
+    "lines": [
+     {
+      "say": [
+       [
+        "What about you?",
+        "What about *you?*"
+       ],
+       [
+        "Check your own pay.",
+        "Check *your* pay"
+       ],
+       [
+        "Follow Live and Work Toyama.",
+        "liveworktoyama.com"
+       ]
+      ],
+      "easy": "じぶんの てどりを しらべよう"
      }
     ]
    }
   ]
- },
- "caption": {
-  "ig": "💴 SALARY REVEAL: a factory job in Toyama, Japan\n\nHow much do you really keep? This is a MODEL CASE, not a real person.\n\n✅ Base pay ¥207,000 + 10 hours of overtime = about ¥222,500\n✅ Take-home (first year): about ¥186,600\n✅ Rent ¥50,600 / Food ¥49,300 / Power and water ¥13,300 / Phone and travel ¥19,300\n✅ Left: about ¥54,000, before clothes, fun and money sent home\n⚠️ From the second year, resident tax makes your take-home smaller\n\nYour number will be different. Type your pay in our free calculator and see your take-home pay.\n\n🇻🇳 Lương nhà máy ở Toyama: thực nhận khoảng 186.600 yên/tháng (ví dụ mẫu).\n🇮🇩 Gaji pabrik di Toyama: diterima bersih sekitar 186.600 yen/bulan (contoh).\n🇯🇵 とやまの こうじょうの れい：てどりは やく 186,600えんです。ほんとうの ひとでは ありません。\n\n💬 Is your take-home higher or lower?\n🔖 Save this\n📤 Send it to a friend who wants to work in Japan\n➕ Follow @liveworktoyama\n\n📘 Take-home pay calculator (5 languages): link in bio → liveworktoyama.com\nNumbers: middle of 293 factory job listings on our site, average rent in Toyama, national averages for one person (2025). Private information site, not a public office.\n🎞️ Pictures and voice: made with AI (the bridge and the last scene: our own photos). AIの えと こえです。\n\n#toyama #富山 #lifeinjapan #workinjapan #salaryinjapan #factoryjobs #nguoiviettainhat #orangindonesiadijepang #liveworktoyama",
-  "fb": "💴 A factory job in Toyama: how much do you really keep? (MODEL CASE, not a real person)\n👉 https://liveworktoyama.com/en/take-home-pay/?utm_source=facebook&utm_medium=social\n\n✅ Pay with 10 hours of overtime: about ¥222,500\n✅ Take-home (first year): about ¥186,600\n✅ Rent, food, power, phone and travel: about ¥132,500\n✅ Left: about ¥54,000, before clothes, fun and money sent home\n⚠️ From the second year, resident tax makes it smaller\n\n🇻🇳 Thực nhận khoảng 186.600 yên/tháng (ví dụ mẫu).\n🇮🇩 Diterima bersih sekitar 186.600 yen/bulan (contoh).\n🇯🇵 てどりは やく 186,600えん（れい）です。\n\n💬 Is yours higher or lower?\n🔖 Save 📤 Send to a friend ➕ Follow Live & Work Toyama\nNumbers: job listings on our site and official averages. Private information site.\n🎞️ Pictures and voice: made with AI (the bridge and the last scene: our own photos). AIの えと こえです。\n#lifeinjapan #workinjapan #toyama"
  }
 }
