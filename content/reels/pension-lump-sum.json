@@ -1,32 +1,246 @@
 {
+ "id": "pension-lump-sum",
  "guide": "pension-lump-sum",
- "images": [
-  "A packed suitcase beside a plain envelope on a wooden table, winter light in a small Japanese apartment",
-  "A person seen from behind at a public office counter in Japan",
-  "A blank wall calendar grid and a stack of coins on a desk",
-  "Hands counting plain coins into small stacks beside a calculator with a blank display",
-  "An airplane wing above clouds at sunrise seen from the window"
- ],
- "ai": true,
  "emoji": "💴",
  "hook": [
   "Leaving Japan?",
-  "Pension money back?"
+  "Don't lose your pension money!"
  ],
- "hook_easy": "だったい いちじきんは もらえますか？",
+ "hook_easy": "にほんを でる まえに：ねんきんの おかね",
  "points": [
   {
-   "en": "File a move-out notice, then claim within 2 years after you have no address in Japan.",
-   "easy": "てんしゅつ とどけを だして、にほんに じゅうしょが なく なってから 2ねん いないに もうしこみます。"
+   "en": "Company pension (Employees' Pension): you get back about 80% of what you paid yourself, up to 5 years, after 20.42% tax. Example: pay of ¥200,000 for 3 years → about ¥525,000.",
+   "easy": "こうせいねんきん：じぶんが はらった おかねの やく80％が もどります（5ねんぶんまで）。"
   },
   {
-   "en": "You need 6 months or more of pension payments, and less than 10 years in total.",
-   "easy": "ねんきんを 6かげつ いじょう はらって、きかんが 10ねんより みじかい ひとが もらえます。"
+   "en": "National Pension: you get back about half, up to 5 years.",
+   "easy": "こくみんねんきん：やく はんぶんが もどります（5ねんぶんまで）。"
   },
   {
-   "en": "The amount is based on months paid, up to 60 months.",
-   "easy": "おかねは はらった つきの かずで きまります。いちばん おおくて 60かげつです。"
+   "en": "File a move-out notice, leave Japan, then claim within 2 years. You need 6 months or more, and less than 10 years.",
+   "easy": "てんしゅつとどけを だして、にほんを でてから 2ねん いないに もうしこみます。"
+  },
+  {
+   "en": "Careful: after you claim, those years are erased from your pension record. If your country has a pension agreement with Japan, ask the Japan Pension Service first.",
+   "easy": "もうしこむと、その ねんきんの きかんは きえます。さきに ねんきん じむしょに きいて ください。"
   }
  ],
- "cta": "Full guide: who can claim, papers, tax, Toyama Pension Office"
+ "cta": "Full guide: who can claim, papers, tax, Toyama Pension Office",
+ "cta_lines": [
+  "*Save this.*",
+  "Follow Live & Work",
+  "Toyama."
+ ],
+ "sources": [
+  "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html",
+  "https://www.nenkin.go.jp/international/english/japanese-system/benefit/payment.files/A.pdf"
+ ],
+ "map": {
+  "film": true,
+  "narrator": "af_heart",
+  "picture_prompts": {
+   "airport": "Wide shot of a bright modern airport departure hall, very tall windows with morning sky filling the upper half, an airplane without markings outside, one traveler seen from behind in a winter coat pulling a suitcase, standing low in the frame",
+   "payslip": "Close-up from above of a hand holding a plain paper with only faint blurred grey table lines on it, no writing at all, on a wooden kitchen table beside a cup of tea and a small plant",
+   "money": "Close-up of a hand dropping a plain round coin into a clear glass jar full of plain coins on a wooden table by a sunny window, coins without any markings",
+   "mailing": "Close-up of hands holding a plain blank airmail envelope at a wooden table by an open window with tropical green trees outside, warm light",
+   "signing": "Close-up of a hand with a black pen above a plain blank form on a clean desk, soft window light, the paper has no writing"
+  },
+  "pictures": {
+   "airport": "content/reels/pictures/pension-lump-sum-airport.jpg",
+   "payslip": "content/reels/pictures/pension-lump-sum-payslip.jpg",
+   "money": "content/reels/pictures/pension-lump-sum-money.jpg",
+   "mailing": "content/reels/pictures/pension-lump-sum-mailing.jpg",
+   "signing": "content/reels/pictures/pension-lump-sum-signing.jpg",
+   "tateyama": "content/photos/tall/uchikawa-tateyama-owner.jpg"
+  },
+  "end_scene": "tateyama",
+  "end_voice": "Save this. Follow Live and Work Toyama.",
+  "credit": "Pictures: AI · Last photo: our own · Numbers: Japan Pension Service, Dec 2026",
+  "shots": [
+   {
+    "scene": "airport",
+    "labels": [
+     {
+      "xy": [
+       540,
+       1050
+      ],
+      "text": "AI picture · AIの え",
+      "kind": "sm"
+     }
+    ],
+    "lines": [
+     {
+      "voice": "Leaving Japan? Don't lose your pension money!",
+      "title": [
+       "Leaving Japan?",
+       "Don't lose your",
+       "*pension money!*"
+      ],
+      "easy": "ねんきんの おかね、わすれないで"
+     }
+    ]
+   },
+   {
+    "scene": "payslip",
+    "labels": [
+     {
+      "xy": [
+       540,
+       1200
+      ],
+      "text": "AI picture · AIの え",
+      "kind": "sm"
+     },
+     {
+      "xy": [
+       540,
+       900
+      ],
+      "text": "Pension −¥18,300",
+      "sub": "こうせいねんきん ／ まいつき",
+      "kind": "r"
+     }
+    ],
+    "lines": [
+     {
+      "voice": "You paid pension every month.",
+      "title": [
+       "You paid pension",
+       "*every month.*"
+      ],
+      "easy": "まいつき ねんきんを はらいました"
+     },
+     {
+      "voice": "Pay of two hundred thousand yen, for three years?",
+      "title": [
+       "Pay of *¥200,000,*",
+       "for *3 years?*"
+      ],
+      "easy": "きゅうりょう 20まんえんで 3ねん なら"
+     }
+    ]
+   },
+   {
+    "scene": "money",
+    "labels": [
+     {
+      "xy": [
+       540,
+       1200
+      ],
+      "text": "AI picture · AIの え",
+      "kind": "sm"
+     },
+     {
+      "xy": [
+       540,
+       1090
+      ],
+      "text": "Company pension · after tax · up to 5 years",
+      "kind": "sm"
+     }
+    ],
+    "lines": [
+     {
+      "voice": "You can get back about five hundred twenty-five thousand yen.",
+      "title": [
+       "You can get back",
+       "about *¥525,000.*"
+      ],
+      "easy": "やく 52まん5せんえん もどります"
+     },
+     {
+      "voice": "After tax, that's about eighty percent of what you paid.",
+      "title": [
+       "After tax, that's",
+       "about *80%* of",
+       "what you paid."
+      ],
+      "easy": "じぶんが はらった おかねの やく80％"
+     }
+    ]
+   },
+   {
+    "scene": "mailing",
+    "labels": [
+     {
+      "xy": [
+       540,
+       1200
+      ],
+      "text": "AI picture · AIの え",
+      "kind": "sm"
+     }
+    ],
+    "lines": [
+     {
+      "voice": "First, file a move-out notice at city hall.",
+      "title": [
+       "First, file a",
+       "*move-out notice*",
+       "at city hall."
+      ],
+      "easy": "まず、やくしょに てんしゅつとどけ"
+     },
+     {
+      "voice": "Claim within two years after you leave.",
+      "title": [
+       "Claim within *2 years*",
+       "after you leave."
+      ],
+      "easy": "にほんを でてから 2ねん いない"
+     },
+     {
+      "voice": "After that? Zero yen.",
+      "title": [
+       "After that?",
+       "*¥0.*"
+      ],
+      "easy": "2ねんを すぎると 0えん"
+     }
+    ]
+   },
+   {
+    "scene": "signing",
+    "labels": [
+     {
+      "xy": [
+       540,
+       1200
+      ],
+      "text": "AI picture · AIの え",
+      "kind": "sm"
+     }
+    ],
+    "lines": [
+     {
+      "voice": "You need six months or more, and less than ten years.",
+      "title": [
+       "You need *6 months*",
+       "or more, and less",
+       "than *10 years.*"
+      ],
+      "easy": "6かげつ いじょう、10ねん みまんの ひと"
+     },
+     {
+      "voice": "But once you claim, those years are erased from your pension record.",
+      "title": [
+       "But once you claim,",
+       "those years are *erased*",
+       "from your pension record."
+      ],
+      "easy": "もうしこむと、その きかんは きえます"
+     }
+    ]
+   }
+  ]
+ },
+ "follow": "Follow @liveworktoyama",
+ "caption": {
+  "ig": "💴 Leaving Japan? Don't lose your pension money!\n\nIf you paid pension in Japan and you leave the country, you can ask for part of it back. It is called the Lump-sum Withdrawal Payment (脱退一時金 dattai ichijikin).\n\n✅ Company pension: about 80% of what YOU paid, after 20.42% tax, up to 5 years\n✅ Example: average pay ¥200,000 × 3 years → about ¥525,000\n✅ National Pension: about half of what you paid, up to 5 years\n✅ Who: not a Japanese citizen, 6 months or more of pension, less than 10 years\n✅ First file a move-out notice (転出届) at city hall. Then claim within 2 years after you leave\n\n⚠️ When you claim, those years are erased from your Japanese pension record. If your country has a pension agreement with Japan, ask the Japan Pension Service first.\n\n🇻🇳 Về nước? Bạn có thể nhận lại một phần tiền nenkin. Hãy nộp đơn trong vòng 2 năm sau khi rời Nhật. Sau khi nhận, thời gian đóng đó sẽ bị xóa.\n🇮🇩 Pulang dari Jepang? Sebagian uang nenkin bisa kembali. Ajukan dalam 2 tahun setelah meninggalkan Jepang. Setelah itu, masa pensiun tersebut dihapus.\n🇯🇵 にほんを でる ひとへ：はらった ねんきんの いちぶが もどります。でてから 2ねん いないに もうしこみます。もうしこむと、その きかんは きえます。\n\n🔖 Save this\n📤 Send it to a friend leaving Japan\n➕ Follow @liveworktoyama\n\n📘 Papers, tax and where to send it (5 languages): link in bio → liveworktoyama.com\nSource: Japan Pension Service (checked December 2026)\n🎞️ Pictures and voice: made with AI (last scene: our own photo). AIの えと こえです。\nPrivate information site, not a public office.\n\n#nenkin #脱退一時金 #lifeinjapan #workinjapan #leavingjapan #toyama #富山 #nguoiviettainhat #orangindonesiadijepang #liveworktoyama",
+  "fb": "💴 Leaving Japan? Don't lose your pension money!\n👉 https://liveworktoyama.com/en/guides/pension-lump-sum/?utm_source=facebook&utm_medium=social\n\n✅ Company pension: about 80% of what YOU paid, after tax, up to 5 years\n✅ Average pay ¥200,000 × 3 years → about ¥525,000\n✅ 6 months or more, less than 10 years\n✅ File a move-out notice, then claim within 2 years after you leave\n⚠️ After you claim, those years are erased from your pension record.\n\n🇻🇳 Về nước? Nộp đơn trong 2 năm để nhận lại một phần tiền nenkin.\n🇮🇩 Pulang? Ajukan dalam 2 tahun, sebagian uang nenkin kembali.\n🇯🇵 にほんを でてから 2ねん いないに もうしこみます。\n\n🔖 Save 📤 Send to a friend ➕ Follow Live & Work Toyama\nSource: Japan Pension Service (December 2026)\n🎞️ Pictures and voice: made with AI (last scene: our own photo). AIの えと こえです。\nPrivate information site, not a public office.\n#nenkin #lifeinjapan #toyama"
+ },
+ "cover_ms": 900,
+ "draft": true
 }

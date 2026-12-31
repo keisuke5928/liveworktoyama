@@ -27,6 +27,13 @@ The Japan Pension Service says you can claim only if all of these are true:
 2. If you paid for more than 60 months, you still get only up to 60 months, and all of your earlier Japanese pension periods are cancelled.
 3. If you will come back to Japan later, for example after Technical Intern Training and then Specified Skilled Worker, the Japan Pension Service says you may need to claim after each stay if you want a payment for each period.
 
+## How much money is that?
+1. Employees' Pension (company pension): about 80% of the money taken from your own pay, up to 5 years, after 20.42% tax. You may get the tax back later.
+2. Example: average pay of 200,000 yen a month (bonuses included) for 36 months. The rate is 3.3, so the payment is 660,000 yen. After tax it is about 525,000 yen.
+3. National Pension: about half of what you paid. If your last payment is for April 2026 to March 2027, 12 months gives 107,520 yen, 36 months gives 322,560 yen, and 60 months or more gives 537,600 yen.
+4. If you do not claim within 2 years, you get no lump-sum payment.
+5. After you claim, those years no longer count for a Japanese pension.
+
 ## What papers do I need?
 1. The Lump-sum Withdrawal Payment Claim Form. Forms are in English, Vietnamese, Indonesian and other languages on the Japan Pension Service site.
 2. A copy of your passport pages that show your name, date of birth, nationality, signature and status of residence.
@@ -70,3 +77,4 @@ The Japan Pension Service says you can claim only if all of these are true:
 - [Tax offices in Toyama (National Tax Agency, Japanese)](https://www.nta.go.jp/about/organization/kanazawa/location/toyama.htm)
 - [Move-out notice when leaving Toyama City for overseas (Toyama City, Japanese)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008506.html)
 - [Toyama Foreign Resident Support Center](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Rates and amounts (Japan Pension Service, Japanese)](https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html)

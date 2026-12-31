@@ -26,6 +26,13 @@ Cơ quan Hưu trí Nhật nói bạn chỉ xin được khi đủ tất cả đi
 2. Nếu đóng hơn 60 tháng, bạn vẫn chỉ nhận tối đa 60 tháng, và toàn bộ thời gian lương hưu Nhật trước đó bị hủy.
 3. Nếu bạn sẽ quay lại Nhật, ví dụ sau thực tập kỹ năng rồi sang kỹ năng đặc định, Cơ quan Hưu trí nói có thể cần xin sau mỗi lần lưu trú nếu muốn nhận theo từng giai đoạn.
 
+## Cụ thể là bao nhiêu tiền?
+1. Lương hưu công ty (Kosei Nenkin): khoảng 80% số tiền bị trừ từ lương của chính bạn, tối đa 5 năm, sau khi trừ thuế 20,42%. Tiền thuế có thể được hoàn lại sau.
+2. Ví dụ: lương bình quân 200.000 yên một tháng (tính cả thưởng) trong 36 tháng. Hệ số là 3,3 nên số tiền là 660.000 yên. Sau thuế còn khoảng 525.000 yên.
+3. Lương hưu quốc dân (Kokumin Nenkin): khoảng một nửa số tiền đã đóng. Nếu tháng đóng cuối cùng từ tháng 4/2026 đến tháng 3/2027: 12 tháng được 107.520 yên, 36 tháng được 322.560 yên, từ 60 tháng trở lên được 537.600 yên.
+4. Nếu không yêu cầu trong vòng 2 năm, bạn sẽ không nhận được khoản này.
+5. Sau khi yêu cầu, những năm đó không còn được tính vào thời gian tham gia lương hưu Nhật Bản.
+
 ## Cần giấy tờ gì?
 1. Đơn xin tiền rút một lần. Có mẫu tiếng Anh, tiếng Việt, tiếng Indonesia và ngôn ngữ khác trên trang Cơ quan Hưu trí.
 2. Bản sao hộ chiếu các trang có họ tên, ngày sinh, quốc tịch, chữ ký và tư cách lưu trú.
@@ -69,3 +76,4 @@ Cơ quan Hưu trí Nhật nói bạn chỉ xin được khi đủ tất cả đi
 - [Sở thuế ở Toyama (Cơ quan Thuế Quốc gia, tiếng Nhật)](https://www.nta.go.jp/about/organization/kanazawa/location/toyama.htm)
 - [Thông báo chuyển đi khi rời thành phố Toyama ra nước ngoài (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/faq/1008437/1009867/1008506.html)
 - [Trung tâm hỗ trợ người nước ngoài Toyama](https://www.tic-toyama.or.jp/life/consultation.html)
+- [Cách tính số tiền (Cơ quan Hưu trí Nhật Bản, tiếng Nhật)](https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html)

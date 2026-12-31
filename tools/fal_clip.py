@@ -63,6 +63,11 @@ def scenes(arg):
         cfg = json.loads(Path(arg).read_text(encoding="utf-8"))
         if cfg.get("scenes"):
             raise SystemExit("this reel is motion graphics (scenes): no pictures needed, run tools/make_guide_reel.mjs")
+        if (cfg.get("map") or {}).get("picture_prompts"):  # film reels made from stills: one prompt per scene name
+            global STYLE  # the words are at the top of these reels, so the subject has to be lower
+            STYLE = STYLE.replace("The main subject is in the upper half of the picture, the lower half is a simple surface or blurred",
+                                  "The main subject is small and in the lower half of the picture, the upper 45 percent is empty calm background")
+            return cfg["id"], cfg["map"]["picture_prompts"]
         if not cfg.get("images"):
             raise SystemExit('write "images" in the JSON first: one prompt for every scene (hook, each point, end)')
         return cfg["guide"], dict(enumerate(cfg["images"], 1))
@@ -76,7 +81,7 @@ def main():
     only = args[args.index("--only") + 1] if "--only" in args else ""
     name, todo = scenes(args[0])
     out = {n: ROOT / f"_reels/fal/{name}-{n}.jpg" for n in todo}
-    again = {int(x) for x in only.split(",") if x}
+    again = {int(x) if x.isdigit() else x for x in only.split(",") if x}
     todo = {n: p for n, p in todo.items() if (n in again if again else not out[n].exists())}
     if not todo:
         print("all pictures are there")

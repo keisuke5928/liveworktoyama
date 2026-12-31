@@ -22,11 +22,12 @@ export function composeMap(cfg, root) {
   const v = cfg.map, film = v.film, name = cfg.id, data = path.join(root, '_reels/.map'), vdir = path.join(root, '_reels/.tts/out', name);
   if (!film && !fs.existsSync(path.join(data, 'map.json'))) execFileSync('python3', ['tools/map_data.py', data], { cwd: root, stdio: 'ignore' });
   const texts = [];
-  const add = (l) => texts.push({ text: l.voice, voice: v.narrator || 'af_heart', speed: v.speed || 1.08 }) - 1;
+  const add = (l) => texts.push({ text: l.voice || '', voice: v.narrator || 'af_heart', speed: v.speed || 1.08 }) - 1;
   const say = v.shots.map((s) => s.lines.map(add)), last = add({ voice: v.end_voice });
   fs.mkdirSync(vdir, { recursive: true });
   fs.writeFileSync(path.join(vdir, 'lines.json'), JSON.stringify(texts));
-  const spoken = JSON.parse(execFileSync('python3', ['tools/voice.py', path.join(vdir, 'lines.json'), vdir], { cwd: root, maxBuffer: 1e8, stdio: ['ignore', 'pipe', 'inherit'] }));
+  // map.silent: true = music only; every line then has "sec" (and map.end_sec) instead of "voice"
+  const secs = [...v.shots.flatMap((x) => x.lines.map((l) => l.sec)), v.end_sec], spoken = v.silent ? secs.map((sec) => ({ sec })) : JSON.parse(execFileSync('python3', ['tools/voice.py', path.join(vdir, 'lines.json'), vdir], { cwd: root, maxBuffer: 1e8, stdio: ['ignore', 'pipe', 'inherit'] }));
   let t = 0, body = '', js = '', trk = 1;
   const voices = [], sfx = [], shots = [], marks = [], clicks = [];
   const clip = (id, at, d, inner) => { body += `<section class="clip sc" id="${id}" data-start="${r3(at)}" data-duration="${r3(d)}" data-track-index="${trk++}">${inner}</section>\n`; };
@@ -61,7 +62,7 @@ export function composeMap(cfg, root) {
   const E = r3(Math.max(3.75, spoken[last].sec + 0.9)), z = v.shots.at(-1);
   voices.push([last, r3(t + 0.3)]);
   shots.push({ t, d: E, scene: v.end_scene, map: z.map, cam: film ? [] : v.end_cam || [z.cam[1], z.cam[1]], fx: v.end_fx || ['fall'], snow: [z.snow?.[1] || 0, z.snow?.[1] || 0], st: [] });
-  clip('end', t, E, `${head('endh', { title: cfg.cta_lines, easy: 'くわしくは プロフィールの リンクから' })}<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p><p class="aiv">AI voice · AIの こえ</p><p class="aiv cr">${esc(v.credit)}</p></div>`);
+  clip('end', t, E, `${head('endh', { title: cfg.cta_lines, easy: 'くわしくは プロフィールの リンクから' })}<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">${esc(cfg.follow || 'Follow for Toyama tips')}</p>${v.silent ? '' : '<p class="aiv">AI voice · AIの こえ</p>'}<p class="aiv cr">${esc(v.credit)}</p></div>`);
   pop('#endh', t + 0.1); pop('#ende', t + 0.4); sfx.push(['whoosh', t, 0.3], ['chime', t + 0.4, 0.4]);
   t = r3(t + E);
   const edge = (w) => `-webkit-text-stroke:${w}px #0b2447;paint-order:stroke fill`;
@@ -78,10 +79,10 @@ export function composeMap(cfg, root) {
 .lb i{display:block;font-family:Zen;font-style:normal;font-size:32px;line-height:1.25}.lb .big{border-radius:26px;font-size:92px;line-height:1;padding:16px 32px 14px;color:#ffd84d}.lb .big i{color:#fff;font-family:Nun,Zen;font-size:38px}
 .lb .yl{background:#ffd84d;color:#0b2447;border-color:#0b2447}.lb .r{background:#b3261e}.lb .sm{font-size:30px;padding:6px 18px;border-width:3px}
 .ecard{position:absolute;left:90px;width:900px;top:800px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}
-.aiv{font-size:30px;margin-top:16px;${edge(9)}}.cr{font-size:25px;line-height:1.35;margin-top:8px}`;
+.aiv{font-size:30px;margin-top:16px;${edge(9)}}.cr{font-size:28px;line-height:1.35;margin-top:8px}`;
   const LEAD = { pop: 0.11, whoosh: 0.065, chime: 0.41 };
   const sounds = sfx.map(([f, x, a], i) => `<audio id="fx${i}" src="assets/${f}.mp3" data-start="${r3(Math.max(0, x + 0.033 - LEAD[f]))}" data-duration="${{ pop: 0.6, whoosh: 0.5, chime: 1.6 }[f]}" data-track-index="${191 + (i % 4)}" data-volume="${r3(a * 0.55)}"></audio>`).join('')
-    + voices.map(([n, a]) => `<audio id="vo${n}" src="assets/vo${n}.wav" data-start="${a}" data-duration="${r3(spoken[n].sec)}" data-track-index="${200 + (n % 2)}" data-volume="1"></audio>`).join('');
+    + (v.silent ? [] : voices).map(([n, a]) => `<audio id="vo${n}" src="assets/vo${n}.wav" data-start="${a}" data-duration="${r3(spoken[n].sec)}" data-track-index="${200 + (n % 2)}" data-volume="1"></audio>`).join('');
   if (film) {
     const work = path.join(root, '_reels/.bl', name), bg = path.join(work, 'bg.mp4'), plan = JSON.stringify({ dur: t, shots: shots.map((s) => ({ scene: s.scene, t: s.t, d: s.d })) });
     fs.mkdirSync(work, { recursive: true });
@@ -90,12 +91,12 @@ export function composeMap(cfg, root) {
     const page = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>reel</title><script src="assets/gsap.min.js"></script><style>${css}#bg{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="${t}">
 ${fs.existsSync(bg) ? `<video id="bg" class="clip" src="assets/bg.mp4" data-start="0" data-duration="${t}" data-track-index="0" muted playsinline></video>` : ''}<div id="shade"></div><div id="bar"></div><img id="logo" src="assets/wordmark-dark.png" alt="">
-${body}<audio id="au" src="assets/music.wav" data-start="0" data-duration="${t}" data-track-index="190" data-volume="0.3"></audio>${sounds}</div>
+${body}<audio id="au" src="assets/music.wav" data-start="0" data-duration="${t}" data-track-index="190" data-volume="${v.silent ? 0.9 : 0.3}"></audio>${sounds}</div>
 <script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});
 tl.fromTo("#bar",{scaleX:0},{scaleX:1,duration:${r3(t - 0.02)},ease:"none"},0);
 ${js}
 tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);</script></body></html>`;
-    return { html: page, body, dur: t, clicks, fps: 24, files: [...voices.map(([n]) => [path.join(vdir, `${n}.wav`), `vo${n}.wav`]), ...(fs.existsSync(bg) ? [[bg, 'bg.mp4']] : [])] };
+    return { html: page, body, dur: t, clicks, fps: 24, files: [...(v.silent ? [] : voices).map(([n]) => [path.join(vdir, `${n}.wav`), `vo${n}.wav`]), ...(fs.existsSync(bg) ? [[bg, 'bg.mp4']] : [])] };
   }
   const info = JSON.parse(fs.readFileSync(path.join(data, 'map.json'), 'utf8'));
   for (const k of ['wide', 'near']) info[k].data = fs.readFileSync(path.join(data, `${k}.bin`)).toString('base64');
