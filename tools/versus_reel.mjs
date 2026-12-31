@@ -14,7 +14,8 @@
 //          result: more:true, badge:[win, lose]     the bigger one wins ("BIGGER"/"SMALLER" by default)
 //          round: size:80                            the biggest letters of the title (short enough for the pin mark on the profile grid)
 //          round, result: names:[[name, ja], [name, ja]]   other labels for this shot
-//          every shot: props "bag"|"veg"|"milk"|"bills"|"home" puts these things in front of the two (PROPS in tools/versus_scene.js)
+//          every shot: props "bag"|"veg"|"milk"|"bills"|"home" puts these things in front of the two (PROPS in tools/versus_scene.js; also "globe", "zero")
+//          board: a ranking of countries {side, title, items[{flag vn|cn|id|ph|br, en, easy, yen}] lowest first, voice [title, one per row]}
 //          every shot: sec (seconds, at least), sky:"dusk", voice (owner 2026-12-30: "read it aloud"): the words to read, a string or a
 //          list. The last two lines of a round start with the two amounts; line 2, 3 ... of a list start with item 1, 2 ...
 //   narrator, sides[].voice   Kokoro voices (tools/voice.py, $0): af_ / am_ American, bf_ / bm_ British. end_voice: the closing card
@@ -36,7 +37,16 @@ const UNITS = { yen: { pile: 'note' }, m2: { pile: 'mat', per: 2, post: ' m²' }
 // is a pile too high for the near camera? (h = how many notes high one piece is)
 const tall = (un, amounts, note) => Math.max(...amounts) / (UNITS[un].per || note) * (UNITS[un].h || 1) > 38;
 const calc = (x) => { if (!/^[\d+*/\s-]+$/.test(String(x))) throw new Error(`not a sum: ${x}`); return Function(`return ${x}`)(); };
-const SEC = { say: 2.5, round: 4.375, result: 2.5, list: 4.375 };
+const SEC = { say: 2.5, round: 4.375, result: 2.5, list: 4.375, board: 6.25 };
+// simple drawings of the flags for the "board" shot (3:2)
+const star = (x, y, r, a = 0) => `<polygon fill="#ffde00" points="${Array.from({ length: 10 }, (_, i) => { const q = a - Math.PI / 2 + i * Math.PI / 5, k = i % 2 ? r * 0.382 : r; return `${(x + k * Math.cos(q)).toFixed(2)},${(y + k * Math.sin(q)).toFixed(2)}`; }).join(' ')}"/>`;
+const FLAGS = {
+  vn: `<path fill="#da251d" d="M0 0h30v20H0z"/>${star(15, 10.4, 6)}`,
+  cn: `<path fill="#ee1c25" d="M0 0h30v20H0z"/>${star(5, 5, 3)}${[[10, 2], [12, 4], [12, 7], [10, 9]].map(([x, y]) => star(x, y, 1, Math.atan2(5 - y, 5 - x) + Math.PI / 2)).join('')}`,
+  id: '<path fill="#fff" d="M0 0h30v20H0z"/><path fill="#e70011" d="M0 0h30v10H0z"/>',
+  ph: `<path fill="#0038a8" d="M0 0h30v10H0z"/><path fill="#ce1126" d="M0 10h30v10H0z"/><path fill="#fff" d="M0 0l17.3 10L0 20z"/><g stroke="#fcd116" stroke-width=".9">${[0, 1, 2, 3].map((i) => `<path d="M2.6 10h6.4" transform="rotate(${i * 45} 5.8 10)"/>`).join('')}</g><circle cx="5.8" cy="10" r="1.8" fill="#fcd116"/>${[[1.6, 2.9], [1.6, 17.1], [14.4, 10]].map(([x, y]) => star(x, y, 1.1).replace('#ffde00', '#fcd116')).join('')}`,
+  br: '<path fill="#009c3b" d="M0 0h30v20H0z"/><path fill="#ffdf00" d="M15 1.8L27.4 10 15 18.2 2.6 10z"/><circle cx="15" cy="10" r="4.9" fill="#002776"/><path d="M10.3 9.1a12 12 0 0 1 9.3 3" stroke="#fff" stroke-width="1" fill="none"/>',
+};
 const beats = (s) => Math.max(2, Math.round(s / B)) * B;
 
 export function composeVersus(cfg, root) {
@@ -117,8 +127,15 @@ export function composeVersus(cfg, root) {
       clip(id, t, d, `<div class="bub ${s.side ? 'r' : 'l'} li" id="${id}b"><p>${s.title.map(rich).join('<br>')}</p>${s.items.map((x, i) => `<div class="it" id="${id}i${i}"><u>${i + 1}</u><span>${esc(x.en)}<em>${esc(x.easy)}</em></span></div>`).join('')}<i></i></div>`);
       pop(`#${id}b`, t + 0.1);
       s.items.forEach((_, i) => { const at = sp.starts[i + 1] ?? t + 0.5 + i * B; js += `tl.fromTo("#${id}i${i}",{x:-40,opacity:0},{x:0,opacity:1,duration:.3,ease:"power3.out"},${r3(at)});`; sfx.push(['pop', at, 0.55]); });
+    } else if (s.type === 'board') {  // a ranking of countries with flags and amounts, lowest first
+      Object.assign(o, { cam: `s${s.side}`, talk: s.side });
+      const top = Math.max(...s.items.map((x) => x.yen));
+      s.items.forEach((x, i) => { if (!FLAGS[x.flag]) throw new Error(`no flag ${x.flag}`); if (i && x.yen < s.items[i - 1].yen) throw new Error('the board goes from the lowest amount to the highest'); });
+      clip(id, t, d, `<div class="bub ${s.side ? 'r' : 'l'} li bo" id="${id}b"><p>${s.title.map(rich).join('<br>')}</p>${s.items.map((x, i) => `<div class="ro" id="${id}i${i}"><svg viewBox="0 0 30 20">${FLAGS[x.flag]}</svg><span>${esc(x.en)}<em>${esc(x.easy)}</em></span><b class="am"><s style="width:${Math.round((x.yen / top) * 330)}px"></s><q>${yen(x.yen)}</q></b></div>`).join('')}<i></i></div>`);
+      pop(`#${id}b`, t + 0.1);
+      s.items.forEach((_, i) => { const at = sp.starts[i + 1] ?? t + 0.5 + i * B; js += `tl.fromTo("#${id}i${i}",{x:-40,opacity:0},{x:0,opacity:1,duration:.3,ease:"power3.out"},${r3(at)});tl.fromTo("#${id}i${i} s",{scaleX:0},{scaleX:1,duration:.5,ease:"power2.out"},${r3(at + 0.1)});`; sfx.push(['pop', at, 0.55]); });
     } else throw new Error(`unknown versus shot ${s.type}`);
-    if (s.type === 'say' || s.type === 'list') js += `tl.to("#${id}b",{opacity:0,y:-20,duration:.14},${r3(t + d - 0.16)});`;
+    if (s.type === 'say' || s.type === 'list' || s.type === 'board') js += `tl.to("#${id}b",{opacity:0,y:-20,duration:.14},${r3(t + d - 0.16)});`;
     shots.push(o); t = r3(t + d);
   });
   const es = speak(v.shots.length, t, 0.3), E = Math.max(beats(3.75), fit(es.need));
@@ -146,6 +163,7 @@ export function composeVersus(cfg, root) {
 .bub>i{position:absolute;left:430px;bottom:-46px;width:0;height:0;border:26px solid transparent;border-top:46px solid #ffad5c;border-bottom:0}.bub.r>i{border-top-color:#4fc6ea}
 .be{font-family:Zen;font-size:42px;line-height:1.35;color:#036644;margin-top:14px;letter-spacing:0;word-break:keep-all}.bub .o{color:#b04a00}.bub .c{color:#00658a}.bub .y{color:#b3261e}
 .li{font-size:64px;padding:30px 40px 26px}.it{display:flex;align-items:center;gap:24px;text-align:left;font-size:50px;line-height:1.08;margin-top:18px;letter-spacing:-.5px}.it u{flex:none;width:64px;height:64px;border-radius:50%;background:#00255f;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;font-size:38px}.it em{display:block;font-family:Zen;font-style:normal;font-size:34px;line-height:1.3;color:#036644;letter-spacing:0;word-break:keep-all}
+.bo{padding:26px 34px 22px;font-size:60px}.ro{display:flex;align-items:center;gap:22px;text-align:left;font-size:48px;line-height:1.05;margin-top:15px;letter-spacing:-.5px}.ro svg{flex:none;width:102px;height:68px;border-radius:8px;box-shadow:0 0 0 2px #b8c4cf}.ro span{flex:1}.ro em{display:block;font-family:Zen;font-style:normal;font-size:30px;line-height:1.3;color:#036644;letter-spacing:0;white-space:nowrap}.am{position:relative;width:340px;height:68px;display:flex;align-items:center}.am s{position:absolute;left:0;top:0;height:68px;background:#ffd84d;border-radius:10px;transform-origin:0 50%}.am q{position:relative;quotes:none;padding-left:16px;font-size:52px;color:#0b2447}
 .aiv{font-size:30px;margin-top:14px;${edge(9)}}.crd{font-size:28px;line-height:1.3;margin-top:10px;${edge(9)}}.ecard{position:absolute;left:140px;width:800px;top:940px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}.tight{left:100px;width:880px;top:905px}.tight .url{font-size:68px}.tight .fol{font-size:44px;margin-top:12px;padding:12px 40px}.tight .aiv{font-size:28px;margin-top:10px}`;
   const LEAD = { pop: 0.11, whoosh: 0.065, chime: 0.41 };
   const sounds = sfx.map(([f, x, a], i) => `<audio id="fx${i}" src="assets/${f}.mp3" data-start="${r3(Math.max(0, x + 0.033 - LEAD[f]))}" data-duration="${{ pop: 0.6, whoosh: 0.5, chime: 1.6 }[f]}" data-track-index="${191 + (i % 4)}" data-volume="${texts.length ? r3(a * 0.55) : a}"></audio>`).join('')

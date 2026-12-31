@@ -316,9 +316,9 @@
     ]
   },
   "sending-money-abroad": {
-    "en": ["send money home from Japan", "overseas remittance Japan", "underground bank Japan", "registered money transfer Japan", "send money home"],
+    "en": ["send money home from Japan", "remittance fee Japan", "cheapest way to send money from Japan", "overseas remittance Japan", "underground bank Japan", "registered money transfer Japan", "send money home"],
     "easy": ["くにに おかねを おくる", "かいがい そうきん", "ちかぎんこう", "そうきん あんぜん", "そうきん ぎんこう", "ちかぎんこう だめ", "おかねを おくる"],
-    "ja": ["海外送金", "母国 送金", "地下銀行", "資金移動業者", "海外 仕送り", "国にお金を送る"],
+    "ja": ["海外送金", "母国 送金", "海外送金 手数料", "地下銀行", "資金移動業者", "海外 仕送り", "国にお金を送る"],
     "vi": ["gui tien ve Viet Nam", "chuyen tien tu Nhat", "ngan hang ngam", "gui tien ve nuoc", "chuyển tiền về Việt Nam", "ngân hàng ngầm", "gửi tiền về nhà", "gửi tiền về nước"],
     "id": ["kirim uang ke Indonesia", "transfer uang dari Jepang", "bank bawah tanah", "kirim uang ke kampung", "kirim uang ke rumah"]
   },

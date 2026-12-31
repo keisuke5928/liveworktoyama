@@ -1,0 +1,50 @@
+{
+ "id": "send-money-home",
+ "draft": true,
+ "guide": "sending-money-abroad",
+ "emoji": "💸🌏",
+ "hook": ["Send ¥100,000 home:", "how much is the fee?"],
+ "hook_easy": "10まんえん おくる ときの てすうりょう",
+ "points": [
+  {"en": "The fee for ¥100,000: ¥7,500 at one Toyama bank's counter, ¥1,244 with one registered online service (to Vietnam).", "easy": "ぎんこうの まどぐち 7,500えん、ネット 1,244えん（ベトナム）。"},
+  {"en": "Online fee by country: Indonesia ¥976, Philippines ¥1,078, Vietnam ¥1,244, Brazil ¥1,433, China ¥1,847.", "easy": "くにに よって てすうりょうが ちがいます。"},
+  {"en": "Fee ¥0 is not always cheap. Check the exchange rate and how much will arrive.", "easy": "てすうりょう 0えんでも、レートを みましょう。"}
+ ],
+ "cta": "How to send money home safely, in 5 languages",
+ "cta_lines": ["Send money home", "*safely*"],
+ "cover_ms": 3000,
+ "sources": [
+  "https://www.hokugin.co.jp/kinri/tesuryo.html?topic=8",
+  "https://www.hokugin.co.jp/business/exchange/soukin/",
+  "https://wise.com/jp/pricing/send-money",
+  "https://api.wise.com/v4/comparisons/ (2026-12-31)",
+  "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "https://www.fsa.go.jp/menkyo/menkyoj/shikin_idou.pdf",
+  "https://www.jp-bank.japanpost.jp/kojin/sokin/kokusou/kj_sk_ks_websvik.html"
+ ],
+ "caption": {
+  "ig": "💸🌏 You send ¥100,000 home. How much is the fee?\n\n🏦 Bank counter: ¥7,500 (one bank in Toyama, sending US dollars)\n💻 Online: from ¥976 (one registered service)\n\nThe online fee for ¥100,000, by country:\n🇮🇩 Indonesia ¥976\n🇵🇭 Philippines ¥1,078\n🇻🇳 Vietnam ¥1,244\n🇧🇷 Brazil ¥1,433\n🇨🇳 China ¥1,847\n(The 5 biggest foreign communities in Toyama)\n\n⚠️ Fee ¥0 is not always the cheapest! If the exchange rate is 3% worse, you lose ¥3,000 on ¥100,000.\n\n✅ Before you send:\n1. Ask: how much will arrive?\n2. Is the company registered with the Financial Services Agency? Never use an unregistered person or shop. It is illegal, and you can lose your money.\n3. Keep the receipt. You may need it for tax.\n\n💬 How do you send money home? Tell us your country 👇\n\n🇻🇳 Gửi 100.000 yên về nhà: phí ở quầy ngân hàng 7.500 yên, gửi online về Việt Nam 1.244 yên. Hãy xem cả tỷ giá!\n🇮🇩 Kirim 100.000 yen: biaya di loket bank 7.500 yen, online ke Indonesia 976 yen. Cek juga kursnya!\n🇯🇵 くにに おかねを おくる とき、「いくら とどく？」を ききましょう。\n\n🔖 Save this\n📤 Send it to a friend who sends money home\n➕ Follow @liveworktoyama\n\n📘 Send money safely (5 languages): link in bio → liveworktoyama.com\n📊 Checked 30–31 December 2026: Hokuriku Bank (fee list) and Wise (price for ¥100,000). Examples only, not an ad. Fees and rates change every day; the bank's exchange cost is not included.\n🎞️ Animation made by us. AI voices. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #lifeinjapan #sendmoney #nguoiviettainhat #orangindonesiadijepang #pinoyinjapan #brasileirosnojapao #liveworktoyama",
+  "fb": "💸🌏 You send ¥100,000 home. How much is the fee?\n\n🏦 Bank counter: ¥7,500 (one bank in Toyama, US dollars)\n💻 Online (one registered service): 🇮🇩 ¥976 · 🇵🇭 ¥1,078 · 🇻🇳 ¥1,244 · 🇧🇷 ¥1,433 · 🇨🇳 ¥1,847\n\n⚠️ Fee ¥0 is not always the cheapest. Ask: how much will arrive?\n⚠️ Never use an unregistered person or shop.\n\n📘 Send money safely: https://liveworktoyama.com/en/guides/sending-money-abroad/\n\n🇯🇵 「いくら とどく？」を ききましょう。\n\n📊 Checked 30–31 Dec 2026: Hokuriku Bank, Wise. Examples, not an ad. Prices change every day; the bank's exchange cost is not included.\n🎞️ Animation made by us. AI voices. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #lifeinjapan #sendmoney #liveworktoyama"
+ },
+ "versus": {
+  "note": 100,
+  "narrator": "af_heart",
+  "end_voice": "How to send money home safely: see Live and Work Toyama.",
+  "credit": "Examples, not an ad. Fees on 30–31 Dec 2026: Hokuriku Bank (US dollars), Wise. Prices change.",
+  "sides": [
+   {"model": "office", "name": "Bank counter", "ja": "窓口", "voice": "bm_george"},
+   {"model": "laptop", "name": "Online", "ja": "ネット", "voice": "af_bella"}
+  ],
+  "shots": [
+   {"type": "round", "props": "globe", "title": ["You send home", "*¥100,000*. The fee?"], "easy": "10まんえん おくる てすうりょう", "size": 88, "sec": 4.375, "voice": "You send one hundred thousand yen home. How much is the fee?", "amounts": [7500, 1244]},
+   {"type": "result", "props": "globe", "win": 1, "diff": 6256, "title": ["To Vietnam, online", "is *¥6,256* less!"], "easy": "ベトナムへ：ネットが やすい", "voice": "To Vietnam, online is over six thousand yen less!"},
+   {"type": "say", "side": 0, "props": "globe", "text": ["And the *other*", "countries?"], "easy": "ほかの くには？", "voice": "And the other countries?"},
+   {"type": "board", "side": 1, "props": "globe", "title": ["Online fee for *¥100,000*"], "voice": ["My fee for one hundred thousand yen.", "Indonesia, nine hundred and seventy-six.", "The Philippines, one thousand and seventy-eight.", "Vietnam, one thousand, two hundred and forty-four.", "Brazil, one thousand, four hundred and thirty-three.", "And China, one thousand, eight hundred and forty-seven!"],
+    "items": [{"flag": "id", "en": "Indonesia", "easy": "とやまに 3,297人", "yen": 976}, {"flag": "ph", "en": "Philippines", "easy": "とやまに 2,983人", "yen": 1078}, {"flag": "vn", "en": "Vietnam", "easy": "とやまに 5,836人", "yen": 1244}, {"flag": "br", "en": "Brazil", "easy": "とやまに 2,567人", "yen": 1433}, {"flag": "cn", "en": "China", "easy": "とやまに 4,339人", "yen": 1847}]},
+   {"type": "say", "side": 0, "props": "zero", "text": ["Another shop says", "*fee ¥0*. Better?"], "easy": "てすうりょう 0えんの みせは？", "voice": "Another shop says, fee zero. Is that better?"},
+   {"type": "round", "sky": "dusk", "props": "zero", "title": ["Example: *fee ¥0*,", "but a 3% worse rate"], "easy": "れい：レートが 3% わるい", "voice": ["Look at the rate! If it is three percent worse,", "you lose three thousand yen.", "A one thousand yen fee with the real rate is better."], "names": [["Fee ¥0", "わるいレート"], ["Fee ¥1,000", "いいレート"]], "fact": ["100000*3/100", "1000"], "amounts": [3000, 1000]},
+   {"type": "result", "sky": "dusk", "props": "zero", "win": 1, "diff": 2000, "title": ["Fee ¥0 costs", "*¥2,000* more!"], "easy": "0えんの ほうが そん！", "voice": "Fee zero costs two thousand yen more!", "names": [["Fee ¥0", "わるいレート"], ["Fee ¥1,000", "いいレート"]], "badge": ["BETTER", "WORSE"]},
+   {"type": "list", "side": 1, "props": "globe", "sec": 7.5, "title": ["Before you send:"], "voice": ["Before you send:", "Ask, how much will arrive?", "Use only a registered company.", "And keep the receipt for tax."], "items": [{"en": "\"How much will arrive?\"", "easy": "「いくら とどきますか」"}, {"en": "Registered company only", "easy": "とうろくした かいしゃ だけ"}, {"en": "Keep the receipt for tax", "easy": "レシートを とっておく（ぜいきん）"}]}
+  ]
+ }
+}
