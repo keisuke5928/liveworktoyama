@@ -26,7 +26,7 @@ export function composeTalk(cfg, root) {
       const id = `l${k}_${j}`, at = r3(t + (n ? 0.1 : 0.04)), sec = sp[n].sec, d = r3(Math.ceil((sec + (s.end ? 1.5 : 0.16)) * 30) / 30);
       o.lines.push(r3(t)); voices.push({ n, t: at, sec, shot: k, mouth: sp[n].mouth });
       const big = Math.min(108, Math.floor(900 / (Math.max(...l.title.map((x) => x.replace(/\*/g, '').length)) * 0.55)));
-      body += `<section class="clip sc" id="${id}" data-start="${r3(t)}" data-duration="${d}" data-track-index="${trk++}"><div class="hd" id="${id}h">${s.tag ? `<p class="tag">${esc(s.tag[0])} <i>${esc(s.tag[1])}</i></p>` : ''}<p class="tt" style="font-size:${big}px">${l.title.map(rich).join('<br>')}</p><p class="ez">${esc(l.easy)}</p></div>${s.end ? '<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p><p class="aiv">AI voices · 3D animation · AIの こえ</p></div>' : ''}</section>\n`;
+      body += `<section class="clip sc" id="${id}" data-start="${r3(t)}" data-duration="${d}" data-track-index="${trk++}"><div class="hd${s.tag ? '' : ' nt'}" id="${id}h">${s.tag ? `<p class="tag">${esc(s.tag[0])} <i>${esc(s.tag[1])}</i></p>` : ''}<p class="tt" style="font-size:${big}px">${l.title.map(rich).join('<br>')}</p><p class="ez">${esc(l.easy)}</p></div>${s.end ? '<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">Follow for Toyama tips</p><p class="aiv">AI voices · 3D animation · AIの こえ</p></div>' : ''}</section>\n`;
       if (n) js += `tl.fromTo("#${id}h",{scale:.82,opacity:0},{scale:1,opacity:1,duration:.2,ease:"back.out(2.2)"},${r3(t + 0.04)});`;
       if (n) sfx.push(j ? ['pop', t + 0.05, 0.4] : ['whoosh', t, 0.35]);
       t = r3(t + d); n++;
@@ -40,7 +40,7 @@ export function composeTalk(cfg, root) {
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0d1d38}
 #root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Nun,Zen,sans-serif;font-weight:900;color:#fff}#gl{position:absolute;inset:0;width:1080px;height:1920px}
 #logo{position:absolute;left:70px;top:176px;height:60px;filter:brightness(0) invert(1) drop-shadow(0 2px 6px rgba(0,0,0,.6))}#bar{position:absolute;left:0;top:0;width:1080px;height:12px;background:#ffd84d;transform-origin:0 50%}
-.hd{position:absolute;left:90px;top:276px;width:900px;text-align:center}.tt{line-height:1.02;letter-spacing:-.02em;white-space:nowrap;${edge(22)}}.tt b{font-weight:900;color:#ffd84d}
+.hd{position:absolute;left:90px;top:276px;width:900px;text-align:center}.nt{top:304px}.tt{line-height:1.02;letter-spacing:-.02em;white-space:nowrap;${edge(22)}}.tt b{font-weight:900;color:#ffd84d}
 .ez{font-family:Zen;font-size:46px;line-height:1.3;margin-top:12px;word-break:keep-all;${edge(13)}}
 .tag{display:inline-block;background:#ffd84d;color:#0b1a2e;border-radius:40px;padding:6px 30px;font-size:38px;line-height:1.25;margin-bottom:12px}.tag i{font-family:Zen;font-style:normal;font-size:33px}
 .ecard{position:absolute;left:140px;width:800px;top:950px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:14px;background:#ffd84d;color:#0b1a2e;border:6px solid #0b1a2e;border-radius:60px;padding:16px 44px;font-size:50px}.aiv{font-size:30px;margin-top:12px;${edge(9)}}`;
