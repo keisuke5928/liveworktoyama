@@ -1,6 +1,5 @@
 {
  "id": "send-money-home",
- "draft": true,
  "guide": "sending-money-abroad",
  "emoji": "💸🌏",
  "hook": ["Send ¥100,000 home:", "how much is the fee?"],
