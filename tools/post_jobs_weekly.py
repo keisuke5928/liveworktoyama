@@ -54,7 +54,7 @@ def message():
         lines.append(" · ".join(b for b in bits if b))
         lines.append(f"   {j['title_ja'][:40]}（{j['employer_ja'][:24]}）")
         if (j.get("basis") or {}).get("kind") == "hw_text":
-            lines.append(f"   ✔ The posting says: 「{j['basis']['text'][:40]}」")
+            lines.append(f"   ✔ The posting says: 「…{j['basis']['text'][:40]}…」")
         elif (j.get("basis") or {}).get("kind") == "hw_jlpt":
             lines.append(f"   Japanese level in the posting: 「{j['basis']['text'][:40]}」 (it does not say if foreign applicants are welcome)")
     lines += ["", f"🔎 Search by town, job type and pay: {SITE}/en/jobs/search/{UTM}",
