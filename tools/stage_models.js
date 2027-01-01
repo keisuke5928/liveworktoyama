@@ -118,7 +118,7 @@ window.LWT_STAGE = (T, kind, main) => {
     const s = new T.Group(); box(0.4, 0.3, 0.02, WHITE, 0, 0, 0, s); box(0.4, 0.05, 0.024, main, 0, 0, 0, s); top.add(s); person(0.72, 0.5, main);
     move = (t) => { s.position.set(0.5, 0.52 + 0.09 * Math.sin(t * 2), -0.1); s.rotation.set(-0.1, -0.35 + 0.25 * Math.sin(t * 1.3), 0.12 * Math.sin(t * 2)); };
   }
-  const k = { bridge: 0.74, zip: 0.76, machine: 0.76, crane: 0.6, robot: 0.66, flask: 0.66, brass: 0.86, bank: 0.86, patch: 0.74, server: 0.72, car: 0.76, care: 0.74, globe: 0.6, hotel: 0.64, jet: 0.72, steel: 0.72 }[kind] || 1;  // nothing may reach the title
+  const k = { bridge: 0.74, zip: 0.76, machine: 0.76, crane: 0.6, robot: 0.66, flask: 0.66, brass: 0.86, bank: 0.86, patch: 0.74, wafer: 0.74, server: 0.72, car: 0.76, care: 0.74, globe: 0.6, hotel: 0.64, jet: 0.72, steel: 0.72 }[kind] || 1;  // nothing may reach the title
   top.scale.setScalar(k);
   return { g, move };
 };

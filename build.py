@@ -29,6 +29,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
 import readable  # noqa: E402  article text -> easy-to-scan blocks
 import paycalc  # noqa: E402  take-home pay calculator
+import hirelist  # noqa: E402  companies that want foreign students, and short addresses for our videos
 import videos  # noqa: E402  answers from our reels
 import paidleave  # noqa: E402  paid leave calculator
 import minwage  # noqa: E402  minimum wage table
@@ -3289,6 +3290,9 @@ def build_students(lang):
             [plain(c.get("text", ""))] + [plain(x) for x in c.get("items", [])] + [c.get("note", "")]).strip()}})
     body = band(f'<h1>{esc(t(lang, "students_h1"))}</h1>\n<p class="lead">{esc(t(lang, "students_lead"))}</p>')
     body += "\n" + band("\n".join(cards), top0=True).replace('class="wrap"', 'class="wrap grid"', 1)
+    body += "\n" + band(hirelist.section(globals(), lang), narrow=True)
+    x = hirelist.TEXT[lang]
+    faq.append({"@type": "Question", "name": x["h"], "acceptedAnswer": {"@type": "Answer", "text": x["lead"]}})
     body += "\n" + band(f'<div class="rule"><p>{esc(t(lang, "students_rule"))}</p></div>'
                          f'<div class="btns"><a class="btn" href="/{lang}/jobs/search/?emp=part_time">{esc(t(lang, "students_jobs_btn"))}</a>'
                          f'<a class="btn ghost" href="/{lang}/guides/changing-jobs/">{esc(t(lang, "visa_check_link"))}</a></div>')
@@ -3628,6 +3632,20 @@ def build_root():
     PAGES.append({"path": "/", "alternates": alternates, "lastmod": SITE["updated"], "xdefault": "/"})
 
 
+def build_short():
+    """/list/, /pay/, /calc/: easy to type after a video; they open the page in the reader's language (tools/hirelist.py)."""
+    for word, (to, anchor) in hirelist.SHORT.items():
+        q = f"?utm_source=video&utm_medium=social&utm_campaign={word}" + (f"#{anchor}" if anchor else "")
+        links = "".join(f'<li><a href="/{l}/{to}{q}" lang="{UI[l]["html_lang"]}">{esc(UI[l]["lang_name"])}</a></li>' for l in LANGS)
+        write(f"/{word}/", '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+              f'<meta name="robots" content="noindex"><title>Live &amp; Work Toyama</title><meta name="description" content="This short address opens the page from our video in your language."><link rel="canonical" href="{BASE}/en/{to}">'
+              "<script>(function(){var L=" + json.dumps(LANGS) + ",l=null;try{l=localStorage.getItem('lwt-lang')}catch(e){}"
+              "if(L.indexOf(l)<0){l='en';var n=navigator.languages||[navigator.language||''];"
+              "for(var i=0;i<n.length;i++){var c=String(n[i]).toLowerCase().slice(0,2);if(c==='ms')c='id';if(L.indexOf(c)>=0){l=c;break}}}"
+              f"location.replace('/'+l+'/{to}{q}');}})();</script></head>"
+              f'<body><h1>Live &amp; Work Toyama</h1><ul>{links}</ul></body></html>\n')
+
+
 def build_myanmar():
     """Burmese entry page (/my/): one page of life- and work-critical info. Not a full site language."""
     path = "/my/"
@@ -3912,6 +3930,7 @@ def main():
     build_ja_page("yado-app", "business")
     build_ja_page("about", None)
     build_ja_page("poster", None)
+    build_short()
     build_root()
     build_myanmar()
     build_404()

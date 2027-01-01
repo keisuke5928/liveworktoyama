@@ -110,7 +110,7 @@ export function composeMap(cfg, root) {
   const E = r3(Math.max(3.75, spoken[last].sec + 0.9)), z = v.shots.at(-1);
   voices.push([last, r3(t + 0.3)]);
   shots.push({ t, d: E, scene: v.end_scene, map: z.map, x: v.end_x, cam: film ? [] : v.end_cam || [z.cam[1], z.cam[1]], fx: v.end_fx || ['fall'], snow: [z.snow?.[1] || 0, z.snow?.[1] || 0], st: [] });
-  clip('end', t, E, `${head('endh', { title: cfg.cta_lines, easy: 'くわしくは プロフィールの リンクから' })}<div class="ecard" id="ende"><p class="url">liveworktoyama.com</p><p class="fol">${esc(cfg.follow || 'Follow for Toyama tips')}</p>${v.silent ? '' : '<p class="aiv">AI voice · AIの こえ</p>'}<p class="aiv cr">${esc(v.credit)}</p></div>`);
+  clip('end', t, E, `${head('endh', { title: cfg.cta_lines, easy: 'くわしくは プロフィールの リンクから' })}<div class="ecard" id="ende"><p class="url"${cfg.short ? ' style="font-size:66px"' : ''}>liveworktoyama.com${cfg.short ? `/${esc(cfg.short)}` : ''}</p><p class="fol">${esc(cfg.follow || 'Follow for Toyama tips')}</p>${v.silent ? '' : '<p class="aiv">AI voice · AIの こえ</p>'}<p class="aiv cr">${esc(v.credit)}</p></div>`);
   pop('#endh', t + 0.1); pop('#ende', t + 0.4); sfx.push(['whoosh', t, 0.3], ['chime', t + 0.4, 0.4]);
   t = r3(t + E);
   const edge = (w) => `-webkit-text-stroke:${w}px #0b2447;paint-order:stroke fill`;

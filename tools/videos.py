@@ -28,9 +28,9 @@ def build(b, lang):
     crumbs = [(t(lang, "nav_home"), f"/{lang}/"), (x["h1"], path)]
     cards = ""
     for v in D["items"]:
-        label = x["calc"] if v["link"] == "take-home-pay" else x["guide"]
+        label = x["calc"] if v["link"] == "take-home-pay" else x["list"] if v.get("hash") else x["guide"]
         cards += (f'<article class="card vcard" id="{v["id"]}">{cover(v)}<div><h2>{esc(v["q"][lang])}</h2><p>{esc(v["a"][lang])}</p>'
-                  f'<div class="btns"><a class="btn sm" href="/{lang}/{v["link"]}/" data-cta="video_guide">{esc(label)}</a>'
+                  f'<div class="btns"><a class="btn sm" href="/{lang}/{v["link"]}/{"#" + v["hash"] if v.get("hash") else ""}" data-cta="video_guide">{esc(label)}</a>'
                   f'<a class="btn sm ghost" href="{esc(v["ig"])}" rel="noopener" target="_blank" data-cta="video_watch">{esc(x["watch"])}</a></div>'
                   f'<p class="note"><time datetime="{v["date"]}">{b["fmt_date"](v["date"], lang)}</time></p></div></article>')
     body = b["band"](b["crumbs_html"](crumbs, lang) + f'<h1>{esc(x["h1"])}</h1><p class="lead">{esc(x["lead"])}</p>')
