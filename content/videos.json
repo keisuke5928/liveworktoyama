@@ -10,7 +10,8 @@
    "calc": "Open the pay calculator",
    "watch": "Watch on Instagram",
    "all": "All videos",
-   "ai": "The videos use animation made by us and AI voices. One video also uses AI pictures. Numbers were checked on the date shown."
+   "ai": "The videos use animation made by us and AI voices. One video also uses AI pictures. Numbers were checked on the date shown.",
+   "list": "See all 32 companies"
   },
   "easy": {
    "h1": "どうがの こたえ",
@@ -21,7 +22,8 @@
    "calc": "てどりを けいさんする",
    "watch": "Instagram で みる",
    "all": "ぜんぶの どうが",
-   "ai": "どうがは じぶんたちで つくった アニメと AIの こえです。AIの えを つかった どうがも 1つ あります。すうじは かいて ある ひに たしかめました。"
+   "ai": "どうがは じぶんたちで つくった アニメと AIの こえです。AIの えを つかった どうがも 1つ あります。すうじは かいて ある ひに たしかめました。",
+   "list": "32の かいしゃを みる"
   },
   "ja": {
    "h1": "動画の答え",
@@ -32,7 +34,8 @@
    "calc": "手取りを計算する",
    "watch": "Instagramで見る",
    "all": "すべての動画",
-   "ai": "動画は自分たちで作ったアニメーションとAIの声です。AIの絵を使った動画も1本あります。数字は書いてある日に確かめました。"
+   "ai": "動画は自分たちで作ったアニメーションとAIの声です。AIの絵を使った動画も1本あります。数字は書いてある日に確かめました。",
+   "list": "32社の一覧を見る"
   },
   "vi": {
    "h1": "Câu trả lời từ video",
@@ -43,7 +46,8 @@
    "calc": "Mở công cụ tính lương",
    "watch": "Xem trên Instagram",
    "all": "Tất cả video",
-   "ai": "Video là hoạt hình do chúng tôi làm, giọng nói là AI. Một video có dùng hình AI. Số liệu được kiểm tra vào ngày ghi trên trang."
+   "ai": "Video là hoạt hình do chúng tôi làm, giọng nói là AI. Một video có dùng hình AI. Số liệu được kiểm tra vào ngày ghi trên trang.",
+   "list": "Xem 32 công ty"
   },
   "id": {
    "h1": "Jawaban dari video kami",
@@ -54,7 +58,8 @@
    "calc": "Buka kalkulator gaji",
    "watch": "Tonton di Instagram",
    "all": "Semua video",
-   "ai": "Video ini animasi buatan kami dengan suara AI. Satu video juga memakai gambar AI. Angka diperiksa pada tanggal yang tertera."
+   "ai": "Video ini animasi buatan kami dengan suara AI. Satu video juga memakai gambar AI. Angka diperiksa pada tanggal yang tertera.",
+   "list": "Lihat 32 perusahaan"
   }
  },
  "items": [

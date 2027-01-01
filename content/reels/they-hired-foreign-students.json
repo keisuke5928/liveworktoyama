@@ -1,0 +1,700 @@
+{
+ "draft": true,
+ "id": "they-hired-foreign-students",
+ "guide": "study-in-toyama",
+ "emoji": "🤝",
+ "hook": [
+  "Who already hired",
+  "foreign students?"
+ ],
+ "hook_easy": "りゅうがくせいを やとった かいしゃは どこ？",
+ "points": [
+  {
+   "en": "17 of the 32 companies on Toyama Prefecture's list have hired foreign students before.",
+   "easy": "けんの リストの 32しゃの うち、17しゃが りゅうがくせいを やとった ことが あります。"
+  },
+  {
+   "en": "The Japanese level is different: from daily conversation to N1.",
+   "easy": "ひつような にほんごは かいしゃで ちがいます。"
+  },
+  {
+   "en": "Young Job Toyama helps students for free.",
+   "easy": "ヤングジョブとやまの そうだんは むりょうです。"
+  }
+ ],
+ "short": "list",
+ "cta": "All 32 companies, with the job and the Japanese level, in 5 languages",
+ "cta_lines": [
+  "All *32 companies*,",
+  "in 5 languages"
+ ],
+ "follow": "Follow for Toyama tips",
+ "cover_ms": 1200,
+ "map": {
+  "narrator": "af_heart",
+  "speed": 1.14,
+  "end_voice": "All thirty-two companies are on our website, Live and Work [Toyama](/toʊjˈɑːmə/).",
+  "end_fx": [],
+  "end_cam": [
+   [
+    137.05,
+    36.72,
+    11.5,
+    36,
+    0
+   ],
+   [
+    137.15,
+    36.74,
+    13,
+    40,
+    6
+   ]
+  ],
+  "credit": "List: Toyama Prefecture (Sept 2026). Not an advertisement. Toy models: our own. Maps: GSI Japan (Landsat 8), Terrain Tiles",
+  "facts": [
+   "9+8=17",
+   "32-17=15"
+  ],
+  "shots": [
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.24,
+      36.72,
+      15,
+      42,
+      -14
+     ],
+     [
+      137.22,
+      36.74,
+      12.5,
+      38,
+      0
+     ]
+    ],
+    "labels": [
+     {
+      "at": [
+       137.22,
+       36.68,
+       2600
+      ],
+      "text": "17",
+      "sub": "companies said yes",
+      "kind": "big"
+     }
+    ],
+    "lines": [
+     {
+      "voice": "Which companies in [Toyama](/toʊjˈɑːmə/) have already hired foreign students?",
+      "title": [
+       "Who *already hired*",
+       "foreign students?"
+      ],
+      "easy": "りゅうがくせいを やとった かいしゃは どこ？"
+     },
+     {
+      "voice": "The prefecture's list has thirty-two companies. Seventeen did it before.",
+      "title": [
+       "*17 of 32* companies",
+       "on the official list"
+      ],
+      "easy": "けんの リストの 32しゃの うち、17しゃ"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.213,
+      36.692,
+      10.6,
+      20,
+      -12
+     ],
+     [
+      137.213,
+      36.692,
+      9.9,
+      18,
+      -6
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.213,
+      36.692
+     ],
+     "kind": "server",
+     "color": "#1d5d86"
+    },
+    "card": {
+     "rank": 1,
+     "name": "AWS Co., Ltd.",
+     "sub": "AWS株式会社",
+     "place": "Toyama City",
+     "does": "IT systems",
+     "need": "Daily conversation",
+     "note": "Jobs: system and IT engineers"
+    },
+    "lines": [
+     {
+      "voice": "A W S, a local I T company, not Amazon. Engineers. You need everyday Japanese.",
+      "title": [
+       "Hired *foreign students*"
+      ],
+      "easy": "りゅうがくせいを やとった ことが ある かいしゃ"
+     }
+    ],
+    "from": [
+     137.24,
+     36.72
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.243,
+      36.7,
+      10.6,
+      20,
+      6
+     ],
+     [
+      137.243,
+      36.7,
+      9.9,
+      18,
+      12
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.243,
+      36.7
+     ],
+     "kind": "car",
+     "color": "#037a50"
+    },
+    "card": {
+     "rank": 2,
+     "name": "Netz Toyota Toyama",
+     "sub": "ネッツトヨタ富山",
+     "place": "Toyama City",
+     "does": "car dealer",
+     "need": "Daily conversation",
+     "note": "Job: car mechanic (*license needed*)"
+    },
+    "lines": [
+     {
+      "voice": "Netz Toyota [Toyama](/toʊjˈɑːmə/). Car mechanics. Everyday Japanese, and a mechanic's license.",
+      "title": [
+       "Hired *foreign students*"
+      ],
+      "easy": "りゅうがくせいを やとった ことが ある かいしゃ"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.0257,
+      36.754,
+      10.6,
+      20,
+      -8
+     ],
+     [
+      137.0257,
+      36.754,
+      9.9,
+      18,
+      -2
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.0257,
+      36.754
+     ],
+     "kind": "care",
+     "color": "#c9366f"
+    },
+    "card": {
+     "rank": 4,
+     "name": "Shikinokai",
+     "sub": "医療法人社団 志貴野会",
+     "place": "Takaoka",
+     "does": "hospital and care homes",
+     "need": "N3 or higher",
+     "note": "Job: care worker"
+    },
+    "lines": [
+     {
+      "voice": "[Shikinokai](/ʃiːkiːnoʊkˈaɪ/), in [Takaoka](/tˌɑːkɑːˈoʊkə/). Care workers. N three.",
+      "title": [
+       "Hired *foreign students*"
+      ],
+      "easy": "りゅうがくせいを やとった ことが ある かいしゃ"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.4025,
+      36.7699,
+      10.6,
+      20,
+      8
+     ],
+     [
+      137.4025,
+      36.7699,
+      9.9,
+      18,
+      14
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.4025,
+      36.7699
+     ],
+     "kind": "jet",
+     "color": "#0b6fb8"
+    },
+    "card": {
+     "rank": 6,
+     "name": "Sugino Machine",
+     "sub": "スギノマシン",
+     "place": "Namerikawa",
+     "does": "water-jet machines",
+     "need": "N2 or higher",
+     "note": "Engineers, sales, office and more"
+    },
+    "lines": [
+     {
+      "voice": "[Sugino](/suːɡˈiːnoʊ/) Machine, in [Namerikawa](/nˌɑːmɛɹiːkˈɑːwə/). Water that cuts metal! Engineers, sales, office. N two.",
+      "title": [
+       "Hired *foreign students*"
+      ],
+      "easy": "りゅうがくせいを やとった ことが ある かいしゃ"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.5022,
+      36.9335,
+      10.6,
+      20,
+      10
+     ],
+     [
+      137.5022,
+      36.9335,
+      9.9,
+      18,
+      16
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.5022,
+      36.9335
+     ],
+     "kind": "globe",
+     "color": "#0a8f8f"
+    },
+    "card": {
+     "rank": 11,
+     "name": "Choju Medical",
+     "sub": "長寿メディカル",
+     "place": "Nyuzen",
+     "does": "elderly care",
+     "need": "About N2",
+     "note": "*19 people from 4 countries* work there"
+    },
+    "lines": [
+     {
+      "voice": "[Choju](/tʃˈoʊdʒuː/) Medical, in [Nyuzen](/njˈuːzɛn/). Nineteen people from four countries work there! N two.",
+      "title": [
+       "Hired *foreign students*"
+      ],
+      "easy": "りゅうがくせいを やとった ことが ある かいしゃ"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2139,
+      36.7013,
+      10.6,
+      20,
+      -6
+     ],
+     [
+      137.2139,
+      36.7013,
+      9.9,
+      18,
+      0
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.2139,
+      36.7013
+     ],
+     "kind": "hotel",
+     "color": "#8a3ffc"
+    },
+    "card": {
+     "rank": 14,
+     "name": "Kyoritsu Maintenance",
+     "sub": "共立メンテナンス",
+     "place": "Toyama City",
+     "does": "hotels",
+     "need": "N2 is best",
+     "note": "Job: hotel staff"
+    },
+    "lines": [
+     {
+      "voice": "[Kyoritsu](/kjoʊrˈiːtsuː/) Maintenance. Hotel staff. N two is best.",
+      "title": [
+       "Hired *foreign students*"
+      ],
+      "easy": "りゅうがくせいを やとった ことが ある かいしゃ"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.0985,
+      36.7785,
+      10.6,
+      20,
+      -10
+     ],
+     [
+      137.0985,
+      36.7785,
+      9.9,
+      18,
+      -4
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.0985,
+      36.7785
+     ],
+     "kind": "steel",
+     "color": "#d9480f"
+    },
+    "card": {
+     "rank": 15,
+     "name": "Nippon Koshuha Steel",
+     "sub": "日本高周波鋼業",
+     "place": "Imizu",
+     "does": "special steel",
+     "need": "About N1",
+     "note": "Engineers, sales, office and more"
+    },
+    "lines": [
+     {
+      "voice": "[Nippon](/nˈiːpoʊn/) [Koshuha](/koʊʃˈuːhɑː/) Steel, in [Imizu](/ˈiːmiːzˌuː/). Special steel. N one.",
+      "title": [
+       "Hired *foreign students*"
+      ],
+      "easy": "りゅうがくせいを やとった ことが ある かいしゃ"
+     }
+    ],
+    "hold": 0.4
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2,
+      36.72,
+      15,
+      44,
+      0
+     ],
+     [
+      137.2,
+      36.72,
+      16,
+      46,
+      6
+     ]
+    ],
+    "table": {
+     "head": "*Japanese needed* (1 of 2)",
+     "rows": [
+      [
+       "1",
+       "AWS Co., Ltd.",
+       "IT engineer",
+       "Daily talk",
+       "#037a50"
+      ],
+      [
+       "2",
+       "Netz Toyota Toyama",
+       "mechanic",
+       "Daily talk",
+       "#037a50"
+      ],
+      [
+       "3",
+       "Nissan Toyama",
+       "mechanic",
+       "N3",
+       "#1d5d86"
+      ],
+      [
+       "4",
+       "Shikinokai",
+       "care",
+       "N3+",
+       "#1d5d86"
+      ],
+      [
+       "5",
+       "Joytel",
+       "phone shop",
+       "N3+",
+       "#1d5d86"
+      ],
+      [
+       "6",
+       "Sugino Machine",
+       "many jobs",
+       "N2+",
+       "#a86b00"
+      ],
+      [
+       "7",
+       "Tsune Seiki",
+       "machines",
+       "N2+",
+       "#a86b00"
+      ],
+      [
+       "8",
+       "Kuroda Chemical",
+       "plastics",
+       "N2+",
+       "#a86b00"
+      ],
+      [
+       "9",
+       "Ohtaka Kensetsu",
+       "construction",
+       "N2+",
+       "#a86b00"
+      ]
+     ],
+     "foot": "Number = our order by Japanese level, not a ranking<br>Toyama Prefecture's list, September 2026"
+    },
+    "lines": [
+     {
+      "voice": "Save the list. These nine ask for everyday Japanese, N three, or N two.",
+      "title": [
+       "*Save* this list"
+      ],
+      "easy": "ひつような にほんごの レベル"
+     }
+    ],
+    "hold": 1.6
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2,
+      36.72,
+      16,
+      46,
+      6
+     ],
+     [
+      137.15,
+      36.72,
+      15,
+      44,
+      -2
+     ]
+    ],
+    "table": {
+     "head": "*Japanese needed* (2 of 2)",
+     "rows": [
+      [
+       "10",
+       "Newlong Industrial",
+       "tech sales",
+       "N2+",
+       "#a86b00"
+      ],
+      [
+       "11",
+       "Choju Medical",
+       "care",
+       "About N2",
+       "#a86b00"
+      ],
+      [
+       "12",
+       "Nihonkai Kankyo Service",
+       "lab tests",
+       "About N2",
+       "#a86b00"
+      ],
+      [
+       "13",
+       "Joyfull",
+       "restaurants",
+       "About N2",
+       "#a86b00"
+      ],
+      [
+       "14",
+       "Kyoritsu Maintenance",
+       "hotels",
+       "N2 is best",
+       "#a86b00"
+      ],
+      [
+       "15",
+       "Nippon Koshuha Steel",
+       "many jobs",
+       "About N1",
+       "#c9372e"
+      ],
+      [
+       "16",
+       "Roki Techno",
+       "filters",
+       "About N1",
+       "#c9372e"
+      ],
+      [
+       "17",
+       "NDP",
+       "phone shop",
+       "N1",
+       "#c9372e"
+      ]
+     ],
+     "foot": "Number = our order by Japanese level, not a ranking<br>Toyama Prefecture's list, September 2026"
+    },
+    "lines": [
+     {
+      "voice": "And these eight, up to N one.",
+      "title": [
+       "*Save* this list"
+      ],
+      "easy": "ひつような にほんごの レベル"
+     }
+    ],
+    "hold": 2.2
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.0,
+      36.72,
+      13,
+      40,
+      -10
+     ],
+     [
+      137.05,
+      36.72,
+      11.5,
+      36,
+      0
+     ]
+    ],
+    "labels": [
+     {
+      "at": [
+       137.2156,
+       36.7075,
+       1500
+      ],
+      "text": "Young Job Toyama",
+      "sub": "free job help for students · むりょう",
+      "kind": "yl",
+      "line": 1,
+      "dy": -60
+     }
+    ],
+    "lines": [
+     {
+      "voice": "The other fifteen want foreign students too.",
+      "title": [
+       "The other *15*",
+       "want students too"
+      ],
+      "easy": "のこりの 15しゃも りゅうがくせいを さがして います"
+     },
+     {
+      "voice": "Need help? Ask Young Job [Toyama](/toʊjˈɑːmə/). It's free.",
+      "title": [
+       "Need help?",
+       "*It's free*"
+      ],
+      "easy": "そうだんは むりょうです"
+     },
+     {
+      "voice": "Check your visa first. The job must match it.",
+      "title": [
+       "Your visa must",
+       "*match the job*"
+      ],
+      "easy": "ざいりゅうしかくに あう しごとか たしかめて ください"
+     }
+    ],
+    "hold": 1
+   }
+  ]
+ },
+ "sources": [
+  "https://www.pref.toyama.jp/documents/57078/2026toyamakenryuugakuseisekkyokusaiyoukigyou.pdf (Toyama Prefecture: companies that want to hire foreign students, September 2026; 32 companies, hired before = 17)",
+  "https://www.youngjob-tym.jp/international-student (Young Job Toyama, page for foreign students)",
+  "https://www.youngjob-tym.jp/counseling (the help is free)"
+ ],
+ "caption": {
+  "ig": "🤝🏔️ Which companies in Toyama have already hired foreign students?\n\nToyama Prefecture has a list of 32 companies that want to hire foreign students. 17 of them say they did it before. 👉 All 32 companies with jobs and Japanese level, in 5 languages: link in bio, or type liveworktoyama.com/list\n\nThe Japanese they ask for:\n\n1. AWS Co., Ltd. (IT engineer): Daily talk\n2. Netz Toyota Toyama (mechanic): Daily talk\n3. Nissan Toyama (mechanic): N3\n4. Shikinokai (care): N3+\n5. Joytel (phone shop): N3+\n6. Sugino Machine (many jobs): N2+\n7. Tsune Seiki (machines): N2+\n8. Kuroda Chemical (plastics): N2+\n9. Ohtaka Kensetsu (construction): N2+\n10. Newlong Industrial (tech sales): N2+\n11. Choju Medical (care): About N2\n12. Nihonkai Kankyo Service (lab tests): About N2\n13. Joyfull (restaurants): About N2\n14. Kyoritsu Maintenance (hotels): N2 is best\n15. Nippon Koshuha Steel (many jobs): About N1\n16. Roki Techno (filters): About N1\n17. NDP (phone shop): N1\n\n⚠️ Please read:\n1. The numbers are our order by Japanese level, not a ranking.\n2. AWS is a company in Toyama City, not Amazon.\n3. Netz Toyota: you need a level 2 car mechanic license.\n4. The list is from September 2026. Jobs can close, so check with the company.\n5. Your visa must match the job. Ask Immigration or an administrative scrivener.\n\n🌏 The other 15 companies on the list want foreign students too.\n🆓 Young Job Toyama helps students find work for free.\n\n🇻🇳 17 công ty ở Toyama đã từng tuyển du học sinh.\n🇮🇩 17 perusahaan di Toyama pernah merekrut mahasiswa asing.\n🇯🇵 とやまで りゅうがくせいを やとった ことが ある かいしゃ 17しゃです。\n\n🔖 Save this 📤 Send it to a student ➕ Follow @liveworktoyama\n\nℹ️ Not an advertisement. We do not introduce jobs: apply to each company yourself.\n🔊 AI voices · AIの こえ。Toy models are our own drawings.\n🗺️ GSI Japan (Landsat 8), Terrain Tiles · List: Toyama Prefecture\n\n#Toyama #WorkInJapan #富山 #留学生 #就職",
+  "fb": "🤝 Which companies in Toyama have already hired foreign students? 17 of the 32 companies on Toyama Prefecture's list (Sept 2026). All 32 companies: https://liveworktoyama.com/list/\n\nJapanese needed:\n\n1. AWS Co., Ltd. (IT engineer): Daily talk\n2. Netz Toyota Toyama (mechanic): Daily talk\n3. Nissan Toyama (mechanic): N3\n4. Shikinokai (care): N3+\n5. Joytel (phone shop): N3+\n6. Sugino Machine (many jobs): N2+\n7. Tsune Seiki (machines): N2+\n8. Kuroda Chemical (plastics): N2+\n9. Ohtaka Kensetsu (construction): N2+\n10. Newlong Industrial (tech sales): N2+\n11. Choju Medical (care): About N2\n12. Nihonkai Kankyo Service (lab tests): About N2\n13. Joyfull (restaurants): About N2\n14. Kyoritsu Maintenance (hotels): N2 is best\n15. Nippon Koshuha Steel (many jobs): About N1\n16. Roki Techno (filters): About N1\n17. NDP (phone shop): N1\n\nNot a ranking. Jobs can close: check with the company. Your visa must match the job.\nNot an advertisement. AI voices · AIの こえ。 Maps: GSI Japan (Landsat 8), Terrain Tiles"
+ }
+}
