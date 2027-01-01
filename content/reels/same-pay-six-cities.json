@@ -1,0 +1,421 @@
+{
+ "draft": true,
+ "id": "same-pay-six-cities",
+ "guide": "pay-in-toyama",
+ "emoji": "💴",
+ "hook": [
+  "Same pay: ¥250,000 a month.",
+  "In which city do you keep the most?"
+ ],
+ "hook_easy": "おなじ きゅうりょう。どの まちが いちばん のこる？",
+ "points": [
+  {
+   "en": "Left each month: Sapporo ¥68,000, Fukuoka ¥66,000, Nagoya ¥64,000, Osaka ¥55,000, Toyama ¥52,000 (with a car), Tokyo ¥27,000.",
+   "easy": "いちばん のこるのは さっぽろです。"
+  },
+  {
+   "en": "In Toyama without a car, going to work by train: ¥73,000.",
+   "easy": "とやまで くるまが なければ 73,000えん。"
+  },
+  {
+   "en": "Example with average prices. Your own numbers can be very different.",
+   "easy": "へいきんの ねだんの れいです。"
+  }
+ ],
+ "cta": "Pay in Toyama by job, in 5 languages",
+ "cta_lines": [
+  "Which city",
+  "is *yours*?"
+ ],
+ "cover_ms": 1500,
+ "sources": [
+  "https://www.e-stat.go.jp/dbview?sid=0003421913 (rent 3001, train pass 7699, parking 7342, gas 7301; November 2026)",
+  "https://www.e-stat.go.jp/dbview?sid=0003449369 (new kei car 7101 ¥1,841,167; voluntary insurance 7510 ¥88,879 a year; compulsory insurance 7378 ¥18,660 for 24 months; November 2026)",
+  "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379212&fileKind=0 (2024 family survey, table 1-1: working people who live alone, all Japan, food 45,402 + utilities 11,041 + phone 7,553 + clothes 5,651 + health 7,639 + household goods 5,762)",
+  "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040506879&fileKind=0 (price index by city 2025, all items except rent)",
+  "https://www.city.sapporo.jp/st/josyaken/teiki/teikiryoukin.html (the Sapporo pass in the survey is the 3-month one: 34,710)",
+  "https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html",
+  "https://saiteichingin.mhlw.go.jp/table/page_list_nationallist.html"
+ ],
+ "cities": {
+  "pay": 250000,
+  "home": 5,
+  "narrator": "af_heart",
+  "friend": "am_puck",
+  "speed": 1.12,
+  "expect": [
+   "Sapporo 68229",
+   "Tokyo 26731",
+   "Nagoya 64314",
+   "Osaka 55431",
+   "Fukuoka 66107",
+   "Toyama 51802"
+  ],
+  "credit": "Example: one person under 40, 25 m² room. Statistics Bureau: rent, train pass, car prices (Nov 2026), living costs (2024), price index (2025). Car: new kei car over 10 years. Tax: our calculator.",
+  "sides": [
+   {
+    "name": "Sapporo",
+    "ja": "さっぽろ",
+    "pref": "hokkaido",
+    "at": [
+     141.35,
+     43.06
+    ],
+    "pin": [
+     890,
+     665
+    ],
+    "art": "clock"
+   },
+   {
+    "name": "Tokyo",
+    "ja": "とうきょう",
+    "pref": "tokyo",
+    "at": [
+     139.7,
+     35.69
+    ],
+    "pin": [
+     860,
+     870
+    ],
+    "art": "tower"
+   },
+   {
+    "name": "Nagoya",
+    "ja": "なごや",
+    "pref": "aichi",
+    "at": [
+     136.9,
+     35.17
+    ],
+    "pin": [
+     745,
+     1035
+    ],
+    "art": "castle"
+   },
+   {
+    "name": "Osaka",
+    "ja": "おおさか",
+    "pref": "osaka",
+    "at": [
+     135.5,
+     34.68
+    ],
+    "pin": [
+     545,
+     1040
+    ],
+    "art": "tako"
+   },
+   {
+    "name": "Fukuoka",
+    "ja": "ふくおか",
+    "pref": "fukuoka",
+    "at": [
+     130.4,
+     33.59
+    ],
+    "pin": [
+     175,
+     985
+    ],
+    "art": "ramen"
+   },
+   {
+    "name": "Toyama",
+    "ja": "とやま",
+    "pref": "toyama",
+    "at": [
+     137.21,
+     36.7
+    ],
+    "pin": [
+     385,
+     800
+    ],
+    "art": "mount"
+   }
+  ],
+  "shots": [
+   {
+    "type": "map",
+    "title": [
+     "Same pay: *¥250,000*",
+     "Who keeps the most?"
+    ],
+    "easy": "おなじ きゅうりょう。どの まちが いちばん のこる？",
+    "lines": [
+     {
+      "v": "The same pay. Two hundred and fifty thousand yen a month.",
+      "s": "Same pay: ¥250,000 a month",
+      "e": "1かげつ 25まんえん"
+     },
+     {
+      "v": "Six cities in Japan. Who has the most money left?",
+      "s": "6 cities in Japan.|Who has the most left?",
+      "e": "にほんの 6つの まち|だれが いちばん のこる？"
+     }
+    ]
+   },
+   {
+    "type": "cut",
+    "cuts": "tax",
+    "crown": false,
+    "title": [
+     "1. *Tax* and insurance"
+    ],
+    "easy": "ぜいきんと ほけん",
+    "lines": [
+     {
+      "v": "First, tax and insurance.",
+      "s": "First, tax and insurance.",
+      "e": "まず、ぜいきんと ほけん"
+     },
+     {
+      "v": "About fifty-two thousand yen. Almost the same everywhere.",
+      "s": "About ¥52,000.|Almost the same everywhere.",
+      "e": "やく 52,000えん|どこでも ほとんど おなじ"
+     }
+    ]
+   },
+   {
+    "type": "cut",
+    "cuts": [
+     "4229*25/3.3",
+     "10098*25/3.3",
+     "5203*25/3.3",
+     "6377*25/3.3",
+     "4994*25/3.3",
+     "3888*25/3.3"
+    ],
+    "fall": 2,
+    "red": 0,
+    "title": [
+     "2. *Rent*"
+    ],
+    "easy": "やちん（おなじ 25㎡の へや）",
+    "lines": [
+     {
+      "v": "Then, rent, for a room of the same size.",
+      "s": "Then, rent, for the same size room.",
+      "e": "つぎは やちん。おなじ ひろさの へや"
+     },
+     {
+      "v": "Tokyo, seventy-seven thousand yen. Toyama, twenty-nine thousand.",
+      "s": "Tokyo: ¥77,000.|Toyama: ¥29,000.",
+      "e": "とうきょう 77,000えん|とやま 29,000えん"
+     },
+     {
+      "v": "And now, [Toyama](/toʊjˈɑːmə/) is number one!",
+      "s": "And now, Toyama is number 1!",
+      "e": "いま、とやまが 1ばん！"
+     }
+    ]
+   },
+   {
+    "type": "cut",
+    "cuts": [
+     "34710/3",
+     "54268/6",
+     "70580/6",
+     "63130/6",
+     "63990/6",
+     "5833+1841167/120+88879/12+18660/24+6600/24+10800/12+11*2*20/20*169"
+    ],
+    "fall": 2,
+    "red": 0,
+    "drop": {
+     "side": 5,
+     "text": "1st → 5th"
+    },
+    "title": [
+     "3. *Going to work*"
+    ],
+    "easy": "しごとに いく：とやまは くるま、ほかは でんしゃ",
+    "lines": [
+     {
+      "v": "But in Toyama, many people need a car.",
+      "s": "But in Toyama, many people need a car.",
+      "e": "でも とやまは くるまが いる ひとが おおい"
+     },
+     {
+      "v": "About thirty-four thousand yen a month. In the other cities, a train pass is about ten thousand.",
+      "s": "Car: about ¥34,000 a month.|Train pass: about ¥10,000.",
+      "e": "くるま：1かげつ やく 34,000えん|でんしゃの ていき：やく 1まんえん"
+     },
+     {
+      "v": "And Toyama drops from first, to fifth!",
+      "s": "Toyama drops from 1st to 5th!",
+      "e": "とやまは 1ばんから 5ばんに！"
+     }
+    ]
+   },
+   {
+    "type": "cut",
+    "cuts": [
+     "(45402+11041+7553+5651+7639+5762)*1.027",
+     "(45402+11041+7553+5651+7639+5762)*1.027",
+     "(45402+11041+7553+5651+7639+5762)*0.987",
+     "(45402+11041+7553+5651+7639+5762)*1",
+     "(45402+11041+7553+5651+7639+5762)*0.995",
+     "(45402+11041+7553+5651+7639+5762)*0.992"
+    ],
+    "fall": 1,
+    "title": [
+     "4. *Food* and basics"
+    ],
+    "easy": "たべもの、でんき・ガス、スマホ、ふく など",
+    "lines": [
+     {
+      "v": "Last, food, electricity, phone and clothes.",
+      "s": "Last: food, electricity, phone, clothes.",
+      "e": "さいごに たべもの、でんき、スマホ、ふく"
+     },
+     {
+      "v": "About eighty-three thousand yen, in every city.",
+      "s": "About ¥83,000 in every city.",
+      "e": "どの まちも やく 83,000えん"
+     }
+    ]
+   },
+   {
+    "type": "rank",
+    "title": [
+     "What is *left*?"
+    ],
+    "easy": "1かげつに のこる おかね",
+    "expect": "Sapporo 68229",
+    "lines": [
+     {
+      "v": "So, who has the most left?",
+      "s": "So, who has the most left?",
+      "e": "だれが いちばん のこった？"
+     },
+     {
+      "v": "Sapporo! Sixty-eight thousand yen, every month.",
+      "s": "Sapporo! ¥68,000 every month.",
+      "e": "さっぽろ！ まいつき 68,000えん"
+     },
+     {
+      "v": "Tokyo? Only twenty-seven thousand.",
+      "s": "Tokyo? Only ¥27,000.",
+      "e": "とうきょうは 27,000えんだけ"
+     }
+    ]
+   },
+   {
+    "type": "rank",
+    "title": [
+     "Toyama *by train*?"
+    ],
+    "easy": "とやまで、くるまなし。えきの ちかくに すむ",
+    "change": {
+     "side": 5,
+     "cut": 2,
+     "fact": "77690/6",
+     "tag": "No car"
+    },
+    "grow": 1,
+    "expect": "Toyama 73107",
+    "lines": [
+     {
+      "v": "Wait! What if I live near a station, and go to work by train?",
+      "s": "Wait! What if I live near a station|and go to work by train?",
+      "e": "まって！ えきの ちかくに すんで|でんしゃで しごとに いったら？",
+      "who": "b"
+     },
+     {
+      "v": "Then, seventy-three thousand yen. Toyama is number one!",
+      "s": "Then ¥73,000. Toyama is number 1!",
+      "e": "73,000えん。とやまが 1ばん！"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "title": [
+     "But *remember*"
+    ],
+    "easy": "でも、おぼえて おいて",
+    "items": [
+     {
+      "en": "Minimum wage is higher in Tokyo: ¥1,280. Toyama: ¥1,119.",
+      "easy": "さいていちんぎんは とうきょうの ほうが たかい"
+     },
+     {
+      "en": "Winter heating can cost more in Sapporo and Toyama.",
+      "easy": "さっぽろと とやまは だんぼうに おかねが かかる"
+     },
+     {
+      "en": "Ask your company: do you pay for my way to work?",
+      "easy": "かいしゃに きく：つうきんの おかねは でますか"
+     }
+    ],
+    "lines": [
+     {
+      "v": "But remember.",
+      "s": "But remember:",
+      "e": ""
+     },
+     {
+      "v": "The minimum wage is higher in Tokyo.",
+      "s": "Minimum wage is higher in Tokyo.",
+      "e": ""
+     },
+     {
+      "v": "Winter heating can cost more in Sapporo and Toyama.",
+      "s": "Winter heating can cost more.",
+      "e": ""
+     },
+     {
+      "v": "And ask your company if it pays for your way to work.",
+      "s": "Ask: does your company pay for it?",
+      "e": ""
+     }
+    ]
+   },
+   {
+    "type": "table",
+    "title": [
+     "*Save* this table"
+    ],
+    "easy": "1かげつ（きゅうりょう 250,000えん、ひとり）",
+    "cols": [
+     [
+      "Rent",
+      1
+     ],
+     [
+      "To work",
+      2
+     ],
+     [
+      "Left",
+      "left"
+     ]
+    ],
+    "extra": {
+     "name": "Toyama, no car",
+     "side": 5,
+     "cut": 2,
+     "fact": "77690/6"
+    },
+    "hold": 1.6,
+    "lines": [
+     {
+      "v": "Save this table, and send it to a friend who wants to move.",
+      "s": "Save it. Send it to a friend.",
+      "e": "ほぞんして、ともだちに おくって"
+     }
+    ]
+   }
+  ],
+  "end_voice": "Which city is yours? Tell us in the comments."
+ },
+ "caption": {
+  "ig": "💴🗾 Same pay: ¥250,000 a month. In which city do you keep the most?\n\nLeft each month, after tax, rent, going to work and basics (about):\n🥇 Sapporo ¥68,000\n🥈 Fukuoka ¥66,000\n🥉 Nagoya ¥64,000\n4️⃣ Osaka ¥55,000\n5️⃣ Toyama ¥52,000 (with a car)\n6️⃣ Tokyo ¥27,000\n\n🚃 Toyama without a car, living near a station: ¥73,000. That would be number 1!\n\n⚠️ This is an example, not a promise:\n1. One person under 40, a 25 m² room, average rent (old rooms too). New rooms cost more.\n2. The car: a new kei car used for 10 years, insurance, tax, parking and gas. Inspection, repairs and winter tires are NOT included.\n3. Winter heating can cost more in Sapporo and Toyama. Fun, trips and money for family are not included.\n4. Pay is not the same everywhere. Minimum wage: Tokyo ¥1,280, Toyama ¥1,119.\n5. Many companies pay for your way to work. Ask!\n\n💬 Where do you live? How much is left each month? 👇\n\n🇻🇳 Cùng lương 250.000 yên: Sapporo còn 68.000 yên, Toyama 52.000 yên (có ô tô), Tokyo 27.000 yên.\n🇮🇩 Gaji sama 250.000 yen: sisa di Sapporo 68.000 yen, Toyama 52.000 yen (dengan mobil), Tokyo 27.000 yen.\n🇯🇵 おなじ きゅうりょうでも、のこる おかねは まちで ちがいます。\n\n🔖 Save this 📤 Send it to a friend ➕ Follow @liveworktoyama\n\n📘 Pay in Toyama by job (5 languages): link in bio → liveworktoyama.com\n📊 Statistics Bureau of Japan: rent, train passes (11 km), car prices (Nov 2026), living costs (2024), prices by city (2025). Tax and insurance: our take-home pay calculator.\n🎞️ Animation made by us. AI voices. AIの こえです。\nPrivate information site, not a public office.\n\n#toyama #富山 #sapporo #tokyo #osaka #nagoya #fukuoka #lifeinjapan #workinjapan #liveworktoyama",
+  "fb": "💴🗾 Same pay: ¥250,000 a month. In which city do you keep the most?\n\nAfter tax, rent, going to work and basics (about):\n🥇 Sapporo ¥68,000\n🥈 Fukuoka ¥66,000\n🥉 Nagoya ¥64,000\n4️⃣ Osaka ¥55,000\n5️⃣ Toyama ¥52,000 (with a car)\n6️⃣ Tokyo ¥27,000\n\n🚃 Toyama without a car, near a station: ¥73,000. Number 1!\n\n⚠️ An example with average prices: one person, 25 m² room. Car inspection, repairs, winter heating and fun are not included. Pay is often different from city to city.\n\n💬 Where do you live? How much is left each month?\n\n📘 Pay in Toyama by job (5 languages): https://liveworktoyama.com/en/guides/pay-in-toyama/\n📊 Statistics Bureau of Japan (2024–2026), our pay calculator\n🎞️ Our animation, AI voices. Private information site, not a public office."
+ }
+}
