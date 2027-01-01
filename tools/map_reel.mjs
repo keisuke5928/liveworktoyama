@@ -10,6 +10,9 @@
 //     bars    [{at:[lon, lat], v, max (the value of the tallest bar), text, sub, line, color, dx, dy}] a bar that grows on the near map, with its label
 //     panel   {line, people: 3.84, text} ten people, so many coloured;  {line, chart:[{k, v, text, hi, line}], text} flat bars (v can be negative)
 //     fx "movers" = arrows that come into the prefecture;  map.facts = ["19571-19907=-336", ..] sums that are checked before the video is made
+//     stage   {at:[lon, lat], kind:"bridge|zip|machine|crane|robot|flask|brass|bank|chip|patch", color:"#.."} a toy table lands there, drawn in tools/stage_models.js
+//     card    {rank, name, sub, place, does, v, note} the card under it: the amount counts up, the bar is compared with map.average {v, text} (see first-pay-top10-toyama.json)
+//     table   {head, rows:[[rank, name, place, amount]], foot} the whole list, to save
 //   map.quakes: true = earthquakes (content/quakes.json, real epicentres and faults). fx "quakes" = the dots appear, "quakes-all" = all there, "plates" = the ocean floor
 //     pushes (wide), "faults" (near); shot.felt = [[lon, lat, v, tallest v, colour, line]] columns (wide); shot.shake = [lon, lat, size, colour] rings (see why-few-earthquakes.json)
 //   map.world: "tateyama" = another world instead of the maps: the Tateyama mountains cut open (tools/tate_scene.js says what a shot's "x" and "fx" can do;
@@ -71,8 +74,8 @@ export function composeMap(cfg, root) {
     const d = r3(x - t + (s.hold || 0.12));
     s.lines.forEach((l, i) => {
       const a = i ? st[i] - 0.06 : t, b = i + 1 < st.length ? st[i + 1] - 0.06 : t + d;
-      clip(`s${k}l${i}`, a, b - a, head(`s${k}h${i}`, l));
-      if (k || i) pop(`#s${k}h${i}`, a + 0.02);
+      clip(`s${k}l${i}`, a, b - a, head(`s${k}h${i}`, l).replace('class="hd"', s.stage ? 'class="hd st"' : 'class="hd"'));
+      if (!s.stage && (k || i)) pop(`#s${k}h${i}`, a + 0.02);
     });
     (s.labels || []).forEach((l, i) => {
       const a = (l.line ? st[l.line] - 0.02 : t) + (l.after || 0), z = l.until ? st[l.until] : t + d, id = `m${k}x${i}`;
@@ -86,11 +89,20 @@ export function composeMap(cfg, root) {
       if (p.people) for (let i = 0; i < Math.ceil(p.people); i++) { js += `tl.fromTo("#${id}e${i}",{opacity:0},{opacity:1,duration:.18},${r3(a + 0.5 + i * 0.16)});`; sfx.push(['pop', a + 0.5 + i * 0.16, 0.35]); }
       else p.chart.forEach((c, i) => { const q = c.line ? st[c.line] : a + 0.25 + i * 0.16; js += `tl.fromTo("#${id}c${i}",{opacity:0},{opacity:1,duration:.15},${r3(q)}).fromTo("#${id}b${i}",{scaleY:0},{scaleY:1,duration:.5,ease:"power3.out"},${r3(q)});`; sfx.push(['pop', q, 0.35]); });
     }
+    if (s.card) {
+      const c = s.card, avg = v.average, id = `s${k}cd`, top = Math.max(...v.shots.map((o) => o.card?.v || 0)) * 1.04, pc = (n) => r3(n / top * 100);
+      clip(`${id}c`, t, d, `<div class="card" id="${id}" style="--c:${s.stage.color}"><div class="cn"><b>${c.rank}</b><p><span style="font-size:${Math.min(58, Math.floor(1310 / c.name.length))}px">${esc(c.name)}</span><i>${esc(c.sub)}</i></p></div><p class="cw">${esc(c.place)} · ${esc(c.does)}</p><div class="ca"><b id="s${k}amt">¥${c.v.toLocaleString('en-US')}</b><u>${rich(c.note)}</u></div><div class="cb2"><em id="s${k}fill" style="width:${pc(c.v)}%"></em><s style="left:${pc(avg.v)}%"></s></div><p class="cg" style="left:${pc(avg.v)}%">${esc(avg.text)}</p></div>`);
+      if (k) { js += `tl.fromTo("#${id}",{y:60,opacity:0},{y:0,opacity:1,duration:.3,ease:"power3.out"},${r3(t + 0.42)});`; sfx.push(['pop', t + 0.55, 0.5]); }
+    }
+    if (s.table) {
+      const id = `s${k}tb`, q = s.table; clip(`${id}c`, t, d, `<div class="tb" id="${id}"><p class="th">${rich(q.head)}</p>${q.rows.map((r, i) => `<div class="tr" id="${id}${i}"><b style="background:${r[4] || '#d5dde6'}">${esc(r[0])}</b><span>${esc(r[1])}<i>${esc(r[2])}</i></span><u>${esc(r[3])}</u></div>`).join('')}<p class="tf">${q.foot.split("<br>").map(rich).join("<br>")}</p></div>`);
+      pop(`#${id}`, t + 0.05, 30); q.rows.forEach((r, i) => { js += `tl.fromTo("#${id}${i}",{opacity:0,x:-30},{opacity:1,x:0,duration:.2},${r3(t + 0.2 + i * 0.07)});`; });
+    }
     if (k) {
       sfx.push(['whoosh', t, 0.45]);
       if (!film && v.shots[k - 1].map !== s.map) js += `tl.fromTo("#fl",{opacity:0},{opacity:1,duration:.16,ease:"power1.in"},${r3(t - 0.16)}).to("#fl",{opacity:0,duration:.34,ease:"power1.out"},${t});`;
     }
-    shots.push({ t, d, scene: s.scene, map: s.map, x: s.x, cam: s.cam, fx: s.fx || [], snow: s.snow || [0, 0], st, towns: s.towns, light: s.light, felt: s.felt, shake: s.shake, dark: s.panel ? 1 : 0, bars: (s.bars || []).map((b) => ({ at: b.at, h: b.h, line: b.line || 0, color: COL[b.color || 'o'] })) });
+    shots.push({ t, d, scene: s.scene, map: s.map, x: s.x, cam: s.cam, fx: s.fx || [], snow: s.snow || [0, 0], st, towns: s.towns, stage: s.stage, card: s.card && { v: s.card.v }, from: s.from, light: s.light, felt: s.felt, shake: s.shake, dark: s.panel || s.table ? 1 : 0, bars: (s.bars || []).map((b) => ({ at: b.at, h: b.h, line: b.line || 0, color: COL[b.color || 'o'] })) });
     if ((s.fx || []).includes('towers')) for (let i = 0; i < 12; i++) clicks.push([st.at(-1) + i * 0.1, 0.2]);
     t = r3(t + d);
   });
@@ -117,6 +129,10 @@ export function composeMap(cfg, root) {
 .pn{position:absolute;left:72px;width:932px;top:600px;text-align:center}.pp{display:flex;justify-content:center;gap:10px}.pp span{position:relative;width:82px;height:137px}.pp svg{width:82px;height:137px;display:block;fill:#fff;stroke:#0b2447;stroke-width:6;paint-order:stroke}.pp em{position:absolute;left:0;top:0;height:137px;overflow:hidden}.pp em svg{fill:#ff8a4c}
 .pt{font-size:54px;line-height:1.15;margin-top:26px;${edge(13)}}.ch{display:flex;justify-content:center;align-items:flex-end;gap:26px;height:470px}.cb{width:150px;display:flex;flex-direction:column;align-items:center}.cb b{font-size:50px;line-height:1.1;${edge(12)}}.cb i{display:block;width:104px;border:5px solid #0b2447;border-radius:12px 12px 0 0;transform-origin:50% 100%}.cb u{text-decoration:none;font-size:36px;line-height:1.1;margin-top:8px;white-space:nowrap;${edge(10)}}
 .ch.ng{gap:110px;align-items:flex-start;height:520px;position:relative}.ch.ng::after{content:'';position:absolute;left:60px;right:60px;top:266px;height:6px;background:#fff;border-radius:3px}.ng .cb{width:300px}.ng .cb b{font-size:92px}.ng .cb i{width:190px}.ng .cb u{font-size:44px;height:53px;margin:0;line-height:53px}.cb i.dn{border-radius:0 0 12px 12px;transform-origin:50% 0}
+.hd.st .tt{font-size:74px!important}.hd.st .ez{font-size:36px;margin-top:6px}.card{position:absolute;left:72px;width:932px;top:880px;height:366px;background:#fffdf7;color:#0b2447;border:6px solid #0b2447;border-radius:34px;padding:20px 30px}.cn{display:flex;align-items:center;gap:22px;height:104px}.cn>b{flex:none;width:104px;height:104px;border-radius:50%;background:var(--c);color:#fff;font-size:66px;line-height:104px;text-align:center}.cn span{display:block;line-height:1.05;white-space:nowrap}.cn i{font-family:Zen;font-style:normal;font-size:32px;line-height:1.2;display:block}
+.cw{font-size:36px;line-height:1.1;margin-top:10px;white-space:nowrap}.ca{display:flex;align-items:baseline;gap:20px;white-space:nowrap;margin-top:2px}.ca>b{font-size:92px;line-height:1.02;letter-spacing:-.02em;min-width:410px}.ca u{text-decoration:none;font-size:32px;line-height:1.12;white-space:normal}.card .y{color:#b3261e}
+.cb2{position:relative;height:26px;border-radius:13px;background:#e3e8ee;margin-top:6px}.cb2 em{position:absolute;left:0;top:0;height:26px;border-radius:13px;background:var(--c);transform-origin:0 50%}.cb2 s{position:absolute;top:-6px;width:6px;height:38px;margin-left:-3px;background:#0b2447}.cg{position:relative;width:max-content;transform:translateX(-96%);font-size:27px;line-height:1;margin-top:9px}
+.tb{position:absolute;left:72px;width:932px;top:470px;background:#fffdf7;color:#0b2447;border:6px solid #0b2447;border-radius:34px;padding:16px 26px 14px}.th{font-size:36px;line-height:1.1;text-align:center;margin-bottom:6px}.tr{display:flex;align-items:center;gap:16px;height:58px;border-top:2px solid #e3e8ee;white-space:nowrap}.tr b{flex:none;width:46px;height:46px;line-height:46px;border-radius:50%;color:#fff;text-align:center;font-size:28px}.tr span{flex:1;font-size:36px}.tr i{font-style:normal;font-size:26px;margin-left:12px;color:#44546a}.tr u{text-decoration:none;font-size:42px}.tf{font-size:27px;line-height:1.2;text-align:center;border-top:2px solid #e3e8ee;padding-top:8px}.tb .y{color:#b3261e}
 .ecard{position:absolute;left:90px;width:900px;top:800px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:20px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}
 .aiv{font-size:30px;margin-top:16px;${edge(9)}}.cr{font-size:28px;line-height:1.35;margin-top:8px}`;
   const LEAD = { pop: 0.11, whoosh: 0.065, chime: 0.41 };
@@ -145,12 +161,12 @@ tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);<
   fs.writeFileSync(path.join(vdir, 'grid.js'), `window.LWT_MAP=${JSON.stringify(info)};`);
   const html = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>reel</title><script src="assets/gsap.min.js"></script><style>${css}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="${t}">
-${[...pics, ...(town ? ['around'] : [])].map((k) => `<img class="tx" id="tx-${k}" src="assets/${k}.jpg" alt="">`).join('')}<div class="sky"${own ? ' style="background:linear-gradient(180deg,#16264f 0%,#3c4a80 20%,#a97893 36%,#f0bd94 50%,#f0bd94 100%)"' : ''}></div><canvas id="gl" width="1080" height="1920" aria-hidden="true"></canvas><div id="shade"></div><div id="fl"></div><div id="bar"></div><img id="logo" src="assets/wordmark-dark.png" alt="">
+${[...pics, ...(town ? ['around'] : [])].map((k) => `<img class="tx" id="tx-${k}" src="assets/${k}.jpg" alt="">`).join('')}<div class="sky"${own ? ' style="background:linear-gradient(180deg,#16264f 0%,#3c4a80 20%,#a97893 36%,#f0bd94 50%,#f0bd94 100%)"' : ''}></div><canvas id="gl" width="1080" height="1920" aria-hidden="true"></canvas><div id="shade"${v.shots.some((x) => x.stage) ? ' style="background:linear-gradient(180deg,rgba(6,28,60,.6) 0%,rgba(6,28,60,.42) 17%,rgba(6,28,60,0) 27%)"' : ''}></div><div id="fl"></div><div id="bar"></div><img id="logo" src="assets/wordmark-dark.png" alt="">
 ${body}<audio id="au" src="assets/music.wav" data-start="0" data-duration="${t}" data-track-index="190" data-volume="0.3"></audio>${sounds}</div>
 <script>window.LWT_DATA=${JSON.stringify({ shots, marks, dur: t })};window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});
 tl.fromTo("#bar",{scaleX:0},{scaleX:1,duration:${r3(t - 0.02)},ease:"none"},0);
 ${js}
-tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);</script><script src="assets/three.min.js"></script><script src="assets/grid.js"></script><script src="assets/scene.js"></script></body></html>`;
+tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);</script><script src="assets/three.min.js"></script><script src="assets/grid.js"></script>${v.shots.some((x) => x.stage) ? '<script src="assets/stage.js"></script>' : ''}<script src="assets/scene.js"></script></body></html>`;
   return { html, body, dur: t, clicks, scene: path.join(root, own ? 'tools/tate_scene.js' : 'tools/map_scene.js'),
-    files: [...voices.map(([n]) => [path.join(vdir, `${n}.wav`), `vo${n}.wav`]), [path.join(vdir, 'grid.js'), 'grid.js'], ...pics.map((k) => [path.join(data, `${k}.jpg`), `${k}.jpg`]), ...(town ? [[path.join(pdir, 'around.jpg'), 'around.jpg']] : [])] };
+    files: [...voices.map(([n]) => [path.join(vdir, `${n}.wav`), `vo${n}.wav`]), [path.join(vdir, 'grid.js'), 'grid.js'], ...pics.map((k) => [path.join(data, `${k}.jpg`), `${k}.jpg`]), ...(town ? [[path.join(pdir, 'around.jpg'), 'around.jpg']] : []), ...(v.shots.some((x) => x.stage) ? [[path.join(root, 'tools/stage_models.js'), 'stage.js']] : [])] };
 }
