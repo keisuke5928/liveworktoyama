@@ -1732,5 +1732,32 @@
    "engaged_jp": 18,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2027-01-02-1",
+  "date": "2027-01-02",
+  "kind": "social",
+  "title": "動画からサイトへ：32社の一覧と短い住所（/list /pay /calc）",
+  "why": "Instagram は1本で1,000回以上見られるのに、サイトへは週6回。続きをサイトに置き、住所を動画に出す",
+  "pages": [
+   "/en/students/",
+   "/ja/students/",
+   "/en/videos/"
+  ],
+  "metric": "views",
+  "undo": "tools/hirelist.py の section と SHORT を外す",
+  "check_from": "2027-01-18",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 59,
+   "apply": 11,
+   "cta": 16,
+   "site_clicks": 2,
+   "site_impressions": 151,
+   "engaged_jp": 18,
+   "views_jp": 1
+  }
  }
 ]

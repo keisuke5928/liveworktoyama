@@ -3288,7 +3288,8 @@ def build_students(lang):
         cards.append(f'<div class="card"><h2>{esc(c["h"])}</h2>{p}{lst}{note}{link}</div>')
         faq.append({"@type": "Question", "name": c["h"], "acceptedAnswer": {"@type": "Answer", "text": " ".join(
             [plain(c.get("text", ""))] + [plain(x) for x in c.get("items", [])] + [c.get("note", "")]).strip()}})
-    body = band(f'<h1>{esc(t(lang, "students_h1"))}</h1>\n<p class="lead">{esc(t(lang, "students_lead"))}</p>')
+    body = band(f'<h1>{esc(t(lang, "students_h1"))}</h1>\n<p class="lead">{esc(t(lang, "students_lead"))}</p>'
+                f'<div class="btns"><a class="btn" href="#companies">{esc(hirelist.TEXT[lang]["h"])} ↓</a></div>')
     body += "\n" + band("\n".join(cards), top0=True).replace('class="wrap"', 'class="wrap grid"', 1)
     body += "\n" + band(hirelist.section(globals(), lang), narrow=True)
     x = hirelist.TEXT[lang]
