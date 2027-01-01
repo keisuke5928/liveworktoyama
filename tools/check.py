@@ -764,6 +764,16 @@ if reels_dir.exists():
                     problems.append(f"reels/{f.name}: missing '{key}'")
             if not cfg["map"].get("credit"):
                 problems.append(f"reels/{f.name}: map.credit (the sources of the maps) is missing")
+            ranked = [s["card"] for s in cfg["map"].get("shots") or [] if s.get("card")]  # companies with their pay: right order, same list, not an advertisement
+            if ranked:
+                up = sorted(ranked, key=lambda c: c["rank"])
+                if [c["v"] for c in up] != sorted((c["v"] for c in up), reverse=True):
+                    problems.append(f"reels/{f.name}: the ranks do not match the amounts")
+                rows = next((s["table"]["rows"] for s in cfg["map"]["shots"] if s.get("table")), [])
+                if [(r[0], r[1], r[3]) for r in rows] != [(str(c["rank"]), c["name"], f"¥{c['v']:,}") for c in up]:
+                    problems.append(f"reels/{f.name}: the table is not the same as the cards")
+                if "Not an advertisement" not in cfg["map"]["credit"]:
+                    problems.append(f"reels/{f.name}: the credit must say Not an advertisement")
             continue
         if cfg.get("scenes"):  # motion graphics (tools/motion_reel.mjs): no AI footage
             if cfg.get("ai") or cfg.get("video"):

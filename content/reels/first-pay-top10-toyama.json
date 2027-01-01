@@ -1,0 +1,774 @@
+{
+ "draft": true,
+ "id": "first-pay-top10-toyama",
+ "guide": "pay-in-toyama",
+ "emoji": "💴",
+ "hook": [
+  "Who pays new",
+  "graduates the most?"
+ ],
+ "hook_easy": "さいしょの きゅうりょうが たかい かいしゃは？",
+ "points": [
+  {
+   "en": "Top 3 of the 38 companies we read: Lead Chemical ¥285,000, Toyama Murata ¥279,000, Hokuriku Bank ¥275,000 a month.",
+   "easy": "1い リードケミカル、2い とやまむらた、3い ほくりくぎんこう。"
+  },
+  {
+   "en": "University graduates, before tax. Overtime is extra.",
+   "easy": "だいがくを でた ひとの、ぜいきんを ひく まえの きんがく。"
+  },
+  {
+   "en": "Kawada Industries and Hokuriku Electric Industry write that foreign nationals can apply.",
+   "easy": "がいこくじんも おうぼ できると かいて ある かいしゃが 2つ。"
+  }
+ ],
+ "cta": "Pay in Toyama by job, in 5 languages",
+ "cta_lines": [
+  "Pay in Toyama,",
+  "*job by job*"
+ ],
+ "follow": "Follow for Toyama tips",
+ "cover_ms": 1200,
+ "map": {
+  "narrator": "af_heart",
+  "speed": 1.14,
+  "average": {
+   "v": 262300,
+   "text": "Japan average ¥262,300"
+  },
+  "end_voice": "See the pay in [Toyama](/toʊjˈɑːmə/), job by job, at Live and Work Toyama.",
+  "end_fx": [],
+  "end_cam": [
+   [
+    137.05,
+    36.72,
+    11.5,
+    36,
+    0
+   ],
+   [
+    137.15,
+    36.74,
+    13,
+    40,
+    6
+   ]
+  ],
+  "credit": "Pay: company websites (2 Jan 2027), MHLW 2025. Not an advertisement. Toy models: our own. Maps: GSI Japan (Landsat 8), Terrain Tiles",
+  "shots": [
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.24,
+      36.72,
+      15,
+      42,
+      -14
+     ],
+     [
+      137.22,
+      36.74,
+      12.5,
+      38,
+      0
+     ]
+    ],
+    "lines": [
+     {
+      "voice": "Which company in [Toyama](/toʊjˈɑːmə/) pays new graduates the most?",
+      "title": [
+       "Who pays new",
+       "graduates *the most?*"
+      ],
+      "easy": "さいしょの きゅうりょうが たかい かいしゃは？"
+     },
+     {
+      "voice": "We read the websites of thirty-eight companies.",
+      "title": [
+       "We read",
+       "*38* company websites"
+      ],
+      "easy": "38の かいしゃの ホームページを よみました"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.2716,
+       36.68,
+       2600
+      ],
+      "text": "¥285,000",
+      "sub": "a month?",
+      "kind": "big"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      136.92,
+      36.586,
+      10.6,
+      20,
+      -12
+     ],
+     [
+      136.92,
+      36.586,
+      9.9,
+      18,
+      -6
+     ]
+    ],
+    "stage": {
+     "at": [
+      136.92,
+      36.586
+     ],
+     "kind": "bridge",
+     "color": "#c2571a"
+    },
+    "card": {
+     "rank": 10,
+     "name": "Kawada Industries",
+     "sub": "川田工業",
+     "place": "Nanto",
+     "does": "bridges, buildings",
+     "v": 262000,
+     "note": "Site managers: *¥272,000*"
+    },
+    "lines": [
+     {
+      "voice": "Number ten: [Kawada](/kɑːwˈɑːdə/). They build bridges. Two hundred sixty-two thousand.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ],
+    "from": [
+     137.24,
+     36.72
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.4324,
+      36.9044,
+      10.6,
+      20,
+      8
+     ],
+     [
+      137.4324,
+      36.9044,
+      9.9,
+      18,
+      14
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.4324,
+      36.9044
+     ],
+     "kind": "zip",
+     "color": "#0b6fb8"
+    },
+    "card": {
+     "rank": 9,
+     "name": "YKK",
+     "sub": "YKK株式会社",
+     "place": "Kurobe",
+     "does": "zips",
+     "v": 265000,
+     "note": "Base pay, 2026"
+    },
+    "lines": [
+     {
+      "voice": "Number nine: Y K K, in [Kurobe](/kˈuːɹoʊbˌeɪ/). Zips! Two hundred sixty-five thousand.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      136.92,
+      36.594,
+      10.6,
+      20,
+      -14
+     ],
+     [
+      136.92,
+      36.594,
+      9.9,
+      18,
+      -8
+     ]
+    ],
+    "stage": {
+     "at": [
+      136.92,
+      36.594
+     ],
+     "kind": "machine",
+     "color": "#037a50"
+    },
+    "card": {
+     "rank": 8,
+     "name": "Komatsu NTC",
+     "sub": "コマツNTC",
+     "place": "Nanto",
+     "does": "machine tools",
+     "v": 268500,
+     "note": "Paid from April 2026"
+    },
+    "lines": [
+     {
+      "voice": "Number eight: [Komatsu](/koʊmˈɑːtsuː/) N T C. Machines that make car parts.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.214,
+      36.6945,
+      10.6,
+      20,
+      4
+     ],
+     [
+      137.214,
+      36.6945,
+      9.9,
+      18,
+      10
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.214,
+      36.6945
+     ],
+     "kind": "crane",
+     "color": "#8a3ffc"
+    },
+    "card": {
+     "rank": 7,
+     "name": "Sato Kogyo",
+     "sub": "佐藤工業",
+     "place": "Toyama City",
+     "does": "construction",
+     "v": 269000,
+     "note": "Hokuriku-area jobs"
+    },
+    "lines": [
+     {
+      "voice": "Number seven: [Sato Kogyo](/sˈɑːtoʊ kˈoʊɡjoʊ/). Construction.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2325,
+      36.6867,
+      10.6,
+      20,
+      -10
+     ],
+     [
+      137.2325,
+      36.6867,
+      9.9,
+      18,
+      -4
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.2325,
+      36.6867
+     ],
+     "kind": "robot",
+     "color": "#d9480f"
+    },
+    "card": {
+     "rank": 6,
+     "name": "Nachi-Fujikoshi",
+     "sub": "不二越",
+     "place": "Toyama City",
+     "does": "robots, bearings",
+     "v": 269200,
+     "note": "Shown on its website now"
+    },
+    "lines": [
+     {
+      "voice": "Number six: [Nachi Fujikoshi](/nˈɑːtʃi fˌuːdʒikˈoʊʃi/). Robots.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2097,
+      36.7143,
+      10.6,
+      20,
+      10
+     ],
+     [
+      137.2097,
+      36.7143,
+      9.9,
+      18,
+      16
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.2097,
+      36.7143
+     ],
+     "kind": "flask",
+     "color": "#0a8f8f"
+    },
+    "card": {
+     "rank": 5,
+     "name": "Juzen Chemical",
+     "sub": "十全化学",
+     "place": "Toyama City",
+     "does": "medicine ingredients",
+     "v": 270000,
+     "note": "Science, engineering"
+    },
+    "lines": [
+     {
+      "voice": "Number five: [Juzen](/dʒuːzˈɛn/) Chemical. Two hundred seventy thousand.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      136.9966,
+      36.6181,
+      10.6,
+      20,
+      -8
+     ],
+     [
+      136.9966,
+      36.6181,
+      9.9,
+      18,
+      -2
+     ]
+    ],
+    "stage": {
+     "at": [
+      136.9966,
+      36.6181
+     ],
+     "kind": "brass",
+     "color": "#a86b00"
+    },
+    "card": {
+     "rank": 4,
+     "name": "San-Etsu Metals",
+     "sub": "サンエツ金属",
+     "place": "Tonami",
+     "does": "brass bars",
+     "v": 272000,
+     "note": "Planned for *April 2028*"
+    },
+    "lines": [
+     {
+      "voice": "Number four: [San Etsu](/sɑːn ˈɛtsuː/) Metals. Brass bars.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2178,
+      36.6889,
+      10.6,
+      20,
+      6
+     ],
+     [
+      137.2178,
+      36.6889,
+      9.9,
+      18,
+      12
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.2178,
+      36.6889
+     ],
+     "kind": "bank",
+     "color": "#1d5d86"
+    },
+    "card": {
+     "rank": 3,
+     "name": "Hokuriku Bank",
+     "sub": "北陸銀行",
+     "place": "Toyama City",
+     "does": "bank",
+     "v": 275000,
+     "note": "No transfers: ¥255,000"
+    },
+    "lines": [
+     {
+      "voice": "Number three: [Hokuriku](/hˌoʊkʊɹˈiːkuː/) Bank. Two hundred seventy-five thousand.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2143,
+      36.6413,
+      10.6,
+      20,
+      -6
+     ],
+     [
+      137.2143,
+      36.6413,
+      9.9,
+      18,
+      0
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.2143,
+      36.6413
+     ],
+     "kind": "chip",
+     "color": "#c9366f"
+    },
+    "card": {
+     "rank": 2,
+     "name": "Toyama Murata",
+     "sub": "富山村田製作所",
+     "place": "Toyama City",
+     "does": "electronic parts",
+     "v": 279000,
+     "note": "Paid from April 2025"
+    },
+    "lines": [
+     {
+      "voice": "Number two: [Toyama Murata](/toʊjˈɑːmə mʊɹˈɑːtə/). Tiny parts for electronics.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2716,
+      36.6974,
+      10.6,
+      20,
+      8
+     ],
+     [
+      137.2716,
+      36.6974,
+      9.9,
+      18,
+      14
+     ]
+    ],
+    "stage": {
+     "at": [
+      137.2716,
+      36.6974
+     ],
+     "kind": "patch",
+     "color": "#00255f"
+    },
+    "card": {
+     "rank": 1,
+     "name": "Lead Chemical",
+     "sub": "リードケミカル",
+     "place": "Toyama City",
+     "does": "pain-relief patches",
+     "v": 285000,
+     "note": "Shown on its website now"
+    },
+    "lines": [
+     {
+      "voice": "And number one: [Lead](/lˈiːd/) Chemical. Pain-relief patches! Two hundred eighty-five thousand yen.",
+      "title": [
+       "Toyama first pay *TOP 10*"
+      ],
+      "easy": "だいがくを でて さいしょの きゅうりょう"
+     }
+    ],
+    "hold": 0.7
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2,
+      36.72,
+      15,
+      44,
+      0
+     ],
+     [
+      137.2,
+      36.72,
+      16,
+      46,
+      6
+     ]
+    ],
+    "table": {
+     "head": "University graduates, per month, *before tax*",
+     "rows": [
+      [
+       "1",
+       "Lead Chemical",
+       "Toyama City",
+       "¥285,000",
+       "#00255f"
+      ],
+      [
+       "2",
+       "Toyama Murata",
+       "Toyama City",
+       "¥279,000",
+       "#c9366f"
+      ],
+      [
+       "3",
+       "Hokuriku Bank",
+       "Toyama City",
+       "¥275,000",
+       "#1d5d86"
+      ],
+      [
+       "4",
+       "San-Etsu Metals",
+       "Tonami",
+       "¥272,000",
+       "#a86b00"
+      ],
+      [
+       "5",
+       "Juzen Chemical",
+       "Toyama City",
+       "¥270,000",
+       "#0a8f8f"
+      ],
+      [
+       "6",
+       "Nachi-Fujikoshi",
+       "Toyama City",
+       "¥269,200",
+       "#d9480f"
+      ],
+      [
+       "7",
+       "Sato Kogyo",
+       "Toyama City",
+       "¥269,000",
+       "#8a3ffc"
+      ],
+      [
+       "8",
+       "Komatsu NTC",
+       "Nanto",
+       "¥268,500",
+       "#037a50"
+      ],
+      [
+       "9",
+       "YKK",
+       "Kurobe",
+       "¥265,000",
+       "#0b6fb8"
+      ],
+      [
+       "10",
+       "Kawada Industries",
+       "Nanto",
+       "¥262,000",
+       "#c2571a"
+      ]
+     ],
+     "foot": "Japan average ¥262,300 (2025) · San-Etsu: plan for 2028<br>Overtime is extra · only companies that show their pay"
+    },
+    "lines": [
+     {
+      "voice": "Save this list. It is before tax, and overtime pay is extra.",
+      "title": [
+       "*Save* this list"
+      ],
+      "easy": "ぜいきんを ひく まえの きんがくです"
+     }
+    ],
+    "hold": 1.2
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.0,
+      36.72,
+      13,
+      40,
+      -10
+     ],
+     [
+      137.05,
+      36.72,
+      11.5,
+      36,
+      0
+     ]
+    ],
+    "labels": [
+     {
+      "at": [
+       136.92,
+       36.5,
+       1500
+      ],
+      "text": "Kawada Industries",
+      "sub": "“any nationality” · こくせきは といません",
+      "kind": "yl",
+      "line": 1,
+      "dx": 230,
+      "dy": 120
+     },
+     {
+      "at": [
+       137.2,
+       36.7,
+       1500
+      ],
+      "text": "Hokuriku Electric Industry",
+      "sub": "“foreign nationals welcome” · ¥255,600",
+      "kind": "yl",
+      "line": 2,
+      "dy": -170
+     }
+    ],
+    "lines": [
+     {
+      "voice": "Can international students apply?",
+      "title": [
+       "Can *foreign students*",
+       "apply?"
+      ],
+      "easy": "りゅうがくせいも おうぼ できる？"
+     },
+     {
+      "voice": "[Kawada](/kɑːwˈɑːdə/) says: any nationality.",
+      "title": [
+       "*2 websites*",
+       "say yes"
+      ],
+      "easy": "「はい」と かいて あるのは 2しゃ"
+     },
+     {
+      "voice": "[Hokuriku](/hˌoʊkʊɹˈiːkuː/) Electric Industry welcomes foreign nationals. For the others, ask first.",
+      "title": [
+       "The others:",
+       "*ask first*"
+      ],
+      "easy": "ほかの かいしゃは さきに きいて ください"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.lead-chemical.co.jp/recruit/guideline.php (4-year university 285,000)",
+  "https://recruit.murata.com/ja-jp/area/toyamamurata/recruit/requirements/freshers/ (279,000, April 2025)",
+  "https://xml.irpocket.com/C8377/2026/051114302.pdf (Hokuriku Bank 275,000 with moves, 255,000 without; from July 2026)",
+  "https://www.cksanetu.co.jp/recruitment/careerguide/sanetu_careerguide.php (San-Etsu Metals 272,000, planned April 2028)",
+  "https://juzen-recruit.snar.jp/jobboard/detail.aspx?id=hnLRYMySy9Y (270,000)",
+  "https://www.nachi-fujikoshi.co.jp/recruit/newcomer/benefits.html (269,200)",
+  "https://www.satokogyo.co.jp/saiyo/requirement.html (Hokuriku area 269,000; all Japan 300,000; registered head office: Sakuragi-cho, Toyama)",
+  "https://ntc.komatsu/jp/recruit/fresh (268,500, April 2026)",
+  "https://recruiting.ykk.com/information/fresh_requirements (265,000, 2026)",
+  "https://recruit.kawada.co.jp/recruit/ (Toyama area 262,000, site managers 272,000; FAQ: no limit on nationality, international students have joined)",
+  "https://www.hdk.co.jp/recruit/graduate/ (Hokuriku Electric Industry 255,600, 2025; applications from foreign nationals welcome)",
+  "https://www.toyamabank.co.jp/pages/recruit/bankdata.htm and https://www.koukandou.co.jp/recruitinfo/recruit/fresh/ (next: 260,000 each)",
+  "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/14.pdf (table 10: university graduates 262,300)"
+ ],
+ "caption": {
+  "ig": "💴🏔️ Which company in Toyama pays new graduates the most?\n\nWe read the recruiting pages of 38 companies in Toyama that show their pay. First monthly pay, university graduates, before tax:\n\n1. Lead Chemical ¥285,000 (Toyama City)\n2. Toyama Murata ¥279,000 (Toyama City)\n3. Hokuriku Bank ¥275,000 (Toyama City)\n4. San-Etsu Metals ¥272,000 (Tonami)\n5. Juzen Chemical ¥270,000 (Toyama City)\n6. Nachi-Fujikoshi ¥269,200 (Toyama City)\n7. Sato Kogyo ¥269,000 (Toyama City)\n8. Komatsu NTC ¥268,500 (Nanto)\n9. YKK ¥265,000 (Kurobe)\n10. Kawada Industries ¥262,000 (Nanto)\n\n📊 Japan average: ¥262,300 (2025)\n\n⚠️ Please read:\n1. Overtime is extra. Bonus and allowances are different at each company.\n2. San-Etsu Metals: planned for April 2028. Toyama Murata: April 2025.\n3. Hokuriku Bank: you may have to move (no moving: ¥255,000). Sato Kogyo: work in Hokuriku only (all Japan: ¥300,000).\n4. Some big companies do not show their pay on their own website, so they are not here.\n5. High first pay is not everything. Look at the days off, the bonus and the work too.\n\n🌏 Foreign students: Kawada Industries writes that any nationality can apply, and Hokuriku Electric Industry (¥255,600) welcomes foreign nationals. For the others, ask the company first. Your visa must match the job.\n\n🇻🇳 Lương tháng đầu tiên ở Toyama (tốt nghiệp đại học): cao nhất 285.000 yên, trước thuế.\n🇮🇩 Gaji bulan pertama di Toyama (lulusan universitas): tertinggi 285.000 yen, sebelum pajak.\n🇯🇵 だいがくを でて さいしょの きゅうりょうです。ぜいきんを ひく まえの きんがくです。\n\n🔖 Save this 📤 Send it to a student ➕ Follow @liveworktoyama\n\n📘 Pay in Toyama by job (5 languages): link in bio → liveworktoyama.com\nℹ️ Not an advertisement. We do not introduce jobs: apply on each company's own page.\n🔊 AI voices · AIの こえ。Toy models are our own drawings.\n🗺️ GSI Japan (Landsat 8), Terrain Tiles · Pay: company websites, 2 Jan 2027; MHLW wage survey 2025\n\n#Toyama #WorkInJapan #富山 #初任給 #留学生",
+  "fb": "💴 Which company in Toyama pays new graduates the most? We read 38 recruiting pages. First monthly pay, university graduates, before tax:\n\n1. Lead Chemical ¥285,000 (Toyama City)\n2. Toyama Murata ¥279,000 (Toyama City)\n3. Hokuriku Bank ¥275,000 (Toyama City)\n4. San-Etsu Metals ¥272,000 (Tonami)\n5. Juzen Chemical ¥270,000 (Toyama City)\n6. Nachi-Fujikoshi ¥269,200 (Toyama City)\n7. Sato Kogyo ¥269,000 (Toyama City)\n8. Komatsu NTC ¥268,500 (Nanto)\n9. YKK ¥265,000 (Kurobe)\n10. Kawada Industries ¥262,000 (Nanto)\n\nJapan average: ¥262,300. Overtime is extra. San-Etsu: plan for April 2028. Hokuriku Bank: you may have to move.\n\n🌏 Kawada Industries and Hokuriku Electric Industry write that foreign nationals can apply. For the others, ask first.\n\n🇯🇵 だいがくを でて さいしょの きゅうりょうです。\nNot an advertisement. AI voices · AIの こえ。 Maps: GSI Japan (Landsat 8), Terrain Tiles"
+ }
+}

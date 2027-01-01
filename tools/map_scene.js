@@ -129,6 +129,14 @@ const rings = [0, 1, 2, 3].map(() => { const m = new T.Mesh(new T.RingGeometry(0
 // shot.felt: [[lon, lat, value, value of the tallest, colour, line]] = columns on the wide map that grow from that spoken line
 const felt = D.shots.map((sh) => (sh.felt || []).map(([lo, la, v, top, color, line]) => { const h = Math.max(0.03, v / top * 1.9), p = pos(MAPS.wide, lo, la, 300), m = new T.Mesh(new T.CylinderGeometry(0.3, 0.3, 1, 40), new T.MeshLambertMaterial({ color })), b = new T.Mesh(new T.CylinderGeometry(0.44, 0.44, 0.03, 40), new T.MeshLambertMaterial({ color: 0xffffff })); m.position.copy(p); b.position.copy(p); m.renderOrder = b.renderOrder = 6; world.wide.add(m, b); return { m, b, h, y: p.y, line: line || 0 }; }));
 
+// shot.stage {at, kind, color, tiny}: a toy table that lands on the map (tools/stage_models.js); an arrow flies there from the table before it
+const SR = 1.3, stages = D.shots.map((sh) => { if (!sh.stage) return null; const o = window.LWT_STAGE(T, sh.stage.kind, sh.stage.color), p = pos(MAPS.near, ...sh.stage.at, 0); p.y = Math.max(0, ...Array.from({ length: 25 }, (_, i) => { const a = i * 2.4, q = Math.sqrt(i / 24) * SR * 0.1; return hAt(G.near, sh.stage.at[0] + Math.cos(a) * q, sh.stage.at[1] + Math.sin(a) * q * 0.8); })) * MAPS.near.up + 0.03; o.g.position.copy(p); world.near.add(o.g); return { ...o, p }; });
+const hops = D.shots.map((sh, j) => {
+  const a = stages[j - 1]?.p || (sh.from && pos(MAPS.near, ...sh.from, 1200)), b = stages[j]?.p; if (!a || !b) return null;
+  const c = a.clone().lerp(b, 0.5); c.y += 0.9 + a.distanceTo(b) * 0.35; const q = new T.QuadraticBezierCurve3(a.clone().setY(a.y + 0.2), c, b.clone().setY(b.y + 0.3)), m = new T.Mesh(new T.TubeGeometry(q, 60, 0.045, 8), new T.MeshBasicMaterial({ color: 0xffd84d, transparent: true })), h = new T.Mesh(new T.ConeGeometry(0.14, 0.36, 24), new T.MeshBasicMaterial({ color: 0xffd84d, transparent: true }));
+  world.near.add(m, h); return { m, h, q };
+});
+
 // wind, clouds and falling snow: everything is a function of t
 const blob = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 4, 64, 64, 64); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.45, 'rgba(255,255,255,.72)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); return new T.CanvasTexture(c); })();
 const inst = (n, mat, parent = scene) => { const m = new T.InstancedMesh(new T.PlaneGeometry(1, 1), mat, n); m.frustumCulled = false; parent.add(m); return m; };
@@ -161,6 +169,13 @@ function draw(t) {
   let k = D.shots.findIndex((s) => t < s.t + s.d); if (k < 0) k = D.shots.length - 1;
   const s = D.shots[k], x = t - s.t, u = x / s.d, q = ease(u), c = s.cam[0].map((a, i) => a + (s.cam[1][i] - a) * q), on = (f) => s.fx.includes(f);
   for (const g of ['wide', 'near', 'cut']) world[g].visible = g === s.map;
+  const FLY = 0.95, was = k && D.shots[k - 1].map === s.map && (s.stage || D.shots[k - 1].stage) ? D.shots[k - 1].cam[1] : null, up = (o) => (o.stage ? 176 : 50);
+  let lift = up(s);
+  if (was) { const w = ease(x / FLY); for (let i = 0; i < c.length; i++) c[i] = was[i] + (c[i] - was[i]) * w; c[2] += Math.sin(Math.PI * w) * 3.2; lift = up(D.shots[k - 1]) * (1 - w) + lift * w; }
+  cam.setViewOffset(W, H, 0, lift, W, H);
+  stages.forEach((o, j) => { if (!o) return; const f = j === k ? (k ? Math.min(1, Math.max(0, (x - 0.5) / 0.4)) : 1) : j === k - 1 ? 1 - Math.min(1, x / 0.35) : 0, b = f < 1 && j === k ? f * (1 + 1.1 * (1 - f) * f * 2) : f; o.g.visible = f > 0.01; if (o.g.visible) { o.g.scale.setScalar(SR * b); o.g.rotation.y = -0.16 + 0.14 * Math.sin((t - D.shots[j].t) * 0.8); o.move(t, t - D.shots[j].t); } });
+  hops.forEach((o, j) => { if (!o) return; const on1 = j === k && x < 1.25; o.m.visible = o.h.visible = on1; if (!on1) return; const f = ease(x / 0.72), z = Math.min(1, Math.max(0, (1.25 - x) / 0.35)); o.m.geometry.setDrawRange(0, Math.floor(60 * f) * 48); o.q.getPoint(f, o.h.position); o.q.getTangent(f, P); o.h.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), P); o.m.material.opacity = o.h.material.opacity = z; });
+  if (s.card) { const e = document.getElementById(`s${k}amt`), f = k ? ease((x - 0.55) / 0.8) : 1; e.textContent = '¥' + (f === 1 ? s.card.v : Math.round(s.card.v * f / 100) * 100).toLocaleString('en-US'); document.getElementById(`s${k}fill`).style.transform = `scaleX(${f})`; }
   if (s.map === 'cut') { P.set(c[0] / 10, cy(c[1]), 0); cam.position.set(P.x + 0.2, P.y + c[2] * 0.17, c[2]); cam.lookAt(P); }
   else { const m = MAPS[s.map], a = pos(m, c[0], c[1], 0), p = c[3] * rad, h = c[4] * rad, d = c[2]; cam.position.set(a.x - Math.sin(h) * Math.cos(p) * d, Math.sin(p) * d, a.z + Math.cos(h) * Math.cos(p) * d); cam.lookAt(a); }
   cam.updateMatrixWorld();
