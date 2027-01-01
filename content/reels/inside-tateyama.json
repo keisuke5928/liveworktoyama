@@ -1,0 +1,692 @@
+{
+ "id": "inside-tateyama",
+ "draft": true,
+ "guide": "getting-around-without-a-car",
+ "emoji": "🏔️",
+ "cover_ms": 2200,
+ "hook": [
+  "What is inside",
+  "Mt. Tateyama?"
+ ],
+ "hook_easy": "たてやまの なかは どうなっている？",
+ "points": [
+  {
+   "en": "The peak (Oyama, 3,003 m) is not a volcano. It is hard granite rock. The volcano is next door, and the Murodo bus terminal (2,450 m) stands on it.",
+   "easy": "おやまの てっぺんは かざんでは ありません。かざんは となりに あります。むろどうの バスていは かざんの うえです。"
+  },
+  {
+   "en": "The old volcano was once over 2,800 m high. Its top is gone. Today there is a hollow 6.5 km wide, the Tateyama Caldera.",
+   "easy": "むかしの かざんは 2,800メートルより たかい やまでした。いまは はば 6.5キロの くぼちです。"
+  },
+  {
+   "en": "The granite in Kurobe, just east, was 6–9 km underground about 800,000 years ago. It is the youngest granite in the world (study by JAEA, Kyoto University and others, August 2026).",
+   "easy": "くろべの いわは 80まんねんまえ、ちか 6〜9キロに ありました。せかいで いちばん わかい かこうがんです。"
+  }
+ ],
+ "cta": "See it with no car",
+ "cta_lines": [
+  "Go and see it,",
+  "*without a car*"
+ ],
+ "map": {
+  "world": "tateyama",
+  "narrator": "af_heart",
+  "end_voice": "No car? See our guide, at Live and Work Toyama.",
+  "end_cam": [
+   [
+    137.606,
+    36.5735,
+    1500,
+    27,
+    17,
+    -24
+   ],
+   [
+    137.61,
+    36.5735,
+    1500,
+    25,
+    18,
+    -14
+   ]
+  ],
+  "end_fx": [
+   "glacier"
+  ],
+  "end_x": {
+   "open": [
+    0,
+    0
+   ]
+  },
+  "credit": "Inside and old shapes: estimates. Height ×2 · Facts: JMA, GSJ, Tateyama Caldera Museum, JAEA / Kyoto Univ. · Maps: GSI Japan (Landsat 8), Terrain Tiles",
+  "shots": [
+   {
+    "cam": [
+     [
+      137.606,
+      36.5735,
+      2400,
+      27,
+      9,
+      -16
+     ],
+     [
+      137.606,
+      36.5735,
+      2350,
+      24,
+      8,
+      -4
+     ]
+    ],
+    "x": {
+     "open": [
+      0.45,
+      1,
+      0,
+      1.0
+     ]
+    },
+    "lines": [
+     {
+      "voice": "Let's cut Mount [Tateyama](/tˌɑːteɪjˈɑːmə/) in half.",
+      "title": [
+       "Cut Tateyama",
+       "*in half*"
+      ],
+      "easy": "たてやまを はんぶんに きると？"
+     },
+     {
+      "voice": "Surprise. The peak is not a volcano. It's solid granite.",
+      "title": [
+       "The peak is",
+       "*not a volcano*"
+      ],
+      "easy": "てっぺんは かざんでは ありません"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.6177,
+       36.5735,
+       3003
+      ],
+      "dy": -46,
+      "line": 1,
+      "text": "Oyama 3,003 m",
+      "sub": "おやま"
+     },
+     {
+      "at": [
+       137.624,
+       36.5735,
+       1750
+      ],
+      "line": 1,
+      "text": "Granite",
+      "sub": "かこうがん（かたい いわ）",
+      "kind": "yl"
+     },
+     {
+      "at": [
+       137.606,
+       36.5735,
+       -3000
+      ],
+      "text": "Inside: estimated · Height ×2",
+      "kind": "sm",
+      "stay": true
+     }
+    ]
+   },
+   {
+    "cam": [
+     [
+      137.588,
+      36.5735,
+      2800,
+      15,
+      12,
+      -8
+     ],
+     [
+      137.592,
+      36.5735,
+      3100,
+      12.5,
+      15,
+      4
+     ]
+    ],
+    "fx": [
+     "bus",
+     "steam"
+    ],
+    "lines": [
+     {
+      "voice": "The volcano is right next door.",
+      "title": [
+       "The volcano is",
+       "*next door*"
+      ],
+      "easy": "かざんは となりに あります"
+     },
+     {
+      "voice": "Get off the bus at [Murodo](/mˈuːɹoʊdˌoʊ/), and you're standing on it.",
+      "title": [
+       "Murodo bus stop:",
+       "*on the volcano*"
+      ],
+      "easy": "むろどうの バスていは かざんの うえ"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.572,
+       36.5735,
+       1750
+      ],
+      "text": "Volcano",
+      "sub": "かざん",
+      "kind": "yl"
+     },
+     {
+      "at": [
+       137.5965,
+       36.5735,
+       2435
+      ],
+      "dy": -225,
+      "line": 1,
+      "text": "Murodo 2,450 m",
+      "sub": "むろどう",
+      "dx": -60
+     },
+     {
+      "at": [
+       137.592,
+       36.5735,
+       -3000
+      ],
+      "text": "Inside: estimated",
+      "kind": "sm",
+      "stay": true,
+      "dx": 70
+     }
+    ]
+   },
+   {
+    "cam": [
+     [
+      137.563,
+      36.548,
+      3300,
+      27,
+      17,
+      14
+     ],
+     [
+      137.563,
+      36.548,
+      3500,
+      24,
+      15,
+      2
+     ]
+    ],
+    "x": {
+     "open": [
+      0,
+      0
+     ],
+     "old": [
+      0,
+      1,
+      0,
+      1.9
+     ]
+    },
+    "fx": [
+     "lava"
+    ],
+    "hold": 0.2,
+    "lines": [
+     {
+      "voice": "It was born about two hundred twenty thousand years ago,",
+      "title": [
+       "Born *220,000*",
+       "years ago"
+      ],
+      "easy": "22まんねんまえに うまれました"
+     },
+     {
+      "voice": "and it grew to more than two thousand eight hundred meters.",
+      "title": [
+       "More than",
+       "*2,800 m* high"
+      ],
+      "easy": "2,800メートルより たかく なりました"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.563,
+       36.5,
+       -3000
+      ],
+      "text": "Old shape: a guess",
+      "sub": "むかしの かたちは よそう",
+      "kind": "sm",
+      "stay": true,
+      "dx": 260
+     }
+    ]
+   },
+   {
+    "cam": [
+     [
+      137.563,
+      36.548,
+      3500,
+      27,
+      17,
+      2
+     ],
+     [
+      137.563,
+      36.548,
+      2400,
+      20,
+      40,
+      6
+     ]
+    ],
+    "x": {
+     "open": [
+      0,
+      0
+     ],
+     "old": [
+      1,
+      1
+     ],
+     "wash": [
+      0,
+      1,
+      0,
+      3.6
+     ]
+    },
+    "fx": [
+     "rivers",
+     "width"
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "voice": "So where is it now? Rivers and landslides wore the top away.",
+      "title": [
+       "The top is",
+       "*gone*"
+      ],
+      "easy": "みずと がけくずれで きえました"
+     },
+     {
+      "voice": "Today, it's a hollow six and a half kilometers wide.",
+      "title": [
+       "Now: a hollow",
+       "*6.5 km* wide"
+      ],
+      "easy": "いまは はば 6.5キロの くぼち"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.562,
+       36.546,
+       1900
+      ],
+      "line": 1,
+      "dy": 85,
+      "text": "6.5 km",
+      "sub": "Tateyama Caldera",
+      "kind": "pin"
+     }
+    ]
+   },
+   {
+    "cam": [
+     [
+      137.593,
+      36.581,
+      3300,
+      11,
+      24,
+      -30
+     ],
+     [
+      137.593,
+      36.581,
+      3200,
+      8.8,
+      22,
+      -14
+     ]
+    ],
+    "x": {
+     "open": [
+      0,
+      0
+     ]
+    },
+    "fx": [
+     "steam"
+    ],
+    "lines": [
+     {
+      "voice": "The last lava flowed forty thousand years ago.",
+      "title": [
+       "Last lava:",
+       "*40,000* years ago"
+      ],
+      "easy": "さいごの ようがんは 4まんねんまえ"
+     },
+     {
+      "voice": "But steam still rises, so it's still an active volcano.",
+      "title": [
+       "Still an",
+       "*active volcano*"
+      ],
+      "easy": "いまも いきている かざんです"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.5925,
+       36.5815,
+       2300
+      ],
+      "dy": 60,
+      "line": 1,
+      "text": "Jigokudani",
+      "sub": "じごくだに"
+     }
+    ]
+   },
+   {
+    "cam": [
+     [
+      137.69,
+      36.5735,
+      2000,
+      30,
+      7,
+      -4
+     ],
+     [
+      137.69,
+      36.5735,
+      1900,
+      28,
+      7,
+      3
+     ]
+    ],
+    "x": {
+     "rise": [
+      0,
+      1,
+      1,
+      2.6
+     ],
+     "dive": [
+      -7300
+     ]
+    },
+    "hold": 0.3,
+    "lines": [
+     {
+      "voice": "Now look east, at [Kurobe](/kˈuːɹoʊbˌeɪ/). This rock was six to nine kilometers underground.",
+      "title": [
+       "Kurobe's rock: once",
+       "*6–9 km* deep"
+      ],
+      "easy": "くろべの いわは ちか 6〜9キロに ありました"
+     },
+     {
+      "voice": "It came up in eight hundred thousand years. It's the youngest granite in the world.",
+      "title": [
+       "*Youngest granite*",
+       "in the world"
+      ],
+      "easy": "せかいで いちばん わかい かこうがん"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.703,
+       36.5735,
+       -7500
+      ],
+      "text": "800,000 years ago",
+      "sub": "80まんねんまえ",
+      "kind": "yl",
+      "until": 1
+     },
+     {
+      "at": [
+       137.655,
+       36.5735,
+       -6000
+      ],
+      "dx": -75,
+      "text": "6 km",
+      "kind": "sm",
+      "until": 1
+     },
+     {
+      "at": [
+       137.655,
+       36.5735,
+       -9000
+      ],
+      "dx": -75,
+      "text": "9 km",
+      "kind": "sm",
+      "until": 1
+     },
+     {
+      "at": [
+       137.703,
+       36.5735,
+       -300
+      ],
+      "line": 1,
+      "dy": 60,
+      "text": "Today: at the surface",
+      "sub": "いまは じめんの うえ",
+      "kind": "yl",
+      "after": 2.3
+     }
+    ],
+    "fx": [
+     "depth"
+    ]
+   },
+   {
+    "cam": [
+     [
+      137.626,
+      36.5735,
+      3400,
+      12,
+      20,
+      -38
+     ],
+     [
+      137.626,
+      36.5735,
+      3300,
+      9.5,
+      24,
+      -30
+     ]
+    ],
+    "x": {
+     "open": [
+      0,
+      0
+     ]
+    },
+    "fx": [
+     "glacier"
+    ],
+    "lines": [
+     {
+      "voice": "And behind the peak hides a glacier.",
+      "title": [
+       "Behind the peak:",
+       "a *glacier*"
+      ],
+      "easy": "てっぺんの うらに ひょうが"
+     },
+     {
+      "voice": "The ice is about thirty meters thick. It was one of the first ever confirmed in Japan.",
+      "title": [
+       "Ice about",
+       "*30 m* thick"
+      ],
+      "easy": "こおりの あつさは やく 30メートル"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.6177,
+       36.5735,
+       3003
+      ],
+      "dy": -46,
+      "text": "Oyama",
+      "kind": "sm",
+      "until": 1
+     },
+     {
+      "at": [
+       137.6275,
+       36.573,
+       2450
+      ],
+      "dy": -160,
+      "line": 1,
+      "text": "Gozenzawa Glacier",
+      "sub": "ごぜんざわ ひょうが",
+      "dx": 60
+     }
+    ]
+   },
+   {
+    "cam": [
+     [
+      137.622,
+      36.5735,
+      2200,
+      31,
+      9,
+      -10
+     ],
+     [
+      137.624,
+      36.5735,
+      2200,
+      29,
+      9,
+      4
+     ]
+    ],
+    "fx": [
+     "glacier",
+     "steam"
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "voice": "A granite peak, a volcano, and the world's youngest granite, side by side.",
+      "title": [
+       "One view,",
+       "*three* stories"
+      ],
+      "easy": "ひとつの けしきに 3つの はなし"
+     },
+     {
+      "voice": "In twenty twenty-seven, the Alpine Route runs from April fifteenth to November thirtieth.",
+      "title": [
+       "Alpine Route:",
+       "*Apr 15 – Nov 30*"
+      ],
+      "easy": "2027ねんの よてい"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.573,
+       36.5735,
+       1500
+      ],
+      "text": "Volcano",
+      "dx": -50,
+      "sub": "220,000 years old",
+      "kind": "yl"
+     },
+     {
+      "at": [
+       137.6177,
+       36.5735,
+       3003
+      ],
+      "dy": -46,
+      "text": "Granite peak"
+     },
+     {
+      "at": [
+       137.7,
+       36.5735,
+       1400
+      ],
+      "text": "Youngest granite",
+      "sub": "800,000 years old",
+      "dx": -20
+     },
+     {
+      "at": [
+       137.618,
+       36.5735,
+       -3000
+      ],
+      "text": "Inside: estimated · Height ×2",
+      "kind": "sm",
+      "stay": true
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.data.jma.go.jp/vois/data/filing/souran/main/49_Midagahara.pdf",
+  "https://gbank.gsj.jp/volcano/Quat_Vol/photo_page_1a/82_5.htm",
+  "https://www.hrr.mlit.go.jp/river/media/02_siryou/siryou_toyama_R6_1/03_siryou1.pdf",
+  "https://www.hrr.mlit.go.jp/tateyama/jigyo/sabo/plan02_2.pdf",
+  "https://www.tatecal.or.jp/tatecal/karudera/db_tatecal.html",
+  "https://www.kyoto-u.ac.jp/ja/research-news/2026-08-19-4",
+  "https://alpen-route.com/enjoy_navi/only_one/ramsar.html",
+  "https://www.alpen-route.com/"
+ ]
+}
