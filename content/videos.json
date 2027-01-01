@@ -139,6 +139,126 @@
    }
   },
   {
+   "id": "toyama-gdp-country",
+   "date": "2027-01-01",
+   "ig": "https://www.instagram.com/reel/DhpfMhfo71w/",
+   "link": "guides/working-in-factories",
+   "q": {
+    "en": "How big is Toyama's economy?",
+    "easy": "とやまの けいざいは どのくらい おおきい？",
+    "ja": "富山の経済はどのくらい大きい？",
+    "vi": "Kinh tế Toyama lớn cỡ nào?",
+    "id": "Seberapa besar ekonomi Toyama?"
+   },
+   "a": {
+    "en": "About $36 billion (2023), almost the same as Senegal ($35.1 billion). But Toyama has 1 million people and Senegal has 18 million. Factories make 30% of Toyama's economy.",
+    "easy": "やく 360おくドル（2023ねん）。セネガル（351おくドル）と ほとんど おなじです。でも とやまは 100まんにん、セネガルは 1,800まんにん。とやまの けいざいの 30%は こうじょうです。",
+    "ja": "約360億ドル（2023年）で、セネガル（351億ドル）とほぼ同じです。人口は富山が100万人、セネガルが1,800万人。富山の経済の30%は製造業です。",
+    "vi": "Khoảng 36 tỷ đô la (2023), gần bằng Senegal (35,1 tỷ). Nhưng Toyama có 1 triệu dân, Senegal có 18 triệu. Nhà máy tạo ra 30% kinh tế Toyama.",
+    "id": "Sekitar 36 miliar dolar (2023), hampir sama dengan Senegal (35,1 miliar). Tetapi penduduk Toyama 1 juta, Senegal 18 juta. Pabrik menghasilkan 30% ekonomi Toyama."
+   }
+  },
+  {
+   "id": "toyama-top10-nationalities",
+   "date": "2027-01-01",
+   "ig": "https://www.instagram.com/reel/DhpYxUZBB1s/",
+   "link": "guides/first-steps-in-toyama",
+   "q": {
+    "en": "Where do foreign residents in Toyama come from?",
+    "easy": "とやまの がいこくじんは どこの くにの ひとが おおい？",
+    "ja": "富山に住む外国籍の人は、どの国が多い？",
+    "vi": "Người nước ngoài ở Toyama đến từ nước nào nhiều nhất?",
+    "id": "Warga asing di Toyama paling banyak dari negara mana?"
+   },
+   "a": {
+    "en": "25,714 people on January 1, 2026. Vietnam 5,836, China 4,339, Indonesia 3,297, Philippines 2,983, Brazil 2,567. Myanmar grew the fastest: 4.3 times as many as 3 years ago.",
+    "easy": "2026ねん 1がつ 1にちに 25,714にん。ベトナム 5,836にん、ちゅうごく 4,339にん、インドネシア 3,297にん、フィリピン 2,983にん、ブラジル 2,567にん。ミャンマーは 3ねんで 4.3ばいに ふえました。",
+    "ja": "2026年1月1日で25,714人。ベトナム5,836人、中国4,339人、インドネシア3,297人、フィリピン2,983人、ブラジル2,567人。いちばん早く増えたのはミャンマーで、3年で4.3倍です。",
+    "vi": "Ngày 1/1/2026 có 25.714 người: Việt Nam 5.836, Trung Quốc 4.339, Indonesia 3.297, Philippines 2.983, Brazil 2.567. Myanmar tăng nhanh nhất: gấp 4,3 lần sau 3 năm.",
+    "id": "Per 1 Januari 2026 ada 25.714 orang: Vietnam 5.836, Tiongkok 4.339, Indonesia 3.297, Filipina 2.983, Brasil 2.567. Myanmar bertambah paling cepat: 4,3 kali lipat dalam 3 tahun."
+   }
+  },
+  {
+   "id": "five-reasons-toyama",
+   "date": "2027-01-01",
+   "ig": "https://www.instagram.com/reel/DhpaCsThzpY/",
+   "link": "guides/first-steps-in-toyama",
+   "q": {
+    "en": "Why live in Toyama? 5 reasons, and what is hard",
+    "easy": "とやまに すむ りゆうは？ こまる ことは？",
+    "ja": "富山に住む理由5つと、困ること",
+    "vi": "Vì sao nên sống ở Toyama? 5 lý do và điều khó khăn",
+    "id": "Mengapa tinggal di Toyama? 5 alasan dan kesulitannya"
+   },
+   "a": {
+    "en": "Average rent ¥50,620 a month (Tokyo ¥94,802), homes of 139 m² (Tokyo 64 m²), a 64-minute commute both ways (Tokyo 95), sea and mountains, and Tokyo in about 2 hours 4 minutes. But it snows 253 cm a year, and many people need a car.",
+    "easy": "へいきんの やちんは 50,620えん（とうきょう 94,802えん）。いえは 139㎡（とうきょう 64㎡）。つうきんは いき・かえりで 64ぷん（とうきょう 95ふん）。うみと やまが あります。とうきょうまで いちばん はやくて やく 2じかん 4ぷん。でも ゆきが おおくて、くるまが いる ひとも おおいです。",
+    "ja": "平均の家賃は月50,620円（東京94,802円）、家の広さは139㎡（東京64㎡）、通勤は往復64分（東京95分）、海と山、東京まで最速で約2時間4分。ただし雪は年253cmで、車が必要な人も多いです。",
+    "vi": "Tiền thuê nhà trung bình 50.620 yên/tháng (Tokyo 94.802), nhà rộng 139 m² (Tokyo 64 m²), đi làm cả đi và về 64 phút (Tokyo 95 phút), có biển và núi, đến Tokyo nhanh nhất khoảng 2 giờ 4 phút. Nhưng mỗi năm có 253 cm tuyết và nhiều người cần ô tô.",
+    "id": "Sewa rata-rata 50.620 yen/bulan (Tokyo 94.802), rumah 139 m² (Tokyo 64 m²), perjalanan kerja pulang-pergi 64 menit (Tokyo 95), ada laut dan gunung, ke Tokyo paling cepat sekitar 2 jam 4 menit. Tetapi salju 253 cm per tahun dan banyak orang perlu mobil."
+   }
+  },
+  {
+   "id": "tokyo-or-toyama-richer",
+   "date": "2027-01-01",
+   "ig": "https://www.instagram.com/reel/DhpbS9uNV4B/",
+   "link": "guides/pay-in-toyama",
+   "q": {
+    "en": "Is Tokyo really richer than Toyama?",
+    "easy": "とうきょうは ほんとうに おかねもち？",
+    "ja": "東京は本当にお金持ち？",
+    "vi": "Tokyo có thật sự giàu hơn Toyama không?",
+    "id": "Apakah Tokyo benar-benar lebih kaya dari Toyama?"
+   },
+   "a": {
+    "en": "One home's income for a year is ¥6.82 million in Tokyo and ¥6.42 million in Toyama. Rent for a year: ¥1.14 million and ¥0.61 million. But more people live in one home in Toyama, and homes and land are worth more in Tokyo.",
+    "easy": "1けんの 1ねんの しゅうにゅうは、とうきょう 682まんえん、とやま 642まんえん。1ねんの やちんは 114まんえんと 61まんえん。でも とやまは 1けんに すむ ひとが おおくて、いえと とちの ねだんは とうきょうの ほうが たかいです。",
+    "ja": "1世帯の年収は東京682万円、富山642万円。1年の家賃は114万円と61万円。ただし富山は1世帯の人数が多く、家や土地の価値は東京のほうが高いです。",
+    "vi": "Thu nhập một gia đình mỗi năm: Tokyo 6,82 triệu yên, Toyama 6,42 triệu yên. Tiền thuê nhà một năm: 1,14 triệu và 0,61 triệu yên. Nhưng ở Toyama một nhà có nhiều người hơn, và nhà đất ở Tokyo có giá trị cao hơn.",
+    "id": "Pendapatan satu rumah per tahun: Tokyo 6,82 juta yen, Toyama 6,42 juta yen. Sewa setahun: 1,14 juta dan 0,61 juta yen. Tetapi di Toyama satu rumah dihuni lebih banyak orang, dan nilai rumah serta tanah di Tokyo lebih tinggi."
+   }
+  },
+  {
+   "id": "where-people-move-in-toyama",
+   "date": "2027-01-01",
+   "ig": "https://www.instagram.com/reel/DhpckjwgECy/",
+   "link": "guides/renting-an-apartment",
+   "q": {
+    "en": "Which towns in Toyama are people moving to?",
+    "easy": "とやまの どの まちに ひとが ひっこして いる？",
+    "ja": "富山で人が引っ越してくる町は？",
+    "vi": "Mọi người chuyển đến thành phố nào ở Toyama?",
+    "id": "Ke kota mana di Toyama orang pindah?"
+   },
+   "a": {
+    "en": "Only 4 of the 15 cities, towns and villages gained people by moving (October 2025 – September 2026): Toyama City +853, Namerikawa +141, Oyabe +61, Tonami +8. Moves inside Toyama are counted too.",
+    "easy": "15の まちの なかで、ひっこしで ひとが ふえたのは 4つだけ：とやまし 853にん、なめりかわし 141にん、おやべし 61にん、となみし 8にん（2025ねん 10がつ〜2026ねん 9がつ）。けんの なかの ひっこしも はいって います。",
+    "ja": "15市町村のうち、引っ越しで人が増えたのは4つだけ：富山市853人、滑川市141人、小矢部市61人、砺波市8人（2025年10月〜2026年9月）。県内の引っ越しも入っています。",
+    "vi": "Chỉ 4 trong 15 thành phố, thị trấn và làng tăng người nhờ chuyển đến (10/2025 – 9/2026): Toyama +853, Namerikawa +141, Oyabe +61, Tonami +8. Có tính cả chuyển nhà trong tỉnh.",
+    "id": "Hanya 4 dari 15 kota dan desa bertambah penduduk karena perpindahan (Oktober 2025 – September 2026): Kota Toyama +853, Namerikawa +141, Oyabe +61, Tonami +8. Pindah di dalam prefektur juga dihitung."
+   }
+  },
+  {
+   "id": "inside-tateyama",
+   "date": "2027-01-01",
+   "ig": "https://www.instagram.com/reel/Dhpd7e7CN9N/",
+   "link": "guides/getting-around-without-a-car",
+   "q": {
+    "en": "Is Mt. Tateyama a volcano?",
+    "easy": "たてやまは かざん？",
+    "ja": "立山は火山？",
+    "vi": "Núi Tateyama có phải là núi lửa không?",
+    "id": "Apakah Gunung Tateyama gunung berapi?"
+   },
+   "a": {
+    "en": "The peak (Oyama, 3,003 m) is hard granite, not a volcano. The volcano is next door, and the Murodo bus terminal (2,450 m) stands on it. It is still active.",
+    "easy": "てっぺん（おやま、3,003メートル）は かたい いわで、かざんでは ありません。かざんは となりに あって、むろどうの バスていは その うえです。いまも いきている かざんです。",
+    "ja": "峰（雄山、3,003m）は花崗岩という硬い岩で、火山ではありません。火山はその隣で、室堂のバスターミナル（2,450m）は火山の上にあります。今も活火山です。",
+    "vi": "Đỉnh núi (Oyama, 3.003 m) là đá granit cứng, không phải núi lửa. Núi lửa ở ngay bên cạnh, và bến xe buýt Murodo (2.450 m) nằm trên đó. Núi lửa này vẫn đang hoạt động.",
+    "id": "Puncaknya (Oyama, 3.003 m) adalah granit keras, bukan gunung berapi. Gunung berapinya ada di sebelahnya, dan terminal bus Murodo (2.450 m) berdiri di atasnya. Gunung berapi ini masih aktif."
+   }
+  },
+  {
    "id": "tokyo-or-toyama-commute",
    "date": "2026-12-31",
    "ig": "https://www.instagram.com/reel/DhnDqv6hREw/",
