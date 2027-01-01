@@ -17,6 +17,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).parent))
 from map_data import DEM, GSI, UA, mosaic, px  # noqa: E402
 
+AROUND = (133.9, 34.0, 140.6, 39.6)
 BOX, Z = (136.35, 35.95, 138.15, 37.5), 11
 N03 = "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2024/N03-20240101_16_GML.zip"
 
@@ -30,6 +31,13 @@ def main():
     sea = np.clip(-np.asarray(h) / 2, 0, 1)[..., None]
     pic = np.clip(pic * 1.15, 0, 255) * (1 - sea) + np.array([10, 38, 74]) * sea
     Image.fromarray(pic.astype(np.uint8)).save(out / "places.jpg", quality=88)
+    wide = mosaic(GSI, 9, AROUND)  # the land around Toyama, for the 3D map reels with towns; the sea is painted like tools/map_data.py
+    d = np.asarray(mosaic(DEM, 7, AROUND)).astype(np.float32)
+    big = np.asarray(Image.fromarray(d[..., 0] * 256 + d[..., 1] + d[..., 2] / 256 - 32768).resize(wide.size, Image.BICUBIC))
+    deep = np.clip(-big / 1100, 0, 1)[..., None] ** 0.6
+    sea = (big < -1.5)[..., None]
+    far = np.where(sea, np.array([104, 190, 226]) * (1 - deep) + np.array([9, 46, 116]) * deep, np.asarray(wide).astype(np.float32) * 1.25)
+    Image.fromarray(np.clip(far, 0, 255).astype(np.uint8)).save(out / "around.jpg", quality=86)
     x0, y0 = px(BOX[0], BOX[3], Z)
     req = urllib.request.Request(N03, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:

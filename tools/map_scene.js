@@ -15,7 +15,7 @@ const sun = new T.DirectionalLight(0xfff3dc, 2.1); sun.position.set(-6, 7, -4); 
 
 // textures come from <img> in the page; they are sent to the card when they are ready
 const tex = {}, ready = {};
-for (const k of ['wide', 'near', 'snow']) { const t = new T.Texture(document.getElementById(`tx-${k}`)); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 4; tex[k] = t; }
+for (const k of ['wide', 'near', 'snow', ...(G.towns ? ['around'] : [])]) { const t = new T.Texture(document.getElementById(`tx-${k}`)); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 4; tex[k] = t; }
 const load = () => { for (const k in tex) if (!ready[k] && tex[k].image.complete && tex[k].image.naturalWidth) { tex[k].needsUpdate = true; ready[k] = 1; } };
 
 for (const k of ['wide', 'near']) { const b = atob(G[k].data), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); G[k].h = new Int16Array(a.buffer); }
@@ -41,6 +41,36 @@ for (const k of ['wide', 'near']) {
   world[k].add(new T.Mesh(g, new T.MeshLambertMaterial({ map: tex[k] })));
   if (k === 'near') { m.snow = new T.Mesh(g, new T.MeshLambertMaterial({ map: tex.snow, transparent: true, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 })); world.near.add(m.snow); }
 }
+
+// the 15 towns (thin lines, and one town filled with light), arrows that come in, and bars that grow out of the land
+const TOWN = G.towns, near0 = world.near.children[0], lights = {}, TM = 2048;
+const merc = (lon, lat, z) => { const n = 256 * 2 ** z; return [(lon + 180) / 360 * n, (1 - my(lat) * rad / Math.PI) / 2 * n]; };
+const overlay = (names, paintTown, order) => {
+  const [w, s, e, n] = G.near.box, [x0, y0] = merc(w, n, TOWN.z), [x1, y1] = merc(e, s, TOWN.z), [bx, by] = merc(TOWN.box[0], TOWN.box[3], TOWN.z), c = document.createElement('canvas');
+  c.width = TM; c.height = Math.round(TM * (y1 - y0) / (x1 - x0)); const x = c.getContext('2d'), k = TM / (x1 - x0);
+  x.setTransform(k, 0, 0, k, (bx - x0) * k, (by - y0) * k); x.lineJoin = 'round'; for (const nm of names) paintTown(x, new Path2D(TOWN.list[nm]), k);
+  const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 4;
+  const m = new T.Mesh(near0.geometry, new T.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -order, polygonOffsetUnits: -order * 2 })); m.renderOrder = order; world.near.add(m); return m;
+};
+let border = null;
+if (TOWN) {
+  const [w, s, e, n] = TOWN.around, a = pos(MAPS.near, w, n), b = pos(MAPS.near, e, s), g = new T.PlaneGeometry(b.x - a.x, b.z - a.z); g.rotateX(-Math.PI / 2);
+  const far = new T.Mesh(g, new T.MeshBasicMaterial({ map: tex.around })); far.position.set((a.x + b.x) / 2, -0.03, (a.z + b.z) / 2); world.near.add(far);
+  const all = Object.keys(TOWN.list);
+  border = overlay(all, (x, p, k) => { x.strokeStyle = 'rgba(255,255,255,.95)'; x.lineWidth = 4.5 / k; x.stroke(p); }, 3);
+  for (const sh of D.shots) for (const l of sh.light || []) { const id = l.town + (l.color || 'y'); lights[id] ||= overlay([l.town], (x, p, k) => { x.fillStyle = { y: 'rgba(255,216,77,.72)', o: 'rgba(255,138,76,.66)', w: 'rgba(255,255,255,.45)' }[l.color || 'y']; x.fill(p); x.strokeStyle = '#fff'; x.lineWidth = 7 / k; x.stroke(p); }, 4); }
+}
+const barSets = D.shots.map((sh) => (sh.bars || []).map((b) => {
+  const g = new T.Group(), p = pos(MAPS.near, b.at[0], b.at[1], 0), y = Math.max(0, hAt(G.near, ...b.at)) * MAPS.near.up, col = new T.Color(b.color);
+  const m = new T.Mesh(new T.BoxGeometry(0.34, 1, 0.34), [0.72, 0.6, 1.15, 0.6, 0.95, 0.6].map((q) => new T.MeshBasicMaterial({ color: col.clone().multiplyScalar(Math.min(1, q)) })));
+  const ring = new T.Mesh(new T.RingGeometry(0.27, 0.36, 40), new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.9, side: T.DoubleSide, depthTest: false })); ring.rotation.x = -Math.PI / 2; ring.renderOrder = 5;
+  g.add(ring, m); g.position.set(p.x, y + 0.01, p.z); g.rotation.y = 0.5; m.renderOrder = 6; world.near.add(g); return { g, m, h: b.h, line: b.line };
+}));
+const arrows = [[136.3, 36.95, 136.78, 36.74], [136.25, 36.35, 136.78, 36.55], [136.95, 37.28, 137.08, 36.93], [137.75, 37.25, 137.5, 36.97], [138.1, 36.72, 137.7, 36.66], [137.55, 36.1, 137.35, 36.4]].map((a) => {
+  const p = pos(MAPS.near, a[0], a[1]), q = pos(MAPS.near, a[2], a[3]), L = p.distanceTo(q), s = new T.Shape(); s.moveTo(0, -0.07); s.lineTo(L - 0.42, -0.07); s.lineTo(L - 0.42, -0.24); s.lineTo(L, 0); s.lineTo(L - 0.42, 0.24); s.lineTo(L - 0.42, 0.07); s.lineTo(0, 0.07); s.closePath();
+  const m = new T.Mesh(new T.ShapeGeometry(s), new T.MeshBasicMaterial({ color: 0xff8a4c, transparent: true, depthTest: false, side: T.DoubleSide })); m.renderOrder = 7; m.rotation.set(-Math.PI / 2, 0, Math.atan2(-(q.z - p.z), q.x - p.x)); world.near.add(m);
+  return { m, p, d: q.clone().sub(p) };
+});
 
 // the cut: from the deep bay (left) over the plain to Tateyama (right). 1 unit = 10 km, heights x EX
 const A = [137.21, 37.02], B = [137.6197, 36.5758], KM = 61, EX = 12, U0 = -14, U1 = 78, V1 = 34;
@@ -124,6 +154,7 @@ function draw(t) {
   const sn = s.snow[0] + (s.snow[1] - s.snow[0]) * ease(x / Math.min(2.4, s.d * 0.8));
   MAPS.near.snow.material.opacity = world.cutSnow.material.opacity = sn; MAPS.near.snow.visible = world.cutSnow.visible = sn > 0.01;
   scene.fog = s.map === 'near' ? (scene.fog || new T.Fog(0xd9e9f5, 9, 26)) : null;
+  if (scene.fog) { const far = !!s.towns; scene.fog.near = far ? 26 : 9; scene.fog.far = far ? 75 : 26; }
   cols.forEach((o, i) => { const v = on('columns'); o.m.visible = o.b.visible = v; const g = k ? ease((x - i * 0.25) / 0.7) : 1; o.m.scale.y = Math.max(0.001, g); o.m.position.y = o.y + o.h * g / 2; });
   wind.visible = on('wind');
   if (wind.visible) fill(wind, 90, (i) => {
@@ -169,6 +200,11 @@ function draw(t) {
   }
   flakes.visible = on('fall');
   if (on('fall')) fill(flakes, 260, (i) => { const d = 3 + hash(i + 2) * 6, hh = d * 0.95, f = (t * (0.14 + 0.1 * hash(i + 6)) * 5 / d + hash(i + 9)) % 1; P.set((hash(i) - 0.5) * d * 0.5 + 0.12 * Math.sin(t * 1.3 + i), hh * (0.5 - f), -d); return M.compose(P, I, S.setScalar(0.035 + hash(i + 4) * 0.045)); });
+  if (border) border.visible = !!s.towns;
+  for (const id in lights) lights[id].visible = false;
+  for (const l of s.light || []) { const m = lights[l.town + (l.color || 'y')], f = ease((t - (l.line ? s.st[l.line] : s.t)) / 0.4); m.visible = f > 0; m.material.opacity = f * (0.86 + 0.14 * Math.sin(t * 4)); }
+  barSets.forEach((set, j) => set.forEach((b) => { const f = j === k ? (t - s.st[b.line]) / 0.7 : -1; b.g.visible = f > 0; if (f > 0) { const e = 1 - Math.pow(1 - Math.min(1, f), 3), h = Math.max(0.01, b.h * e); b.m.scale.y = h; b.m.position.y = h / 2; } }));
+  arrows.forEach((a, i) => { a.m.visible = on('movers'); if (a.m.visible) { const f = k ? ease((x - 0.15 - i * 0.1) / 0.6) : 1, w = (1 - f) * -0.7 - 0.09 + 0.09 * Math.sin(t * 4 + i); a.m.position.copy(a.p).addScaledVector(a.d, w); a.m.position.y = 0.55; a.m.material.opacity = f; } });
   const tw = on('towers');
   towers.forEach((m, i) => { const f = tw ? (t - s.st.at(-1) - i * 0.1) / 0.22 : -1; m.visible = f > 0; if (m.visible) { const g = 1 - Math.min(1, f); m.position.set(0.75, cy(-1000 + 333.3 * (i + 0.5)) + g * g * 1.4, 0.06); } });
   lines.forEach((m) => { m.visible = tw && t > s.st[1]; });
