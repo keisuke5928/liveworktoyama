@@ -1,0 +1,478 @@
+{
+ "id": "toyama-top10-nationalities",
+ "draft": true,
+ "guide": "first-steps-in-toyama",
+ "emoji": "🌏",
+ "cover_ms": 2400,
+ "hook": [
+  "Who lives in Toyama?",
+  "TOP 10 nationalities"
+ ],
+ "hook_easy": "とやまに すむ がいこくの ひと トップ10",
+ "points": [
+  {
+   "en": "Top 3: Vietnam 5,836, China 4,339, Indonesia 3,297. In all, 25,714 foreign residents (1 January 2026).",
+   "easy": "1い ベトナム、2い ちゅうごく、3い インドネシア。ぜんぶで 25,714にん。"
+  },
+  {
+   "en": "More than doubled in 3 years: Myanmar (×4.3), Indonesia (×3.1) and Nepal (×2.2).",
+   "easy": "3ねんで 2ばいより ふえた くに：ミャンマー、インドネシア、ネパール。"
+  },
+  {
+   "en": "64% of Pakistani residents live in Imizu City. 45% of Brazilian residents live in Takaoka City.",
+   "easy": "パキスタンの ひとは いみずしに、ブラジルの ひとは たかおかしに おおく すんでいます。"
+  }
+ ],
+ "cta": "First steps guide in 5 languages",
+ "cta_lines": [
+  "Where are *you* from?",
+  "Tell us below!"
+ ],
+ "cta_easy": "あなたの くには？ コメントで おしえてね",
+ "rank": {
+  "speed": 1.08,
+  "narrator": "af_heart",
+  "friend": "am_puck",
+  "end_voice": "Where are you from? Tell us in the comments. And find guides in five languages, at Live and Work Toyama.",
+  "credit": "Numbers: Toyama Prefecture, foreign residents by nationality, 1 Jan 2026 (and earlier years) · Maps: NASA Blue Marble, Natural Earth (simplified borders) · Photos: Live & Work Toyama; you-sk (CC BY 2.0)",
+  "board": {
+   "title": "Foreign residents in Toyama: TOP 10",
+   "source": "Toyama Prefecture, 1 January 2026",
+   "rows": [
+    {
+     "name": "Vietnam",
+     "label": "Vietnam",
+     "n": 5836,
+     "easy": "ベトナム"
+    },
+    {
+     "name": "China",
+     "label": "China",
+     "n": 4339,
+     "easy": "ちゅうごく"
+    },
+    {
+     "name": "Indonesia",
+     "label": "Indonesia",
+     "n": 3297,
+     "easy": "インドネシア",
+     "badge": "×3.1"
+    },
+    {
+     "name": "Philippines",
+     "label": "Philippines",
+     "n": 2983,
+     "easy": "フィリピン"
+    },
+    {
+     "name": "Brazil",
+     "label": "Brazil",
+     "n": 2567,
+     "easy": "ブラジル"
+    },
+    {
+     "name": "Myanmar",
+     "label": "Myanmar",
+     "n": 1014,
+     "easy": "ミャンマー",
+     "badge": "×2+"
+    },
+    {
+     "name": "Pakistan",
+     "label": "Pakistan",
+     "n": 912,
+     "easy": "パキスタン"
+    },
+    {
+     "name": "South Korea",
+     "label": "South Korea",
+     "n": 768,
+     "easy": "かんこく",
+     "iso": "KOR"
+    },
+    {
+     "name": "Russia",
+     "label": "Russia",
+     "n": 727,
+     "easy": "ロシア",
+     "at": [
+      98,
+      61
+     ],
+     "s": 0.5
+    },
+    {
+     "name": "Nepal",
+     "label": "Nepal",
+     "n": 576,
+     "easy": "ネパール",
+     "badge": "×2.2"
+    }
+   ]
+  },
+  "strip": {
+   "title": "More than doubled in 3 years",
+   "n": 3
+  },
+  "facts": [
+   "576/261=2.2",
+   "3297/1061=3.1",
+   "1014/234=4.3",
+   "401/727*100=55",
+   "585/912*100=64",
+   "1158/2567*100=45",
+   "1280/2983*100=43",
+   "2379/4339*100=55",
+   "3297-2407=890",
+   "777-768=9",
+   "5836/395=14.8"
+  ],
+  "shots": [
+   {
+    "type": "open",
+    "title": [
+     "Who lives in",
+     "*Toyama?*"
+    ],
+    "easy": "とやまに すむ がいこくの ひと",
+    "top": "10",
+    "lines": [
+     {
+      "v": "Who lives in Toyama? Here are the top ten nationalities.",
+      "s": "Who lives in Toyama?|The TOP 10 nationalities",
+      "e": ""
+     }
+    ]
+   },
+   {
+    "type": "board",
+    "strip_line": 0,
+    "lines": [
+     {
+      "v": "Three of these ten more than doubled, in just three years.",
+      "s": "3 of them more than doubled|in just 3 years",
+      "e": "3つの くには|3ねんで 2ばいより ふえました"
+     },
+     {
+      "v": "Only three? Which ones?",
+      "s": "Which ones?",
+      "e": "どの くに？",
+      "who": "b"
+     }
+    ]
+   },
+   {
+    "type": "country",
+    "row": 9,
+    "lines": [
+     {
+      "v": "Number ten. Nepal.",
+      "s": "No. 10: Nepal",
+      "e": "10い ネパール"
+     },
+     {
+      "v": "Two point two times as many, in three years. That's the first one.",
+      "s": "2.2 times as many in 3 years|That's the first one!",
+      "e": "3ねんで 2.2ばい|ひとつめです"
+     }
+    ],
+    "cards": [
+     {
+      "top": "In 3 years",
+      "big": "×2.2",
+      "easy": "261 → 576にん"
+     }
+    ],
+    "chip": true
+   },
+   {
+    "type": "country",
+    "row": 8,
+    "lines": [
+     {
+      "v": "Number nine. Russia.",
+      "s": "No. 9: Russia",
+      "e": "9い ロシア"
+     },
+     {
+      "v": "More than half live in Toyama City.",
+      "s": "More than half live in Toyama City",
+      "e": "はんぶんより おおい ひとが とやましに"
+     }
+    ],
+    "cards": [
+     {
+      "top": "Live in Toyama City",
+      "big": "55%",
+      "easy": "とやましに すむ ひと"
+     }
+    ],
+    "photo": "auto-2026-12-18-toyama-castle"
+   },
+   {
+    "type": "country",
+    "row": 7,
+    "lines": [
+     {
+      "v": "Number eight. South Korea.",
+      "s": "No. 8: South Korea",
+      "e": "8い かんこく"
+     },
+     {
+      "v": "The only one of the ten that went down in one year. By nine people.",
+      "s": "The only one that went down in 1 year|by 9 people",
+      "e": "1ねんで へったのは ここだけ|9にん"
+     }
+    ],
+    "cards": [
+     {
+      "top": "In 1 year",
+      "big": "−9",
+      "easy": "777 → 768にん",
+      "color": "c"
+     }
+    ]
+   },
+   {
+    "type": "country",
+    "row": 6,
+    "lines": [
+     {
+      "v": "Number seven. Pakistan.",
+      "s": "No. 7: Pakistan",
+      "e": "7い パキスタン"
+     },
+     {
+      "v": "Six in ten live in just one city. [Imizu](/ˈiːmiːzˌuː/).",
+      "s": "6 in 10 live in one city: Imizu",
+      "e": "10にんに 6にんが いみずしに"
+     },
+     {
+      "v": "Just one city? Really?",
+      "s": "Just one city? Really?",
+      "e": "ひとつの まちに？",
+      "who": "b"
+     }
+    ],
+    "cards": [
+     {
+      "top": "Live in Imizu City",
+      "big": "64%",
+      "easy": "いみずしに すむ ひと"
+     }
+    ],
+    "photo": "uchikawa-tateyama-owner"
+   },
+   {
+    "type": "country",
+    "row": 5,
+    "lines": [
+     {
+      "v": "Number six. Myanmar.",
+      "s": "No. 6: Myanmar",
+      "e": "6い ミャンマー"
+     },
+     {
+      "v": "This is the second one. How fast did it grow? Wait for the end.",
+      "s": "This is the second one|How fast did it grow? Wait for the end",
+      "e": "ふたつめです|なんばいかは さいごに"
+     }
+    ],
+    "cards": [
+     {
+      "top": "In 3 years",
+      "big": "× ?",
+      "easy": "なんばい？"
+     }
+    ],
+    "chip": true
+   },
+   {
+    "type": "country",
+    "row": 4,
+    "lines": [
+     {
+      "v": "Number five. Brazil.",
+      "s": "No. 5: Brazil",
+      "e": "5い ブラジル"
+     },
+     {
+      "v": "Almost half live in [Takaoka](/tˌɑːkɑːˈoʊkə/).",
+      "s": "Almost half live in Takaoka City",
+      "e": "はんぶん ちかくが たかおかしに"
+     }
+    ],
+    "cards": [
+     {
+      "top": "Live in Takaoka City",
+      "big": "45%",
+      "easy": "たかおかしに すむ ひと"
+     }
+    ],
+    "photo": "takaoka-daibutsu-night-owner"
+   },
+   {
+    "type": "country",
+    "row": 3,
+    "lines": [
+     {
+      "v": "Number four. The Philippines.",
+      "s": "No. 4: the Philippines",
+      "e": "4い フィリピン"
+     },
+     {
+      "v": "More than four in ten are permanent residents.",
+      "s": "More than 4 in 10|are permanent residents",
+      "e": "10にんに 4にんより おおく|えいじゅうしゃ です"
+     }
+    ],
+    "cards": [
+     {
+      "top": "Permanent residents",
+      "big": "43%",
+      "easy": "えいじゅうしゃ"
+     }
+    ]
+   },
+   {
+    "type": "country",
+    "row": 2,
+    "lines": [
+     {
+      "v": "Number three. Indonesia.",
+      "s": "No. 3: Indonesia",
+      "e": "3い インドネシア"
+     },
+     {
+      "v": "The third one. Eight hundred and ninety more people, in one year.",
+      "s": "The third one!|890 more people in 1 year",
+      "e": "みっつめです|1ねんで 890にん ふえました"
+     }
+    ],
+    "cards": [
+     {
+      "top": "In 1 year",
+      "big": "+890",
+      "easy": "1ねんで ふえた ひと"
+     }
+    ],
+    "chip": true
+   },
+   {
+    "type": "country",
+    "row": 1,
+    "lines": [
+     {
+      "v": "Number two. China.",
+      "s": "No. 2: China",
+      "e": "2い ちゅうごく"
+     },
+     {
+      "v": "Number one until twenty twenty. And more than half are permanent residents.",
+      "s": "No. 1 until 2020|More than half are permanent residents",
+      "e": "2020ねんまで 1いでした|はんぶんより おおく えいじゅうしゃ"
+     }
+    ],
+    "cards": [
+     {
+      "top": "No. 1 until",
+      "big": "2020",
+      "easy": "2020ねんまで 1い"
+     },
+     {
+      "top": "Permanent residents",
+      "big": "55%",
+      "easy": "えいじゅうしゃ",
+      "color": "c"
+     }
+    ]
+   },
+   {
+    "type": "country",
+    "row": 0,
+    "lines": [
+     {
+      "v": "And number one. Vietnam!",
+      "s": "No. 1: Vietnam!",
+      "e": "1い ベトナム"
+     },
+     {
+      "v": "In twenty thirteen, just three hundred and ninety-five people. Now, more than five thousand eight hundred.",
+      "s": "In 2013, just 395 people|Now, more than 5,800",
+      "e": "2013ねんは 395にん|いまは 5,800にんより おおいです"
+     },
+     {
+      "v": "Almost fifteen times as many!",
+      "s": "Almost 15 times as many!",
+      "e": "15ばい ちかく！",
+      "who": "b"
+     }
+    ],
+    "cards": [
+     {
+      "top": "2013 → 2026",
+      "big": "395 → 5,836",
+      "easy": "13ねんで ふえた ひと"
+     }
+    ]
+   },
+   {
+    "type": "ask",
+    "title": [
+     "Which one grew",
+     "the *fastest?*"
+    ],
+    "easy": "いちばん はやく ふえた くには？",
+    "lines": [
+     {
+      "v": "So, of these ten, which one grew the fastest in three years?",
+      "s": "Of these 10, which grew|the fastest in 3 years?",
+      "e": "3ねんで いちばん ふえたのは？"
+     }
+    ]
+   },
+   {
+    "type": "grow",
+    "row": 5,
+    "tag": "Fastest:",
+    "top": "People from Myanmar in Toyama",
+    "bars": [
+     {
+      "k": "January 2023",
+      "v": 234
+     },
+     {
+      "k": "January 2026",
+      "v": 1014
+     }
+    ],
+    "gap": 1.7,
+    "big": "×4.3",
+    "hold": 0.5,
+    "lines": [
+     {
+      "v": "Myanmar!",
+      "s": "Myanmar!",
+      "e": "ミャンマー"
+     },
+     {
+      "v": "From two hundred thirty-four people, to one thousand and fourteen.",
+      "s": "From 234 people|to 1,014",
+      "e": "234にんから|1,014にんへ"
+     },
+     {
+      "v": "Four point three times as many.",
+      "s": "4.3 times as many",
+      "e": "4.3ばい です"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.pref.toyama.jp/140611/gaikokujin_juminsu/2026_1_1.html",
+  "https://www.pref.toyama.jp/documents/52721/document01.xlsx (nationality by town, 2013-2026)",
+  "https://www.pref.toyama.jp/documents/52721/document06.xlsx (nationality by status, 1 Jan 2026)",
+  "https://www.pref.toyama.jp/documents/52721/document07.pdf (by nationality, 2017-2026)"
+ ]
+}

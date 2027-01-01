@@ -691,7 +691,7 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: invalid JSON ({e})")
             continue
         slug = cfg.get("guide")
-        if not cfg.get("map") and slug != f.stem and not ((cfg.get("versus") or cfg.get("talk") or cfg.get("explain") or cfg.get("race") or cfg.get("places")) and cfg.get("id") == f.stem):  # versus, talk and map reels can have their own id
+        if not cfg.get("map") and slug != f.stem and not ((cfg.get("versus") or cfg.get("talk") or cfg.get("explain") or cfg.get("race") or cfg.get("places") or cfg.get("rank")) and cfg.get("id") == f.stem):  # versus, talk and map reels can have their own id
             problems.append(f"reels/{f.name}: guide must match the file name")
         if not slug or not (ROOT / "content" / "guides" / slug).is_dir():
             problems.append(f"reels/{f.name}: guide folder content/guides/{slug} is missing")
@@ -710,6 +710,13 @@ if reels_dir.exists():
                         problems.append(f"reels/{f.name}: {now} is not in tools/onlinefee.py")
                 elif s.get("type") == "result" and (not now or abs(s.get("diff", -1) - abs(now[0] - now[1])) > 1e-6 or now[s["win"]] != (max if s.get("more") else min)(now)):
                     problems.append(f"reels/{f.name}: result does not match {now}")
+            continue
+        if cfg.get("rank"):  # world map and a TOP 10 board (tools/rank_reel.mjs)
+            if not cfg["rank"].get("credit") or not cfg["rank"]["board"].get("source") or any(not x.get("easy") for x in cfg["rank"]["board"]["rows"]):
+                problems.append(f"reels/{f.name}: a ranking reel needs its credit, the board's source and easy names")
+            for key in ("hook_easy", "cta", "cta_lines", "points", "sources"):
+                if not cfg.get(key):
+                    problems.append(f"reels/{f.name}: missing '{key}'")
             continue
         if cfg.get("places"):  # satellite map, photos and a table of towns (tools/places_reel.mjs)
             for key in ("hook_easy", "cta", "cta_lines", "points", "sources"):
