@@ -101,6 +101,9 @@ const M = new T.Matrix4(), P = new T.Vector3(), S = new T.Vector3(), NONE = new 
 const fill = (m, k, f) => { for (let i = 0; i < k; i++) m.setMatrixAt(i, f(i) || NONE); m.instanceMatrix.needsUpdate = true; };
 const at = (x, y, z, k) => M.compose(P.set(x, y, z), cam.quaternion, S.setScalar(k));
 
+// half the size of a label; a label that is not on the screen yet is measured on a hidden copy
+const size = (el) => { const b = el.firstElementChild; if (b.offsetWidth) return [b.offsetWidth / 2, b.offsetHeight / 2]; const c = el.cloneNode(true); c.removeAttribute('id'); c.style.visibility = 'hidden'; c.style.transform = 'none'; document.getElementById('root').append(c); const q = c.firstElementChild, o = [q.offsetWidth / 2, q.offsetHeight / 2]; c.remove(); return o; };
+
 function draw(t) {
   load(); t = Math.min(t, D.dur - 0.001);
   let k = D.shots.findIndex((q) => t < q.t + q.d); if (k < 0) k = D.shots.length - 1;
@@ -134,9 +137,9 @@ function draw(t) {
   for (const l of D.marks) {
     const el = document.getElementById(l.id), sh = D.shots[+l.id.slice(1).split('x')[0]]; if (sh !== q) continue;
     P.set(X(l.at[0]), Y(l.at[2] || 0), Z(l.at[1])).project(cam);
-    const b = el.firstElementChild, hw = b.offsetWidth / 2, hh = b.offsetHeight / 2, clamp = (v, a, z) => Math.round(Math.min(z, Math.max(a, v)));
+    const [hw, hh] = size(el), clamp = (v, a, z) => Math.round(Math.min(z, Math.max(a, v)));
     const y = (1 - P.y) * H / 2 + l.dy; el.style.opacity = y > 200 && y < 1420 ? 1 : 0;
-    el.style.transform = `translate(${clamp((P.x + 1) * W / 2 + l.dx, 72 + hw, 1004 - hw)}px,${clamp((1 - P.y) * H / 2 + l.dy, 276 + hh, 1235 - hh)}px)`;
+    el.style.transform = `translate(${clamp((P.x + 1) * W / 2 + l.dx, 88 + hw, 975 - hw)}px,${clamp((1 - P.y) * H / 2 + l.dy, 276 + hh, 1180 - hh)}px)`;
   }
   r.render(scene, cam);
 }
