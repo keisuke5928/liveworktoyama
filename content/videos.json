@@ -1,0 +1,302 @@
+{
+ "_how": "Answers for people who saw a reel. Newest or best-liked first; the first 4 are on the home page. After posting a comparison, map or explainer reel, add it here (q, a in 5 languages, ig = permalink, link = page after /<lang>/) and save a 360x640 cover as static/img/videos/<id>.webp. Use only numbers that are in the guide or the caption.",
+ "text": {
+  "en": {
+   "h1": "Answers from our videos",
+   "home": "Saw our video?",
+   "lead": "You saw a video on Instagram or Facebook? Here are the short answers and the full guides, in 5 languages.",
+   "desc": "Short answers from our Toyama videos: Tokyo or Toyama, rent, commuting, towns that pay you to move in, visa fees, sending money, pension and first pay.",
+   "guide": "Read the full guide",
+   "calc": "Open the pay calculator",
+   "watch": "Watch on Instagram",
+   "all": "All videos",
+   "ai": "The videos use animation made by us and AI voices. One video also uses AI pictures. Numbers were checked on the date shown."
+  },
+  "easy": {
+   "h1": "どうがの こたえ",
+   "home": "どうがを みた ひとへ",
+   "lead": "Instagram や Facebook で どうがを みましたか。ここに みじかい こたえと、くわしい ガイドが あります。",
+   "desc": "とやまの どうがの みじかい こたえ。とうきょうと とやまの ちがい、やちん、つうきん、ひっこしの おかね、ざいりゅうカード、そうきん、ねんきん、はじめての きゅうりょう。",
+   "guide": "くわしい ガイドを よむ",
+   "calc": "てどりを けいさんする",
+   "watch": "Instagram で みる",
+   "all": "ぜんぶの どうが",
+   "ai": "どうがは じぶんたちで つくった アニメと AIの こえです。AIの えを つかった どうがも 1つ あります。すうじは かいて ある ひに たしかめました。"
+  },
+  "ja": {
+   "h1": "動画の答え",
+   "home": "動画を見た方へ",
+   "lead": "InstagramやFacebookで動画を見ましたか？ここに短い答えと、くわしいガイドがあります。",
+   "desc": "富山の動画の答えを短くまとめました。東京と富山の比較、家賃、通勤、引っ越しでお金がもらえる町、在留手続きの手数料、送金、年金、初めての給料日。",
+   "guide": "くわしいガイドを読む",
+   "calc": "手取りを計算する",
+   "watch": "Instagramで見る",
+   "all": "すべての動画",
+   "ai": "動画は自分たちで作ったアニメーションとAIの声です。AIの絵を使った動画も1本あります。数字は書いてある日に確かめました。"
+  },
+  "vi": {
+   "h1": "Câu trả lời từ video",
+   "home": "Bạn đã xem video?",
+   "lead": "Bạn đã xem video trên Instagram hoặc Facebook? Đây là câu trả lời ngắn và bài hướng dẫn đầy đủ.",
+   "desc": "Câu trả lời ngắn từ các video về Toyama: Tokyo hay Toyama, tiền thuê nhà, đi làm, hỗ trợ chuyển nhà, lệ phí visa, gửi tiền, nenkin và lương đầu tiên.",
+   "guide": "Đọc hướng dẫn",
+   "calc": "Mở công cụ tính lương",
+   "watch": "Xem trên Instagram",
+   "all": "Tất cả video",
+   "ai": "Video là hoạt hình do chúng tôi làm, giọng nói là AI. Một video có dùng hình AI. Số liệu được kiểm tra vào ngày ghi trên trang."
+  },
+  "id": {
+   "h1": "Jawaban dari video kami",
+   "home": "Sudah menonton video kami?",
+   "lead": "Menonton video kami di Instagram atau Facebook? Di sini ada jawaban singkat dan panduan lengkapnya.",
+   "desc": "Jawaban singkat dari video tentang Toyama: Tokyo atau Toyama, sewa, perjalanan kerja, bantuan pindah, biaya visa, kirim uang, pensiun, dan gaji pertama.",
+   "guide": "Baca panduan lengkap",
+   "calc": "Buka kalkulator gaji",
+   "watch": "Tonton di Instagram",
+   "all": "Semua video",
+   "ai": "Video ini animasi buatan kami dengan suara AI. Satu video juga memakai gambar AI. Angka diperiksa pada tanggal yang tertera."
+  }
+ },
+ "items": [
+  {
+   "id": "tokyo-or-toyama",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/DhmUDkch__m/",
+   "link": "guides/pay-in-toyama",
+   "q": {
+    "en": "Tokyo or Toyama: where do you keep more money?",
+    "easy": "とうきょうと とやま、どちらが おかねが のこる？",
+    "ja": "東京と富山、どちらがお金が残る？",
+    "vi": "Tokyo hay Toyama: ở đâu để dành được nhiều hơn?",
+    "id": "Tokyo atau Toyama: di mana uang lebih banyak tersisa?"
+   },
+   "a": {
+    "en": "160 hours at minimum wage, minus the average rent, before tax and insurance: ¥109,998 in Tokyo, ¥128,420 in Toyama. In Toyama you may also need a car.",
+    "easy": "さいていちんぎんで 160じかん はたらいて、へいきんの やちんを ひくと、とうきょうは 109,998えん、とやまは 128,420えん（ぜいきんと ほけんを ひく まえ）。とやまでは くるまが いる ことも あります。",
+    "ja": "最低賃金で160時間働き、平均の家賃を引くと、東京は109,998円、富山は128,420円（税金・保険料を引く前）。富山では車が必要なこともあります。",
+    "vi": "Làm 160 giờ với lương tối thiểu, trừ tiền thuê nhà trung bình (chưa trừ thuế và bảo hiểm): Tokyo còn 109.998 yên, Toyama còn 128.420 yên. Ở Toyama có thể bạn cần ô tô.",
+    "id": "Bekerja 160 jam dengan upah minimum, dikurangi sewa rata-rata (sebelum pajak dan asuransi): Tokyo 109.998 yen, Toyama 128.420 yen. Di Toyama Anda mungkin perlu mobil."
+   }
+  },
+  {
+   "id": "tokyo-or-toyama-prices",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/DhnaDsmNcES/",
+   "link": "guides/starting-utilities",
+   "q": {
+    "en": "Is Toyama really cheaper than Tokyo?",
+    "easy": "とやまは ほんとうに やすい？",
+    "ja": "富山は本当に東京より安い？",
+    "vi": "Toyama có thật sự rẻ hơn Tokyo không?",
+    "id": "Apakah Toyama benar-benar lebih murah dari Tokyo?"
+   },
+   "a": {
+    "en": "The same 14 foods cost only ¥213 less. Electricity, gas and water cost ¥3,428 more a month. The big difference is rent: ¥44,182 less a month on average.",
+    "easy": "おなじ たべもの 14こは 213えん やすい だけ。でんき・ガス・すいどうは 1かげつ 3,428えん たかい。いちばん ちがうのは やちんで、へいきん 44,182えん やすいです。",
+    "ja": "同じ食べ物14品の差は213円だけ。電気・ガス・水道は月3,428円高い。いちばん違うのは家賃で、平均で月44,182円安いです。",
+    "vi": "14 món đồ ăn giống nhau chỉ rẻ hơn 213 yên. Điện, ga, nước đắt hơn 3.428 yên mỗi tháng. Khác nhiều nhất là tiền thuê nhà: trung bình rẻ hơn 44.182 yên mỗi tháng.",
+    "id": "14 bahan makanan yang sama hanya 213 yen lebih murah. Listrik, gas, dan air 3.428 yen lebih mahal per bulan. Beda terbesar adalah sewa: rata-rata 44.182 yen lebih murah per bulan."
+   }
+  },
+  {
+   "id": "commute-bike-train-car",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/DhmuWUEBst1/",
+   "link": "guides/getting-around-without-a-car",
+   "q": {
+    "en": "Bike, train or car: what is the cheapest way to work?",
+    "easy": "じてんしゃ・でんしゃ・くるま、つうきんは どれが やすい？",
+    "ja": "自転車・電車・車、通勤はどれが安い？",
+    "vi": "Xe đạp, tàu hay ô tô: đi làm cách nào rẻ nhất?",
+    "id": "Sepeda, kereta, atau mobil: mana yang termurah untuk bekerja?"
+   },
+   "a": {
+    "en": "Example: 6.6 km each way in Toyama City, 3 years. Bike (with the train in snowy months) ¥122,395, train ¥203,640, small car about ¥361,000. The car price does not include the car itself, voluntary insurance or inspection fees.",
+    "easy": "れい：とやましで かたみち 6.6キロ、3ねん。じてんしゃ（ゆきの 月は でんしゃ）122,395えん、でんしゃ 203,640えん、けいじどうしゃ やく 361,000えん。くるまの ねだん・にんいほけん・しゃけんは はいって いません。",
+    "ja": "例：富山市で片道6.6km、3年間。自転車（雪の月は電車）122,395円、電車203,640円、軽自動車 約361,000円。車の値段・任意保険・車検の費用は入っていません。",
+    "vi": "Ví dụ: 6,6 km một chiều ở thành phố Toyama, 3 năm. Xe đạp (tháng có tuyết đi tàu) 122.395 yên, tàu 203.640 yên, ô tô nhỏ khoảng 361.000 yên. Chưa tính tiền mua xe, bảo hiểm tự nguyện và phí đăng kiểm.",
+    "id": "Contoh: 6,6 km sekali jalan di Kota Toyama, 3 tahun. Sepeda (naik kereta di bulan bersalju) 122.395 yen, kereta 203.640 yen, mobil kecil sekitar 361.000 yen. Belum termasuk harga mobil, asuransi sukarela, dan biaya inspeksi."
+   }
+  },
+  {
+   "id": "towns-that-pay-you",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/DhnPMzVtHPQ/",
+   "link": "guides/renting-an-apartment",
+   "q": {
+    "en": "Which Toyama towns pay you to move in?",
+    "easy": "ひっこすと おかねが もらえる まちは？",
+    "ja": "引っ越すとお金がもらえる富山の町は？",
+    "vi": "Thị trấn nào ở Toyama hỗ trợ tiền khi bạn chuyển đến?",
+    "id": "Kota mana di Toyama yang memberi uang jika Anda pindah?"
+   },
+   "a": {
+    "en": "Asahi Town: up to ¥800,000 if you move in and start a permanent job in town. Nyuzen and Kurobe also help. Some cities ask for permanent residence, so ask the town hall before you move.",
+    "easy": "あさひまち：まちで せいしゃいんなどの しごとを はじめて ひっこすと、さいだい 80まんえん。にゅうぜんまち・くろべしも あります。えいじゅうの ざいりゅうしかくが いる まちも あります。ひっこす まえに やくばに きいて ください。",
+    "ja": "朝日町：町内で正社員などの仕事に就いて転入すると最大80万円。入善町・黒部市にもあります。永住などの在留資格が条件の市もあるので、引っ越す前に役場に確認してください。",
+    "vi": "Thị trấn Asahi: tối đa 800.000 yên nếu bạn chuyển đến và bắt đầu việc làm chính thức trong thị trấn. Nyuzen và Kurobe cũng có hỗ trợ. Một số thành phố yêu cầu vĩnh trú, nên hãy hỏi tòa thị chính trước khi chuyển.",
+    "id": "Kota Asahi: hingga 800.000 yen jika Anda pindah dan mulai kerja tetap di kota itu. Nyuzen dan Kurobe juga memberi bantuan. Beberapa kota mensyaratkan izin tinggal permanen, jadi tanyakan ke balai kota sebelum pindah."
+   }
+  },
+  {
+   "id": "tokyo-or-toyama-commute",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/DhnDqv6hREw/",
+   "link": "guides/getting-around-without-a-car",
+   "q": {
+    "en": "Tokyo or Toyama: who loses more time going to work?",
+    "easy": "とうきょうと とやま、つうきんは どちらが ながい？",
+    "ja": "東京と富山、通勤時間が長いのは？",
+    "vi": "Tokyo hay Toyama: ở đâu đi làm mất nhiều thời gian hơn?",
+    "id": "Tokyo atau Toyama: di mana perjalanan kerja lebih lama?"
+   },
+   "a": {
+    "en": "There and back on a weekday: 95 minutes in Tokyo, 64 minutes in Toyama. In many parts of Toyama you may need a car. Parking is ¥5,833 a month in Toyama City, ¥27,789 in central Tokyo.",
+    "easy": "へいじつの いきと かえりで、とうきょう 95ふん、とやま 64ふん。とやまは くるまが いる ところが おおいです。ちゅうしゃじょうは 1かげつ とやまし 5,833えん、とうきょう23く 27,789えん。",
+    "ja": "平日の往復で、東京95分、富山64分。富山は車が必要な地域が多いです。駐車場は月に富山市5,833円、東京23区27,789円。",
+    "vi": "Cả đi và về trong ngày thường: Tokyo 95 phút, Toyama 64 phút. Nhiều nơi ở Toyama cần có ô tô. Chỗ đỗ xe mỗi tháng: thành phố Toyama 5.833 yên, 23 quận Tokyo 27.789 yên.",
+    "id": "Pulang-pergi di hari kerja: Tokyo 95 menit, Toyama 64 menit. Banyak tempat di Toyama perlu mobil. Parkir per bulan: Kota Toyama 5.833 yen, 23 distrik Tokyo 27.789 yen."
+   }
+  },
+  {
+   "id": "online-residence-application",
+   "date": "2026-12-30",
+   "ig": "https://www.instagram.com/reel/DhjkS4ARTv0/",
+   "link": "guides/online-residence-application",
+   "q": {
+    "en": "Renewing your status of residence: office or online?",
+    "easy": "ざいりゅうきかんの こうしん、まどぐちと オンライン、どちらが やすい？",
+    "ja": "在留期間の更新、窓口とオンラインはどちらが安い？",
+    "vi": "Gia hạn tư cách lưu trú: nộp ở quầy hay online rẻ hơn?",
+    "id": "Perpanjang izin tinggal: di loket atau online?"
+   },
+   "a": {
+    "en": "For 1 year: ¥33,000 at the office, ¥27,330 online. For 3 months or less the office is ¥330 cheaper. To apply online you need a My Number Card.",
+    "easy": "1ねんの ばあい、まどぐち 33,000えん、オンライン 27,330えん。3かげつまでは まどぐちが 330えん やすいです。オンラインは マイナンバーカードが いります。",
+    "ja": "1年の場合、窓口33,000円、オンライン27,330円。3か月までは窓口が330円安いです。オンラインにはマイナンバーカードが必要です。",
+    "vi": "Với 1 năm: ở quầy 33.000 yên, online 27.330 yên. Từ 3 tháng trở xuống thì ở quầy rẻ hơn 330 yên. Nộp online cần thẻ My Number.",
+    "id": "Untuk 1 tahun: di loket 33.000 yen, online 27.330 yen. Untuk 3 bulan atau kurang, loket 330 yen lebih murah. Untuk online perlu Kartu My Number."
+   }
+  },
+  {
+   "id": "why-toyama-snow",
+   "date": "2026-12-30",
+   "ig": "https://www.instagram.com/reel/DhjpMiqBMrt/",
+   "link": "guides/driving-in-snow",
+   "q": {
+    "en": "Why does Toyama get so much snow?",
+    "easy": "なぜ とやまは ゆきが おおい？",
+    "ja": "なぜ富山は雪が多い？",
+    "vi": "Vì sao Toyama có nhiều tuyết?",
+    "id": "Mengapa Toyama banyak salju?"
+   },
+   "a": {
+    "en": "Cold wind crosses the warm sea, makes snow clouds and hits the 3,000 m Tateyama mountains. Toyama City gets 253 cm of new snow a year, Tokyo 8 cm. Driving on snow with summer tires: ¥6,000 fine for a car.",
+    "easy": "つめたい かぜが あたたかい うみの うえで ゆきの くもを つくり、3,000メートルの たてやまに あたります。1ねんの ゆきは とやまし 253センチ、とうきょう 8センチ。ゆきの みちを なつタイヤで はしると 6,000えんの ばっきんです。",
+    "ja": "冷たい風が暖かい海の上で雪雲を作り、3,000m級の立山にぶつかるからです。1年に降る雪は富山市253cm、東京8cm。雪道を夏タイヤで走ると、普通車で6,000円の反則金です。",
+    "vi": "Gió lạnh đi qua biển ấm tạo mây tuyết rồi gặp dãy Tateyama cao 3.000 m. Mỗi năm thành phố Toyama có 253 cm tuyết mới, Tokyo 8 cm. Chạy ô tô trên đường tuyết bằng lốp mùa hè bị phạt 6.000 yên.",
+    "id": "Angin dingin melewati laut yang hangat, membentuk awan salju, lalu menabrak Pegunungan Tateyama setinggi 3.000 m. Salju baru per tahun: Kota Toyama 253 cm, Tokyo 8 cm. Mengemudi di salju dengan ban musim panas: denda 6.000 yen untuk mobil."
+   }
+  },
+  {
+   "id": "send-money-home",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/DhnYcLROhIv/",
+   "link": "guides/sending-money-abroad",
+   "q": {
+    "en": "You send ¥100,000 home. How much is the fee?",
+    "easy": "10まんえん おくる とき、てすうりょうは いくら？",
+    "ja": "10万円を送金すると、手数料はいくら？",
+    "vi": "Gửi 100.000 yên về nhà: phí bao nhiêu?",
+    "id": "Kirim 100.000 yen ke rumah: berapa biayanya?"
+   },
+   "a": {
+    "en": "Bank counter: ¥7,500 (one bank in Toyama, US dollars). One registered online service: Indonesia ¥976, Vietnam ¥1,244 (31 December 2026). Check the exchange rate too. This is not an ad.",
+    "easy": "ぎんこうの まどぐち：7,500えん（とやまの ある ぎんこう、ドル）。とうろくされた ある オンラインの サービス：インドネシア 976えん、ベトナム 1,244えん（2026年12月31日）。かわせレートも みて ください。こうこくでは ありません。",
+    "ja": "銀行の窓口：7,500円（富山のある銀行、米ドル）。登録されたあるオンラインサービス：インドネシア976円、ベトナム1,244円（2026年12月31日）。為替レートも確認してください。広告ではありません。",
+    "vi": "Quầy ngân hàng: 7.500 yên (một ngân hàng ở Toyama, đô la Mỹ). Một dịch vụ online có đăng ký: Indonesia 976 yên, Việt Nam 1.244 yên (31/12/2026). Hãy xem cả tỷ giá. Đây không phải quảng cáo.",
+    "id": "Loket bank: 7.500 yen (satu bank di Toyama, dolar AS). Satu layanan online terdaftar: Indonesia 976 yen, Vietnam 1.244 yen (31 Desember 2026). Periksa juga kursnya. Ini bukan iklan."
+   }
+  },
+  {
+   "id": "high-medical-costs",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/DhmRrRBx1uo/",
+   "link": "guides/high-medical-costs",
+   "q": {
+    "en": "A ¥1,000,000 hospital bill: how much do you pay?",
+    "easy": "びょういんの おかねが 100まんえん。いくら はらう？",
+    "ja": "医療費が100万円。いくら払う？",
+    "vi": "Viện phí 1.000.000 yên: bạn trả bao nhiêu?",
+    "id": "Tagihan rumah sakit 1.000.000 yen: berapa yang Anda bayar?"
+   },
+   "a": {
+    "en": "Health insurance has a monthly cap. Age 69 or under: ¥92,940 if your monthly pay level is ¥280,000–500,000, and ¥61,500 if it is ¥260,000 or less. Show your My Number health insurance card at the hospital.",
+    "easy": "けんこうほけんには 1かげつの じょうげんが あります。69さいまで：げっしゅうの めやすが 28まん〜50まんえんの ひとは 92,940えん、26まんえんまでの ひとは 61,500えん。びょういんで マイナほけんしょうを みせて ください。",
+    "ja": "健康保険には1か月の上限があります。69歳以下で、標準報酬月額が28万〜50万円の人は92,940円、26万円以下の人は61,500円。病院ではマイナ保険証を見せてください。",
+    "vi": "Bảo hiểm y tế có mức trần mỗi tháng. Từ 69 tuổi trở xuống: 92.940 yên nếu mức lương tháng là 280.000–500.000 yên, 61.500 yên nếu từ 260.000 yên trở xuống. Hãy đưa thẻ My Number dùng làm thẻ bảo hiểm ở bệnh viện.",
+    "id": "Asuransi kesehatan punya batas bulanan. Usia 69 tahun ke bawah: 92.940 yen jika tingkat gaji bulanan 280.000–500.000 yen, 61.500 yen jika 260.000 yen atau kurang. Tunjukkan Kartu My Number sebagai kartu asuransi di rumah sakit."
+   }
+  },
+  {
+   "id": "pension-lump-sum",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/DhmrMA3hqPX/",
+   "link": "guides/pension-lump-sum",
+   "q": {
+    "en": "Leaving Japan: can you get pension money back?",
+    "easy": "にほんを でる とき、ねんきんの おかねは もどる？",
+    "ja": "日本を出るとき、年金のお金は戻る？",
+    "vi": "Rời Nhật: có nhận lại tiền nenkin được không?",
+    "id": "Meninggalkan Jepang: bisakah uang pensiun kembali?"
+   },
+   "a": {
+    "en": "Yes, part of it, if you have 6 months or more and less than 10 years of pension. Claim within 2 years after you leave. Example: average pay ¥200,000 for 3 years, about ¥525,000 after tax. Those years are then erased from your record.",
+    "easy": "はい、いちぶが もどります（6かげつ いじょう、10ねん みまんの ひと）。にほんを でてから 2ねん いないに だします。れい：へいきん 20まんえんで 3ねん、ぜいきんの あと やく 525,000えん。もらうと、その きかんの きろくは なくなります。",
+    "ja": "はい、一部が戻ります（加入6か月以上、10年未満の人）。出国から2年以内に請求します。例：平均の給与20万円で3年なら、税引き後で約525,000円。受け取ると、その期間の記録はなくなります。",
+    "vi": "Có, một phần, nếu bạn đóng từ 6 tháng trở lên và dưới 10 năm. Nộp đơn trong vòng 2 năm sau khi rời Nhật. Ví dụ: lương trung bình 200.000 yên trong 3 năm, khoảng 525.000 yên sau thuế. Sau khi nhận, thời gian đóng đó bị xóa.",
+    "id": "Ya, sebagian, jika Anda ikut 6 bulan atau lebih dan kurang dari 10 tahun. Ajukan dalam 2 tahun setelah keluar dari Jepang. Contoh: gaji rata-rata 200.000 yen selama 3 tahun, sekitar 525.000 yen setelah pajak. Setelah itu catatan masa itu dihapus."
+   }
+  },
+  {
+   "id": "salary-model-case",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/DhmrR34R0Jj/",
+   "link": "take-home-pay",
+   "q": {
+    "en": "Factory job, ¥207,000 a month: how much is left?",
+    "easy": "こうじょうの しごと、月 207,000えん。いくら のこる？",
+    "ja": "工場の仕事、月207,000円。いくら残る？",
+    "vi": "Việc nhà máy, 207.000 yên/tháng: còn lại bao nhiêu?",
+    "id": "Kerja pabrik, 207.000 yen sebulan: sisa berapa?"
+   },
+   "a": {
+    "en": "Model case, not a real person: with 10 hours of overtime, take-home is about ¥186,600 in the first year. After rent, food, power and phone, about ¥54,000 is left. Try your own pay in our calculator.",
+    "easy": "モデルケースです（ほんとうの ひとでは ありません）。ざんぎょう 10じかんで、1ねんめの てどりは やく 186,600えん。やちん・たべもの・でんき・でんわを はらうと やく 54,000えん のこります。じぶんの きゅうりょうでも けいさんできます。",
+    "ja": "モデルケースです（実在の人ではありません）。残業10時間で、1年目の手取りは約186,600円。家賃・食費・光熱費・電話などを払うと約54,000円残ります。自分の給料でも計算できます。",
+    "vi": "Ví dụ mẫu, không phải người thật: làm thêm 10 giờ, năm đầu thực nhận khoảng 186.600 yên. Sau tiền nhà, ăn uống, điện nước, điện thoại còn khoảng 54.000 yên. Hãy thử tính với lương của bạn.",
+    "id": "Contoh, bukan orang sungguhan: dengan lembur 10 jam, gaji bersih tahun pertama sekitar 186.600 yen. Setelah sewa, makan, listrik-air, dan telepon, sisa sekitar 54.000 yen. Coba hitung dengan gaji Anda sendiri."
+   }
+  },
+  {
+   "id": "first-payday",
+   "date": "2026-12-31",
+   "ig": "https://www.instagram.com/reel/Dhmq8t1BMnx/",
+   "link": "guides/pay-slip",
+   "q": {
+    "en": "When is your first payday in Japan?",
+    "easy": "にほんで はじめての きゅうりょうは いつ？",
+    "ja": "日本で初めての給料日はいつ？",
+    "vi": "Ở Nhật, khi nào nhận lương đầu tiên?",
+    "id": "Kapan gaji pertama di Jepang?"
+   },
+   "a": {
+    "en": "It can take 54 days. Example: you start on April 1, the company closes the month on April 30 and pays on May 25. Other companies are faster. Ask the closing day and the payday before you start.",
+    "easy": "54日 かかる ことも あります。れい：4月1日に はじめて、しめびが 4月30日、しはらいびが 5月25日。もっと はやい かいしゃも あります。しめびと しはらいびを さきに きいて ください。",
+    "ja": "54日かかることもあります。例：4月1日に入社、締め日が4月30日、支払日が5月25日。もっと早い会社もあります。働く前に締め日と支払日を聞いてください。",
+    "vi": "Có thể mất 54 ngày. Ví dụ: bắt đầu ngày 1/4, chốt công ngày 30/4, trả lương ngày 25/5. Có công ty trả sớm hơn. Hãy hỏi ngày chốt công và ngày trả lương trước khi vào làm.",
+    "id": "Bisa 54 hari. Contoh: mulai 1 April, tutup buku 30 April, gajian 25 Mei. Ada perusahaan yang lebih cepat. Tanyakan tanggal tutup buku dan tanggal gajian sebelum mulai."
+   }
+  }
+ ]
+}

@@ -29,6 +29,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
 import readable  # noqa: E402  article text -> easy-to-scan blocks
 import paycalc  # noqa: E402  take-home pay calculator
+import videos  # noqa: E402  answers from our reels
 import paidleave  # noqa: E402  paid leave calculator
 import minwage  # noqa: E402  minimum wage table
 import garbagetable  # noqa: E402  garbage bags by municipality
@@ -1229,6 +1230,8 @@ def build_home(lang):
                   f'<p class="nmeta"><time datetime="{n["date"]}">{esc(short_date(n["date"], lang))}</time> · {esc(t(lang, "cat_" + n["category"]))}</p>'
                   f'<h3><a href="{url}">{esc(news_title(n, lang))}</a></h3></article>')
     body += "\n" + band(f'{sea}<div class="shead"><h2 class="sh">{esc(t(lang, "home_news"))}</h2><a href="/{lang}/news/">{esc(t(lang, "all_news"))} →</a></div><div class="ngrid">{cards}</div>', cls="tint")
+    # 5b. Our videos: the answers (moved up under the hero for visitors from Instagram, site.js)
+    body += "\n" + band(videos.strip(globals(), lang), cls="home-videos")
     # 6. Life guides
     tiles = "".join(f'<li><a class="ptile" href="/{lang}/guides/#topic-{x["id"]}" data-cta="home_guide_topic">{topic_photo(x)}<b>{esc(x["title"][lang])}</b></a></li>' for x in GUIDE_TOPICS)
     first = "".join(f'<a class="chip" href="/{lang}/guides/{g["slug"]}/" data-cta="home_guide">{esc((g["lang"].get(lang) or g["lang"]["en"])["title"])}</a>' for g in home_guides(lang))
@@ -2270,6 +2273,9 @@ def auto_card(j, lang, linked=True, opened=False):
 # Single Hello Work listings in Google. Off since 2026-12-30: 0 clicks from 327 views in 3 weeks, and the same listing is on many
 # other sites. Town, job-type and employer pages stay in search. True brings back the pages and their JobPosting data.
 JOB_PAGES_IN_SEARCH = False
+# Town x job-type pages are the same listings in five languages. easy/vi/id were shown 3 times and never clicked in three weeks,
+# so only these two stay in search while Google re-rates the site (2027-01-01). Undo: list(LANGS)
+TOWN_JOB_SEARCH_LANGS = ("ja", "en")
 JOB_PAGE_LANGS = ("ja", "en")  # one page per listing (Google job search); other languages show the card only
 EMP_SCHEMA = {"full_time": "FULL_TIME", "part_time": "PART_TIME", "contract": "TEMPORARY", "dispatch": "TEMPORARY"}
 PER_SCHEMA = {"month": "MONTH", "hour": "HOUR", "day": "DAY", "year": "YEAR"}
@@ -2788,7 +2794,9 @@ def build_jobs_citycat(lang, r, cat, items):
                  for s in cat_guides if s in GUIDE_BY_SLUG and lang in GUIDE_BY_SLUG[s]["lang"]]
     page(lang, path, t(lang, "jobs_citycat_title", city=city, cat=catn, n=n), t(lang, "jobs_citycat_desc", city=city, cat=catn, n=n), body,
          section="jobs", alternates=alts(lambda l: f"/{l}/jobs/{region_slug(r)}/{cat}/"),
-         jsonld=[crumbs_ld(crumbs), collection_ld(h1, path, lang, cat_parts)], slim=True, lastmod=last)
+         hreflang={l: f"/{l}/jobs/{region_slug(r)}/{cat}/" for l in TOWN_JOB_SEARCH_LANGS} if lang in TOWN_JOB_SEARCH_LANGS else {lang: path},
+         jsonld=[crumbs_ld(crumbs), collection_ld(h1, path, lang, cat_parts)], slim=True, lastmod=last,
+         noindex=lang not in TOWN_JOB_SEARCH_LANGS)
 
 
 def build_jobs_city(lang, r, items):
@@ -3891,6 +3899,7 @@ def main():
                 build_company_closed(c, lang)
         build_students(lang)
         build_perks(lang)
+        videos.build(globals(), lang)
         paycalc.build(globals(), lang)
         paidleave.build(globals(), lang)
         if HELP:
