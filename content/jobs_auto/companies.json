@@ -16921,7 +16921,7 @@
   "links": [],
   "site_foreign_words": [],
   "site_title": "社会福祉法人　富山市桜谷福祉会",
-  "site_checked": "2026-12-02"
+  "site_checked": "2027-01-02"
  },
  "医療法人社団藤聖会 上市老人保健施設つるぎの庭": {
   "employees": 1000,
@@ -17034,7 +17034,7 @@
   ],
   "site_foreign_words": [],
   "site_title": "八尾クリニック",
-  "site_checked": "2026-12-02"
+  "site_checked": "2027-01-02"
  },
  "株式会社 ホクタテ": {
   "employees": 1561,
@@ -17087,26 +17087,54 @@
    [
     "≫企業サイトへ",
     "https://www.hokutate.co.jp/"
+   ],
+   [
+    "ABOUT USホクタテについて ホクタテについてもっと知る≫",
+    "https://www.hokutate.co.jp/about"
+   ],
+   [
+    "ACTION PLAN行動計画 取り組みについてもっと知る≫",
+    "https://www.hokutate.co.jp/action_plan"
+   ],
+   [
+    "新卒入社 FM事業本部2020年入社",
+    "https://www.hokutate.co.jp/recruit/work/interview/employee-01"
+   ],
+   [
+    "キャリア入社 FM事業本部2021年入社",
+    "https://www.hokutate.co.jp/recruit/work/interview/employee-02"
+   ],
+   [
+    "キャリア入社 ビジネスソリューション事業本部2023年入社",
+    "https://www.hokutate.co.jp/recruit/work/interview/employee-03"
+   ],
+   [
+    "キャリア入社 ビジネスソリューション事業本部2013年入社",
+    "https://www.hokutate.co.jp/recruit/work/interview/employee-04"
+   ],
+   [
+    "READ MORE",
+    "https://www.hokutate.co.jp/recruit//work/training"
    ]
   ],
   "site_foreign_words": [],
   "site_title": "富山・石川・福井のファシリティマネジメントカンパニー | ホクタテ",
-  "site_checked": "2026-12-02"
+  "site_checked": "2027-01-02"
  },
  "宮口建設 株式会社": {
   "employees": 34,
   "founded": "1923",
-  "hw_checked": "2026-12-02"
+  "hw_checked": "2027-01-02"
  },
  "株式会社 陽光産業": {
   "employees": 20,
   "founded": "1982",
-  "hw_checked": "2026-12-02"
+  "hw_checked": "2027-01-02"
  },
  "株式会社 カズミワークス": {
   "employees": 15,
   "founded": "1979",
-  "hw_checked": "2026-12-02"
+  "hw_checked": "2027-01-02"
  },
  "ユースタイルラボラトリー 株式会社": {
   "employees": 1200,
@@ -19607,11 +19635,6 @@
   "site_title": "",
   "site_checked": "2026-12-04"
  },
- "協同組合とやまオムニパーク": {
-  "employees": 6,
-  "founded": "1985",
-  "hw_checked": "2026-12-04"
- },
  "株式会社MOVEONホールディングス": {
   "employees": 68,
   "founded": "2021",
@@ -19930,75 +19953,6 @@
   "employees": 68,
   "founded": "1995",
   "hw_checked": "2026-12-04"
- },
- "グルメフーズ 株式会社": {
-  "employees": 40,
-  "founded": "1971",
-  "website": "https://gourmet-f.jp/",
-  "site_ok": true,
-  "site_url": "https://gourmet-f.jp/",
-  "recruit_url": "https://gourmet-f.jp/recruit/",
-  "links": [
-   [
-    "サービス案内",
-    "https://gourmet-f.jp/service/"
-   ],
-   [
-    "食の安全について",
-    "https://gourmet-f.jp/foodsafety/"
-   ],
-   [
-    "会社概要",
-    "https://gourmet-f.jp/about/"
-   ],
-   [
-    "お知らせ",
-    "https://gourmet-f.jp/news/"
-   ],
-   [
-    "求人情報",
-    "https://gourmet-f.jp/recruit/"
-   ],
-   [
-    "お問い合わせ",
-    "https://gourmet-f.jp/contact/"
-   ],
-   [
-    "メールフォームはこちら →",
-    "https://gourmet-f.jp/contact"
-   ],
-   [
-    "・日替わり弁当",
-    "http://www.lunch.co.jp/lunch/"
-   ],
-   [
-    "・日替わりヘルシー弁当",
-    "http://www.lunch.co.jp/kenbizen/"
-   ],
-   [
-    "・季節限定弁当",
-    "http://gourmet-f.jp/wp-content/uploads/2026/04/20260417102354.pdf"
-   ],
-   [
-    "・焼き立てくらぶ",
-    "https://coppeclub.com/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "グルメフーズ株式会社 – 富山県呉西地区の仕出し宅配弁当はグルメフーズにお任せ下さい。",
-  "site_checked": "2026-12-04"
- },
- "株式会社 エバタ技建工業": {
-  "employees": 9,
-  "founded": "2000",
-  "website": "https://youtu.be/0MpxkwASTkw",
-  "site_ok": true,
-  "site_url": "https://youtu.be/0MpxkwASTkw",
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "- YouTube",
-  "site_checked": "2026-12-04"
  },
  "株式会社 高岡製作所": {
   "employees": 60,
@@ -20376,23 +20330,6 @@
   "site_foreign_words": [],
   "site_title": "総合建設 株式会社 森組 [富山県] - 総合工事業・建築士事務所・建築家との家づくり",
   "site_checked": "2026-12-04"
- },
- "株式会社 延楽": {
-  "employees": 44,
-  "founded": "1937",
-  "website": "http://www.enraku.com",
-  "site_ok": false,
-  "site_url": "",
-  "recruit_url": "",
-  "links": [],
-  "site_foreign_words": [],
-  "site_title": "",
-  "site_checked": "2026-12-04"
- },
- "北陸シンコウ協同組合": {
-  "employees": 4,
-  "founded": "2006",
-  "hw_checked": "2026-12-04"
  },
  "株式会社 ミレニアム": {
   "employees": 30,
@@ -25201,151 +25138,6 @@
   "site_title": "株式会社ジェットシステム",
   "site_checked": "2026-12-10"
  },
- "アート引越センター 株式会社": {
-  "employees": 3844,
-  "founded": "1976",
-  "website": "http://www.the0123.com",
-  "site_ok": true,
-  "site_url": "https://www.the0123.com",
-  "recruit_url": "https://www.the0123.com/company/recruit/",
-  "links": [
-   [
-    "会社について",
-    "https://www.the0123.com/company/recruit/company.html"
-   ],
-   [
-    "働く環境について",
-    "https://www.the0123.com/company/recruit/environment.html"
-   ],
-   [
-    "#01 藤原 郁輝",
-    "https://www.the0123.com/company/recruit/new/interview/02.html"
-   ],
-   [
-    "#02 豊嶋 一樹",
-    "https://www.the0123.com/company/recruit/new/interview/04.html"
-   ],
-   [
-    "#03 松岡 菜都",
-    "https://www.the0123.com/company/recruit/new/interview/05.html"
-   ],
-   [
-    "#04 齋藤 拓",
-    "https://www.the0123.com/company/recruit/new/interview/06.html"
-   ],
-   [
-    "#05 七野 紗月",
-    "https://www.the0123.com/company/recruit/new/interview/07.html"
-   ],
-   [
-    "#06 樽澤 茜",
-    "https://www.the0123.com/company/recruit/new/interview/08.html"
-   ],
-   [
-    "#07 金谷 洋佑",
-    "https://www.the0123.com/company/recruit/new/interview/09.html"
-   ],
-   [
-    "新規大卒採用情報",
-    "https://www.the0123.com/company/recruit/new/"
-   ],
-   [
-    "#01 笠井 廣太郎",
-    "https://www.the0123.com/company/recruit/career/interview/09.html"
-   ],
-   [
-    "#02 岡田 良真",
-    "https://www.the0123.com/company/recruit/career/interview/10.html"
-   ],
-   [
-    "#03 藤田 晴也",
-    "https://www.the0123.com/company/recruit/career/interview/11.html"
-   ],
-   [
-    "#04 酒葉 大",
-    "https://www.the0123.com/company/recruit/career/interview/12.html"
-   ],
-   [
-    "#05 森谷 健太郎",
-    "https://www.the0123.com/company/recruit/career/interview/13.html"
-   ],
-   [
-    "#06 嶋岡 将太",
-    "https://www.the0123.com/company/recruit/career/interview/14.html"
-   ],
-   [
-    "#07 鶴林 希美",
-    "https://www.the0123.com/company/recruit/career/interview/15.html"
-   ],
-   [
-    "キャリア採用情報",
-    "https://www.the0123.com/company/recruit/career/"
-   ],
-   [
-    "#01 奥 咲",
-    "https://www.the0123.com/company/recruit/highschool/interview/oku.html"
-   ],
-   [
-    "#02 神保 雄太郎",
-    "https://www.the0123.com/company/recruit/highschool/interview/jinbo.html"
-   ],
-   [
-    "#03 石川 美羽",
-    "https://www.the0123.com/company/recruit/highschool/interview/ishikawa.html"
-   ],
-   [
-    "#04 藤田 寿希斗",
-    "https://www.the0123.com/company/recruit/highschool/interview/fujita.html"
-   ],
-   [
-    "高卒採用情報",
-    "https://www.the0123.com/company/recruit/highschool/"
-   ],
-   [
-    "アルバイトはこちら",
-    "https://the0123-job.net/jobfind-pc/"
-   ],
-   [
-    "採用サイトTOP",
-    "https://www.the0123.com/company/recruit/"
-   ],
-   [
-    "よくある質問",
-    "https://www.the0123.com/company/recruit/faq.html"
-   ],
-   [
-    "採用に関するお問い合わせ",
-    "https://www.the0123.com/webforms/artal/frmartrec00.aspx"
-   ],
-   [
-    "コーポレートサイト",
-    "https://www.the0123.com/company/"
-   ],
-   [
-    "就活ハラスメント防止への取り組み",
-    "https://www.the0123.com/company/recruit/harassment.html"
-   ],
-   [
-    "MAP",
-    "https://maps.app.goo.gl/htv1FxxLsEvKmrUA8"
-   ],
-   [
-    "教育・研修制度",
-    "https://www.the0123.com/company/recruit/new/training.html"
-   ],
-   [
-    "募集について",
-    "https://www.the0123.com/company/recruit/new/description.html"
-   ],
-   [
-    "応募はこちら",
-    "https://job.mynavi.jp/27/pc/corp3956/sem.html"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "引っ越し見積もり無料！｜引越しはアート引越センター【公式】",
-  "site_checked": "2026-12-10"
- },
  "琥双建設株式会社": {
   "employees": 3,
   "founded": "2014",
@@ -25663,323 +25455,6 @@
   ],
   "site_foreign_words": [],
   "site_title": "株式会社渡製作所 | 産業機械・省力化装置設計製作 部品加工",
-  "site_checked": "2026-12-16"
- },
- "ルートインジャパン株式会社 ホテルルートイン高岡駅前": {
-  "employees": 21889,
-  "founded": "1977",
-  "website": "http://www.route-inn.co.jp/",
-  "site_ok": true,
-  "site_url": "https://www.route-inn.co.jp/",
-  "recruit_url": "https://www.route-inn.co.jp/company/recruit/",
-  "links": [
-   [
-    "ルートイングランティア",
-    "https://www.hotel-grantia.co.jp/"
-   ],
-   [
-    "グランヴィリオホテル",
-    "https://www.grandvrio-hotelresort.com/"
-   ],
-   [
-    "アークホテル",
-    "https://www.ark-hotel.co.jp/"
-   ],
-   [
-    "English",
-    "https://www.en.route-inn.co.jp/language/"
-   ],
-   [
-    "简体中文",
-    "https://www.zh-cn.route-inn.co.jp/language/"
-   ],
-   [
-    "繁體中文",
-    "https://www.zh-tw.route-inn.co.jp/language/"
-   ],
-   [
-    "한국어",
-    "https://www.ko.route-inn.co.jp/language/"
-   ],
-   [
-    "日本語",
-    "https://www.route-inn.co.jp/"
-   ],
-   [
-    "予約確認・キャンセル",
-    "https://reserve.route-inn.co.jp/search?code=d82c524c-64cf-4786-9609-16fcbf7c7ed5"
-   ],
-   [
-    "会員ログイン",
-    "https://reserve.route-inn.co.jp/sign-in?code=d82c524c-64cf-4786-9609-16fcbf7c7ed5"
-   ],
-   [
-    "法人ログイン",
-    "https://www.route-inn.co.jp/corporate/"
-   ],
-   [
-    "ホテル・施設一覧",
-    "https://www.route-inn.co.jp/hotel_list/"
-   ],
-   [
-    "ルートインでの過ごし方",
-    "https://www.route-inn.co.jp/stay/"
-   ],
-   [
-    "公式サイト予約特典",
-    "https://www.route-inn.co.jp/benefits/"
-   ],
-   [
-    "ポイントのご案内",
-    "https://routeinnhotels-point.com/"
-   ],
-   [
-    "よくあるご質問",
-    "https://www.route-inn.co.jp/faq/"
-   ],
-   [
-    "2027卒採用MYPAGE",
-    "https://mypage.3010.i-webs.jp/route-inn2027/"
-   ],
-   [
-    "2028卒採用MYPAGE",
-    "https://mypage.3010.i-webs.jp/route-inn2028/"
-   ],
-   [
-    "新卒採用特設サイト",
-    "https://www.route-inn-recruit.jp/"
-   ],
-   [
-    "中途採用情報",
-    "https://route-inn-job.net/career/"
-   ],
-   [
-    "パートアルバイト採用情報",
-    "https://route-inn-job.net/jobfind-pc/"
-   ],
-   [
-    "事前カード決済について",
-    "https://www.route-inn.co.jp/reserve_rules/creditcard/"
-   ],
-   [
-    "宿泊約款",
-    "https://www.route-inn.co.jp/yakkan/"
-   ],
-   [
-    "地図から探す",
-    "https://www.route-inn.co.jp/hotel_list/area/"
-   ],
-   [
-    "新規オープンホテル一覧",
-    "https://www.route-inn.co.jp/open_plan/"
-   ],
-   [
-    "今後のホテルオープン情報一覧",
-    "https://www.route-inn.co.jp/open_plan/detail.php"
-   ],
-   [
-    "ホテルブランド一覧",
-    "https://www.route-inn.co.jp/brand/"
-   ],
-   [
-    "付帯施設",
-    "https://www.route-inn.co.jp/hotel_list/index2.php"
-   ],
-   [
-    "阿蘇リゾート グランヴィリオホテルゴルフ場",
-    "https://www.grandvrio-hotelresort.com/aso/golf/"
-   ],
-   [
-    "上田丸子グランヴィリオ ゴルフ倶楽部",
-    "https://www.grandvrio-golfclub.com/maruko/"
-   ],
-   [
-    "上田菅平高原 グランヴィリオ ゴルフ倶楽部",
-    "https://www.grandvrio-golfclub.com/sugadaira/"
-   ],
-   [
-    "スキー場",
-    "https://ski-davos.jp"
-   ],
-   [
-    "菅平高原 奥ダボススノーパーク",
-    "https://ski-davos.jp/"
-   ],
-   [
-    "ビジネス",
-    "https://www.route-inn.co.jp/stay/stay_business.php"
-   ],
-   [
-    "トラベル",
-    "https://www.route-inn.co.jp/stay/stay_travel.php"
-   ],
-   [
-    "スポーツ",
-    "https://www.route-inn.co.jp/stay/stay_sports.php"
-   ],
-   [
-    "お問い合わせ",
-    "https://www.route-inn.co.jp/contact/"
-   ],
-   [
-    "一般のお客様",
-    "https://www.route-inn.co.jp/contact_public/"
-   ],
-   [
-    "法人のお客様",
-    "https://www.route-inn.co.jp/contact_houjin/"
-   ],
-   [
-    "お知らせ",
-    "https://www.route-inn.co.jp/news/"
-   ],
-   [
-    "おすすめプラン・お得なツアー",
-    "https://www.route-inn.co.jp/internet_tour/"
-   ],
-   [
-    "キャンペーン情報",
-    "https://www.route-inn.co.jp/campaign/"
-   ],
-   [
-    "インターネット会員利用規約",
-    "https://www.route-inn.co.jp/reserve_rules/kiyaku/"
-   ],
-   [
-    "カスタマーハラスメントに対する基本方針",
-    "https://www.route-inn.co.jp/yakkan/images/customerharassment_routeinn.pdf"
-   ],
-   [
-    "ルートインホテルズ公式アプリ",
-    "https://www.route-inn.co.jp/application/"
-   ],
-   [
-    "ルートインのバイキング朝食",
-    "https://www.route-inn.co.jp/breakfast/"
-   ],
-   [
-    "Eco DE ルートイン",
-    "https://www.route-inn.co.jp/news/88/"
-   ],
-   [
-    "オリジナルキャラクター ルートン",
-    "https://www.routeinnhotels-ruton.com/"
-   ],
-   [
-    "ルートンOnlineStore",
-    "https://fan-xross-mall.com/shops/ruton-onlinestore"
-   ],
-   [
-    "FUN!JOY!STADIUM",
-    "http://www.route-inn.co.jp/fjstadium/"
-   ],
-   [
-    "バリアフリールーム",
-    "https://www.route-inn.co.jp/barrierfree/"
-   ],
-   [
-    "電気自動車用充電スタンド設置ホテル一覧",
-    "https://www.route-inn.co.jp/hotel_list/index_e-station.html"
-   ],
-   [
-    "旅びとよ（客室設置情報誌）のご紹介",
-    "https://www.route-inn.co.jp/tabibitoyo/"
-   ],
-   [
-    "食物アレルギー物質の表示について",
-    "https://www.route-inn.co.jp/allergy/"
-   ],
-   [
-    "メールマガジンの登録",
-    "https://www.route-inn.co.jp/dm/"
-   ],
-   [
-    "上田カリーの紹介",
-    "https://www.route-inn.co.jp/ueda_carry/"
-   ],
-   [
-    "ルートイングループ共通お食事券のご案内",
-    "https://www.route-inn.co.jp/news/64/"
-   ],
-   [
-    "インターネット予約について",
-    "https://www.route-inn.co.jp/reserve_rules/"
-   ],
-   [
-    "会社情報",
-    "https://www.route-inn.co.jp/company/"
-   ],
-   [
-    "会社概要",
-    "https://www.route-inn.co.jp/company/about/"
-   ],
-   [
-    "代表挨拶",
-    "https://www.route-inn.co.jp/company/greeting/"
-   ],
-   [
-    "求人情報",
-    "https://www.route-inn.co.jp/company/recruit/"
-   ],
-   [
-    "ルートイングループのSDGs",
-    "https://www.route-inn.co.jp/sdgs/"
-   ],
-   [
-    "TVCM特設サイト",
-    "https://www.route-inn.co.jp/ad_gallery/tv/"
-   ],
-   [
-    "CSR活動について",
-    "https://www.route-inn.co.jp/company/csr/"
-   ],
-   [
-    "プライバシーポリシー",
-    "https://www.route-inn.co.jp/company/privacy/"
-   ],
-   [
-    "特定商取引法に基づく表記",
-    "https://www.route-inn.co.jp/transaction/"
-   ],
-   [
-    "取材・撮影等に関するご案内",
-    "https://www.route-inn.co.jp/press/"
-   ],
-   [
-    "マルチステークホルダー方針",
-    "https://www.route-inn.co.jp/multistakeholder/"
-   ],
-   [
-    "ルートインホテルズ女子陸上部",
-    "https://www.route-inn.co.jp/track_field/"
-   ],
-   [
-    "ルートインホテルズ女子バレーボール部",
-    "https://www.route-inn.co.jp/volleyball/"
-   ],
-   [
-    "ゴルフ場GOLF",
-    "https://www.route-inn.co.jp/golf/"
-   ],
-   [
-    "女子バレーボール部VOLLEYBALL",
-    "https://route-inn.co.jp/volleyball"
-   ],
-   [
-    "予約確認・キャンセル",
-    "https://reserve.route-inn.co.jp/search?code="
-   ],
-   [
-    "会員ログイン",
-    "https://reserve.route-inn.co.jp/sign-in?code="
-   ],
-   [
-    "旧予約システムの予約確認・キャンセルはこちら",
-    "https://www.route-inn.com/stays/rinn/g_check/"
-   ]
-  ],
-  "site_foreign_words": [],
-  "site_title": "【公式なら最安値】ルートインホテルズ | ホテル・ビジネスホテルの宿泊予約",
   "site_checked": "2026-12-16"
  },
  "株式会社 ワールドインテック": {
