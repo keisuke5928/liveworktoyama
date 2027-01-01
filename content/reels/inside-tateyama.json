@@ -120,9 +120,9 @@
      },
      {
       "at": [
-       137.628,
+       137.624,
        36.5735,
-       300
+       1750
       ],
       "line": 1,
       "text": "Granite",
@@ -133,10 +133,11 @@
       "at": [
        137.606,
        36.5735,
-       -1500
+       -3000
       ],
       "text": "Inside: estimated · Height ×2",
-      "kind": "sm"
+      "kind": "sm",
+      "stay": true
      }
     ]
    },
@@ -208,10 +209,12 @@
       "at": [
        137.592,
        36.5735,
-       900
+       -3000
       ],
       "text": "Inside: estimated",
-      "kind": "sm"
+      "kind": "sm",
+      "stay": true,
+      "dx": 70
      }
     ]
    },
@@ -273,11 +276,13 @@
       "at": [
        137.563,
        36.5,
-       300
+       -3000
       ],
       "text": "Old shape: a guess",
       "sub": "むかしの かたちは よそう",
-      "kind": "sm"
+      "kind": "sm",
+      "stay": true,
+      "dx": 260
      }
     ]
    },
@@ -637,7 +642,6 @@
        1500
       ],
       "text": "Volcano",
-      "dy": 90,
       "dx": -50,
       "sub": "220,000 years old",
       "kind": "yl"
@@ -655,7 +659,7 @@
       "at": [
        137.7,
        36.5735,
-       0
+       1400
       ],
       "text": "Youngest granite",
       "sub": "800,000 years old",
@@ -665,10 +669,11 @@
       "at": [
        137.618,
        36.5735,
-       -2600
+       -3000
       ],
       "text": "Inside: estimated · Height ×2",
-      "kind": "sm"
+      "kind": "sm",
+      "stay": true
      }
     ]
    }

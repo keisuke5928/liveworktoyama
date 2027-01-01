@@ -4,7 +4,7 @@
 //   id     the file name; guide = the guide it leads to
 //   map.shots [{map:"wide"|"near"|"cut", cam:[from, to], lines:[{voice, title:[..], easy}], labels:[..], fx:[..], snow:[a, b]}]
 //     cam     wide / near: [lon, lat, distance, pitch, heading (0 = looking north)];  cut: [km from the left, height m, distance]
-//     labels  {at:[lon, lat, height m] or [km, height m] (cut), text, sub, kind:"pin"|"big"|"y"|"r", line: shown from this line, dx, dy (px), after: seconds later, until: gone from this spoken line}
+//     labels  {at:[lon, lat, height m] or [km, height m] (cut), text, sub, kind:"pin"|"big"|"y"|"r", line: shown from this line, dx, dy (px), after: seconds later, until: gone from this spoken line, stay: true = a note that never leaves the screen (tateyama)}
 //     fx      wind, clouds, columns, towers, rise, fall (snow), current / bay / deep (fish; add low on the end card), melt (snow water), boat (drawn in tools/map_scene.js); snow = how white the land is, from -> to
 //     towns   true = draw the 15 towns; light:[{town:"滑川市", line, color:"y"|"o"|"w"}] fills one from that spoken line (near map only)
 //     bars    [{at:[lon, lat], v, max (the value of the tallest bar), text, sub, line, color, dx, dy}] a bar that grows on the near map, with its label
@@ -75,7 +75,7 @@ export function composeMap(cfg, root) {
     (s.labels || []).forEach((l, i) => {
       const a = (l.line ? st[l.line] - 0.02 : t) + (l.after || 0), z = l.until ? st[l.until] : t + d, id = `m${k}x${i}`;
       clip(id, a, z - a, `<div class="lb" id="${id}p"><span class="${l.kind || 'pin'}" id="${id}s">${rich(l.text)}${l.sub ? `<i>${esc(l.sub)}</i>` : ''}</span></div>`);
-      if (film) js += `tl.set("#${id}p",{x:${l.xy[0]},y:${l.xy[1]}},0);`; else marks.push({ id: `${id}p`, at: l.at, dx: l.dx || 0, dy: l.dy || 0 });
+      if (film) js += `tl.set("#${id}p",{x:${l.xy[0]},y:${l.xy[1]}},0);`; else marks.push({ id: `${id}p`, at: l.at, dx: l.dx || 0, dy: l.dy || 0, stay: l.stay });
       if (k || l.line) { pop(`#${id}s`, a + (l.line ? 0.05 : 0.3 + i * 0.12), 20); if (l.line) sfx.push(['pop', a + 0.05, 0.5]); }
     });
     if (s.panel) {

@@ -138,7 +138,7 @@ function draw(t) {
     const el = document.getElementById(l.id), sh = D.shots[+l.id.slice(1).split('x')[0]]; if (sh !== q) continue;
     P.set(X(l.at[0]), Y(l.at[2] || 0), Z(l.at[1])).project(cam);
     const [hw, hh] = size(el), clamp = (v, a, z) => Math.round(Math.min(z, Math.max(a, v)));
-    const y = (1 - P.y) * H / 2 + l.dy; el.style.opacity = y > 200 && y < 1420 ? 1 : 0;
+    const y = (1 - P.y) * H / 2 + l.dy; el.style.opacity = l.stay || (y > 200 && y < 1420) ? 1 : 0;
     el.style.transform = `translate(${clamp((P.x + 1) * W / 2 + l.dx, 88 + hw, 975 - hw)}px,${clamp((1 - P.y) * H / 2 + l.dy, 276 + hh, 1180 - hh)}px)`;
   }
   r.render(scene, cam);
