@@ -1,0 +1,556 @@
+{
+ "id": "why-few-earthquakes",
+ "draft": true,
+ "guide": "earthquakes-and-heavy-snow",
+ "emoji": "🗾",
+ "cover_ms": 2600,
+ "hook": [
+  "Why does Toyama feel",
+  "so few earthquakes?"
+ ],
+ "hook_easy": "とやまは どうして じしんが すくない？",
+ "points": [
+  {
+   "en": "Earthquakes people could feel in 2026 (to December 30): Tokyo 57, Toyama City 6. Many earthquakes start on the Pacific side, where the ocean floor slides under Japan. Toyama is on the other side.",
+   "easy": "2026ねんに かんじた じしん：とうきょう 57かい、とやまし 6かい。じしんは たいへいようの ほうに おおいです。"
+  },
+  {
+   "en": "Few does not mean safe. In 2024, the year of the Noto Peninsula earthquake (January 1, M7.6), Toyama City felt 82 and Tokyo 81. Active faults run under Toyama too.",
+   "easy": "すくなくても、あんぜんでは ありません。2024ねんは とやまし 82かい、とうきょう 81かいでした。とやまにも かつだんそうが あります。"
+  },
+  {
+   "en": "Near the sea, a tsunami can come in about 3 minutes. After strong or long shaking, go to high ground right away. At home, fix tall furniture to the wall and keep water and food for 3 days.",
+   "easy": "うみの ちかくで つよく ゆれたら、すぐ たかい ところへ。つなみは 3ぷんで くることが あります。かぐを とめて、みずと たべものを 3にちぶん おきましょう。"
+  }
+ ],
+ "cta": "Be ready at home",
+ "cta_lines": [
+  "Be ready:",
+  "guide in *5 languages*"
+ ],
+ "map": {
+  "quakes": true,
+  "narrator": "af_heart",
+  "end_voice": "How to get ready, in five languages. Live and Work Toyama.",
+  "end_fx": [],
+  "credit": "Counts: one JMA station in each city · Earthquakes: JMA · Faults (simplified): J-SHIS, NIED · Maps: GSI Japan (Landsat 8), NASA, Terrain Tiles (GSI, ETOPO1)",
+  "shots": [
+   {
+    "map": "wide",
+    "cam": [
+     [
+      138.4,
+      37.3,
+      17,
+      42,
+      0
+     ],
+     [
+      138.4,
+      37.4,
+      16,
+      42,
+      5
+     ]
+    ],
+    "felt": [
+     [
+      137.21,
+      36.7,
+      6,
+      57,
+      "#ffd84d",
+      0
+     ],
+     [
+      139.75,
+      35.69,
+      57,
+      57,
+      "#ff8a4c",
+      0
+     ]
+    ],
+    "fx": [],
+    "lines": [
+     {
+      "voice": "Why does Toyama feel so few earthquakes?",
+      "title": [
+       "Why so *few*",
+       "earthquakes?"
+      ],
+      "easy": "とやまは どうして じしんが すくない？"
+     },
+     {
+      "voice": "In twenty twenty-six, Tokyo felt fifty-seven. Toyama City felt only six.",
+      "title": [
+       "Earthquakes",
+       "felt in *2026*"
+      ],
+      "easy": "2026ねんに かんじた じしん"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.21,
+       36.7,
+       0
+      ],
+      "dy": 104,
+      "text": "6",
+      "sub": "Toyama City",
+      "kind": "big"
+     },
+     {
+      "at": [
+       139.75,
+       35.69,
+       0
+      ],
+      "dy": 128,
+      "dx": 20,
+      "text": "57",
+      "sub": "Tokyo",
+      "kind": "big"
+     }
+    ]
+   },
+   {
+    "map": "wide",
+    "cam": [
+     [
+      138.6,
+      36.6,
+      30,
+      62,
+      0
+     ],
+     [
+      139.2,
+      36.4,
+      26,
+      60,
+      0
+     ]
+    ],
+    "fx": [
+     "quakes"
+    ],
+    "lines": [
+     {
+      "voice": "Here are ten years of strong earthquakes. Each dot is one.",
+      "title": [
+       "*10 years* of",
+       "strong earthquakes"
+      ],
+      "easy": "10ねんかんの つよい じしん"
+     },
+     {
+      "voice": "Most are on the Pacific side.",
+      "title": [
+       "Most: on the",
+       "*Pacific side*"
+      ],
+      "easy": "おおくは たいへいようの ほう"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.21,
+       36.7,
+       0
+      ],
+      "dy": -40,
+      "dx": -120,
+      "text": "Toyama"
+     },
+     {
+      "at": [
+       139,
+       31.5,
+       0
+      ],
+      "text": "1 dot = 1 earthquake, M5 or more",
+      "kind": "sm",
+      "line": 0
+     }
+    ]
+   },
+   {
+    "map": "wide",
+    "cam": [
+     [
+      140.6,
+      36.4,
+      26,
+      58,
+      0
+     ],
+     [
+      139.9,
+      36.5,
+      23,
+      54,
+      0
+     ]
+    ],
+    "fx": [
+     "quakes-all",
+     "plates"
+    ],
+    "lines": [
+     {
+      "voice": "There, the ocean floor slides under Japan.",
+      "title": [
+       "The *ocean floor*",
+       "slides under Japan"
+      ],
+      "easy": "うみの そこが にほんの したに はいります"
+     },
+     {
+      "voice": "Toyama is on the other side.",
+      "title": [
+       "Toyama is on the",
+       "*other side*"
+      ],
+      "easy": "とやまは はんたいがわです"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.21,
+       36.7,
+       0
+      ],
+      "dy": -40,
+      "dx": -60,
+      "text": "Toyama",
+      "kind": "yl",
+      "line": 1
+     }
+    ]
+   },
+   {
+    "map": "wide",
+    "cam": [
+     [
+      137.6,
+      36.9,
+      15,
+      50,
+      0
+     ],
+     [
+      137.3,
+      37.2,
+      10.5,
+      46,
+      0
+     ]
+    ],
+    "fx": [],
+    "shake": [
+     137.27,
+     37.5,
+     3.2
+    ],
+    "lines": [
+     {
+      "voice": "But few does not mean safe.",
+      "title": [
+       "But *few*",
+       "is not *safe*"
+      ],
+      "easy": "でも、あんぜんでは ありません"
+     },
+     {
+      "voice": "January first, twenty twenty-four. A magnitude seven point six earthquake hit Noto, next door.",
+      "title": [
+       "Jan 1, 2024:",
+       "*M7.6* in Noto"
+      ],
+      "easy": "2024ねん 1がつ 1にち のとはんとう じしん"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.21,
+       36.7,
+       0
+      ],
+      "dy": 50,
+      "text": "Toyama"
+     },
+     {
+      "at": [
+       137.27,
+       37.5,
+       0
+      ],
+      "dy": -50,
+      "text": "Noto",
+      "sub": "のと",
+      "kind": "r",
+      "line": 1
+     }
+    ]
+   },
+   {
+    "map": "wide",
+    "cam": [
+     [
+      138.4,
+      37.5,
+      16.5,
+      42,
+      5
+     ],
+     [
+      138.4,
+      37.5,
+      17.5,
+      42,
+      0
+     ]
+    ],
+    "felt": [
+     [
+      137.21,
+      36.7,
+      82,
+      82,
+      "#ffd84d",
+      0
+     ],
+     [
+      139.75,
+      35.69,
+      81,
+      82,
+      "#ff8a4c",
+      0
+     ]
+    ],
+    "fx": [],
+    "lines": [
+     {
+      "voice": "That year, Toyama City felt eighty-two earthquakes. Tokyo felt eighty-one.",
+      "title": [
+       "Felt in *2024*:",
+       "Toyama = Tokyo"
+      ],
+      "easy": "2024ねんは とうきょうと おなじくらい"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.21,
+       36.7,
+       0
+      ],
+      "dy": 104,
+      "text": "82",
+      "sub": "Toyama City",
+      "kind": "big"
+     },
+     {
+      "at": [
+       139.75,
+       35.69,
+       0
+      ],
+      "dy": 128,
+      "dx": 20,
+      "text": "81",
+      "sub": "Tokyo",
+      "kind": "big"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "cam": [
+     [
+      137.17,
+      36.7,
+      12,
+      48,
+      0
+     ],
+     [
+      137.19,
+      36.72,
+      9.6,
+      44,
+      -6
+     ]
+    ],
+    "fx": [
+     "faults"
+    ],
+    "lines": [
+     {
+      "voice": "Active faults run under Toyama, too.",
+      "title": [
+       "*Active faults*",
+       "in Toyama, too"
+      ],
+      "easy": "とやまにも かつだんそうが あります"
+     },
+     {
+      "voice": "This one is right by Toyama City.",
+      "title": [
+       "One is right by",
+       "*Toyama City*"
+      ],
+      "easy": "とやましの すぐ ちかくにも あります"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.235,
+       36.69,
+       0
+      ],
+      "dx": 130,
+      "dy": 10,
+      "text": "Toyama City"
+     },
+     {
+      "at": [
+       137.192,
+       36.734,
+       0
+      ],
+      "dx": -150,
+      "dy": -60,
+      "text": "Kurehayama fault",
+      "sub": "くれはやま だんそうたい",
+      "kind": "r",
+      "line": 1
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "cam": [
+     [
+      137.33,
+      36.8,
+      9.5,
+      40,
+      160
+     ],
+     [
+      137.34,
+      36.79,
+      7.6,
+      36,
+      152
+     ]
+    ],
+    "fx": [],
+    "shake": [
+     137.3,
+     36.88,
+     2.6,
+     "#eaf7ff"
+    ],
+    "lines": [
+     {
+      "voice": "By the sea, a tsunami can come in about three minutes.",
+      "title": [
+       "Tsunami: in about",
+       "*3 minutes*"
+      ],
+      "easy": "つなみは 3ぷんで くることが あります"
+     },
+     {
+      "voice": "Strong shaking? Go to high ground right away.",
+      "title": [
+       "Strong shaking?",
+       "*Go up. Now.*"
+      ],
+      "easy": "つよく ゆれたら すぐ たかい ところへ"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.34,
+       36.765,
+       0
+      ],
+      "dy": -30,
+      "text": "Namerikawa: about 3 min",
+      "sub": "なめりかわ",
+      "kind": "yl"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "cam": [
+     [
+      137.22,
+      36.72,
+      9,
+      40,
+      160
+     ],
+     [
+      137.24,
+      36.7,
+      8,
+      36,
+      150
+     ]
+    ],
+    "fx": [],
+    "lines": [
+     {
+      "voice": "At home, fix tall furniture to the wall.",
+      "title": [
+       "At home: *fix tall*",
+       "*furniture*"
+      ],
+      "easy": "たかい かぐを かべに とめましょう"
+     },
+     {
+      "voice": "And keep water and food for three days.",
+      "title": [
+       "Water + food",
+       "for *3 days*"
+      ],
+      "easy": "みずと たべものを 3にちぶん"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.2137,
+       36.7012,
+       0
+      ],
+      "dy": -30,
+      "dx": -40,
+      "text": "Toyama City"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.data.jma.go.jp/eqdb/data/shindo/",
+  "https://www.jma-net.go.jp/toyama/document/jishin_tsunami.html",
+  "https://www.jishin.go.jp/regional_seismicity/rs_chubu/p16_toyama/",
+  "https://www.pref.toyama.jp/documents/9136/01067018.pdf",
+  "https://www.j-shis.bosai.go.jp/"
+ ]
+}

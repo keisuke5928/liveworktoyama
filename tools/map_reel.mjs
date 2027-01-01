@@ -10,6 +10,8 @@
 //     bars    [{at:[lon, lat], v, max (the value of the tallest bar), text, sub, line, color, dx, dy}] a bar that grows on the near map, with its label
 //     panel   {line, people: 3.84, text} ten people, so many coloured;  {line, chart:[{k, v, text, hi, line}], text} flat bars (v can be negative)
 //     fx "movers" = arrows that come into the prefecture;  map.facts = ["19571-19907=-336", ..] sums that are checked before the video is made
+//   map.quakes: true = earthquakes (content/quakes.json, real epicentres and faults). fx "quakes" = the dots appear, "quakes-all" = all there, "plates" = the ocean floor
+//     pushes (wide), "faults" (near); shot.felt = [[lon, lat, v, tallest v, colour, line]] columns (wide); shot.shake = [lon, lat, size, colour] rings (see why-few-earthquakes.json)
 //   map.world: "tateyama" = another world instead of the maps: the Tateyama mountains cut open (tools/tate_scene.js says what a shot's "x" and "fx" can do;
 //     cam = [lon, lat, height m, distance km, pitch, heading]; see inside-tateyama.json)
 //   map.film: true = realistic 3D film instead of the map: every shot has "scene" (tools/blender/shots.py) and labels are {xy:[x, y], text, sub, kind};
@@ -88,7 +90,7 @@ export function composeMap(cfg, root) {
       sfx.push(['whoosh', t, 0.45]);
       if (!film && v.shots[k - 1].map !== s.map) js += `tl.fromTo("#fl",{opacity:0},{opacity:1,duration:.16,ease:"power1.in"},${r3(t - 0.16)}).to("#fl",{opacity:0,duration:.34,ease:"power1.out"},${t});`;
     }
-    shots.push({ t, d, scene: s.scene, map: s.map, x: s.x, cam: s.cam, fx: s.fx || [], snow: s.snow || [0, 0], st, towns: s.towns, light: s.light, dark: s.panel ? 1 : 0, bars: (s.bars || []).map((b) => ({ at: b.at, h: b.h, line: b.line || 0, color: COL[b.color || 'o'] })) });
+    shots.push({ t, d, scene: s.scene, map: s.map, x: s.x, cam: s.cam, fx: s.fx || [], snow: s.snow || [0, 0], st, towns: s.towns, light: s.light, felt: s.felt, shake: s.shake, dark: s.panel ? 1 : 0, bars: (s.bars || []).map((b) => ({ at: b.at, h: b.h, line: b.line || 0, color: COL[b.color || 'o'] })) });
     if ((s.fx || []).includes('towers')) for (let i = 0; i < 12; i++) clicks.push([st.at(-1) + i * 0.1, 0.2]);
     t = r3(t + d);
   });
@@ -139,6 +141,7 @@ tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);<
   const pics = own ? ['land'] : ['wide', 'near', 'snow'];
   for (const k of own ? ['land'] : ['wide', 'near']) info[k].data = fs.readFileSync(path.join(data, `${k}.bin`)).toString('base64');
   if (town) { const pm = JSON.parse(fs.readFileSync(path.join(pdir, 'places.json'), 'utf8')); info.towns = { box: [136.35, 35.95, 138.15, 37.5], z: 11, around: [133.9, 34.0, 140.6, 39.6], list: Object.fromEntries(Object.entries(pm.towns).map(([n, x]) => [n, x.d])) }; }
+  if (v.quakes) info.quakes = JSON.parse(fs.readFileSync(path.join(root, 'content/quakes.json'), 'utf8'));
   fs.writeFileSync(path.join(vdir, 'grid.js'), `window.LWT_MAP=${JSON.stringify(info)};`);
   const html = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>reel</title><script src="assets/gsap.min.js"></script><style>${css}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="${t}">
