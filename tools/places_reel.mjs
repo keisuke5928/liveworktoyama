@@ -1,9 +1,11 @@
 // "Places" reels (owner 2026-12-31: "make a Toyama version of this"): a satellite map of Toyama with the towns drawn on it, full-screen photos of each
 // town with one big fact, and a table to save at the end. Flat pictures and GSAP + a local voice, $0. Map: tools/places_map.py.
 // Used by tools/make_guide_reel.mjs when content/reels/<name>.json has "places" (see towns-that-pay-you.json):
-//   places.shots [{type:"map"|"photo"|"table", tag, title:[..], easy, lines:[{voice, add:[{num|txt|warn}]}], ...}]
+//   places.shots [{type:"map"|"photo"|"route"|"table", tag, title:[..], easy, lines:[{voice, add:[{num|txt|warn}]}], ...}]
 //     map     focus: ["朝日町", ..] or "all" (the camera), towns: [{name, text, sub, color:"y"|"o", line: lights up with this line}]
 //     photo   photos: names in content/photos/tall, one after the other (only real photos of that place; no faces, no logos); zoom: 1.3 moves the subject down, under the text
+//             a name from static/img/ai ("ai:topic-home") is an AI picture: it is shown in a frame and the screen says so
+//     route   stops: [{at:[lon, lat], text, sub, dx, dy}] on a wider satellite map; a yellow line is drawn through them (via: true = no label); line = the spoken line that draws it
 //     table   rows: [{group}] or [{a, b, c}] over the dark map
 //     add     num = a big yellow line, txt = a white line, warn = a white line with a red mark; each comes with its spoken line
 //   places.credit   the sources, shown small on the last card and in the caption
@@ -19,7 +21,7 @@ const COL = { y: '#ffd84d', o: '#ff8a4c' };
 
 export function composePlaces(cfg, root) {
   const v = cfg.places, name = cfg.id, data = path.join(root, '_reels/.places'), vdir = path.join(root, '_reels/.tts/out', name);
-  if (!fs.existsSync(path.join(data, 'places.json'))) execFileSync('python3', ['tools/places_map.py', data], { cwd: root, stdio: 'ignore' });
+  if (!fs.existsSync(path.join(data, 'around.jpg'))) execFileSync('python3', ['tools/places_map.py', data], { cwd: root, stdio: 'ignore' });
   const map = JSON.parse(fs.readFileSync(path.join(data, 'places.json'), 'utf8')), all = Object.keys(map.towns);
   const texts = [];
   const add = (l) => texts.push({ text: l.voice, voice: v.narrator || 'af_heart', speed: v.speed || 1.1 }) - 1;
@@ -42,14 +44,33 @@ export function composePlaces(cfg, root) {
     const st = say[k].map((n) => { const a = r3(x); voices.push([n, a]); x += spoken[n].sec + 0.14; return a; }), d = r3(x - t + (s.hold || 0.14)), id = `s${k}`;
     const over = k + 1 < v.shots.length ? 0.3 : 0.2;  // the next picture fades in over this one
     if (s.type === 'photo') {
-      const n = s.photos.length, each = d / n;
+      const n = s.photos.length, each = d / n, notes = [];
       s.photos.forEach((p, i) => {
-        files.push([path.join(root, 'content/photos/tall', `${p}.jpg`), `${p}.jpg`]);
-        clip(`${id}p${i}`, t + i * each, each + (i + 1 < n ? 0.3 : over), `<div class="full" id="${id}q${i}"><img class="ph"${s.zoom ? ' style="transform-origin:50% 0"' : ''} id="${id}i${i}" src="assets/${p}.jpg" alt=""></div>`);
+        const ai = p.startsWith('ai:'), from = ai ? path.join(root, 'static/img/ai', `${p.slice(3)}-720.jpg`) : path.join(root, 'content/photos/tall', `${p}.jpg`);
+        p = p.replace('ai:', 'ai-');
+        files.push([from, `${p}.jpg`]);
+        clip(`${id}p${i}`, t + i * each, each + (i + 1 < n ? 0.3 : over), `<div class="full" id="${id}q${i}">${ai ? `<img class="ph bl" src="assets/${p}.jpg" alt=""><img class="card" id="${id}i${i}" src="assets/${p}.jpg" alt="">` : `<img class="ph"${s.zoom ? ' style="transform-origin:50% 0"' : ''} id="${id}i${i}" src="assets/${p}.jpg" alt="">`}</div>`);
+        if (ai) { const b = t + i * each + (i || k ? 0.1 : 0); notes.push([`${id}n${i}`, b, t + (i + 1) * each - b]); }
         js += `tl.fromTo("#${id}q${i}",{opacity:0},{opacity:1,duration:.24,ease:"none"},${r3(t + i * each)});`
           + `tl.fromTo("#${id}i${i}",{scale:${r3((s.zoom || 1) * (i % 2 ? 1.12 : 1.02))}},{scale:${r3((s.zoom || 1) * (i % 2 ? 1.02 : 1.12))},duration:${r3(each + 0.3)},ease:"none"},${r3(t + i * each)});`;
       });
       clip(`${id}sh`, t, d + over, '<div class="shade"></div>');
+      for (const q of notes) clip(...q, '<p class="nt ai"><span>AI-generated image</span></p>');
+    } else if (s.type === 'route') {
+      // the wide picture from tools/places_map.py: Web Mercator, zoom 9, from 133.9 E 39.6 N
+      const n9 = 256 * 512, mx = (lo) => (lo + 180) / 360 * n9, my = (la) => (1 - Math.asinh(Math.tan(la * Math.PI / 180)) / Math.PI) / 2 * n9, RW = 2439, RH = 2548;
+      const P = s.stops.map((q) => [mx(q.at[0]) - mx(133.9), my(q.at[1]) - my(39.6)]), X = P.map((q) => q[0]), Y = P.map((q) => q[1]);
+      const cx = (Math.min(...X) + Math.max(...X)) / 2, cy = (Math.min(...Y) + Math.max(...Y)) / 2, S = Math.min(700 / (Math.max(...X) - Math.min(...X)), 520 / (Math.max(...Y) - Math.min(...Y)), 1.3), ox = 520 - cx * S, oy = 990 - cy * S, a = st[s.line || 0];
+      files.push([path.join(data, 'around.jpg'), 'around.jpg']);
+      const pth = `M${P.map((q) => q.map((z) => r3(z)).join(' ')).join('L')}`, ln = (c, w, i) => `<path id="${id}w${i}" d="${pth}" pathLength="1" fill="none" stroke="${c}" stroke-width="${r3(w / S)}" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 2"/>`;
+      clip(`${id}m`, t, d + over, `<div class="full" id="${id}f"><div class="mp" id="${id}c" style="width:${RW}px;height:${RH}px;transform:translate(${r3(ox)}px,${r3(oy)}px) scale(${r3(S)})"><img src="assets/around.jpg" alt="" style="width:${RW}px;height:${RH}px"><svg viewBox="0 0 ${RW} ${RH}" width="${RW}" height="${RH}" aria-hidden="true">${ln('#0b2447', 24, 0)}${ln('#ffd84d', 13, 1)}</svg></div><div class="shade"></div><div class="low"></div></div>`);
+      js += `tl.fromTo("#${id}f",{opacity:0},{opacity:1,duration:.24,ease:"none"},${t});tl.fromTo(["#${id}w0","#${id}w1"],{strokeDashoffset:1.02},{strokeDashoffset:0,duration:1.7,ease:"power1.inOut"},${r3(a + 0.1)});`;
+      s.stops.forEach((q, i) => {
+        if (q.via) return;
+        const b = r3(a + (i ? 1.65 : 0)), l = r3(ox + P[i][0] * S), o = r3(oy + P[i][1] * S);
+        clip(`${id}l${i}`, b, t + d - b, `<i class="dot" style="left:${l}px;top:${o}px"></i><div class="lb" style="left:${Math.round(l + (q.dx || 0))}px;top:${Math.round(o + (q.dy || 0))}px"><span class="y" id="${id}b${i}">${esc(q.text)}${q.sub ? `<i>${esc(q.sub)}</i>` : ''}</span></div>`);
+        pop(`#${id}b${i}`, b + 0.02, 16); sfx.push(['pop', b, 0.5]);
+      });
     } else {
       const c = fit(s.focus && s.focus !== 'all' ? s.focus : all), towns = s.towns || [];
       const lit = Object.fromEntries(towns.map((q) => [q.name, q]));
@@ -90,6 +111,7 @@ export function composePlaces(cfg, root) {
 #root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Nun,Zen,sans-serif;font-weight:900;color:#fff}
 .full{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;background:#0a264a}.mp{position:absolute;left:0;top:0;transform-origin:0 0}.mp img,.mp svg{position:absolute;left:0;top:0;display:block}
 .ph{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 60%}
+.bl{filter:blur(26px) brightness(.55)}.card{position:absolute;left:60px;top:800px;width:960px;height:600px;object-fit:cover;border-radius:28px;border:6px solid #fff}
 .shade{position:absolute;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(6,22,48,.84) 0%,rgba(6,22,48,.62) 34%,rgba(6,22,48,.12) 56%,rgba(6,22,48,.3) 100%)}.shade.dk{background:rgba(6,22,48,.76)}
 #logo{position:absolute;left:70px;top:176px;height:60px;filter:brightness(0) invert(1)}#bar{position:absolute;left:0;top:0;width:1080px;height:12px;background:#ffd84d;transform-origin:0 50%}
 .st{position:absolute;left:80px;top:300px;width:900px;text-align:center}.st p{white-space:nowrap}
@@ -99,8 +121,8 @@ export function composePlaces(cfg, root) {
 .num{font-size:100px;line-height:1.05;margin-top:14px;color:#ffd84d;${edge(18)}}.txt{font-size:50px;line-height:1.2;margin-top:12px;${edge(12)}}
 .warn{font-size:44px;line-height:1.2;margin:22px auto 0;width:max-content;background:rgba(8,26,53,.88);border-left:12px solid #ff6b57;border-radius:14px;padding:16px 26px}
 .nt{position:absolute;left:90px;top:1146px;width:900px;text-align:center}.nt span{display:inline-block;text-wrap:balance;background:rgba(6,22,48,.82);border-radius:14px;padding:8px 20px;font-size:30px;line-height:1.25}
-.lb{position:absolute;width:0;height:0;display:flex;align-items:center;justify-content:center}.lb span{flex:none;white-space:nowrap;text-align:center;border-radius:20px;padding:8px 18px;font-size:38px;line-height:1.05;color:#0b2447;border:4px solid #0b2447}.lb .y{background:#ffd84d}.lb .o{background:#ffb48a}.lb i{display:block;font-family:Zen;font-style:normal;font-size:28px;line-height:1.2}
-.tb{margin-top:22px}.gr{font-size:36px;line-height:1.2;text-align:left;margin-top:18px;padding:6px 18px;border-radius:10px;color:#0b2447;width:max-content}.gr.y{background:#ffd84d;color:#0b2447}.gr.o{background:#ffb48a}
+.low{position:absolute;left:0;bottom:0;width:1080px;height:560px;background:linear-gradient(180deg,rgba(10,38,74,0),#0a264a 72%)}.nt.ai{top:1184px}.lb{position:absolute;width:0;height:0;display:flex;align-items:center;justify-content:center}.lb span{flex:none;white-space:nowrap;text-align:center;border-radius:20px;padding:8px 18px;font-size:38px;line-height:1.05;color:#0b2447;border:4px solid #0b2447}.lb .y{background:#ffd84d}.lb .o{background:#ffb48a}.lb i{display:block;font-family:Zen;font-style:normal;font-size:28px;line-height:1.2}
+.dot{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#ff6b57;border:6px solid #fff}.tb{margin-top:22px}.gr{font-size:36px;line-height:1.2;text-align:left;margin-top:18px;padding:6px 18px;border-radius:10px;color:#0b2447;width:max-content}.gr.y{background:#ffd84d;color:#0b2447}.gr.o{background:#ffb48a}
 .rw{display:flex;align-items:center;border-bottom:3px solid rgba(255,255,255,.35);padding:12px 6px;font-size:50px;line-height:1.1;text-align:left}.rw span{width:250px}.rw b{width:270px}.rw i{flex:1;font-style:normal;font-size:33px}
 .ecard{position:absolute;left:90px;width:900px;top:640px;text-align:center}.url{font-size:78px;letter-spacing:-1px;${edge(18)}}.fol{display:inline-block;margin-top:24px;background:#ffd84d;color:#0b2447;border:6px solid #0b2447;border-radius:60px;padding:18px 44px;font-size:52px}
 .aiv{font-size:32px;margin-top:26px}.cr{font-size:29px;line-height:1.4;margin-top:12px}`;
