@@ -1703,5 +1703,34 @@
    "engaged_jp": 19,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2027-01-01-1",
+  "date": "2027-01-01",
+  "kind": "benchmark",
+  "title": "動画の答えページ（5言語）とトップの動画枠。Instagram から来た人には最初に出す",
+  "why": "動画は1本1,000回以上見られるのに、Instagram からの訪問は週6回。案内先のトップに動画の続きがなかった",
+  "pages": [
+   "/en/videos/",
+   "/easy/videos/",
+   "/ja/videos/",
+   "/vi/videos/",
+   "/id/videos/"
+  ],
+  "metric": "engaged",
+  "undo": "build.py の videos.strip と videos.build を外す",
+  "check_from": "2027-01-17",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 59,
+   "apply": 11,
+   "cta": 16,
+   "site_clicks": 2,
+   "site_impressions": 151,
+   "engaged_jp": 18,
+   "views_jp": 0
+  }
  }
 ]
