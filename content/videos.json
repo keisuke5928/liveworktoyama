@@ -84,6 +84,47 @@
    }
   },
   {
+   "id": "they-hired-foreign-students",
+   "date": "2027-01-02",
+   "ig": "https://www.instagram.com/reel/DhqoX-thkzd/",
+   "link": "students",
+   "hash": "companies",
+   "q": {
+    "en": "Which companies in Toyama have hired foreign students?",
+    "easy": "りゅうがくせいを やとった ことが ある かいしゃは？",
+    "ja": "留学生を採用したことがある富山の会社は？",
+    "vi": "Công ty nào ở Toyama đã từng tuyển du học sinh?",
+    "id": "Perusahaan mana di Toyama yang pernah merekrut mahasiswa asing?"
+   },
+   "a": {
+    "en": "Toyama Prefecture's list (September 2026) has 32 companies that want to hire foreign students, and 17 of them did it before. Most ask for N2 Japanese; a few ask for daily conversation or N3. Young Job Toyama helps students for free.",
+    "easy": "けんの リスト（2026ねん 9がつ）には、りゅうがくせいを やといたい かいしゃが 32しゃ あります。そのうち 17しゃは、まえに やとった ことが あります。にほんごは N2が おおいです。ヤングジョブとやまの そうだんは むりょうです。",
+    "ja": "富山県の一覧（2026年9月）には、留学生を採用したい会社が32社あり、うち17社に採用実績があります。日本語はN2程度が多く、日常会話やN3の会社もあります。ヤングジョブとやまの相談は無料です。",
+    "vi": "Danh sách của tỉnh Toyama (tháng 9/2026) có 32 công ty muốn tuyển du học sinh, trong đó 17 công ty đã từng tuyển. Phần lớn yêu cầu tiếng Nhật N2; một số chỉ cần giao tiếp hằng ngày hoặc N3. Young Job Toyama tư vấn miễn phí.",
+    "id": "Daftar Prefektur Toyama (September 2026) memuat 32 perusahaan yang ingin merekrut mahasiswa asing, dan 17 di antaranya pernah merekrut. Kebanyakan meminta bahasa Jepang N2; beberapa cukup percakapan sehari-hari atau N3. Konsultasi di Young Job Toyama gratis."
+   }
+  },
+  {
+   "id": "first-pay-top10-toyama",
+   "date": "2027-01-02",
+   "ig": "https://www.instagram.com/reel/Dhqkf2mqtJA/",
+   "link": "guides/pay-in-toyama",
+   "q": {
+    "en": "Which company in Toyama pays new graduates the most?",
+    "easy": "さいしょの きゅうりょうが たかい かいしゃは？",
+    "ja": "初任給が高い富山の会社は？",
+    "vi": "Công ty nào ở Toyama trả lương khởi điểm cao nhất?",
+    "id": "Perusahaan mana di Toyama yang gaji awalnya paling tinggi?"
+   },
+   "a": {
+    "en": "Of the 60+ companies we checked on 2 January 2027: Lead Chemical ¥285,000, TPSCo ¥283,000 and Toyama Murata ¥279,000 a month, for university graduates, before tax. The Japan average is ¥262,300. Companies that do not show their pay are not included.",
+    "easy": "2027ねん 1がつ 2かに 60より おおい かいしゃを しらべました。1い リードケミカル 285,000えん、2い TPSCo 283,000えん、3い とやまむらた 279,000えん。だいがくを でた ひとの、ぜいきんを ひく まえの 1かげつの きんがくです。",
+    "ja": "2027年1月2日に調べた60社以上の中では、リードケミカル285,000円、TPSCo 283,000円、富山村田製作所279,000円の順です（大学卒、月額、税引き前）。全国平均は262,300円。金額を公表していない会社は入っていません。",
+    "vi": "Trong hơn 60 công ty chúng tôi kiểm tra ngày 2/1/2027: Lead Chemical 285.000 yên, TPSCo 283.000 yên và Toyama Murata 279.000 yên/tháng (tốt nghiệp đại học, trước thuế). Trung bình cả nước là 262.300 yên. Không gồm công ty không công bố lương.",
+    "id": "Dari 60+ perusahaan yang kami periksa pada 2 Januari 2027: Lead Chemical 285.000 yen, TPSCo 283.000 yen, dan Toyama Murata 279.000 yen per bulan (lulusan universitas, sebelum pajak). Rata-rata Jepang 262.300 yen. Perusahaan yang tidak menampilkan gaji tidak termasuk."
+   }
+  },
+  {
    "id": "tokyo-or-toyama-prices",
    "date": "2026-12-31",
    "ig": "https://www.instagram.com/reel/DhnaDsmNcES/",
