@@ -27,6 +27,7 @@ import { composeRace } from './race_reel.mjs';
 import { composeVersus } from './versus_reel.mjs';
 import { composeMap } from './map_reel.mjs';
 import { composePlaces } from './places_reel.mjs';
+import { composeRank } from './rank_reel.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const HF = 'hyperframes@0.10.60', GSAP = 'gsap@3.15.0', THREE = ['three@0.188.0', 'esbuild@0.25'];
@@ -259,7 +260,7 @@ function addClicks(file, clicks) {
 
 export async function renderMotion(cfg, mp4) {
   const work = path.join(ROOT, '_reels', '.hf'), dir = path.join(work, cfg.id || cfg.guide), as = path.join(dir, 'assets');
-  const c = cfg.explain ? composeExplain(cfg, ROOT) : cfg.talk ? composeTalk(cfg, ROOT) : cfg.race ? composeRace(cfg, ROOT) : cfg.versus ? composeVersus(cfg, ROOT) : cfg.map ? composeMap(cfg, ROOT) : cfg.places ? composePlaces(cfg, ROOT) : compose(cfg);
+  const c = cfg.explain ? composeExplain(cfg, ROOT) : cfg.talk ? composeTalk(cfg, ROOT) : cfg.race ? composeRace(cfg, ROOT) : cfg.versus ? composeVersus(cfg, ROOT) : cfg.map ? composeMap(cfg, ROOT) : cfg.places ? composePlaces(cfg, ROOT) : cfg.rank ? composeRank(cfg, ROOT) : compose(cfg);
   fs.mkdirSync(as, { recursive: true });
   if (!fs.existsSync(path.join(work, 'node_modules/hyperframes'))) {
     fs.writeFileSync(path.join(work, 'package.json'), '{"private":true}');
