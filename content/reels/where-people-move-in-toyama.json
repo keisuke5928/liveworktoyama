@@ -174,7 +174,8 @@
       "text": "+141",
       "sub": "2. Namerikawa",
       "line": 3,
-      "color": "o"
+      "color": "o",
+      "dx": -85
      }
     ],
     "lines": [
