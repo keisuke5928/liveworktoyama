@@ -1,0 +1,457 @@
+{
+ "id": "five-reasons-toyama",
+ "draft": true,
+ "guide": "first-steps-in-toyama",
+ "emoji": "🏔️",
+ "cover_ms": 2600,
+ "hook": [
+  "Why live in Toyama?",
+  "5 reasons, 5 numbers"
+ ],
+ "hook_easy": "とやまに すむ 5つの りゆう",
+ "points": [
+  {
+   "en": "Rent: ¥50,620 a month on average. Tokyo: ¥94,802 (private rentals, 2023).",
+   "easy": "やちんは へいきん 50,620えん。とうきょうは 94,802えん。"
+  },
+  {
+   "en": "Space and time: homes average 139 m² (Tokyo 64 m²). The commute, both ways, is 64 minutes (Tokyo 95).",
+   "easy": "いえは へいきん 139へいほうメートル。つうきんは おうふく 64ぷん。"
+  },
+  {
+   "en": "Sea, mountains and Tokyo: about 2 hours 4 minutes to Tokyo at the fastest, with no change. But it snows (253 cm a year), and there are 160 cars for every 100 homes.",
+   "easy": "とうきょうまで はやい しんかんせんで やく 2じかん 4ぷん。でも ゆきが おおく、くるまが いる ことも あります。"
+  }
+ ],
+ "cta": "First steps guide in 5 languages",
+ "cta_lines": [
+  "Moving to Toyama?",
+  "See the *first steps*"
+ ],
+ "places": {
+  "speed": 1.12,
+  "narrator": "af_heart",
+  "end_voice": "Moving to Toyama? See our first steps guide, in five languages, at Live and Work Toyama.",
+  "credit": "Rent, homes: Housing and Land Survey 2023 · Commute: Time Use Survey 2021 · Cars: AIRIA 2026 · Snow: JMA 1991–2020 · Access: Toyama Prefecture · Maps: GSI Japan (Landsat 8), MLIT, edited · Photos: Live & Work Toyama; Alexkom000 (CC BY 4.0), Aspere (CC0)",
+  "shots": [
+   {
+    "type": "map",
+    "title": [
+     "Why live in",
+     "*Toyama?*"
+    ],
+    "easy": "とやまに すむ 5つの りゆう",
+    "max": 120,
+    "towns": [
+     {
+      "name": "富山市"
+     },
+     {
+      "name": "高岡市"
+     },
+     {
+      "name": "魚津市"
+     },
+     {
+      "name": "氷見市"
+     },
+     {
+      "name": "滑川市"
+     },
+     {
+      "name": "黒部市"
+     },
+     {
+      "name": "砺波市"
+     },
+     {
+      "name": "小矢部市"
+     },
+     {
+      "name": "南砺市"
+     },
+     {
+      "name": "射水市"
+     },
+     {
+      "name": "舟橋村"
+     },
+     {
+      "name": "上市町"
+     },
+     {
+      "name": "立山町"
+     },
+     {
+      "name": "入善町"
+     },
+     {
+      "name": "朝日町"
+     }
+    ],
+    "lines": [
+     {
+      "voice": "Why live in Toyama?",
+      "add": [
+       {
+        "num": "5 reasons"
+       }
+      ]
+     },
+     {
+      "voice": "Five reasons, with real numbers."
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "photos": [
+     "iwase-street-owner",
+     "ai:topic-start"
+    ],
+    "tag": "Reason 1",
+    "title": [
+     "*Lower rent*"
+    ],
+    "easy": "やちんが やすい",
+    "max": 110,
+    "lines": [
+     {
+      "voice": "Number one. Rent is low."
+     },
+     {
+      "voice": "About fifty thousand six hundred yen a month.",
+      "add": [
+       {
+        "num": "¥50,620 a month"
+       }
+      ]
+     },
+     {
+      "voice": "In Tokyo? Almost ninety-five thousand.",
+      "add": [
+       {
+        "txt": "Tokyo: ¥94,802"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "photos": [
+     "ai:topic-home",
+     "uchikawa-tateyama-owner"
+    ],
+    "tag": "Reason 2",
+    "title": [
+     "*Bigger homes*"
+    ],
+    "easy": "いえが ひろい",
+    "max": 110,
+    "lines": [
+     {
+      "voice": "Number two. Homes are big."
+     },
+     {
+      "voice": "One hundred and thirty-nine square meters on average.",
+      "add": [
+       {
+        "num": "139 m²"
+       }
+      ]
+     },
+     {
+      "voice": "More than double Tokyo.",
+      "add": [
+       {
+        "txt": "Tokyo: 64 m²"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "photos": [
+     "auto-2026-12-16-toyama-station",
+     "kansui-park-lights-owner"
+    ],
+    "tag": "Reason 3",
+    "title": [
+     "*Shorter commute*"
+    ],
+    "easy": "つうきんが みじかい",
+    "max": 110,
+    "lines": [
+     {
+      "voice": "Number three. A shorter commute."
+     },
+     {
+      "voice": "Sixty-four minutes a day, there and back.",
+      "add": [
+       {
+        "num": "64 min a day"
+       }
+      ]
+     },
+     {
+      "voice": "Tokyo takes ninety-five.",
+      "add": [
+       {
+        "txt": "Tokyo: 95 min"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "photos": [
+     "kaiwomaru-night-owner",
+     "kurobe-gorge-autumn-owner"
+    ],
+    "tag": "Reason 4",
+    "title": [
+     "*Sea and mountains*"
+    ],
+    "easy": "うみも やまも ちかい",
+    "max": 110,
+    "lines": [
+     {
+      "voice": "Number four. Sea and mountains, both close."
+     },
+     {
+      "voice": "In Toyama City, they are within one hour by car.",
+      "add": [
+       {
+        "num": "Within 1 hour"
+       },
+       {
+        "txt": "by car, in Toyama City"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "route",
+    "stops": [
+     {
+      "at": [
+       137.2137,
+       36.7012
+      ],
+      "text": "Toyama",
+      "sub": "とやま",
+      "dx": -10,
+      "dy": 68
+     },
+     {
+      "at": [
+       137.4953,
+       36.8745
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       137.8613,
+       37.0434
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       138.2487,
+       37.0816
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       138.3647,
+       36.8532
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       138.1887,
+       36.6431
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       138.2496,
+       36.3964
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       138.464,
+       36.2781
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       138.6351,
+       36.343
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       138.8501,
+       36.3624
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       139.0128,
+       36.3228
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       139.3889,
+       36.1394
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       139.6239,
+       35.9063
+      ],
+      "via": true
+     },
+     {
+      "at": [
+       139.7671,
+       35.6812
+      ],
+      "text": "Tokyo",
+      "sub": "とうきょう",
+      "dx": -118,
+      "dy": -22
+     }
+    ],
+    "tag": "Reason 5",
+    "title": [
+     "Tokyo, *no change*"
+    ],
+    "easy": "とうきょうまで のりかえなし",
+    "max": 110,
+    "line": 0,
+    "lines": [
+     {
+      "voice": "Number five. Tokyo, with no change of trains."
+     },
+     {
+      "voice": "About two hours and four minutes, on the fastest bullet train.",
+      "add": [
+       {
+        "num": "About 2 h 4 min"
+       },
+       {
+        "txt": "on the fastest Shinkansen"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "photo",
+    "photos": [
+     "kansui-park-tenmon-bridge-snow",
+     "ai:topic-snow"
+    ],
+    "title": [
+     "*But* be ready"
+    ],
+    "easy": "でも しって おいて",
+    "max": 110,
+    "lines": [
+     {
+      "voice": "But be ready. It snows: two hundred and fifty-three centimeters a year.",
+      "add": [
+       {
+        "warn": "Snow: 253 cm a year (Toyama City)"
+       }
+      ]
+     },
+     {
+      "voice": "And there are one hundred and sixty cars for every one hundred homes.",
+      "add": [
+       {
+        "warn": "160 cars per 100 homes"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "table",
+    "title": [
+     "*Save* this list"
+    ],
+    "easy": "ほぞんしてね",
+    "max": 88,
+    "hold": 0.9,
+    "rows": [
+     {
+      "a": "Rent",
+      "b": "¥50,620",
+      "c": "Tokyo ¥94,802"
+     },
+     {
+      "a": "Home",
+      "b": "139 m²",
+      "c": "Tokyo 64 m²"
+     },
+     {
+      "a": "Commute",
+      "b": "64 min",
+      "c": "Tokyo 95 min"
+     },
+     {
+      "a": "Nature",
+      "b": "1 hour",
+      "c": "to sea or mountains"
+     },
+     {
+      "a": "Tokyo",
+      "b": "2 h 4 min",
+      "c": "fastest train"
+     },
+     {
+      "a": "Snow",
+      "b": "253 cm",
+      "c": "Tokyo 8 cm"
+     }
+    ],
+    "lines": [
+     {
+      "voice": "Save this list, and send it to a friend who wants to move."
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.e-stat.go.jp/dbview?sid=0004021479 (rent 2023)",
+  "https://www.pref.toyama.jp/sections/1015/lib/jutaku/r5_rep/report_toyama/report3.pdf (homes)",
+  "https://www.toukei.metro.tokyo.lg.jp/jyutaku/2023/jt23tf0006.pdf",
+  "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032224179&fileKind=0 (commute)",
+  "https://www.airia.or.jp/publish/file/kenbetsu_2026.pdf (cars)",
+  "https://toyama-teiju.jp/about/ (Tokyo-Toyama about 2 h 4 min; 東京07:20-富山09:24)",
+  "https://toyama-teiju.jp/toyama/ (sea and mountains within 1 hour by car)",
+  "https://www.data.jma.go.jp/ (snow 1991-2020)"
+ ]
+}
