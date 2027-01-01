@@ -1,0 +1,627 @@
+{
+ "id": "where-people-move-in-toyama",
+ "draft": true,
+ "guide": "first-steps-in-toyama",
+ "emoji": "🧭",
+ "hook": [
+  "Where in Toyama",
+  "do people move to?"
+ ],
+ "hook_easy": "とやまで ひとが ふえた まちは？",
+ "points": [
+  {
+   "en": "Only 4 of Toyama's 15 cities, towns and villages gained people by moving (October 2025 – September 2026).",
+   "easy": "15の まちの うち、ひっこしで ひとが ふえたのは 4つだけ。"
+  },
+  {
+   "en": "Toyama City +853, Namerikawa +141, Oyabe +61, Tonami +8.",
+   "easy": "とやまし +853、なめりかわし +141、おやべし +61、となみし +8。"
+  },
+  {
+   "en": "Of the people who came from outside Toyama, almost 4 in 10 are foreign residents.",
+   "easy": "けんの そとから きた ひとの 10にんに 4にん ちかくが がいこくじんです。"
+  }
+ ],
+ "cta": "First steps guide in 5 languages",
+ "cta_lines": [
+  "Moving to Toyama?",
+  "See the *first steps*"
+ ],
+ "follow": "Follow for Toyama tips",
+ "cover_ms": 4300,
+ "map": {
+  "narrator": "af_heart",
+  "speed": 1.1,
+  "end_voice": "Moving to Toyama? See our first steps guide, in five languages, at Live and Work Toyama.",
+  "end_cam": [
+   [
+    137.24,
+    36.69,
+    21,
+    56,
+    0
+   ],
+   [
+    137.24,
+    36.69,
+    24,
+    58,
+    4
+   ]
+  ],
+  "credit": "Numbers: Toyama Prefecture, population movement survey 2026 (Oct 2025 – Sep 2026); foreign residents 1 Jan 2026 · Maps: GSI Japan (Landsat 8), Terrain Tiles, MLIT",
+  "facts": [
+   "853-66-228-346+141-27+8+61-311-43-28-38-83-150-79=-336",
+   "19571-19907=-336",
+   "7516-5452=2064",
+   "-336-2064=-2400",
+   "7516/19571*10=3.84",
+   "3850/0.0431/1000=89.3"
+  ],
+  "shots": [
+   {
+    "map": "near",
+    "towns": true,
+    "fx": [
+     "movers"
+    ],
+    "cam": [
+     [
+      137.24,
+      36.89,
+      25,
+      60,
+      0
+     ],
+     [
+      137.24,
+      36.89,
+      22.5,
+      57,
+      0
+     ]
+    ],
+    "lines": [
+     {
+      "voice": "Where in Toyama do people move to?",
+      "title": [
+       "Where in Toyama",
+       "do people *move to?*"
+      ],
+      "easy": "とやまで ひとが ふえた まちは？"
+     },
+     {
+      "voice": "Out of fifteen cities, towns and villages, only four gained people.",
+      "title": [
+       "15 towns. Only *4*",
+       "gained people"
+      ],
+      "easy": "15の まちで ふえたのは 4つだけ"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.09,
+      36.76,
+      20,
+      50,
+      -3
+     ],
+     [
+      137.1,
+      36.77,
+      18.5,
+      47,
+      0
+     ]
+    ],
+    "light": [
+     {
+      "town": "砺波市",
+      "line": 1,
+      "color": "o"
+     },
+     {
+      "town": "小矢部市",
+      "line": 2,
+      "color": "o"
+     },
+     {
+      "town": "滑川市",
+      "line": 3,
+      "color": "o"
+     }
+    ],
+    "bars": [
+     {
+      "at": [
+       136.962,
+       36.647
+      ],
+      "v": 8,
+      "max": 853,
+      "text": "+8",
+      "sub": "4. Tonami",
+      "line": 1,
+      "color": "o",
+      "dy": 110,
+      "dx": 85
+     },
+     {
+      "at": [
+       136.868,
+       36.675
+      ],
+      "v": 61,
+      "max": 853,
+      "text": "+61",
+      "sub": "3. Oyabe",
+      "line": 2,
+      "color": "o",
+      "dx": -10
+     },
+     {
+      "at": [
+       137.341,
+       36.764
+      ],
+      "v": 141,
+      "max": 853,
+      "text": "+141",
+      "sub": "2. Namerikawa",
+      "line": 3,
+      "color": "o",
+      "dx": -85
+     }
+    ],
+    "lines": [
+     {
+      "voice": "In one year: people who moved in, minus people who moved out.",
+      "title": [
+       "Moved in",
+       "minus *moved out*"
+      ],
+      "easy": "1ねんで きた ひと − でた ひと"
+     },
+     {
+      "voice": "Number four: [Tonami](/tˈoʊnɑːmi/), plus eight.",
+      "title": [
+       "No. 4: *Tonami*"
+      ],
+      "easy": "4い となみし"
+     },
+     {
+      "voice": "Number three: [Oyabe](/oʊjˈɑːbeɪ/), plus sixty-one.",
+      "title": [
+       "No. 3: *Oyabe*"
+      ],
+      "easy": "3い おやべし"
+     },
+     {
+      "voice": "Number two: [Namerikawa](/nˌɑːmɛɹɪkˈɑːwə/), plus one hundred and forty-one.",
+      "title": [
+       "No. 2: *Namerikawa*"
+      ],
+      "easy": "2い なめりかわし"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.2,
+      36.86,
+      16,
+      46,
+      0
+     ],
+     [
+      137.21,
+      36.86,
+      12.5,
+      40,
+      10
+     ]
+    ],
+    "hold": 0.5,
+    "light": [
+     {
+      "town": "富山市",
+      "line": 0,
+      "color": "y"
+     }
+    ],
+    "bars": [
+     {
+      "at": [
+       137.2137,
+       36.6959
+      ],
+      "v": 853,
+      "max": 853,
+      "text": "+853",
+      "sub": "1. Toyama City",
+      "line": 0,
+      "color": "y"
+     }
+    ],
+    "lines": [
+     {
+      "voice": "And number one: Toyama City. Plus eight hundred and fifty-three.",
+      "title": [
+       "No. 1: *Toyama City*"
+      ],
+      "easy": "1い とやまし"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.07,
+      36.79,
+      19,
+      50,
+      4
+     ],
+     [
+      137.06,
+      36.79,
+      18,
+      48,
+      0
+     ]
+    ],
+    "light": [
+     {
+      "town": "富山市",
+      "line": 1,
+      "color": "y"
+     },
+     {
+      "town": "砺波市",
+      "line": 1,
+      "color": "o"
+     },
+     {
+      "town": "小矢部市",
+      "line": 1,
+      "color": "o"
+     }
+    ],
+    "bars": [
+     {
+      "at": [
+       137.2137,
+       36.6959
+      ],
+      "v": 463,
+      "max": 463,
+      "text": "+463",
+      "sub": "1. Toyama City",
+      "line": 1,
+      "color": "y"
+     },
+     {
+      "at": [
+       136.962,
+       36.647
+      ],
+      "v": 143,
+      "max": 463,
+      "text": "+143",
+      "sub": "2. Tonami",
+      "line": 1,
+      "color": "o",
+      "dx": 60
+     },
+     {
+      "at": [
+       136.868,
+       36.675
+      ],
+      "v": 82,
+      "max": 463,
+      "text": "+82",
+      "sub": "3. Oyabe",
+      "line": 1,
+      "color": "o",
+      "dx": -50
+     }
+    ],
+    "lines": [
+     {
+      "voice": "But that also counts moves between towns in Toyama.",
+      "title": [
+       "But this counts moves",
+       "*inside* Toyama too"
+      ],
+      "easy": "けんの なかの ひっこしも はいって います"
+     },
+     {
+      "voice": "From outside only, [Tonami](/tˈoʊnɑːmi/) jumps to number two.",
+      "title": [
+       "From outside only:",
+       "*Tonami* is No. 2"
+      ],
+      "easy": "けんの そとから だけだと となみしが 2い"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.24,
+      36.89,
+      24,
+      58,
+      0
+     ],
+     [
+      137.24,
+      36.89,
+      26,
+      60,
+      -4
+     ]
+    ],
+    "panel": {
+     "people": 3.84,
+     "line": 1,
+     "text": "*7,516* of 19,571 people"
+    },
+    "lines": [
+     {
+      "voice": "And who is coming from outside?",
+      "title": [
+       "Who comes from",
+       "*outside* Toyama?"
+      ],
+      "easy": "けんの そとから くるのは だれ？"
+     },
+     {
+      "voice": "Almost four in ten are foreign residents.",
+      "title": [
+       "Almost *4 in 10* are",
+       "foreign residents"
+      ],
+      "easy": "10にんに 4にん ちかくが がいこくじん"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.24,
+      36.89,
+      26,
+      60,
+      -4
+     ],
+     [
+      137.24,
+      36.89,
+      24,
+      58,
+      0
+     ]
+    ],
+    "panel": {
+     "text": "Moved in − moved out, in 1 year",
+     "chart": [
+      {
+       "k": "Foreign residents",
+       "v": 2064,
+       "text": "+2,064",
+       "hi": true,
+       "line": 0
+      },
+      {
+       "k": "Japanese",
+       "v": -2400,
+       "text": "−2,400",
+       "line": 1
+      }
+     ]
+    },
+    "lines": [
+     {
+      "voice": "Foreign residents: plus two thousand and sixty-four.",
+      "title": [
+       "Foreign residents:",
+       "*+2,064*"
+      ],
+      "easy": "がいこくじんは 2,064にん ふえました"
+     },
+     {
+      "voice": "Japanese people: minus two thousand four hundred.",
+      "title": [
+       "Japanese people:",
+       "−2,400"
+      ],
+      "easy": "にほんじんは 2,400にん へりました"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.24,
+      36.89,
+      24,
+      58,
+      0
+     ],
+     [
+      137.24,
+      36.89,
+      22,
+      56,
+      4
+     ]
+    ],
+    "hold": 0.5,
+    "panel": {
+     "text": "Foreign residents: in minus out",
+     "chart": [
+      {
+       "k": "2022",
+       "v": 1210,
+       "text": "1,210",
+       "hi": false
+      },
+      {
+       "k": "2023",
+       "v": 1647,
+       "text": "1,647",
+       "hi": false
+      },
+      {
+       "k": "2024",
+       "v": 1857,
+       "text": "1,857",
+       "hi": false
+      },
+      {
+       "k": "2025",
+       "v": 2021,
+       "text": "2,021",
+       "hi": false
+      },
+      {
+       "k": "2026",
+       "v": 2064,
+       "text": "2,064",
+       "hi": true
+      }
+     ]
+    },
+    "lines": [
+     {
+      "voice": "That number has gone up four years in a row.",
+      "title": [
+       "Up *4 years*",
+       "in a row"
+      ],
+      "easy": "4ねん つづけて ふえて います"
+     }
+    ]
+   },
+   {
+    "map": "near",
+    "towns": true,
+    "cam": [
+     [
+      137.03,
+      36.88,
+      15,
+      48,
+      0
+     ],
+     [
+      137.04,
+      36.88,
+      13,
+      42,
+      6
+     ]
+    ],
+    "hold": 0.4,
+    "light": [
+     {
+      "town": "射水市",
+      "line": 1,
+      "color": "y"
+     },
+     {
+      "town": "小矢部市",
+      "line": 1,
+      "color": "o"
+     },
+     {
+      "town": "高岡市",
+      "line": 1,
+      "color": "o"
+     }
+    ],
+    "bars": [
+     {
+      "at": [
+       137.0856,
+       36.735
+      ],
+      "v": 4.3,
+      "max": 4.3,
+      "text": "4.3%",
+      "sub": "Imizu",
+      "line": 1,
+      "color": "y",
+      "dx": 40
+     },
+     {
+      "at": [
+       136.868,
+       36.675
+      ],
+      "v": 3.3,
+      "max": 4.3,
+      "text": "3.3%",
+      "sub": "Oyabe",
+      "line": 1,
+      "color": "o",
+      "dx": -30
+     },
+     {
+      "at": [
+       137.0257,
+       36.754
+      ],
+      "v": 2.9,
+      "max": 4.3,
+      "text": "2.9%",
+      "sub": "Takaoka",
+      "line": 1,
+      "color": "o",
+      "dx": -60
+     }
+    ],
+    "lines": [
+     {
+      "voice": "Where is the share of foreign residents highest?",
+      "title": [
+       "Where is the *share*",
+       "of foreign residents highest?"
+      ],
+      "easy": "がいこくじんの わりあいが たかい まちは？"
+     },
+     {
+      "voice": "[Imizu](/ˈiːmiːzˌuː/): about one in twenty-three people.",
+      "title": [
+       "*Imizu*: about",
+       "1 in 23 people"
+      ],
+      "easy": "いみずし：やく 23にんに 1り"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.pref.toyama.jp/sections/1015/lib/jinko/_rep_r08soku/r8_inkogaiyou.pdf (表5, 表7, 令和8年12月)",
+  "https://www.pref.toyama.jp/140611/gaikokujin_juminsu/2026_1_1.html (資料３, 1 Jan 2026)"
+ ]
+}
