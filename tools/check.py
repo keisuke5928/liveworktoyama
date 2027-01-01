@@ -691,7 +691,7 @@ if reels_dir.exists():
             problems.append(f"reels/{f.name}: invalid JSON ({e})")
             continue
         slug = cfg.get("guide")
-        if not cfg.get("map") and slug != f.stem and not ((cfg.get("versus") or cfg.get("talk") or cfg.get("explain") or cfg.get("race") or cfg.get("places") or cfg.get("rank")) and cfg.get("id") == f.stem):  # versus, talk and map reels can have their own id
+        if not cfg.get("map") and slug != f.stem and not ((cfg.get("versus") or cfg.get("talk") or cfg.get("explain") or cfg.get("race") or cfg.get("places") or cfg.get("rank") or cfg.get("cities")) and cfg.get("id") == f.stem):  # versus, talk and map reels can have their own id
             problems.append(f"reels/{f.name}: guide must match the file name")
         if not slug or not (ROOT / "content" / "guides" / slug).is_dir():
             problems.append(f"reels/{f.name}: guide folder content/guides/{slug} is missing")
@@ -710,6 +710,11 @@ if reels_dir.exists():
                         problems.append(f"reels/{f.name}: {now} is not in tools/onlinefee.py")
                 elif s.get("type") == "result" and (not now or abs(s.get("diff", -1) - abs(now[0] - now[1])) > 1e-6 or now[s["win"]] != (max if s.get("more") else min)(now)):
                     problems.append(f"reels/{f.name}: result does not match {now}")
+            continue
+        if cfg.get("cities"):  # the same pay in several cities (tools/cities_reel.mjs)
+            c = cfg["cities"]
+            if not c.get("credit", "").startswith("Example") or len(c.get("expect", [])) != len(c["sides"]) or not cfg.get("sources") or any(not s.get("easy") for s in c["shots"]):
+                problems.append(f"reels/{f.name}: cities needs a credit that starts with Example, expect for every city, sources, and easy on every shot")
             continue
         if cfg.get("rank"):  # world map and a TOP 10 board (tools/rank_reel.mjs)
             if not cfg["rank"].get("credit") or not cfg["rank"]["board"].get("source") or any(not x.get("easy") for x in cfg["rank"]["board"]["rows"]):
