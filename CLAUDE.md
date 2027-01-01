@@ -273,7 +273,7 @@
 12. 連絡先カード（PDF・A6）：static/cards/lwt-card-<言語>.pdf と企業が社員に配れる lwt-card-business-ja.pdf。`pip install segno` のあと `python3 tools/make_cards.py` で作る。QRコードは /<言語>/help/ に utm_source=card を付けたURL
 13. シェア画像（OGP）：`node tools/make_og.mjs` で、トップ・困ったとき・各ガイドの言語ごとのタイトル入り画像を static/img/og/<言語>/ に作る（無いものだけ。題名を変えたら --force）。ニュースは今までどおり tools/make-images.mjs
 14. サイトマップは言語ごと。2026-12-23 から、手で作ったページ（sitemap-<言語>.xml）と自動の求人・企業（sitemap-jobs-<言語>.xml）に分ける。それ以外は sitemap-other.xml。自動の企業ページ（/<言語>/employers/c-xxxx/）を検索に出すのは日本語だけにし、ほかの4言語と求人0件の企業ページは noindex（2026-12-26。12/22に検索の表示がサイト全体で急に減ったため、中身の近いページを大量に出さない）。自動で作るページを新しく増やすときも、検索に出すのは1言語だけから始める。noindex にした自動ページは sitemap-hidden.xml に載せ、Google に読み直して外してもらう（2026-12-30〜2027-02-28。読み直されないと noindex は効かない。残っている割合は docs/metrics/index.json の hidden_pages）。市町村の求人の2ページ目以降は noindex。sitemap.xml はその一覧（sitemapindex）で、robots.txt に全部書く。hreflang は5言語＋ミャンマー語の入口ページ（トップと /my/ の間だけ）
-15. 市町村×職種の求人ページ（/<言語>/jobs/<市町村>/<職種>/）：掲載中の求人が3件以上ある組み合わせだけ自動で作る（少ないページは作らない）。市町村×困りごとのページは、市町村ごとの公式の病院・当番医データを content/help/local.json に入れてから作る
+15. 市町村×職種の求人ページ（/<言語>/jobs/<市町村>/<職種>/）：掲載中の求人が3件以上ある組み合わせだけ自動で作る（少ないページは作らない）。市町村×困りごとのページは、市町村ごとの公式の病院・当番医データを content/help/local.json に入れてから作る。検索に出すのは日本語と英語だけで、ほかの3言語は noindex（2027-01-01。3週間で表示3回・クリック0回。build.py の TOWN_JOB_SEARCH_LANGS）
 16. GA4 のイベント：help_view（困ったときページの閲覧）、share（シェアボタン。method）、lang_switch、card_download、job_detail_click、cta_click、apply_click。Cookie と計測の説明は About の「個人情報・Cookie・アクセス解析」
 17. AI検索への対策（AIO、2026-12-19 オーナー指示「aioさらに力をいれて」）：build.py の最後に tools/md_export.py が、ガイド・困ったとき・ニュース・留学生・/my/ の各ページの横に Markdown 版（index.md）を作り、HTML に `<link rel="alternate" type="text/markdown">` を入れる。llms.txt には困ったときの7ページ、主な電話番号（content/help/phones.json）、富山県の外国人住民の数字（県の公式、出典つき）、他の言語の入口、市町村の求人、llms-full.txt（英語の全文）を載せる。県の数字は新しい年の発表（毎年2月ごろ）が出たら build.py の build_llms とあわせて /business/ の数字も直す。AI からの訪問は metrics の ai_assistant_sources（chatgpt・perplexity など）で週次に見る
 
@@ -295,6 +295,8 @@
    5. 生活ガイドの一覧は content/guide-topics.json の10テーマ。新しいガイドを作ったら、必ずどれか1つのテーマに入れる（入れないと「はたらくルール」か「そのほか」に入る）。2026-12-22 オーナー指示「生活ガイドをもっと充実させて」：数字のある実用的なテーマ（お金の上限、料金、条件、期限）を選び、search-aliases.json の検索語、困ったときページと関連ガイドからのリンクも一緒に入れる。金額・罰則・制度を書いたら、古い記事に違う数字が残っていないか検索して直す
    5-2. サイト内検索（/<言語>/search/、2026-12-23）：新しいガイドには content/search-aliases.json に読者が打つ言葉（文の形も）を入れ、大事な言葉は tools/search_queries.json に「最初に出るページ」を書く。ui_check が毎回確かめる
    6. 企業向けページは、最初の画面に最低料金と無料ヒアリング、すぐ下にプランの一覧。同じボタンが2つ重ならないよう、浮くボタンは最初のボタンとフォームが見えている間は隠す
+
+   7. 動画の答えページ（/<言語>/videos/、2027-01-01 オーナー指示「ページの進捗が不調なのを改善して」）：Instagram は1本で1,000回以上見られるのに、サイトへは週6回しか来ていなかったため作った。比較・地図・解説の動画を投稿したら、content/videos.json に質問・答え（5言語、ガイドか投稿文にある数字だけ）・投稿のURL・案内するガイドを足し、表紙を static/img/videos/<id>.webp（360×640）に置く。先頭の4つがトップにも出る（Instagram から来た人にはヒーローのすぐ下）。Instagram のプロフィールのリンクは liveworktoyama.com/en/videos/?utm_source=instagram&utm_medium=social にしてもらう（オーナーの作業）
 
 20. 信頼と正確さ（2026-12-23 オーナー指示「こちらで改善できる部分を100点になるまで改善して」）
    1. 求人の一覧・題名・説明で、まとめて「外国人歓迎」「応募歓迎が明記」と書かない。求人票の記載・求人サイトの分類・日本語レベルの条件だけ、が混ざっているため「外国籍の方のための求人情報」と書き、どれに当たるかは求人ごとに出す

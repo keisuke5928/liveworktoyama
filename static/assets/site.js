@@ -344,3 +344,10 @@
   var b = document.querySelector('button[data-print]');
   if (b) b.addEventListener('click', function () { window.print(); });
 })();
+
+// Home page: people who come from Instagram see the answers to our videos first
+(function () {
+  var box = document.querySelector('.home-videos'), first = document.querySelector('.first-visit');
+  if (!box || !first) return;
+  if (/instagram/i.test(document.referrer + location.search + navigator.userAgent)) first.parentNode.insertBefore(box, first);
+})();
