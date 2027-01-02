@@ -690,7 +690,8 @@
   "jobs_about_h": "How we choose and check these listings",
   "emp_find_name": "Company name",
   "emp_written_h": "Companies we wrote about in detail",
-  "how_link": "How we make our pages / report a mistake"
+  "how_link": "How we make our pages / report a mistake",
+  "spon_fee": "We may receive a fee if you sign up through this link."
  },
  "easy": {
   "article_language_dismiss": "ことばの あんないを とじる",
@@ -1368,7 +1369,8 @@
   "jobs_about_h": "しごとの えらびかたと たしかめかた",
   "emp_find_name": "かいしゃの なまえ",
   "emp_written_h": "くわしく かいた かいしゃ",
-  "how_link": "きじの つくりかた・まちがいを おしえる"
+  "how_link": "きじの つくりかた・まちがいを おしえる",
+  "spon_fee": "この リンクから もうしこむと、わたしたちが おかねを もらうことが あります。"
  },
  "ja": {
   "article_language_dismiss": "言語の案内を閉じる",
@@ -2050,7 +2052,8 @@
   "jobs_about_h": "求人の選び方と確認のしかた",
   "emp_find_name": "企業名",
   "emp_written_h": "くわしい紹介がある企業",
-  "how_link": "記事の作り方・間違いを知らせる"
+  "how_link": "記事の作り方・間違いを知らせる",
+  "spon_fee": "このリンクからお申し込みがあると、当サイトが紹介料を受け取ることがあります。"
  },
  "vi": {
   "article_language_dismiss": "Đóng gợi ý ngôn ngữ",
@@ -2730,7 +2733,8 @@
   "jobs_about_h": "Cách chúng tôi chọn và kiểm tra tin",
   "emp_find_name": "Tên công ty",
   "emp_written_h": "Công ty có bài giới thiệu chi tiết",
-  "how_link": "Cách chúng tôi làm bài / báo lỗi"
+  "how_link": "Cách chúng tôi làm bài / báo lỗi",
+  "spon_fee": "Chúng tôi có thể nhận phí giới thiệu nếu bạn đăng ký qua liên kết này."
  },
  "id": {
   "article_language_dismiss": "Tutup saran bahasa",
@@ -3424,6 +3428,7 @@
   "jobs_about_h": "Cara kami memilih dan memeriksa lowongan",
   "emp_find_name": "Nama perusahaan",
   "emp_written_h": "Perusahaan dengan profil lengkap",
-  "how_link": "Cara kami membuat halaman / laporkan kesalahan"
+  "how_link": "Cara kami membuat halaman / laporkan kesalahan",
+  "spon_fee": "Kami bisa menerima komisi jika Anda mendaftar lewat tautan ini."
  }
 }
