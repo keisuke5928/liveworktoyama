@@ -1,98 +1,149 @@
 {
- "generated": "2027-01-02T01:47Z",
- "followers": 128,
- "insights": false,
+ "generated": "2027-01-02T02:07Z",
+ "followers": 134,
+ "insights": true,
+ "audience": {
+  "followers": {
+   "total": 27,
+   "countries": {
+    "JP": 5,
+    "ID": 4,
+    "US": 4,
+    "IN": 2,
+    "PT": 1,
+    "IQ": 1,
+    "MX": 1,
+    "GR": 1,
+    "QA": 1,
+    "PA": 1
+   },
+   "toyama_in_top_cities": 0
+  },
+  "reached": {
+   "total": 1895,
+   "countries": {
+    "JP": 537,
+    "US": 202,
+    "IN": 162,
+    "KR": 92,
+    "DE": 90,
+    "SG": 90,
+    "GB": 76,
+    "AU": 75,
+    "ID": 57,
+    "CA": 51
+   },
+   "toyama_in_top_cities": 9
+  },
+  "last_day": {
+   "profile_views": 332,
+   "website_clicks": 29
+  }
+ },
  "kinds": [
   {
    "kind": "cities",
    "label": "町くらべ（cities）",
    "reels": 1,
-   "median": 306,
-   "best": 306
+   "median": 312,
+   "best": 312,
+   "median_views": 15463
   },
   {
    "kind": "places",
    "label": "町のまとめ（places）",
    "reels": 2,
    "median": 33.0,
-   "best": 36
+   "best": 36,
+   "median_views": 1712.5
+  },
+  {
+   "kind": "map",
+   "label": "地図（map）",
+   "reels": 5,
+   "median": 26,
+   "best": 30,
+   "median_views": 1452
   },
   {
    "kind": "race",
    "label": "レース（race）",
    "reels": 1,
    "median": 26,
-   "best": 26
-  },
-  {
-   "kind": "map",
-   "label": "地図（map）",
-   "reels": 5,
-   "median": 25,
-   "best": 29
+   "best": 26,
+   "median_views": 1685
   },
   {
    "kind": "versus",
    "label": "くらべる3D（versus）",
    "reels": 8,
    "median": 21.5,
-   "best": 99
+   "best": 100,
+   "median_views": 1403.0
   },
   {
    "kind": "rank",
    "label": "TOP 10（rank）",
    "reels": 1,
    "median": 8,
-   "best": 8
+   "best": 8,
+   "median_views": 1653
   },
   {
    "kind": "talk",
    "label": "しゃべるモノ（talk）",
    "reels": 2,
    "median": 1.0,
-   "best": 2
+   "best": 2,
+   "median_views": 239.0
   },
   {
    "kind": "explain",
    "label": "解説アニメ（explain）",
    "reels": 1,
    "median": 1,
-   "best": 1
+   "best": 1,
+   "median_views": 177
   },
   {
    "kind": "images",
    "label": "AI画像（images）",
    "reels": 1,
    "median": 1,
-   "best": 1
+   "best": 1,
+   "median_views": 117
   },
   {
    "kind": "news",
    "label": "ニュース記事の動画",
    "reels": 57,
    "median": 0,
-   "best": 3
+   "best": 3,
+   "median_views": 60
   },
   {
    "kind": "film",
    "label": "実写風・3D映像（film）",
    "reels": 3,
    "median": 0,
-   "best": 1
+   "best": 1,
+   "median_views": 158
   },
   {
    "kind": "scenes",
    "label": "イラスト・図（scenes）",
    "reels": 5,
    "median": 0,
-   "best": 0
+   "best": 0,
+   "median_views": 31
   },
   {
    "kind": "other",
    "label": "そのほか",
    "reels": 3,
    "median": 0,
-   "best": 0
+   "best": 0,
+   "median_views": 20
   }
  ],
  "reels": [
@@ -102,10 +153,14 @@
    "kind": "cities",
    "posted": "2027-01-01",
    "days": 0.6,
-   "likes": 306,
-   "comments": 7,
+   "likes": 312,
+   "comments": 9,
    "link": "https://www.instagram.com/reel/Dhpsmd2CQv7/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 15463,
+   "reach": 12927,
+   "shares": 208,
+   "saved": 264
   },
   {
    "ig": "18114641303619296",
@@ -113,10 +168,14 @@
    "kind": "versus",
    "posted": "2026-12-31",
    "days": 1.9,
-   "likes": 99,
-   "comments": 3,
+   "likes": 100,
+   "comments": 5,
    "link": "https://www.instagram.com/reel/DhmUDkch__m/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 3077,
+   "reach": 2587,
+   "shares": 20,
+   "saved": 33
   },
   {
    "ig": "18201044812396982",
@@ -127,7 +186,26 @@
    "likes": 36,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhpaCsThzpY/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 1621,
+   "reach": 1458,
+   "shares": 9,
+   "saved": 28
+  },
+  {
+   "ig": "18139063520510915",
+   "slug": "guide-they-hired-foreign-students",
+   "kind": "map",
+   "posted": "2027-01-01",
+   "days": 0.2,
+   "likes": 30,
+   "comments": 0,
+   "link": "https://www.instagram.com/reel/DhqoX-thkzd/",
+   "new_likes": 0,
+   "views": 1312,
+   "reach": 1200,
+   "shares": 14,
+   "saved": 22
   },
   {
    "ig": "18173910148464355",
@@ -138,18 +216,11 @@
    "likes": 30,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhnPMzVtHPQ/",
-   "new_likes": 0
-  },
-  {
-   "ig": "18139063520510915",
-   "slug": "guide-they-hired-foreign-students",
-   "kind": "map",
-   "posted": "2027-01-01",
-   "days": 0.2,
-   "likes": 29,
-   "comments": 0,
-   "link": "https://www.instagram.com/reel/DhqoX-thkzd/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 1804,
+   "reach": 1600,
+   "shares": 11,
+   "saved": 35
   },
   {
    "ig": "17949035604091805",
@@ -160,7 +231,11 @@
    "likes": 29,
    "comments": 2,
    "link": "https://www.instagram.com/reel/DhnaDsmNcES/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 1642,
+   "reach": 1463,
+   "shares": 7,
+   "saved": 8
   },
   {
    "ig": "18122642386824481",
@@ -171,7 +246,26 @@
    "likes": 28,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhpckjwgECy/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 1725,
+   "reach": 1554,
+   "shares": 4,
+   "saved": 10
+  },
+  {
+   "ig": "18494793901115263",
+   "slug": "guide-first-pay-top10-toyama",
+   "kind": "map",
+   "posted": "2027-01-01",
+   "days": 0.3,
+   "likes": 26,
+   "comments": 0,
+   "link": "https://www.instagram.com/reel/Dhqkf2mqtJA/",
+   "new_likes": 0,
+   "views": 1744,
+   "reach": 1537,
+   "shares": 11,
+   "saved": 20
   },
   {
    "ig": "18047880002836846",
@@ -182,18 +276,26 @@
    "likes": 26,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhmuWUEBst1/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 1685,
+   "reach": 1495,
+   "shares": 0,
+   "saved": 2
   },
   {
-   "ig": "18494793901115263",
-   "slug": "guide-first-pay-top10-toyama",
+   "ig": "18479584114184584",
+   "slug": "guide-inside-tateyama",
    "kind": "map",
    "posted": "2027-01-01",
-   "days": 0.3,
-   "likes": 25,
+   "days": 0.7,
+   "likes": 24,
    "comments": 0,
-   "link": "https://www.instagram.com/reel/Dhqkf2mqtJA/",
-   "new_likes": 0
+   "link": "https://www.instagram.com/reel/Dhpd7e7CN9N/",
+   "new_likes": 0,
+   "views": 1045,
+   "reach": 893,
+   "shares": 3,
+   "saved": 7
   },
   {
    "ig": "18133777096951211",
@@ -204,18 +306,11 @@
    "likes": 23,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhnDqv6hREw/",
-   "new_likes": 0
-  },
-  {
-   "ig": "18479584114184584",
-   "slug": "guide-inside-tateyama",
-   "kind": "map",
-   "posted": "2027-01-01",
-   "days": 0.7,
-   "likes": 22,
-   "comments": 0,
-   "link": "https://www.instagram.com/reel/Dhpd7e7CN9N/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 1640,
+   "reach": 1410,
+   "shares": 1,
+   "saved": 7
   },
   {
    "ig": "18128651893928342",
@@ -226,7 +321,11 @@
    "likes": 22,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhpbS9uNV4B/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 2172,
+   "reach": 1775,
+   "shares": 13,
+   "saved": 8
   },
   {
    "ig": "18123132332159475",
@@ -237,18 +336,26 @@
    "likes": 21,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhjkS4ARTv0/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 1166,
+   "reach": 1028,
+   "shares": 1,
+   "saved": 12
   },
   {
    "ig": "18000862380118333",
    "slug": "guide-why-toyama-snow",
    "kind": "map",
    "posted": "2026-12-30",
-   "days": 2.9,
+   "days": 3.0,
    "likes": 20,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhjpMiqBMrt/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 1452,
+   "reach": 1299,
+   "shares": 9,
+   "saved": 4
   },
   {
    "ig": "18349124584257268",
@@ -259,7 +366,11 @@
    "likes": 8,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhpYxUZBB1s/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 1653,
+   "reach": 1396,
+   "shares": 18,
+   "saved": 3
   },
   {
    "ig": "18116040128126026",
@@ -267,10 +378,14 @@
    "kind": "versus",
    "posted": "2027-01-01",
    "days": 0.7,
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhpfMhfo71w/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 480,
+   "reach": 403,
+   "shares": 0,
+   "saved": 1
   },
   {
    "ig": "18102725987412612",
@@ -281,7 +396,11 @@
    "likes": 3,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhNTTUihi76/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 121,
+   "reach": 102,
+   "shares": 0,
+   "saved": 4
   },
   {
    "ig": "17896298445689404",
@@ -292,7 +411,11 @@
    "likes": 2,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhoQpOiu2rk/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 160,
+   "reach": 145,
+   "shares": 0,
+   "saved": 1
   },
   {
    "ig": "17948012544397913",
@@ -303,7 +426,11 @@
    "likes": 2,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhnYcLROhIv/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 774,
+   "reach": 696,
+   "shares": 1,
+   "saved": 4
   },
   {
    "ig": "17935584948431927",
@@ -314,7 +441,11 @@
    "likes": 2,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhmrGMFuqu6/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 248,
+   "reach": 220,
+   "shares": 1,
+   "saved": 1
   },
   {
    "ig": "18154975918563812",
@@ -325,7 +456,11 @@
    "likes": 1,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhmrR34R0Jj/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 177,
+   "reach": 158,
+   "shares": 1,
+   "saved": 1
   },
   {
    "ig": "17934090999441878",
@@ -336,7 +471,11 @@
    "likes": 1,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhmrCRUt_q1/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 158,
+   "reach": 143,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18097827791234947",
@@ -347,7 +486,11 @@
    "likes": 1,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhmRrRBx1uo/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 164,
+   "reach": 151,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18104701493659287",
@@ -358,7 +501,11 @@
    "likes": 1,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dhlu_RtgPxQ/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 117,
+   "reach": 104,
+   "shares": 0,
+   "saved": 1
   },
   {
    "ig": "17922333675508039",
@@ -369,7 +516,11 @@
    "likes": 1,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dhd9HovzWhy/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 105,
+   "reach": 95,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18144524200538478",
@@ -380,7 +531,11 @@
    "likes": 1,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dg_CmM3udRv/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 60,
+   "reach": 51,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "17880075816585702",
@@ -391,7 +546,11 @@
    "likes": 1,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DgyLcq7hhOA/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 48,
+   "reach": 46,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18475967323184506",
@@ -402,7 +561,11 @@
    "likes": 1,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DgyLTfGIQd-/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 114,
+   "reach": 105,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18655934476059340",
@@ -424,7 +587,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhmrMA3hqPX/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 175,
+   "reach": 157,
+   "shares": 2,
+   "saved": 2
   },
   {
    "ig": "17988523674135148",
@@ -435,7 +602,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dhmq8t1BMnx/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 230,
+   "reach": 204,
+   "shares": 2,
+   "saved": 3
   },
   {
    "ig": "18097622789242064",
@@ -446,7 +617,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhkJFyrhx_z/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 121,
+   "reach": 107,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "17977639701192466",
@@ -457,7 +632,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhjGqQwJ8nE/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 143,
+   "reach": 114,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "17992102293067498",
@@ -468,7 +647,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dhhbk3Fgfck/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 30,
+   "reach": 24,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "17937694584424467",
@@ -479,7 +662,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhghRYqSPsc/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 20,
+   "reach": 19,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18112624901205668",
@@ -490,18 +677,26 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhbYqwiPadr/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 129,
+   "reach": 106,
+   "shares": 0,
+   "saved": 1
   },
   {
    "ig": "18044493566650267",
    "slug": "guide-pay-slip",
    "kind": "scenes",
    "posted": "2026-12-25",
-   "days": 7.1,
+   "days": 7.2,
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhY1XIhBKuA/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 29,
+   "reach": 21,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18006319347015088",
@@ -512,7 +707,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhWOUfdvGKW/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 58,
+   "reach": 54,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18099471998733298",
@@ -523,7 +722,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhTph-shVKr/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 31,
+   "reach": 27,
+   "shares": 0,
+   "saved": 1
   },
   {
    "ig": "17972024214208852",
@@ -534,7 +737,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhSSwhehDj6/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 54,
+   "reach": 44,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18196951519406145",
@@ -545,7 +752,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhRFEOmCAa3/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 77,
+   "reach": 65,
+   "shares": 0,
+   "saved": 1
   },
   {
    "ig": "17953682658359411",
@@ -556,7 +767,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhRE-vkqnb_/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 12,
+   "reach": 9,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18125793806117429",
@@ -567,7 +782,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhPMAc0S8Nk/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 8,
+   "reach": 5,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18152717650566347",
@@ -578,7 +797,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhKPyPrgRwO/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 99,
+   "reach": 92,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "17945658063124031",
@@ -589,7 +812,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhJ_RBNM5rs/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 64,
+   "reach": 56,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18124555945754788",
@@ -600,7 +827,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DhENrbsRq_H/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 31,
+   "reach": 42,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "17960970363278595",
@@ -611,7 +842,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dg88jrNON_q/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 23,
+   "reach": 20,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18605857564067050",
@@ -622,7 +857,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dg6P8PHtDAL/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 119,
+   "reach": 111,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18362164093270225",
@@ -633,7 +872,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dg3URktCiEP/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 113,
+   "reach": 103,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "17920927101501146",
@@ -644,7 +887,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dg0v0B7hy62/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 8,
+   "reach": 8,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "17894859105460329",
@@ -655,7 +902,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DgvnhZfIcF-/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 9,
+   "reach": 9,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18085853039369429",
@@ -666,7 +917,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DgtA-gPiMbs/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 8,
+   "reach": 7,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18039312497666404",
@@ -677,7 +932,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DgqcFsISFVC/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 119,
+   "reach": 107,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18062539517566246",
@@ -688,7 +947,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/Dgn3UXpSVbq/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 111,
+   "reach": 102,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18441241384180166",
@@ -699,7 +962,11 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DgmVcoVqqFI/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 11,
+   "reach": 11,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18096163454217970",
@@ -710,18 +977,26 @@
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DgmUfrsxosU/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 4,
+   "reach": 3,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "18201238186398252",
    "slug": "2026-12-04-toyama-glass-art-museum",
    "kind": "news",
    "posted": "2026-12-03",
-   "days": 29.1,
+   "days": 29.2,
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DggL1JkhTj4/",
-   "new_likes": 0
+   "new_likes": 0,
+   "views": 15,
+   "reach": 13,
+   "shares": 0,
+   "saved": 0
   },
   {
    "ig": "17915840106591629",
@@ -1080,7 +1355,7 @@
    "slug": "",
    "kind": "news",
    "posted": "2026-11-27",
-   "days": 35.6,
+   "days": 35.7,
    "likes": 0,
    "comments": 0,
    "link": "https://www.instagram.com/reel/DgPcfeXpXRR/",
