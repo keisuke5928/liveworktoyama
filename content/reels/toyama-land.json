@@ -1,0 +1,1159 @@
+{
+ "draft": true,
+ "id": "toyama-land",
+ "guide": "pay-in-toyama",
+ "emoji": "🏔️",
+ "cover_ms": 1500,
+ "short": "pay",
+ "hook": [
+  "Toyama's land",
+  "is amazing"
+ ],
+ "hook_easy": "とやまの ちけいが おもしろい",
+ "points": [
+  {
+   "en": "From 3,000 m mountains to a sea over 1,000 m deep: a 4,000 m drop.",
+   "easy": "3,000メートルの やまから 1,000メートルの うみまで。"
+  },
+  {
+   "en": "Kurobe Dam is 186 m high, the tallest in Japan. Its electricity helped Toyama's aluminum industry grow.",
+   "easy": "くろべダムは 186メートル。でんきで アルミの こうじょうが そだちました。"
+  },
+  {
+   "en": "Some water goes underground and comes out of the sea floor 10 to 20 years later.",
+   "easy": "ちかの みずは 10〜20ねん あとに うみの そこから でます。"
+  }
+ ],
+ "cta": "What jobs in Toyama pay",
+ "cta_lines": [
+  "Work in Toyama?",
+  "See *what jobs pay*"
+ ],
+ "map": {
+  "world": "diorama",
+  "narrator": "af_heart",
+  "friend": "am_puck",
+  "speed": 1.14,
+  "facts": [
+   "3000+1000=4000"
+  ],
+  "end_voice": "Want to work here? See what jobs in Toyama pay, on our site.",
+  "end_set": "pref",
+  "end_cam": [
+   [
+    137.27,
+    36.63,
+    0,
+    31,
+    44,
+    0
+   ],
+   [
+    137.27,
+    36.63,
+    0,
+    33,
+    46,
+    12
+   ]
+  ],
+  "end_fx": [
+   "flow",
+   "toys"
+  ],
+  "end_snow": [
+   2300,
+   2300
+  ],
+  "credit": "A toy model, not to scale · Facts: Toyama Pref., MLIT, Japan Tourism Agency, MOE, Univ. of Toyama, Alpine Route · Map data: GSI Japan, Terrain Tiles",
+  "shots": [
+   {
+    "set": "pref",
+    "cam": [
+     [
+      137.27,
+      36.63,
+      0,
+      36,
+      38,
+      -26
+     ],
+     [
+      137.27,
+      36.63,
+      0,
+      29,
+      42,
+      -6
+     ]
+    ],
+    "ease": "out",
+    "fx": [
+     "flow"
+    ],
+    "snow": [
+     2300,
+     2300
+    ],
+    "lines": [
+     {
+      "voice": "The land of Toyama is amazing.",
+      "title": [
+       "Toyama's land",
+       "is *amazing*"
+      ],
+      "easy": "とやまの ちけいが おもしろい"
+     }
+    ]
+   },
+   {
+    "set": "wall",
+    "cam": [
+     [
+      0,
+      2.6,
+      0,
+      26,
+      9,
+      -10
+     ],
+     [
+      0,
+      2.9,
+      0,
+      21,
+      7,
+      -3
+     ]
+    ],
+    "fx": [
+     "winter"
+    ],
+    "noruler": true,
+    "lines": [
+     {
+      "voice": "Roads between giant walls of snow.",
+      "title": [
+       "*Giant walls*",
+       "of snow"
+      ],
+      "easy": "ゆきの おおきな かべ"
+     }
+    ]
+   },
+   {
+    "set": "gassho",
+    "cam": [
+     [
+      0,
+      0.5,
+      0,
+      17,
+      7,
+      5
+     ],
+     [
+      0,
+      -0.1,
+      0,
+      14,
+      5,
+      0
+     ]
+    ],
+    "fx": [
+     "open",
+     "winter"
+    ],
+    "lines": [
+     {
+      "voice": "A secret under the floor.",
+      "title": [
+       "A *secret*",
+       "under the floor"
+      ],
+      "easy": "ゆかの したの ひみつ"
+     }
+    ]
+   },
+   {
+    "set": "under",
+    "cam": [
+     [
+      2.9,
+      -1,
+      0,
+      22,
+      7,
+      8
+     ],
+     [
+      3.0,
+      -1,
+      0,
+      18,
+      6,
+      2
+     ]
+    ],
+    "fx": [
+     "night"
+    ],
+    "lines": [
+     {
+      "voice": "And blue lights from the deep sea.",
+      "title": [
+       "*Blue lights*",
+       "from the deep sea"
+      ],
+      "easy": "ふかい うみからの あおい ひかり"
+     }
+    ]
+   },
+   {
+    "set": "cut",
+    "cam": [
+     [
+      1.2,
+      0.9,
+      0,
+      30,
+      9,
+      12
+     ],
+     [
+      0,
+      0.5,
+      0,
+      34,
+      8,
+      2
+     ]
+    ],
+    "ease": "out",
+    "fx": [],
+    "lines": [
+     {
+      "voice": "It starts here. Mountains three thousand meters high,",
+      "title": [
+       "Mountains",
+       "*3,000 m* high"
+      ],
+      "easy": "3,000メートルの やま"
+     },
+     {
+      "voice": "next to a sea one thousand meters deep.",
+      "title": [
+       "next to a sea",
+       "*1,000 m* deep"
+      ],
+      "easy": "ふかさ 1,000メートルの うみ"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       4.9,
+       2.85,
+       0
+      ],
+      "text": "3,000 m",
+      "sub": "たてやま",
+      "kind": "yl",
+      "dy": -70
+     },
+     {
+      "at": [
+       -4.9,
+       -0.9,
+       1.5
+      ],
+      "text": "1,000 m",
+      "sub": "とやまわん",
+      "kind": "yl",
+      "line": 1
+     },
+     {
+      "at": [
+       0.5,
+       -2.2,
+       1.5
+      ],
+      "text": "Height ×5",
+      "kind": "sm",
+      "stay": true
+     }
+    ]
+   },
+   {
+    "set": "cut",
+    "cam": [
+     [
+      -0.5,
+      1,
+      0,
+      30,
+      9,
+      -8
+     ],
+     [
+      0.6,
+      1.2,
+      0,
+      28,
+      9,
+      2
+     ]
+    ],
+    "fx": [
+     "wind",
+     "clouds",
+     "snow",
+     "winter"
+    ],
+    "snow": [
+     0,
+     1
+    ],
+    "lines": [
+     {
+      "voice": "In winter, wet wind from the sea hits the mountains,",
+      "title": [
+       "Wet *wind* hits",
+       "the mountains"
+      ],
+      "easy": "しめった かぜが やまに ぶつかって"
+     },
+     {
+      "voice": "and becomes heavy snow.",
+      "title": [
+       "and becomes",
+       "*heavy snow*"
+      ],
+      "easy": "たくさんの ゆきに なります"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       0.5,
+       -2.2,
+       1.5
+      ],
+      "text": "Height ×5",
+      "kind": "sm",
+      "stay": true
+     }
+    ]
+   },
+   {
+    "set": "wall",
+    "cam": [
+     [
+      0,
+      2.3,
+      0,
+      18,
+      5,
+      3
+     ],
+     [
+      0,
+      3.0,
+      0,
+      23,
+      7,
+      -5
+     ]
+    ],
+    "fx": [
+     "winter"
+    ],
+    "pin": [
+     137.6,
+     36.577
+    ],
+    "lines": [
+     {
+      "voice": "How much snow?",
+      "title": [
+       "How *much*",
+       "snow?"
+      ],
+      "easy": "どのくらい？",
+      "who": "friend"
+     },
+     {
+      "voice": "In spring, up here on the road, the walls can be almost twenty meters high.",
+      "title": [
+       "Snow walls:",
+       "almost *20 m*"
+      ],
+      "easy": "ゆきの かべは 20メートル ちかく"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -1.35,
+       4.2,
+       1.4
+      ],
+      "text": "almost 20 m",
+      "sub": "ゆきの おおたに",
+      "kind": "yl",
+      "line": 1,
+      "dx": 170
+     }
+    ]
+   },
+   {
+    "set": "pref",
+    "cam": [
+     [
+      137.25,
+      36.6,
+      0,
+      27,
+      42,
+      -6
+     ],
+     [
+      136.97,
+      36.45,
+      200,
+      14,
+      38,
+      4
+     ]
+    ],
+    "fx": [
+     "flow",
+     "winter"
+    ],
+    "snow": [
+     500,
+     500
+    ],
+    "ring": [
+     136.935,
+     36.425,
+     1
+    ],
+    "lines": [
+     {
+      "voice": "In [Gokayama](/ɡˌoʊkɑːjˈɑːmə/), the snow is so heavy",
+      "title": [
+       "In *Gokayama*,",
+       "the snow is heavy"
+      ],
+      "easy": "ごかやまは ゆきが おおい ところです"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       136.935,
+       36.425,
+       900
+      ],
+      "text": "Gokayama",
+      "sub": "ごかやま",
+      "dy": -70
+     }
+    ]
+   },
+   {
+    "set": "gassho",
+    "cam": [
+     [
+      -0.3,
+      2.2,
+      -1,
+      25,
+      12,
+      -16
+     ],
+     [
+      0.1,
+      2.0,
+      -1,
+      21,
+      10,
+      -5
+     ]
+    ],
+    "fx": [
+     "winter"
+    ],
+    "pin": [
+     136.935,
+     36.425
+    ],
+    "lines": [
+     {
+      "voice": "that people built these steep roofs.",
+      "title": [
+       "so the roofs",
+       "are *steep*"
+      ],
+      "easy": "だから やねが きゅうです"
+     },
+     {
+      "voice": "So, what's under the floor?",
+      "title": [
+       "What's *under*",
+       "the floor?"
+      ],
+      "easy": "ゆかの したは なに？",
+      "who": "friend"
+     }
+    ]
+   },
+   {
+    "set": "gassho",
+    "cam": [
+     [
+      0,
+      0.5,
+      0.5,
+      16,
+      7,
+      4
+     ],
+     [
+      0,
+      0.1,
+      0.5,
+      13.5,
+      5,
+      -2
+     ]
+    ],
+    "fx": [
+     "open",
+     "winter"
+    ],
+    "pin": [
+     136.935,
+     36.425
+    ],
+    "lines": [
+     {
+      "voice": "A pit, to make an ingredient for gunpowder.",
+      "title": [
+       "A pit for",
+       "*gunpowder* material"
+      ],
+      "easy": "かやくの ざいりょうを つくる あな"
+     },
+     {
+      "voice": "They kept it secret, even from the [shogun](/ʃˈoʊɡʌn/).",
+      "title": [
+       "A *secret*, even",
+       "from the shogun"
+      ],
+      "easy": "しょうぐんにも ひみつでした"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       0.6,
+       -1.0,
+       1.6
+      ],
+      "text": "saltpeter",
+      "sub": "えんしょう",
+      "kind": "yl",
+      "dx": 170
+     }
+    ]
+   },
+   {
+    "set": "gassho",
+    "cam": [
+     [
+      0,
+      2.0,
+      -2,
+      22,
+      13,
+      6
+     ],
+     [
+      0,
+      2.0,
+      -2,
+      26,
+      15,
+      16
+     ]
+    ],
+    "fx": [
+     "winter"
+    ],
+    "pin": [
+     136.935,
+     36.425
+    ],
+    "lines": [
+     {
+      "voice": "Today, the villages are World Heritage.",
+      "title": [
+       "Now: *World*",
+       "*Heritage*"
+      ],
+      "easy": "いまは せかい いさんです"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       0,
+       0,
+       1.6
+      ],
+      "text": "since 1995",
+      "kind": "yl",
+      "dy": 40
+     }
+    ]
+   },
+   {
+    "set": "pref",
+    "cam": [
+     [
+      137.35,
+      36.62,
+      0,
+      27,
+      42,
+      -12
+     ],
+     [
+      137.56,
+      36.72,
+      100,
+      16,
+      40,
+      2
+     ]
+    ],
+    "fx": [
+     "flow"
+    ],
+    "snow": [
+     500,
+     2600
+    ],
+    "lines": [
+     {
+      "voice": "In spring, the snow melts, and rivers race to the sea.",
+      "title": [
+       "Snow melts.",
+       "*Rivers* race down"
+      ],
+      "easy": "ゆきが とけて かわに なります"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       137.66,
+       36.76,
+       300
+      ],
+      "text": "Kurobe River",
+      "sub": "くろべがわ",
+      "dx": -40,
+      "dy": -90
+     }
+    ]
+   },
+   {
+    "set": "gorge",
+    "cam": [
+     [
+      0,
+      2.6,
+      2,
+      24,
+      20,
+      -10
+     ],
+     [
+      0,
+      2.2,
+      0,
+      19,
+      13,
+      0
+     ]
+    ],
+    "fx": [],
+    "pin": [
+     137.66,
+     36.62
+    ],
+    "lines": [
+     {
+      "voice": "The [Kurobe](/kˈuːɹoʊbˌeɪ/) River cut the deepest V-shaped valley in Japan.",
+      "title": [
+       "Japan's deepest",
+       "*V-shaped valley*"
+      ],
+      "easy": "にほんで いちばん ふかい V じの たに"
+     }
+    ]
+   },
+   {
+    "set": "gorge",
+    "cam": [
+     [
+      0.3,
+      2.6,
+      -3,
+      27,
+      10,
+      2
+     ],
+     [
+      0.3,
+      2.6,
+      -3,
+      23,
+      14,
+      -8
+     ]
+    ],
+    "fx": [
+     "dam"
+    ],
+    "rise": true,
+    "pin": [
+     137.665,
+     36.566
+    ],
+    "lines": [
+     {
+      "voice": "So they built Japan's tallest dam here: one hundred eighty-six meters.",
+      "title": [
+       "Japan's tallest",
+       "dam: *186 m*"
+      ],
+      "easy": "にほんで いちばん たかい ダム"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       0.6,
+       3.0,
+       -2.1
+      ],
+      "text": "186 m",
+      "sub": "くろべダム",
+      "kind": "yl",
+      "after": 0.9,
+      "dx": 170
+     }
+    ]
+   },
+   {
+    "set": "works",
+    "cam": [
+     [
+      -2.6,
+      1.4,
+      -2,
+      20,
+      16,
+      -12
+     ],
+     [
+      0.8,
+      0.9,
+      0,
+      18,
+      11,
+      6
+     ]
+    ],
+    "fx": [],
+    "pin": [
+     137.03,
+     36.74
+    ],
+    "lines": [
+     {
+      "voice": "Its electricity helped the aluminum industry grow.",
+      "title": [
+       "Electricity helped",
+       "*aluminum* grow"
+      ],
+      "easy": "でんきで アルミの こうじょうが そだちました"
+     },
+     {
+      "voice": "So that's why there are so many factories!",
+      "title": [
+       "So that's why:",
+       "*many factories!*"
+      ],
+      "easy": "だから こうじょうが おおいんだ！",
+      "who": "friend"
+     }
+    ]
+   },
+   {
+    "set": "plain",
+    "cam": [
+     [
+      0,
+      0.2,
+      -5,
+      38,
+      36,
+      0
+     ],
+     [
+      0,
+      0.2,
+      -5,
+      33,
+      33,
+      4
+     ]
+    ],
+    "fx": [
+     "fan"
+    ],
+    "pin": [
+     136.96,
+     36.62
+    ],
+    "lines": [
+     {
+      "voice": "Rivers also carry stones and sand. Here, they spread out like a fan.",
+      "title": [
+       "Stones and sand",
+       "make a *fan*"
+      ],
+      "easy": "いしと すなが おうぎの かたちに ひろがります"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       0,
+       0.3,
+       -5
+      ],
+      "text": "alluvial fan",
+      "sub": "せんじょうち",
+      "kind": "yl"
+     }
+    ]
+   },
+   {
+    "set": "plain",
+    "cam": [
+     [
+      -1.6,
+      0.6,
+      0.6,
+      19,
+      24,
+      -14
+     ],
+     [
+      -2.1,
+      0.6,
+      1.2,
+      13.5,
+      18,
+      -4
+     ]
+    ],
+    "fx": [
+     "wind"
+    ],
+    "pin": [
+     136.96,
+     36.62
+    ],
+    "lines": [
+     {
+      "voice": "Why does every house have a forest?",
+      "title": [
+       "Every house has",
+       "its own *forest?*"
+      ],
+      "easy": "どうして いえに もりが あるの？",
+      "who": "friend"
+     },
+     {
+      "voice": "It blocks the wind and the snow.",
+      "title": [
+       "It blocks *wind*",
+       "and *snow*"
+      ],
+      "easy": "かぜと ゆきを ふせぎます"
+     }
+    ]
+   },
+   {
+    "set": "plain",
+    "cam": [
+     [
+      0,
+      0.5,
+      5,
+      13,
+      17,
+      -12
+     ],
+     [
+      0,
+      0.5,
+      4,
+      16.5,
+      22,
+      4
+     ]
+    ],
+    "fx": [],
+    "pin": [
+     136.96,
+     36.64
+    ],
+    "lines": [
+     {
+      "voice": "And Toyama ships the most tulip bulbs in Japan.",
+      "title": [
+       "*No. 1* in Japan:",
+       "tulip bulbs"
+      ],
+      "easy": "チューリップの きゅうこん にほんいち"
+     }
+    ]
+   },
+   {
+    "set": "under",
+    "cam": [
+     [
+      -3.4,
+      0.6,
+      0,
+      22,
+      8,
+      -8
+     ],
+     [
+      1.2,
+      -0.8,
+      0,
+      27,
+      6,
+      4
+     ]
+    ],
+    "fx": [
+     "water"
+    ],
+    "grow": true,
+    "pin": [
+     137.45,
+     36.9
+    ],
+    "lines": [
+     {
+      "voice": "Some water goes underground. Ten to twenty years later,",
+      "title": [
+       "Some water goes",
+       "*underground*"
+      ],
+      "easy": "ちかに もぐった みずは 10〜20ねん あとに"
+     },
+     {
+      "voice": "it comes out of the sea floor.",
+      "title": [
+       "and comes out of",
+       "the *sea floor*"
+      ],
+      "easy": "うみの そこから でて きます"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       -1.0,
+       -0.3,
+       1.7
+      ],
+      "text": "10–20 years",
+      "kind": "yl",
+      "dy": 90,
+      "sub": "estimate"
+     }
+    ]
+   },
+   {
+    "set": "under",
+    "cam": [
+     [
+      2.6,
+      -0.9,
+      0,
+      17,
+      6,
+      6
+     ],
+     [
+      2.8,
+      -1,
+      0,
+      18.5,
+      5,
+      0
+     ]
+    ],
+    "fx": [
+     "water"
+    ],
+    "pin": [
+     137.45,
+     36.9
+    ],
+    "lines": [
+     {
+      "voice": "Fresh water, from the sea floor?",
+      "title": [
+       "Fresh water from",
+       "the *sea floor?*"
+      ],
+      "easy": "うみの そこから まみず？",
+      "who": "friend"
+     }
+    ]
+   },
+   {
+    "set": "under",
+    "cam": [
+     [
+      3.1,
+      -1.6,
+      0,
+      19,
+      4,
+      8
+     ],
+     [
+      2.9,
+      -0.9,
+      0,
+      22,
+      8,
+      -4
+     ]
+    ],
+    "fx": [
+     "night"
+    ],
+    "pin": [
+     137.33,
+     36.8
+    ],
+    "lines": [
+     {
+      "voice": "And every spring, firefly squid come up from deep water to lay eggs, and glow blue.",
+      "title": [
+       "*Firefly squid*",
+       "glow blue"
+      ],
+      "easy": "はるに ホタルイカが あおく ひかります"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       3.4,
+       -3.4,
+       1.6
+      ],
+      "text": "March – May",
+      "sub": "3がつ〜5がつ",
+      "kind": "sm",
+      "after": 1
+     }
+    ]
+   },
+   {
+    "set": "pref",
+    "cam": [
+     [
+      137.27,
+      36.63,
+      0,
+      27,
+      40,
+      -28
+     ],
+     [
+      137.27,
+      36.63,
+      0,
+      31,
+      44,
+      0
+     ]
+    ],
+    "fx": [
+     "flow",
+     "toys"
+    ],
+    "snow": [
+     2300,
+     2300
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "voice": "All of that, in one small prefecture?",
+      "title": [
+       "All that, in one",
+       "small *prefecture?*"
+      ],
+      "easy": "ぜんぶ ひとつの けんに？",
+      "who": "friend"
+     },
+     {
+      "voice": "Snow, rivers, and a deep sea. What else should we show? Tell us in a comment.",
+      "title": [
+       "What's next?",
+       "*Comment!*"
+      ],
+      "easy": "つぎは なにが みたい？ コメントで おしえて"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.pref.toyama.jp/1021/kensei/kenseiunei/kensei/gaiyou/profile/tokusyoku1.html",
+  "https://www.alpen-route.com/enjoy_navi/snow_otani/2025/",
+  "https://www.mlit.go.jp/tagengo-db/en/R1-00113.html",
+  "https://www.mlit.go.jp/tagengo-db/en/R1-00116.html",
+  "https://www.env.go.jp/earth/g7toyama_emm/japanese/about_toyama.html",
+  "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0409_kurobe/0409_kurobe_01.html",
+  "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201908/201908_03_jp.html",
+  "https://www.env.go.jp/nature/satoyama/16_toyama/no16-4.html",
+  "https://www2.jpgu.org/meeting/2002/pdf/h055/h055-008.pdf",
+  "https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-16681004/166810042004jisseki",
+  "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/hotaruika_no_sakurani.html"
+ ],
+ "caption": {
+  "ig": "🏔️ Toyama's land is amazing. Here is why.\n\n⛰️ 3,000 m mountains, next to a sea more than 1,000 m deep\n❄️ Spring: snow walls of almost 20 m on the Tateyama road (Yuki-no-Otani; it changes every year)\n🏠 Gokayama: steep roofs for heavy snow. Under the floor, people made saltpeter for gunpowder, in secret. World Heritage since 1995\n🌊 Kurobe: Japan's deepest V-shaped valley and tallest dam (186 m). Its electricity helped the aluminum industry grow\n🌷 Tonami: farmhouses inside their own trees, and Japan's No. 1 area for tulip bulbs (Toyama, shipments)\n💧 Some water goes underground and comes out of the sea floor 10 to 20 years later (estimate, University of Toyama study)\n🦑 March to May: firefly squid come up to lay eggs and glow blue\n\n💴 Want to work here? See what jobs in Toyama pay: liveworktoyama.com/pay (5 languages, link in bio)\n💬 What else should we show? Tell us in a comment.\n🔖 Save this for your next trip. 📤 Send it to a friend in Toyama.\n\n🇯🇵 とやまの ちけいが おもしろい。ゆきの かべ、ゆかの したの ひみつ、うみの そこから でる みず。\n🇻🇳 Địa hình Toyama rất thú vị: tường tuyết gần 20 m, đập cao nhất Nhật Bản, nước ngọt phun lên từ đáy biển.\n🇮🇩 Alam Toyama sangat menarik: dinding salju hampir 20 m, bendungan tertinggi di Jepang, air tawar keluar dari dasar laut.\n\n🧸 A toy model made with 3D software, not to scale. 🔊 The voices are AI-generated. AIの こえです。\n📚 Facts: Toyama Prefecture, MLIT, Japan Tourism Agency, Ministry of the Environment, MAFF, University of Toyama, Tateyama Kurobe Alpine Route\n🗺️ Map data: GSI Japan, Terrain Tiles\nPrivate information site, not a public office.\n\n#toyama #富山 #富山県 #toyamajapan #japantravel #tateyama #gokayama #lifeinjapan #liveworktoyama",
+  "fb": "🏔️ Toyama's land is amazing. Here is why.\n\n⛰️ 3,000 m mountains, next to a sea more than 1,000 m deep\n❄️ Spring snow walls of almost 20 m\n🏠 Gokayama: a secret under the floor\n🌊 Japan's tallest dam (186 m)\n💧 Fresh water that comes out of the sea floor\n🦑 Firefly squid that glow blue\n\n💴 What jobs in Toyama pay (5 languages): https://liveworktoyama.com/pay/\n\n🇯🇵 とやまの ちけいが おもしろい。\n🇻🇳 Địa hình Toyama rất thú vị.\n🇮🇩 Alam Toyama sangat menarik.\n\n🧸 3D toy model, not to scale. 🔊 AI voices. 📚 Facts: Toyama Pref., MLIT, Japan Tourism Agency, MOE, Univ. of Toyama, Alpine Route. 🗺️ GSI Japan, Terrain Tiles\nPrivate information site, not a public office."
+ }
+}
