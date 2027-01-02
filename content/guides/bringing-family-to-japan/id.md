@@ -9,6 +9,13 @@ Halaman ini menjelaskan aturan umum status tinggal Dependent (kazoku taizai). Ka
 2. Imigrasi menyatakan, pada prinsipnya, yang bisa diundang hanya suami/istri atau anak yang Anda tanggung. Orang tua tidak termasuk, kecuali aturan khusus untuk sebagian kasus Highly Skilled Professional.
 3. Kunjungan singkat (Temporary Visitor) berbeda dari tinggal bersama. Tinggal bersama membutuhkan status jangka menengah atau panjang.
 
+## Bisakah saya membawa keluarga? Jawaban singkat menurut status
+1. Insinyur/Humaniora/Layanan Internasional, Tenaga Terampil, Kaigo, Tokutei Gino 2: bisa, suami/istri atau anak yang Anda tanggung.
+2. Mahasiswa universitas atau sekolah kejuruan (senmon): mungkin bisa. Harus menunjukkan uang untuk biaya hidup.
+3. Pelajar sekolah bahasa Jepang: tidak bisa.
+4. Tokutei Gino 1: pada prinsipnya tidak bisa. Ada sedikit pengecualian, lihat di bawah.
+5. Pemagang teknis: tidak bisa.
+
 ## Suami/istri atau anak siapa yang bisa mendapat status keluarga?
 Halaman Dependent imigrasi mencantumkan suami/istri atau anak yang ditanggung oleh orang yang tinggal dengan salah satu status berikut:
 1. Profesor, Seniman, Kegiatan Keagamaan, Jurnalis.

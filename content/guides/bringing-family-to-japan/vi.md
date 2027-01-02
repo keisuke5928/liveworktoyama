@@ -9,6 +9,13 @@ Trang này giải thích quy định chung của tư cách lưu trú gia đình 
 2. Cục Xuất nhập cảnh nói, về nguyên tắc, chỉ mời được vợ/chồng hoặc con do bạn nuôi dưỡng. Cha mẹ không thuộc diện này, trừ quy định đặc biệt cho một số trường hợp Highly Skilled Professional.
 3. Thăm ngắn ngày (Temporary Visitor) khác với sống cùng. Sống cùng cần tư cách lưu trú trung và dài hạn.
 
+## Tôi có đưa gia đình sang được không? Trả lời nhanh theo tư cách lưu trú
+1. Kỹ sư/Nhân văn/Nghiệp vụ quốc tế, Kỹ năng (ginō), Kaigo, Tokutei Gino 2: được, với vợ/chồng hoặc con do bạn nuôi.
+2. Du học sinh đại học, trường nghề (senmon): có thể. Phải chứng minh có tiền sinh hoạt.
+3. Du học sinh trường tiếng Nhật: không được.
+4. Tokutei Gino 1: về nguyên tắc không được. Có một số ít ngoại lệ, xem bên dưới.
+5. Thực tập sinh kỹ năng: không được.
+
 ## Vợ/chồng hoặc con của ai được tư cách gia đình?
 Trang Dependent của Cục Xuất nhập cảnh liệt kê vợ/chồng hoặc con được nuôi dưỡng của người đang lưu trú với một trong các tư cách sau:
 1. Giáo sư, Nghệ sĩ, Tôn giáo, Báo chí.

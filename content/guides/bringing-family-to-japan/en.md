@@ -9,6 +9,13 @@ This page explains the general rules for the Dependent status of residence (kazo
 2. Immigration says you can invite, in principle, only a spouse or child who will be supported by you. Parents are not included, except a special rule for some Highly Skilled Professional cases.
 3. A short visit (Temporary Visitor) is not the same as living together. Living together needs a mid- to long-term status.
 
+## Can I bring my family? Quick answer by status
+1. Engineer/Specialist in Humanities/International Services, Skilled Labor, Nursing Care, Specified Skilled Worker (ii): yes, a spouse or child you support.
+2. University or vocational school student: possible. You must show money for living costs.
+3. Japanese language school student: no.
+4. Specified Skilled Worker (i): generally no. There are a few exceptions, explained below.
+5. Technical intern trainee: no.
+
 ## Whose spouse or child can get Dependent status?
 Immigration lists Dependent status for the spouse or child of a person who stays in Japan with one of these statuses:
 1. Professor, Artist, Religious Activities, Journalist.
