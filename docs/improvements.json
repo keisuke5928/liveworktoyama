@@ -1841,5 +1841,31 @@
    "engaged_jp": 21,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2027-01-02-5",
+  "date": "2027-01-02",
+  "kind": "business",
+  "title": "求人票の直し方のコラム（988件の集計）と、求人の応募方法の表示",
+  "why": "企業向けに、自分たちのデータで役立つ事実を出す。求人は応募のしかたが分からないまま日本語の求人票へ送っていた",
+  "pages": [
+   "/business/column/2027-01-02-hello-work-posting-foreign-applicants/",
+   "/en/jobs/search/"
+  ],
+  "metric": "cta",
+  "undo": "claude/auto-improve-14 のPRを戻す",
+  "check_from": "2027-01-18",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 46,
+   "engaged": 66,
+   "apply": 17,
+   "cta": 27,
+   "site_clicks": 5,
+   "site_impressions": 158,
+   "engaged_jp": 21,
+   "views_jp": 11
+  }
  }
 ]
