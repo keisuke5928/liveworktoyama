@@ -16,25 +16,42 @@ Di Toyama banyak orang butuh mobil untuk kerja dan belanja. SIM saja tidak cukup
 4. Setelah pindah, ubah alamat registrasi kendaraan dalam 15 hari. Mobil biasa: Cabang Transportasi. Kei car: Organisasi Uji Kendaraan Ringan. Ini berbeda dari pemberitahuan alamat di balai kota.
 
 ## Asuransi apa yang wajib?
-1. Asuransi wajib (jibaiseki) wajib untuk setiap kendaraan bermotor, termasuk sepeda motor kecil dan skuter listrik. Mengemudi tanpa asuransi ini bisa berarti penjara hingga 1 tahun atau denda hingga 500.000 yen, plus 6 poin dan SIM ditangguhkan.
-2. Asuransi wajib hanya menanggung cedera atau kematian orang lain. Tidak menanggung kerusakan mobil atau harta lain, atau cedera Anda sendiri. Batas bayar per orang yang terluka: kematian hingga 30 juta yen, cedera hingga 1,2 juta yen, cacat tetap 750.000 hingga 40 juta yen tergantung tingkat.
-3. Asuransi sukarela (nin'i hoken) tidak diwajibkan undang-undang, tetapi Kementerian Pertanahan, Infrastruktur, Transportasi dan Pariwisata menganjurkannya karena asuransi wajib punya batas dan tidak menanggung kerusakan harta. Premi dan cakupan berbeda tiap perusahaan. Bandingkan sebelum membeli.
-4. Asuransi sukarela saja tidak menggantikan asuransi wajib.
+1. Asuransi wajib (jibaiseki): semua kendaraan bermotor harus punya, termasuk sepeda motor kecil dan skuter listrik.
+2. Jika mengemudi tanpa asuransi ini: penjara hingga 1 tahun atau denda hingga 500.000 yen, 6 poin, dan SIM ditangguhkan.
+3. Yang dibayar: hanya cedera atau kematian orang lain. Per orang hingga 30 juta yen untuk kematian, 1,2 juta yen untuk cedera, dan 750.000 sampai 40 juta yen untuk cacat tetap.
+4. Yang tidak dibayar: kerusakan mobil dan barang, serta cedera Anda sendiri.
+5. Asuransi sukarela (nin'i hoken): tidak diwajibkan undang-undang, tetapi pemerintah menganjurkannya untuk menutup sisanya. Harganya berbeda, jadi bandingkan dulu. Jibaiseki tetap harus ada.
 
-## Kapan membayar pajak mobil atau pajak kei car?
-1. Pajak mobil (mobil biasa): Prefektur Toyama mengenakan pajak pada pemilik mobil yang tempat parkir utamanya di prefektur pada 1 April. Surat pemberitahuan datang awal Mei. Bayar paling lambat akhir Mei di bank, minimarket, situs pembayaran pajak daerah, atau aplikasi ponsel. Pusat Pajak Mobil Prefektur: 076-424-9211, 39-6 Shinjo-machi Baba, Kota Toyama.
-2. Mobil penumpang pribadi yang pertama kali didaftarkan setelah 30 September 2019: menurut tabel prefektur, kapasitas 1,0 liter atau kurang 25.000 yen per tahun, lebih dari 1,0 liter sampai 1,5 liter 30.500 yen per tahun. Mobil lama dan mesin lebih besar punya jumlah berbeda. Cek surat atau tabel prefektur. Jangan menebak.
-3. Jika membeli mobil baru, atau mobil bekas tanpa plat, setelah 1 April dan mendaftarkannya di Cabang Transportasi Toyama, Anda membayar bagian pajak bulanan di Pusat Pajak Mobil di sebelahnya: pajak tahunan × (jumlah bulan dari bulan setelah pembelian sampai Maret) ÷ 12.
-4. Pajak kei car adalah pajak kota. Di Kota Toyama surat datang awal Mei dan batasnya 31 Mei. Tidak ada pembagian bulanan: jika menjual atau membuang kei car setelah 2 April, tetap bayar penuh setahun. Bagian Pajak Penduduk Kota Toyama: 076-443-2031.
-5. Di Kota Toyama, kei car penumpang 4 roda pribadi yang pertama kali diuji pada atau setelah 1 April 2015 adalah 10.800 yen per tahun, sampai 13 tahun setelah uji pertama. Setelah 13 tahun kota mencantumkan 12.900 yen untuk jenis itu, kecuali beberapa kendaraan listrik dan sejenisnya. Kota lain punya tarif sendiri. Tanyakan ke kota itu.
+## Kapan membayar pajak mobil (mobil biasa)?
+1. Siapa: pemilik mobil pada 1 April, jika mobil diparkir di Prefektur Toyama.
+2. Kapan: surat datang awal Mei. Bayar paling lambat akhir Mei.
+3. Di mana: bank, minimarket, situs pembayaran pajak daerah, atau aplikasi ponsel.
+4. Jumlah per tahun: 25.000 yen sampai 1,0 liter, 30.500 yen untuk lebih dari 1,0 sampai 1,5 liter (mobil pribadi yang pertama didaftarkan setelah 30 September 2019). Mobil lama dan mesin besar berbeda, jadi cek surat Anda.
+5. Jika membeli setelah 1 April (mobil baru, atau bekas tanpa plat): bayar untuk bulan berikutnya sampai Maret, di pusat pajak di sebelah Cabang Transportasi.
+
+Pertanyaan: Pusat Pajak Mobil, 39-6 Shinjo-machi Baba, Kota Toyama, 076-424-9211.
+
+## Kapan membayar pajak kei car?
+1. Yang memungut: kota tempat Anda tinggal, bukan prefektur. Jumlah di bawah ini untuk Kota Toyama.
+2. Kapan: surat datang awal Mei. Batasnya 31 Mei.
+3. Jumlah per tahun: 10.800 yen untuk kei car penumpang pribadi yang pertama diuji pada atau setelah 1 April 2015. Setelah 13 tahun menjadi 12.900 yen, kecuali beberapa mobil listrik dan sejenisnya.
+4. Jika dijual atau dibuang mulai 2 April: tetap bayar penuh setahun.
+5. Pertanyaan: Bagian Pajak Penduduk Kota Toyama, 076-443-2031. Di kota lain, tanyakan ke kantor kota Anda.
 
 ## Apakah perlu surat parkir (shako shomei)?
-1. Untuk mobil biasa, Polisi Prefektur Toyama mewajibkan surat tempat parkir di setiap kota dan kota kecil, serta Desa Funahashi, kecuali bekas Desa Hosoiri dan bekas Desa Yamada di Kota Toyama, serta bekas desa Taira, Kamitaira, Toga, dan Inokuchi di Kota Nanto.
-2. Diperlukan saat membeli mobil baru atau bekas dan tempat parkir ada di wilayah wajib, atau saat memindahkan tempat parkir ke wilayah itu. Ajukan di kantor polisi yang mencakup tempat parkir, bukan selalu kantor sesuai alamat rumah.
-3. Dokumen: 2 lembar formulir, surat yang menunjukkan Anda boleh memakai tempat itu (pernyataan sendiri jika tanah milik Anda, atau izin pemilik / kontrak parkir jika bukan), peta lokasi, dan denah yang mencantumkan ukuran tempat dan lebar jalan. Biaya 2.400 yen.
-4. Jika mengganti tempat parkir, laporkan ke kantor polisi tempat baru dalam 15 hari. Memakai dokumen palsu untuk mendaftarkan mobil bisa didenda hingga 200.000 yen. Tidak melaporkan perubahan, atau laporan palsu, bisa didenda hingga 100.000 yen.
-5. Kei car: perlu pemberitahuan tempat parkir (bukan surat yang sama) di Kota Toyama dan Kota Takaoka, kecuali bekas Osawano, Oyama, Yatsuo, Fuchu, Hosoiri, dan Yamada di Kota Toyama, serta bekas Kota Fukuoka di Takaoka. Ajukan di kantor polisi tempat parkir. Perubahan harus dilaporkan dalam 15 hari. Tidak lapor atau laporan palsu bisa didenda hingga 100.000 yen.
-6. Pengajuan daring (OSS) untuk surat mobil biasa tersedia di Toyama sejak 1 Oktober 2018. Jika tidak yakin aturan mana yang berlaku untuk alamat Anda, tanyakan ke kantor polisi.
+1. Mobil biasa: perlu, di hampir semua tempat di Toyama. Urus saat membeli mobil atau pindah tempat parkir.
+2. Tempat mengajukan: kantor polisi untuk lokasi parkir, bukan untuk rumah Anda.
+3. Dokumen: 2 formulir, bukti boleh memakai tempat itu (kontrak parkir atau izin pemilik, atau pernyataan sendiri jika tanah Anda), peta, dan denah dengan ukuran tempat serta lebar jalan.
+4. Biaya: 2.400 yen. Bisa juga online (OSS).
+5. Jika pindah tempat parkir: lapor ke kantor polisi tempat baru dalam 15 hari. Jika tidak, denda bisa sampai 100.000 yen. Dokumen palsu: sampai 200.000 yen.
+
+Tidak perlu di bekas desa ini: Hosoiri dan Yamada (Kota Toyama), serta Taira, Kamitaira, Toga, dan Inokuchi (Kota Nanto).
+
+## Apakah kei car perlu surat parkir?
+1. Kota Toyama dan Kota Takaoka: perlu pemberitahuan tempat parkir (bukan surat yang sama). Serahkan ke kantor polisi untuk lokasi parkir.
+2. Tidak perlu di bekas kota ini: Osawano, Oyama, Yatsuo, Fuchu, Hosoiri, dan Yamada (Kota Toyama), serta Fukuoka (Kota Takaoka).
+3. Jika pindah tempat parkir: lapor dalam 15 hari. Tidak lapor atau laporan palsu bisa didenda sampai 100.000 yen.
+4. Tidak yakin soal alamat Anda: tanyakan ke kantor polisi.
 
 ## Di mana bertanya di Toyama?
 1. Uji dan registrasi mobil biasa: Cabang Transportasi Toyama, 050-5540-2044 (uji kode 02181, registrasi kode 037).
