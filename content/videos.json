@@ -145,6 +145,26 @@
    }
   },
   {
+   "id": "why-few-earthquakes",
+   "date": "2027-01-02",
+   "ig": "https://www.instagram.com/reel/Dhr_KOMusP0/",
+   "link": "guides/earthquakes-and-heavy-snow",
+   "q": {
+    "en": "Why does Toyama feel so few earthquakes?",
+    "easy": "とやまは どうして じしんが すくない？",
+    "ja": "富山で感じる地震はなぜ少ない？",
+    "vi": "Vì sao ở Toyama ít cảm thấy động đất?",
+    "id": "Mengapa gempa jarang terasa di Toyama?"
+   },
+   "a": {
+    "en": "Many earthquakes start on the Pacific side, and Toyama is on the other side. In 2026 (to December 30), people could feel 57 in Tokyo and 6 in Toyama City. But few does not mean safe: in 2024, the year of the Noto earthquake, Toyama City felt 82. After strong shaking near the sea, go to high ground right away.",
+    "easy": "じしんは たいへいようの ほうに おおいです。とやまは はんたいの ほうです。2026ねん（12がつ30にちまで）に かんじた じしんは、とうきょう 57かい、とやまし 6かいです。でも、あんぜんでは ありません。のとの じしんが あった 2024ねんは、とやましで 82かいでした。うみの ちかくで つよく ゆれたら、すぐ たかい ところへ にげて ください。",
+    "ja": "地震は太平洋側に多く、富山は反対側にあります。2026年（12月30日まで）に感じた地震は、東京57回、富山市6回でした。ただし、少ないことは安全という意味ではありません。能登半島地震のあった2024年は、富山市で82回ありました。海の近くで強く揺れたら、すぐ高い所へ逃げてください。",
+    "vi": "Nhiều trận động đất xảy ra ở phía Thái Bình Dương, còn Toyama ở phía bên kia. Năm 2026 (đến 30/12), số trận cảm nhận được là 57 ở Tokyo và 6 ở thành phố Toyama. Nhưng ít không có nghĩa là an toàn: năm 2024, năm có động đất Noto, thành phố Toyama có 82 trận. Nếu rung mạnh khi ở gần biển, hãy lên chỗ cao ngay.",
+    "id": "Banyak gempa terjadi di sisi Samudra Pasifik, sedangkan Toyama ada di sisi sebaliknya. Pada 2026 (sampai 30 Desember), gempa yang terasa: 57 di Tokyo dan 6 di Kota Toyama. Namun jarang bukan berarti aman: pada 2024, tahun gempa Noto, ada 82 di Kota Toyama. Jika guncangan kuat terasa di dekat laut, segera naik ke tempat tinggi."
+   }
+  },
+  {
    "id": "why-toyama-fish",
    "date": "2027-01-02",
    "ig": "https://www.instagram.com/reel/DhrROVxglbM/",
