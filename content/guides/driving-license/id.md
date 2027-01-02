@@ -32,17 +32,29 @@ Di Toyama, banyak pekerjaan dan keperluan sehari-hari membutuhkan mobil. Mengemu
 3. Pelanggaran lalu lintas memberi poin. Jika poin terlalu banyak dalam 3 tahun, SIM bisa ditangguhkan atau dicabut.
 4. Pada musim dingin, baca juga panduan [mengemudi di jalan bersalju](/id/guides/driving-in-snow/).
 
-## Bagaimana cara mengganti SIM di Toyama?
-1. Ajukan di Pusat Pendidikan Pengemudi Prefektur Toyama, 62-1 Takashima, Kota Toyama. Hanya dengan janji.
-2. Untuk membuat janji, telepon 076-441-2211 (ekstensi 731-243), Senin–Jumat 14:00–17:00.
-3. Penerimaan sesuai janji: Senin–Kamis 8:30–9:00 dan 13:00–13:30 (libur hari libur nasional dan 29 Desember–3 Januari).
-4. Bawa paspor (termasuk paspor lama), kartu izin tinggal, dan satu lembar asli surat keterangan penduduk (juminhyo) yang mencantumkan kewarganegaraan, status tinggal, dan masa tinggal. Ambil yang tidak mencantumkan nomor My Number, bukan fotokopi.
-5. Bawa SIM luar negeri Anda. SIM internasional tidak bisa diganti menjadi SIM Jepang.
-6. Perlu terjemahan bahasa Jepang dari SIM yang dibuat oleh instansi penerbit, kedutaan/konsulat, atau JAF (Japan Automobile Federation).
-7. Anda harus membuktikan tinggal di negara itu paling sedikit 3 bulan setelah mendapat SIM, misalnya dengan cap di paspor.
-8. Jika tidak bisa berbahasa Jepang, datanglah bersama penerjemah. Tanpa penerjemah prosesnya bisa lebih lama.
-9. Sejak Oktober 2025, ujian teori berisi 50 soal tertulis dan harus benar minimal 45. Ujian praktik juga ditambah (misalnya start di tanjakan). Pengunjung jangka pendek tanpa juminhyo pada dasarnya tidak bisa mengganti.
-10. Pemegang SIM Indonesia perlu membawa driving record. Banyak pendaftar sehingga harus menunggu lama, reservasi lebih awal.
+## Bagaimana cara membuat janji ganti SIM di Toyama?
+1. Tempat: Pusat Pendidikan Pengemudi Prefektur Toyama, 62-1 Takashima, Kota Toyama, loket 11. Hanya dengan janji.
+2. Telepon untuk janji: 076-441-2211 (ekstensi 731-243), Senin–Jumat 14.00–17.00.
+3. Pada hari janji: Senin–Kamis, 8.30–9.00 atau 13.00–13.30. Tutup pada hari libur nasional dan 29 Desember–3 Januari.
+4. Penerjemah: jika tidak bisa berbahasa Jepang, datanglah bersama penerjemah. Tanpa penerjemah, permohonan bisa ditolak.
+5. Buat janji lebih awal: pendaftar banyak dan waktu tunggunya lama. Jika dokumen kurang, Anda harus membuat janji lagi.
+
+## Apa yang perlu dibawa?
+1. Kartu izin tinggal: kartu aslinya. Tanda terima penitipan kartu tidak diterima.
+2. Surat keterangan penduduk (juminhyo): 1 lembar asli dengan kewarganegaraan, status, dan masa tinggal, tanpa My Number. Fotokopi tidak diterima.
+3. Paspor: termasuk paspor lama. Anda harus membuktikan tinggal di negara itu paling sedikit 3 bulan setelah mendapat SIM. Jika tidak ada cap, bawa bukti lain.
+4. SIM luar negeri: masih berlaku. SIM internasional tidak bisa diganti.
+5. Terjemahan SIM ke bahasa Jepang: dibuat oleh instansi penerbit, kedutaan/konsulat, JAF, Ziplus, atau asosiasi 訪日運転者支援協会. Kantor JAF di Toyama tidak menerjemahkan, jadi siapkan sebelum hari janji.
+6. Foto: 1 lembar, 3 cm × 2,4 cm, diambil dalam 6 bulan terakhir.
+7. Pemegang SIM Indonesia: perlu membawa driving record. Tanyakan saat membuat janji.
+8. Biaya: tergantung jenis SIM. Tanyakan ke pusat ini.
+
+## Seperti apa ujiannya?
+1. Ujian teori: 50 soal, harus benar minimal 45. Anda bisa memilih bahasa Indonesia (ada 21 bahasa).
+2. Ujian praktik: pada hari lain, juga dengan janji. Bisa dibatalkan saat cuaca buruk seperti salju lebat.
+3. Bebas kedua ujian: SIM dari beberapa negara dan wilayah, misalnya Korea, Taiwan, Inggris, Jerman, dan Prancis. Indonesia tidak termasuk.
+4. Pengunjung jangka pendek: tanpa juminhyo, pada dasarnya tidak bisa mengganti SIM.
+
 Setelah punya SIM, jika membeli atau menjaga mobil, lihat [Memiliki mobil di Toyama](/id/guides/owning-a-car/).
 +++ links
 - [Buku panduan hidup dan bekerja, Bab 9 Lalu lintas (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

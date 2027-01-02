@@ -206,13 +206,16 @@ def jlpt_basis(page):
 def apply_info(page):
     """How to apply, from the posting's own fields (2027-01-02): online by oneself or through Hello Work, papers, steps.
     Names and phone numbers of the person in charge are never read."""
+    online = field(page, "onlinJishuOboUktkKahi")
+    if online not in ("可", "不可"):
+        return {}  # not stated, or Hello Work changed its page: say nothing
     papers = field(page, "oboShoruitou")
     # "selectHoho" is used twice: first for a small label at the top ("書類選考なし"), then for the real field
     i = page.rfind('id="ID_selectHoho"')
     steps = unicodedata.normalize("NFKC", field(page[i - 1:], "selectHoho")) if i > 0 else ""
     n = re.search(r"面接\(予定(\d+)回\)", steps)
     return {
-        "online": field(page, "onlinJishuOboUktkKahi") == "可",
+        "online": online == "可",
         "letter": "紹介状" in papers,
         "resume": "履歴書" in papers,
         "photo": "写真" in papers,
