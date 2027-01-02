@@ -137,13 +137,13 @@ def status_rows(m, snaps, news, posts):
         rows.append({"order": order, "item": label, "now": e_now.get(key, 0), "before": e_prev.get(key, 0) if prev else None, "change_pct": pct, "verdict": v,
                      "period": f"直近7日（前は {prev_label} 時点の7日）" if prev else "直近7日", "reason": extra})
 
-    # 7. articles published (target: 3 a week)
+    # 7. articles published (target: 7 a week, one a day since 2027-01-02)
     days = lambda n: (gd - __import__("datetime").date.fromisoformat(n["date"])).days
     a_now = sum(1 for n in news if 0 <= days(n) < 7)
     a_prev = sum(1 for n in news if 7 <= days(n) < 14)
-    v = "良好" if a_now >= 3 else "ダメ" if a_now < 2 else "横ばい"
-    rows.append({"order": 7, "item": "記事の公開（目標 週3本）", "now": a_now, "before": a_prev, "change_pct": None, "verdict": v, "period": "直近7日",
-                 "reason": "目標どおりです。" if a_now >= 3 else "目標の週3本に届いていません。"})
+    v = "良好" if a_now >= 7 else "ダメ" if a_now < 4 else "横ばい"
+    rows.append({"order": 7, "item": "記事の公開（目標 週7本）", "now": a_now, "before": a_prev, "change_pct": None, "verdict": v, "period": "直近7日",
+                 "reason": "目標どおりです。" if a_now >= 7 else "2027-01-02 に毎日1本へ戻したところです。目標は週7本です。"})
 
     # 8. new job listings
     hw = json.loads((C / "jobs_auto/hellowork.json").read_text(encoding="utf-8"))["jobs"]
