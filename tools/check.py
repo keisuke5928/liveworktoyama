@@ -237,7 +237,9 @@ if sp_file.exists():
             seen.add(x.get("id"))
             if not x.get(name_key):
                 problems.append(f"{where}: missing '{name_key}' (the name of who pays is always shown)")
-            if not str(x.get("url", "")).lower().startswith("https://"):
+            if x.get("draft") and not x.get("url"):
+                pass  # waiting for the partner's link: build.py does not show drafts
+            elif not str(x.get("url", "")).lower().startswith("https://"):
                 problems.append(f"{where}: url must start with https://")
             for k in text_keys:
                 if not isinstance(x.get(k), dict) or not all(x[k].get(l) for l in LANGS):

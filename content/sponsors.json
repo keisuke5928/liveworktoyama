@@ -2,10 +2,91 @@
  "_how": [
   "Ads (sponsor slots) and partner perks. Added 2026-12-21. Rules: CLAUDE.md 13章7.",
   "ads: shown in guides and news articles, after the article and its sources, always labelled 広告/Ad or PR with the sponsor's name. When no ad matches a page, a small notice from Live & Work Toyama is shown instead (house).",
-  "ad fields: id, sponsor, label (ad or pr), places (list: all, guide:<slug>, pillar:<life|work|...>, news:<category>), title and text ({en, easy, ja, vi, id}), url (https), start and end (YYYY-MM-DD), checked (YYYY-MM-DD).",
+  "ad fields: id, sponsor, label (ad or pr), places (list: all, guide:<slug>, pillar:<life|work|...>, news:<category>), title and text ({en, easy, ja, vi, id}), url (https), start and end (YYYY-MM-DD), checked (YYYY-MM-DD). fee: true adds the line that we may receive a fee (affiliate links). draft: true keeps an ad off the site until the partner approves us and the link is in url.",
   "perks: shown on /<lang>/perks/, always marked PR. fields: id, partner, category (phone, money, insurance, housing, shop, other), offer, how, conditions ({en, easy, ja, vi, id}), url (https), start, end, checked.",
   "Never: ads or perks for job introduction, dispatch or visa support (CLAUDE.md 6章・15章), gambling, money lending. Do not change articles, guides or job listings for a sponsor. Do not collect readers' personal data."
  ],
- "ads": [],
+ "ads": [
+  {
+   "id": "sakura-mobile",
+   "draft": true,
+   "fee": true,
+   "sponsor": "Sakura Mobile",
+   "label": "pr",
+   "places": [
+    "guide:phone-and-sim",
+    "guide:first-steps-in-toyama"
+   ],
+   "url": "",
+   "checked": "2027-01-02",
+   "title": {
+    "en": "Sakura Mobile: a monthly SIM with sign-up and support in English",
+    "easy": "Sakura Mobile：えいごで もうしこめる スマホの SIM",
+    "ja": "Sakura Mobile：英語で申し込みとサポートが受けられる月額SIM",
+    "vi": "Sakura Mobile: SIM trả phí hằng tháng, đăng ký và hỗ trợ bằng tiếng Anh",
+    "id": "Sakura Mobile: SIM bulanan dengan pendaftaran dan bantuan dalam bahasa Inggris"
+   },
+   "text": {
+    "en": "5 GB with a Japanese phone number: ¥3,278 a month, plus ¥5,500 to start (tax included; calls cost extra). No cancellation fee. Cards from other countries are accepted. Checked January 2, 2027. Compare the price with other companies first.",
+    "easy": "5GBと でんわばんごう：1かげつ 3,278えん。さいしょに 5,500えん（ぜいこみ）。でんわを かける おかねは べつです。やめるとき、おかねは かかりません。がいこくの カードも つかえます。2027ねん 1がつ2にちに みました。ほかの かいしゃの ねだんとも くらべて ください。",
+    "ja": "5GB・電話番号つきで月3,278円、最初に5,500円（税込。通話料は別）。解約金なし。海外のカードも使えます。2027年1月2日確認。申し込む前に、ほかの会社の料金とも比べてください。",
+    "vi": "5 GB kèm số điện thoại Nhật: 3.278 yên/tháng, phí ban đầu 5.500 yên (đã gồm thuế; cước gọi tính riêng). Không mất phí khi hủy. Dùng được thẻ nước ngoài. Kiểm tra ngày 2/1/2027. Hãy so sánh giá với các công ty khác trước.",
+    "id": "5 GB dengan nomor telepon Jepang: ¥3.278 per bulan, biaya awal ¥5.500 (termasuk pajak; biaya telepon terpisah). Tanpa biaya pembatalan. Kartu luar negeri diterima. Dicek 2 Januari 2027. Bandingkan dulu harganya dengan perusahaan lain."
+   }
+  },
+  {
+   "id": "mobal",
+   "draft": true,
+   "fee": true,
+   "sponsor": "Mobal",
+   "label": "pr",
+   "places": [
+    "guide:phone-and-sim",
+    "guide:first-steps-in-toyama"
+   ],
+   "url": "",
+   "checked": "2027-01-02",
+   "title": {
+    "en": "Mobal: a long-term SIM with a Japanese phone number and English support",
+    "easy": "Mobal：えいごで きける、でんわばんごうつきの SIM",
+    "ja": "Mobal：英語サポートつき、電話番号つきの長期SIM",
+    "vi": "Mobal: SIM dài hạn có số điện thoại Nhật, hỗ trợ bằng tiếng Anh",
+    "id": "Mobal: SIM jangka panjang dengan nomor telepon Jepang dan bantuan bahasa Inggris"
+   },
+   "text": {
+    "en": "1 GB ¥1,650 or 5 GB ¥3,190 a month (calls only: ¥1,430), plus ¥4,950 for the SIM card (tax included). You can cancel anytime. Your phone must be unlocked. Checked January 2, 2027. Compare the price with other companies first.",
+    "easy": "1かげつ：1GB 1,650えん、5GB 3,190えん。でんわだけ 1,430えん。SIMカードは 4,950えん（ぜいこみ）。いつでも やめられます。SIMロックが ない スマホで つかえます。2027ねん 1がつ2にちに みました。ほかの かいしゃの ねだんとも くらべて ください。",
+    "ja": "1GBは月1,650円、5GBは月3,190円（電話だけなら月1,430円）。SIMカード代4,950円（税込）。いつでも解約できます。SIMロックのないスマートフォンが必要です。2027年1月2日確認。申し込む前に、ほかの会社の料金とも比べてください。",
+    "vi": "1 GB 1.650 yên hoặc 5 GB 3.190 yên mỗi tháng (chỉ gọi điện: 1.430 yên). Thẻ SIM 4.950 yên (đã gồm thuế). Có thể hủy bất cứ lúc nào. Điện thoại phải không bị khóa mạng. Kiểm tra ngày 2/1/2027. Hãy so sánh giá với các công ty khác trước.",
+    "id": "1 GB ¥1.650 atau 5 GB ¥3.190 per bulan (hanya telepon: ¥1.430). Kartu SIM ¥4.950 (termasuk pajak). Bisa berhenti kapan saja. Ponsel harus tidak terkunci. Dicek 2 Januari 2027. Bandingkan dulu harganya dengan perusahaan lain."
+   }
+  },
+  {
+   "id": "italki",
+   "draft": true,
+   "fee": true,
+   "sponsor": "italki",
+   "label": "pr",
+   "places": [
+    "guide:learning-japanese"
+   ],
+   "url": "",
+   "checked": "2027-01-02",
+   "title": {
+    "en": "italki: one-to-one Japanese lessons online",
+    "easy": "italki：オンラインで せんせいと 1たい1の にほんご",
+    "ja": "italki：オンラインの1対1の日本語レッスン",
+    "vi": "italki: học tiếng Nhật trực tuyến 1 kèm 1",
+    "id": "italki: les bahasa Jepang online satu lawan satu"
+   },
+   "text": {
+    "en": "You choose a teacher and a time, so it can fit shift work. Each teacher sets the price. Free and low-cost classes in Toyama are listed in the guide above: look at those first.",
+    "easy": "せんせいと じかんを じぶんで えらびます。シフトの しごとの ひとも つかえます。ねだんは せんせいに よって ちがいます。うえの ガイドに、とやまの やすい きょうしつと むりょうの サイトが あります。さきに みて ください。",
+    "ja": "先生と時間を自分で選べるので、シフト勤務でも使えます。料金は先生ごとに違います。富山の安い教室や無料の教材は上のガイドにあります。先にそちらを見てください。",
+    "vi": "Bạn tự chọn giáo viên và giờ học nên hợp với người làm theo ca. Học phí do từng giáo viên đặt. Các lớp giá rẻ và tài liệu miễn phí ở Toyama có trong hướng dẫn phía trên, hãy xem trước.",
+    "id": "Anda memilih guru dan waktunya sendiri, jadi cocok untuk kerja sif. Harga berbeda untuk setiap guru. Kelas murah dan bahan gratis di Toyama ada di panduan di atas: lihat itu dulu."
+   }
+  }
+ ],
  "perks": []
 }

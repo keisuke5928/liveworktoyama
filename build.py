@@ -883,7 +883,7 @@ PERK_CATS = ("phone", "money", "insurance", "housing", "shop", "other")
 
 def sponsor_active(x):
     today = TODAY_JST.isoformat()
-    return (not x.get("start") or x["start"] <= today) and (not x.get("end") or today <= x["end"])
+    return not x.get("draft") and (not x.get("start") or x["start"] <= today) and (not x.get("end") or today <= x["end"])
 
 
 def cta_id(prefix, value):
@@ -891,20 +891,24 @@ def cta_id(prefix, value):
 
 
 def sponsor_slot(lang, places):
-    """One ad slot under a guide or a news article. A paid ad always says 広告/Ad (or PR) and who paid for it
+    """The ad slot under a guide or a news article (two ads at most, so readers can compare). A paid ad always says 広告/Ad (or PR) and who paid for it
     (景品表示法のステルスマーケティング規制). With no ad for this page, a small notice from LWT itself is shown."""
     wanted = {"all", *places}
-    ad = next((a for a in SPONSORS.get("ads", []) if sponsor_active(a) and wanted & set(a.get("places", []))
-               and web_url(a.get("url"))), None)
+    ads = [a for a in SPONSORS.get("ads", []) if sponsor_active(a) and wanted & set(a.get("places", []))
+           and web_url(a.get("url"))][:2]
     about = f'<a href="/about/#ads">{esc(t(lang, "spon_about"))}</a>'
-    if ad:
+    out = ""
+    for ad in ads:
         label = t(lang, "spon_label_pr" if ad.get("label") == "pr" else "spon_label_ad")
         link = web_link(ad["url"], esc(t(lang, "spon_more")),
                         f' target="_blank" rel="sponsored noopener" data-cta="{cta_id("ad_", ad["id"])}"')
-        return (f'<aside class="spon" data-ad="{esc(ad["id"])}" aria-label="{esc(label)}">'
+        fee = f'<p class="note">{esc(t(lang, "spon_fee"))}</p>' if ad.get("fee") else ""
+        out += (f'<aside class="spon" data-ad="{esc(ad["id"])}" aria-label="{esc(label)}">'
                 f'<p class="spon-head"><span class="spon-label">{esc(label)}</span> {esc(t(lang, "spon_by", name=ad["sponsor"]))}</p>'
-                f'<p class="spon-title">{esc(pick(ad["title"], lang))}</p><p>{esc(pick(ad["text"], lang))}</p>'
+                f'<p class="spon-title">{esc(pick(ad["title"], lang))}</p><p>{esc(pick(ad["text"], lang))}</p>{fee}'
                 f'<p class="spon-links">{link} · {about}</p></aside>')
+    if out:
+        return out
     return (f'<aside class="spon house" aria-label="{esc(t(lang, "house_label"))}">'
             f'<p class="spon-head"><span class="spon-label">{esc(t(lang, "house_label"))}</span></p>'
             f'<p class="spon-title">{esc(t(lang, "house_title"))}</p><p>{esc(t(lang, "house_text"))}</p>'
