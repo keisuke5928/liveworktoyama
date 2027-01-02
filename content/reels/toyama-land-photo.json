@@ -1,0 +1,762 @@
+{
+ "draft": true,
+ "id": "toyama-land-photo",
+ "guide": "pay-in-toyama",
+ "emoji": "🏔️",
+ "cover_ms": 1500,
+ "short": "pay",
+ "hook": [
+  "Toyama's land",
+  "is amazing"
+ ],
+ "hook_easy": "とやまの ちけいが おもしろい",
+ "points": [
+  {
+   "en": "From 3,000 m mountains to a sea over 1,000 m deep: a 4,000 m drop.",
+   "easy": "3,000メートルの やまから 1,000メートルの うみまで。"
+  },
+  {
+   "en": "Kurobe Dam is 186 m high, the tallest in Japan. Its electricity helped Toyama's aluminum industry grow.",
+   "easy": "くろべダムは 186メートル。でんきで アルミの こうじょうが そだちました。"
+  },
+  {
+   "en": "Some water goes underground and comes out of the sea floor 10 to 20 years later.",
+   "easy": "ちかの みずは 10〜20ねん あとに うみの そこから でます。"
+  }
+ ],
+ "cta": "What jobs in Toyama pay",
+ "cta_lines": [
+  "Work in Toyama?",
+  "See *what jobs pay*"
+ ],
+ "map": {
+  "narrator": "af_heart",
+  "friend": "am_puck",
+  "speed": 1.14,
+  "facts": [
+   "3000+1000=4000"
+  ],
+  "end_voice": "Want to work here? See what jobs in Toyama pay, on our site.",
+  "credit": "Real photos: own; zipckr, Toukou Sousui, inunami (CC BY 2.0); kamataryo (CC BY 4.0); Pakutaso; GSI Japan (aerial). Cropped.",
+  "shots": [
+   {
+    "lines": [
+     {
+      "voice": "The land of Toyama is amazing.",
+      "title": [
+       "Toyama's land",
+       "is *amazing*"
+      ],
+      "easy": "とやまの ちけいが おもしろい"
+     }
+    ],
+    "scene": "uchikawa"
+   },
+   {
+    "noruler": true,
+    "lines": [
+     {
+      "voice": "Roads between giant walls of snow.",
+      "title": [
+       "*Giant walls*",
+       "of snow"
+      ],
+      "easy": "ゆきの おおきな かべ"
+     }
+    ],
+    "scene": "wallbus"
+   },
+   {
+    "lines": [
+     {
+      "voice": "A secret under the floor.",
+      "title": [
+       "A *secret*",
+       "under the floor"
+      ],
+      "easy": "ゆかの したの ひみつ"
+     }
+    ],
+    "scene": "gassho"
+   },
+   {
+    "lines": [
+     {
+      "voice": "And blue lights from the deep sea.",
+      "title": [
+       "*Blue lights*",
+       "from the deep sea"
+      ],
+      "easy": "ふかい うみからの あおい ひかり"
+     }
+    ],
+    "scene": "squid"
+   },
+   {
+    "lines": [
+     {
+      "voice": "It starts here. Mountains three thousand meters high,",
+      "title": [
+       "Mountains",
+       "*3,000 m* high"
+      ],
+      "easy": "3,000メートルの やま"
+     },
+     {
+      "voice": "next to a sea one thousand meters deep.",
+      "title": [
+       "next to a sea",
+       "*1,000 m* deep"
+      ],
+      "easy": "ふかさ 1,000メートルの うみ"
+     }
+    ],
+    "labels": [
+     {
+      "text": "3,000 m",
+      "sub": "たてやま",
+      "kind": "yl",
+      "xy": [
+       540,
+       1080
+      ]
+     },
+     {
+      "text": "1,000 m",
+      "sub": "とやまわん",
+      "kind": "yl",
+      "line": 1,
+      "xy": [
+       540,
+       1210
+      ]
+     }
+    ],
+    "scene": "uchikawa"
+   },
+   {
+    "lines": [
+     {
+      "voice": "In winter, wet wind from the sea hits the mountains,",
+      "title": [
+       "Wet *wind* hits",
+       "the mountains"
+      ],
+      "easy": "しめった かぜが やまに ぶつかって"
+     },
+     {
+      "voice": "and becomes heavy snow.",
+      "title": [
+       "and becomes",
+       "*heavy snow*"
+      ],
+      "easy": "たくさんの ゆきに なります"
+     }
+    ],
+    "scene": "tateyama"
+   },
+   {
+    "lines": [
+     {
+      "voice": "How much snow?",
+      "title": [
+       "How *much*",
+       "snow?"
+      ],
+      "easy": "どのくらい？",
+      "who": "friend"
+     },
+     {
+      "voice": "In spring, up here on the road, the walls can be almost twenty meters high.",
+      "title": [
+       "Snow walls:",
+       "almost *20 m*"
+      ],
+      "easy": "ゆきの かべは 20メートル ちかく"
+     }
+    ],
+    "labels": [
+     {
+      "text": "almost 20 m",
+      "sub": "ゆきの おおたに",
+      "kind": "yl",
+      "line": 1,
+      "xy": [
+       540,
+       1080
+      ]
+     }
+    ],
+    "scene": "wall"
+   },
+   {
+    "ring": [
+     136.935,
+     36.425,
+     1
+    ],
+    "lines": [
+     {
+      "voice": "In [Gokayama](/ɡˌoʊkɑːjˈɑːmə/), the snow is so heavy",
+      "title": [
+       "In *Gokayama*,",
+       "the snow is heavy"
+      ],
+      "easy": "ごかやまは ゆきが おおい ところです"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Gokayama",
+      "sub": "ごかやま",
+      "xy": [
+       540,
+       1080
+      ]
+     }
+    ],
+    "scene": "ainokura"
+   },
+   {
+    "lines": [
+     {
+      "voice": "that people built these steep roofs.",
+      "title": [
+       "so the roofs",
+       "are *steep*"
+      ],
+      "easy": "だから やねが きゅうです"
+     },
+     {
+      "voice": "So, what's under the floor?",
+      "title": [
+       "What's *under*",
+       "the floor?"
+      ],
+      "easy": "ゆかの したは なに？",
+      "who": "friend"
+     }
+    ],
+    "scene": "gassho"
+   },
+   {
+    "lines": [
+     {
+      "voice": "A pit, to make an ingredient for gunpowder.",
+      "title": [
+       "A pit for",
+       "*gunpowder* material"
+      ],
+      "easy": "かやくの ざいりょうを つくる あな"
+     },
+     {
+      "voice": "They kept it secret, even from the [shogun](/ʃˈoʊɡʌn/).",
+      "title": [
+       "A *secret*, even",
+       "from the shogun"
+      ],
+      "easy": "しょうぐんにも ひみつでした"
+     }
+    ],
+    "labels": [
+     {
+      "text": "saltpeter",
+      "sub": "えんしょう",
+      "kind": "yl",
+      "xy": [
+       540,
+       1080
+      ]
+     }
+    ],
+    "scene": "thatch"
+   },
+   {
+    "lines": [
+     {
+      "voice": "Today, the villages are World Heritage.",
+      "title": [
+       "Now: *World*",
+       "*Heritage*"
+      ],
+      "easy": "いまは せかい いさんです"
+     }
+    ],
+    "labels": [
+     {
+      "text": "since 1995",
+      "kind": "yl",
+      "xy": [
+       540,
+       1080
+      ]
+     }
+    ],
+    "scene": "gassho2"
+   },
+   {
+    "lines": [
+     {
+      "voice": "In spring, the snow melts, and rivers race to the sea.",
+      "title": [
+       "Snow melts.",
+       "*Rivers* race down"
+      ],
+      "easy": "ゆきが とけて かわに なります"
+     }
+    ],
+    "labels": [
+     {
+      "text": "Kurobe River",
+      "sub": "くろべがわ",
+      "xy": [
+       540,
+       1080
+      ]
+     }
+    ],
+    "scene": "dambird"
+   },
+   {
+    "lines": [
+     {
+      "voice": "The [Kurobe](/kˈuːɹoʊbˌeɪ/) River cut the deepest V-shaped valley in Japan.",
+      "title": [
+       "Japan's deepest",
+       "*V-shaped valley*"
+      ],
+      "easy": "にほんで いちばん ふかい V じの たに"
+     }
+    ],
+    "scene": "gorge"
+   },
+   {
+    "rise": true,
+    "lines": [
+     {
+      "voice": "So they built Japan's tallest dam here: one hundred eighty-six meters.",
+      "title": [
+       "Japan's tallest",
+       "dam: *186 m*"
+      ],
+      "easy": "にほんで いちばん たかい ダム"
+     }
+    ],
+    "labels": [
+     {
+      "text": "186 m",
+      "sub": "くろべダム",
+      "kind": "yl",
+      "xy": [
+       540,
+       1080
+      ]
+     }
+    ],
+    "scene": "dam"
+   },
+   {
+    "lines": [
+     {
+      "voice": "Its electricity helped the aluminum industry grow.",
+      "title": [
+       "Electricity helped",
+       "*aluminum* grow"
+      ],
+      "easy": "でんきで アルミの こうじょうが そだちました"
+     },
+     {
+      "voice": "So that's why there are so many factories!",
+      "title": [
+       "So that's why:",
+       "*many factories!*"
+      ],
+      "easy": "だから こうじょうが おおいんだ！",
+      "who": "friend"
+     }
+    ],
+    "scene": "power"
+   },
+   {
+    "lines": [
+     {
+      "voice": "Rivers also carry stones and sand. Here, they spread out like a fan.",
+      "title": [
+       "Stones and sand",
+       "make a *fan*"
+      ],
+      "easy": "いしと すなが おうぎの かたちに ひろがります"
+     }
+    ],
+    "labels": [
+     {
+      "text": "alluvial fan",
+      "sub": "せんじょうち",
+      "kind": "yl",
+      "xy": [
+       540,
+       1080
+      ]
+     }
+    ],
+    "scene": "fan"
+   },
+   {
+    "lines": [
+     {
+      "voice": "Why does every house have a forest?",
+      "title": [
+       "Every house has",
+       "its own *forest?*"
+      ],
+      "easy": "どうして いえに もりが あるの？",
+      "who": "friend"
+     },
+     {
+      "voice": "It blocks the wind and the snow.",
+      "title": [
+       "It blocks *wind*",
+       "and *snow*"
+      ],
+      "easy": "かぜと ゆきを ふせぎます"
+     }
+    ],
+    "scene": "tonami"
+   },
+   {
+    "lines": [
+     {
+      "voice": "Some water goes underground. Ten to twenty years later,",
+      "title": [
+       "Some water goes",
+       "*underground*"
+      ],
+      "easy": "ちかに もぐった みずは 10〜20ねん あとに"
+     },
+     {
+      "voice": "it comes out of the sea floor.",
+      "title": [
+       "and comes out of",
+       "the *sea floor*"
+      ],
+      "easy": "うみの そこから でて きます"
+     }
+    ],
+    "labels": [
+     {
+      "text": "10–20 years",
+      "kind": "yl",
+      "sub": "estimate",
+      "xy": [
+       540,
+       1080
+      ]
+     }
+    ],
+    "scene": "kurobe"
+   },
+   {
+    "lines": [
+     {
+      "voice": "Fresh water, from the sea floor?",
+      "title": [
+       "Fresh water from",
+       "the *sea floor?*"
+      ],
+      "easy": "うみの そこから まみず？",
+      "who": "friend"
+     }
+    ],
+    "scene": "kurobe"
+   },
+   {
+    "lines": [
+     {
+      "voice": "And every spring, firefly squid come up from deep water to lay eggs, and glow blue.",
+      "title": [
+       "*Firefly squid*",
+       "glow blue"
+      ],
+      "easy": "はるに ホタルイカが あおく ひかります"
+     }
+    ],
+    "labels": [
+     {
+      "text": "March – May",
+      "sub": "3がつ〜5がつ",
+      "kind": "sm",
+      "xy": [
+       540,
+       1080
+      ]
+     }
+    ],
+    "scene": "squid"
+   },
+   {
+    "hold": 0.3,
+    "lines": [
+     {
+      "voice": "All of that, in one small prefecture?",
+      "title": [
+       "All that, in one",
+       "small *prefecture?*"
+      ],
+      "easy": "ぜんぶ ひとつの けんに？",
+      "who": "friend"
+     },
+     {
+      "voice": "Snow, rivers, and a deep sea. What else should we show? Tell us in a comment.",
+      "title": [
+       "What's next?",
+       "*Comment!*"
+      ],
+      "easy": "つぎは なにが みたい？ コメントで おしえて"
+     }
+    ],
+    "scene": "uchikawa"
+   }
+  ],
+  "film": true,
+  "photos": {
+   "uchikawa": {
+    "file": "content/photos/tall/uchikawa-tateyama-owner.jpg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.42,
+     1.14
+    ],
+    "src": "own"
+   },
+   "wallbus": {
+    "file": "_reels/.photo/w_0.jpg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.62,
+     0.5,
+     1.1
+    ],
+    "src": "zipckr, CC BY 2.0"
+   },
+   "wall": {
+    "file": "_reels/.photo/w_8.jpg",
+    "from": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.5,
+     1.12
+    ],
+    "src": "Toukou Sousui, CC BY 2.0"
+   },
+   "gassho": {
+    "file": "_reels/.photo/p_36934.jpg",
+    "from": [
+     0.35,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.6,
+     0.5,
+     1.05
+    ],
+    "src": "Pakutaso"
+   },
+   "gassho2": {
+    "file": "_reels/.photo/p_47490.jpg",
+    "from": [
+     0.35,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.65,
+     0.5,
+     1.05
+    ],
+    "src": "Pakutaso"
+   },
+   "thatch": {
+    "file": "_reels/.photo/p_37668.jpg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.5,
+     1.15
+    ],
+    "src": "Pakutaso"
+   },
+   "tateyama": {
+    "file": "_reels/.photo/p_36794.jpg",
+    "from": [
+     0.3,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.65,
+     0.5,
+     1.0
+    ],
+    "src": "Pakutaso"
+   },
+   "dam": {
+    "file": "_reels/.photo/p_29200.jpg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.5,
+     1.15
+    ],
+    "src": "Pakutaso"
+   },
+   "ainokura": {
+    "file": "_reels/.photo/g_gassho.jpg",
+    "from": [
+     0.62,
+     0.5,
+     1.3
+    ],
+    "to": [
+     0.68,
+     0.5,
+     1.9
+    ],
+    "src": "GSI"
+   },
+   "dambird": {
+    "file": "_reels/.photo/g_dam.jpg",
+    "from": [
+     0.5,
+     0.7,
+     1.0
+    ],
+    "to": [
+     0.55,
+     0.45,
+     1.5
+    ],
+    "src": "GSI"
+   },
+   "gorge": {
+    "file": "content/photos/tall/kurobe-gorge-autumn-owner.jpg",
+    "from": [
+     0.5,
+     0.55,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.45,
+     1.14
+    ],
+    "src": "own"
+   },
+   "fan": {
+    "file": "_reels/.photo/g_fan.jpg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.62,
+     1.3
+    ],
+    "src": "GSI"
+   },
+   "tonami": {
+    "file": "_reels/.photo/g_tonami.jpg",
+    "from": [
+     0.45,
+     0.45,
+     1.2
+    ],
+    "to": [
+     0.5,
+     0.3,
+     2.0
+    ],
+    "src": "GSI"
+   },
+   "kurobe": {
+    "file": "_reels/.photo/g_kurobe.jpg",
+    "from": [
+     0.62,
+     0.62,
+     1.05
+    ],
+    "to": [
+     0.7,
+     0.6,
+     1.45
+    ],
+    "src": "GSI"
+   },
+   "squid": {
+    "file": "_reels/.photo/squid.jpg",
+    "from": [
+     0.35,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.5,
+     1.1
+    ],
+    "src": "kamataryo, CC BY 4.0"
+   },
+   "power": {
+    "file": "content/photos/tall/auto-2026-12-21-asahi-toyama-funakawa.jpg",
+    "from": [
+     0.5,
+     0.42,
+     1.25
+    ],
+    "to": [
+     0.3,
+     0.42,
+     1.45
+    ],
+    "src": "inunami, CC BY 2.0"
+   }
+  },
+  "end_scene": "uchikawa"
+ },
+ "sources": [
+  "https://www.pref.toyama.jp/1021/kensei/kenseiunei/kensei/gaiyou/profile/tokusyoku1.html",
+  "https://www.alpen-route.com/enjoy_navi/snow_otani/2025/",
+  "https://www.mlit.go.jp/tagengo-db/en/R1-00113.html",
+  "https://www.mlit.go.jp/tagengo-db/en/R1-00116.html",
+  "https://www.env.go.jp/earth/g7toyama_emm/japanese/about_toyama.html",
+  "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0409_kurobe/0409_kurobe_01.html",
+  "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201908/201908_03_jp.html",
+  "https://www.env.go.jp/nature/satoyama/16_toyama/no16-4.html",
+  "https://www2.jpgu.org/meeting/2002/pdf/h055/h055-008.pdf",
+  "https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-16681004/166810042004jisseki",
+  "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/hotaruika_no_sakurani.html"
+ ]
+}
