@@ -2477,7 +2477,7 @@ def build_auto_job_page(j, lang):
     body = band(crumbs_html(crumbs, lang) + f'<h1 lang="ja">{esc(h1)}</h1>' if lang == "ja" else crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="note" lang="ja">{esc(j["title_ja"])}</p>', narrow=True)
     body += "\n" + band(f'<div class="newslist">{card}</div>{more}{jobs_about(lang)}', cls="tint", narrow=True)
     body += "\n" + band(f'<div class="rule"><p><b>{esc(t(lang, "jobs_note_h"))}</b> {esc(t(lang, "jobs_note"))}</p></div>', narrow=True)
-    body += "\n" + band(job_guides(j, lang) + share_block(lang, path, h1, kind="page"), narrow=True)
+    body += "\n" + band(job_guides(j, lang) + share_block(lang, path, h1, kind="page") + job_cta(j["employer_ja"], path), narrow=True)
     page(lang, path, title, desc, body, section="jobs", alternates={l: job_path(j, l) for l in JOB_PAGE_LANGS},
          hreflang={lang: path}, jsonld=([job_posting_ld(j, lang)] if lang == "ja" and JOB_PAGES_IN_SEARCH else []) + [crumbs_ld(crumbs)], slim=True, lastmod=job_changed(j),
          noindex=lang != "ja" or not JOB_PAGES_IN_SEARCH)  # same listing twice: the English copies had 0 clicks in 12 days; English town pages stay in search (2026-12-26)
@@ -2964,16 +2964,35 @@ def column_links(cat):
     return f'<h3>外国人スタッフの採用・受け入れの実務（無料で読めます）</h3><ul class="collinks">{lis}</ul>' if lis else ""
 
 
-def employer_cta(name, cat="", lang=""):
+def check_link(name, path, kind="check"):
+    """The business form with the company and the page already filled in (static/assets/site.js)."""
+    return esc(f"/business/?contact={kind}&company={quote(name, safe='')}&page={quote(path, safe='')}#contact-biz")
+
+
+def job_cta(name, path):
+    """Japanese box at the end of a job page for the company that wrote it: free check of the posting, free corrections."""
+    return ('<aside class="card bizcta" lang="ja"><h2>この求人のご担当者の方へ</h2>'
+            '<p><b>求人票を無料でチェックします。</b>外国籍の方が応募しやすくなるように、直すとよい点を3つまで、メールでお返しします。</p>'
+            '<ol><li>見るところ：応募できることが伝わるか、日本語の条件、応募のしかた、住まいと通勤、仕事内容の分かりやすさ</li>'
+            '<li>費用：0円。お申し込みなしに有料へ切り替わることはありません</li>'
+            '<li>この求人の掲載も無料です。修正・削除のご依頼にも無料で対応します</li></ol>'
+            f'<div class="btns"><a class="btn sm" data-cta="job_check" href="{check_link(name, path)}">求人票の無料チェックを頼む</a>'
+            f'<a class="btn sm ghost" data-cta="job_correction" href="{check_link(name, path, "correction")}">掲載内容の修正・削除</a></div>'
+            '<p class="note">求職者の方は、上の応募ボタンから元の求人ページへ進んでください。当サイトは、求職者の紹介や応募の取り次ぎを行っていません。</p></aside>')
+
+
+def employer_cta(name, cat="", lang="", path=""):
     """Japanese box for the company's own staff: free corrections and help with hiring foreign staff (B2B entry)."""
     subj = quote(f"【Live & Work Toyama】{name} の掲載について")
     contact = esc("/business/?contact=hiring&company=" + quote(name, safe="") + "#contact-biz")
     return ('<aside class="card bizcta" lang="ja"><h2>この企業の採用ご担当者さまへ</h2>'
             '<p>このページは、公開されている求人情報をもとに自動で作成しています。掲載は無料で、お申し込みなしに有料へ切り替わることはありません。掲載内容の修正・削除のご依頼も無料で、すぐに対応します。</p>'
+            + ('<p><b>求人票を無料でチェックします。</b>外国籍の方が応募しやすくなるように、直すとよい点を3つまで、メールでお返しします（0円）。</p>' if path else "") +
             '<p>外国人スタッフの採用を進めたい場合は、多言語の求人ページ制作、面接通訳、<a data-cta="employer_consult" href="/business/#consulting">採用診断・採用コンサルティング</a>もご相談いただけます。</p>'
             '<p>求人を5言語でまとめて一覧の上部に載せる「求人の有料掲載（PR）」は、1求人 月10,000円（税抜）から。<a data-cta="employer_paid" href="/business/#plan-paid">内容を見る</a></p>'
             + (column_links(cat) if lang == "ja" else "") +
-            f'<div class="btns"><a class="btn sm" data-cta="employer_biz" href="{contact}">無料ヒアリング・掲載内容の確認</a>'
+            '<div class="btns">' + (f'<a class="btn sm" data-cta="employer_check" href="{check_link(name, path)}">求人票の無料チェックを頼む</a>' if path else "") +
+            f'<a class="btn sm{" ghost" if path else ""}" data-cta="employer_biz" href="{contact}">無料ヒアリング・掲載内容の確認</a>'
             f'<a class="btn sm ghost" data-cta="employer_mail" href="mailto:info@liveworktoyama.com?subject={subj}">メールで直接連絡する</a>'
             '<a class="btn sm ghost" data-cta="employer_plans" href="/business/">企業向けサービスを見る</a></div>'
             '<p class="note">案内先は日本語の企業向けページです。求職者の方は、各求人の元のページからご応募ください。</p></aside>')
@@ -3013,7 +3032,7 @@ def build_employer(e, lang):
         f'<div class="rule" style="margin-top:20px"><p>{esc(t(lang, "jobs_note"))}</p></div>',
     ]
     ejobs = employer_jobs(e) + employer_auto_jobs(e)
-    parts.append(employer_cta(pick(e["name"], "ja"), ejobs[0].get("category", "") if ejobs else "", lang))
+    parts.append(employer_cta(pick(e["name"], "ja"), ejobs[0].get("category", "") if ejobs else "", lang, path if ejobs else ""))
     body = band("\n".join(parts), narrow=True)
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Organization", "name": pick(e["name"], "ja"),
           "alternateName": pick(e["name"], "en"), **({"url": e["website"]} if web_url(e.get("website")) else {}),
@@ -3175,7 +3194,7 @@ def build_company(c, lang):
         f'<p class="upd">{esc(t(lang, "emp_disclaimer"))}</p>',
         f'<div class="rule" style="margin-top:20px"><p>{esc(t(lang, "jobs_note"))}</p></div>',
     ]
-    parts.append(employer_cta(name, c["category"], lang))
+    parts.append(employer_cta(name, c["category"], lang, path))
     body = band("\n".join(parts), narrow=True)
     ld = [crumbs_ld(crumbs), {"@context": "https://schema.org", "@type": "Organization", "name": name,
           **({"url": info["website"]} if web_url(info.get("website")) and info.get("site_ok") else {}),

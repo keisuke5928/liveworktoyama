@@ -121,6 +121,12 @@
     if (entryOption) contactType.value = entryOption.value;
     var company = (params.get('company') || '').replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, 100);
     if (company && organization && !organization.value) organization.value = company;
+    // from a job or company page: say which page it is about (only our own job and company addresses)
+    var about = params.get('page') || '';
+    if (/^\/(en|easy|ja|vi|id)\/(jobs|employers)\/[a-z0-9-]+\/$/.test(about) && !message.value) {
+      message.value = (entryType === 'check' ? '求人票の無料チェックを希望します。\n対象のページ：' : '対象のページ：') + 'https://liveworktoyama.com' + about +
+        (entryType === 'check' ? '\n困っていること（任意）：' : '\n直したいところ：');
+    }
     function clearDraftOutput() {
       contactStatus.textContent = '';
       copyField.hidden = true;

@@ -1064,6 +1064,23 @@ try {
     await employerCtaPage.locator('aside.bizcta a[data-cta="employer_biz"]').click();
     await employerCtaPage.locator('#contact-biz form').waitFor();
     const company = new URL(employerCtaPage.url()).searchParams.get('company');
+    // the free check of a posting: from a job page to the form, with the company and the page filled in
+    const jobRoot = path.join(ROOT, 'ja', 'jobs');
+    const jobSlug = fs.readdirSync(jobRoot).find(name => fs.existsSync(path.join(jobRoot, name, 'index.html')) &&
+      fs.readFileSync(path.join(jobRoot, name, 'index.html'), 'utf8').includes('data-cta="job_check"'));
+    const formPage = await b.newPage({ viewport: { width: 375, height: 800 } });
+    for (const [cta, type] of [['job_check', '求人票の無料チェック'], ['job_correction', '掲載内容の修正・削除']]) {
+      await formPage.goto(BASE + `/ja/jobs/${jobSlug}/`);
+      await formPage.locator(`a[data-cta="${cta}"]`).click();
+      await formPage.locator('#contact-biz form').waitFor();
+      if (await formPage.locator('[data-contact-type]').inputValue() !== type || !await formPage.locator('[data-contact-org]').inputValue() ||
+          !(await formPage.locator('#contact-message').inputValue()).includes(`https://liveworktoyama.com/ja/jobs/${jobSlug}/`)) {
+        problems.push(`job page ${cta}: the form must open with the category, the company and the page address`);
+      }
+    }
+    await formPage.goto(BASE + '/business/?contact=check&page=' + encodeURIComponent('//example.com/ja/jobs/x/') + '#contact-biz');
+    if (await formPage.locator('#contact-message').inputValue()) problems.push('contact form: only our own job and company pages may be filled in');
+    await formPage.close();
     if (await employerCtaPage.locator('[data-contact-type]').inputValue() !== '外国人材の採用・受け入れの相談' ||
         await employerCtaPage.locator('[data-contact-org]').inputValue() !== company) {
       problems.push('employer CTA: the business form must keep the hiring category and the company name from the company page');
