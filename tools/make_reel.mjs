@@ -3,6 +3,7 @@
 //   node tools/make_reel.mjs                      # newest article
 //   node tools/make_reel.mjs 2026-11-27-some-id   # a given article
 //   node tools/make_reel.mjs 2026-11-27-some-id --lang vi   # Vietnamese version (vi or id); the default (no --lang) is unchanged
+//   add --card to make only the Facebook picture (<id>-fb.jpg), with no video and no AI pictures: articles that do not go to Instagram
 //   add --text-only to write the caption and print the slide text without making the video
 // A --lang version shows the article's own Vietnamese or Indonesian text with the easy Japanese line under each point,
 // and writes _reels/<id>-<lang>.mp4, .txt, -cover.jpg and -fb.jpg. Nothing posts these yet: posting is a separate decision.
@@ -112,7 +113,7 @@ const AI_NOTE = 'AI-generated image · AIで つくった しゃしん';
 const fileOf = (x) => x.tall && fs.existsSync(path.join(ROOT, x.tall)) ? path.join(ROOT, x.tall) : path.join(ROOT, 'static', x.src);
 const spare = [...new Set([...pool, ...SCENE_PHOTO.default])].filter((k) => photos[k] && photos[k] !== ph && fs.existsSync(path.join(ROOT, 'static', photos[k].src)));
 const real = (i) => { const x = photos[spare[(Math.max(order, 0) + i) % spare.length]]; return { file: fileOf(x), credit: creditOf(x) }; };
-if (!argv.includes('--text-only')) {
+if (!argv.includes('--text-only') && !argv.includes('--card')) {
   if ((meta.reel_images || []).length < pts.length) console.warn(`${id}: write "reel_images" in meta.json (one prompt per point); using Toyama photos`);
   else try {
     execFileSync('python3', [path.join(ROOT, 'tools/fal_clip.py'), id], { stdio: 'inherit', timeout: 10 * 60 * 1000 });
@@ -278,7 +279,7 @@ const shot = async (html, file, transparent) => {
   await p.evaluate(() => document.fonts.ready);
   await p.screenshot({ path: file, omitBackground: transparent });
 };
-for (const [i, s] of slides.entries()) {
+if (!argv.includes('--card')) for (const [i, s] of slides.entries()) {
   await shot(s.bg, path.join(tmp, `b${i}.png`), false);
   await shot(s.txt, path.join(tmp, `t${i}.png`), true);
 }
@@ -313,6 +314,11 @@ if (photo) {
   covers.push(`${id}${SUF}-cover.jpg`, `${id}${SUF}-fb.jpg`);
 }
 await b.close();
+if (argv.includes('--card')) {
+  fs.rmSync(tmp, { recursive: true, force: true });
+  console.log(`made the Facebook picture only: ${covers.filter((c) => c.endsWith('-fb.jpg')).join('') || 'none (no photo)'}`);
+  process.exit(0);
+}
 
 // Owner's video clips (meta.json "reel_videos", paths under content/videos/) move behind the text slides instead of the pictures.
 const vids = (meta.reel_videos || []).map(v => path.join(ROOT, v)).filter(v => fs.existsSync(v));

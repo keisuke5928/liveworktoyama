@@ -677,7 +677,13 @@ if archive_file.exists():
 # news reels: a different picture for every point (owner 2026-12-29)
 for f in sorted((ROOT / "content" / "news").glob("*/meta.json")):
     if f.parent.name >= "2026-12-29":
-        images = json.loads(f.read_text(encoding="utf-8")).get("reel_images") or []
+        news_meta = json.loads(f.read_text(encoding="utf-8"))
+        images, ig = news_meta.get("reel_images") or [], news_meta.get("ig")
+        if f.parent.name >= "2027-01-03":  # only strong topics go to Instagram (owner 2027-01-02)
+            if not (ig is False or (isinstance(ig, str) and ig.strip())):
+                problems.append(f'news/{f.parent.name}: meta.json needs "ig": the reason it is strong for Instagram, or false')
+            if not ig:
+                continue  # no video, so no pictures for it
         if len(images) != 3 or len(set(images)) != 3:
             problems.append(f"news/{f.parent.name}: meta.json needs reel_images, 3 different picture prompts (one per point)")
 
