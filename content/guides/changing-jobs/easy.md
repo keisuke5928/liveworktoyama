@@ -41,6 +41,7 @@ description: にほんで しごとを かえられるかは、ビザ（ざい�
 1. 「がいこくじん かんげい」でも、あなたの ビザで できる しごとか わかりません。
 2. かいしゃと にゅうかんに きいて ください。
 3. この サイトは しごとの じょうほうを のせて いる だけ です。しごとの しょうかいや、おうぼの うけつけは しません。
+4. おうぼの しかた：[ハローワークの しごとに おうぼ する](/easy/guides/applying-for-a-job/)
 +++ links
 - [とくていぎのう（にゅうかん）](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
 - [とくていぎのうの Q&A（にゅうかん）](https://www.moj.go.jp/isa/policies/ssw/faq.html)

@@ -1759,5 +1759,58 @@
    "engaged_jp": 18,
    "views_jp": 1
   }
+ },
+ {
+  "id": "2027-01-02-2",
+  "date": "2027-01-02",
+  "kind": "content",
+  "title": "ハローワークの求人への応募ガイド（新規）と、口座・労災の補強",
+  "why": "応募ボタン34回のうち30回がハローワークの日本語ページ行きなのに、紹介状・履歴書の説明がサイトになかった",
+  "pages": [
+   "/en/guides/applying-for-a-job/",
+   "/vi/guides/applying-for-a-job/",
+   "/id/guides/applying-for-a-job/",
+   "/ja/guides/applying-for-a-job/"
+  ],
+  "metric": "views",
+  "undo": "content/guides/applying-for-a-job を消し、関連リンクを外す",
+  "check_from": "2027-01-18",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 66,
+   "apply": 17,
+   "cta": 27,
+   "site_clicks": 5,
+   "site_impressions": 158,
+   "engaged_jp": 21,
+   "views_jp": 0
+  }
+ },
+ {
+  "id": "2027-01-02-3",
+  "date": "2027-01-02",
+  "kind": "reading",
+  "title": "本文の電話番号をタップで発信、途中で折れない",
+  "why": "スマホで番号が2行に分かれ、かけるのに写す手間があった",
+  "pages": [
+   "/en/guides/help-in-your-language/"
+  ],
+  "metric": "engaged",
+  "undo": "build.py の tel_links を外す",
+  "check_from": "2027-01-18",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 0,
+   "engaged": 66,
+   "apply": 17,
+   "cta": 27,
+   "site_clicks": 5,
+   "site_impressions": 158,
+   "engaged_jp": 21,
+   "views_jp": 0
+  }
  }
 ]

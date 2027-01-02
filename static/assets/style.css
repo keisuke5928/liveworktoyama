@@ -209,6 +209,8 @@ details.lang .short{display:none}
 .sform legend{font-weight:700;font-size:14.5px;padding:0 6px}
 .sform .chk{display:flex;align-items:center;gap:6px;font-weight:400;min-height:44px}
 .sform .chk input{width:22px;height:22px}
+.teln{white-space:nowrap}
+.showja{display:block;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-weight:700}
 .ndate{font-weight:700;color:var(--soft);font-size:14px;margin-right:2px;white-space:nowrap}
 .hlangs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 0 16px;font-size:14px}
 .hl-label{font-weight:700;color:var(--red);margin-right:4px;flex-basis:100%}

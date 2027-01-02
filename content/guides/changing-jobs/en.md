@@ -44,6 +44,7 @@ Whether you can change jobs depends on your status of residence (visa). This pag
 1. "Foreign nationals welcome" does not mean your visa allows that job.
 2. Check that your status of residence allows the work. Ask the company and immigration.
 3. This site only shows job listings. We do not introduce workers or handle applications.
+4. How to apply, the referral letter and the resume: [applying for a job at Hello Work](/en/guides/applying-for-a-job/)
 +++ links
 - [Specified Skilled Worker (Immigration Services Agency)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
 - [Specified Skilled Worker Q&A (Immigration Services Agency)](https://www.moj.go.jp/isa/policies/ssw/faq.html)

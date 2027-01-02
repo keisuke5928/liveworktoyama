@@ -30,6 +30,7 @@ You pay with revenue stamps (shunyu inshi). Online is cheaper if you are granted
 1. Usually 2 weeks to 1 month.
 2. If your card expires while you wait, you can stay and keep doing the same activity until the decision, or for up to 2 months after the expiry date, whichever comes first. This is called the special period (tokurei kikan).
 3. "Application in progress" is written on the back of your residence card (not for online applications). Show the back if someone asks about the date.
+4. Tell your bank before the last day of your stay, even while you wait. If you do not, your account may be limited from the next day. See [When can my account stop?](/en/guides/bank-account/#q7).
 
 ## What should I check before I apply?
 1. The documents depend on your status of residence. Check the list for your status on the immigration website.

@@ -29,6 +29,7 @@ Lệ phí trả bằng tem thu nhập (shunyu inshi). Nộp trực tuyến rẻ 
 1. Thường từ 2 tuần đến 1 tháng.
 2. Nếu thẻ hết hạn khi đang chờ, bạn vẫn được ở lại và tiếp tục hoạt động như cũ cho đến khi có kết quả, hoặc tối đa 2 tháng sau ngày hết hạn, tùy điều nào đến trước. Đây gọi là thời gian đặc biệt (tokurei kikan).
 3. Mặt sau thẻ lưu trú sẽ ghi "đang nộp đơn" (trừ khi nộp trực tuyến). Nếu ai hỏi về ngày hết hạn, hãy cho xem cả mặt sau.
+4. Dù đang chờ, hãy báo cho ngân hàng trước khi hết hạn lưu trú. Nếu không, tài khoản có thể bị hạn chế từ ngày hôm sau. Xem [Khi nào tài khoản bị hạn chế?](/vi/guides/bank-account/#q7).
 
 ## Cần kiểm tra gì trước khi nộp đơn?
 1. Giấy tờ cần thiết khác nhau theo tư cách lưu trú. Hãy xem danh sách cho tư cách của bạn trên trang web của Cục Xuất nhập cảnh.

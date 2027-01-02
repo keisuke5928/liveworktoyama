@@ -111,7 +111,16 @@ def inline(s):
             return f'<a href="{esc(url)}">{text}</a>'
         return text
 
-    return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, s)
+    return tel_links(re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, s))
+
+
+# A phone number in the text: one tap calls it, and it never breaks over two lines (2027-01-02). Short numbers such as 119 and 110
+# never match, so they are never links. Numbers inside links and fax numbers stay as they are.
+TEL_RE = re.compile(r"(<a\b.*?</a>|<[^>]+>|(?:FAX|Fax|fax|ファクス|ファックス)[^<\d]{0,8}[\d-]+)|(?<![\d-])(0\d{1,3}-\d{2,4}-\d{3,4})(?![\d-])", re.S)
+
+
+def tel_links(s):
+    return TEL_RE.sub(lambda m: m.group(1) or f'<a class="teln" href="tel:{m.group(2).replace("-", "")}" data-cta="tel_text">{m.group(2)}</a>', s)
 
 
 def parse_blocks(text):
@@ -583,10 +592,10 @@ def follow_links_my():
     return (
         '<div class="box short" id="follow">'
         "<h2>အသစ်အချက်အလက်များကို ဘယ်မှာ ကြည့်နိုင်သလဲ။</h2>"
-        "<p>တိုယာမ၏ နေထိုင်မှုနှင့် အလုပ်အကိုင် အချက်အလက်အသစ်များကို တနင်္လာ၊ ဗုဒ္ဓဟူး၊ သောကြာနေ့များတွင် တင်ပါသည်။ "
+        "<p>တိုယာမ၏ နေထိုင်မှုနှင့် အလုပ်အကိုင် အချက်အလက်အသစ်များကို နေ့စဉ် တင်ပါသည်။ "
         "အောက်ပါ ခလုတ်များမှ လိုက်နာကြည့်ရှုနိုင်ပါသည်။ မှတ်ပုံတင်ရန် သို့မဟုတ် ကိုယ်ရေးအချက်အလက် ပေးရန် မလိုပါ။</p>"
         f'<div class="btns">{btns}</div>'
-        '<p class="note" lang="en">New life and work updates on Monday, Wednesday and Friday. Follow us. '
+        '<p class="note" lang="en">New life and work updates every day. Follow us. '
         "No sign-up. We do not collect your personal information.</p>"
         "</div>"
     )
@@ -843,6 +852,7 @@ COLUMN_BY_GUIDE = {
     "tax-return": "year-end-tax-dependents-social-insurance-toyama", "resident-tax": "year-end-tax-dependents-social-insurance-toyama",
     "pay-slip": "year-end-tax-dependents-social-insurance-toyama", "national-health-insurance": "year-end-tax-dependents-social-insurance-toyama",
     "overtime-pay-in-japan": "tokutei-ginou-overtime", "rights-at-work": "tokutei-ginou-overtime",
+    "applying-for-a-job": "hello-work-posting-foreign-applicants",
     "minimum-wage-in-japan": "job-posting-for-foreign-workers", "pay-in-toyama": "job-posting-for-foreign-workers",
     "renting-an-apartment": "company-housing-rental-management-toyama", "public-housing": "company-housing-rental-management-toyama",
     "moving-out": "company-housing-rental-management-toyama", "starting-utilities": "company-housing-rental-management-toyama",
@@ -2155,6 +2165,23 @@ def job_age_text(age, lang):
     return age if lang in ("ja", "easy") else n.replace("〜", "–")
 
 
+def apply_rows(a, lang):
+    """How to apply, from the Hello Work posting: online by oneself or with a referral letter, papers, steps (2027-01-02)."""
+    if not a:
+        return []
+    rows = [(t(lang, "job_howto"), f'{esc(t(lang, "howto_online" if a.get("online") else "howto_hw"))} · '
+             f'<a href="/{lang}/guides/applying-for-a-job/">{esc(t(lang, "howto_guide"))}</a>')]
+    papers = [t(lang, k) for k, on in (("pap_photo" if a.get("photo") else "pap_resume", a.get("resume")), ("pap_career", a.get("career"))) if on]
+    if papers:
+        rows.append((t(lang, "job_papers"), esc(" · ".join(papers))))
+    steps = [t(lang, k) for k, on in (("step_screening", a.get("screening")), ("step_test", a.get("test"))) if on]
+    if a.get("interviews"):
+        steps.append(t(lang, "step_interview", n=a["interviews"]))
+    if steps:
+        rows.append((t(lang, "job_steps"), esc(" · ".join(steps))))
+    return rows
+
+
 def detail_rows(d, lang):
     rows = []
     if d.get("quals"):
@@ -2181,7 +2208,7 @@ def detail_rows(d, lang):
     ben = [t(lang, k) for k, on in (("ben_social", d.get("social_ins")), ("ben_commute", d.get("commute")), ("ben_raise", d.get("raise"))) if on]
     if ben:
         rows.append((t(lang, "job_benefits"), esc(" · ".join(ben))))
-    return rows
+    return rows + apply_rows(d.get("apply"), lang)
 
 
 def hw_operator_note(lang):
@@ -2236,6 +2263,8 @@ def auto_card(j, lang, linked=True, opened=False):
         chips.append(t(lang, "opt_hol120"))
     if d.get("bonus"):
         chips.append(t(lang, "opt_bonus"))
+    if (d.get("apply") or {}).get("online"):
+        chips.append(t(lang, "opt_online"))
     head = ""
     if linked:  # the listing's own page already has the title as its heading
         own = lang in ("ja", "easy")
@@ -2252,6 +2281,8 @@ def auto_card(j, lang, linked=True, opened=False):
     if DATE_RE.fullmatch(j.get("valid_through") or ""):
         rows.append((t(lang, "job_deadline"), fmt_date(j["valid_through"], lang)))
     rows += detail_rows(d, lang)
+    if j.get("hellowork_no") and d.get("apply"):
+        rows.append((t(lang, "job_show"), f'<span class="showja" lang="ja">{esc(t(lang, "job_show_ja", no=j["hellowork_no"]))}</span>'))
     rec = (comp or {}).get("info", {}).get("recruit_url") if comp else ""
     if web_url(rec) and not web_url(j.get("official_url")):
         rows.append((t(lang, "emp_recruit"), f'<a href="{esc(rec)}" target="_blank" rel="noopener nofollow">{esc(rec[:60])}</a>'))
@@ -2507,7 +2538,7 @@ TOWN_GUIDES = [
     "garbage-sorting", "sick-or-hurt", "nursery-and-school", "pregnancy-and-birth",
     "moving-procedures", "child-allowance",
 ]
-JOB_LIFE_GUIDES = ["pay-in-toyama", "changing-jobs", "rights-at-work", "pay-slip", "first-steps-in-toyama", "nursery-and-school", "help-in-your-language"]
+JOB_LIFE_GUIDES = ["applying-for-a-job", "pay-in-toyama", "changing-jobs", "rights-at-work", "pay-slip", "first-steps-in-toyama", "nursery-and-school", "help-in-your-language"]
 INDUSTRY_GUIDE = {
     "care": "working-in-care",
     "manufacturing": "working-in-factories",
@@ -2695,7 +2726,7 @@ def job_index():
                      "q": d.get("quals", []), **job_qualification_flags(d), "hol": d.get("holidays"), "b": d.get("bonus"),
                      "hs": 1 if ("単身用あり" in d.get("housing", "") or "世帯用あり" in d.get("housing", "")) else 0,
                      "ft": 1 if d.get("foreign_text") else 0, "jl": d.get("jlpt", ""), "pub": j.get("published"),
-                     "u": web_url(j["source_url"]), "o": web_url(j.get("official_url")), "hw": j.get("hellowork_no", ""), "ck": j["checked"], **({"oj": 1} if jlpt_only([j]) else {})})
+                     "u": web_url(j["source_url"]), "o": web_url(j.get("official_url")), "hw": j.get("hellowork_no", ""), "ck": j["checked"], **({"ap": {k: v for k, v in d["apply"].items() if v and k != "letter"}} if d.get("apply") else {}), **({"oj": 1} if jlpt_only([j]) else {})})
     return rows
 
 
@@ -2706,7 +2737,8 @@ def build_job_search(lang):
             "job_holidays", "job_bonus", "job_housing", "job_posted", "job_employer",
             "job_apply", "job_apply_official", "job_apply_source", "job_foreign_text", "holidays_fmt", "bonus_fmt", "jlpt_fmt",
             "pay_month", "pay_hour", "pay_year", "pay_day", "pay_from", "pay_range", "pay_unknown", "results_n", "show_more",
-            "save", "saved", "saved_temporary", "show_jobs_n", "active_h", "remove_cond", "more_details", "opt_housing", "opt_hol120", "opt_bonus", "opt_foreign", "opt_official", "opt_new", "opt_saved", "f_cat", "f_emp", "f_city", "f_pay", "f_keyword", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "jlpt_short", "job_basis_jlpt", "job_checked", "job_source", "job_src_hw", "housing_single", "visa_check", "visa_check_link"]
+            "save", "saved", "saved_temporary", "show_jobs_n", "active_h", "remove_cond", "more_details", "opt_housing", "opt_hol120", "opt_bonus", "opt_foreign", "opt_official", "opt_new", "opt_saved", "f_cat", "f_emp", "f_city", "f_pay", "f_keyword", "saved_jobs_empty", "no_results", "jobs_loading", "jobs_load_failed", "job_auto_title", "job_hw_no", "job_japanese", "jlpt_short", "job_basis_jlpt", "job_checked", "job_source", "job_src_hw", "housing_single", "visa_check", "visa_check_link",
+            "job_howto", "howto_online", "howto_hw", "howto_guide", "job_show", "job_show_ja", "job_papers", "pap_resume", "pap_photo", "pap_career", "job_steps", "step_screening", "step_test", "step_interview", "opt_online"]
     L = {k: t(lang, k) for k in keys}
     for pre, vals in (("job_cat_", ["care", "manufacturing", "food", "retail", "construction", "logistics", "hotel", "office", "agriculture", "other"]),
                       ("emp_", EMPLOYMENT_TYPES), ("region_", REGION_ORDER),
@@ -2733,7 +2765,7 @@ def build_job_search(lang):
             f'<fieldset class="quick"><legend>{esc(t(lang, "f_quick"))}</legend>' + "".join(chk(k) for k in ("housing", "nolicense", "noqual", "foreign", "new", "saved")) + '</fieldset>'
             f'<details class="moreopts" id="jmoreopts"><summary>{esc(t(lang, "f_more"))} <span class="mcount"></span></summary>'
             f'<div class="srow">{sel("emp", "f_emp", opt(EMPLOYMENT_TYPES, "emp_"))}{sel("pay", "f_pay", pays)}</div>'
-            f'<fieldset><legend>{esc(t(lang, "f_options"))}</legend>' + "".join(chk(k) for k in ("hol120", "bonus", "official")) + '</fieldset>'
+            f'<fieldset><legend>{esc(t(lang, "f_options"))}</legend>' + "".join(chk(k) for k in (*(("online",) if any((j.get("detail") or {}).get("apply") for j in AUTO_JOBS) else ()), "hol120", "bonus", "official")) + '</fieldset>'
             f'<p class="note">{esc(t(lang, "job_qualification_filter_note"))}</p></details></form>')
     sort_sel = (f'<label class="jsort">{esc(t(lang, "f_sort"))}<select name="sort" form="jobsearch"><option value="">{esc(t(lang, "sort_featured"))}</option><option value="new">{esc(t(lang, "sort_new"))}</option><option value="pay">{esc(t(lang, "sort_pay"))}</option><option value="hourly">{esc(t(lang, "sort_hourly"))}</option><option value="hol">{esc(t(lang, "sort_hol"))}</option></select></label>')
     cities = "".join(f'<li><a href="/{lang}/jobs/{region_slug(r)}/">{esc(t(lang, "region_" + r))}</a></li>' for r in REGION_ORDER if all_jobs_in(r))
@@ -2785,7 +2817,7 @@ def build_jobs_citycat(lang, r, cat, items):
     body = band(crumbs_html(crumbs, lang) + f'<h1>{esc(h1)}</h1><p class="lead">{esc(t(lang, "jobs_count", n=len(items)))}</p>'
                 f'<p class="note noref">{esc(t(lang, "job_no_referral"))}</p>{hw_operator_note(lang)}')
     body += "\n" + band(f'<div class="newslist">{cards}</div>{more}', cls="tint")
-    cat_guides = [s for s in (INDUSTRY_GUIDE.get(cat), "changing-jobs", "rights-at-work") if s]
+    cat_guides = [s for s in (INDUSTRY_GUIDE.get(cat), "applying-for-a-job", "changing-jobs", "rights-at-work") if s]
     cat_tiles = guide_tiles(lang, cat_guides)
     if cat_tiles:
         body += "\n" + band(f'<div class="shead"><h2 class="sh">{esc(t(lang, "citycat_guide_h"))}</h2></div><div class="ggrid">{cat_tiles}</div>')
@@ -2908,9 +2940,9 @@ def build_employers_list(lang):
 
 # Practical columns for the company's own staff, by the kind of work (ends of the file names in content/business-column)
 COLUMNS_BY_CAT = {
-    "logistics": ("tokutei-ginou-logistics-warehouse", "job-posting-for-foreign-workers"),
-    "manufacturing": ("ikusei-shuro-company-preparation", "easy-japanese-safety-instructions", "tokutei-ginou-overtime"),
-    "care": ("ikusei-shuro-company-preparation", "easy-japanese-safety-instructions", "first-month-retention-multilingual-rules"),
+    "logistics": ("hello-work-posting-foreign-applicants", "tokutei-ginou-logistics-warehouse", "job-posting-for-foreign-workers"),
+    "manufacturing": ("hello-work-posting-foreign-applicants", "ikusei-shuro-company-preparation", "easy-japanese-safety-instructions", "tokutei-ginou-overtime"),
+    "care": ("hello-work-posting-foreign-applicants", "ikusei-shuro-company-preparation", "easy-japanese-safety-instructions", "first-month-retention-multilingual-rules"),
     "food": ("hiring-international-students-part-time", "easy-japanese-safety-instructions"),
     "retail": ("hiring-international-students-part-time", "multilingual-menu-pop-google-maps"),
     "hotel": ("hiring-international-students-part-time", "first-month-retention-multilingual-rules"),

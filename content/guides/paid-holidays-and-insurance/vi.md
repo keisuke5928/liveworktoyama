@@ -24,6 +24,9 @@ Bạn đang có bao nhiêu ngày? [Tính ngày nghỉ phép có lương](/vi/pai
 1. Nếu bị thương khi làm việc hoặc trên đường đi làm, hãy báo cho công ty ngay.
 2. Bảo hiểm tai nạn lao động (rosai) chi trả tiền điều trị và một phần lương. Không dùng thẻ bảo hiểm y tế thông thường cho tai nạn lao động.
 3. Công ty không được sa thải bạn vì bạn bị thương khi làm việc và đang nghỉ để điều trị.
+4. Tiền khi phải nghỉ làm: từ ngày nghỉ thứ 4, bạn nhận 80% lương trung bình mỗi ngày. Với tai nạn khi làm việc, công ty trả ít nhất 60% cho ngày 1 đến ngày 3.
+5. Công ty không giúp: bạn có thể tự yêu cầu tại Văn phòng Giám sát Tiêu chuẩn Lao động: Toyama 076-432-9143, Takaoka 0766-89-1332, Uozu 0765-22-0579, Tonami 0763-32-3323.
+6. Từng bước và cách nói ở bệnh viện: [Bị thương khi làm việc hoặc trên đường đi làm?](/vi/news/2026-11-29-hurt-at-work-rosai/)
 
 ## Nếu bị mất việc thì sao?
 1. Nếu đã tham gia bảo hiểm việc làm, bạn có thể nhận trợ cấp thất nghiệp. Hãy hỏi ở Hello Work.
@@ -37,3 +40,4 @@ Bạn đang có bao nhiêu ngày? [Tính ngày nghỉ phép có lương](/vi/pai
 +++ links
 - [Sổ tay sinh hoạt và làm việc, Chương 3, 6 và 7 (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Thẻ bảo hiểm My Number và giấy xác nhận tư cách (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)](https://www.mhlw.go.jp/stf/newpage_08277.html)
+- [Sách hướng dẫn bảo hiểm tai nạn lao động bằng tiếng Việt, phần 1 (Bộ Y tế, Lao động và Phúc lợi, PDF)](https://www.mhlw.go.jp/content/11200000/001410312.pdf)

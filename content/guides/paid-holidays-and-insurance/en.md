@@ -24,6 +24,9 @@ How many days do you have now? [Paid leave calculator](/en/paid-leave/) (free).
 1. If you are injured at work or on your way to work, tell your company right away.
 2. Work injury insurance (rosai) covers treatment and part of your pay. Do not use your normal health insurance card for a work injury.
 3. Your company cannot fire you because you were injured at work and are taking time off to recover.
+4. Pay while you cannot work: 80% of your average daily pay from the 4th day off. For days 1 to 3 of a work accident, your company pays at least 60%.
+5. Your company will not help? You can claim by yourself at the Labour Standards Inspection Office: Toyama 076-432-9143, Takaoka 0766-89-1332, Uozu 0765-22-0579, Tonami 0763-32-3323.
+6. Step by step, and what to say at the hospital: [Hurt at work or on the way to work?](/en/news/2026-11-29-hurt-at-work-rosai/)
 
 ## What if I lose my job?
 1. If you had employment insurance, you may get unemployment benefits. Ask at Hello Work.
@@ -37,3 +40,4 @@ How many days do you have now? [Paid leave calculator](/en/paid-leave/) (free).
 +++ links
 - [Guidebook on Living and Working, Chapters 3, 6 and 7 (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [My Number health insurance card and eligibility certificate (Ministry of Health, Labour and Welfare, Japanese)](https://www.mhlw.go.jp/stf/newpage_08277.html)
+- [Workers' accident insurance guidebook in English, Part 1 (Ministry of Health, Labour and Welfare, PDF)](https://www.mhlw.go.jp/content/11200000/001410288.pdf)

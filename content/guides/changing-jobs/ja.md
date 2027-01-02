@@ -43,6 +43,7 @@ description: 日本で仕事を変えられるかは在留資格によって違�
 1. 「外国籍の方歓迎」と書かれていても、あなたの在留資格でその仕事ができるとは限りません。
 2. 在留資格でその仕事ができるか、会社と入管に確認してください。
 3. このサイトは求人情報を紹介するだけです。職業紹介や応募の取り次ぎはしていません。
+4. 応募のしかた・紹介状・履歴書：[ハローワークの求人に応募するには](/ja/guides/applying-for-a-job/)
 +++ links
 - [在留資格「特定技能」（出入国在留管理庁）](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
 - [特定技能制度に関するQ&A（出入国在留管理庁）](https://www.moj.go.jp/isa/policies/ssw/faq.html)
