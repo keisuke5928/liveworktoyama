@@ -188,7 +188,7 @@
    "id": "same-pay-six-cities",
    "date": "2027-01-01",
    "ig": "https://www.instagram.com/reel/Dhpsmd2CQv7/",
-   "link": "guides/pay-in-toyama",
+   "link": "take-home-pay",
    "q": {
     "en": "Same pay of ¥250,000: in which city is the most left?",
     "easy": "おなじ きゅうりょう 25まんえん。どの まちが いちばん のこる？",
@@ -202,7 +202,8 @@
     "ja": "一人暮らしの例で、1か月に残るのは札幌 約68,000円、福岡66,000円、名古屋64,000円、大阪55,000円、富山（車あり）52,000円、東京27,000円です。富山で車がなければ約73,000円。車検・冬タイヤなどは入っていません。",
     "vi": "Ví dụ cho một người: mỗi tháng còn khoảng 68.000 yên ở Sapporo, 66.000 ở Fukuoka, 64.000 ở Nagoya, 55.000 ở Osaka, 52.000 ở Toyama (có ô tô) và 27.000 ở Tokyo. Ở Toyama không có ô tô: khoảng 73.000 yên. Chưa tính đăng kiểm xe và lốp mùa đông.",
     "id": "Contoh untuk satu orang: sisa per bulan sekitar 68.000 yen di Sapporo, 66.000 di Fukuoka, 64.000 di Nagoya, 55.000 di Osaka, 52.000 di Toyama (dengan mobil), dan 27.000 di Tokyo. Di Toyama tanpa mobil: sekitar 73.000 yen. Inspeksi mobil dan ban musim dingin belum dihitung."
-   }
+   },
+   "hash": "city"
   },
   {
    "id": "towns-that-pay-you",

@@ -1,0 +1,252 @@
+{
+ "_how": "\"Same pay, which city keeps the most?\" on /<lang>/take-home-pay/#city (tools/paycalc.py city_block, static/assets/paycalc.js). Yen a month, written as sums. Same numbers as content/reels/same-pay-six-cities.json. Once a year (November prices): rent 3001 per 3.3 m2, train pass 7699 (3 or 6 months), parking 7342, fuel 7301, kei car 7101, insurance 7510 and 7378. expect = left at 250,000 yen; the build stops when it differs, so change it on purpose.",
+ "checked": "2027-01-01",
+ "pay": 250000,
+ "expect": {
+  "sapporo": 68229,
+  "tokyo": 26731,
+  "nagoya": 64314,
+  "osaka": 55431,
+  "fukuoka": 66107,
+  "toyama-car": 51802
+ },
+ "cities": [
+  {
+   "id": "sapporo",
+   "pref": "hokkaido",
+   "rent": "4229*25/3.3",
+   "go": "34710/3",
+   "life": "(45402+11041+7553+5651+7639+5762)*1.027",
+   "name": {
+    "en": "Sapporo",
+    "easy": "さっぽろ",
+    "ja": "札幌",
+    "vi": "Sapporo",
+    "id": "Sapporo"
+   }
+  },
+  {
+   "id": "tokyo",
+   "pref": "tokyo",
+   "rent": "10098*25/3.3",
+   "go": "54268/6",
+   "life": "(45402+11041+7553+5651+7639+5762)*1.027",
+   "name": {
+    "en": "Tokyo",
+    "easy": "とうきょう",
+    "ja": "東京",
+    "vi": "Tokyo",
+    "id": "Tokyo"
+   }
+  },
+  {
+   "id": "nagoya",
+   "pref": "aichi",
+   "rent": "5203*25/3.3",
+   "go": "70580/6",
+   "life": "(45402+11041+7553+5651+7639+5762)*0.987",
+   "name": {
+    "en": "Nagoya",
+    "easy": "なごや",
+    "ja": "名古屋",
+    "vi": "Nagoya",
+    "id": "Nagoya"
+   }
+  },
+  {
+   "id": "osaka",
+   "pref": "osaka",
+   "rent": "6377*25/3.3",
+   "go": "63130/6",
+   "life": "(45402+11041+7553+5651+7639+5762)*1",
+   "name": {
+    "en": "Osaka",
+    "easy": "おおさか",
+    "ja": "大阪",
+    "vi": "Osaka",
+    "id": "Osaka"
+   }
+  },
+  {
+   "id": "fukuoka",
+   "pref": "fukuoka",
+   "rent": "4994*25/3.3",
+   "go": "63990/6",
+   "life": "(45402+11041+7553+5651+7639+5762)*0.995",
+   "name": {
+    "en": "Fukuoka",
+    "easy": "ふくおか",
+    "ja": "福岡",
+    "vi": "Fukuoka",
+    "id": "Fukuoka"
+   }
+  },
+  {
+   "id": "toyama-car",
+   "pref": "toyama",
+   "rent": "3888*25/3.3",
+   "go": "5833+1841167/120+88879/12+18660/24+6600/24+10800/12+11*2*20/20*169",
+   "life": "(45402+11041+7553+5651+7639+5762)*0.992",
+   "name": {
+    "en": "Toyama, by car",
+    "easy": "とやま（くるま）",
+    "ja": "富山（車で通勤）",
+    "vi": "Toyama (ô tô)",
+    "id": "Toyama (mobil)"
+   }
+  },
+  {
+   "id": "toyama-train",
+   "pref": "toyama",
+   "rent": "3888*25/3.3",
+   "go": "77690/6",
+   "life": "(45402+11041+7553+5651+7639+5762)*0.992",
+   "name": {
+    "en": "Toyama, by train",
+    "easy": "とやま（でんしゃ）",
+    "ja": "富山（電車で通勤）",
+    "vi": "Toyama (tàu điện)",
+    "id": "Toyama (kereta)"
+   }
+  }
+ ],
+ "text": {
+  "en": {
+   "h": "Same pay: in which city is the most money left?",
+   "lead": "With {pay} a month before deductions, about this much is left after tax, insurance, rent, going to work and basics. Change the pay above and this table changes too.",
+   "cols": [
+    "City",
+    "Rent",
+    "To work",
+    "Left"
+   ],
+   "notes": [
+    "An example for one person: living alone, under 40, paying resident tax, in a 25 m² room at the average rent. New rooms cost more.",
+    "Basics are about ¥82,000 to ¥85,000 a month: food, electricity, gas and water, phone, clothes, health and things for the home.",
+    "By car: a new small car used for 10 years, insurance, tax, parking and fuel. Inspection, repairs and winter tires are not included.",
+    "Not included: fun, trips, money for family, and the extra cost of winter heating.",
+    "Pay is not the same in every city. Many companies pay for your way to work, so ask before you start."
+   ],
+   "q": "With ¥250,000 a month, in which Japanese city do you keep the most?",
+   "a": "In our example for one person, about {toyama-train} is left each month in Toyama if you go to work by train. It is {sapporo} in Sapporo, {fukuoka} in Fukuoka, {nagoya} in Nagoya, {osaka} in Osaka, {toyama-car} in Toyama with a car, and {tokyo} in Tokyo."
+  },
+  "ja": {
+   "h": "同じ給料なら、どの町がいちばん残る？",
+   "lead": "引かれる前の月給が{pay}のとき、税金・保険・家賃・通勤・生活費を払ったあとに残る金額の目安です。上の給料を変えると、この表も変わります。",
+   "cols": [
+    "町",
+    "家賃",
+    "通勤",
+    "残る"
+   ],
+   "notes": [
+    "40歳未満の一人暮らしで、住民税を払い、25㎡の部屋に平均の家賃で住む例です。新しい部屋はもっと高くなります。",
+    "生活費は月に約82,000〜85,000円です。食費、電気・ガス・水道、スマホ、服、医療、日用品を入れています。",
+    "車は、新しい軽自動車を10年使い、保険・税金・駐車場・ガソリンを払う例です。車検・修理・冬タイヤは入っていません。",
+    "遊び、旅行、家族への送金、冬の暖房で増える分は入っていません。",
+    "給料は町によって違います。通勤のお金を出す会社も多いので、働く前に聞いてください。"
+   ],
+   "q": "月給25万円なら、日本のどの町がいちばん残る？",
+   "a": "一人暮らしの例では、電車で通勤する富山が月に約{toyama-train}残ります。札幌は{sapporo}、福岡は{fukuoka}、名古屋は{nagoya}、大阪は{osaka}、車で通勤する富山は{toyama-car}、東京は{tokyo}です。"
+  },
+  "easy": {
+   "h": "おなじ きゅうりょう。どの まちが いちばん のこる？",
+   "lead": "1かげつの きゅうりょうが {pay}の ときです。ぜいきん、ほけん、やちん、しごとに いく おかね、せいかつの おかねを はらったあとに、だいたい これだけ のこります。うえの きゅうりょうを かえると、この ひょうも かわります。",
+   "cols": [
+    "まち",
+    "やちん",
+    "しごとに いく",
+    "のこる"
+   ],
+   "notes": [
+    "ひとりで すむ 40さいより わかい ひとの れいです。じゅうみんぜいを はらいます。へやは 25㎡です。あたらしい へやは もっと たかいです。",
+    "せいかつの おかねは 1かげつに だいたい 82,000えんから 85,000えんです。たべもの、でんき、ガス、みず、スマホ、ふく、びょういんなどです。",
+    "くるまは、あたらしい ちいさい くるまを 10ねん つかう れいです。しゃけん、しゅうり、ふゆの タイヤは はいって いません。",
+    "あそび、りょこう、かぞくに おくる おかね、ふゆの だんぼうは はいって いません。",
+    "きゅうりょうは まちで ちがいます。しごとに いく おかねを だす かいしゃも おおいです。さきに きいて ください。"
+   ],
+   "q": "1かげつ 25まんえん。どの まちが いちばん のこる？",
+   "a": "ひとりで すむ れいです。でんしゃで しごとに いく とやまは、1かげつに だいたい {toyama-train} のこります。さっぽろは {sapporo}、ふくおかは {fukuoka}、なごやは {nagoya}、おおさかは {osaka}、くるまで いく とやまは {toyama-car}、とうきょうは {tokyo}です。"
+  },
+  "vi": {
+   "h": "Cùng mức lương, ở thành phố nào còn lại nhiều tiền nhất?",
+   "lead": "Với lương {pay} một tháng trước khi trừ, đây là số tiền còn lại ước tính sau thuế, bảo hiểm, tiền nhà, tiền đi làm và sinh hoạt. Đổi mức lương ở trên thì bảng này cũng thay đổi.",
+   "cols": [
+    "Thành phố",
+    "Tiền nhà",
+    "Đi làm",
+    "Còn lại"
+   ],
+   "notes": [
+    "Ví dụ cho một người sống một mình, dưới 40 tuổi, có đóng thuế cư trú, ở phòng 25 m² với giá thuê trung bình. Phòng mới đắt hơn.",
+    "Tiền sinh hoạt khoảng 82.000 đến 85.000 yên một tháng: ăn uống, điện, ga, nước, điện thoại, quần áo, y tế và đồ dùng trong nhà.",
+    "Đi ô tô: mua xe nhỏ (kei) mới và dùng 10 năm, gồm bảo hiểm, thuế, chỗ đậu xe và xăng. Chưa tính đăng kiểm, sửa chữa và lốp mùa đông.",
+    "Chưa tính: giải trí, du lịch, tiền gửi về gia đình và tiền sưởi tăng thêm vào mùa đông.",
+    "Lương ở mỗi thành phố khác nhau. Nhiều công ty trả tiền đi lại, hãy hỏi trước khi vào làm."
+   ],
+   "q": "Lương 250.000 yên một tháng, ở thành phố nào của Nhật còn lại nhiều nhất?",
+   "a": "Trong ví dụ cho một người, mỗi tháng còn khoảng {toyama-train} ở Toyama nếu đi làm bằng tàu điện. Ở Sapporo còn {sapporo}, Fukuoka {fukuoka}, Nagoya {nagoya}, Osaka {osaka}, Toyama đi ô tô {toyama-car} và Tokyo {tokyo}."
+  },
+  "id": {
+   "h": "Gaji sama, di kota mana sisa uang paling banyak?",
+   "lead": "Dengan gaji {pay} per bulan sebelum potongan, inilah perkiraan sisa uang setelah pajak, asuransi, sewa, biaya ke tempat kerja, dan kebutuhan pokok. Ubah gaji di atas, tabel ini ikut berubah.",
+   "cols": [
+    "Kota",
+    "Sewa",
+    "Ke kerja",
+    "Sisa"
+   ],
+   "notes": [
+    "Contoh untuk satu orang yang tinggal sendiri, di bawah 40 tahun, membayar pajak penduduk, di kamar 25 m² dengan sewa rata-rata. Kamar baru lebih mahal.",
+    "Kebutuhan pokok sekitar 82.000 sampai 85.000 yen per bulan: makanan, listrik, gas, air, telepon, pakaian, kesehatan, dan barang rumah tangga.",
+    "Dengan mobil: mobil kecil (kei) baru yang dipakai 10 tahun, asuransi, pajak, parkir, dan bensin. Inspeksi, perbaikan, dan ban musim dingin belum termasuk.",
+    "Belum termasuk: hiburan, perjalanan, uang untuk keluarga, dan tambahan biaya pemanas di musim dingin.",
+    "Gaji berbeda di setiap kota. Banyak perusahaan membayar ongkos ke tempat kerja, jadi tanyakan sebelum mulai."
+   ],
+   "q": "Dengan gaji 250.000 yen per bulan, di kota mana di Jepang sisa uang paling banyak?",
+   "a": "Dalam contoh kami untuk satu orang, sisa per bulan sekitar {toyama-train} di Toyama jika naik kereta ke tempat kerja. Di Sapporo {sapporo}, Fukuoka {fukuoka}, Nagoya {nagoya}, Osaka {osaka}, Toyama dengan mobil {toyama-car}, dan Tokyo {tokyo}."
+  }
+ },
+ "sources": [
+  [
+   {
+    "en": "Prices by city: rent, train passes, parking, fuel (Retail Price Survey, November 2026, Japanese)",
+    "ja": "市ごとの家賃・定期代・駐車場・ガソリン（小売物価統計調査、2026年11月）",
+    "easy": "まちごとの ねだん（とうけいきょく）",
+    "vi": "Giá theo thành phố: tiền nhà, vé tháng, chỗ đậu xe, xăng (Cục Thống kê, 11/2026, tiếng Nhật)",
+    "id": "Harga per kota: sewa, tiket langganan, parkir, bensin (Biro Statistik, November 2026, bahasa Jepang)"
+   },
+   "https://www.e-stat.go.jp/dbview?sid=0003421913"
+  ],
+  [
+   {
+    "en": "Price of a new small car and car insurance (Retail Price Survey, November 2026, Japanese)",
+    "ja": "軽自動車と自動車保険の値段（小売物価統計調査、2026年11月）",
+    "easy": "くるまと ほけんの ねだん（とうけいきょく）",
+    "vi": "Giá ô tô nhỏ mới và bảo hiểm ô tô (Cục Thống kê, 11/2026, tiếng Nhật)",
+    "id": "Harga mobil kecil baru dan asuransi mobil (Biro Statistik, November 2026, bahasa Jepang)"
+   },
+   "https://www.e-stat.go.jp/dbview?sid=0003449369"
+  ],
+  [
+   {
+    "en": "Living costs of working people who live alone, 2024 (National Family Survey, Excel, Japanese)",
+    "ja": "働く一人暮らしの生活費 2024年（全国家計構造調査、Excel）",
+    "easy": "ひとりぐらしの せいかつの おかね（とうけいきょく、Excel）",
+    "vi": "Chi phí sinh hoạt của người đi làm sống một mình, 2024 (Cục Thống kê, Excel, tiếng Nhật)",
+    "id": "Biaya hidup pekerja yang tinggal sendiri, 2024 (Biro Statistik, Excel, bahasa Jepang)"
+   },
+   "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379212&fileKind=0"
+  ],
+  [
+   {
+    "en": "Price level by city, 2025 (Statistics Bureau, Excel, Japanese)",
+    "ja": "市ごとの物価の差 2025年（消費者物価地域差指数、Excel）",
+    "easy": "まちごとの ねだんの ちがい（とうけいきょく、Excel）",
+    "vi": "Mức giá theo thành phố, 2025 (Cục Thống kê, Excel, tiếng Nhật)",
+    "id": "Tingkat harga per kota, 2025 (Biro Statistik, Excel, bahasa Jepang)"
+   },
+   "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040506879&fileKind=0"
+  ]
+ ]
+}
