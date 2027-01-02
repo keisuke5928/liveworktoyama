@@ -1,60 +1,59 @@
 title: Keluar dari rumah di Toyama: apa yang dilakukan di kantor kota, listrik, gas, air, dan pos?
 description: Langkah saat meninggalkan kamar di Toyama: beri tahu pemilik, ajukan pindah keluar, hentikan air listrik gas, teruskan surat, asuransi kesehatan nasional, dan kartu My Number.
 ---
-Saat meninggalkan kamar di Toyama, kantor kota, perusahaan utilitas, dan kantor pos masing-masing perlu diberi tahu. Jangka waktu pemberitahuan ke pemilik ada di kontrak. Halaman ini tidak menggantikan [Prosedur pindah](/id/guides/moving-procedures/) saat masuk, atau [Pulang ke negara asal](/id/guides/leaving-japan/) jika pulang untuk selamanya. Menyalakan listrik, gas, dan air di kamar baru: [Menyalakan listrik, gas, dan air](/id/guides/starting-utilities/).
+Saat keluar dari kamar, ada beberapa tempat yang harus diberi tahu, dan batas waktunya berbeda-beda. Beri tahu pemilik dulu, lalu kantor kota, air, listrik, gas, dan kantor pos. Saat masuk kamar baru: [prosedur pindah](/id/guides/moving-procedures/) dan [menyalakan listrik, gas, air](/id/guides/starting-utilities/).
 
 ## Untuk siapa, dan langkah pertama?
-1. Untuk siapa: orang yang meninggalkan kamar sewa di Toyama, pindah ke kota lain, atau meninggalkan Jepang. Langkah pertama: baca kontrak sewa untuk tanggal pemberitahuan keluar, lalu pesan penghentian utilitas.
-2. Di Kota Toyama, Anda bisa mengajukan pemberitahuan pindah keluar mulai 1 bulan sebelum hari Anda akan tinggal di alamat baru.
-3. Jika pulang untuk selamanya, baca juga [Pulang ke negara asal](/id/guides/leaving-japan/) dan [Pembayaran sekaligus pensiun](/id/guides/pension-lump-sum/).
+1. Untuk siapa: orang yang keluar dari kamar sewa di Toyama ke kota lain atau negara lain. Langkah pertama: baca kontrak dan cari berapa bulan sebelumnya Anda harus memberi tahu pemilik.
 
-## Apa yang harus dikatakan kepada pemilik?
-1. Beri tahu pemilik atau agen secara tertulis sebelum pindah. Kontrak menyebutkan berapa bulan sebelumnya. Lihat [Menyewa apartemen](/id/guides/renting-an-apartment/).
-2. Jangan tinggalkan apa pun di kamar, termasuk sampah. Kembalikan semua kunci. Barang besar: lihat [cara membuangnya](/id/guides/garbage-sorting/).
-3. Jika kamar kotor atau rusak, biayanya bisa dipotong dari uang jaminan. Keausan normal tidak perlu dibayar. [Yang harus dan tidak harus dibayar](/id/guides/renting-an-apartment/)
+## Apa yang dilakukan, dan kapan?
+1. Sampai tanggal yang tertulis di kontrak: beri tahu pemilik atau agen secara tertulis.
+2. Mulai 1 bulan sebelumnya: ajukan pemberitahuan pindah keluar di kantor kota.
+3. Sekitar 2 minggu sebelumnya, supaya aman: pesan tanggal berhenti listrik dan gas, ajukan penerusan surat di kantor pos.
+4. Paling lambat 3 hari kerja sebelumnya: beri tahu Biro Air.
+5. Pada harinya: kosongkan kamar, buang sampah, kembalikan semua kunci.
+6. Dalam 14 hari setelah pindah di dalam Jepang: ajukan pemberitahuan pindah masuk di kota baru.
+
+## Apa yang diselesaikan dengan pemilik?
+1. Kamar: jangan tinggalkan apa pun. Barang besar perlu dipesan: [cara membuangnya](/id/guides/garbage-sorting/).
+2. Uang jaminan: bisa dipotong untuk kotoran atau kerusakan yang Anda buat. Keausan normal tidak dibayar. [Yang harus dan tidak harus dibayar](/id/guides/renting-an-apartment/)
 
 ## Bagaimana mengajukan pemberitahuan pindah keluar di Kota Toyama?
-1. Ajukan pemberitahuan pindah keluar (tenshutsu todoke) saat meninggalkan Kota Toyama ke kota lain atau ke luar negeri.
-2. Bisa diajukan mulai 1 bulan sebelum hari pindah yang direncanakan. Yang mengajukan bisa Anda, kepala rumah tangga, atau anggota rumah tangga. Kuasa perlu surat kuasa.
-3. Bawa identitas berfoto. Warga asing bisa memakai kartu tinggal. Jika punya, bawa juga dokumen asuransi kesehatan nasional, kartu My Number, dan kartu lain yang tercantum di halaman kota.
-4. Loket: Bagian Penduduk Balai Kota, pusat layanan administrasi, dan sebagian besar pusat distrik. Hari kerja 8:30–17:15, kecuali Tahun Baru. Kota Toyama menyatakan Toyama Civic Center (CiC) tidak menerima pemberitahuan pindah keluar dari warga asing.
-5. Bisa juga dikirim pos, atau diajukan daring lewat My Number Portal jika kartu My Number masih berlaku.
-6. Bagian Penduduk: 076-443-2048. Loket: 076-443-2050.
-7. Jika pindah ke kota lain di Jepang, ajukan pemberitahuan pindah masuk di kota baru dalam 14 hari setelah mulai tinggal di sana.
+1. Siapa yang perlu: semua orang yang pindah dari Kota Toyama ke kota lain atau negara lain (tenshutsu todoke, 転出届).
+2. Tempat: Bagian Penduduk Balai Kota, pusat layanan administrasi, dan sebagian besar pusat distrik, hari kerja 8.30–17.15. Toyama Civic Center (CiC) tidak menerimanya dari warga asing.
+3. Bawa: kartu izin tinggal. Jika punya, bawa juga kartu My Number dan dokumen Asuransi Kesehatan Nasional.
+4. Tanpa datang: lewat pos, atau di My Number Portal dengan kartu My Number yang masih berlaku.
+5. Diwakili orang lain: anggota rumah tangga yang sama boleh mengajukan. Orang lain perlu surat kuasa.
+6. Pertanyaan: Bagian Penduduk, 076-443-2048.
 
-## Bagaimana dengan asuransi kesehatan nasional?
-1. Jika Anda ikut asuransi kesehatan nasional Kota Toyama dan pindah keluar kota, lakukan prosedur keluar di Bagian Asuransi dan Pensiun setelah pemberitahuan pindah keluar. Bawa dokumen asuransi yang tidak dipakai lagi agar kota bisa mengambilnya.
-2. Jika sudah mengajukan pemberitahuan pindah keluar di My Number Portal, Kota Toyama menyatakan tidak perlu prosedur loket terpisah untuk asuransi kesehatan nasional.
-3. Bagian Asuransi dan Pensiun: 076-443-2065.
-4. Jika berhenti kerja tetapi tetap di Toyama, lihat [Berhenti kerja, apa yang dilakukan?](/id/guides/leaving-a-job/). Cara ikut dan membayar: [Asuransi Kesehatan Nasional](/id/guides/national-health-insurance/).
-
-## Bagaimana dengan kartu My Number?
-1. Jika pindah ke kota lain di Jepang, bawa kartu ke kantor kota baru. Kota Toyama menyatakan jika pemberitahuan pindah masuk tidak diajukan dalam jumlah hari yang ditetapkan, kartu bisa kedaluwarsa.
-2. Kota Toyama menyatakan warga asing tidak bisa memakai prosedur yang memungkinkan warga Jepang tetap memakai kartu My Number setelah pindah ke luar negeri. Tanyakan ke Bagian Penduduk apa yang harus dilakukan dengan kartu saat mengajukan pemberitahuan pindah ke luar negeri. Loket My Number: 076-443-2269.
+## Bagaimana dengan asuransi kesehatan dan kartu My Number?
+1. Asuransi Kesehatan Nasional: setelah pemberitahuan pindah keluar, bawa dokumen asuransi ke Bagian Asuransi dan Pensiun. Jika mengajukan lewat My Number Portal, tidak perlu datang. Telepon: 076-443-2065.
+2. Kartu My Number, pindah di dalam Jepang: bawa ke kantor kota baru bersama pemberitahuan pindah masuk. Jika terlambat, kartu bisa tidak berlaku.
+3. Kartu My Number, meninggalkan Jepang: warga asing tidak bisa terus memakainya di luar negeri. Tanyakan apa yang harus dilakukan dengan kartu saat mengajukan. Telepon: 076-443-2269.
+4. Pulang untuk selamanya: baca juga [Pulang ke negara asal](/id/guides/leaving-japan/) dan [pembayaran sekaligus pensiun](/id/guides/pension-lump-sum/).
 
 ## Bagaimana menghentikan air di Kota Toyama?
-1. Beri tahu Biro Air paling lambat 3 hari kerja sebelum hari Anda ingin air dihentikan. Jika tidak, tagihan bisa berlanjut setelah Anda pergi.
-2. Telepon: 076-432-8588, hari kerja 8:30–17:15. Bisa juga lewat LINE resmi Kota Toyama, formulir daring Prefektur Toyama, atau faks 076-432-8617.
-3. Siapkan nomor pelanggan dari tagihan air. Beri tahu tanggal berhenti, cara membayar tagihan terakhir, serta alamat dan telepon baru.
-4. Jika air sudah termasuk sewa, Anda tidak perlu menghubungi Biro Air. Cek dulu dengan pemilik.
-5. Untuk wilayah seperti Osawano, Oyama, Yatsuo, Fuchu, Yamada, dan Hosoiri, hubungi Pusat Layanan Air dan Saluran: 076-467-5816.
+1. Batas waktu: paling lambat 3 hari kerja sebelumnya. Jika lupa, tagihan bisa berlanjut setelah Anda pergi.
+2. Telepon: 076-432-8588, hari kerja 8.30–17.15. Bisa juga lewat LINE Kota Toyama atau formulir daring prefektur.
+3. Osawano, Oyama, Yatsuo, Fuchu, Yamada, Hosoiri: 076-467-5816.
+4. Siapkan: nomor pelanggan di tagihan air, tanggal berhenti, cara membayar tagihan terakhir, alamat dan telepon baru.
+5. Air termasuk sewa: tanyakan ke pemilik. Anda tidak perlu menghubungi Biro Air.
 
 ## Bagaimana menghentikan listrik dan gas?
-1. Kota Toyama menyatakan Anda harus mengajukan sebelum pindah jika ingin menghentikan atau memulai listrik. Halaman kota menautkan ke Hokuriku Electric Power. Anda juga bisa membeli listrik dari perusahaan lain. Cek nama di tagihan.
-2. Hokuriku Electric Power: ajukan daring, atau telepon 0120-776-453, Senin–Jumat 9:00–17:00, kecuali hari libur dan Tahun Baru. Siapkan nomor pelanggan. Perusahaan menyatakan telepon sibuk pada musim pindah Februari–April.
-3. Untuk gas, beri tahu perusahaan gas nomor pelanggan dan hari pindah. Halaman pindah Kota Toyama mencantumkan Nihonkai Gas untuk gas kota, dan kantor konsultasi gas LP Prefektur Toyama untuk gas LP.
-4. Permintaan berhenti gas lewat web Nihonkai Gas bisa memilih tanggal mulai 4 hari kemudian. Minggu dan hari libur tidak ada pekerjaan penghentian. Telepon: 0570-024-077 atau 076-442-0770, Senin–Sabtu 9:00–17:00, kecuali hari tutup di halaman mereka. Menghentikan gas biasanya tidak perlu Anda di rumah. Memulai gas perlu Anda hadir.
+1. Lihat tagihan: hubungi perusahaan yang namanya tertulis di sana.
+2. Hokuriku Electric Power: daring, atau 0120-776-453, Senin–Jumat 9.00–17.00. Telepon sibuk dari Februari sampai April.
+3. Nihonkai Gas (gas kota): daring untuk tanggal mulai 4 hari kemudian, atau 076-442-0770, Senin–Sabtu 9.00–17.00. Tidak ada penghentian pada hari Minggu dan libur. Biasanya Anda tidak perlu di rumah.
+4. Gas LP: telepon perusahaan di tagihan, sebutkan nomor pelanggan dan hari pindah.
 
 ## Apakah Japan Post bisa meneruskan surat?
-1. Jika pindah di dalam Jepang, Japan Post bisa meneruskan surat dari alamat lama ke alamat baru selama 1 tahun, gratis. Ajukan pemberitahuan pindah di kantor pos, lewat pos, atau dengan e-Tenkyo. Bawa identitas seperti kartu tinggal. Pendaftaran memakan 3–7 hari kerja, jadi ajukan lebih awal.
-2. Japan Post tidak meneruskan surat domestik ke alamat luar negeri. Jika Anda meninggalkan Jepang dan tidak ingin pengiriman di Jepang, Anda bisa mengajukan pemberitahuan dengan kotak alamat baru dikosongkan. Hanya orang yang pindah yang bisa mengajukan. e-Tenkyo tidak bisa dipakai untuk ini.
-3. Pemberitahuan pindah keluar di kantor kota tidak memberitahu Japan Post. Lakukan keduanya.
+1. Di dalam Jepang: bisa, gratis selama 1 tahun. Ajukan di kantor pos, lewat pos, atau di e-Tenkyo. Butuh 3–7 hari kerja.
+2. Ke negara lain: tidak bisa. Untuk menghentikan pengiriman, ajukan pemberitahuan dengan alamat baru dikosongkan. Hanya Anda sendiri yang bisa mengajukan, dan tidak lewat e-Tenkyo.
+3. Kantor kota tidak memberi tahu kantor pos. Anda perlu mengajukan keduanya.
 
-## Di mana bisa bertanya di Toyama?
-1. Pemberitahuan pindah keluar: Bagian Penduduk Kota Toyama, 076-443-2048.
-2. Air: 076-432-8588.
-3. Bantuan bahasa: Pusat Konsultasi Satu Pintu, 076-441-6330, hari kerja 9:00–17:00.
-4. Kota lain di Toyama punya loket sendiri. Tanyakan ke kantor kota itu.
+## Di mana bertanya dalam bahasa saya?
+1. Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330, hari kerja 9.00–17.00.
+2. Kota lain di Toyama: loket dan nomor teleponnya berbeda. Tanyakan ke kantor kota itu.
+
 Langkah saat visa diperpanjang, ganti alamat, cetak surat di minimarket, dan kartu hilang: [Kartu My Number](/id/guides/my-number-card/).
 +++ links
 - [Perubahan alamat (Kota Toyama, bahasa Jepang)](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
