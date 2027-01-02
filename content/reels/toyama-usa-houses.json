@@ -1,0 +1,256 @@
+{
+ "draft": true,
+ "id": "toyama-usa-houses",
+ "guide": "renting-an-apartment",
+ "emoji": "🏠",
+ "cover_ms": 1200,
+ "hook": [
+  "Toyama or USA:",
+  "which house?"
+ ],
+ "hook_easy": "とやまと アメリカの いえ",
+ "points": [
+  {
+   "en": "An old Toyama farmhouse: posts on stones, thick beams, tiles with snow stops, trees against the wind.",
+   "easy": "とやまの ふるい のうかの いえ。"
+  },
+  {
+   "en": "A new American house: concrete slab (73%), thin wood studs, asphalt shingles, two-car garage (64%).",
+   "easy": "アメリカの あたらしい いえ。"
+  },
+  {
+   "en": "Homes in Toyama average 139 m², No. 1 in Japan. A typical new American house is 199 m².",
+   "easy": "とやまの いえは へいきん 139㎡で にほんいち。"
+  }
+ ],
+ "cta": "Renting in Toyama",
+ "cta_lines": [
+  "Want to live here?",
+  "Read *how to rent*"
+ ],
+ "map": {
+  "world": "houses",
+  "names": [
+   "TOYAMA",
+   "USA"
+  ],
+  "narrator": "af_heart",
+  "speed": 1.1,
+  "end_voice": "Renting a home in Toyama? Read our guide in five languages.",
+  "facts": [
+   "2142*0.092903=199",
+   "100.67/132.54*100=76",
+   "641/1005*100=63.8"
+  ],
+  "credit": "Toyama: a traditional farmhouse (azumadachi). USA: a new house. Examples, not to scale · Data: Toyama Pref. 2023, U.S. Census 2025, EIA 2024, NAHB",
+  "shots": [
+   {
+    "stage": "all",
+    "hold": 0.3,
+    "lines": [
+     {
+      "voice": "Which house would you live in? Here is how they are built.",
+      "title": [
+       "Toyama or USA:",
+       "which *house?*"
+      ],
+      "easy": "とやまと アメリカの いえ"
+     }
+    ]
+   },
+   {
+    "stage": 1,
+    "hold": 0.9,
+    "lines": [
+     {
+      "voice": "An old farmhouse in Toyama starts with a stone under each post.",
+      "title": [
+       "*1* The base"
+      ],
+      "easy": "きそ"
+     },
+     {
+      "voice": "In America, seven in ten new houses start with a concrete slab."
+     }
+    ],
+    "pair": [
+     [
+      "A stone under each post",
+      "はしらの したに いし"
+     ],
+     [
+      "Concrete slab: *73%*",
+      "あたらしい いえの 73%"
+     ]
+    ]
+   },
+   {
+    "stage": 2,
+    "hold": 0.9,
+    "lines": [
+     {
+      "voice": "Next, thick posts and beams, joined together.",
+      "title": [
+       "*2* The frame"
+      ],
+      "easy": "ほねぐみ"
+     },
+     {
+      "voice": "In America, many thin studs, sixteen inches apart."
+     }
+    ],
+    "pair": [
+     [
+      "Thick posts and beams",
+      "ふとい はしらと はり"
+     ],
+     [
+      "Thin studs, *16 inches* apart",
+      "ほそい はしらを 40cmごとに"
+     ]
+    ]
+   },
+   {
+    "stage": 3,
+    "hold": 0.9,
+    "lines": [
+     {
+      "voice": "Then black tiles, with yellow stops that hold the snow.",
+      "title": [
+       "*3* The roof"
+      ],
+      "easy": "やね"
+     },
+     {
+      "voice": "In America, three homes in four have asphalt shingles."
+     }
+    ],
+    "pair": [
+     [
+      "Tiles and *snow stops*",
+      "かわらと ゆきどめ"
+     ],
+     [
+      "Asphalt shingles: *76%*",
+      "アスファルトの やね 76%"
+     ]
+    ]
+   },
+   {
+    "stage": 4,
+    "hold": 0.9,
+    "lines": [
+     {
+      "voice": "White plaster goes between the beams.",
+      "title": [
+       "*4* The walls"
+      ],
+      "easy": "かべ"
+     },
+     {
+      "voice": "In America, vinyl siding is the most common on new houses."
+     }
+    ],
+    "pair": [
+     [
+      "White plaster, open beams",
+      "しろい かべと みえる はり"
+     ],
+     [
+      "Vinyl siding: *No. 1*",
+      "ビニールの いたが いちばん"
+     ]
+    ]
+   },
+   {
+    "stage": 5,
+    "hold": 0.9,
+    "lines": [
+     {
+      "voice": "In Toyama, trees around the house block the winter wind.",
+      "title": [
+       "*5* Outside"
+      ],
+      "easy": "いえの まわり"
+     },
+     {
+      "voice": "In America, most new houses have a garage for two cars."
+     }
+    ],
+    "pair": [
+     [
+      "Trees stop the *wind*",
+      "きが かぜを ふせぎます"
+     ],
+     [
+      "Two-car garage: *64%*",
+      "くるま 2だいの ガレージ"
+     ]
+    ]
+   },
+   {
+    "stage": 6,
+    "hold": 1.1,
+    "sqm": [
+     139,
+     199
+    ],
+    "lines": [
+     {
+      "voice": "Today, homes in Toyama are the biggest in Japan: one hundred thirty-nine square meters on average.",
+      "title": [
+       "*6* The size"
+      ],
+      "easy": "ひろさ"
+     },
+     {
+      "voice": "A typical new American house: one hundred ninety-nine."
+     }
+    ],
+    "pair": [
+     [
+      "Average home, *No. 1* in Japan",
+      "へいきん。にほんで いちばん",
+      1
+     ],
+     [
+      "Typical new house",
+      "あたらしい いえ（まんなか）",
+      1
+     ]
+    ]
+   },
+   {
+    "stage": "all",
+    "hold": 0.4,
+    "lines": [
+     {
+      "voice": "So, which one would you live in?",
+      "title": [
+       "Which one would",
+       "*you* live in?"
+      ],
+      "easy": "どっちに すみたい？"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "https://www.pref.toyama.jp/sections/1015/lib/jutaku/r5_rep/report_toyama/report3.pdf",
+  "https://sankyoson.com/tour/tradition.html",
+  "https://sankyoson.com/about/",
+  "https://www.pref.toyama.jp/documents/46471/gaiyou.pdf",
+  "https://www.pref.ishikawa.lg.jp/kenju/shisaku/yuki/documents/05yuki_chapter2b.pdf",
+  "https://www.census.gov/construction/chars/highlights.html",
+  "https://www.census.gov/construction/chars/xls/parking_cust.xls",
+  "https://eyeonhousing.org/2026/10/slabs-overtake-basements-in-the-east-north-central-division",
+  "https://eyeonhousing.org/2026/07/exterior-material-trends-in-single-family-homes",
+  "https://www.eia.gov/consumption/residential/data/2024/hc/pdf/HC2.3_2024.pdf",
+  "https://www.energy.gov/eere/buildings/articles/advanced-framing-systems-and-packages-building-america-top-innovation"
+ ],
+ "caption": {
+  "ig": "Toyama or USA: which house would you live in? 🏠\n\nHere is how an old Toyama farmhouse and a new American house go up, step by step.\n\n1️⃣ Base: a stone under each post / a concrete slab (73% of new US houses)\n2️⃣ Frame: thick posts and beams / thin studs about 40 cm (16 inches) apart\n3️⃣ Roof: tiles with snow stops / asphalt shingles (76% of US homes)\n4️⃣ Walls: white plaster between the beams / vinyl siding, the most common on new US houses\n5️⃣ Outside: trees against the winter wind / a two-car garage (64% of new US houses)\n6️⃣ Size: 139 m² is the average home in Toyama, No. 1 in Japan / 199 m² is the median new US house\n\nThe Toyama house is a traditional farmhouse style called azumadachi, seen on the Tonami plain. Most people in Toyama live in newer houses or apartments. Houses differ in both places.\n\n🔎 Renting a home in Toyama? Our guide is free, in 5 languages: link in bio → liveworktoyama.com\n\nやさしい にほんご：とやまの ふるい いえと、アメリカの あたらしい いえを くらべました。とやまの いえの ひろさは、へいきん 139㎡で にほんで いちばんです。\n\nData: Toyama Prefecture (2023 housing survey), U.S. Census Bureau (2025), EIA (2024), NAHB, Tonami Sankyoson Museum. Drawn by us in 3D, not to scale. AI voice.\n\n#Toyama #Japan #LifeInJapan #JapaneseHouse #富山",
+  "fb": "Toyama or USA: which house would you live in? 🏠\n\nAn old Toyama farmhouse: a stone under each post, thick beams, tiles with snow stops, trees against the winter wind.\nA new American house: a concrete slab (73%), thin studs, asphalt shingles, a two-car garage (64%).\n\nHomes in Toyama average 139 m², No. 1 in Japan. The median new US house is 199 m².\n\nRenting in Toyama? Read this first (5 languages):\nhttps://liveworktoyama.com/en/guides/renting-an-apartment/?utm_source=facebook&utm_medium=social\n\nやさしい にほんご：とやまの いえの ひろさは、へいきん 139㎡で にほんで いちばんです。\n\nData: Toyama Pref. 2023, U.S. Census 2025, EIA 2024, NAHB. Drawn in 3D, not to scale. AI voice."
+ }
+}
