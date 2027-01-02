@@ -1896,5 +1896,31 @@
    "engaged_jp": 21,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2027-01-02-7",
+  "date": "2027-01-02",
+  "kind": "business",
+  "title": "求人ページ・企業ページに「求人票の無料チェック」の入口",
+  "why": "求人1件ごとのページに会社向けの案内がなく、企業ページは検索クリックのいちばん多い入口（74回中28回）なのに、会社が頼みやすい無料の用件がなかった",
+  "pages": [
+   "/business/",
+   "/ja/employers/"
+  ],
+  "metric": "cta",
+  "undo": "build.py の job_cta・check_link と employer_cta の path、business.html の biz_check を外す",
+  "check_from": "2027-01-18",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 1,
+   "engaged": 66,
+   "apply": 17,
+   "cta": 27,
+   "site_clicks": 5,
+   "site_impressions": 158,
+   "engaged_jp": 21,
+   "views_jp": 0
+  }
  }
 ]
