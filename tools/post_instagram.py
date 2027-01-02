@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Post news articles to Instagram (@liveworktoyama) as Reels.
 
+Only strong topics go to Instagram (owner 2027-01-02): meta.json "ig" holds the reason in a few words, for example
+"ig": "minimum wage by prefecture: big numbers, a comparison". With "ig": false the article goes to the site and Facebook only,
+and --stage makes just the Facebook picture. What counts as strong: CLAUDE.md 4章6-5-0-4.
+
 Instagram reads the video from a public URL, so posting has two steps:
 
-  python3 tools/post_instagram.py --stage [<news-id>]   # make the reel and put it in static/reels/ (every unposted article, no daily limit)
+  python3 tools/post_instagram.py --stage [<news-id>]   # make the reel and put it in static/reels/ (every unposted article)
                                                         # with its cover (<id>.jpg, the grid thumbnail) and the Facebook image (<id>-fb.jpg)
   (build, commit and merge to main, so the video is live at https://liveworktoyama.com/reels/<id>.mp4)
   python3 tools/post_instagram.py                       # publish every staged reel that is live, then remove it from static/reels/
@@ -59,16 +63,36 @@ def make(news_id):
     return mp4, txt
 
 
+def strong(news_id):
+    """The reason this article goes to Instagram, or "" (site and Facebook only)."""
+    v = json.loads((NEWS / news_id / "meta.json").read_text(encoding="utf-8")).get("ig")
+    return v.strip() if isinstance(v, str) else ""
+
+
+def stage_card(news_id):
+    """Facebook only: the photo card, no video."""
+    subprocess.run(["node", str(ROOT / "tools/make_reel.mjs"), news_id, "--card"], check=True)
+    card = REELS / f"{news_id}-fb.jpg"
+    if card.exists():
+        shutil.copy(card, STAGE / card.name)
+        print(f"staged static/reels/{card.name} (Facebook only: not a strong topic for Instagram)")
+
+
 def stage(args):
     log = load_log()
-    # No daily limit (owner 2026-11-29): stage every article that has no reel yet and is not staged already.
+    fb = json.loads((LOG.parent / "facebook.json").read_text(encoding="utf-8"))
     ids = args or [d.name for d in sorted(NEWS.iterdir(), reverse=True)
-                   if (d / "meta.json").exists() and d.name not in log and not (STAGE / f"{d.name}.mp4").exists()]
+                   if (d / "meta.json").exists() and (
+                       d.name not in log and not (STAGE / f"{d.name}.mp4").exists() if strong(d.name)
+                       else d.name not in fb and not (STAGE / f"{d.name}-fb.jpg").exists())]
     if not ids:
         print("nothing new to stage")
         return
     STAGE.mkdir(parents=True, exist_ok=True)
     for news_id in ids:
+        if not strong(news_id):
+            stage_card(news_id)
+            continue
         mp4, _ = make(news_id)
         shutil.copy(mp4, STAGE / f"{news_id}.mp4")
         for src, dst in ((f"{news_id}-cover.jpg", f"{news_id}.jpg"), (f"{news_id}-fb.jpg", f"{news_id}-fb.jpg")):
