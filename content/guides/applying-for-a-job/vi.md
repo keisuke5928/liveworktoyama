@@ -27,7 +27,7 @@ Bạn tìm thấy một việc trên Hello Work, nơi giới thiệu việc làm
 
 ## Hello Work ở Toyama nằm ở đâu?
 Mở cửa ngày thường 8:30–17:15. Ở TP. Toyama, quầy tư vấn việc làm mở đến 18:00 vào thứ Ba và thứ Năm.
-1. TP. Toyama: 076-431-8609
+1. Thành phố Toyama: 076-431-8609
 2. Takaoka, Imizu: 0766-21-1515
 3. Uozu, Kurobe, Nyuzen, Asahi: 0765-24-0365
 4. Tonami, Nanto: 0763-32-2914

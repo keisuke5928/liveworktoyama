@@ -103,6 +103,7 @@
       if (j.ap.test) steps.push(L.step_test);
       if (j.ap.interviews) steps.push(f('step_interview', {n: j.ap.interviews}));
       if (steps.length) rows.push([L.job_steps, esc(steps.join(' · '))]);
+      if (j.hw) rows.push([L.job_show, '<span class="showja" lang="ja">' + esc(f('job_show_ja', {no: j.hw})) + '</span>']);
     }
     if (j.pub) rows.push([L.job_posted, esc(fmtDate(j.pub)) + (j.hw ? ' · ' + esc(f('job_hw_no', {no: j.hw})) : '')]);
     h += '<details class="jdet"><summary>' + esc(L.more_details) + '</summary><div><dl>' +

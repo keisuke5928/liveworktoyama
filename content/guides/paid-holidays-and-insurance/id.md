@@ -24,6 +24,9 @@ Berapa hari cuti Anda sekarang? [Hitung cuti berbayar](/id/paid-leave/) (gratis)
 1. Jika terluka saat bekerja atau dalam perjalanan ke tempat kerja, segera beri tahu perusahaan.
 2. Asuransi kecelakaan kerja (rosai) menanggung biaya pengobatan dan sebagian gaji. Jangan gunakan kartu asuransi kesehatan biasa untuk kecelakaan kerja.
 3. Perusahaan tidak boleh memecat Anda karena terluka saat bekerja dan sedang cuti untuk pemulihan.
+4. Uang selama tidak bisa bekerja: mulai hari libur ke-4, Anda mendapat 80% dari gaji rata-rata per hari. Untuk kecelakaan saat bekerja, perusahaan membayar paling sedikit 60% untuk hari ke-1 sampai ke-3.
+5. Perusahaan tidak membantu: Anda bisa mengajukan sendiri di Kantor Pengawas Standar Ketenagakerjaan: Toyama 076-432-9143, Takaoka 0766-89-1332, Uozu 0765-22-0579, Tonami 0763-32-3323.
+6. Langkah-langkah dan kalimat di rumah sakit: [Cedera saat kerja atau di jalan ke tempat kerja?](/id/news/2026-11-29-hurt-at-work-rosai/)
 
 ## Bagaimana jika saya kehilangan pekerjaan?
 1. Jika Anda ikut asuransi ketenagakerjaan, Anda mungkin bisa mendapat tunjangan pengangguran. Tanyakan di Hello Work.
@@ -37,3 +40,4 @@ Berapa hari cuti Anda sekarang? [Hitung cuti berbayar](/id/paid-leave/) (gratis)
 +++ links
 - [Buku panduan hidup dan bekerja, Bab 3, 6, dan 7 (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Kartu asuransi My Number dan surat konfirmasi keanggotaan (Kementerian Kesehatan, bahasa Jepang)](https://www.mhlw.go.jp/stf/newpage_08277.html)
+- [Buku panduan asuransi kecelakaan kerja berbahasa Indonesia, bagian 1 (Kementerian Kesehatan, PDF)](https://www.mhlw.go.jp/content/11200000/001410319.pdf)
