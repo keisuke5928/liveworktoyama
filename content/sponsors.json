@@ -8,6 +8,34 @@
  ],
  "ads": [
   {
+   "id": "village-house",
+   "draft": true,
+   "fee": true,
+   "sponsor": "Village House",
+   "label": "pr",
+   "places": [
+    "guide:renting-an-apartment",
+    "guide:moving-out",
+    "guide:first-steps-in-toyama"
+   ],
+   "url": "",
+   "checked": "2027-01-02",
+   "title": {
+    "en": "Village House: low-rent apartments in Toyama",
+    "easy": "Village House（ビレッジハウス）：とやまの やちんが やすい アパート",
+    "ja": "ビレッジハウス：富山県内の家賃が安いアパート",
+    "vi": "Village House: căn hộ giá thuê thấp ở Toyama",
+    "id": "Village House: apartemen murah di Toyama"
+   },
+   "text": {
+    "en": "In Toyama, rent starts from ¥20,500 a month, with no key money or handling fee. A deposit may be needed after screening. Many places are outside the city, so check the distance to a station or your job. Look at the building before you sign. Checked January 2, 2027.",
+    "easy": "とやまの やちんは 1かげつ 20,500えんから。れいきんと てすうりょうは 0えん。しきんが いる ことも あります。まちから とおい ところも あります。えきや しごとまでの みちを しらべて ください。けいやくの まえに へやを みて ください。2027ねん 1がつ2にちに みました。",
+    "ja": "富山県内の家賃は月20,500円から。礼金・手数料は0円です。審査の結果、敷金が必要なことがあります。街から離れた物件もあるので、駅や職場までの距離を確かめ、契約の前に建物を見てください。2027年1月2日確認。",
+    "vi": "Ở Toyama, tiền thuê từ 20.500 yên/tháng, không mất tiền lễ và phí thủ tục. Có thể cần tiền đặt cọc sau khi xét duyệt. Nhiều nơi xa trung tâm, hãy kiểm tra khoảng cách đến ga hoặc chỗ làm và xem nhà trước khi ký. Kiểm tra ngày 2/1/2027.",
+    "id": "Di Toyama, sewa mulai ¥20.500 per bulan, tanpa uang kunci dan biaya administrasi. Deposit mungkin diperlukan setelah pemeriksaan. Banyak yang jauh dari pusat kota, jadi cek jarak ke stasiun atau tempat kerja, dan lihat gedungnya sebelum tanda tangan. Dicek 2 Januari 2027."
+   }
+  },
+  {
    "id": "sakura-mobile",
    "draft": true,
    "fee": true,
