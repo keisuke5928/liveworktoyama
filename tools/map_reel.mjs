@@ -18,6 +18,8 @@
 //     pushes (wide), "faults" (near); shot.felt = [[lon, lat, v, tallest v, colour, line]] columns (wide); shot.shake = [lon, lat, size, colour] rings (see why-few-earthquakes.json)
 //   map.world: "tateyama" = another world instead of the maps: the Tateyama mountains cut open (tools/tate_scene.js says what a shot's "x" and "fx" can do;
 //     cam = [lon, lat, height m, distance km, pitch, heading]; see inside-tateyama.json)
+//   map.world: "diorama" = a toy model of Toyama and eight small sets (tools/dio_scene.js says what "set", "cam" and "fx" can do). Two voices: a line with "who": "friend" is the
+//     second voice in an orange bubble. shot.pin = [lon, lat] on the small map in the corner; shot.ring = [lon, lat, size] on the big one (see toyama-land.json)
 //   map.film: true = realistic 3D film instead of the map: every shot has "scene" (tools/blender/shots.py) and labels are {xy:[x, y], text, sub, kind};
 //     tools/blender/film.py renders the shots (about 10 s a picture, 24 a second) after the first run wrote the times
 //   map.credit   the sources, shown small on the last card
@@ -31,13 +33,13 @@ const rich = (s) => esc(s).replace(/\*([^*]+)\*/g, '<b class="y">$1</b>');
 const r3 = (x) => Math.round(x * 1000) / 1000;
 
 export function composeMap(cfg, root) {
-  const v = cfg.map, film = v.film, own = v.world === 'tateyama', name = cfg.id, data = path.join(root, own ? '_reels/.tate' : '_reels/.map'), vdir = path.join(root, '_reels/.tts/out', name);
+  const v = cfg.map, film = v.film, own = v.world === 'tateyama', dio = v.world === 'diorama', name = cfg.id, data = path.join(root, own ? '_reels/.tate' : '_reels/.map'), vdir = path.join(root, '_reels/.tts/out', name);
   if (!film && !fs.existsSync(path.join(data, 'map.json'))) execFileSync('python3', [own ? 'tools/tate_data.py' : 'tools/map_data.py', data], { cwd: root, stdio: 'ignore' });
   for (const f of v.facts || []) {
     const [a, b] = f.split('=');
     if (!/^[\d.+\-*/() ]+$/.test(a + b) || Math.abs(Function(`return ${a}`)() - Number(b)) > 0.051) throw new Error(`sum is wrong: ${f}`);
   }
-  const town = v.shots.some((x) => x.towns), pdir = path.join(root, '_reels/.places');
+  const town = dio || v.shots.some((x) => x.towns), pdir = path.join(root, '_reels/.places');
   if (town && !fs.existsSync(path.join(pdir, 'around.jpg'))) execFileSync('python3', ['tools/places_map.py', pdir], { cwd: root, stdio: 'ignore' });
   const COL = { y: '#ffd84d', o: '#ff8a4c', w: '#d5dde6' }, TALL = 1.75;  // TALL = the tallest bar, in map units
   for (const x of v.shots) for (const b of x.bars || []) {
@@ -54,8 +56,9 @@ export function composeMap(cfg, root) {
       return `<div class="cb" id="${id}c${i}"${neg ? ` style="margin-top:${down ? H + 48 : H - h}px"` : ''}>${down ? u + bar + b : b + bar + u}</div>`;
     }).join('')}</div>${p.text ? `<p class="pt">${rich(p.text)}</p>` : ''}</div>`;
   };
+  const where = ([lon, lat]) => { const n = 256 * 2 ** 11, y = (a) => (1 - Math.asinh(Math.tan(a * Math.PI / 180)) / Math.PI) / 2 * n; return [r3((lon - 136.35) / 360 * n), r3(y(lat) - y(37.5))]; };  // a place on the small map in the corner (diorama)
   const texts = [];
-  const add = (l) => texts.push({ text: l.voice || '', voice: v.narrator || 'af_heart', speed: v.speed || 1.08 }) - 1;
+  const add = (l) => texts.push({ text: l.voice || '', voice: l.who === 'friend' ? v.friend || 'am_puck' : v.narrator || 'af_heart', speed: v.speed || 1.08 }) - 1;
   const say = v.shots.map((s) => s.lines.map(add)), last = add({ voice: v.end_voice });
   fs.mkdirSync(vdir, { recursive: true });
   fs.writeFileSync(path.join(vdir, 'lines.json'), JSON.stringify(texts));
@@ -67,6 +70,7 @@ export function composeMap(cfg, root) {
   const pop = (sel, at, y = 40) => { js += `tl.fromTo(${JSON.stringify(sel)},{y:${y},opacity:0,scale:.9},{y:0,opacity:1,scale:1,duration:.28,ease:"back.out(1.7)"},${r3(at)});`; };
   const head = (id, l) => {
     const big = Math.min(104, Math.floor(900 / (Math.max(...l.title.map((x) => x.replace(/\*/g, '').length)) * 0.56)));
+    if (l.who === 'friend') return `<div class="hd fr" id="${id}"><p class="tt" style="font-size:${Math.min(84, big)}px">${l.title.map(rich).join('<br>')}</p><p class="ez">${esc(l.easy)}</p></div>`;
     return `<div class="hd" id="${id}"><p class="tt" style="font-size:${big}px">${l.title.map(rich).join('<br>')}</p><p class="ez">${esc(l.easy)}</p></div>`;
   };
   v.shots.forEach((s, k) => {
@@ -101,15 +105,15 @@ export function composeMap(cfg, root) {
     }
     if (k) {
       sfx.push(['whoosh', t, 0.45]);
-      if (!film && v.shots[k - 1].map !== s.map) js += `tl.fromTo("#fl",{opacity:0},{opacity:1,duration:.16,ease:"power1.in"},${r3(t - 0.16)}).to("#fl",{opacity:0,duration:.34,ease:"power1.out"},${t});`;
+      if (!film && (dio ? v.shots[k - 1].set !== s.set : v.shots[k - 1].map !== s.map)) js += `tl.fromTo("#fl",{opacity:0},{opacity:1,duration:.16,ease:"power1.in"},${r3(t - 0.16)}).to("#fl",{opacity:0,duration:.34,ease:"power1.out"},${t});`;
     }
-    shots.push({ t, d, scene: s.scene, map: s.map, x: s.x, cam: s.cam, fx: s.fx || [], snow: s.snow || [0, 0], st, towns: s.towns, stage: s.stage, card: s.card && { v: s.card.v }, from: s.from, light: s.light, felt: s.felt, shake: s.shake, dark: s.panel || s.table ? 1 : 0, bars: (s.bars || []).map((b) => ({ at: b.at, h: b.h, line: b.line || 0, color: COL[b.color || 'o'] })) });
+    shots.push({ t, d, scene: s.scene, map: s.map, ...(dio ? { set: s.set, pin: s.pin && where(s.pin), ring: s.ring, ease: s.ease, rise: s.rise, grow: s.grow, lift: s.lift, noruler: s.noruler, snow: s.snow } : {}), x: s.x, cam: s.cam, fx: s.fx || [], snow: s.snow || (dio ? undefined : [0, 0]), st, towns: s.towns, stage: s.stage, card: s.card && { v: s.card.v }, from: s.from, light: s.light, felt: s.felt, shake: s.shake, dark: s.panel || s.table ? 1 : 0, bars: (s.bars || []).map((b) => ({ at: b.at, h: b.h, line: b.line || 0, color: COL[b.color || 'o'] })) });
     if ((s.fx || []).includes('towers')) for (let i = 0; i < 12; i++) clicks.push([st.at(-1) + i * 0.1, 0.2]);
     t = r3(t + d);
   });
   const E = r3(Math.max(3.75, spoken[last].sec + 0.9)), z = v.shots.at(-1);
   voices.push([last, r3(t + 0.3)]);
-  shots.push({ t, d: E, scene: v.end_scene, map: z.map, x: v.end_x, cam: film ? [] : v.end_cam || [z.cam[1], z.cam[1]], fx: v.end_fx || ['fall'], snow: [z.snow?.[1] || 0, z.snow?.[1] || 0], st: [] });
+  shots.push({ t, d: E, scene: v.end_scene, map: z.map, set: v.end_set, x: v.end_x, cam: film ? [] : v.end_cam || [z.cam[1], z.cam[1]], fx: v.end_fx || ['fall'], snow: dio ? v.end_snow : [z.snow?.[1] || 0, z.snow?.[1] || 0], st: [] });
   clip('end', t, E, `${head('endh', { title: cfg.cta_lines, easy: 'くわしくは プロフィールの リンクから' })}<div class="ecard" id="ende"><p class="url"${cfg.short ? ' style="font-size:66px"' : ''}>liveworktoyama.com${cfg.short ? `/${esc(cfg.short)}` : ''}</p><p class="fol">${esc(cfg.follow || 'Follow for Toyama tips')}</p>${v.silent ? '' : '<p class="aiv">AI voice · AIの こえ</p>'}<p class="aiv cr">${esc(v.credit)}</p></div>`);
   pop('#endh', t + 0.1); pop('#ende', t + 0.4); sfx.push(['whoosh', t, 0.3], ['chime', t + 0.4, 0.4]);
   t = r3(t + E);
@@ -123,6 +127,8 @@ export function composeMap(cfg, root) {
 #logo{position:absolute;left:70px;top:176px;height:64px;filter:brightness(0) invert(1)}#bar{position:absolute;left:0;top:0;width:1080px;height:12px;background:#ffd84d;transform-origin:0 50%}
 .hd{position:absolute;left:90px;top:300px;width:900px;text-align:center}.tt{line-height:1.03;letter-spacing:-.02em;white-space:nowrap;${edge(20)}}.y{color:#ffd84d;font-weight:900}
 .ez{font-family:Zen;font-size:42px;line-height:1.3;margin-top:12px;word-break:keep-all;${edge(12)}}
+#loc{position:absolute;left:72px;top:1086px;width:150px;height:150px;background:#0b2447;border:5px solid #fff;border-radius:50%;opacity:0}#locp{fill:#8ecb5a;stroke:#8ecb5a;stroke-width:6}
+.hd.fr{left:110px;width:860px;background:#ff8a4c;border:7px solid #0b2447;border-radius:46px;padding:20px 24px 18px}.hd.fr::after{content:'';position:absolute;right:120px;bottom:-37px;width:54px;height:54px;background:#ff8a4c;border:7px solid #0b2447;border-width:0 7px 7px 0;transform:rotate(45deg)}.hd.fr .tt{color:#0b2447;-webkit-text-stroke:0}.hd.fr .tt .y{color:#fff;-webkit-text-stroke:12px #0b2447}.hd.fr .ez{color:#0b2447;-webkit-text-stroke:0;margin-top:4px;font-size:38px}
 .lb{position:absolute;left:0;top:0;width:0;height:0;display:flex;align-items:center;justify-content:center}.lb span{flex:none;white-space:nowrap;text-align:center;border-radius:40px;padding:10px 26px;font-size:42px;line-height:1.1;background:#0b2447;border:4px solid #fff}
 .lb i{display:block;font-family:Zen;font-style:normal;font-size:32px;line-height:1.25}.lb .big{border-radius:26px;font-size:92px;line-height:1;padding:16px 32px 14px;color:#ffd84d}.lb .big i{color:#fff;font-family:Nun,Zen;font-size:38px}
 .lb .yl{background:#ffd84d;color:#0b2447;border-color:#0b2447}.lb .r{background:#b3261e}.lb .sm{font-size:30px;padding:6px 18px;border-width:3px}
@@ -155,19 +161,20 @@ tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);<
     return { html: page, body, dur: t, clicks, fps: 24, files: [...(v.silent ? [] : voices).map(([n]) => [path.join(vdir, `${n}.wav`), `vo${n}.wav`]), ...(fs.existsSync(bg) ? [[bg, 'bg.mp4']] : [])] };
   }
   const info = JSON.parse(fs.readFileSync(path.join(data, 'map.json'), 'utf8'));
-  const pics = own ? ['land'] : ['wide', 'near', 'snow'];
-  for (const k of own ? ['land'] : ['wide', 'near']) info[k].data = fs.readFileSync(path.join(data, `${k}.bin`)).toString('base64');
+  const pics = own ? ['land'] : dio ? [] : ['wide', 'near', 'snow'];
+  if (dio) delete info.wide;
+  for (const k of own ? ['land'] : dio ? ['near'] : ['wide', 'near']) info[k].data = fs.readFileSync(path.join(data, `${k}.bin`)).toString('base64');
   if (town) { const pm = JSON.parse(fs.readFileSync(path.join(pdir, 'places.json'), 'utf8')); info.towns = { box: [136.35, 35.95, 138.15, 37.5], z: 11, around: [133.9, 34.0, 140.6, 39.6], list: Object.fromEntries(Object.entries(pm.towns).map(([n, x]) => [n, x.d])) }; }
   if (v.quakes) info.quakes = JSON.parse(fs.readFileSync(path.join(root, 'content/quakes.json'), 'utf8'));
   fs.writeFileSync(path.join(vdir, 'grid.js'), `window.LWT_MAP=${JSON.stringify(info)};`);
   const html = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>reel</title><script src="assets/gsap.min.js"></script><style>${css}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="${t}">
-${[...pics, ...(town ? ['around'] : [])].map((k) => `<img class="tx" id="tx-${k}" src="assets/${k}.jpg" alt="">`).join('')}<div class="sky"${own ? ' style="background:linear-gradient(180deg,#16264f 0%,#3c4a80 20%,#a97893 36%,#f0bd94 50%,#f0bd94 100%)"' : ''}></div><canvas id="gl" width="1080" height="1920" aria-hidden="true"></canvas><div id="shade"${v.shots.some((x) => x.stage) ? ' style="background:linear-gradient(180deg,rgba(6,28,60,.6) 0%,rgba(6,28,60,.42) 17%,rgba(6,28,60,0) 27%)"' : ''}></div><div id="fl"></div><div id="bar"></div><img id="logo" src="assets/wordmark-dark.png" alt="">
+${[...pics, ...(town && !dio ? ['around'] : [])].map((k) => `<img class="tx" id="tx-${k}" src="assets/${k}.jpg" alt="">`).join('')}<div class="sky"${own ? ' style="background:linear-gradient(180deg,#16264f 0%,#3c4a80 20%,#a97893 36%,#f0bd94 50%,#f0bd94 100%)"' : ''}></div><canvas id="gl" width="1080" height="1920" aria-hidden="true"></canvas><div id="shade"${dio ? ' style="background:linear-gradient(180deg,rgba(6,28,60,.42) 0%,rgba(6,28,60,.2) 20%,rgba(6,28,60,0) 32%)"' : v.shots.some((x) => x.stage) ? ' style="background:linear-gradient(180deg,rgba(6,28,60,.6) 0%,rgba(6,28,60,.42) 17%,rgba(6,28,60,0) 27%)"' : ''}></div>${dio ? '<svg id="loc" viewBox="470 560 1620 1620" aria-hidden="true"><g id="locp"></g><g id="locdot"><circle r="105" fill="#fff"/><circle r="72" fill="#ff5a3c"/></g></svg>' : ''}<div id="fl"></div><div id="bar"></div><img id="logo" src="assets/wordmark-dark.png" alt="">
 ${body}<audio id="au" src="assets/music.wav" data-start="0" data-duration="${t}" data-track-index="190" data-volume="0.3"></audio>${sounds}</div>
 <script>window.LWT_DATA=${JSON.stringify({ shots, marks, dur: t })};window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});
 tl.fromTo("#bar",{scaleX:0},{scaleX:1,duration:${r3(t - 0.02)},ease:"none"},0);
 ${js}
 tl.to({},{duration:.01},${r3(t - 0.01)});window.__timelines.main=tl;tl.seek(0);</script><script src="assets/three.min.js"></script><script src="assets/grid.js"></script>${v.shots.some((x) => x.stage) ? '<script src="assets/stage.js"></script>' : ''}<script src="assets/scene.js"></script></body></html>`;
-  return { html, body, dur: t, clicks, scene: path.join(root, own ? 'tools/tate_scene.js' : 'tools/map_scene.js'),
-    files: [...voices.map(([n]) => [path.join(vdir, `${n}.wav`), `vo${n}.wav`]), [path.join(vdir, 'grid.js'), 'grid.js'], ...pics.map((k) => [path.join(data, `${k}.jpg`), `${k}.jpg`]), ...(town ? [[path.join(pdir, 'around.jpg'), 'around.jpg']] : []), ...(v.shots.some((x) => x.stage) ? [[path.join(root, 'tools/stage_models.js'), 'stage.js']] : [])] };
+  return { html, body, dur: t, clicks, scene: path.join(root, own ? 'tools/tate_scene.js' : dio ? 'tools/dio_scene.js' : 'tools/map_scene.js'),
+    files: [...voices.map(([n]) => [path.join(vdir, `${n}.wav`), `vo${n}.wav`]), [path.join(vdir, 'grid.js'), 'grid.js'], ...pics.map((k) => [path.join(data, `${k}.jpg`), `${k}.jpg`]), ...(town && !dio ? [[path.join(pdir, 'around.jpg'), 'around.jpg']] : []), ...(v.shots.some((x) => x.stage) ? [[path.join(root, 'tools/stage_models.js'), 'stage.js']] : [])] };
 }
