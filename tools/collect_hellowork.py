@@ -4,6 +4,7 @@
 Usage: python3 tools/collect_hellowork.py                 # search + re-check, writes content/jobs_auto/hellowork.json
        python3 tools/collect_hellowork.py --recheck-max 300
        python3 tools/collect_hellowork.py --no-search    # only re-check listings we already show
+       python3 tools/collect_hellowork.py --fill-apply   # re-check every listing whose way of applying is not read yet
        python3 tools/collect_hellowork.py --fill-missing # fetch workplace address, postal code and deadline when missing
 
 What it does (CLAUDE.md chapter 6):
@@ -24,6 +25,7 @@ import json
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -201,6 +203,26 @@ def jlpt_basis(page):
     return None
 
 
+def apply_info(page):
+    """How to apply, from the posting's own fields (2027-01-02): online by oneself or through Hello Work, papers, steps.
+    Names and phone numbers of the person in charge are never read."""
+    papers = field(page, "oboShoruitou")
+    # "selectHoho" is used twice: first for a small label at the top ("書類選考なし"), then for the real field
+    i = page.rfind('id="ID_selectHoho"')
+    steps = unicodedata.normalize("NFKC", field(page[i - 1:], "selectHoho")) if i > 0 else ""
+    n = re.search(r"面接\(予定(\d+)回\)", steps)
+    return {
+        "online": field(page, "onlinJishuOboUktkKahi") == "可",
+        "letter": "紹介状" in papers,
+        "resume": "履歴書" in papers,
+        "photo": "写真" in papers,
+        "career": "職務経歴書" in papers,
+        "interviews": int(n.group(1)) if n else (1 if "面接" in steps else 0),
+        "screening": "書類選考" in steps,
+        "test": "試験" in steps,
+    }
+
+
 def parse_detail(page):
     if "該当する情報は見つかりませんでした" in page or 'id="ID_kjNo"' not in page:
         return None
@@ -247,6 +269,7 @@ def parse_detail(page):
             "employees": int(emp.group(1).replace(",", "")) if emp else None,
             "founded": y,
             "website": cj.norm_url(field(page, "hp")),
+            "apply": apply_info(page),
         },
         "basis": fb or jlpt_basis(page),
         "employer": re.sub(r"\s+", " ", re.sub(r"画像あり|画像有", "", field(page, "jgshMei"))).strip(),
@@ -487,6 +510,8 @@ def main():
     picked = {j["hellowork_no"] for j in due}
     due += [j for j in jobs.values() if j["hellowork_no"] not in picked and j["hellowork_no"] not in seen_in_search
             and past_term(j.get("published"), today) and j.get("checked", "")[:7] < today[:7]]
+    if "--fill-apply" in sys.argv:
+        due = [j for j in jobs.values() if "apply" not in details.get(j["id"], {})]
     print(f"listings to re-check: {len(due)}", file=sys.stderr)
     for i, j in enumerate(due):
         no = j["hellowork_no"]

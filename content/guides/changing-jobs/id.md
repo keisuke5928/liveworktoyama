@@ -44,6 +44,7 @@ Bisa atau tidaknya pindah kerja tergantung status tinggal (visa) Anda. Halaman i
 1. Tulisan "warga asing diterima" tidak berarti visa Anda boleh melakukan pekerjaan itu.
 2. Tanyakan ke perusahaan dan imigrasi apakah status tinggal Anda sesuai.
 3. Situs ini hanya menampilkan informasi lowongan. Kami tidak menyalurkan pekerja atau menerima lamaran.
+4. Cara melamar, surat pengantar, dan rirekisho: [melamar kerja lewat Hello Work](/id/guides/applying-for-a-job/)
 +++ links
 - [Pekerja Berketerampilan Spesifik (Badan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
 - [Tanya Jawab Pekerja Berketerampilan Spesifik (bahasa Jepang)](https://www.moj.go.jp/isa/policies/ssw/faq.html)

@@ -45,6 +45,7 @@ Setelah berhenti kerja, ada beberapa prosedur dengan batas waktu. Sudah punya pe
 2. Hello Work Takaoka (0766-21-1515): konsultasi kerja dengan penerjemah bahasa Portugis (Senin, Rabu, Kamis, 13.00–17.00; libur hari libur nasional dan Tahun Baru).
 3. Pusat Dukungan Warga Asing Prefektur Toyama: 076-441-6330 (hari kerja 9.00–17.00). Bisa bertanya dalam banyak bahasa.
 4. Bagian Asuransi dan Pensiun Kota Toyama: Asuransi Kesehatan Nasional 076-443-2064, Pensiun Nasional 076-443-2067.
+5. Cara melamar, surat pengantar, dan rirekisho: [melamar kerja lewat Hello Work](/id/guides/applying-for-a-job/)
 +++ links
 - [Pemberitahuan tentang lembaga tempat bernaung (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html)
 - [Pembatalan status tinggal (Badan Layanan Imigrasi, bahasa Jepang)](https://www.moj.go.jp/isa/applications/procedures/torikeshi_00002.html)

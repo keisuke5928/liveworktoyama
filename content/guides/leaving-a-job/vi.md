@@ -44,6 +44,7 @@ Sau khi nghỉ việc, có nhiều thủ tục có hạn chót. Dù đã có vi�
 2. Hello Work Takaoka (0766-21-1515): tư vấn việc làm có phiên dịch tiếng Bồ Đào Nha (thứ Hai, thứ Tư, thứ Năm, 13:00–17:00; nghỉ ngày lễ và Tết).
 3. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330 (ngày thường 9:00–17:00). Có thể hỏi bằng nhiều ngôn ngữ.
 4. Phòng Bảo hiểm - Lương hưu thành phố Toyama: Bảo hiểm Y tế Quốc dân 076-443-2064, Nenkin Quốc dân 076-443-2067.
+5. Cách ứng tuyển, giấy giới thiệu và sơ yếu lý lịch: [ứng tuyển việc làm ở Hello Work](/vi/guides/applying-for-a-job/)
 +++ links
 - [Thông báo về cơ quan trực thuộc (Cục Quản lý Xuất nhập cảnh và Lưu trú, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html)
 - [Hủy tư cách lưu trú (Cục Quản lý Xuất nhập cảnh và Lưu trú, tiếng Nhật)](https://www.moj.go.jp/isa/applications/procedures/torikeshi_00002.html)

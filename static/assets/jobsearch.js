@@ -61,6 +61,7 @@
     if (j.hs) chips.push(L.opt_housing);
     if (j.hol >= 120) chips.push(L.opt_hol120);
     if (j.b) chips.push(L.opt_bonus);
+    if (j.ap && j.ap.online) chips.push(L.opt_online);
     if (j.nq === true) chips.push(L.opt_noqual);
     else if (j.nd === true) chips.push(L.opt_nolicense);
     var tt = esc(title(j));
@@ -91,6 +92,18 @@
     if (j.hol) rows.push([L.job_holidays, esc(f('holidays_fmt', {n: j.hol}))]);
     if (j.b) rows.push([L.job_bonus, esc(f('bonus_fmt', {n: j.b}))]);
     if (j.hs) rows.push([L.job_housing, esc(L.housing_single)]);
+    if (j.ap) {
+      rows.push([L.job_howto, esc(j.ap.online ? L.howto_online : L.howto_hw) + ' · <a href="/' + C.lang + '/guides/applying-for-a-job/">' + esc(L.howto_guide) + '</a>']);
+      var papers = [];
+      if (j.ap.resume) papers.push(j.ap.photo ? L.pap_photo : L.pap_resume);
+      if (j.ap.career) papers.push(L.pap_career);
+      if (papers.length) rows.push([L.job_papers, esc(papers.join(' · '))]);
+      var steps = [];
+      if (j.ap.screening) steps.push(L.step_screening);
+      if (j.ap.test) steps.push(L.step_test);
+      if (j.ap.interviews) steps.push(f('step_interview', {n: j.ap.interviews}));
+      if (steps.length) rows.push([L.job_steps, esc(steps.join(' · '))]);
+    }
     if (j.pub) rows.push([L.job_posted, esc(fmtDate(j.pub)) + (j.hw ? ' · ' + esc(f('job_hw_no', {no: j.hw})) : '')]);
     h += '<details class="jdet"><summary>' + esc(L.more_details) + '</summary><div><dl>' +
       rows.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl></div></details>';
@@ -138,6 +151,7 @@
       if (get('bonus') && !j.b) return false;
       if (get('foreign') && !j.ft) return false;
       if (get('official') && !j.o) return false;
+      if (get('online') && !(j.ap && j.ap.online)) return false;
       if (get('new') && !(j.pub && j.pub >= week)) return false;
       if (savedOnly && sv.indexOf(j.id) < 0) return false;
       if (terms.length) {
@@ -166,7 +180,7 @@
     showActive(q);
     updateFloat();
   }
-  var ADV = ['emp', 'pay', 'hol120', 'bonus', 'official'];
+  var ADV = ['emp', 'pay', 'hol120', 'bonus', 'official', 'online'];
   var details = document.getElementById('jmoreopts'), act = document.getElementById('jactive'), actList = document.getElementById('jactive-list');
   var flt = document.getElementById('jfloat'), resH = document.getElementById('jres-h'), resInView = false;
   function fieldLabel(name, value) {

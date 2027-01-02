@@ -44,6 +44,7 @@ Bạn có thể đổi việc hay không tùy theo tư cách lưu trú (visa). T
 1. Dù ghi "chào đón người nước ngoài", điều đó không có nghĩa visa của bạn được phép làm công việc đó.
 2. Hãy hỏi công ty và Cục Xuất nhập cảnh xem tư cách lưu trú của bạn có phù hợp không.
 3. Trang này chỉ giới thiệu thông tin tuyển dụng. Chúng tôi không giới thiệu việc làm hay nhận hồ sơ ứng tuyển.
+4. Cách ứng tuyển, giấy giới thiệu và sơ yếu lý lịch: [ứng tuyển việc làm ở Hello Work](/vi/guides/applying-for-a-job/)
 +++ links
 - [Kỹ năng đặc định (Cục Quản lý Xuất nhập cảnh, tiếng Nhật)](https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html)
 - [Hỏi đáp về Kỹ năng đặc định (tiếng Nhật)](https://www.moj.go.jp/isa/policies/ssw/faq.html)

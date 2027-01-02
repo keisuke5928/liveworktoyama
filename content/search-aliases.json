@@ -373,6 +373,13 @@
       "skrining kanker Toyama"
     ]
   },
+  "applying-for-a-job": {
+    "en": ["how to apply for a job in Japan", "Hello Work referral letter", "shokaijo", "Japanese resume", "rirekisho", "job interview Japan", "hello work english"],
+    "easy": ["しょうかいじょう", "りれきしょ", "めんせつ", "おうぼ", "ハローワーク"],
+    "ja": ["紹介状", "履歴書 書き方 外国人", "ハローワーク 外国人", "応募のしかた", "面接", "職務経歴書"],
+    "vi": ["giấy giới thiệu hello work", "cách viết rirekisho", "sơ yếu lý lịch tiếng nhật", "phỏng vấn xin việc", "ứng tuyển việc làm", "hello work tiếng việt"],
+    "id": ["surat pengantar hello work", "cara menulis rirekisho", "daftar riwayat hidup jepang", "wawancara kerja jepang", "cara melamar kerja", "hello work bahasa indonesia"]
+  },
   "bank-account": {
     "en": [
       "open bank account Japan",
