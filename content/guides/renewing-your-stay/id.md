@@ -30,6 +30,7 @@ Biaya dibayar dengan materai pendapatan (shunyu inshi). Online lebih murah jika 
 1. Biasanya 2 minggu sampai 1 bulan.
 2. Jika kartu habis masa berlakunya saat menunggu, Anda tetap boleh tinggal dan melakukan kegiatan yang sama sampai ada keputusan, atau paling lama 2 bulan setelah tanggal berakhir, mana yang lebih dulu. Ini disebut masa khusus (tokurei kikan).
 3. Di bagian belakang kartu izin tinggal ditulis "sedang mengajukan" (kecuali pengajuan online). Tunjukkan bagian belakang jika ada yang bertanya tentang tanggalnya.
+4. Walau masih menunggu, beri tahu bank sebelum masa tinggal habis. Jika tidak, rekening bisa dibatasi mulai hari berikutnya. Lihat [Kapan rekening bisa dibatasi?](/id/guides/bank-account/#q7).
 
 ## Apa yang perlu dicek sebelum mengajukan?
 1. Dokumen yang diperlukan berbeda menurut status tinggal. Cek daftar untuk status Anda di situs imigrasi.

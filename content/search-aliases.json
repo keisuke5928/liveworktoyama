@@ -377,33 +377,45 @@
     "en": [
       "open bank account Japan",
       "bank account foreigner Toyama",
-      "Japan Post Bank account"
+      "Japan Post Bank account",
+      "bank account frozen Japan",
+      "bank account stopped residence card expired",
+      "tell bank new residence card"
     ],
     "easy": [
       "ぎんこう こうざ つくる",
       "ゆうちょ こうざ",
       "がいこくじん こうざ",
       "ぎんこう こうざ がいこくじん",
-      "こうざ つくれない"
+      "こうざ つくれない",
+      "こうざが とまった",
+      "ぎんこう ざいりゅうカード こうしん"
     ],
     "ja": [
       "銀行口座 外国人",
       "ゆうちょ 口座 開設",
-      "富山 銀行口座"
+      "富山 銀行口座",
+      "口座 凍結 在留カード",
+      "在留期限 銀行 届出",
+      "口座 使えない 在留期間"
     ],
     "vi": [
       "mở tài khoản ngân hàng Nhật",
       "tài khoản ngân hàng Toyama",
       "ngân hàng bưu điện",
       "không mở được tài khoản",
-      "ngân hàng cho người nước ngoài"
+      "ngân hàng cho người nước ngoài",
+      "tài khoản bị khóa",
+      "ngân hàng thẻ lưu trú hết hạn"
     ],
     "id": [
       "buka rekening bank Jepang",
       "rekening bank Toyama",
       "rekening Japan Post",
       "tidak bisa buka rekening",
-      "bank untuk orang asing"
+      "bank untuk orang asing",
+      "rekening dibekukan",
+      "rekening diblokir kartu izin tinggal"
     ]
   },
   "bicycle-safety": {
