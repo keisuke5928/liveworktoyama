@@ -2,34 +2,41 @@ title: First steps after moving to Toyama
 description: New to Toyama? Use this checklist to report your address, find out when to put out your rubbish, find a clinic, ask about school for your child, find a Japanese class, and get help in your language.
 og_description: New to Toyama? Use this checklist to report your address, find out when to put out your rubbish, find a clinic, ask about school for your child, find a Japanese class.
 ---
-Start by reporting your new address. Then find out when to put out your rubbish and look up a nearby clinic, so you know what to do when you need one.
+Three things have a deadline: your address, your health insurance and, if you have children, the child allowance. Do them on the same day at the city office. The rest can follow week by week.
 
-## Where do I report my address first?
-Go to the city, town or village office for your new address. If you are a mid- to long-term resident, report your address **within 14 days** of deciding where to live. If you are moving within Japan, count from the day you move to your new address.
+## Who is this for, and what should I do first?
+1. Who this is for: foreign residents who just moved to Toyama, from abroad or from another part of Japan. First: go to your city, town or village office within 14 days and register your address.
 
-- Bring your residence card. If your passport says you will receive your residence card later, bring that passport.
-- The steps depend on whether you are new to Japan, moving from another municipality or moving within the same municipality. Read the [guide to moving procedures](/en/guides/moving-procedures/) and ask your local office which documents to bring and when the counter is open.
+## What do I do at the city office within 14 days?
+1. Address: bring your residence card. If your passport says the card will come later, bring that passport. Count 14 days from the day you move in. The papers depend on where you come from: [moving procedures](/en/guides/moving-procedures/).
+2. Health insurance: if your company does not cover you, join [National Health Insurance](/en/guides/national-health-insurance/) within 14 days.
+3. Pension: if you are 20 to 59 and not in a company pension, join the [National Pension](/en/guides/national-pension/).
+4. Children: apply for the [child allowance](/en/guides/child-allowance/) within 15 days of moving. Ask about [nursery and school](/en/guides/nursery-and-school/) on the same day.
+5. My Number Card: if you already have one, have the address changed. [My Number Card](/en/guides/my-number-card/)
 
-## What should I check in my first week?
-- **Rubbish collection.** Ask the local office or your building manager about collection days, where to put the rubbish, and whether you need special bags. [How to sort and put out your rubbish](/en/guides/garbage-sorting/)
-- **Healthcare.** Find a nearby clinic. Check its hours and ask whether it can help you in your language. Find out where to go at night, on weekends or on public holidays. If you need an ambulance, call **119**. [What to do when you are sick or hurt](/en/guides/sick-or-hurt/). Dentist and medicine: [Dentist and pharmacy](/en/guides/dentist-and-pharmacy/). Insurance if your company does not cover you: [National Health Insurance](/en/guides/national-health-insurance/). Checkups and vaccines: [Health checkups and vaccines](/en/guides/health-checkups-and-vaccines/)
-- **School for your child.** If your child will attend elementary or junior high school, ask the board of education for your new address which school to contact, what documents to bring, and what Japanese-language or interpreting support is available. If you need a nursery or kindergarten, ask at your local office. See [Nursery and school](/en/guides/nursery-and-school/). [Toyama Prefecture: childcare and education guides for foreign residents](https://www.pref.toyama.jp/140611/kurashi/kyouiku/kyouiku/kj00015191/index.html)
+## What do I set up in the first week?
+1. Electricity, gas and water: start them yourself if they are not in your rent. [Starting utilities](/en/guides/starting-utilities/)
+2. Phone number: get this before the bank account. Banks usually ask for it. [Phone and SIM card](/en/guides/phone-and-sim/)
+3. Bank account: you need it for your salary. [Opening a bank account](/en/guides/bank-account/)
+4. Rubbish: ask the building manager for the collection days, the place and the bags. [How to sort rubbish](/en/guides/garbage-sorting/)
+5. Clinic: find one near your home before you are sick. In an emergency, call 119. [If you get sick or hurt](/en/guides/sick-or-hurt/)
 
-- **My Number Card.** If you already have a card, update the address after you register. Convenience-store certificates and visa-extension updates: [My Number Card](/en/guides/my-number-card/).
-- **Car.** If you bring or buy a car, you also need inspection, insurance, tax and a parking paper. [Owning a car in Toyama](/en/guides/owning-a-car/)
-- **No car.** Trams, trains, buses and which IC card to buy: [living in Toyama without a car](/en/guides/getting-around-without-a-car/)
-- **Pension.** If you are 20 to 59 and not in Employees' Pension, join the National Pension. [National Pension](/en/guides/national-pension/)
-- **Utilities.** Start electricity, gas and water yourself unless they are included. [Starting utilities](/en/guides/starting-utilities/)
+## What can I do in the first month?
+1. Getting around: trains, buses and which IC card to buy. [Living in Toyama without a car](/en/guides/getting-around-without-a-car/)
+2. Car: you need inspection, insurance, tax and a parking paper. [Owning a car in Toyama](/en/guides/owning-a-car/)
+3. Japanese: find a class near you, or study online. [Japanese classes and study materials](/en/guides/learning-japanese/)
+4. Halal food: [restaurants and shops in Toyama](/en/guides/halal-food-in-toyama/)
+5. Dentist, medicine, checkups: [dentist and pharmacy](/en/guides/dentist-and-pharmacy/) and [health checkups and vaccines](/en/guides/health-checkups-and-vaccines/)
 
-## Where can I learn Japanese or get help with daily life?
-- **Halal food.** Restaurants and shops in Toyama, and how to read food labels. [Halal food in Toyama](/en/guides/halal-food-in-toyama/)
-- **Japanese classes.** Look for a class you can get to and confirm the schedule and cost with the organizer. You can also study online. [Japanese classes and study materials](/en/guides/learning-japanese/)
-- **Help in your language.** Call the Toyama Foreign Resident Support Center at [076-441-6330](tel:0764416330), Monday to Friday, 9:00–17:00, except public holidays. Tell them what language you need and what you want help with. [Where to get help in your language](/en/guides/help-in-your-language/)
+## Who can help me in my language?
+1. Toyama Foreign Resident Support Center: 076-441-6330, Monday to Friday 9:00–17:00, closed on public holidays. Say your language and what you need.
+2. More phone numbers: [where to get help in your language](/en/guides/help-in-your-language/)
+
 ## How do I get around Toyama City without a car?
 In Toyama City, the city tram (市内電車) is the easiest way to get around without a car.
 
-- **Fare.** One ride is 240 yen for adults and 120 yen for children. Get on at the middle or back door and pay at the front when you get off. The tram gives no change, so carry coins or a 1,000 yen note.
-- **Day pass.** If you ride 3 times or more in one day, buy the City Tram 1-Day Free Ticket (650 yen for adults). You can buy it on the tram. [How to use the tram day pass](/en/news/2026-12-13-toyama-tram-day-pass/)
+1. Fare: One ride is 240 yen for adults and 120 yen for children. Get on at the middle or back door and pay at the front when you get off. The tram gives no change, so carry coins or a 1,000 yen note.
+2. Day pass: If you ride 3 times or more in one day, buy the City Tram 1-Day Free Ticket (650 yen for adults). You can buy it on the tram. [How to use the tram day pass](/en/news/2026-12-13-toyama-tram-day-pass/)
 +++ links
 - [Toyama City: moving procedures and documents if you live in Toyama City](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
 - [Toyama International Center: living guide and municipal contacts](https://www.tic-toyama.or.jp/life/living_guide.html)

@@ -26,6 +26,7 @@ Jika gaji belum dibayar, Anda diberhentikan mendadak, atau jam kerja terlalu pan
 1. **Hotline gratis pada malam hari dan akhir pekan.** Hari kerja pukul 17:00–22:00, Sabtu, Minggu, dan hari libur pukul 9:00–21:00. Bahasa Indonesia [0120-613-803](tel:0120613803) pada Kamis dan Minggu. Bahasa Inggris [0120-531-401](tel:0120531401) setiap hari. Bahasa Vietnam [0120-531-406](tel:0120531406) pada Selasa, Rabu, Jumat, Sabtu, dan Minggu.
 2. **Telepon siang hari untuk pekerja asing, dengan biaya panggilan.** Bahasa Inggris [0570-001-701](tel:0570001701) dan bahasa Vietnam [0570-001-706](tel:0570001706), Senin–Jumat pukul 10:00–15:00, kecuali pukul 12:00–13:00. Menurut pengumuman kementerian, layanan bahasa Indonesia pada siang hari sedang dihentikan sementara.
 3. Kedua nomor di atas libur 29 Desember–3 Januari. Untuk bahasa lain, lihat tautan kementerian di akhir halaman. Anda juga dapat menghubungi Kantor Pengawas Standar Ketenagakerjaan yang menangani lokasi tempat kerja Anda.
+4. **Mencari kerja.** Telepon Hello Work dalam bahasa Indonesia, gratis: 0800-919-2910. Hari kerja 8.30–18.00, Sabtu 10.00–17.00. Sebutkan dulu tempat tinggal Anda. Cara melamar: [melamar kerja lewat Hello Work](/id/guides/applying-for-a-job/).
 
 ## Apa yang perlu saya siapkan, dan apa yang bisa saya katakan dalam bahasa Jepang?
 - Jika menerima surat dari kantor pemerintah, siapkan suratnya. Catat pengirim, isi pokok, dan batas waktu balasan jika tertera.
@@ -39,3 +40,4 @@ Jika gaji belum dibayar, Anda diberhentikan mendadak, atau jam kerja terlalu pan
 - [Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang: nomor dan hari layanan menurut bahasa](https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html)
 - [Buku panduan hidup dan bekerja di Jepang, 20 bahasa (Badan Layanan Imigrasi)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Prefektur Toyama: panduan multibahasa untuk memanggil ambulans](https://www.pref.toyama.jp/1901/bousaianzen/bousai/shoubou/kj00021070.html)
+- [Menghubungi Hello Work dalam bahasa asing (Kementerian Tenaga Kerja Jepang, PDF bahasa Inggris)](https://www.mhlw.go.jp/content/000673003.pdf)

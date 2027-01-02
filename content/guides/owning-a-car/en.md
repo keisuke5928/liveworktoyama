@@ -16,25 +16,42 @@ In Toyama many people need a car for work and shopping. A license is only the fi
 4. After you move, update the address on the vehicle registration within 15 days. Ordinary cars: Toyama Transport Branch. Kei cars: the Light Motor Vehicle Inspection Organization. This is a different procedure from the city-office address notice.
 
 ## What insurance is required?
-1. Compulsory insurance (jibaiseki) is required for every motor vehicle, including mopeds and electric kick scooters. Driving without it can mean up to 1 year in prison or a fine of up to 500,000 yen, plus 6 penalty points and a license suspension.
-2. Compulsory insurance covers injury or death of other people only. It does not cover damage to cars or other property, or your own injury. The payment limit is per injured person: up to 30 million yen for death, up to 1.2 million yen for injury, and 750,000 to 40 million yen for residual disability, depending on the grade.
-3. Voluntary insurance (nin'i hoken) is not required by law, but the Ministry of Land, Infrastructure, Transport and Tourism recommends it because compulsory insurance has those limits and does not cover property damage. Premiums and cover differ by company. Compare before you buy.
-4. Voluntary insurance alone does not replace compulsory insurance.
+1. Compulsory insurance (jibaiseki): every motor vehicle must have it, also mopeds and electric kick scooters.
+2. If you drive without it: up to 1 year in prison or a fine of up to 500,000 yen, 6 penalty points and a suspended license.
+3. What it pays: injury or death of other people only. For each person, up to 30 million yen for death, 1.2 million yen for injury and 750,000 to 40 million yen for a lasting disability.
+4. What it does not pay: damage to cars and other things, and your own injury.
+5. Voluntary insurance (nin'i hoken): not required by law, but the national government recommends it to cover the rest. Prices differ, so compare before you sign. You still need jibaiseki.
 
-## When do I pay automobile tax or kei-car tax?
-1. Automobile tax (ordinary cars): Toyama Prefecture taxes the owner of a car whose main parking place is in the prefecture, as of 1 April. The notice comes in early May. Pay by the end of May at a bank, convenience store, the Local Tax Payment Site, or a smartphone payment app. Toyama Prefecture General Tax Office, Automobile Tax Center: 076-424-9211, 39-6 Shinjo-machi Baba, Toyama City.
-2. For a private passenger car first registered after 30 September 2019, the yearly tax on the prefecture table is 25,000 yen if engine size is 1.0 litre or less, and 30,500 yen if it is over 1.0 litre and up to 1.5 litres. Older cars and larger engines have different amounts. Check the notice or the prefecture table. Do not guess.
-3. If you buy a new car, or a used car with no plates, after 1 April and register it at Toyama Transport Branch, you pay a monthly share at the Automobile Tax Center next door: yearly tax × (months from the month after purchase through March) ÷ 12.
-4. Kei-car tax is a city tax. In Toyama City the notice comes in early May and the deadline is 31 May. There is no monthly split: if you sell or scrap the kei car after 2 April, you still pay the full year. Toyama City Resident Tax Division: 076-443-2031.
-5. In Toyama City, a private four-wheel kei passenger car first inspected on or after 1 April 2015 is 10,800 yen a year, until 13 years after the first inspection. After 13 years the city lists 12,900 yen for that type, except some electric and similar vehicles. Other cities set their own kei-car tax. Ask that city.
+## When do I pay automobile tax (ordinary cars)?
+1. Who pays: the owner on April 1, if the car is kept in Toyama Prefecture.
+2. When: the notice comes in early May. Pay by the end of May.
+3. Where: bank, convenience store, the Local Tax Payment Site or a smartphone payment app.
+4. How much a year: 25,000 yen up to 1.0 litre, 30,500 yen from 1.0 to 1.5 litres (private cars first registered after September 30, 2019). Older cars and bigger engines are different, so check your notice.
+5. If you buy after April 1 (new car, or used car with no plates): you pay for the months from the next month to March, at the tax center next to the Transport Branch.
+
+Questions: Automobile Tax Center, 39-6 Shinjo-machi Baba, Toyama City, 076-424-9211.
+
+## When do I pay kei-car tax?
+1. Who taxes: your city or town, not the prefecture. The amounts below are for Toyama City.
+2. When: the notice comes in early May. The deadline is May 31.
+3. How much a year: 10,800 yen for a private kei passenger car first inspected on or after April 1, 2015. After 13 years it is 12,900 yen, except some electric and similar cars.
+4. If you sell or scrap it on April 2 or later: you still pay for the full year.
+5. Questions: Toyama City Resident Tax Division, 076-443-2031. In other towns, ask your town office.
 
 ## Do I need a parking certificate (shako shomei)?
-1. For an ordinary car, Toyama Prefectural Police require a parking-place certificate in every city and town, and in Funahashi Village, except former Hosoiri Village and former Yamada Village in Toyama City, and former Taira, Kamitaira, Toga and Inokuchi villages in Nanto City.
-2. You need it when you buy a new or used car and the parking place is in a required area, or when you move the parking place into such an area. Apply at the police station that covers the parking place, not necessarily the station for your home address.
-3. Papers: two copies of the application, a paper that shows you may use the place (a self-declaration if it is your land, or a landlord consent or parking contract if it is not), a location map, and a layout map with the size of the space and the width of the road. The fee is 2,400 yen.
-4. If you change the parking place, notify the police station for the new place within 15 days. Using false papers to register a car can mean a fine of up to 200,000 yen. Failing to notify a change, or making a false notice, can mean a fine of up to 100,000 yen.
-5. Kei cars: a parking-place notice (not the same certificate) is required in Toyama City and Takaoka City, except former Osawano, Oyama, Yatsuo, Fuchu, Hosoiri and Yamada in Toyama City, and former Fukuoka Town in Takaoka. File at the police station for the parking place. A change must be filed within 15 days. Failure or a false notice can mean a fine of up to 100,000 yen.
-6. Online filing (OSS) for the ordinary-car certificate has been available in Toyama since 1 October 2018. Ask the police station if you are not sure which rule applies to your address.
+1. Ordinary cars: yes, almost everywhere in Toyama. You need it when you buy a car or move the parking place.
+2. Where to apply: the police station for the parking place, not for your home.
+3. Papers: two application forms, proof that you can use the place (a parking contract or the owner's consent, or your own declaration if it is your land), a map, and a plan with the size of the space and the road width.
+4. Fee: 2,400 yen. You can also apply online (OSS).
+5. If you change the parking place: tell the police station for the new place within 15 days. If you do not, the fine can be up to 100,000 yen. False papers: up to 200,000 yen.
+
+Not needed in these old villages: Hosoiri and Yamada (Toyama City), and Taira, Kamitaira, Toga and Inokuchi (Nanto City).
+
+## Do kei cars need a parking paper?
+1. Toyama City and Takaoka City: yes, a parking-place notice (not a certificate). Hand it in at the police station for the parking place.
+2. Not needed in these old towns: Osawano, Oyama, Yatsuo, Fuchu, Hosoiri and Yamada (Toyama City), and Fukuoka (Takaoka City).
+3. If you change the parking place: tell the police within 15 days. No notice or a false one can mean a fine of up to 100,000 yen.
+4. Not sure about your address? Ask the police station.
 
 ## Where can I ask in Toyama?
 1. Ordinary-car inspection and registration: Toyama Transport Branch, 050-5540-2044 (inspection code 02181, registration code 037).

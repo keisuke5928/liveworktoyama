@@ -26,6 +26,7 @@ You can contact a support service directly about unpaid wages, sudden dismissal 
 1. **Free evening and weekend hotline.** Weekdays 17:00–22:00, weekends and public holidays 9:00–21:00. English [0120-531-401](tel:0120531401) daily, Vietnamese [0120-531-406](tel:0120531406) on Tuesday, Wednesday, Friday, Saturday and Sunday, and Indonesian [0120-613-803](tel:0120613803) on Thursday and Sunday.
 2. **Daytime line for foreign workers. Calls are charged.** English [0570-001-701](tel:0570001701) and Vietnamese [0570-001-706](tel:0570001706), Monday to Friday 10:00–15:00, except 12:00–13:00. The Ministry lists the Indonesian daytime line as temporarily suspended.
 3. Both phone lines are closed from December 29 to January 3. For other languages, see the Ministry link below. You can also contact the Labour Standards Inspection Office that serves your workplace.
+4. **Looking for a job.** Call Hello Work in your language, free: English 0800-919-2901, Vietnamese 0800-919-2908, Indonesian 0800-919-2910. Weekdays 8:30–18:00, Saturday 10:00–17:00. Say where you live first. How to apply: [applying for a job at Hello Work](/en/guides/applying-for-a-job/).
 
 ## What should I have ready, and what can I say in Japanese?
 - For a letter from an office, have the letter with you. Note the sender, the subject and any reply deadline if you can find them.
@@ -39,3 +40,4 @@ You can contact a support service directly about unpaid wages, sudden dismissal 
 - [Ministry of Health, Labour and Welfare: numbers and opening days by language](https://www.check-roudou.mhlw.go.jp/soudan/foreigner.html)
 - [Guidebook on Living and Working in Japan, 20 languages (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)
 - [Toyama Prefecture: multilingual guide to calling an ambulance](https://www.pref.toyama.jp/1901/bousaianzen/bousai/shoubou/kj00021070.html)
+- [Hello Work in foreign languages (Ministry of Health, Labour and Welfare, 2021, PDF)](https://www.mhlw.go.jp/content/000673003.pdf)

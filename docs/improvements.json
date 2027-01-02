@@ -1812,5 +1812,34 @@
    "engaged_jp": 21,
    "views_jp": 0
   }
+ },
+ {
+  "id": "2027-01-02-4",
+  "date": "2027-01-02",
+  "kind": "content",
+  "title": "外国免許の切り替え・来たばかりの人・車のガイドを、することの順に整理",
+  "why": "長い段落で手順が見つけにくく、県警の新しい案内（翻訳の場所、国ごとの書類）が入っていなかった",
+  "pages": [
+   "/en/guides/driving-license/",
+   "/vi/guides/driving-license/",
+   "/id/guides/driving-license/",
+   "/en/guides/first-steps-in-toyama/",
+   "/en/guides/owning-a-car/"
+  ],
+  "metric": "views",
+  "undo": "claude/auto-improve-13 のPRを戻す",
+  "check_from": "2027-01-18",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 3,
+   "engaged": 66,
+   "apply": 17,
+   "cta": 27,
+   "site_clicks": 5,
+   "site_impressions": 158,
+   "engaged_jp": 21,
+   "views_jp": 0
+  }
  }
 ]
