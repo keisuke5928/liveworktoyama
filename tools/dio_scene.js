@@ -214,7 +214,7 @@ function draw(t) {
   for (const l of D.marks) {
     const e = document.getElementById(l.id), sh = D.shots[+l.id.slice(1).split('x')[0]]; if (sh !== s) continue;
     if (s.set === 'pref') P.set(...prefPos(...l.at)); else P.set(...l.at); P.project(cam);
-    const b = e.firstElementChild, hw = b.offsetWidth / 2, hh = b.offsetHeight / 2; e.style.transform = `translate(${Math.round(cl((P.x + 1) * W / 2 + l.dx, 72 + hw, 1004 - hw))}px,${Math.round(cl((1 - P.y) * H / 2 + l.dy, 606 + hh, 1230 - hh))}px)`;
+    const b = e.firstElementChild, hw = b.offsetWidth / 2, hh = b.offsetHeight / 2; e.style.transform = `translate(${Math.round(cl((P.x + 1) * W / 2 + l.dx, 72 + hw, 1004 - hw))}px,${Math.round(cl((1 - P.y) * H / 2 + l.dy, 606 + hh, 1195 - hh))}px)`;
   }
   r.render(scene, cam);
 }
