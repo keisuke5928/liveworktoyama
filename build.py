@@ -1676,7 +1676,8 @@ def guide_jobs(cat, lang):
     more = esc(GUIDE_JOBS_ALL[lang].format(n=len(jobs)))
     return (f'<section class="sect" aria-labelledby="h-gjobs"><h2 id="h-gjobs">{esc(GUIDE_JOBS_H[lang].format(cat=t(lang, "job_cat_" + cat)))}</h2>'
             f'<div class="newslist">{cards}</div>'
-            f'<div class="btns"><a class="btn" href="/{lang}/jobs/search/?cat={cat}">{more}</a></div>'
+            f'<div class="btns"><a class="btn" href="/{lang}/jobs/search/?cat={cat}">{more}</a>'
+            f'<a class="btn ghost" href="/{lang}/guides/applying-for-a-job/" data-cta="job_howto">{esc(t(lang, "job_howto"))}</a></div>'
             f'<p class="note">{esc(t(lang, "jobs_note"))}</p></section>')
 
 

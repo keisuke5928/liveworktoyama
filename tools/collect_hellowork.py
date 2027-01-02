@@ -176,16 +176,29 @@ def search(keyword):
 
 # ---------- detail ----------
 
+def clip(s, k):
+    """Up to about 70 letters around position k, starting after a comma or space and marked with … where it is cut."""
+    a = max(0, k - 30)
+    if a:
+        m = re.search(r"[、，, ]", s[a:k])
+        a = a + m.end() if m else a
+    b = min(len(s), k + 40)
+    if b < len(s):
+        m = list(re.finditer(r"[、，, ]", s[k + 10:b]))
+        b = k + 10 + m[-1].start() if m else b
+    return ("…" if a else "") + s[a:b] + ("…" if b < len(s) else "")
+
+
 def foreign_basis(page):
     """The first sentence in the job's own text that says foreign nationals can apply. None if there is none."""
     for fid, label in TEXT_FIELDS.items():
-        txt = field(page, fid)
+        # Hello Work breaks lines after 30 letters, even inside a word: join those lines again
+        txt = re.sub(r"(?m)^([^\r\n]{30})\r?\n(?=[^\s・＊※★●○◆■])", r"\1", field(page, fid))
         for sent in re.split(r"[。\n！!]", txt):
             if re.search(FOREIGN, sent) and re.search(POSITIVE, sent) and not re.search(NEGATIVE, sent):
                 s = re.sub(r"\s+", " ", sent).strip(" ・※◎〇○●■□【】")
                 if len(s) > 70:
-                    k = re.search(FOREIGN, s).start()
-                    s = s[max(0, k - 30):k + 40]
+                    s = clip(s, re.search(FOREIGN, s).start())
                 return {"field": label, "text": s}
     return None
 
@@ -206,13 +219,16 @@ def jlpt_basis(page):
 def apply_info(page):
     """How to apply, from the posting's own fields (2027-01-02): online by oneself or through Hello Work, papers, steps.
     Names and phone numbers of the person in charge are never read."""
+    online = field(page, "onlinJishuOboUktkKahi")
+    if online not in ("可", "不可"):
+        return {}  # not stated, or Hello Work changed its page: say nothing
     papers = field(page, "oboShoruitou")
     # "selectHoho" is used twice: first for a small label at the top ("書類選考なし"), then for the real field
     i = page.rfind('id="ID_selectHoho"')
     steps = unicodedata.normalize("NFKC", field(page[i - 1:], "selectHoho")) if i > 0 else ""
     n = re.search(r"面接\(予定(\d+)回\)", steps)
     return {
-        "online": field(page, "onlinJishuOboUktkKahi") == "可",
+        "online": online == "可",
         "letter": "紹介状" in papers,
         "resume": "履歴書" in papers,
         "photo": "写真" in papers,
@@ -444,7 +460,7 @@ def main():
             print("Too few listings; keeping the old file.", file=sys.stderr)
             sys.exit(1)
         if gone:
-            cj.DETAILS.write_text(json.dumps(details, ensure_ascii=False), encoding="utf-8")
+            cj.DETAILS.write_text(json.dumps(details, ensure_ascii=False, indent=0), encoding="utf-8")
         data = {"source": "Hello Work Internet Service (ハローワークインターネットサービス)",
                 "collected": data.get("collected", today), "jobs": out}
         OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -548,7 +564,7 @@ def main():
     if len(out) < 20:
         print("Too few listings; keeping the old file.", file=sys.stderr)
         sys.exit(1)
-    cj.DETAILS.write_text(json.dumps(details, ensure_ascii=False), encoding="utf-8")
+    cj.DETAILS.write_text(json.dumps(details, ensure_ascii=False, indent=0), encoding="utf-8")
     if "--no-sites" not in sys.argv:
         cj.enrich(out, today)  # company websites and recruiting pages (every 30 days per company)
     data = {"source": "Hello Work Internet Service (ハローワークインターネットサービス)",

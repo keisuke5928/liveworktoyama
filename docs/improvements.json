@@ -1816,6 +1816,61 @@
  {
   "id": "2027-01-02-4",
   "date": "2027-01-02",
+  "kind": "content",
+  "title": "外国免許の切り替え・来たばかりの人・車のガイドを、することの順に整理",
+  "why": "長い段落で手順が見つけにくく、県警の新しい案内（翻訳の場所、国ごとの書類）が入っていなかった",
+  "pages": [
+   "/en/guides/driving-license/",
+   "/vi/guides/driving-license/",
+   "/id/guides/driving-license/",
+   "/en/guides/first-steps-in-toyama/",
+   "/en/guides/owning-a-car/"
+  ],
+  "metric": "views",
+  "undo": "claude/auto-improve-13 のPRを戻す",
+  "check_from": "2027-01-18",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 3,
+   "engaged": 66,
+   "apply": 17,
+   "cta": 27,
+   "site_clicks": 5,
+   "site_impressions": 158,
+   "engaged_jp": 21,
+   "views_jp": 0
+  }
+ },
+ {
+  "id": "2027-01-02-5",
+  "date": "2027-01-02",
+  "kind": "business",
+  "title": "求人票の直し方のコラム（988件の集計）と、求人の応募方法の表示",
+  "why": "企業向けに、自分たちのデータで役立つ事実を出す。求人は応募のしかたが分からないまま日本語の求人票へ送っていた",
+  "pages": [
+   "/business/column/2027-01-02-hello-work-posting-foreign-applicants/",
+   "/en/jobs/search/"
+  ],
+  "metric": "cta",
+  "undo": "claude/auto-improve-14 のPRを戻す",
+  "check_from": "2027-01-18",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 46,
+   "engaged": 66,
+   "apply": 17,
+   "cta": 27,
+   "site_clicks": 5,
+   "site_impressions": 158,
+   "engaged_jp": 21,
+   "views_jp": 11
+  }
+ },
+ {
+  "id": "2027-01-02-6",
+  "date": "2027-01-02",
   "kind": "search",
   "title": "手取り計算ページに「同じ給料なら、どの町がいちばん残る？」の表（7通り、5言語）",
   "why": "町くらべの動画は表示1万5千回以上・保存264で全投稿の1位なのに、サイトには同じ答えがなく、案内先は富山の給料だけのガイドだった。手取り計算ページは28日で閲覧がほぼ0",

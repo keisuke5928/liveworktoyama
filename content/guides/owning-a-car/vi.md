@@ -15,25 +15,42 @@ description: Mua và giữ ô tô ở Toyama: đăng kiểm (shaken), bảo hi�
 4. Sau khi chuyển nhà, đổi địa chỉ đăng ký xe trong 15 ngày. Xe thường: Chi cục Vận tải. Xe kei: Hiệp hội Đăng kiểm. Đây khác với thủ tục địa chỉ ở tòa thị chính.
 
 ## Cần bảo hiểm gì?
-1. Bảo hiểm bắt buộc (jibaiseki) bắt buộc với mọi xe cơ giới, kể cả xe máy nhỏ và xe điện kick scooter. Lái khi không có bảo hiểm này có thể bị tù đến 1 năm hoặc phạt đến 500.000 yên, cộng 6 điểm và bị đình chỉ bằng lái.
-2. Bảo hiểm bắt buộc chỉ trả thương tích hoặc tử vong của người khác. Không trả hư hỏng xe hay tài sản, cũng không trả thương tích của chính bạn. Hạn mức tính theo từng người bị thương: tử vong tối đa 30 triệu yên, thương tích tối đa 1,2 triệu yên, di chứng 750.000 đến 40 triệu yên tùy cấp.
-3. Bảo hiểm tự nguyện (nin'i hoken) không bắt buộc theo luật, nhưng Bộ Đất đai, Hạ tầng, Giao thông và Du lịch khuyến khích vì bảo hiểm bắt buộc có hạn mức và không trả thiệt hại tài sản. Phí và phạm vi khác nhau theo công ty. So sánh trước khi mua.
-4. Chỉ có bảo hiểm tự nguyện thì vẫn phải có bảo hiểm bắt buộc.
+1. Bảo hiểm bắt buộc (jibaiseki): mọi xe cơ giới đều phải có, kể cả xe máy nhỏ và xe điện kick scooter.
+2. Nếu lái xe khi không có: tù đến 1 năm hoặc phạt đến 500.000 yên, 6 điểm phạt và bị đình chỉ bằng lái.
+3. Được trả: chỉ thương tích hoặc tử vong của người khác. Mỗi người tối đa 30 triệu yên khi tử vong, 1,2 triệu yên khi bị thương, 750.000 đến 40 triệu yên nếu để lại di chứng.
+4. Không được trả: hư hỏng xe, đồ vật và thương tích của chính bạn.
+5. Bảo hiểm tự nguyện (nin'i hoken): luật không bắt buộc, nhưng nhà nước khuyên nên mua để bù phần còn thiếu. Giá khác nhau, hãy so sánh trước khi ký. Vẫn phải có jibaiseki.
 
-## Khi nào nộp thuế ô tô hoặc thuế xe kei?
-1. Thuế ô tô (xe thường): tỉnh Toyama đánh thuế chủ xe có chỗ đậu chính trong tỉnh vào ngày 1/4. Giấy báo đến đầu tháng 5. Nộp trước cuối tháng 5 tại ngân hàng, cửa hàng tiện lợi, trang nộp thuế địa phương, hoặc ứng dụng điện thoại. Trung tâm thuế ô tô tỉnh: 076-424-9211, 39-6 Shinjo-machi Baba, TP. Toyama.
-2. Xe chở người dùng riêng đăng ký lần đầu sau 30/9/2019: theo bảng của tỉnh, dung tích 1,0 lít trở xuống là 25.000 yên/năm, trên 1,0 lít đến 1,5 lít là 30.500 yên/năm. Xe cũ và xe lớn hơn có số khác. Xem giấy báo hoặc bảng của tỉnh. Đừng đoán.
-3. Nếu mua xe mới, hoặc xe cũ chưa có biển, sau ngày 1/4 và đăng ký tại Chi cục Vận tải Toyama, bạn nộp phần thuế theo tháng tại Trung tâm thuế ô tô bên cạnh: thuế năm × (số tháng từ tháng sau tháng mua đến tháng 3) ÷ 12.
-4. Thuế xe kei là thuế thành phố. Ở TP. Toyama giấy báo đến đầu tháng 5, hạn 31/5. Không chia theo tháng: nếu bán hoặc hủy xe sau ngày 2/4, vẫn nộp cả năm. Phòng thuế cư dân TP. Toyama: 076-443-2031.
-5. Ở TP. Toyama, xe kei 4 bánh chở người dùng riêng đăng kiểm lần đầu từ 1/4/2015 là 10.800 yên/năm, đến 13 năm sau lần đăng kiểm đầu. Sau 13 năm thành phố ghi 12.900 yên cho loại này, trừ một số xe điện và xe tương tự. Thành phố khác có mức khác. Hỏi thành phố đó.
+## Khi nào nộp thuế ô tô (xe thường)?
+1. Ai nộp: chủ xe vào ngày 1/4, nếu xe để ở tỉnh Toyama.
+2. Khi nào: giấy báo đến đầu tháng 5. Nộp trước cuối tháng 5.
+3. Ở đâu: ngân hàng, cửa hàng tiện lợi, trang nộp thuế địa phương hoặc ứng dụng điện thoại.
+4. Số tiền một năm: 25.000 yên nếu đến 1,0 lít, 30.500 yên nếu trên 1,0 đến 1,5 lít (xe riêng đăng ký lần đầu sau 30/9/2019). Xe cũ và xe lớn hơn có mức khác, hãy xem giấy báo.
+5. Nếu mua sau ngày 1/4 (xe mới, hoặc xe cũ không có biển): nộp cho các tháng từ tháng sau đến tháng 3, tại trung tâm thuế cạnh Chi cục Vận tải.
+
+Hỏi: Trung tâm thuế ô tô, 39-6 Shinjo-machi Baba, TP. Toyama, 076-424-9211.
+
+## Khi nào nộp thuế xe kei?
+1. Nơi thu thuế: thành phố hoặc thị trấn bạn ở, không phải tỉnh. Số tiền dưới đây là của TP. Toyama.
+2. Khi nào: giấy báo đến đầu tháng 5. Hạn là 31/5.
+3. Số tiền một năm: 10.800 yên cho xe kei chở người dùng riêng đăng kiểm lần đầu từ 1/4/2015. Sau 13 năm là 12.900 yên, trừ một số xe điện và xe tương tự.
+4. Nếu bán hoặc hủy xe từ ngày 2/4: vẫn nộp đủ cả năm.
+5. Hỏi: Phòng thuế cư dân TP. Toyama, 076-443-2031. Nơi khác, hỏi tòa thị chính nơi bạn ở.
 
 ## Có cần giấy chứng nhận chỗ đậu xe (shako shomei) không?
-1. Với xe thường, Cảnh sát tỉnh Toyama yêu cầu giấy chứng nhận chỗ đậu ở mọi thành phố và thị trấn, cùng làng Funahashi, trừ làng Hosoiri cũ và làng Yamada cũ ở TP. Toyama, và các làng Taira, Kamitaira, Toga, Inokuchi cũ ở TP. Nanto.
-2. Cần khi mua xe mới hoặc cũ và chỗ đậu nằm trong khu vực bắt buộc, hoặc khi chuyển chỗ đậu vào khu vực đó. Nộp tại đồn cảnh sát quản lý chỗ đậu, không nhất thiết là đồn theo địa chỉ nhà.
-3. Giấy tờ: 2 bản đơn, giấy chứng minh được dùng chỗ đậu (tự khai nếu đất của mình, hoặc giấy đồng ý của chủ nhà / hợp đồng bãi nếu không phải), sơ đồ vị trí, sơ đồ bố trí ghi kích thước chỗ đậu và bề rộng đường. Phí 2.400 yên.
-4. Nếu đổi chỗ đậu, báo đồn cảnh sát chỗ mới trong 15 ngày. Dùng giấy giả để đăng ký xe có thể bị phạt đến 200.000 yên. Không báo đổi chỗ, hoặc báo sai, có thể bị phạt đến 100.000 yên.
-5. Xe kei: cần thông báo chỗ đậu (không phải cùng loại giấy chứng nhận) ở TP. Toyama và TP. Takaoka, trừ các khu Osawano, Oyama, Yatsuo, Fuchu, Hosoiri, Yamada cũ ở TP. Toyama, và thị trấn Fukuoka cũ ở Takaoka. Nộp tại đồn cảnh sát chỗ đậu. Đổi chỗ phải báo trong 15 ngày. Không báo hoặc báo sai có thể bị phạt đến 100.000 yên.
-6. Nộp trực tuyến (OSS) giấy chứng nhận xe thường đã có ở Toyama từ 1/10/2018. Nếu không rõ địa chỉ mình thuộc quy định nào, hỏi đồn cảnh sát.
+1. Xe thường: cần, ở hầu hết mọi nơi trong tỉnh Toyama. Làm khi mua xe hoặc khi đổi chỗ đậu.
+2. Nộp ở đâu: đồn cảnh sát quản lý chỗ đậu xe, không phải nơi bạn ở.
+3. Giấy tờ: 2 bản đơn, giấy chứng minh được dùng chỗ đậu (hợp đồng bãi xe hoặc giấy đồng ý của chủ đất, tự khai nếu là đất của bạn), bản đồ, và sơ đồ ghi kích thước chỗ đậu và bề rộng đường.
+4. Phí: 2.400 yên. Cũng nộp được trực tuyến (OSS).
+5. Khi đổi chỗ đậu: báo đồn cảnh sát của chỗ mới trong 15 ngày. Không báo có thể bị phạt đến 100.000 yên. Dùng giấy giả: đến 200.000 yên.
+
+Không cần ở các làng cũ: Hosoiri, Yamada (TP. Toyama) và Taira, Kamitaira, Toga, Inokuchi (TP. Nanto).
+
+## Xe kei có cần giấy về chỗ đậu không?
+1. TP. Toyama và TP. Takaoka: cần thông báo chỗ đậu (không phải giấy chứng nhận). Nộp tại đồn cảnh sát quản lý chỗ đậu.
+2. Không cần ở các khu cũ: Osawano, Oyama, Yatsuo, Fuchu, Hosoiri, Yamada (TP. Toyama) và Fukuoka (TP. Takaoka).
+3. Khi đổi chỗ đậu: báo trong 15 ngày. Không báo hoặc báo sai có thể bị phạt đến 100.000 yên.
+4. Không rõ địa chỉ của mình: hỏi đồn cảnh sát.
 
 ## Hỏi ở đâu tại Toyama?
 1. Đăng kiểm và đăng ký xe thường: Chi cục Vận tải Toyama, 050-5540-2044 (đăng kiểm mã 02181, đăng ký mã 037).

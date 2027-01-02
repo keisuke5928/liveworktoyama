@@ -32,17 +32,29 @@ og_description: Cách lái xe hợp pháp ở Nhật cho người nước ngoài
 3. Vi phạm giao thông sẽ bị tính điểm phạt. Nếu nhiều điểm trong 3 năm, bằng lái có thể bị đình chỉ hoặc thu hồi.
 4. Vào mùa đông, hãy đọc thêm hướng dẫn [lái xe trên đường tuyết](/vi/guides/driving-in-snow/).
 
-## Đổi bằng lái ở Toyama thế nào?
-1. Nộp hồ sơ tại Trung tâm Giáo dục Lái xe tỉnh Toyama, 62-1 Takashima, TP. Toyama. Chỉ nhận theo lịch hẹn.
+## Đặt lịch đổi bằng lái ở Toyama thế nào?
+1. Nơi nộp: Trung tâm Giáo dục Lái xe tỉnh Toyama, 62-1 Takashima, TP. Toyama, quầy số 11. Chỉ nhận theo lịch hẹn.
 2. Gọi đặt lịch: 076-441-2211 (máy lẻ 731-243), thứ Hai đến thứ Sáu 14:00–17:00.
-3. Giờ tiếp nhận theo lịch hẹn: thứ Hai đến thứ Năm 8:30–9:00 và 13:00–13:30 (nghỉ ngày lễ và 29/12–3/1).
-4. Mang hộ chiếu (cả hộ chiếu cũ), thẻ lưu trú và một bản gốc phiếu cư trú (juminhyo) có ghi quốc tịch, tư cách lưu trú và thời hạn lưu trú. Lấy loại không ghi số My Number, không dùng bản sao.
-5. Mang bằng lái nước ngoài. Giấy phép lái xe quốc tế không thể đổi sang bằng Nhật.
-6. Cần bản dịch tiếng Nhật của bằng lái do cơ quan cấp bằng, Đại sứ quán/Lãnh sự quán hoặc JAF (Liên đoàn Ô tô Nhật Bản) làm.
-7. Phải chứng minh đã sống ở nước đó ít nhất 3 tháng sau khi có bằng, ví dụ bằng dấu xuất nhập cảnh trong hộ chiếu.
-8. Nếu không nói được tiếng Nhật, hãy đi cùng người phiên dịch. Không có phiên dịch thủ tục có thể lâu hơn.
-9. Từ tháng 10/2025, thi lý thuyết có 50 câu viết, cần đúng từ 45 câu. Thi lái thêm bài như khởi hành trên dốc. Khách lưu trú ngắn hạn không có phiếu cư trú về nguyên tắc không đổi được.
-10. Người có bằng Việt Nam cần thêm giấy chứng nhận của Đại sứ quán. Nhiều người nộp nên phải chờ lâu, hãy đặt lịch sớm.
+3. Ngày hẹn: thứ Hai đến thứ Năm, 8:30–9:00 hoặc 13:00–13:30. Nghỉ ngày lễ và 29/12–3/1.
+4. Phiên dịch: nếu không nói được tiếng Nhật, hãy đi cùng người phiên dịch. Không có phiên dịch, trung tâm có thể từ chối.
+5. Đặt lịch sớm: nhiều người nộp nên phải chờ lâu. Nếu thiếu giấy tờ, bạn phải đặt lại ngày khác.
+
+## Cần mang theo gì?
+1. Thẻ lưu trú: mang thẻ thật. Giấy biên nhận giữ thẻ không dùng được.
+2. Phiếu cư trú (juminhyo): 1 bản gốc có ghi quốc tịch, tư cách và thời hạn lưu trú, không ghi My Number. Không dùng bản sao.
+3. Hộ chiếu: cả hộ chiếu cũ. Phải chứng minh đã ở nước cấp bằng ít nhất 3 tháng sau khi có bằng. Nếu không có dấu xuất nhập cảnh, cần giấy tờ khác để chứng minh.
+4. Bằng lái nước ngoài: còn hạn. Giấy phép lái xe quốc tế không đổi được.
+5. Bản dịch tiếng Nhật của bằng lái: do cơ quan cấp bằng, Đại sứ quán/Lãnh sự quán, JAF, Ziplus hoặc Hiệp hội hỗ trợ người lái xe đến Nhật (訪日運転者支援協会) làm. JAF ở Toyama không dịch, hãy chuẩn bị trước ngày hẹn.
+6. Ảnh: 1 tấm, 3 cm × 2,4 cm, chụp trong vòng 6 tháng.
+7. Người có bằng Việt Nam: cần thêm giấy chứng nhận của Đại sứ quán. Hãy hỏi rõ khi đặt lịch.
+8. Lệ phí: tùy loại bằng. Hãy hỏi trung tâm.
+
+## Bài thi thế nào?
+1. Thi lý thuyết: 50 câu, cần đúng từ 45 câu. Có thể chọn tiếng Việt (có 21 ngôn ngữ).
+2. Thi lái: vào ngày khác, cũng phải đặt lịch. Có thể bị hủy khi thời tiết xấu như tuyết lớn.
+3. Người được miễn cả hai: có bằng của một số nước và vùng như Hàn Quốc, Đài Loan, Anh, Đức, Pháp. Việt Nam không nằm trong danh sách này.
+4. Khách lưu trú ngắn hạn: không có phiếu cư trú thì về nguyên tắc không đổi được.
+
 Sau khi có bằng lái, nếu mua hoặc giữ ô tô, xem [Sở hữu ô tô ở Toyama](/vi/guides/owning-a-car/).
 +++ links
 - [Sổ tay sinh hoạt và làm việc, Chương 9 Giao thông (Cục Quản lý Xuất nhập cảnh)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

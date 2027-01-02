@@ -32,17 +32,29 @@ In Toyama, many jobs and daily errands need a car. Driving without a valid licen
 3. Traffic violations give you penalty points. Too many points in three years can lead to suspension or cancellation of your license.
 4. In winter, read our guide on [driving in snow](/en/guides/driving-in-snow/).
 
-## How do I change my license in Toyama?
-1. Apply at the Toyama Prefectural Driver Education Center, 62-1 Takashima, Toyama City. Appointments only.
-2. To make an appointment, call 076-441-2211 (extension 731-243), Monday to Friday 14:00 to 17:00.
-3. Reception for appointments: Monday to Thursday 8:30 to 9:00 and 13:00 to 13:30 (closed on holidays and from December 29 to January 3).
-4. Bring your passport (and old passports), your residence card, and one original residence certificate (juminhyo) that shows your nationality, status of residence and period of stay. Get one without your My Number on it. Photocopies are not accepted.
-5. Bring your foreign driver's license. An international driving permit cannot be changed to a Japanese license.
-6. You need a Japanese translation of your license made by the office that issued it, your embassy or consulate, or JAF (Japan Automobile Federation).
-7. You must prove that you lived in that country for at least 3 months after you got the license, for example with passport stamps.
-8. If you cannot speak Japanese, come with an interpreter. Without one, the process can take longer.
-9. Since October 2025 the knowledge test has 50 written questions and you need 45 correct. The driving check has more tasks (for example a hill start). Short-term visitors who cannot get a residence certificate generally cannot apply.
-10. Many people are applying, so the wait for a date is long. Book early.
+## How do I book a license change in Toyama?
+1. Where: Toyama Prefectural Driver Education Center, 62-1 Takashima, Toyama City, window 11. Appointments only.
+2. Book by phone: 076-441-2211 (extension 731-243), Monday to Friday 14:00–17:00.
+3. On the day: Monday to Thursday, 8:30–9:00 or 13:00–13:30. Closed on public holidays and December 29 to January 3.
+4. Interpreter: if you do not speak Japanese, bring someone who can interpret. Without one, the center may refuse your application.
+5. Book early: many people apply and the wait is long. If a paper is missing, you must book another day.
+
+## What do I need to bring?
+1. Residence card: the card itself. A receipt that says your card is being held is not accepted.
+2. Residence certificate (juminhyo): one original that shows your nationality, status and period of stay, without your My Number. No photocopies.
+3. Passport: old passports too. You must show that you stayed at least 3 months in the country after you got the license there. If there are no stamps, bring another paper that shows it.
+4. Foreign license: it must still be valid. An international driving permit cannot be changed.
+5. Japanese translation of the license: from the office that issued it, your embassy or consulate, JAF, Ziplus or the Visit Japan Drivers Support Association. The JAF office in Toyama does not translate, so order it before your appointment.
+6. Photo: one, 3 cm × 2.4 cm, taken in the last 6 months.
+7. Extra papers for some countries: Vietnam and Pakistan, a certificate from the embassy; Indonesia, a driving record; the Philippines, an apostille and official receipt; Brazil, a prontuário; China, an ID card and basic license information. Ask when you book.
+8. Fee: it depends on the type of license. Ask the center.
+
+## What are the tests like?
+1. Knowledge test: 50 questions, and you need 45 correct. You can choose from 21 languages, including English, Vietnamese, Indonesian, Tagalog, Portuguese, Chinese, Burmese, Nepali and Urdu.
+2. Driving test: on another day, also by appointment. It can be cancelled in bad weather such as heavy snow.
+3. No tests: licenses from some countries skip both, for example Korea, Taiwan, the UK, Germany and France.
+4. Short-term visitors: without a residence certificate, you generally cannot apply.
+
 If you buy or keep a car after you get a license, see [Owning a car in Toyama](/en/guides/owning-a-car/).
 +++ links
 - [Guidebook on Living and Working, Chapter 9 Traffic (Immigration Services Agency)](https://www.moj.go.jp/isa/support/portal/guidebook_all.html)

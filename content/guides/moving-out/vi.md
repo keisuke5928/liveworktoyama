@@ -1,60 +1,59 @@
 title: Khi trả phòng ở Toyama: làm gì với tòa thị chính, điện nước gas và bưu điện?
 description: Các bước khi rời phòng ở Toyama: báo chủ nhà, nộp thông báo chuyển đi, cắt nước điện gas, chuyển thư, bảo hiểm y tế quốc dân và thẻ My Number.
 ---
-Khi rời phòng ở Toyama, tòa thị chính, công ty điện nước và bưu điện đều cần được báo. Thời hạn báo chủ nhà nằm trong hợp đồng. Trang này không thay [Thủ tục chuyển nhà](/vi/guides/moving-procedures/) khi chuyển đến, hay [Về nước](/vi/guides/leaving-japan/) khi về hẳn. Mở điện, gas và nước ở phòng mới: [Mở điện, gas và nước](/vi/guides/starting-utilities/).
+Khi trả phòng, bạn phải báo nhiều nơi và mỗi nơi có hạn riêng. Hãy báo chủ nhà trước, rồi đến tòa thị chính, nước, điện, gas và bưu điện. Khi vào phòng mới: [thủ tục chuyển nhà](/vi/guides/moving-procedures/) và [mở điện, gas, nước](/vi/guides/starting-utilities/).
 
 ## Dành cho ai, việc làm trước là gì?
-1. Dành cho: người trả phòng thuê ở Toyama, chuyển sang thành phố khác, hoặc rời Nhật. Việc làm trước: đọc hợp đồng thuê để biết ngày phải báo trả phòng, rồi đặt lịch cắt điện nước gas.
-2. Ở thành phố Toyama, bạn có thể nộp thông báo chuyển đi từ 1 tháng trước ngày sẽ sống ở địa chỉ mới.
-3. Nếu về nước hẳn, đọc thêm [Về nước](/vi/guides/leaving-japan/) và [Tiền rút lương hưu một lần](/vi/guides/pension-lump-sum/).
+1. Dành cho: người trả phòng thuê ở Toyama để sang thành phố khác hoặc nước khác. Việc làm trước: đọc hợp đồng xem phải báo chủ nhà trước mấy tháng.
 
-## Báo gì với chủ nhà?
-1. Báo chủ nhà hoặc công ty bất động sản bằng văn bản trước khi chuyển. Hợp đồng ghi phải báo trước bao nhiêu tháng. Xem [Thuê căn hộ](/vi/guides/renting-an-apartment/).
-2. Không để lại gì trong phòng, kể cả rác. Trả hết chìa khóa. Đồ lớn: xem [cách vứt](/vi/guides/garbage-sorting/).
-3. Nếu làm bẩn hoặc hư phòng, chi phí có thể bị trừ từ tiền đặt cọc. Hao mòn bình thường thì không phải trả. [Khoản nào phải trả, khoản nào không](/vi/guides/renting-an-apartment/)
+## Làm gì, vào lúc nào?
+1. Trong hạn ghi ở hợp đồng: báo chủ nhà hay công ty bất động sản bằng văn bản.
+2. Từ 1 tháng trước: nộp thông báo chuyển đi ở tòa thị chính.
+3. Khoảng 2 tuần trước cho chắc: đặt ngày cắt điện và gas, nộp giấy chuyển thư ở bưu điện.
+4. Chậm nhất 3 ngày làm việc trước: báo Cục Cấp thoát nước.
+5. Ngày trả phòng: dọn sạch đồ, bỏ rác, trả hết chìa khóa.
+6. Trong 14 ngày sau khi chuyển trong nước Nhật: nộp thông báo chuyển đến ở thành phố mới.
+
+## Cần thống nhất gì với chủ nhà?
+1. Phòng: không để lại gì. Đồ lớn phải đặt lịch: [cách vứt](/vi/guides/garbage-sorting/).
+2. Tiền đặt cọc: có thể bị trừ phần bạn làm bẩn hoặc hư. Hao mòn bình thường thì không phải trả. [Khoản nào phải trả, khoản nào không](/vi/guides/renting-an-apartment/)
 
 ## Nộp thông báo chuyển đi ở thành phố Toyama thế nào?
-1. Nộp thông báo chuyển đi (tenshutsu todoke) khi rời thành phố Toyama sang thành phố khác hoặc ra nước ngoài.
-2. Có thể nộp từ 1 tháng trước ngày chuyển đi dự kiến. Người nộp có thể là bạn, chủ hộ, hoặc người cùng hộ. Người đại diện cần giấy ủy quyền.
-3. Mang giấy tờ tùy thân có ảnh. Người nước ngoài dùng được thẻ lưu trú. Nếu có, mang thêm giấy bảo hiểm y tế quốc dân, thẻ My Number và giấy tờ khác trên trang thành phố.
-4. Quầy: Phòng Công dân tòa thị chính, trung tâm dịch vụ hành chính, và hầu hết trung tâm khu phố. Ngày thường 8:30–17:15, trừ năm mới. Thành phố Toyama nói Toyama Civic Center (CiC) không nhận thông báo chuyển đi của người nước ngoài.
-5. Cũng có thể gửi bưu điện, hoặc nộp trực tuyến qua My Number Portal nếu thẻ My Number còn hiệu lực.
-6. Phòng Công dân: 076-443-2048. Quầy: 076-443-2050.
-7. Nếu chuyển sang thành phố khác ở Nhật, nộp thông báo chuyển đến ở thành phố mới trong vòng 14 ngày sau khi bắt đầu sống ở đó.
+1. Ai cần nộp: mọi người chuyển từ thành phố Toyama sang thành phố khác hoặc nước khác (tenshutsu todoke, 転出届).
+2. Nơi nộp: Phòng Công dân tòa thị chính, trung tâm dịch vụ hành chính, hầu hết trung tâm khu phố, ngày thường 8:30–17:15. Toyama Civic Center (CiC) không nhận của người nước ngoài.
+3. Mang theo: thẻ lưu trú. Nếu có, mang cả thẻ My Number và giấy Bảo hiểm Y tế Quốc dân.
+4. Không cần đến: gửi bưu điện, hoặc nộp qua My Number Portal nếu thẻ My Number còn hiệu lực.
+5. Người khác đi thay: người cùng hộ nộp được. Người khác cần giấy ủy quyền.
+6. Hỏi: Phòng Công dân, 076-443-2048.
 
-## Bảo hiểm y tế quốc dân thì sao?
-1. Nếu bạn tham gia bảo hiểm y tế quốc dân thành phố Toyama và chuyển ra khỏi thành phố, làm thủ tục rút sau khi nộp thông báo chuyển đi tại Phòng Bảo hiểm và Lương hưu. Mang giấy bảo hiểm không dùng nữa để thành phố thu lại.
-2. Nếu đã nộp thông báo chuyển đi trên My Number Portal, thành phố Toyama nói không cần làm thủ tục riêng tại quầy cho bảo hiểm y tế quốc dân.
-3. Phòng Bảo hiểm và Lương hưu: 076-443-2065.
-4. Nếu nghỉ việc nhưng vẫn ở Toyama, xem [Nghỉ việc thì làm gì?](/vi/guides/leaving-a-job/). Cách tham gia và đóng phí: [Bảo hiểm Y tế Quốc dân](/vi/guides/national-health-insurance/).
-
-## Thẻ My Number thì sao?
-1. Nếu chuyển sang thành phố khác ở Nhật, mang thẻ đến tòa thị chính mới. Thành phố Toyama nói nếu không nộp thông báo chuyển đến trong số ngày quy định, thẻ có thể hết hiệu lực.
-2. Thành phố Toyama nói người nước ngoài không dùng được thủ tục giữ thẻ My Number sau khi chuyển ra nước ngoài dành cho người Nhật. Hãy hỏi Phòng Công dân phải làm gì với thẻ khi nộp thông báo chuyển đi ra nước ngoài. Quầy My Number: 076-443-2269.
+## Bảo hiểm y tế và thẻ My Number thì sao?
+1. Bảo hiểm Y tế Quốc dân: sau khi nộp thông báo, mang giấy bảo hiểm đến Phòng Bảo hiểm và Lương hưu. Nếu đã nộp qua My Number Portal thì không cần đến. Điện thoại: 076-443-2065.
+2. Thẻ My Number khi chuyển trong Nhật: mang đến tòa thị chính mới cùng thông báo chuyển đến. Nếu muộn, thẻ có thể hết hiệu lực.
+3. Thẻ My Number khi rời Nhật: người nước ngoài không dùng tiếp được ở nước ngoài. Khi nộp thông báo, hãy hỏi phải làm gì với thẻ. Điện thoại: 076-443-2269.
+4. Về nước hẳn: đọc thêm [Về nước](/vi/guides/leaving-japan/) và [rút Nenkin một lần](/vi/guides/pension-lump-sum/).
 
 ## Cắt nước ở thành phố Toyama thế nào?
-1. Báo Cục Cấp thoát nước ít nhất 3 ngày làm việc trước ngày muốn cắt nước. Nếu không báo, tiền nước có thể vẫn tính sau khi bạn đi.
-2. Điện thoại: 076-432-8588, ngày thường 8:30–17:15. Cũng có thể dùng LINE chính thức của thành phố, mẫu trực tuyến tỉnh Toyama, hoặc fax 076-432-8617.
-3. Chuẩn bị số khách hàng trên hóa đơn nước. Báo ngày cắt, cách trả hóa đơn cuối, địa chỉ và số điện thoại mới.
-4. Nếu tiền nước đã gồm trong tiền thuê, không cần liên hệ Cục Cấp thoát nước. Hỏi chủ nhà trước.
-5. Các khu như Osawano, Oyama, Yatsuo, Fuchu, Yamada và Hosoiri: Trung tâm dịch vụ cấp thoát nước 076-467-5816.
+1. Hạn: chậm nhất 3 ngày làm việc trước. Nếu quên, tiền nước có thể vẫn tính sau khi bạn đi.
+2. Điện thoại: 076-432-8588, ngày thường 8:30–17:15. Cũng có thể dùng LINE của thành phố Toyama hoặc mẫu trực tuyến của tỉnh.
+3. Osawano, Oyama, Yatsuo, Fuchu, Yamada, Hosoiri: 076-467-5816.
+4. Chuẩn bị: số khách hàng trên hóa đơn nước, ngày cắt, cách trả hóa đơn cuối, địa chỉ và số điện thoại mới.
+5. Tiền nước nằm trong tiền nhà: hỏi chủ nhà, không cần gọi Cục Cấp thoát nước.
 
 ## Cắt điện và gas thế nào?
-1. Thành phố Toyama nói phải làm thủ tục trước khi chuyển nếu muốn cắt hoặc mở điện. Trang thành phố dẫn tới Hokuriku Electric Power. Bạn cũng có thể mua điện từ công ty khác. Xem tên công ty trên hóa đơn.
-2. Hokuriku Electric Power: đăng ký trực tuyến, hoặc gọi 0120-776-453, thứ Hai–thứ Sáu 9:00–17:00, trừ ngày lễ và năm mới. Chuẩn bị số khách hàng. Công ty nói điện thoại bận vào mùa chuyển nhà tháng 2–4.
-3. Với gas, báo công ty gas số khách hàng và ngày chuyển. Trang chuyển nhà của thành phố Toyama ghi Nihonkai Gas cho gas thành phố, và văn phòng tư vấn gas LP tỉnh Toyama cho gas LP.
-4. Đăng ký cắt gas trên web của Nihonkai Gas chọn được ngày từ 4 ngày sau. Chủ nhật và ngày lễ không cắt gas. Điện thoại: 0570-024-077 hoặc 076-442-0770, thứ Hai–thứ Bảy 9:00–17:00, trừ ngày nghỉ trên trang của họ. Cắt gas thường không cần bạn ở nhà. Mở gas thì cần có mặt.
+1. Xem hóa đơn: liên hệ công ty có tên trên đó.
+2. Hokuriku Electric Power: trực tuyến, hoặc 0120-776-453, thứ Hai–thứ Sáu 9:00–17:00. Từ tháng 2 đến tháng 4 điện thoại thường bận.
+3. Nihonkai Gas (gas thành phố): trực tuyến chọn ngày từ 4 ngày sau, hoặc 076-442-0770, thứ Hai–thứ Bảy 9:00–17:00. Chủ nhật và ngày lễ không cắt gas. Thường bạn không cần có mặt.
+4. Gas LP: gọi công ty trên hóa đơn, báo số khách hàng và ngày chuyển.
 
 ## Bưu điện Nhật có chuyển thư không?
-1. Nếu chuyển trong nước Nhật, Japan Post có thể chuyển thư từ địa chỉ cũ sang địa chỉ mới trong 1 năm, miễn phí. Nộp giấy chuyển địa chỉ ở bưu điện, gửi bưu điện, hoặc dùng e-Tenkyo. Mang giấy tờ như thẻ lưu trú. Đăng ký mất 3–7 ngày làm việc, nên nộp sớm.
-2. Japan Post không chuyển thư trong nước ra địa chỉ nước ngoài. Nếu rời Nhật và không muốn nhận thư ở Nhật, bạn có thể nộp giấy để trống ô địa chỉ mới. Chỉ người chuyển đi mới nộp được. Không dùng được e-Tenkyo.
-3. Thông báo chuyển đi ở tòa thị chính không báo cho Japan Post. Hãy làm cả hai.
+1. Trong nước Nhật: có, miễn phí 1 năm. Nộp ở bưu điện, gửi thư, hoặc qua e-Tenkyo. Mất 3–7 ngày làm việc.
+2. Ra nước ngoài: không. Muốn ngừng nhận thư, bạn có thể nộp giấy để trống địa chỉ mới. Chỉ chính bạn nộp được, không dùng e-Tenkyo.
+3. Tòa thị chính không báo cho bưu điện. Bạn phải nộp cả hai.
 
-## Hỏi ở đâu tại Toyama?
-1. Thông báo chuyển đi: Phòng Công dân thành phố Toyama, 076-443-2048.
-2. Nước: 076-432-8588.
-3. Hỗ trợ ngôn ngữ: Trung tâm hỗ trợ người nước ngoài, 076-441-6330, ngày thường 9:00–17:00.
-4. Các thành phố khác ở Toyama có quầy riêng. Hỏi tòa thị chính nơi đó.
+## Hỏi bằng tiếng Việt ở đâu?
+1. Trung tâm hỗ trợ người nước ngoài tỉnh Toyama: 076-441-6330, ngày thường 9:00–17:00.
+2. Thành phố khác trong tỉnh: quầy và số điện thoại khác nhau. Hãy hỏi tòa thị chính nơi đó.
+
 Các bước khi gia hạn visa, đổi địa chỉ, in giấy ở cửa hàng tiện lợi và mất thẻ: [Thẻ My Number](/vi/guides/my-number-card/).
 +++ links
 - [Thay đổi địa chỉ (thành phố Toyama, tiếng Nhật)](https://www.city.toyama.lg.jp/kurashi/koseki/1010189/1004711.html)
