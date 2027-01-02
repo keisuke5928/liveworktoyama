@@ -5,13 +5,13 @@
  "emoji": "🏠",
  "cover_ms": 1200,
  "hook": [
-  "Toyama or USA:",
-  "which house?"
+  "Traditional Toyama",
+  "or new *USA* house?"
  ],
- "hook_easy": "とやまと アメリカの いえ",
+ "hook_easy": "むかしの とやまの いえと アメリカの いえ",
  "points": [
   {
-   "en": "An old Toyama farmhouse: posts on stones, thick beams, tiles with snow stops, trees against the wind.",
+   "en": "A traditional Toyama farmhouse: posts on stones, thick beams, tiles with snow stops, trees against the wind.",
    "easy": "とやまの ふるい のうかの いえ。"
   },
   {
@@ -42,19 +42,19 @@
    "100.67/132.54*100=76",
    "641/1005*100=63.8"
   ],
-  "credit": "Toyama: a traditional farmhouse (azumadachi). USA: a new house. Examples, not to scale · Data: Toyama Pref. 2023, U.S. Census 2025, EIA 2024, NAHB",
+  "credit": "Toyama: a traditional farmhouse (azumadachi), not a usual home today. USA: a new house. Not to scale · Data: Toyama Pref. 2023, U.S. Census 2025, EIA, NAHB",
   "shots": [
    {
     "stage": "all",
     "hold": 0.3,
     "lines": [
      {
-      "voice": "Which house would you live in? Here is how they are built.",
+      "voice": "A traditional house in Toyama, and a new house in America. Here is how they are built.",
       "title": [
-       "Toyama or USA:",
-       "which *house?*"
+       "*Traditional* Toyama",
+       "or new USA house?"
       ],
-      "easy": "とやまと アメリカの いえ"
+      "easy": "むかしからの いえと あたらしい いえ"
      }
     ]
    },
@@ -63,7 +63,7 @@
     "hold": 0.9,
     "lines": [
      {
-      "voice": "An old farmhouse in Toyama starts with a stone under each post.",
+      "voice": "The traditional farmhouse starts with a stone under each post.",
       "title": [
        "*1* The base"
       ],
@@ -197,7 +197,7 @@
     ],
     "lines": [
      {
-      "voice": "Today, homes in Toyama are the biggest in Japan: one hundred thirty-nine square meters on average.",
+      "voice": "Now, all homes in Toyama today: one hundred thirty-nine square meters on average, the biggest in Japan.",
       "title": [
        "*6* The size"
       ],
@@ -209,8 +209,8 @@
     ],
     "pair": [
      [
-      "Average home, *No. 1* in Japan",
-      "へいきん。にほんで いちばん",
+      "All homes today: *No. 1* in Japan",
+      "いまの いえの へいきん。にほんで いちばん",
       1
      ],
      [
@@ -225,6 +225,14 @@
     "hold": 0.4,
     "lines": [
      {
+      "voice": "Most homes in Toyama today are not like this one. It is a traditional style.",
+      "title": [
+       "A *traditional* style,",
+       "not a usual home today"
+      ],
+      "easy": "いまの ふつうの いえでは ありません"
+     },
+     {
       "voice": "So, which one would you live in?",
       "title": [
        "Which one would",
@@ -234,6 +242,16 @@
      }
     ]
    }
+  ],
+  "kinds": [
+   [
+    "Traditional house",
+    "むかしからの いえ"
+   ],
+   [
+    "New house",
+    "あたらしい いえ"
+   ]
   ]
  },
  "sources": [
@@ -250,7 +268,7 @@
   "https://www.energy.gov/eere/buildings/articles/advanced-framing-systems-and-packages-building-america-top-innovation"
  ],
  "caption": {
-  "ig": "Toyama or USA: which house would you live in? 🏠\n\nHere is how an old Toyama farmhouse and a new American house go up, step by step.\n\n1️⃣ Base: a stone under each post / a concrete slab (73% of new US houses)\n2️⃣ Frame: thick posts and beams / thin studs about 40 cm (16 inches) apart\n3️⃣ Roof: tiles with snow stops / asphalt shingles (76% of US homes)\n4️⃣ Walls: white plaster between the beams / vinyl siding, the most common on new US houses\n5️⃣ Outside: trees against the winter wind / a two-car garage (64% of new US houses)\n6️⃣ Size: 139 m² is the average home in Toyama, No. 1 in Japan / 199 m² is the median new US house\n\nThe Toyama house is a traditional farmhouse style called azumadachi, seen on the Tonami plain. Most people in Toyama live in newer houses or apartments. Houses differ in both places.\n\n🔎 Renting a home in Toyama? Our guide is free, in 5 languages: link in bio → liveworktoyama.com\n\nやさしい にほんご：とやまの ふるい いえと、アメリカの あたらしい いえを くらべました。とやまの いえの ひろさは、へいきん 139㎡で にほんで いちばんです。\n\nData: Toyama Prefecture (2023 housing survey), U.S. Census Bureau (2025), EIA (2024), NAHB, Tonami Sankyoson Museum. Drawn by us in 3D, not to scale. AI voice.\n\n#Toyama #Japan #LifeInJapan #JapaneseHouse #富山",
-  "fb": "Toyama or USA: which house would you live in? 🏠\n\nAn old Toyama farmhouse: a stone under each post, thick beams, tiles with snow stops, trees against the winter wind.\nA new American house: a concrete slab (73%), thin studs, asphalt shingles, a two-car garage (64%).\n\nHomes in Toyama average 139 m², No. 1 in Japan. The median new US house is 199 m².\n\nRenting in Toyama? Read this first (5 languages):\nhttps://liveworktoyama.com/en/guides/renting-an-apartment/?utm_source=facebook&utm_medium=social\n\nやさしい にほんご：とやまの いえの ひろさは、へいきん 139㎡で にほんで いちばんです。\n\nData: Toyama Pref. 2023, U.S. Census 2025, EIA 2024, NAHB. Drawn in 3D, not to scale. AI voice."
+  "ig": "A traditional Toyama house or a new American house: which would you live in? 🏠\n\nHere is how a traditional Toyama farmhouse and a new American house go up, step by step.\n\n1️⃣ Base: a stone under each post / a concrete slab (73% of new US houses)\n2️⃣ Frame: thick posts and beams / thin studs about 40 cm (16 inches) apart\n3️⃣ Roof: tiles with snow stops / asphalt shingles (76% of US homes)\n4️⃣ Walls: white plaster between the beams / vinyl siding, the most common on new US houses\n5️⃣ Outside: trees against the winter wind / a two-car garage (64% of new US houses)\n6️⃣ Size: 139 m² is the average home in Toyama, No. 1 in Japan / 199 m² is the median new US house\n\n⚠️ The Toyama house here is a traditional farmhouse style called azumadachi, seen on the Tonami plain. Most homes in Toyama today are not like this. Houses differ in both places.\n\n🔎 Renting a home in Toyama? Our guide is free, in 5 languages: link in bio → liveworktoyama.com\n\nやさしい にほんご：とやまの むかしからの いえ（いまの ふつうの いえでは ありません）と、アメリカの あたらしい いえを くらべました。とやまの いえの ひろさは、へいきん 139㎡で にほんで いちばんです。\n\nData: Toyama Prefecture (2023 housing survey), U.S. Census Bureau (2025), EIA (2024), NAHB, Tonami Sankyoson Museum. Drawn by us in 3D, not to scale. AI voice.\n\n#Toyama #Japan #LifeInJapan #JapaneseHouse #富山",
+  "fb": "A traditional Toyama house or a new American house: which would you live in? 🏠\n\nA traditional Toyama farmhouse (not a usual home today): a stone under each post, thick beams, tiles with snow stops, trees against the winter wind.\nA new American house: a concrete slab (73%), thin studs, asphalt shingles, a two-car garage (64%).\n\nHomes in Toyama average 139 m², No. 1 in Japan. The median new US house is 199 m².\n\nRenting in Toyama? Read this first (5 languages):\nhttps://liveworktoyama.com/en/guides/renting-an-apartment/?utm_source=facebook&utm_medium=social\n\nやさしい にほんご：うえは むかしからの いえで、いまの ふつうの いえでは ありません。とやまの いえの ひろさは、へいきん 139㎡で にほんで いちばんです。\n\nData: Toyama Pref. 2023, U.S. Census 2025, EIA 2024, NAHB. Drawn in 3D, not to scale. AI voice."
  }
 }
