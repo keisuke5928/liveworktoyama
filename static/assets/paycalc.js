@@ -61,12 +61,33 @@
     ['health', 'pension', 'employment', 'income', 'resident'].forEach(function (k) { if (k !== 'resident' || f.resident.checked) row('span', L[k], yen(-r[k])); });
     if (rent) row('span', L.rent, yen(-rent));
     row('span', L.year, yen((r.net - rent) * 12));
+    cities(pay);
+  }
+  /* the same pay in seven lives (content/citycost.json): one person, under 40, resident tax paid */
+  var C = JSON.parse(document.getElementById('citycost').textContent), rows = document.getElementById('cityrows');
+  var y100 = function (n) { return yen(Math.round(n / 100) * 100); };
+  function cities(pay) {
+    document.getElementById('citypay').textContent = yen(pay);
+    rows.textContent = '';
+    C.map(function (c) { return [calc({ pay: pay, pref: c.pref, dep: 0, work: 'general', insured: true, care: false, resident: true }).net - c.rent - c.go - c.life, c]; })
+      .sort(function (a, b) { return b[0] - a[0]; }).forEach(function (x) {
+        var tr = document.createElement('tr'), c = x[1];
+        if (c.id.indexOf('toyama') === 0) tr.className = 'on';
+        [c.name, y100(c.rent), y100(c.go), y100(x[0])].forEach(function (v, i) {
+          var e = document.createElement(i ? 'td' : 'th'), to = e;
+          if (!i) e.scope = 'row';
+          if (i === 3) to = e.appendChild(document.createElement('b'));
+          to.textContent = v; tr.appendChild(e);
+        });
+        rows.appendChild(tr);
+      });
   }
   form.hidden = false;
   /* a job listing links here with #per=month&pay=220000 */
   function fromHash() {
     var m = /per=(month|hour)&pay=(\d{1,7})/.exec(location.hash);
     if (m) { f.mode.value = m[1]; f.pay.value = m[2]; }
+    if (location.hash === '#city') { f.mode.value = 'month'; f.pay.value = 250000; } /* from the video "Same pay: ¥250,000" */
   }
   fromHash();
   window.addEventListener('hashchange', function () { fromHash(); show(); });

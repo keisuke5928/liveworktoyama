@@ -7,11 +7,20 @@ income-tax formula (National Tax Agency, "電算機計算の特例", from Januar
 """
 import json
 import math
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 D = json.loads((ROOT / "content/paycalc.json").read_text(encoding="utf-8"))
 R = D["rates"]
+CITY = json.loads((ROOT / "content/citycost.json").read_text(encoding="utf-8"))
+
+
+def _sum(x):
+    """A sum written as text ("10098*25/3.3"), to whole yen."""
+    if not re.fullmatch(r"[\d+*/().\s-]+", x):
+        raise ValueError(f"not a sum: {x}")
+    return int(math.floor(eval(x) + 0.5))  # digits and + - * / only, checked above
 
 
 def half(x):
@@ -64,6 +73,39 @@ def compute(pay, pref="toyama", care=False, dep=0, insured=True, work="general",
     return out
 
 
+COST = [{"id": c["id"], "pref": c["pref"], **{k: _sum(c[k]) for k in ("rent", "go", "life")}} for c in CITY["cities"]]
+
+
+def city_left(pay):
+    """[(what is left, city)], the most first: one person under 40, living alone, resident tax paid."""
+    return sorted(((compute(pay, pref=c["pref"], resident=True)["net"] - c["rent"] - c["go"] - c["life"], c) for c in COST), key=lambda x: -x[0])
+
+
+_left = {c["id"]: n for n, c in city_left(CITY["pay"])}
+if any(_left[k] != n for k, n in CITY["expect"].items()):
+    raise SystemExit(f"content/citycost.json: the sums changed, now {_left}")
+
+
+def round100(n):
+    return int(math.floor(n / 100 + 0.5)) * 100
+
+
+def city_block(b, lang, pay):
+    """Same pay, seven lives: what is left in each city. paycalc.js writes it again when the pay changes."""
+    esc, x = b["esc"], CITY["text"][lang]
+    yen = lambda n: f"{'−' if n < 0 else ''}¥{abs(round100(n)):,}"
+    names = {c["id"]: c["name"][lang] for c in CITY["cities"]}
+    rows = "".join(f'<tr{" class=on" if c["id"].startswith("toyama") else ""}><th scope="row">{esc(names[c["id"]])}</th><td>{yen(c["rent"])}</td><td>{yen(c["go"])}</td><td><b>{yen(n)}</b></td></tr>'
+                   for n, c in city_left(pay))
+    data = json.dumps([{**c, "name": names[c["id"]]} for c in COST], ensure_ascii=False).replace("<", "\\u003c")
+    return (f'<section class="sect" id="city" aria-labelledby="h-city"><h2 id="h-city">{esc(x["h"])}</h2>'
+            f'<p>{esc(x["lead"]).replace("{pay}", f"<b id=citypay>¥{pay:,}</b>")}</p>'
+            f'<div class="tscroll" tabindex="0" role="region" aria-labelledby="h-city"><table class="paytable citytable"><thead><tr>'
+            + "".join(f'<th scope="col">{esc(c)}</th>' for c in x["cols"]) + f'</tr></thead><tbody id="cityrows">{rows}</tbody></table></div>'
+            + "<ol>" + "".join(f"<li>{esc(n)}</li>" for n in x["notes"]) + "</ol>"
+            f'<script type="application/json" id="citycost">{data}</script></section>')
+
+
 def job_link(j, lang, esc):
     """Small link on a job listing: the calculator opened with the lowest pay of that listing (kept after #, not sent)."""
     p = j.get("pay") or {}
@@ -112,12 +154,14 @@ def build(b, lang):
     ex2 = compute(220000, resident=True)
     fill = lambda s: s.format(net=yen(ex["net"]), cut=yen(220000 - ex["net"]), social=yen(ex["health"] + ex["pension"] + ex["employment"]),
                               tax=yen(ex["income"]), net2=yen(ex2["net"]), res=yen(ex2["resident"]))
-    faq = [(q, fill(a)) for q, a in x["faq"]]
+    cx = CITY["text"][lang]
+    faq = [(q, fill(a)) for q, a in x["faq"]] + [(cx["q"], cx["a"].format(**{k: f"¥{round100(n):,}" for k, n in _left.items()}))]
     links = "".join(f'<li><a href="/{lang}{u}">{esc(n)}</a></li>' for u, n in x["links"])
-    src = "".join(f'<li>{b["web_link"](u, esc(pick(n)))}</li>' for n, u in D["sources"])
+    src = "".join(f'<li>{b["web_link"](u, esc(pick(n)))}</li>' for n, u in D["sources"] + CITY["sources"])
     parts = [
         b["crumbs_html"](crumbs, lang), f'<h1>{esc(x["h1"])}</h1>', f'<p class="lead">{esc(x["lead"])}</p>', form,
         f'<p class="note">{esc(x["privacy"])}</p>',
+        city_block(b, lang, 220000),
         f'<section class="sect" aria-labelledby="h-ex"><h2 id="h-ex">{esc(x["ex_h"])}</h2><p>{esc(x["ex_lead"])}</p>'
         f'<div class="tscroll" tabindex="0" role="region" aria-labelledby="h-ex"><table class="paytable"><thead><tr>'
         + "".join(f'<th scope="col">{esc(h)}</th>' for h in x["ex_cols"]) + f'</tr></thead><tbody>{rows}</tbody></table></div></section>',
@@ -139,4 +183,4 @@ def build(b, lang):
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
     b["page"](lang, path, x["title"], x["desc"], b["band"]("\n".join(parts), narrow=True), section="guides",
               alternates=b["alts"](lambda l: f"/{l}/take-home-pay/"), jsonld=ld, og_image=b["og_for"](lang, "take-home-pay"),
-              lastmod=D["checked"], og_title=x["h1"], og_desc=x["desc"])
+              lastmod=max(D["checked"], "2027-01-02"), og_title=x["h1"], og_desc=x["desc"])

@@ -1867,5 +1867,34 @@
    "engaged_jp": 21,
    "views_jp": 11
   }
+ },
+ {
+  "id": "2027-01-02-6",
+  "date": "2027-01-02",
+  "kind": "search",
+  "title": "手取り計算ページに「同じ給料なら、どの町がいちばん残る？」の表（7通り、5言語）",
+  "why": "町くらべの動画は表示1万5千回以上・保存264で全投稿の1位なのに、サイトには同じ答えがなく、案内先は富山の給料だけのガイドだった。手取り計算ページは28日で閲覧がほぼ0",
+  "pages": [
+   "/en/take-home-pay/",
+   "/easy/take-home-pay/",
+   "/ja/take-home-pay/",
+   "/vi/take-home-pay/",
+   "/id/take-home-pay/"
+  ],
+  "metric": "views",
+  "undo": "tools/paycalc.py の city_block の行と paycalc.js の cities、content/citycost.json を外し、content/videos.json の link を guides/pay-in-toyama に戻す",
+  "check_from": "2027-01-18",
+  "baseline": {
+   "clicks": 0,
+   "impressions": 0,
+   "views": 2,
+   "engaged": 66,
+   "apply": 17,
+   "cta": 27,
+   "site_clicks": 5,
+   "site_impressions": 158,
+   "engaged_jp": 21,
+   "views_jp": 0
+  }
  }
 ]
